@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>技术供给 · 计算、存储与制造如何衔接</title><style>
+:root { color-scheme: dark; --bg:#0e1827; --panel:#132034; --dark:#0b1625; --head:#1b304a; --ink:#dce6f5; --muted:#afbed0; --rule:#2b4766; --blue:#4a98df; --green:#48bd79; --amber:#ecb02f; --orange:#ff7a4d; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif; -webkit-font-smoothing:antialiased; }
+a { color:inherit; text-decoration:none; }
+.sheet { width:1680px; padding:22px; }
+.top { border:2px solid var(--rule); border-radius:10px; background:#15253a; display:grid; grid-template-columns:1fr 160px; }
+.top-main { padding:19px 22px 17px; }
+h1 { font-size:38px; line-height:1.22; margin:0 0 13px; letter-spacing:.2px; }
+.sub { font-size:21px; color:var(--muted); line-height:1.45; }
+.folio { border-left:2px solid var(--rule); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; font-size:32px; font-weight:700; }
+.folio small {font-size:18px; font-weight:400; color:var(--muted);}
+.lead { padding:17px 3px 18px; font-size:24px; line-height:1.5; font-weight:600; }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
+.card { --accent:var(--blue); background:var(--panel); border:2px solid var(--rule); border-radius:10px; padding:12px; display:flex; flex-direction:column; min-width:0; }
+.card.green {--accent:var(--green)} .card.amber {--accent:var(--amber)} .card.orange {--accent:var(--orange)}
+.card h2 { margin:0 0 10px; border:2px solid var(--accent); background:var(--head); border-radius:7px; padding:11px 12px; font-size:27px; line-height:1.4; display:flex; gap:10px; align-items:flex-start; }
+.dot { background:var(--accent); border-radius:50%; width:20px; height:20px; flex:0 0 20px; margin-top:8px; }
+.summary,.status {background:var(--dark); border-radius:6px; padding:12px 13px; font-size:24px; line-height:1.55; margin-bottom:12px;}
+.rows { display:grid; gap:12px; margin:0 12px 16px; }
+.row {font-size:23px; line-height:1.55; }
+.row b {color:var(--muted); font-weight:700; margin-right:8px;}
+.callout { margin-top:auto; border:2px solid var(--accent); border-radius:7px; background:var(--dark); padding:12px 13px; font-size:23px; line-height:1.55; }
+.source { color:var(--muted); font-size:18px; line-height:1.45; margin:12px 2px 0; }
+.band { border:2px solid var(--rule); border-radius:10px; background:var(--panel); margin-top:16px; padding:16px 18px; }
+.band h3 {font-size:25px; margin:0 0 9px; color:var(--blue);}
+.band p {margin:0; font-size:23px; line-height:1.55;}
+.footer { padding:16px 3px 0; font-size:18px; line-height:1.5; color:var(--muted); display:grid; grid-template-columns:1fr auto; gap:20px; }
+.appendix .card h2 {font-size:25px; min-height:101px;}
+.appendix .status {font-size:21px; line-height:1.45;}
+.appendix .status strong {display:block; color:var(--accent); margin-bottom:5px;}
+.appendix .row {font-size:22px; line-height:1.5;}
+.appendix .rows {gap:12px; margin:0 9px 12px;}
+.companies {font-size:20px; line-height:1.55; padding:11px 12px; background:var(--dark); border-radius:6px; margin-bottom:14px; overflow-wrap:anywhere;}
+.companies b {color:var(--muted); display:block; margin-bottom:4px;}
+.company {display:inline;}
+.appendix .callout {font-size:21px; line-height:1.5;}
+.appendix .callout .reverse {margin-top:10px; border-top:1px solid var(--rule); padding-top:10px;}
+.appendix .callout b {color:var(--accent);}
+.appendix .source {font-size:17px;}
+@media print { @page{size:1680px 2240px;margin:0} body{-webkit-print-color-adjust:exact;print-color-adjust:exact;} }
+</style></head><body><main class="sheet editorial"><header class="top"><div class="top-main"><h1>技术供给 · 计算、存储与制造如何衔接</h1><div class="sub">关键链条 1—4｜先固定任务与客户，再比较产出｜历史披露保留原期间</div></div><div class="folio">02 / 22<small>产业研究 · V1</small></div></header><div class="lead">一句话：买到设备、开始量产、通过客户认证、形成系统交付，是四件不同的事。</div><section class="grid"><article class="card blue"><h2><i class="dot"></i><span>有效算力 · 推理不能只数GPU</span></h2><div class="summary">固定任务质量、并发、区域和时延，再比吞吐与成本。</div><div class="rows"><div class="row"><b>机制</b>预填充与逐步生成的资源结构不同；KV缓存用内存与带宽减少重复计算。</div><div class="row"><b>角色</b>NVIDIA（NVDA，美）提供计算/通信；云与运行软件组织可用服务。</div><div class="row"><b>已有依据</b>微软2026-07-29描述容量受限和效率改善；属于管理层判断。</div></div><div class="callout">反证：效率改善降低单位资源需求，或利用率、续用转弱，采购传导应重算。</div><div class="source">依据：S02；S06（2025-09技术说明）；S07（08-26）</div></article><article class="card amber"><h2><i class="dot"></i><span>数据与软件 · 资源系数会改变</span></h2><div class="summary">同样的任务，不一定持续消耗同样多的硬件。</div><div class="rows"><div class="row"><b>机制</b>缓存、量化、路由和调度改变显存、计算及搬运需求。</div><div class="row"><b>潜在转移</b>缓存卸载减少GPU显存占用，也可能增加CPU内存、网络或存储负担。</div><div class="row"><b>数据约束</b>授权、更新、质量和评测影响任务能否完成；目前主要作需求与成本观察。</div></div><div class="callout">等什么：同负载实测与真实付款；不把调用增长机械换算成设备增长。</div><div class="source">依据：BRIEF 关键链条1；S06历史版本机制</div></article><article class="card green"><h2><i class="dot"></i><span>先进制程 · 名义产能要过良率关</span></h2><div class="summary">台积电10月仍认为评估需求高于供给，同时推进扩张。</div><div class="rows"><div class="row"><b>角色</b>台积电（TSM，美ADR）提供工艺与良率；ASML（荷/美）提供光刻设备。</div><div class="row"><b>时间锚</b>N2于2025Q4量产；2027年扩张为公司计划，不是全链供给承诺。</div><div class="row"><b>下一道门</b>按节点核有效产出、客户资格、封装配套和最终系统交付。</div></div><div class="callout">反证：多供合格产出追上需求，或迁移成本下降；集团收入不能代替节点实绩。</div><div class="source">依据：S01，发布2026-10-15；BRIEF 链条2</div></article><article class="card green"><h2><i class="dot"></i><span>HBM与存储 · 客户资格逐家核</span></h2><div class="summary">HBM4供给响应已经发生；不能据此宣布全部客户供需解除。</div><div class="rows"><div class="row"><b>已披露</b>SK hynix（000660.KS，韩）7月称Q2批量出货；Micron（MU，美）6月称主客户量产、其他客户送样。</div><div class="row"><b>产品区分</b>HBM、通用DRAM、NAND与企业SSD承担不同任务，价格和产能不能混为一体。</div><div class="row"><b>计划边界</b>Micron当时预计2027年量产HBM4E；尚属未来计划。</div></div><div class="callout">看什么：同代合格堆叠、逐客户认证、净价/交期与库存同时变化。</div><div class="source">依据：S03（07-29）；S04（06-24）</div></article><article class="card amber"><h2><i class="dot"></i><span>先进封装 · 一条产能数不够</span></h2><div class="summary">芯片和HBM齐备，还需尺寸、散热、可靠性和测试相互匹配。</div><div class="rows"><div class="row"><b>工序</b>贴装对准、减薄切割、键合、材料、检测与认证分别核对。</div><div class="row"><b>角色</b>台积电负责部分系统封装；BESI（BESI.AS，荷）、DISCO（6146.T，日）承担不同工序。</div><div class="row"><b>验证链</b>设备到厂 → 调试 → 良率 → 客户认证 → 合格交付。</div></div><div class="callout">反证：设备订单未转成连续验收；集团收入不能证明某机型的独立利润。</div><div class="source">依据：BRIEF 链条4；九卡 C20</div></article><article class="card blue"><h2><i class="dot"></i><span>上游配套 · 材料、EDA与IP</span></h2><div class="summary">设计能实现、材料能通过认证，才有下游可用产品。</div><div class="rows"><div class="row"><b>边界</b>ABF树脂、封装基板、T-glass是不同上游；不可共享一个缺口数字。</div><div class="row"><b>收费来源</b>EDA/IP设计导入、工具复用与工艺资格可能抬高换供成本。</div><div class="row"><b>新增研究</b>前道晶圆检测与超纯过滤已分别拆产品；仍未证明产品级短缺或持续超额回报。</div></div><div class="callout">下一步：固定一个节点/机型或一种化学液/使用点，补净价与客户替换证据。</div><div class="source">依据：BRIEF 链条2—4；PC/UF专项（10-22）</div></article></section><section class="band"><h3>研究时要一直固定的四个条件</h3><p>同规格：代际、节点、机型、封装方式｜同客户：资格与可替换范围｜同任务：质量、并发和时延｜同期间：订单、出货、验收与现金各记实际日期。</p></section><footer class="footer"><span>BRIEF.md 关键链条1—4及S01—S07；前道/过滤专项为10-22增补，未对84项重新取证</span><span>AI产业链研究 · 2026-10-22</span></footer></main></body></html>

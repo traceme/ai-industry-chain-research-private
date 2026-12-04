@@ -1,0 +1,1182 @@
+{
+  "asOf": "2026-10-16",
+  "scope": "22家公司主上市身份及5组既有存托/登记载体换算；不替代正常化现金流、估值、业务纯度或流动性验收",
+  "sources": {
+    "asml-shares": {
+      "key": "asml-shares",
+      "url": "https://www.asml.com/en/investors/shares",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-asml-shares.txt",
+      "status": 200,
+      "bytes": 4675,
+      "sha256": "5fdcf228281cd57c8b9f4c7c241bb4441a87ce4b4278a6365c435b162cacc021",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": false,
+      "limitation": "GUC返回隐私/条款；ASML本次Reader正文缺上市摘要，均不作为身份通过证据",
+      "publicationDate": null
+    },
+    "asml-rights": {
+      "key": "asml-rights",
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit21.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-asml-rights.txt",
+      "status": 200,
+      "bytes": 15947,
+      "sha256": "deb2030d80b5c1e6c25b64add3a2a295e8fb0a9d98620f7ba6e3245fbed47bcb",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "besi-shares": {
+      "key": "besi-shares",
+      "url": "https://www.besi.com/investor-relations/share-information",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-besi-shares.txt",
+      "status": 200,
+      "bytes": 17786,
+      "sha256": "030bbdc4dff36f47ed9dd14ad0ba3c3fb3daba3ad83da72a43370d48b5f04c86",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "besiy-citi": {
+      "key": "besiy-citi",
+      "url": "https://depositaryreceipts.citi.com/adr/guides/pgm_d.aspx?cusip=073320103&pageId=15&subpageid=105&typeDisplay=C",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-besiy-citi.txt",
+      "status": 200,
+      "bytes": 20870,
+      "sha256": "8bace68c15e8e1bd9b055fd0f8348492ec29060538cfd88dd2cd5b81c0d88cfe",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "disco-stock": {
+      "key": "disco-stock",
+      "url": "https://www.disco.co.jp/eg/ir/stock/info.html",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-disco-stock.txt",
+      "status": 200,
+      "bytes": 11773,
+      "sha256": "9d7f428704c6be8a28059444a5538fafd2ad94233857a711f639ee96a6d6d679",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "dscsy-citi": {
+      "key": "dscsy-citi",
+      "url": "https://depositaryreceipts.citi.com/adr/guides/pgm_d.aspx?cusip=25461D100&pageId=15&subpageID=105&typeDisplay=C",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-dscsy-citi.txt",
+      "status": 200,
+      "bytes": 20673,
+      "sha256": "63143fa201128c05a3cdde1984439ad4c3ec629c141c3fedcd5c013be1b80d43",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "lasertec-stock": {
+      "key": "lasertec-stock",
+      "url": "https://www.lasertec.co.jp/ir/stock/outline.html",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-lasertec-stock.txt",
+      "status": 200,
+      "bytes": 7900,
+      "sha256": "af689686f121502b1b3046758e4e00b1c741cf53a7a466c7bc2982eb2873ec2c",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "lsrcy-db": {
+      "key": "lsrcy-db",
+      "url": "https://adr.db.com/drwebrebrand/dr-universe/dr_details.html?identifier=11720",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-lsrcy-db.txt",
+      "status": 200,
+      "bytes": 27603,
+      "sha256": "b8ce3bd6e9c0d17e27c924ed8ae0b2102c7660586084164c12bece8f87fbb425",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "hs-dart": {
+      "key": "hs-dart",
+      "url": "https://englishdart.fss.or.kr/dsbc001/selectPopup.ax?selectKey=01316245",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-hs-dart.txt",
+      "status": 200,
+      "bytes": 869,
+      "sha256": "eca4ba7e5be6f44955923f5649be3f302abfe36db8daec467b9b3eee5c65de5c",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "hd-dart": {
+      "key": "hd-dart",
+      "url": "https://englishdart.fss.or.kr/dsbc001/selectPopup.ax?selectKey=01205851",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-hd-dart.txt",
+      "status": 200,
+      "bytes": 867,
+      "sha256": "517e85c4f6e0c1b869b71d83355fc4a32891f8aad01b5e7ead7a0d8722fd8657",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "guc-stock": {
+      "key": "guc-stock",
+      "url": "https://www.guc-asic.com/cn/investor/shareholder",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-guc-stock.txt",
+      "status": 200,
+      "bytes": 23444,
+      "sha256": "d74b53f45409449ef36d6e7f21746ebc6e01406b1ac0a7dc00989735bad4e7ea",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": false,
+      "limitation": "GUC返回隐私/条款；ASML本次Reader正文缺上市摘要，均不作为身份通过证据",
+      "publicationDate": null
+    },
+    "tsm-faq": {
+      "key": "tsm-faq",
+      "url": "https://investor.tsmc.com/english/faq",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-tsm-faq.txt",
+      "status": 200,
+      "bytes": 37532,
+      "sha256": "875e54f132c84c027d471d2da113178c0d74b7b00be5ef0dd9a6c9e107316721",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "tsm-ads": {
+      "key": "tsm-ads",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/exhibit21.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-tsm-ads.txt",
+      "status": 200,
+      "bytes": 100757,
+      "sha256": "449eb81df8c105afc8c4a831395902e97d934d77c2252ad5baf00921323ef955",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "apld-q1": {
+      "key": "apld-q1",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-apld-q1.txt",
+      "status": 200,
+      "bytes": 202122,
+      "sha256": "aa231429bae706716ca97046809c4320ec5aed8be27e2b9858de77df9720f277",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "avgo-q3": {
+      "key": "avgo-q3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-avgo-q3.txt",
+      "status": 200,
+      "bytes": 203225,
+      "sha256": "76f2b82ee61b7225dbe27a34f8f7b553eef69b188c6ecbe4286d7dd77f3e5d61",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "camt-20f": {
+      "key": "camt-20f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-camt-20f.txt",
+      "status": 200,
+      "bytes": 324936,
+      "sha256": "8b74d26e516a612422d2818012514632f493eb97ea886fc4604f718ba82ca833",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": "2026-03-19"
+    },
+    "cdns-q2": {
+      "key": "cdns-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-cdns-q2.txt",
+      "status": 200,
+      "bytes": 152460,
+      "sha256": "8e9109fa170b4a3c90deee6d14206125fbe36bf71a7f57e6e71227d1b942a4bc",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "ceg-q2": {
+      "key": "ceg-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-ceg-q2.txt",
+      "status": 200,
+      "bytes": 272004,
+      "sha256": "6339c6ec773a288f2c3e5d2f54ee18ab8dfa911bc98fc769afdc82078aed3855",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "mrvl-q2": {
+      "key": "mrvl-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-mrvl-q2.txt",
+      "status": 200,
+      "bytes": 316934,
+      "sha256": "203191475b9b7c0eb8b13fa35bac20bc4e1faed77035cdead0dbce04602a271f",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "nrg-q2": {
+      "key": "nrg-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000020/nrg-20260630.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-nrg-q2.txt",
+      "status": 200,
+      "bytes": 308882,
+      "sha256": "707ce4f2d36906bed89cddfb4d0d341c0dc34540bc9d556d2a57d6772b66f73a",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "onto-q2": {
+      "key": "onto-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-onto-q2.txt",
+      "status": 200,
+      "bytes": 124645,
+      "sha256": "7ebc3faa78d31587ae52e2d8296768c5776026d07a030513651f34b8864d5386",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": "2026-08-06"
+    },
+    "snps-q3": {
+      "key": "snps-q3",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-snps-q3.txt",
+      "status": 200,
+      "bytes": 246807,
+      "sha256": "4c8c29b2e1ea2045338da11ad9db9436ee7efd82f6108ed980015409c4f25f3b",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": "2026-08-26"
+    },
+    "tln-q2": {
+      "key": "tln-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-tln-q2.txt",
+      "status": 200,
+      "bytes": 186930,
+      "sha256": "3ac4b021b03a1d77b689636498a7be1476ff2b683a6ad4db9082fa2adfed5130",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "vst-q2": {
+      "key": "vst-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-vst-q2.txt",
+      "status": 200,
+      "bytes": 279446,
+      "sha256": "8c528aea0f426f43b47df8451049d5d05bdcdd45430ed03f7e717a3e4d52bf18",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "wulf-q2": {
+      "key": "wulf-q2",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-wulf-q2.txt",
+      "status": 200,
+      "bytes": 319015,
+      "sha256": "fe4951cb07709bbd0684656e32c1fdce84f871f77d471aad3395f477f8bd3371",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "tbea-stock": {
+      "key": "tbea-stock",
+      "url": "https://www.tbea.com/investor/p-22-11.html",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-tbea-stock.txt",
+      "status": 200,
+      "bytes": 10868,
+      "sha256": "c8ea0a6cc1945ffcb11b29b459c24566f2bc71f012e291cc8ce07c8bf2dc4ee3",
+      "retrieved": true,
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": null
+    },
+    "alchip-citi": {
+      "key": "alchip-citi",
+      "url": "https://depositaryreceipts.citi.com/adr/guides/dsfhist.aspx?cusip=013741202",
+      "method": "jina",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-alchip-citi.txt",
+      "accessDate": "2026-10-16",
+      "status": 200,
+      "retrieved": true,
+      "bytes": 1471,
+      "sha256": "d14512b1344f479b6b4d9c2ef86d85badbd00c048b89c864d75e0b74f50c3ccf",
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": "2026-10-15"
+    },
+    "alchip-citi-pdf": {
+      "key": "alchip-citi-pdf",
+      "url": "https://depositaryreceipts.citi.com/adr/guides/dsfhist.aspx?cusip=013741202",
+      "method": "direct",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-alchip-citi-pdf.pdf",
+      "accessDate": "2026-10-16",
+      "status": 200,
+      "retrieved": true,
+      "bytes": 37920,
+      "sha256": "388e8c701a3556d2a80512eff1f93a33064e3a232a38ba23fe224ed04e1316e6",
+      "nature": "一手：发行人/监管机构/存托行的证券身份信息；行情数据不用于流动性验收",
+      "contentVerified": true,
+      "publicationDate": "2026-10-15"
+    },
+    "twse-isin": {
+      "key": "twse-isin",
+      "url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-twse-isin-utf8.html",
+      "sha256": "867633cb2db319d0945679eacb0ded738b8c2e72c0ad8d89330aaf372e0311b4",
+      "originalSha256": "27b5b745a6411cea1c3ad776273e81d41c75cecf49cf49fb206ffb170185708d",
+      "publicationDate": null,
+      "contentVerified": true,
+      "nature": "一手：TWSE证券编码表；原HTML按cp950无损解码",
+      "selectedRows": {
+        "2330": [
+          "2330　台積電",
+          "TW0002330008",
+          "1994/09/05",
+          "上市",
+          "半導體業",
+          "ESVUFR",
+          ""
+        ],
+        "3443": [
+          "3443　創意",
+          "TW0003443008",
+          "2006/11/03",
+          "上市",
+          "半導體業",
+          "ESVUFR",
+          ""
+        ],
+        "3661": [
+          "3661　世芯-KY",
+          "KYG022421088",
+          "2014/10/28",
+          "上市",
+          "半導體業",
+          "ESVUFR",
+          ""
+        ]
+      }
+    },
+    "alchip-h1": {
+      "key": "alchip-h1",
+      "url": "https://www.alchip.com/upload/2026_10_14/3_20261014163104otro1wfvN0.pdf",
+      "accessDate": "2026-10-16",
+      "originalAccessDate": "2026-10-15",
+      "path": "/tmp/ai-chain-p13-20261015/alchip-q2-current-fs-layout.txt",
+      "sha256": "9e51d236e4b76fef0dbce31916cad5c093bca39a7c0390a3b6be07c281cad015",
+      "publicationDate": "2026-10-14",
+      "period": "2026-06-30；董事会通过2026-08-14",
+      "contentVerified": true,
+      "nature": "一手原PDF存档本轮重读；不冒充本轮重新下载"
+    },
+    "tbea-h1": {
+      "key": "tbea-h1",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493638.PDF",
+      "accessDate": "2026-10-16",
+      "originalAccessDate": "2026-10-15",
+      "path": "/tmp/ai-chain-p13-20261015/tbea-q2-cninfo-layout.txt",
+      "sha256": "ec16fa9b4063eaf8c4097a470b67daee448ceaa7434e1f3fa1732b2ea26cf136",
+      "publicationDate": "2026-08-22",
+      "period": "2026-06-30",
+      "contentVerified": true,
+      "nature": "一手原PDF存档本轮重读；不冒充本轮重新下载"
+    }
+  },
+  "companies": [
+    {
+      "ticker": "2330-TW",
+      "mainListing": "2330-TW／TWSE 本地股票",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "twse-isin",
+        "tsm-faq",
+        "tsm-ads"
+      ],
+      "sourceProofs": {
+        "twse-isin": [
+          "TW0002330008",
+          "2330　台積電"
+        ],
+        "tsm-faq": [
+          "under TWSE code \"2330\"",
+          "ticker symbol \"TSM\""
+        ],
+        "tsm-ads": [
+          "Each ADS represents ownership of five common shares"
+        ]
+      },
+      "observationPeriod": "TWSE现行编码表；证券说明2025年报",
+      "extraCarrier": "TSM／NYSE ADS；每份对应5股普通股",
+      "ratio": {
+        "ticker": "TSM",
+        "ord": 5,
+        "dr": 1,
+        "ordinarySharesPerDR": 5,
+        "type": "ADS／ADR",
+        "source": "tsm-ads"
+      },
+      "details": "每股本地盈利换成每ADS盈利时乘5，再按适用汇率换币；不能将普通股股数与ADS报价直接相乘。台湾本地暂不交易及既有ADR准入不变。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：2330-TW／TWSE 本地股票（[一手身份资料](https://isin.twse.com.tw/isin/C_public.jsp?strMode=2)，核验2026-10-16）；其他载体：TSM／NYSE（ADS，每份对应5股普通股；[SEC证券说明](https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/exhibit21.htm)，核验2026-10-16）"
+    },
+    {
+      "ticker": "267260-KS",
+      "mainListing": "267260-KS／KRX KOSPI 本地股票",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "hd-dart"
+      ],
+      "sourceProofs": {
+        "hd-dart": [
+          "HD HYUNDAI ELECTRIC CO.,LTD",
+          "267260",
+          "KOSPI Market"
+        ]
+      },
+      "observationPeriod": "监管企业资料页未标更新日",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "韩国金融监督院DART企业资料直接列公司代码与KOSPI分板，关闭原公司页仅见代码、分板未核的缺口；不据此推断其他ADR存在或不存在。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：267260-KS／KRX KOSPI 本地股票（[一手身份资料](https://englishdart.fss.or.kr/dsbc001/selectPopup.ax?selectKey=01205851)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "298040-KS",
+      "mainListing": "298040-KS／KRX KOSPI 本地股票",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "hs-dart"
+      ],
+      "sourceProofs": {
+        "hs-dart": [
+          "Hyosung Heavy Industries Corporation",
+          "298040",
+          "KOSPI Market"
+        ]
+      },
+      "observationPeriod": "监管企业资料页未标更新日",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "DART企业资料支持公司代码与KOSPI分板；本地股票身份与其他存托凭证范围分别核验。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：298040-KS／KRX KOSPI 本地股票（[一手身份资料](https://englishdart.fss.or.kr/dsbc001/selectPopup.ax?selectKey=01316245)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "3443-TW",
+      "mainListing": "3443-TW／TWSE 本地股票",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "twse-isin"
+      ],
+      "sourceProofs": {
+        "twse-isin": [
+          "3443　創意",
+          "TW0003443008"
+        ]
+      },
+      "observationPeriod": "TWSE现行编码表未标更新日",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "TWSE编码表直接列3443、創意及ISIN。原公司IR入口本次返回隐私条款，不用HTTP200冒充股东资料。此表只确认本地载体，不能证明美国ADR不存在。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：3443-TW／TWSE 本地股票（[一手身份资料](https://isin.twse.com.tw/isin/C_public.jsp?strMode=2)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "3661-TW",
+      "mainListing": "3661-TW／TWSE 本地股票",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "twse-isin",
+        "alchip-citi",
+        "alchip-h1"
+      ],
+      "sourceProofs": {
+        "twse-isin": [
+          "3661　世芯-KY",
+          "KYG022421088"
+        ],
+        "alchip-citi": [
+          "ALCHP LX",
+          "013741202",
+          "US0137412021",
+          "GDR - Reg S",
+          "Listing Exchange: LUX",
+          "Ratio (ORD:DR): 1:1"
+        ],
+        "alchip-h1": [
+          "Each GDR represents one ordinary share",
+          "11,294.4 thousand units",
+          "5.6 thousand shares"
+        ]
+      },
+      "observationPeriod": "TWSE现行编码；Citi费报2026-10-15；财报截至2026-06-30",
+      "extraCarrier": "卢森堡Reg S GDR，标识ALCHP LX，CUSIP 013741202；每份对应1股；不当美国ADR",
+      "ratio": {
+        "ticker": "ALCHP LX",
+        "ord": 1,
+        "dr": 1,
+        "ordinarySharesPerDR": 1,
+        "type": "GDR - Reg S",
+        "source": "alchip-citi"
+      },
+      "details": "Citi原PDF报告日期为10月15日，早期搜索缓存10月5日不作为本批版本。US开头ISIN仅为证券标识，不表示美国上市。2026年新增4,000千份与历史11,300千份、累计赎回11,294.4千份及报表剩余5.6千份尚未按系列勾稽；费报不披露存续数量，不拿它补齐差额。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：3661-TW／TWSE 本地股票（[一手身份资料](https://isin.twse.com.tw/isin/C_public.jsp?strMode=2)，核验2026-10-16）；其他载体：卢森堡Reg S GDR（Citi标识ALCHP LX，CUSIP 013741202，每份对应1股；[Citi费报](https://depositaryreceipts.citi.com/adr/guides/dsfhist.aspx?cusip=013741202)日期2026-10-15，核验10-16；分系列存续数量及美国ADR身份仍未核实）"
+    },
+    {
+      "ticker": "600089-SS",
+      "mainListing": "600089-SS／上海证券交易所 A股",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "tbea-stock",
+        "tbea-h1"
+      ],
+      "sourceProofs": {
+        "tbea-stock": [
+          "特变电工 600089"
+        ],
+        "tbea-h1": [
+          "A股 上海证券交易所 特变电工 600089"
+        ]
+      },
+      "observationPeriod": "2026H1报告第6页；IR现行入口",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "公司股票简况表支持A股、上交所和600089；其他发行人的转债及子公司债务不混作母公司普通股载体。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：600089-SS／上海证券交易所 A股（[一手身份资料](https://www.tbea.com/investor/p-22-11.html)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "6146-T",
+      "mainListing": "6146-T／东京证券交易所 Prime 本地股票",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "disco-stock",
+        "dscsy-citi"
+      ],
+      "sourceProofs": {
+        "disco-stock": [
+          "Shares Exchange Listings | Tokyo Stock Exchange, Prime Market",
+          "Securities Identification Code | 6146"
+        ],
+        "dscsy-citi": [
+          "Ticker Symbol | DSCSY",
+          "Security Type | ADR",
+          "Listing Exchange | OTC",
+          "Ratio (ORD:DR) | 1 :10"
+        ]
+      },
+      "observationPeriod": "公司股本资料至2026-06；存托行当前目录",
+      "extraCarrier": "DSCSY／OTC ADR；每份对应0.1股普通股",
+      "ratio": {
+        "ticker": "DSCSY",
+        "ord": 1,
+        "dr": 10,
+        "ordinarySharesPerDR": 0.1,
+        "type": "ADR",
+        "source": "dscsy-citi"
+      },
+      "details": "Citi标注ORD:DR为1:10，方向不能倒置；一份凭证对应十分之一股。OTC准入仍待确认，单日成交股数不能当日均成交额。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：6146-T／东京证券交易所 Prime 本地股票（[一手身份资料](https://www.disco.co.jp/eg/ir/stock/info.html)，核验2026-10-16）；其他载体：DSCSY／美国 OTC（ADR，ORD:DR＝1:10，每份对应0.1股；[Citi目录](https://depositaryreceipts.citi.com/adr/guides/pgm_d.aspx?cusip=25461D100&pageId=15&subpageID=105&typeDisplay=C)，核验2026-10-16）"
+    },
+    {
+      "ticker": "6920-T",
+      "mainListing": "6920-T／东京证券交易所 Prime 本地股票",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "lasertec-stock",
+        "lsrcy-db"
+      ],
+      "sourceProofs": {
+        "lasertec-stock": [
+          "東京証券取引所プライム市場",
+          "6920"
+        ],
+        "lsrcy-db": [
+          "DR symbol:LSRCY",
+          "Program type:ADR - Unsponsored",
+          "Ratio (ORD:DR)1:5",
+          "Exchange OTC",
+          "CUSIP 51809L109"
+        ]
+      },
+      "observationPeriod": "公司股本资料2026-06-30；DB当前目录及股息记录",
+      "extraCarrier": "LSRCY／OTC 非保荐ADR；每份对应0.2股普通股",
+      "ratio": {
+        "ticker": "LSRCY",
+        "ord": 1,
+        "dr": 5,
+        "ordinarySharesPerDR": 0.2,
+        "type": "ADR - Unsponsored",
+        "source": "lsrcy-db"
+      },
+      "details": "DB目录确认非保荐ADR及ORD:DR 1:5；每份对应五分之一股。目录中股息记录不等于完整交易流动性，OTC准入保持待确认。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：6920-T／东京证券交易所 Prime 本地股票（[一手身份资料](https://www.lasertec.co.jp/ir/stock/outline.html)，核验2026-10-16）；其他载体：LSRCY／美国 OTC（非保荐ADR，ORD:DR＝1:5，每份对应0.2股；[DB目录](https://adr.db.com/drwebrebrand/dr-universe/dr_details.html?identifier=11720)，核验2026-10-16）"
+    },
+    {
+      "ticker": "APLD",
+      "mainListing": "APLD／Nasdaq Global Select Market 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "apld-q1"
+      ],
+      "sourceProofs": {
+        "apld-q1": [
+          "Common stock, par value $0.001 per share APLD Nasdaq Global Select Market"
+        ]
+      },
+      "observationPeriod": "2026-08-31",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：APLD／Nasdaq Global Select Market 普通股（[一手身份资料](https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "ASML",
+      "mainListing": "ASML／Euronext Amsterdam 登记普通股",
+      "kind": "跨市场登记普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "asml-rights"
+      ],
+      "sourceProofs": {
+        "asml-rights": [
+          "Ordinary Shares ASML The Nasdaq Stock Market LLC",
+          "registered ASML Nasdaq shares",
+          "registered ASML Euronext Amsterdam shares",
+          "New York Transfer Agent"
+        ]
+      },
+      "observationPeriod": "2025-12-31证券说明",
+      "extraCarrier": "ASML／Nasdaq纽约登记普通股；非ADR",
+      "ratio": null,
+      "details": "SEC证券说明将两地载体均列为普通股，Nasdaq一侧由纽约过户代理登记；不是一份ADS代表若干股的结构。两地币种及价格需汇率和时点配对，不能重复计算市值。IR网页股数标题与脚注另有口径差异，本批不据其重算EV。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：ASML／Euronext Amsterdam 登记普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit21.htm)，核验2026-10-16）；其他载体：ASML／Nasdaq（纽约登记普通股，非 ADR；[SEC证券说明](https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/exhibit21.htm)，核验2026-10-16）"
+    },
+    {
+      "ticker": "AVGO",
+      "mainListing": "AVGO／Nasdaq Global Select Market 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "avgo-q3"
+      ],
+      "sourceProofs": {
+        "avgo-q3": [
+          "Common Stock, $0.001 par value AVGO The NASDAQ Global Select Market"
+        ]
+      },
+      "observationPeriod": "2026-08-02",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：AVGO／Nasdaq Global Select Market 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "BESI-AS",
+      "mainListing": "BESI／Euronext Amsterdam 普通股",
+      "kind": "本地上市股票",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "besi-shares",
+        "besiy-citi"
+      ],
+      "sourceProofs": {
+        "besi-shares": [
+          "ordinary shares are listed on Euronext Amsterdam",
+          "BESIY"
+        ],
+        "besiy-citi": [
+          "Security Type | NYRS",
+          "Ticker Symbol | BESIY",
+          "Listing Exchange | OTC",
+          "Ratio (ORD:DR) | 1 :1",
+          "073320103 (Active)"
+        ]
+      },
+      "observationPeriod": "公司现行股本页与Citi当前目录均未标更新日",
+      "extraCarrier": "BESIY／OTC，Citi标NYRS，公司称Level 1 ADR；两种称谓并列",
+      "ratio": {
+        "ticker": "BESIY",
+        "ord": 1,
+        "dr": 1,
+        "ordinarySharesPerDR": 1,
+        "type": "Citi NYRS／公司称ADR",
+        "source": "besiy-citi"
+      },
+      "details": "Citi确认CUSIP 073320103、US ISIN US0733201034和1:1比例。证券类型称谓差异继续保留，需登记/存托协议进一步说明；不把“目录在ADR网站”当作类型证明，也不升级OTC准入。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：BESI／Euronext Amsterdam 普通股（[一手身份资料](https://www.besi.com/investor-relations/share-information)，核验2026-10-16）；其他载体：BESIY／美国 OTC（Citi列NYRS，ORD:DR＝1:1；公司称Level 1 ADR，两种称谓并列待消歧；[Citi目录](https://depositaryreceipts.citi.com/adr/guides/pgm_d.aspx?cusip=073320103&pageId=15&subpageid=105&typeDisplay=C)、[公司股本页](https://www.besi.com/investor-relations/share-information)，核验2026-10-16）"
+    },
+    {
+      "ticker": "CAMT",
+      "mainListing": "CAMT／Nasdaq Global Market 以色列发行人普通股",
+      "kind": "外国发行人直接上市普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "camt-20f"
+      ],
+      "sourceProofs": {
+        "camt-20f": [
+          "The Company’s ordinary shares are traded on the Nasdaq Global Market and on TASE under the symbol “CAMT”",
+          "NIS 0.01 nominal (par) value per share"
+        ]
+      },
+      "observationPeriod": "2025-12-31年报；2026-03-19披露",
+      "extraCarrier": "CAMT／TASE同类普通股；既有范围外·待确认不变",
+      "ratio": null,
+      "details": "美元与NIS交易的仍是同一普通股；不使用ADS换算，不把双上市当双份股本。TASE准入与Nasdaq分开。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：CAMT／Nasdaq Global Market 以色列发行人普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm)，核验2026-10-16）；其他载体：CAMT／TASE（同类普通股；范围外·待确认；[20-F](https://www.sec.gov/Archives/edgar/data/1109138/000117891326001561/zk2634678.htm)，2026-03-19披露，本次核验2026-10-16）"
+    },
+    {
+      "ticker": "CDNS",
+      "mainListing": "CDNS／Nasdaq Global Select Market 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "cdns-q2"
+      ],
+      "sourceProofs": {
+        "cdns-q2": [
+          "Common Stock, $0.01 par value per share CDNS Nasdaq Global Select Market"
+        ]
+      },
+      "observationPeriod": "2026-06-30",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：CDNS／Nasdaq Global Select Market 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "CEG",
+      "mainListing": "CEG／Nasdaq 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "ceg-q2"
+      ],
+      "sourceProofs": {
+        "ceg-q2": [
+          "Common Stock, without par value CEG The Nasdaq Stock Market LLC"
+        ]
+      },
+      "observationPeriod": "2026-06-30",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：CEG／Nasdaq 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "MRVL",
+      "mainListing": "MRVL／Nasdaq Global Select Market 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "mrvl-q2"
+      ],
+      "sourceProofs": {
+        "mrvl-q2": [
+          "Common Stock, par value $0.002 per share MRVL The Nasdaq Global Select Market"
+        ]
+      },
+      "observationPeriod": "2026-08-01",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：MRVL／Nasdaq Global Select Market 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "NRG",
+      "mainListing": "NRG／NYSE 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "nrg-q2"
+      ],
+      "sourceProofs": {
+        "nrg-q2": [
+          "Common Stock, par value $0.01 NRG New York Stock Exchange",
+          "NYSE Texas"
+        ]
+      },
+      "observationPeriod": "2026-06-30",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。同一普通股另列NYSE Texas登记，不新增一份股本或重复计算集团市值。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：NRG／NYSE 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/1013871/000101387126000020/nrg-20260630.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "ONTO",
+      "mainListing": "ONTO／NYSE 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "onto-q2"
+      ],
+      "sourceProofs": {
+        "onto-q2": [
+          "Common Stock, $0.001 par value per share ONTO New York Stock Exchange(NYSE)"
+        ]
+      },
+      "observationPeriod": "2026-06-30",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：ONTO／NYSE 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "SNPS",
+      "mainListing": "SNPS／Nasdaq Global Select Market 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "snps-q3"
+      ],
+      "sourceProofs": {
+        "snps-q3": [
+          "Common Stock",
+          "SNPS Nasdaq Global Select Market"
+        ]
+      },
+      "observationPeriod": "2026-07-31",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：SNPS／Nasdaq Global Select Market 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "TLN",
+      "mainListing": "TLN／Nasdaq Global Select Market 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "tln-q2"
+      ],
+      "sourceProofs": {
+        "tln-q2": [
+          "Common stock, par value $0.001 per share TLN The Nasdaq Global Select Market"
+        ]
+      },
+      "observationPeriod": "2026-06-30",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：TLN／Nasdaq Global Select Market 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "VST",
+      "mainListing": "VST／NYSE 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "vst-q2"
+      ],
+      "sourceProofs": {
+        "vst-q2": [
+          "Common stock, par value $0.01 per share VST New York Stock Exchange",
+          "NYSE Texas"
+        ]
+      },
+      "observationPeriod": "2026-06-30",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。同一普通股另列NYSE Texas登记，不新增一份股本或重复计算集团市值。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：VST／NYSE 普通股（[一手身份资料](https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    },
+    {
+      "ticker": "WULF",
+      "mainListing": "WULF／Nasdaq Capital Market 普通股",
+      "kind": "美国普通股",
+      "mainIdentityVerified": true,
+      "sourceKeys": [
+        "wulf-q2"
+      ],
+      "sourceProofs": {
+        "wulf-q2": [
+          "Common Stock, $0.001 par value per share WULF The Nasdaq Capital Market"
+        ]
+      },
+      "observationPeriod": "2026-06-30",
+      "extraCarrier": "未确认其他载体的完整范围；不将未找到写为不存在",
+      "ratio": null,
+      "details": "10-Q登记证券栏直接列普通股、代码与交易所；本载体不适用ADR比例。报告期及访问日分开，不把封面期后股数当作今日加权股数。",
+      "liquidityVerified": false,
+      "purityVerified": false,
+      "companyComplete": false,
+      "currentCarrier": "主载体：WULF／Nasdaq Capital Market 普通股（[一手身份资料](https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm)，核验2026-10-16）；其他载体：未核实（不将未找到写为不存在）"
+    }
+  ],
+  "mainIdentitiesVerified": 22,
+  "ratioPairsVerified": 5,
+  "fullCompanyAcceptance": 0,
+  "unresolved": [
+    "BESI公司ADR与Citi NYRS称谓仍待协议消歧",
+    "世芯GDR分系列存续数量仍未勾稽",
+    "未确认ADR的公司不作不存在结论",
+    "全部公司的逐载体流动性和卡点利润/现金纯度未因本批身份核验自动通过"
+  ],
+  "sourceFailures": [
+    {
+      "key": "twse-isin",
+      "url": "https://isin.twse.com.tw/isin/C_public.jsp?strMode=2",
+      "method": "jina",
+      "path": "/tmp/ai-chain-p13-20261015/batch42-twse-isin.txt",
+      "accessDate": "2026-10-16",
+      "retrieved": false,
+      "error": "HTTP Error 503: Service Unavailable"
+    }
+  ],
+  "goalComplete": false,
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "signals/_scan-list.md": "b821141bd10e86e9a29ed87350cc38b6e842419114e4664e24596f3ec11ad43d",
+    "signals/_funding-quality.md": "38bfde38686835885dc097917c7fd4a2baf3fc6644c2f1ed43b366765ba0737c",
+    "signals/_delivery-ledger.md": "f95cefa47bdf85462ab92b491c9cb6b580a5059a63830228896a867f985c9c18",
+    "signals/_regional-power.md": "129dd8728a9bce2a108bee8ec37b3d30451eb6df8d912800db80d08c0e0ec782",
+    "signals/2026-10-15-scan-a.md": "781892d2ab6c93fb75692f7021fc3a027903a1ddbaa133097c61b980db59bc09",
+    "signals/2026-10-15-scan-b.md": "a500362a1f72f110d136e16e1361b48005100bbe78d7c5d8c557cebdf7d8453b",
+    "tasks/results/p13-scan-inventory.json": "e7eaa359696774f990d3120fb46e9660d6c04ecbc138b8ff674b3038f62a58eb",
+    "tasks/results/p13-source-progress.json": "89050485254bd2b99ce8c3ac72b086c0a25e57bfb1c71b0d393cda2bc729c4a5",
+    "constraints/C11-leading-edge-foundry.md": "8a79d595f622d1be2a735aa67b35d3251cf4afbb6a0622fbd4e851eedb9fcbe6",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "2f69c9f2a558f75a59e33c0ff51ca2dbbe4c593c1b82adba00642b1c07b4e364",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "a541ca3655a31fc7743cd0dc68af771ab00daf21d65a684b2739b6e7311c0f46",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "9d63536ac27a317a6780c727d4995a7172333e5eb4cf4faad9011b32ff9144d2",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "f05295a46b3c6c25bb7a20cebd1608fe2dab369400fd4b0553455df48472f73a",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "24af873be2283c2f65e4163bb090f7933ac18eaf2987b5e74841b8e1f9ed15cf",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6"
+  },
+  "changedFiles": [
+    "companies/2330-TW.md",
+    "companies/267260-KS.md",
+    "companies/298040-KS.md",
+    "companies/3443-TW.md",
+    "companies/3661-TW.md",
+    "companies/600089-SS.md",
+    "companies/6146-T.md",
+    "companies/6920-T.md",
+    "companies/APLD.md",
+    "companies/ASML.md",
+    "companies/AVGO.md",
+    "companies/BESI-AS.md",
+    "companies/CAMT.md",
+    "companies/CDNS.md",
+    "companies/CEG.md",
+    "companies/MRVL.md",
+    "companies/NRG.md",
+    "companies/ONTO.md",
+    "companies/SNPS.md",
+    "companies/TLN.md",
+    "companies/VST.md",
+    "companies/WULF.md",
+    "tasks/results/p13-adr-audit.json",
+    "tasks/results/p13-adr-audit.md",
+    "tasks/results/p13-company-audit.md",
+    "signals/_evidence-series.md",
+    "docs/NEXT-PHASE.md",
+    "docs/PHASE.md",
+    "docs/BRIEF.md",
+    "handoff.md"
+  ],
+  "publicationAcceptance": true,
+  "summary": "第四十二批核对22家主上市身份及5组既有凭证换算，补韩国KOSPI分板、ASML/Camtek普通股及世芯Reg S GDR标识；BESI称谓差异与GDR存续数量保留。流动性、纯度、九项核心和22家公司完整验收仍未完成，准入不变。",
+  "validationReport": "tasks/results/p13-forty-second-batch-checks.md"
+}

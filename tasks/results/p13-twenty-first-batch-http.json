@@ -1,0 +1,126 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "5163a884cf59eac73428cbd1da81c0132b39bf177e7e02a60a347577835a3b69"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "34d6f19968f49986b8c441c81c3a3bcb82687e25c62401d43402cd2a92bb3323"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十一批更新",
+      "termFound": true,
+      "sha256": "553598ff113c00f88de322b05cae02bd64fe1b790fe1143d12a2dbef1d22fdb9"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "2b9b1d81b54823733fbcc880e09d85bd161144e6cd80ce18394001505d4a4f94"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "6972fa17188aacb84a17360f2b1b4747d33dccab27660b7eeb1133c8683365f9"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计127行",
+      "termFound": true,
+      "sha256": "514489c39b8a10d9502d79f54713a7d3b504a79bdf63d30868fe48841f665e84"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "EUV销售确认与客户验收分列",
+      "termFound": true,
+      "sha256": "823c410e3427047392e2f47f4a4a589d61a1392ed0862029be00d222d84ba1dc"
+    },
+    {
+      "route": "/c/C11/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "外部代工增长与并表范围变化",
+      "termFound": true,
+      "sha256": "450a57b79ecc691304904cceb81abfb18c6615ce0d7d19f5ecb2386c93cf20ef"
+    },
+    {
+      "route": "/c/C16/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "光学与激光扩产的实际节点",
+      "termFound": true,
+      "sha256": "e5bc7ffff678d38a6b52d862d0ff544f3dac78413d8a8a0208c6746bd295201c"
+    },
+    {
+      "route": "/c/C17/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "掩膜检测与缺陷验证的产品边界",
+      "termFound": true,
+      "sha256": "bc2ce43c1c88666877e9e94561a6f8ece4b1d0f363b52632391b1d4861c185a5"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "EVG厂房扩建与集体键合客户证据",
+      "termFound": true,
+      "sha256": "b2c4897476b4247398b44840eaef1c0cb8edc6989e9f813064b06b8a4c7b75cc"
+    },
+    {
+      "route": "/companies/ASML/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "EUV销售确认与客户验收分列",
+      "termFound": true,
+      "sha256": "3ecc9efd5d5fe68306cca11de909bf9a6d0919d61b427142f5662fc90c9fc3bb"
+    },
+    {
+      "route": "/companies/2330-TW/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "N2爬坡成本复核",
+      "termFound": true,
+      "sha256": "95a1e9116288c98e2f242986da3550bd92329513b78a256d5d4e6547b3c9d58e"
+    }
+  ]
+}

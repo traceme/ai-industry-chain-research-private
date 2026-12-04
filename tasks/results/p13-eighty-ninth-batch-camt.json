@@ -1,0 +1,309 @@
+{
+  "date": "2026-10-16",
+  "scope": "Camtek完整半年现金表的申报范围核对；未生成新财务实绩",
+  "sources": {
+    "submissions": {
+      "url": "https://data.sec.gov/submissions/CIK0001109138.json",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-submissions-reader.txt",
+      "sha256": "90e7913c1a9e967ae47da58a6d0e64d58213787d0c480aff572c47a8b4df13cf",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "type": "SEC申报目录快照",
+      "sourceDate": "所列最新申报2026-10-14，目录自身未标更新时间"
+    },
+    "index-0001178913-26-004769": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004769/0001178913-26-004769-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-index-0001178913-26-004769.txt",
+      "sha256": "220c669bac0f1107353879212e0df0b4466597fcdc5dea28f246864eed16d7b9",
+      "accessDate": "2026-10-16",
+      "filingDate": "2026-10-14",
+      "method": "agent-reach/Jina Reader",
+      "independence": "同一发行人；目录与正文不算独立经济证据"
+    },
+    "body-0001178913-26-004769": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004769/zk2636226.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-body-0001178913-26-004769.txt",
+      "sha256": "867d875919f341573b1b8359a08f07d91b70cc871d9a0f52157e9a4a0ec69510",
+      "accessDate": "2026-10-16",
+      "filingDate": "2026-10-14",
+      "method": "agent-reach/Jina Reader",
+      "independence": "同一发行人；目录与正文不算独立经济证据"
+    },
+    "index-0001178913-26-004767": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004767/0001178913-26-004767-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-index-0001178913-26-004767.txt",
+      "sha256": "3d56a0df0060fdf30ff163110e99c2d65db4ed9c9d10263aa97738c3bb592fb3",
+      "accessDate": "2026-10-16",
+      "filingDate": "2026-10-14",
+      "method": "agent-reach/Jina Reader",
+      "independence": "同一发行人；目录与正文不算独立经济证据"
+    },
+    "body-0001178913-26-004767": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004767/zk2636225.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-body-0001178913-26-004767.txt",
+      "sha256": "c2dbc8699762b821cbfae32a62ffcdf76aae451de3574be2a2789c7130d52a8f",
+      "accessDate": "2026-10-16",
+      "filingDate": "2026-10-14",
+      "method": "agent-reach/Jina Reader",
+      "independence": "同一发行人；目录与正文不算独立经济证据"
+    },
+    "index-0001178913-26-003975": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326003975/0001178913-26-003975-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-index-0001178913-26-003975.txt",
+      "sha256": "9ceae02c0e1087114b21aa4121c7b0e1a457db8e3dcc3b3f804ff7c752d1af03",
+      "accessDate": "2026-10-16",
+      "filingDate": "2026-08-10",
+      "method": "agent-reach/Jina Reader",
+      "independence": "同一发行人；目录与正文不算独立经济证据"
+    },
+    "body-0001178913-26-003975": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326003975/zk2635905.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-body-0001178913-26-003975.txt",
+      "sha256": "a571e7432b3725de1cc244980e51856c53fdf43e51178f226923b984cf2a5bc4",
+      "accessDate": "2026-10-16",
+      "filingDate": "2026-08-10",
+      "method": "agent-reach/Jina Reader",
+      "independence": "同一发行人；目录与正文不算独立经济证据"
+    },
+    "index-0001178913-26-003681": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326003681/0001178913-26-003681-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-index-0001178913-26-003681.txt",
+      "sha256": "836e7d64bc5c679744e2ab27f0fd06ab0c7ac0de17194959303792ee6eaa120e",
+      "accessDate": "2026-10-16",
+      "filingDate": "2026-07-29",
+      "method": "agent-reach/Jina Reader",
+      "independence": "同一发行人；目录与正文不算独立经济证据"
+    },
+    "body-0001178913-26-003681": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326003681/zk2635789.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch89-camt-body-0001178913-26-003681.txt",
+      "sha256": "6e46f2567472951de5ddce626d52baf5b0583ca8f47b405fa422459b308cbc54",
+      "accessDate": "2026-10-16",
+      "filingDate": "2026-07-29",
+      "method": "agent-reach/Jina Reader",
+      "independence": "同一发行人；目录与正文不算独立经济证据"
+    }
+  },
+  "submissions": {
+    "cik": "0001109138",
+    "issuer": "CAMTEK LTD",
+    "returnedRecentRecords": 730,
+    "latestFiling": "2026-10-14",
+    "coveredFrom": "2026-07-01",
+    "coveredThrough": "2026-10-16",
+    "relevantForms": [
+      "6-K",
+      "6-K/A",
+      "20-F",
+      "20-F/A"
+    ],
+    "relevant2026": [
+      {
+        "form": "6-K",
+        "date": "2026-10-14",
+        "accession": "0001178913-26-004769",
+        "document": "zk2636226.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-10-14",
+        "accession": "0001178913-26-004767",
+        "document": "zk2636225.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-08-10",
+        "accession": "0001178913-26-003975",
+        "document": "zk2635905.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-07-29",
+        "accession": "0001178913-26-003681",
+        "document": "zk2635789.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-06-24",
+        "accession": "0001178913-26-003316",
+        "document": "zk2635600.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-06-24",
+        "accession": "0001178913-26-003310",
+        "document": "zk2635599.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-06-02",
+        "accession": "0001178913-26-003033",
+        "document": "zk2635474.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-05-12",
+        "accession": "0001178913-26-002569",
+        "document": "zk2635285.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-04-14",
+        "accession": "0001178913-26-002105",
+        "document": "zk2635069.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-03-30",
+        "accession": "0001178913-26-001836",
+        "document": "zk2634993.htm"
+      },
+      {
+        "form": "20-F",
+        "date": "2026-03-19",
+        "accession": "0001178913-26-001561",
+        "document": "zk2634678.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-02-18",
+        "accession": "0001178913-26-000549",
+        "document": "zk2634405.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-02-10",
+        "accession": "0001178913-26-000398",
+        "document": "zk2634331.htm"
+      },
+      {
+        "form": "6-K",
+        "date": "2026-01-13",
+        "accession": "0001178913-26-000130",
+        "document": "zk2634216.htm"
+      }
+    ]
+  },
+  "filings": [
+    {
+      "form": "6-K",
+      "filingDate": "2026-10-14",
+      "accessionNumber": "0001178913-26-004769",
+      "primaryDocument": "zk2636226.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004769/zk2636226.htm",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004769/0001178913-26-004769-index.html",
+      "classification": "投资者演示及历史非GAAP调节",
+      "documentCount": 48,
+      "documentTypes": [
+        "6-K",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC",
+        "GRAPHIC"
+      ]
+    },
+    {
+      "form": "6-K",
+      "filingDate": "2026-10-14",
+      "accessionNumber": "0001178913-26-004767",
+      "primaryDocument": "zk2636225.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004767/zk2636225.htm",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004767/0001178913-26-004767-index.html",
+      "classification": "Q3收入预告、Q4及2027收入展望",
+      "documentCount": 2,
+      "documentTypes": [
+        "6-K",
+        "GRAPHIC"
+      ]
+    },
+    {
+      "form": "6-K",
+      "filingDate": "2026-08-10",
+      "accessionNumber": "0001178913-26-003975",
+      "primaryDocument": "zk2635905.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326003975/zk2635905.htm",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326003975/0001178913-26-003975-index.html",
+      "classification": "Q2业绩公告及财务比较表",
+      "documentCount": 2,
+      "documentTypes": [
+        "6-K",
+        "GRAPHIC"
+      ]
+    },
+    {
+      "form": "6-K",
+      "filingDate": "2026-07-29",
+      "accessionNumber": "0001178913-26-003681",
+      "primaryDocument": "zk2635789.htm",
+      "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326003681/zk2635789.htm",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326003681/0001178913-26-003681-index.html",
+      "classification": "年度股东大会表决结果",
+      "documentCount": 1,
+      "documentTypes": [
+        "6-K"
+      ]
+    }
+  ],
+  "findings": {
+    "newStandaloneH1StatementFilingFound": false,
+    "newCompleteH1CashFlowObtained": false,
+    "q1ShareConflictResolved": false,
+    "graphicOnlyFiguresNotAllVisuallyInspected": true,
+    "absenceFromAllPossibleChannelsProven": false
+  },
+  "accessLimits": [
+    "Exa返回免费调用限额，未当无结果",
+    "SEC目录与九个Reader文本仅代表本次取得快照；全部图像未逐张目视，不能证明所有图像和其他渠道都无现金信息"
+  ],
+  "closedFields": [
+    "SEC申报目录访问缺口",
+    "7月以来四份6-K目录与正文主题对应，排除另挂EX-99.2独立完整报表的本次目录线索"
+  ],
+  "nextAction": "新6-K/20-F或发行人完整财报出现时复核现金、投入、息税、租赁及股数；新入口出现前不反复搜索本次四份文件。其他公司及Camtek可独立完成的口径分析继续。",
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false
+}

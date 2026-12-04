@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T06:53:36.246953+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2fb4f388d1ef8f73e278afd24fb8cbdd1e9637fc7e5906ad3e019a199b002d9f"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "ee1168aeb6fdae14c23ae5ce5a7c9ab413817cde632417ab401ce8a88dccc64a"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "3755d68e794473c23e6d4a43a249875de7b8bcc28df74ca0648a4981244b8b43"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "7aa4b2599a838ed143ecc95cb3f6cc08a53cc3701dd27a413caec4fadaaa339c"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "ea967560eecca0e42ad34a4291b2aceb31fdf52581deffb0442df40ad963f252"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "e946a898216cda5004874f978cc8d612ced29c9f6e0d9c931506bf4275e1ea32"
+    },
+    {
+      "route": "/companies/6920-T/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "804bc2414a3d63fd284c94b2461b0fb83dab7d51ccfb270263c75289ded70490"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-awards-bonus-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "70bd264523b28917aa827cfc829877beb3affd4f519940f997f5b39c1fd406e4"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-maintenance-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "4e8a5ac6e38625247b1bfa41a747b89b34d6a3748bcc7a49269b4dbae738848a"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-liquidity-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "4056eb7e5fb7d71fa417815462b5102e8ea049d0bb07a817e084c0943179cd81"
+    }
+  ],
+  "tables": 4,
+  "numericCellsMatched": 31,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "actualCashMinimumOrCurrentFairValueClaimed": false,
+  "creditUsedAsEquity": false,
+  "currentBankDeficitOrSolvencyClaimed": false
+}

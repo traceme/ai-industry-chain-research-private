@@ -1,0 +1,64 @@
+{
+  "verifiedAt": "2026-10-19T09:41:54.537214+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "sameAsDist": true,
+      "sha256": "5aaee83ff972494b86d0ac633622286b3d59d0391df6bbac701bd71f7c8b4d37"
+    },
+    {
+      "route": "/targets/",
+      "sameAsDist": true,
+      "sha256": "7f55da7fd03b64e522631596d58ad390c0f49655010cd7cde67ae84535171ab8"
+    },
+    {
+      "route": "/progress/",
+      "sameAsDist": true,
+      "sha256": "1d6f5c6ceebcfc72ac75fd3acfb5f8b47e70a6c6b3fe093d0253739e32d5da63"
+    },
+    {
+      "route": "/brief/",
+      "sameAsDist": true,
+      "sha256": "9271e47dc3ac73df7cc6fa8a7704de7b8977457ff3e659b9c0b4632a653777b3"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "sameAsDist": true,
+      "sha256": "409faf33a4caeb6cc80cadaa4217eec0c16c82aea34bbfa9d2de6d9410951ef0"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "sameAsDist": true,
+      "sha256": "a24e6c85edacea00849cecd4113a5e40a9ab5db0663c92bc002ce7004f98a3b6"
+    },
+    {
+      "route": "/signals/_focus-cards/",
+      "sameAsDist": true,
+      "sha256": "7aa157c955501c3a9747622d96627062b9f6629fe76f85e13611431a16923c19"
+    }
+  ],
+  "cards": {
+    "cardHeadings": [
+      "C20 先进封装设备",
+      "C02 定制 ASIC",
+      "C11 先进制程代工",
+      "C68 EDA",
+      "C16 EUV",
+      "C17 EUV 掩膜检测",
+      "C49 大型变压器",
+      "C52 现成电力与并网容量",
+      "C65 有电园区"
+    ],
+    "fields": {
+      "核心判断": 9,
+      "指标定义": 9,
+      "最后有效读数": 9,
+      "缺失证据": 9,
+      "下次来源": 9,
+      "什么情况推翻论点": 9
+    },
+    "scope": "Card headings only; table-of-contents heading excluded"
+  },
+  "siteSourceUnchanged": true,
+  "noRebuildOrTestsNeededForAdministrativeAudit": true
+}

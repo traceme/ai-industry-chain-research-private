@@ -1,0 +1,121 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/APLD/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "APLD项目收入使用顺序与授信占用",
+        "项目收入使用顺序",
+        "106.6"
+      ],
+      "sha256": "156afbd6ca158acbfd0d33c7fa056aac78c85ce67e495e52dab508e5bb613f88"
+    },
+    {
+      "route": "/c/C65/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十六批",
+        "完工担保"
+      ],
+      "sha256": "5cc222af5fea210515f519a4f362220e5d553d5283f9828e51d9e6e725dc0fa9"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十六批",
+        "106.6"
+      ],
+      "sha256": "af92d56bc4e3f907ed218d8cf40a39ae78ed471e9510154aca8fdc33a924296d"
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十六批",
+        "完工担保"
+      ],
+      "sha256": "e1c017ccfba3774c18c16ccc995f5709ba97e1fd8d7f74ae7c021a375813e3fb"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十六批补核",
+        "106.6"
+      ],
+      "sha256": "24f06da375f9bee3422af558862fcfba53ae2d352e914affc600b5a90796b24f"
+    },
+    {
+      "route": "/reviews/2026-10-16-p13-acceptance-gaps/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十六批",
+        "FAR-01/02"
+      ],
+      "sha256": "e72c869f49516f088769c661caa7a7f441253f6b2c1297866fac2194a23eb4b1"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十六批"
+      ],
+      "sha256": "d6ab9e3b87a6be23cd3af67c4747dc40aa1701236c123654cb59f176a1f03511"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十六批"
+      ],
+      "sha256": "dab131aa15a26144ab3f7297a99b332ff7634cf96288347621899999cf85e7bf"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十六批",
+        "0／22"
+      ],
+      "sha256": "b1827b99840468ae35339bf7c6465b3f4cfc1e35d829be29ffd4fc6e1a7468f3"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "6701b1c4f86bf973e29da654b100795992996e681edd0469647f278a181c1f03"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    }
+  ]
+}

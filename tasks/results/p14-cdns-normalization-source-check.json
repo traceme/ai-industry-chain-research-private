@@ -1,0 +1,60 @@
+{
+  "date": "2026-10-19",
+  "checks": [
+    "annual verified original",
+    "fresh official half matches verified original",
+    "revenue source periods",
+    "productCost source periods",
+    "serviceCost source periods",
+    "marketing source periods",
+    "rd source periods",
+    "ga source periods",
+    "separateAmort source periods",
+    "restructuring source periods",
+    "ebit source periods",
+    "two captions sum to total TTM amort",
+    "all acquired amort187.084",
+    "amort schedule sums to carrying value",
+    "future accounting amort294.805",
+    "future schedule not cash obligation",
+    "D&E acquisition date",
+    "pro forma not future results",
+    "equity consideration is economic cost",
+    "cash penalty and charge are different periods",
+    "continuing compliance obligations retained",
+    "work EBITA1807.681",
+    "GAAP presentation1512.876",
+    "original EBIT agrees TTM within floating precision",
+    "settlement expense already outside TTM",
+    "full TTM operating cost bridge",
+    "quarter expense proxy source",
+    "quarter expense proxy1054.214"
+  ],
+  "passed": 28,
+  "sources": {
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      "sha256": "3060736330276bdaacf379e11359ea811870502978f187b5e24d4fd462b21172",
+      "period": "FY2025",
+      "freshDownload": false
+    },
+    "half": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "sha256": "8fcc83e9255b33188a08b84aae9933117d5fbf4a61012545935a1392c8de9fda",
+      "period": "H12026/H12025",
+      "freshJinaDownload": true,
+      "publicationDate": "2026-07-29"
+    }
+  },
+  "officialQuarterRetrievedViaJina": true,
+  "onlinePrimaryWebReadAndMatched": [
+    "all acquired-amort captions",
+    "remaining amortization schedule",
+    "D&E pro forma scope"
+  ],
+  "sourcePDFVisualNotApplicable": true,
+  "originalModelsUnchanged": 8,
+  "originalInputCodeHashesUnchanged": 19,
+  "workingBaseSelected": true,
+  "actualNormalizedEarningsVerified": false
+}

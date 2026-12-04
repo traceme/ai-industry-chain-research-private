@@ -1,0 +1,23 @@
+{
+  "scope": "历史集团现金片段，不是正常化FCFF或产品现金",
+  "tsmc": {
+    "period": "2026Q3",
+    "unit": "NTD billions",
+    "ocf": 919.77,
+    "capex": 443.21,
+    "difference": 476.56,
+    "source": "tsmc-management.txt / IV正文"
+  },
+  "cdns": {
+    "period": "2026 nine months",
+    "unit": "USD millions",
+    "ocf": 1414.436,
+    "ppe": 163.254,
+    "intangibles": 6.975,
+    "afterInputs": 1244.207,
+    "acquisitionNetCash": 2143.429,
+    "afterAcquisition": -899.222,
+    "sbc": 429.836,
+    "source": "cdns-q3.txt / cash flow statement"
+  }
+}

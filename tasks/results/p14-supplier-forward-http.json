@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-19",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "7dae7e8f417ba5cdd44abc4838983eff221b85229535dcf752fcb54641be8b8b"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "8b09dab93afc394efb5d09c302c6495e5cf91b9b156697b1f573cffb4884d5e4"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "527dde63b25e35ef933ce435b7d8a821a6e9bd39dc207d614c9decad41d5dd7f"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "1b2ae7821a249e44a26ffb77566c74803364209c6de63e3b8985b3b93690737c"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "8bd4df1cd500ec1e5aab2a9465375e851a9db5c4a7833dce7806001740210501"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "ca8cbff1492fdd6bbe6056352ac6df08362e03251b4db7294af293697c86f436"
+    },
+    {
+      "route": "/companies/MRVL/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "51fe291ebc88a0b00a2c83ba2d426cf0813e9d6fdbeef13f41b37cf2e93a3516"
+    },
+    {
+      "route": "/companies/ONTO/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "6c43fceaab110094aa118f05c82e74dece9355d96f8126323350819c5c4b7120"
+    },
+    {
+      "route": "/companies/CAMT/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "8f07cb8fc74e84e4a833029953d2047d4fa8a3f8850d0695d0a6ce0de166a1f4"
+    },
+    {
+      "route": "/reviews/2026-10-19-supplier-capital-valuation/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "fca9b602017d1f8dbaf5ddcc3fe1e9310086c52c6ec4757e0d16377510cbfee2"
+    }
+  ],
+  "numericCellsMatched": 60,
+  "modelRowsMatched": 15
+}

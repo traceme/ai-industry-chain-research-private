@@ -1,0 +1,96 @@
+{
+  "asOf": "2026-10-16",
+  "ticker": "BESI-AS",
+  "core": "C20",
+  "sources": {
+    "delivery": {
+      "url": "https://nhanced-semi.com/2024/05/29/first-next-generation-hybrid-bonding-system-from-be-semiconductor-industries/",
+      "path": "/tmp/ai-chain-p13-20261015/batch93-nhanced-delivery.txt",
+      "sha256": "b42301bb74aa3f5eeb6db58d32d344f21e5d0e8e28d8b2802332fe7ca0a32c51",
+      "publicationDate": "2024-05-29",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "同一客户披露链；官网转载不是新增独立观察，客户存在商业利益"
+    },
+    "production": {
+      "url": "https://nhanced-semi.com/2025/12/16/nhanced-leads-in-hybrid-bonding-press-release/",
+      "path": "/tmp/ai-chain-p13-20261015/batch93-nhanced-production.txt",
+      "sha256": "081966880d0724475c7ae2e24ad1d4aa37bde5bb3fec27424a2f7c30ecd7e6dd",
+      "publicationDate": "2025-12-16",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "同一客户披露链；官网转载不是新增独立观察，客户存在商业利益"
+    },
+    "productionHtml": {
+      "url": "https://nhanced-semi.com/2025/12/16/nhanced-leads-in-hybrid-bonding-press-release/",
+      "path": "/tmp/ai-chain-p13-20261015/batch93-nhanced-production.html",
+      "sha256": "af23afc5bda9a1f1c5fae7df9644f395bafa58a826e4d15eeafd688cdea75866",
+      "publicationDate": "2025-12-16",
+      "accessDate": "2026-10-16",
+      "representation": "direct HTML",
+      "independence": "同一客户披露链；官网转载不是新增独立观察，客户存在商业利益"
+    },
+    "blog": {
+      "url": "https://nhanced-semi.com/2025/12/17/hybrid-bonding-everywhere/",
+      "path": "/tmp/ai-chain-p13-20261015/batch93-nhanced-blog.txt",
+      "sha256": "6e45ae4d6d7422b9c2956cb2692c15ca960d2c5888cbc24e7b56b87b3e341b7f",
+      "publicationDate": "2025-12-17",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "同一客户披露链；官网转载不是新增独立观察，客户存在商业利益"
+    },
+    "repost": {
+      "url": "https://nhanced-semi.com/2026/01/06/nhance-expands-hybrid-bonding/",
+      "path": "/tmp/ai-chain-p13-20261015/batch93-nhanced-expands.txt",
+      "sha256": "a8c22fe3a5a55c905ef462b446f05930ae433fbc083f766a944a5ddb913c09d8",
+      "publicationDate": "2026-01-06",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "同一客户披露链；官网转载不是新增独立观察，客户存在商业利益"
+    }
+  },
+  "customer": "NHanced",
+  "site": "Morrisville, North Carolina",
+  "model": "Datacon 8800 CHAMEO ultra plus",
+  "observations": [
+    {
+      "publicationDate": "2024-05-29",
+      "claim": "delivery announced",
+      "actualDate": "未取得准确交付日"
+    },
+    {
+      "publicationDate": "2025-12-16",
+      "claim": "customer reports operational production use",
+      "actualDate": "未取得准确投产日"
+    },
+    {
+      "publicationDate": "2025-12-17",
+      "claim": "same customer blog links prior-day announcement",
+      "independentPeriod": false
+    },
+    {
+      "publicationDate": "2026-01-06",
+      "claim": "repost links 2024 delivery",
+      "independentPeriod": false
+    }
+  ],
+  "capabilityClaims": {
+    "alignmentNm": 200,
+    "pitchMicrometres": 1,
+    "maximumDiesPerHour": 2000,
+    "sustainedMeasuredYieldOrThroughput": false
+  },
+  "dateDiscrepancy": "2025 production release says earlier this year; available original delivery release is 2024-05-29. No second system or typo inferred.",
+  "sourceIndependence": "Customer-side evidence distinct from supplier narrative, commercially interested; all NHanced documents are one chain, reposts not new independent sources.",
+  "namedCustomerProductionStatement": true,
+  "actualContractAcceptanceVerified": false,
+  "actualEquipmentPaymentVerified": false,
+  "threeComparableCorePeriods": false,
+  "n50QualificationVerified": false,
+  "customerCountConflictResolved": false,
+  "currentValuationChanged": false,
+  "coreComplete": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "nextAction": "跟踪NHanced Morrisville同机型合格产出与设备实付，区分旧交付转载；继续核N50实际验收、18/15更正、有效存托协议及完整现金流/估值，10月22日实际报告后更新"
+}

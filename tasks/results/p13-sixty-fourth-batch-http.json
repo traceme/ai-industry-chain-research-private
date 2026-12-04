@@ -1,0 +1,106 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/WULF/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "WULF租赁差额与期后抵押复核",
+        "11,523.633",
+        "295.300"
+      ],
+      "sha256": "b13eb9b351f2d6467e4c991dd5ade4fbe44af5a3f30a68a5efd345a1556c417d"
+    },
+    {
+      "route": "/c/C65/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "WULF租赁差额与期后抵押"
+      ],
+      "sha256": "6d94ca66c827af1fdc7abc322cde3ed21dc8f6660b1a2160f9cc20a59ec6b96e"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十四批：WULF租赁差额与期后抵押"
+      ],
+      "sha256": "699e11aa8fb449349d1d3b6c43d6f10ce41edd1287893a78f865cd6aee2420fe"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十四批：WULF现金抵押与处置分期"
+      ],
+      "sha256": "351cc7d0f7ccd044ae6fd51ee2a9baf7d76103cfc33038a6cb1ce75d10f0afb8"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "8ddd7d788bd0d3dfd3612d062b0c492c57c5ba754ce047dd35c858790d183545"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "c70ec5b646ba27dd161eda754c7e20aba424d697b785ca5746050e0aa9493f41"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "958494e4c204d43dc83b1f7f582954c6b3be01b9f3c42514bab62363e0210fe2"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十四批"
+      ],
+      "sha256": "f7fa2e7d358adab35325ace1634a53b34b56c8d3706e429020c34ce3d93ca01f"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十四批：WULF现金与资本桥复核"
+      ],
+      "sha256": "37beefe453d05c2a7e9a0be7915ae4d97e4614ff518caad7d469132563fc0fb8"
+    }
+  ]
+}

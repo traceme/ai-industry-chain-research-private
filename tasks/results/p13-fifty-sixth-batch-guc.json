@@ -1,0 +1,761 @@
+{
+  "asOf": "2026-10-16",
+  "unit": "million TWD unless otherwise specified",
+  "sources": {
+    "fy25": {
+      "url": "https://www.guc-asic.com/upload/2026_01_29/8_20260129161502ryd2n2II41.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-fy25-fs.pdf",
+      "sha256": "2105370bb75e6d8cdbe0d844924682e4ed28cd56638a52316b40601672277521",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-fy25-fs-layout.txt",
+      "textSha256": "9b167ecb9128a266117fcd018773389d1dbf7e56a14d4c4d9fd4358e2de55b61",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源"
+    },
+    "9m25": {
+      "url": "https://www.guc-asic.com/upload/2025_10_30/8_202510301652058jg1jaVeT1.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-9m25-fs.pdf",
+      "sha256": "1acc2b7d70f6c10b14cda8d1e058dd9caf67432ecf35babad88c310542f58239",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-9m25-fs-layout.txt",
+      "textSha256": "ca67bd83f7b8378e561bd13b33842cd97c9b72a68e0393887e8e9860db6e9a18",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源"
+    },
+    "q1": {
+      "url": "https://www.guc-asic.com/upload/2026_04_30/8_20260430170852ab0lr426C4.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-q1-fs.pdf",
+      "sha256": "a96a498317410ada0d3cdef0c327b2f0b48301cdeecf2409efb8f49032a655c0",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-q1-fs-layout.txt",
+      "textSha256": "63ae31752787009027ecd40faf657de476eff1099f392be61567760b8ec5c4af",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源"
+    },
+    "q2": {
+      "url": "https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-q2-fs.pdf",
+      "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-q2-fs-layout.txt",
+      "textSha256": "e43185d0c851183265ad9d13217db0b8a5ce6489ba1378259c36fda035e52a1d",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源",
+      "downloadReverified": {
+        "path": "/tmp/ai-chain-p13-20261015/batch56-h1.pdf",
+        "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5"
+      }
+    },
+    "priorBatch": {
+      "path": "tasks/results/p13-ninth-batch-financials.json",
+      "sha256": "34da76d5e80be290efae64e2a6f90afc33b04e7403131f0c191f70079f0482b5",
+      "url": null
+    },
+    "market": {
+      "path": "/tmp/ai-chain-p13-20261015/batch56-market-web.json",
+      "sha256": "5f3d27333f2e3897a40ca209ec1200920a8ce35a0c85add50d19a7f4093eefcd",
+      "url": "https://stockanalysis.com/quote/tpe/3443/statistics/",
+      "accessDate": "2026-10-16"
+    },
+    "index": {
+      "path": "/tmp/ai-chain-p13-20261015/batch56-index-web.json",
+      "sha256": "74d082bf9136f9369ef54a6215268538277e75c5ccf4cc87ccbd303a828daa92",
+      "url": "https://www.guc-asic.com/en/investor/financial",
+      "accessDate": "2026-10-16"
+    },
+    "reader": {
+      "path": "/tmp/ai-chain-p13-20261015/batch56-index.txt",
+      "sha256": "187135534d3059430887f549f19b6b31595efef378aa7ddc655fb99754c4d818",
+      "url": "https://r.jina.ai/https://www.guc-asic.com/en/investor/financial",
+      "accessDate": "2026-10-16"
+    }
+  },
+  "rawInputs": {
+    "fy25": {
+      "taxPaid": {
+        "excerpt": "Income tax paid                                                         (677,750)         (640,614)",
+        "tokens": [
+          "(677,750)",
+          "(640,614)"
+        ],
+        "values": [
+          677.75,
+          640.614
+        ]
+      },
+      "depositsPaid": {
+        "excerpt": "Refundable deposits paid                                               (119,607)         (102,470)",
+        "tokens": [
+          "(119,607)",
+          "(102,470)"
+        ],
+        "values": [
+          119.607,
+          102.47
+        ]
+      },
+      "depositsRefunded": {
+        "excerpt": "Refundable deposits refunded                                             18,842           111,399",
+        "tokens": [
+          "18,842",
+          "111,399"
+        ],
+        "values": [
+          18.842,
+          111.399
+        ]
+      },
+      "leasePrincipal": {
+        "excerpt": "Repayment of the principal portion of lease liabilities                            (78,252)          (81,695)",
+        "tokens": [
+          "(78,252)",
+          "(81,695)"
+        ],
+        "values": [
+          78.252,
+          81.695
+        ]
+      },
+      "interestPaid": {
+        "excerpt": "Interest paid                                                                       (4,171)           (4,187)",
+        "tokens": [
+          "(4,171)",
+          "(4,187)"
+        ],
+        "values": [
+          4.171,
+          4.187
+        ]
+      },
+      "interestReceived": {
+        "excerpt": "Interest received                                                       185,087           151,435",
+        "tokens": [
+          "185,087",
+          "151,435"
+        ],
+        "values": [
+          185.087,
+          151.435
+        ]
+      }
+    },
+    "9m25": {
+      "taxPaid": {
+        "excerpt": "Income tax paid                                                        (660,185)      (627,521)",
+        "tokens": [
+          "(660,185)",
+          "(627,521)"
+        ],
+        "values": [
+          660.185,
+          627.521
+        ]
+      },
+      "depositsPaid": {
+        "excerpt": "Refundable deposits paid                                                (12,458)       (72,910)",
+        "tokens": [
+          "(12,458)",
+          "(72,910)"
+        ],
+        "values": [
+          12.458,
+          72.91
+        ]
+      },
+      "depositsRefunded": {
+        "excerpt": "Refundable deposits refunded                                             16,017        111,265",
+        "tokens": [
+          "16,017",
+          "111,265"
+        ],
+        "values": [
+          16.017,
+          111.265
+        ]
+      },
+      "leasePrincipal": {
+        "excerpt": "Repayment of the principal portion of lease liabilities                             (61,153)          (62,625)",
+        "tokens": [
+          "(61,153)",
+          "(62,625)"
+        ],
+        "values": [
+          61.153,
+          62.625
+        ]
+      },
+      "interestPaid": {
+        "excerpt": "Interest paid                                                                        (2,941)           (3,261)",
+        "tokens": [
+          "(2,941)",
+          "(3,261)"
+        ],
+        "values": [
+          2.941,
+          3.261
+        ]
+      },
+      "interestReceived": {
+        "excerpt": "Interest received                                                       137,319        103,537",
+        "tokens": [
+          "137,319",
+          "103,537"
+        ],
+        "values": [
+          137.319,
+          103.537
+        ]
+      }
+    },
+    "q1": {
+      "taxPaid": {
+        "excerpt": "Income tax paid                                                          (14,645)          (12,828)",
+        "tokens": [
+          "(14,645)",
+          "(12,828)"
+        ],
+        "values": [
+          14.645,
+          12.828
+        ]
+      },
+      "depositsPaid": {
+        "excerpt": "Refundable deposits paid                                                (89,096)           (2,243)",
+        "tokens": [
+          "(89,096)",
+          "(2,243)"
+        ],
+        "values": [
+          89.096,
+          2.243
+        ]
+      },
+      "depositsRefunded": {
+        "excerpt": "Refundable deposits refunded                                              5,900             3,253",
+        "tokens": [
+          "5,900",
+          "3,253"
+        ],
+        "values": [
+          5.9,
+          3.253
+        ]
+      },
+      "leasePrincipal": {
+        "excerpt": "Repayment of the principal portion of lease liabilities                 (23,047)          (24,758)",
+        "tokens": [
+          "(23,047)",
+          "(24,758)"
+        ],
+        "values": [
+          23.047,
+          24.758
+        ]
+      },
+      "interestPaid": {
+        "excerpt": "Interest paid                                                            (1,652)             (847)",
+        "tokens": [
+          "(1,652)",
+          "(847)"
+        ],
+        "values": [
+          1.652,
+          0.847
+        ]
+      },
+      "interestReceived": {
+        "excerpt": "Interest received                                                        47,431            45,121",
+        "tokens": [
+          "47,431",
+          "45,121"
+        ],
+        "values": [
+          47.431,
+          45.121
+        ]
+      }
+    },
+    "q2": {
+      "taxPaid": {
+        "excerpt": "Income tax paid                                                      (203,952)       (247,964)",
+        "tokens": [
+          "(203,952)",
+          "(247,964)"
+        ],
+        "values": [
+          203.952,
+          247.964
+        ]
+      },
+      "depositsPaid": {
+        "excerpt": "Refundable deposits paid                                              (89,531)        (2,849)",
+        "tokens": [
+          "(89,531)",
+          "(2,849)"
+        ],
+        "values": [
+          89.531,
+          2.849
+        ]
+      },
+      "depositsRefunded": {
+        "excerpt": "Refundable deposits refunded                                           15,099          3,932",
+        "tokens": [
+          "15,099",
+          "3,932"
+        ],
+        "values": [
+          15.099,
+          3.932
+        ]
+      },
+      "leasePrincipal": {
+        "excerpt": "Repayment of the principal portion of lease liabilities                             (46,687)          (43,242)",
+        "tokens": [
+          "(46,687)",
+          "(43,242)"
+        ],
+        "values": [
+          46.687,
+          43.242
+        ]
+      },
+      "interestPaid": {
+        "excerpt": "Interest paid                                                                        (3,266)           (1,689)",
+        "tokens": [
+          "(3,266)",
+          "(1,689)"
+        ],
+        "values": [
+          3.266,
+          1.689
+        ]
+      },
+      "interestReceived": {
+        "excerpt": "Interest received                                                     105,804         93,855",
+        "tokens": [
+          "105,804",
+          "93,855"
+        ],
+        "values": [
+          105.804,
+          93.855
+        ]
+      }
+    }
+  },
+  "periods": {
+    "FY25": {
+      "revenue": 34140.978,
+      "operatingIncome": 4349.616,
+      "ocf": -1143.103,
+      "ppeCash": 838.708,
+      "intangibleCash": 332.155,
+      "contractLiabilityCashChange": -2009.85,
+      "interestReceived": 185.087,
+      "interestPaid": 4.171,
+      "taxPaid": 677.75,
+      "depositsPaid": 119.607,
+      "depositsRefunded": 18.842,
+      "leasePrincipal": 78.252,
+      "afterInvestment": -2313.966,
+      "afterLeaseCash": -2396.389,
+      "netDeposits": 100.765,
+      "afterNetDeposits": -2497.154
+    },
+    "9M25": {
+      "revenue": 21741.329,
+      "operatingIncome": 3093.099,
+      "ocf": -825.315,
+      "ppeCash": 474.684,
+      "intangibleCash": 206.407,
+      "contractLiabilityCashChange": 738.932,
+      "interestReceived": 137.319,
+      "interestPaid": 2.941,
+      "taxPaid": 660.185,
+      "depositsPaid": 12.458,
+      "depositsRefunded": 16.017,
+      "leasePrincipal": 61.153,
+      "afterInvestment": -1506.406,
+      "afterLeaseCash": -1570.5,
+      "netDeposits": -3.559,
+      "afterNetDeposits": -1566.941
+    },
+    "Q126": {
+      "revenue": 11447.812,
+      "operatingIncome": 1824.178,
+      "ocf": 1745.645,
+      "ppeCash": 195.366,
+      "intangibleCash": 131.028,
+      "contractLiabilityCashChange": 790.862,
+      "interestReceived": 47.431,
+      "interestPaid": 1.652,
+      "taxPaid": 14.645,
+      "depositsPaid": 89.096,
+      "depositsRefunded": 5.9,
+      "leasePrincipal": 23.047,
+      "afterInvestment": 1419.251,
+      "afterLeaseCash": 1394.552,
+      "netDeposits": 83.196,
+      "afterNetDeposits": 1311.356
+    },
+    "H126": {
+      "revenue": 25344.369,
+      "operatingIncome": 3500.524,
+      "ocf": 5223.546,
+      "ppeCash": 848.752,
+      "intangibleCash": 301.138,
+      "contractLiabilityCashChange": 5875.835,
+      "interestReceived": 105.804,
+      "interestPaid": 3.266,
+      "taxPaid": 203.952,
+      "depositsPaid": 89.531,
+      "depositsRefunded": 15.099,
+      "leasePrincipal": 46.687,
+      "afterInvestment": 4073.656,
+      "afterLeaseCash": 4023.703,
+      "netDeposits": 74.432,
+      "afterNetDeposits": 3949.271
+    },
+    "H125": {
+      "revenue": 13128.221,
+      "operatingIncome": 2038.299,
+      "ocf": -248.983,
+      "ppeCash": 234.577,
+      "intangibleCash": 116.897,
+      "contractLiabilityCashChange": 1645.191,
+      "interestReceived": 93.855,
+      "interestPaid": 1.689,
+      "taxPaid": 247.964,
+      "depositsPaid": 2.849,
+      "depositsRefunded": 3.932,
+      "leasePrincipal": 43.242,
+      "afterInvestment": -600.457,
+      "afterLeaseCash": -645.388,
+      "netDeposits": -1.083,
+      "afterNetDeposits": -644.305
+    },
+    "Q425": {
+      "revenue": 12399.649,
+      "operatingIncome": 1256.517,
+      "ocf": -317.788,
+      "ppeCash": 364.024,
+      "intangibleCash": 125.748,
+      "contractLiabilityCashChange": -2748.782,
+      "interestReceived": 47.768,
+      "interestPaid": 1.23,
+      "taxPaid": 17.565,
+      "depositsPaid": 107.149,
+      "depositsRefunded": 2.825,
+      "leasePrincipal": 17.099,
+      "afterInvestment": -807.56,
+      "afterLeaseCash": -825.889,
+      "netDeposits": 104.324,
+      "afterNetDeposits": -930.213
+    },
+    "Q226": {
+      "revenue": 13896.557,
+      "operatingIncome": 1676.346,
+      "ocf": 3477.901,
+      "ppeCash": 653.386,
+      "intangibleCash": 170.11,
+      "contractLiabilityCashChange": 5084.973,
+      "interestReceived": 58.373,
+      "interestPaid": 1.614,
+      "taxPaid": 189.307,
+      "depositsPaid": 0.435,
+      "depositsRefunded": 9.199,
+      "leasePrincipal": 23.64,
+      "afterInvestment": 2654.405,
+      "afterLeaseCash": 2629.151,
+      "netDeposits": -8.764,
+      "afterNetDeposits": 2637.915
+    },
+    "TTM": {
+      "revenue": 46357.126,
+      "operatingIncome": 5811.841,
+      "ocf": 4329.426,
+      "ppeCash": 1452.883,
+      "intangibleCash": 516.396,
+      "contractLiabilityCashChange": 2220.794,
+      "interestReceived": 197.036,
+      "interestPaid": 5.748,
+      "taxPaid": 633.738,
+      "depositsPaid": 206.289,
+      "depositsRefunded": 30.009,
+      "leasePrincipal": 81.697,
+      "afterInvestment": 2360.147,
+      "afterLeaseCash": 2272.702,
+      "netDeposits": 176.28,
+      "afterNetDeposits": 2096.422
+    }
+  },
+  "scenarios": [
+    {
+      "name": "冻结旧输入",
+      "EV": 1109900,
+      "R": 46357,
+      "F": 2877,
+      "f": 0.06206182453566883,
+      "r": 0.08,
+      "g": 1.2676,
+      "h": 0.03,
+      "N": 3.8371949695820247,
+      "gAtN10": 0.4228710168901032,
+      "completeValuation": false
+    },
+    {
+      "name": "冻结旧输入",
+      "EV": 1109900,
+      "R": 46357,
+      "F": 2877,
+      "f": 0.06206182453566883,
+      "r": 0.1,
+      "g": 1.2676,
+      "h": 0.03,
+      "N": 4.350916977382524,
+      "gAtN10": 0.4917076761126634,
+      "completeValuation": false
+    },
+    {
+      "name": "更新投入旧租赁桥",
+      "EV": 1019899.915,
+      "R": 46357.126,
+      "F": 2360.147,
+      "f": 0.05091228045500491,
+      "r": 0.08,
+      "g": 1.2676,
+      "h": 0.03,
+      "N": 3.989441274669122,
+      "gAtN10": 0.43975585812392504,
+      "completeValuation": false
+    },
+    {
+      "name": "更新投入旧租赁桥",
+      "EV": 1019899.915,
+      "R": 46357.126,
+      "F": 2360.147,
+      "f": 0.05091228045500491,
+      "r": 0.1,
+      "g": 1.2676,
+      "h": 0.03,
+      "N": 4.507012515333636,
+      "gAtN10": 0.5095270266977352,
+      "completeValuation": false
+    },
+    {
+      "name": "租赁费用配对",
+      "EV": 1019628.334,
+      "R": 46357.126,
+      "F": 2272.702,
+      "f": 0.049025946949342813,
+      "r": 0.08,
+      "g": 1.2676,
+      "h": 0.03,
+      "N": 4.039762447654878,
+      "gAtN10": 0.4453711219412003,
+      "completeValuation": false
+    },
+    {
+      "name": "租赁费用配对",
+      "EV": 1019628.334,
+      "R": 46357.126,
+      "F": 2272.702,
+      "f": 0.049025946949342813,
+      "r": 0.1,
+      "g": 1.2676,
+      "h": 0.03,
+      "N": 4.558606254738356,
+      "gAtN10": 0.5154524067542521,
+      "completeValuation": false
+    },
+    {
+      "name": "保证金现金压力",
+      "EV": 1019628.334,
+      "R": 46357.126,
+      "F": 2096.422,
+      "f": 0.04522329533543559,
+      "r": 0.08,
+      "g": 1.2676,
+      "h": 0.03,
+      "N": 4.148164736163715,
+      "gAtN10": 0.45752670126123596,
+      "completeValuation": false
+    },
+    {
+      "name": "保证金现金压力",
+      "EV": 1019628.334,
+      "R": 46357.126,
+      "F": 2096.422,
+      "f": 0.04522329533543559,
+      "r": 0.1,
+      "g": 1.2676,
+      "h": 0.03,
+      "N": 4.669750384675963,
+      "gAtN10": 0.5282782151207994,
+      "completeValuation": false
+    }
+  ],
+  "lease": {
+    "begin": 269.671,
+    "principal": 46.687,
+    "additions": 50.31,
+    "fx": -1.713,
+    "end": 271.581,
+    "current": 84.121,
+    "noncurrent": 187.46,
+    "undiscounted": 292.058,
+    "totalCash": 63.795,
+    "financingInterest": 3.266,
+    "otherCash": 13.842
+  },
+  "cashBridge": {
+    "cash": 10034.146,
+    "termDeposits": 337.52,
+    "leaseDebt": 271.581,
+    "netCash": 10100.085,
+    "pledgedDeposits": 53.219
+  },
+  "commitments": {
+    "packagingDepositUSDm": 37.5,
+    "paidUSDm": 12.5,
+    "remainingUSDm": 25,
+    "serviceStart": "2026-07",
+    "serviceEnd": "2035-12",
+    "refundConditionalOnUtilization": true,
+    "dataCenterTotalTWDm": 263,
+    "dataCenterPaidTWDm": 184.1,
+    "dataCenterRemainingTWDm": 78.9,
+    "licenseUndiscountedTWDm": 402.792
+  },
+  "prepayments": {
+    "openingContractLiability": 7338.887,
+    "revenueFromOpening": 4081.979,
+    "endingContractLiability": 13214.722,
+    "netCashChange": 5875.835,
+    "newAccrualResidual": 9957.814
+  },
+  "market": {
+    "priceTWD": 7670,
+    "quoteDate": "2026-10-15 13:30 CST",
+    "marketCapTWDm": 1030000,
+    "marketCapRounded": true,
+    "g": 1.2676,
+    "forecastYearEnds": [
+      "2026-12-31",
+      "2027-12-31"
+    ],
+    "forecastRevenuesBillionTWD": [
+      61.11,
+      138.57
+    ],
+    "forecastUrl": "https://stockanalysis.com/quote/tpe/3443/forecast/",
+    "forecastUpdatedDate": null
+  },
+  "nextReport": "2026-10-29 17:30 company plan",
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "visualSources": {
+    "batch56-h1-p7.png": "e2c7fe3e107b0b972da348b249c088f32718b5a4343f4c4b6db9ebdbc74cfd1c",
+    "batch56-h1-p8.png": "900209e4c504704b4bde4292e65ab8a3431cd90c97d454ad5990c5fb29bab542",
+    "batch56-h1-p16.png": "1fc6b3e8fc8f0d077c0d3579c2d28e2060a857db2d76105b38ddcc0feac7943e",
+    "batch56-h1-p31.png": "4bbcf7a6c649ee8f04e9160fcff9ef1bfd6f3e01fcd634c629dd3e46dddcd13e",
+    "batch56-h1-p36.png": "f0a0a71578039cf5309f29df76ba1d262f26f1e0aefacbc6841567b7424825be"
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "companies/TLN.md": "55b233e44b2a156025dcdebdfeef2841d877dc612527fc8fb78a94e9fcd845fd",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "ed3cfaa6d1ad01df2fd3ac722292b8f015f88d407d102b17af6996241cb927c3",
+    "companies/APLD.md": "6318327c61feb50013c299a9aa9435558544a1950cb0309708ec2093db1930e4",
+    "companies/ONTO.md": "030c1bafdc2f5273c9f795d26cfd7e293436d8682f8304746b8e512a73dd0860",
+    "companies/600089-SS.md": "098216759bd55a38eee8a3a14fe46984c497078d20fb60de0f3f35c3a2928fbe",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "c855553fa2bcae35721ac97dfb82cec2d86f40348be5876855cbabd18798ceea",
+    "companies/AVGO.md": "e067c44f9198390badff1ddd94ae5e0666beda3c1fc324aae7376e85b34a0d49",
+    "companies/CEG.md": "fc63282996e2f5410c6a346f9910fae34d946d3a74a35c00cd4ab483765bf262",
+    "companies/3661-TW.md": "81d2f1c76145912144e3b5b0ba60bf6b8d5c9af1f0e47c519e6a5c3c22b20d42",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "57c67396d072c4809febdcd2a15c5d879ed57539e962225c3625b90e1d2b2d77",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "ae0eb9113a49add0143dd56f5bae00c651ea5624c9cad03ac4e539ddc3b041b6",
+    "constraints/C11-leading-edge-foundry.md": "2d4b8fc4bc9984c3e979e2034b965a817c334d96983ed7bf71f955ead0f62332",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "5941cd77c12fe8907852fde61b87c2cb4a1f2f1270466d6e527f4d55aa1d54ac",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "d7e8d6a5c77f15d3bb8e52287116ed545fc627fd8d0eb3fff7bf4d675de5524e",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6"
+  },
+  "scanUpdates": {
+    "C02-4": {
+      "previousReading": "【事实／实绩·一手】【计算】财报口径Q425/Q126/Q226 NRE服务2,106.873/1,642.739/2,310.470，商品销售10,292.776/9,805.073/11,586.087，集团毛利2,361.222/3,113.307/2,994.017，研发880.247/1,013.423/1,046.188，均百万新台币。Q2商品放量而毛利额下降，研发仍升；6月底库存14,539.650、合约负债13,214.722。H1 OCF 5,223.546受预收现金增量5,875.835支持，未等同独立项目利润。Q4管理说明窄NRE和财报口径差65.873未拆明；财报序列不混接窄口径。来源：https://www.guc-asic.com/upload/2026_01_29/8_20260129161502ryd2n2II41.pdf、https://www.guc-asic.com/upload/2025_10_30/8_202510301652058jg1jaVeT1.pdf、https://www.guc-asic.com/upload/2026_04_30/8_20260430170852ab0lr426C4.pdf、https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf；2026-10-15核验，同发行人。分部毛利及预收履约条款仍缺。",
+      "reading": "【第五十六批补核2026-10-16】H1期初预收确认收入4,081.979百万新台币不等于本期收款；先进封装保证金37.5百万美元已付12.5，退款取决于年度产能利用率。TTM扣投入与融资租赁现金后2,272.702百万新台币，产品独立利润仍缺；来源：https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf附注18/31及现金表。",
+      "status": "有读数"
+    }
+  },
+  "acceptance": "tasks/results/p13-fifty-sixth-batch-checks.md"
+}

@@ -1,0 +1,180 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:28:18.576034+00:00",
+  "status": "progress; published; goal active",
+  "validation": {
+    "sourceCashChecks": 28,
+    "newFinancialTests": 7,
+    "sharedBudgetTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 187,
+    "HTTPRoutes": 9,
+    "reportNumericCells": 33,
+    "classificationAndInputCells": 66,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "sourcePdfPagesViewed": 4,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "conditionalCompanies": 19,
+    "missingValuationFactsCompanies": 3,
+    "originalOperatingPaths": 79,
+    "operatingDCF": 15,
+    "assetCashExpressions": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "originalDiscoPaths": 6,
+    "newGrowthPaths": 0,
+    "normalizationComparisonsThisTurn": 1,
+    "selectedWorkingBases": [
+      "BESI",
+      "DISCO"
+    ]
+  },
+  "researchDecision": {
+    "workingBase": {
+      "revenue": "400000",
+      "grossMargin": "0.70",
+      "sga": "127216.0",
+      "ebit": "152784.00"
+    },
+    "cashBufferAssumption": "65000 millionJPY, not legal restriction or company minimum",
+    "residualCapitalUnknown": true,
+    "currentFairValue": null
+  },
+  "sources": {
+    "fy25": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260422.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fy25.pdf",
+      "sha256": "b8d341336c13662b079a16e5d3459b5e3e5a764f1f8eeafdfc016061dc83bcea",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fy25.txt",
+      "textSha256": "78b7b46309f71aa9e8d1fe3c9f73d8711aa9ee20da2468ca91cbf5844ee69804",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2026-04-22",
+      "periodEnd": "2026-03-31",
+      "reviewDate": "2026-10-19",
+      "freshBinaryDownload": false
+    },
+    "fy23": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20240425.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fy23.pdf",
+      "sha256": "3de0415ae9f123b46a8280dba7125f07dfdf5ddd12fbc9d66d2d34f94333e5cd",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fy23.txt",
+      "textSha256": "2e7bdd1c4ded371797d54c73738b43bb6a4b89fe82fbdb5149c6242a511a7d21",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2024-04-25",
+      "periodEnd": "2024-03-31",
+      "reviewDate": "2026-10-19",
+      "freshBinaryDownload": false
+    },
+    "q126": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260723.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-q126.pdf",
+      "sha256": "1a309924444b0569f8dbc99eb2c19df8768bc0ce788e4f252a7ce90b222e280d",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-q126.txt",
+      "textSha256": "653b9dfd0a19341323786d6061fef0e9c1f93f742a8de967d14463cd33a95cae",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2026-07-23",
+      "periodEnd": "2026-06-30",
+      "reviewDate": "2026-10-19",
+      "freshBinaryDownload": false
+    },
+    "fs87": {
+      "url": "https://www.disco.co.jp/jp/ir/library/doc/fs/fs87.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fs87.pdf",
+      "sha256": "28a92dc73e79c8763726bc1cfca65644873145361df0920fa91466afd169e9c2",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fs87.txt",
+      "textSha256": "a1e66efc8c150289b98cdc495bcf3b60c38b519e5b3260dd36fecbd58642363c",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "filed": "2026-06-16",
+      "periodEnd": "2026-03-31",
+      "reviewDate": "2026-10-19",
+      "freshBinaryDownload": false
+    }
+  },
+  "acquisition": {
+    "directDownload": "curl exit28; incomplete file not used",
+    "jina": "curl exit28; empty body not used",
+    "fallback": "Official PDF opened successfully by web tool; online funding,project and maturity paragraphs match archived original",
+    "archivedFingerprintVerified": true,
+    "currentOnlinePrimaryTextRead": true,
+    "newReportingPeriod": false,
+    "newMarketQuote": false
+  },
+  "originalModelsUnchanged": {
+    "tasks/results/p14-besi-conditional-dcf.json": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+    "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+    "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+    "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+    "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+    "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+    "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+    "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431"
+  },
+  "hashes": {
+    "tasks/p14_disco_normalization.py": "fa8f7331b5a0f2f189538cb7f916b7a322c5dc66e2245e7701bd1d79626c7e55",
+    "tasks/test_p14_disco_normalization.py": "0a4ac84a094c8c28cd9668497160b641ca0c87e003a7f70a787da5f0c2d99a43",
+    "reviews/2026-10-19-disco-cash-budget.md": "8e2db0be0105bcd67754f053094e9bba873b03f64e918cf75a1d33dd6c4e36e4",
+    "reviews/2026-10-18-priority-reinvestment-valuation.md": "694004a2af68ef23166909c856496428fa34e1d79976626cce5e5fd6b4880544",
+    "companies/6146-T.md": "46e656d7082ec4e13d3426f1dcd19203bfb0cba8bfea021e25aa6c8358b9139a",
+    "signals/_weekly-status.md": "14630749351ec3bbd36bc0cbfd96755ab6fa2069d2bff5dc594b932ad4202280",
+    "signals/_valuation-readiness.md": "d00371c8d2d92caf0c1d42909d2f0e16638deb709d8ac5d8f2c1854200aab8e4",
+    "watchlist.md": "3b8def07598d3dd14aab356168c1c4177c7073fd7e13d7afc6b646f16f79ce3c",
+    "docs/BRIEF.md": "23a6b4352d63b1ff94ef9cef5976506b940f230e42b16e04df87a2d094130db2",
+    "docs/PHASE.md": "cfd52ff72202215d26b868e738e274bddcec142c8d74b62df4a223685bdb5be7",
+    "docs/NEXT-PHASE.md": "af79d5aad9626e3c2ea9224407f2fdb9756b579dcf00eedb64497087350e258e",
+    "handoff.md": "88d00f89d8ff904e98d6344b919e30c12a6580bfdbfd74e72d5e476d7a8e889b"
+  },
+  "evidenceHashes": {
+    "p14-disco-normalization.json": "700dda55d8ce007cf203276c48cb734e2dbd8bf65f635bf2220ba03deed24923",
+    "p14-disco-normalization-source-check.json": "58038df9c4c69736af6e9233c493ad0321cd056385a260fba6de5750cf9fffd7",
+    "p14-disco-normalization-http.json": "c72598482bf65695029e54f09b0b80fcc60889ce3fad817c6726c40307461477",
+    "p14-disco-normalization-layout.json": "d9ea9baa6bd2f788c190b0f5b4d91d58e5bae0c2b0ddb49291d038b18e88faab",
+    "p14-disco-normalization-search.json": "c98f109297ca954ecbf54a64a97fd64fd1a157d8f7a0a8059c8dd3bef6ddfba1"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": {
+      "evidence": "Prior six-node report and p14-disco-normalization-source-check.json",
+      "status": "Specific annual cash/funding/project/maturity gaps closed from issuer originals with current online matching. Existing actual-result follow-ups retained; no calendar or reporting-period refresh claimed."
+    },
+    "2_cards": {
+      "evidence": "signals/_focus-cards.md",
+      "status": "Nine cards with54 required fields checked; product-level evidence gaps retained."
+    },
+    "3_cashValuation": {
+      "evidence": "p14-disco-normalization.json and signals/_valuation-readiness.md",
+      "status": "DISCO now has a working earnings base,retained unit-revenue investment and explicit liquidity assumption. Management funding uses are not all debt. BESI/DISCO working bases established; CDNS/GUC/Lasertec normalization/investment review and factual cash/tax/current-capital calibration still required.22-company classification retained."
+    },
+    "4_status": {
+      "evidence": "p14-disco-normalization-http.json",
+      "status": "Single weekly source remains concise; homepage,targets,progress,brief and watchlist/company/readiness synchronized,actual search and layouts verified."
+    }
+  },
+  "scopeGuard": "P13 core0/9 and company0/22 are not the sole completion gate. Requested priority normalization/cash/capital work remains; models and classification alone do not prove full objective complete.",
+  "previousGoalTurn": "Progress:BESI working earnings and revenue-scaled investment pairing selected and published.",
+  "thisGoalTurn": "Progress:DISCO funding-purpose and project/maturity facts,annual tax-replacement cash bridge,working earnings and liquidity/capital decomposition selected and published.",
+  "nextAction": "Review CDNS post-acquisition normal earnings and economic maintenance investment next;retain actual cash interest/tax/necessary-capital gaps. Then GUC and Lasertec. Do not repeat closed DISCO annual funding dates or generate extra uncalibrated growth grids.",
+  "remaining": {
+    "CDNS_GUC_LasertecNormalizationReview": true,
+    "actualHalfyearCash": null,
+    "actualOperatingCashTax": null,
+    "projectPaymentSchedule": null,
+    "completeCurrentCapital": null
+  },
+  "modelValuesChanged": false,
+  "stagesRatingsAccessChanged": false,
+  "browserSession": "p14-disco-normalization closed; terminal exit0",
+  "goalComplete": false
+}

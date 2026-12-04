@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/NRG/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "NRG合同成本差额与经营现金勾稽",
+        "合同成本与营运资本抵销表",
+        "年度现金税仍未解释的差额"
+      ],
+      "sha256": "5cc5ae7a01715d6e1246b26666862c600f6f97c66ca4b25d4ca69eb6c6638f5b"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十四批",
+        "OCF−169"
+      ],
+      "sha256": "15a229c04be83008a5510edec40486f24ad53bfd3db35ec0d2c62a1a7d0b35c6"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十四批",
+        "反向抵销"
+      ],
+      "sha256": "3ca0c94500545b15f0ef7b45f5ca9fbfc273236c94b2c4ea9dc53e4c001178c2"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十四批补核",
+        "无需额外调整OCF"
+      ],
+      "sha256": "38e21d3e109a271e08974f59231df4e9c12b2dc705c5d4b21272e86acd600417"
+    },
+    {
+      "route": "/reviews/2026-10-16-p13-acceptance-gaps/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十四批",
+        "分类原因"
+      ],
+      "sha256": "11e90b1aeeb99934b961e89649e0b2005198aff423ee30e3c6816550c257fe0b"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十四批"
+      ],
+      "sha256": "e0fcdea3f413e623c77ce98590275930e708e20adfb4a7eb86e2d6842691f241"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十四批"
+      ],
+      "sha256": "1b0dd5a59446c6b7bc310946295d43d875e7607e3a6d19458b7e22cc4437692e"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十四批",
+        "0／22"
+      ],
+      "sha256": "9168e225cab7c59b165187ccae67a52f1812203e5cecf230bc1f6ebaf5942cb4"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "c7b75b88f5509f2db081aa14d09f42e2482a5fbeea8c6df2d0f5a40720b261f3"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    }
+  ]
+}

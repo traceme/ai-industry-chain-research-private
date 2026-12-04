@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/SNPS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "SNPS产品核验",
+        "45.6%",
+        "51.8%",
+        "353.773",
+        "141.690",
+        "11.2037"
+      ],
+      "sha256": "a4bb57d946835b73c5b4e94e0a2b13e8dcae34253d1ceb0b9137fbe15d0974ef"
+    },
+    {
+      "route": "/c/C68/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "FY26Q3公司EDA类别51.8%",
+        "SNPS产品类别与现金口径补核"
+      ],
+      "sha256": "e45c1f8d20b95595ac553149287db20556e204956e0446b87504f1fc6f91fb2b"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "季报Revenue表单列EDA产品类别45.6%/51.0%/51.8%"
+      ],
+      "sha256": "e8713e8db2fa146af25293a09943f3ff02c04084a0ba1275debea80ddadd755c"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十五批：SNPS产品分类与现金收益"
+      ],
+      "sha256": "d3f91a94ca4f563f17de8396a129aa344a781d1e38080b7625c929150d4a54ca"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "36a47370e9fec54768c0ae4ad7357c7f6fc33af6fcc4c540b44b0c5f7c9582e3"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "050ebc8fc71575e0cffae8344aafd52eeaea41ac78a73ffe374fabd3386c7457"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "bb06a38952842499a029ce792fc805e34d8ead167e7bf0cdfc4b1e1066d48096"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十五批"
+      ],
+      "sha256": "057a5591ada5ea2ccacc2cfbf876b89f6709ffe1a3a764eae3b6dcac7f1555b2"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

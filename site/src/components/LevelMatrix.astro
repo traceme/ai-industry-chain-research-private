@@ -1,0 +1,44 @@
+---
+import type { levelMatrix } from '../lib/views';
+import { rotationName, rotationWording as wording } from '../lib/rotation';
+interface Props { rows: ReturnType<typeof levelMatrix> }
+const { rows } = Astro.props;
+---
+<div class="level-matrix" role="table" aria-label="六级约束层级矩阵">
+  <div class="matrix-head matrix-grid" role="row">{['层级 · 位置一句', '当前紧张', '接下来', '预计缓解'].map((label) => <div role="columnheader">{label}</div>)}</div>
+  {rows.map((row) => <div class="matrix-level" role="rowgroup" data-matrix-level={row.level}>
+    <div class="matrix-grid" role="row">
+      <div role="rowheader"><h3>{row.level}</h3><p data-level-position>{row.position}</p><p class="source-note">紧张起点（回溯推断）：<strong>{row.tightSince ?? '不详'}</strong></p></div>
+      {([['当前紧张', row.current], ['接下来', row.upcoming], ['预计缓解', row.relief]] as const).map(([label, entries]) => <div role="cell" data-matrix-column={label}>
+        <h4 class="mobile-label">{label}</h4>
+        <ul>{entries.map((entry) => <li data-matrix-entry={entry.id}>
+          <a class="pill" data-stage={entry.stage} href={`/c/${entry.id}/`} title={wording(entry.name)}>{entry.id} {rotationName(entry)}</a>
+          {label === '当前紧张' ? <p>{entry.tickers.length ? entry.tickers.map((t) => <code>{t.ticker} </code>) : '无美股代码'}</p> : <p data-claim="推断">{wording(entry.windowText)} 【推断】</p>}
+        </li>)}</ul>{!entries.length && <p class="source-note">暂无符合项</p>}
+      </div>)}
+    </div>
+    <div role="row"><p role="cell" aria-colspan="4" class="matrix-next" data-claim="推断">若本层缓解 → 【推断】{wording(row.next)}</p></div>
+  </div>)}
+</div>
+<style>
+  .level-matrix { border: 1px solid var(--rule); border-radius: 7px; overflow: hidden; background: var(--bg-card); }
+  .matrix-grid { display: grid; grid-template-columns: 1.1fr 1.1fr 1fr 1fr; }
+  .matrix-grid > div { min-width: 0; padding: 18px; }
+  .matrix-head { background: var(--bg-soft); font-weight: 650; font-size: 14px; }
+  .matrix-level { border-top: 1px solid var(--rule); }
+  h3 { margin: 0 0 12px; font-size: 18px; }
+  p { margin: 6px 0; font-size: 13px; }
+  ul { list-style: none; padding: 0; margin: 0; }
+  li { margin-bottom: 13px; }
+  li:last-child { margin-bottom: 0; }
+  .pill { white-space: normal; }
+  .matrix-next { margin: 0; padding: 12px 18px; background: var(--bg-soft); }
+  .mobile-label { display: none; }
+  @media (max-width: 700px) {
+    .matrix-grid { grid-template-columns: 1fr; }
+    .matrix-head { display: none; }
+    .matrix-grid > div { padding: 12px 18px; }
+    .mobile-label { display: block; margin: 0 0 10px; font-size: 15px; }
+    p { font-size: 14px; }
+  }
+</style>

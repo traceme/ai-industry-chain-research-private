@@ -1,0 +1,161 @@
+{
+  "asOf": "2026-10-16",
+  "ticker": "CEG",
+  "subject": "Calpine pre-acquisition cash baseline and acquisition cash boundary",
+  "unit": "USD million",
+  "sources": {
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926045036/tm2611747d1_ex99-1.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch92-calpine-fy25.txt",
+      "sha256": "4938078cdfdcf262c75ce828ace32930bc1feded37e0662cef9eb63cc27c7e9c",
+      "publicationDate": "2026-04-17 (amendment; original 2026-03-20)",
+      "accessDate": "2026-10-16",
+      "representation": "Reader text",
+      "independence": "发行人同一披露链；读取表示与报表附件不增加独立来源"
+    },
+    "annualHtml": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926045036/tm2611747d1_ex99-1.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch92-calpine-fy25.html",
+      "sha256": "23b128a2d0e56c3e6a19bb71b858f9905bf37a28c152a03be2f2595b19441f3d",
+      "publicationDate": "2026-04-17",
+      "accessDate": "2026-10-16",
+      "representation": "Reader HTML",
+      "independence": "发行人同一披露链；读取表示与报表附件不增加独立来源"
+    },
+    "proforma": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926045036/tm2611747d1_ex99-2.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch92-ceg-proforma.txt",
+      "sha256": "840545041e61271a1025d664f6ee663f9c35fc6798c251f50a89a334c3f16313",
+      "publicationDate": "2026-04-17",
+      "accessDate": "2026-10-16",
+      "representation": "Reader text",
+      "independence": "发行人同一披露链；读取表示与报表附件不增加独立来源"
+    },
+    "amendment": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000110465926045036/tm2611747d1_8ka.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch92-ceg-amendment.txt",
+      "sha256": "62322a1043955e25477ae6aeda0a23cae2aea8fcab36a96fb00bfa7593b71416",
+      "publicationDate": "2026-04-17",
+      "accessDate": "2026-10-16",
+      "representation": "Reader text",
+      "independence": "发行人同一披露链；读取表示与报表附件不增加独立来源"
+    },
+    "h1": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch59-ceg-h1.txt",
+      "sha256": "abed959cb1e881597c2c369cad56f9f89a816562865eb7159719cf8626132c72",
+      "publicationDate": "2026-08-06",
+      "accessDate": "2026-10-16",
+      "representation": "Reader text",
+      "independence": "发行人同一披露链；读取表示与报表附件不增加独立来源"
+    },
+    "h1Inline": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch92-ceg-inline.html",
+      "sha256": "c1bc441450e7d5d3c97bfe9a264f7d0b56aa862a7a4290c09eacd53374423e63",
+      "publicationDate": "2026-08-06",
+      "accessDate": "2026-10-16",
+      "representation": "Reader HTML",
+      "independence": "发行人同一披露链；读取表示与报表附件不增加独立来源"
+    },
+    "q1Consideration": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000067/R50.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch92-ceg-consideration.txt",
+      "sha256": "cbe7479fa384ebe7d5a033e969e71fbabe6eff465edf7e9cc07740ded2b81aec",
+      "publicationDate": "2026-05-11",
+      "accessDate": "2026-10-16",
+      "representation": "Reader text",
+      "independence": "发行人同一披露链；读取表示与报表附件不增加独立来源"
+    },
+    "q1Allocation": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000067/R51.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch92-ceg-allocation.txt",
+      "sha256": "12aee8e4620469297fc90c14ef7f0f1980c2d35154b7bee226acd45f15b5f661",
+      "publicationDate": "2026-05-11",
+      "accessDate": "2026-10-16",
+      "representation": "Reader text",
+      "independence": "发行人同一披露链；读取表示与报表附件不增加独立来源"
+    }
+  },
+  "annualCash": [
+    {
+      "year": 2023,
+      "ocf": 2526,
+      "ppeCash": 908,
+      "ocfLessPpe": 1618,
+      "interestPaidNetOfCapitalized": 489,
+      "taxPaidCashFlowSupplement": 46,
+      "noncashPpeTransfer": -224,
+      "itcCash": 0,
+      "investingCash": -940,
+      "financingCash": -1861,
+      "beginCashRestricted": 623,
+      "endCashRestricted": 348
+    },
+    {
+      "year": 2024,
+      "ocf": 3571,
+      "ppeCash": 1104,
+      "ocfLessPpe": 2467,
+      "interestPaidNetOfCapitalized": 516,
+      "taxPaidCashFlowSupplement": 88,
+      "noncashPpeTransfer": -137,
+      "itcCash": 377,
+      "investingCash": -1488,
+      "financingCash": -1446,
+      "beginCashRestricted": 348,
+      "endCashRestricted": 985
+    },
+    {
+      "year": 2025,
+      "ocf": 2051,
+      "ppeCash": 1149,
+      "ocfLessPpe": 902,
+      "interestPaidNetOfCapitalized": 546,
+      "taxPaidCashFlowSupplement": 107,
+      "noncashPpeTransfer": -246,
+      "itcCash": 53,
+      "investingCash": -1215,
+      "financingCash": 301,
+      "beginCashRestricted": 985,
+      "endCashRestricted": 2122
+    }
+  ],
+  "prepaymentPolicy": "Equipment deposits/milestones are originally operating cash outflows; later transfers from other assets to PPE are noncash and excluded from investing cash flows.",
+  "currentCegCashChanged": false,
+  "currentValuationChanged": false,
+  "acquisition": {
+    "actualCashConsideration": 4342,
+    "actualAcquiredCash": 1540,
+    "actualAcquiredRestricted": 261,
+    "reportedNetPayment": 2537,
+    "calculatedNetPayment": 2541,
+    "unexplainedDifference": 4,
+    "differenceClosed": false,
+    "proformaAcquiredCash": 1702,
+    "proformaBalanceSheetCashAdjustment": -4499,
+    "proformaActualPaymentEquivalent": false
+  },
+  "sourceDiscrepancies": {
+    "calpineFY25CashTaxSupplement": 107,
+    "calpineFY25TaxNote": 108,
+    "taxDifference": 1,
+    "balanceSheetCashParts": [
+      1859,
+      261,
+      1
+    ],
+    "balanceSheetCashSum": 2121,
+    "cashFlowEndingCash": 2122,
+    "cashBalanceDifference": 1,
+    "causeVerified": false
+  },
+  "accessLimits": [
+    "原图30/31直接下载403；web读取图片为Cache miss，未目视原图。",
+    "金额采用EX99.1可读正文并与保留HTML的文本核对；未将访问成功等同全面财务验收。"
+  ],
+  "nextAction": "以Calpine收购前三年现金为独立历史基线，核并购后口径、设备预付款和项目现金；查实际交割结算解释4差额及新附注中的息税/租赁，保留税与现金列示差异。",
+  "coreComplete": false,
+  "companyComplete": false,
+  "goalComplete": false
+}

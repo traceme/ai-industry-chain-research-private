@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T08:37:54.483361+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2157baad287cadb1a652b9f031d670ff44120e002b9544732796f56b8f61dbb2"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "06ed499f2e385f0f2c0bc86d54d6feb64b9bb4be1b3fa713900bc437ad129158"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "951797c1eb388dc6c5fa1f5416434a91d1cc70a3fadfd532b8da78b6bd769dd9"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2c6416831738641d80196033574e45c916ef1f1ab4484391adf352292576496d"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "788929132932827036a750bace8b0b007340dc2547ef89d1e5b190d63cacca3f"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "308b9b357987b0a3ab4e55405f62bb9ee8621f3f4839037b0d3772e7156ee50f"
+    },
+    {
+      "route": "/companies/3443-TW/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "99d7b3f374f4707cab8777f729a8e39d67d6ae51d8e62df080e47ff5c1abf1b8"
+    },
+    {
+      "route": "/reviews/2026-10-19-guc-liquidity-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2f9bb9089edf440fd373084e29e0ee2d0e35fae287a5c38d9341fda733a2063b"
+    },
+    {
+      "route": "/reviews/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b8da7be04e714254d78cb612825b455c3c962e7646ec435c41f44af6560bccef"
+    },
+    {
+      "route": "/reviews/2026-10-19-guc-capital-market/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "0ca179fadfeb1a0c062b83563cfeb9dd411ed71581b4aa32c6309eaee1913e32"
+    }
+  ],
+  "tables": 2,
+  "numericCellsMatched": 9,
+  "capitalScopeRows": 5,
+  "classificationRows": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingFacts": 3,
+  "sourceDatesSeparated": true,
+  "issuedReferenceClaimedAsFullMarketCap": false,
+  "currentFairValueOrSafetyMarginClaimed": false,
+  "guaranteeClaimOrFinancingCashDoubleDeducted": false
+}

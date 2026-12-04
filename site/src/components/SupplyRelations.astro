@@ -1,0 +1,38 @@
+---
+import type { SupplyRelation } from '../lib/supply-relations';
+interface Props { relations: SupplyRelation[]; compact?: boolean }
+const { relations, compact = false } = Astro.props;
+---
+{relations.length > 0 && <section id="supply-relations" class:list={['supply-relations', { compact }]} aria-labelledby="supply-relations-heading" data-supply-relations>
+  <h2 id="supply-relations-heading">依赖与替代：下一项证据</h2>
+  <p class="source-note">以下为待验证关系，逐条展开查看支持与否定条件。原档案阶段和审核范围保持；新假设不属于原审核结论。</p>
+  <div class="relation-grid">
+    {relations.map(relation => <details class="relation" data-relation={relation.id}>
+      <summary><span class="relation-kind">{relation.id} · {relation.kind} · 待验证</span><strong>{relation.title}</strong></summary>
+      <div class="relation-body">
+        <p>{relation.mechanism}</p>
+        <dl><dt>支持条件</dt><dd>{relation.support}</dd><dt>否定条件</dt><dd>{relation.refutation}</dd><dt>基线与原始窗口</dt><dd>{relation.baseline}</dd><dt>下一原件</dt><dd>{relation.next}</dd></dl>
+        <nav class="relation-links" aria-label={`${relation.id}关联卡点`}>{relation.ids.map(id => <a href={`/c/${id}/`}>{id}</a>)}</nav>
+      </div>
+    </details>)}
+  </div>
+  <p class="source-note"><a href="/signals/_supply-dependencies/">完整关系账本与更新规则</a> · <a href="/reviews/2026-10-26-caspa-insights-integration/">访谈来源、方法与数字核对</a></p>
+</section>}
+<style>
+  .supply-relations { margin-block: 32px; min-width: 0; }
+  h2 { margin-top: 0; }
+  .relation-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px; align-items: start; }
+  .relation { min-width: 0; border: 1px solid var(--rule); border-radius: 10px; background: var(--bg-card); overflow-wrap: anywhere; }
+  summary { padding: 16px; cursor: pointer; }
+  summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
+  .relation-kind { color: var(--muted); font-size: 12px; }
+  summary strong { display: block; margin-top: 8px; font-size: 16px; line-height: 1.6; }
+  .relation-body { padding: 0 16px 16px; }
+  .relation-body p, dd { font-size: 14px; line-height: 1.75; }
+  dt { margin-top: 12px; color: var(--accent); font-weight: 600; font-size: 13px; }
+  dd { margin: 4px 0 0; }
+  .relation-links { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 16px; }
+  .compact .relation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  @media (max-width: 1000px) { .relation-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 680px) { .relation-grid, .compact .relation-grid { grid-template-columns: minmax(0, 1fr); } }
+</style>

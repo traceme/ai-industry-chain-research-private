@@ -1,0 +1,57 @@
+{
+  "passed": true,
+  "sourceHashesVerified": true,
+  "bridgeBindings": [
+    {
+      "period": "Q1",
+      "source": "q1",
+      "table": "Appendix Table A-3: Three Months Ended March 31, 2026",
+      "values": [
+        1080,
+        -182,
+        -29,
+        -205,
+        -833,
+        -169
+      ]
+    },
+    {
+      "period": "Q2",
+      "source": "q2",
+      "table": "Appendix Table A-5: Three Months Ended June 30, 2026",
+      "values": [
+        1217,
+        -221,
+        -44,
+        -387,
+        552,
+        1117
+      ]
+    },
+    {
+      "period": "H1",
+      "source": "q2",
+      "table": "Appendix Table A-6: Six Months Ended June 30, 2026",
+      "values": [
+        2297,
+        -403,
+        -73,
+        -587,
+        -286,
+        948
+      ]
+    }
+  ],
+  "netTaxValuesVerified": true,
+  "nonNetTagLatestEnd": "2017-12-31",
+  "annualTaxDifferences": [
+    3,
+    2
+  ],
+  "PDFVisuallyInspected": false,
+  "limitations": [
+    "文本读取与原表行绑定，不冒称目视PDF",
+    "数据接口与对应申报同源，不算独立来源",
+    "分类原因和税差仍未解释"
+  ]
+}

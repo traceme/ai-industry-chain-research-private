@@ -1,0 +1,111 @@
+{
+  "verifiedAt": "2026-10-19T09:27:51.136911+00:00",
+  "date": "2026-10-19",
+  "scope": "Five identified issuer/SEC indexes and four DISCO primary PDFs; not an exhaustive claim of no disclosure anywhere",
+  "previousGoalTurn": "User-requested status report only; no authoritative research-state change; no progress, not a verified wait or an audited external impasse.",
+  "thisGoalTurn": "New DISCO completed RS issue and future option terms verified; limited share/noncash correction. No decisive new normalised operating cash evidence obtained.",
+  "indexes": {
+    "BESI": {
+      "url": "https://www.besi.com/investor-relations/press-releases/2026/",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/besi-news.txt",
+      "sha256": "e47fca8f344f568385346299bed305224ef993d88574e5bfe0547f3809e767af",
+      "observedLatestTitles": [
+        [
+          "BE Semiconductor Industries N.V. Announces 2026 Third Quarter Conference Call and Audio Webcast Details",
+          "https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-2026-third-quarter-conference-call-and-audio-webcast-details/"
+        ],
+        [
+          "BE Semiconductor Industries N.V. Announces Q2-26 and H1-26 Results",
+          "https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-q2-26-and-h1-26-results/"
+        ]
+      ],
+      "remaining": "The located October15 announcement is a conference schedule; located latest results remain July23/H1. These pages do not disclose the required new hedge/tax/settlement net amounts."
+    },
+    "DISCO": {
+      "url": "https://www.disco.co.jp/eg/ir/library/fr.html",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/disco-results.txt",
+      "sha256": "4fcd31fe91df510d4215521b1f9c0e02b4cb208ed729d4066873e6f5db3982d2",
+      "fiscal2026Section": "1st quarter\n*   [Consolidated Financial Results for the First Quarter of Fiscal Year 2026](https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260723.pdf)\n*   [Consolidated Financial Information](https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260723.xlsx)\n*   [Differences between Financial Forecasts and Actual Results for the First Quarter of Fiscal Year 2026, and Business and Dividend Forecast Notification for the First Half of Fiscal Year 2026](https://www.disco.co.jp/eg/ir/library/doc/news/202607233_Differences%20between%20Financial%20Forecasts%20and%20Actual%20Results%20for%20the%20First%20Quarter%20of%20Fiscal%20Year%202026,%20and%20Business%20and%20Dividend%20Forecast%20Notification%20for%20the%20First%20Half%20of%20Fiscal%20Year%202026.pdf)",
+      "newsIndex": {
+        "url": "https://www.disco.co.jp/eg/ir/news/index.html",
+        "path": "/tmp/ai-chain-p14-remaining-source-1/disco-news.txt",
+        "sha256": "a51d14247c505d4da67bef4b16403a8f237132a5c1463c83345cb2a0dcc6a0ff"
+      },
+      "remaining": "New August issue/option facts obtained and written back; October6 nonconsolidated shipment preliminary is not consolidated half-year cash. Actual half-year cash/project payments remain open."
+    },
+    "CDNS": {
+      "url": "https://data.sec.gov/submissions/CIK0000813672.json",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/cdns-submissions.txt",
+      "sha256": "009bd1d020f8fa7192c0c1e010079d1641381201d51622fc66d09b8ab1b1489c",
+      "latestRecent10Q": {
+        "form": "10-Q",
+        "filingDate": "2026-07-29",
+        "reportDate": "2026-06-30",
+        "accessionNumber": "0000813672-26-000092",
+        "primaryDocument": "cdns-20260630.htm"
+      },
+      "latestRecent8K": {
+        "form": "8-K",
+        "filingDate": "2026-07-27",
+        "reportDate": "2026-07-27",
+        "accessionNumber": "0000813672-26-000089",
+        "primaryDocument": "cdns-20260727.htm"
+      },
+      "latestRecentFiling": {
+        "form": "4",
+        "filingDate": "2026-10-16",
+        "primaryDocument": "xslF345X06/wk-form4_1792184712.xml"
+      },
+      "remaining": "Recent submissions distinguish ownership forms from financial statements. No later 10-Q was found in the retrieved recent array; no assertion about every possible corporate update. Organic renewal, buyback execution and settlement net amounts remain unverified."
+    },
+    "GUC": {
+      "url": "https://www.guc-asic.com/en/investor/financial?financial-tab=option1",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/guc-raw.html",
+      "sha256": "dba1b1fe63a9665f6a645ae0b3b7facdf35f2cf52136a8e635a1cab5c0ee4471",
+      "actual2026ReportAnchors": [
+        {
+          "label": "Q1 Consolidated Financial Report",
+          "href": "/upload/2026_04_30/8_20260430170852ab0lr426C4.pdf"
+        },
+        {
+          "label": "Q2 Consolidated Financial Report",
+          "href": "/upload/2026_07_30/8_202607301505036267hcvmS1.pdf"
+        },
+        {
+          "label": "Q3 Consolidated Financial Report",
+          "href": "javascript:;"
+        },
+        {
+          "label": "Q4 Consolidated Financial Report",
+          "href": "javascript:;"
+        },
+        {
+          "label": "Q4 Standalone Financial Statements",
+          "href": "javascript:;"
+        }
+      ],
+      "readerLimitation": "Jina output was dominated by privacy content; not used as proof of financial report absence. Raw issuer HTML report tab resolved instead.",
+      "remaining": "Q3 displayed label links javascript:; in retrieved HTML, not a downloadable filing. June report remains the latest valid 2026 anchor in this tab; project receipt/payment overlap and later net shares remain open."
+    },
+    "Lasertec": {
+      "url": "https://www.lasertec.co.jp/en/ir/data/",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/lasertec-index.txt",
+      "sha256": "b89a2e273df8aed967cb093266626d4440200054dea47a5d313d643db4df30e2",
+      "latestLocatedScript": "https://ssl4.eir-parts.net/doc/6920/ir_material_for_fiscal_ym5/210010/00.pdf",
+      "latestLocatedFAQ": "https://ssl4.eir-parts.net/doc/6920/ir_material_for_fiscal_ym9/209783/00.pdf",
+      "alreadyProcessedEvidence": [
+        "tasks/results/p13-forty-ninth-batch-lasertec.json",
+        "companies/6920-T.md"
+      ],
+      "remaining": "Located latest script and FAQ are already processed, not new acceptance/receipt or award-tax evidence; do not re-open the resolved old grant."
+    }
+  },
+  "newFactEvidence": "tasks/results/p14-disco-equity-followup.json",
+  "nextAction": "Use any available independent decisive source; otherwise revisit the specific actual cash/settlement fields at the already recorded issuer disclosure checkpoints. Do not add price/growth/reserve grids.",
+  "researchJudgmentBoundary": "Normalisation and prospective tax/growth inputs are research judgments requiring support; neither issuer-provided normalised answers nor real-time private banking data are required.",
+  "consecutiveExternalBlockerTurns": 0,
+  "verifiedWait": false,
+  "liveJob": null,
+  "fullValuationComplete": false,
+  "goalComplete": false
+}

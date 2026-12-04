@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>交付链条 · 光、电、散热与付款</title><style>
+:root { color-scheme: dark; --bg:#0e1827; --panel:#132034; --dark:#0b1625; --head:#1b304a; --ink:#dce6f5; --muted:#afbed0; --rule:#2b4766; --blue:#4a98df; --green:#48bd79; --amber:#ecb02f; --orange:#ff7a4d; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif; -webkit-font-smoothing:antialiased; }
+a { color:inherit; text-decoration:none; }
+.sheet { width:1680px; padding:22px; }
+.top { border:2px solid var(--rule); border-radius:10px; background:#15253a; display:grid; grid-template-columns:1fr 160px; }
+.top-main { padding:19px 22px 17px; }
+h1 { font-size:38px; line-height:1.22; margin:0 0 13px; letter-spacing:.2px; }
+.sub { font-size:21px; color:var(--muted); line-height:1.45; }
+.folio { border-left:2px solid var(--rule); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; font-size:32px; font-weight:700; }
+.folio small {font-size:18px; font-weight:400; color:var(--muted);}
+.lead { padding:17px 3px 18px; font-size:24px; line-height:1.5; font-weight:600; }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
+.card { --accent:var(--blue); background:var(--panel); border:2px solid var(--rule); border-radius:10px; padding:12px; display:flex; flex-direction:column; min-width:0; }
+.card.green {--accent:var(--green)} .card.amber {--accent:var(--amber)} .card.orange {--accent:var(--orange)}
+.card h2 { margin:0 0 10px; border:2px solid var(--accent); background:var(--head); border-radius:7px; padding:11px 12px; font-size:27px; line-height:1.4; display:flex; gap:10px; align-items:flex-start; }
+.dot { background:var(--accent); border-radius:50%; width:20px; height:20px; flex:0 0 20px; margin-top:8px; }
+.summary,.status {background:var(--dark); border-radius:6px; padding:12px 13px; font-size:24px; line-height:1.55; margin-bottom:12px;}
+.rows { display:grid; gap:12px; margin:0 12px 16px; }
+.row {font-size:23px; line-height:1.55; }
+.row b {color:var(--muted); font-weight:700; margin-right:8px;}
+.callout { margin-top:auto; border:2px solid var(--accent); border-radius:7px; background:var(--dark); padding:12px 13px; font-size:23px; line-height:1.55; }
+.source { color:var(--muted); font-size:18px; line-height:1.45; margin:12px 2px 0; }
+.band { border:2px solid var(--rule); border-radius:10px; background:var(--panel); margin-top:16px; padding:16px 18px; }
+.band h3 {font-size:25px; margin:0 0 9px; color:var(--blue);}
+.band p {margin:0; font-size:23px; line-height:1.55;}
+.footer { padding:16px 3px 0; font-size:18px; line-height:1.5; color:var(--muted); display:grid; grid-template-columns:1fr auto; gap:20px; }
+.appendix .card h2 {font-size:25px; min-height:101px;}
+.appendix .status {font-size:21px; line-height:1.45;}
+.appendix .status strong {display:block; color:var(--accent); margin-bottom:5px;}
+.appendix .row {font-size:22px; line-height:1.5;}
+.appendix .rows {gap:12px; margin:0 9px 12px;}
+.companies {font-size:20px; line-height:1.55; padding:11px 12px; background:var(--dark); border-radius:6px; margin-bottom:14px; overflow-wrap:anywhere;}
+.companies b {color:var(--muted); display:block; margin-bottom:4px;}
+.company {display:inline;}
+.appendix .callout {font-size:21px; line-height:1.5;}
+.appendix .callout .reverse {margin-top:10px; border-top:1px solid var(--rule); padding-top:10px;}
+.appendix .callout b {color:var(--accent);}
+.appendix .source {font-size:17px;}
+@media print { @page{size:1680px 2240px;margin:0} body{-webkit-print-color-adjust:exact;print-color-adjust:exact;} }
+</style></head><body><main class="sheet editorial"><header class="top"><div class="top-main"><h1>交付链条 · 光、电、散热与付款</h1><div class="sub">关键链条 5—8｜系统、站址和资金必须匹配｜产业角色不等于投资结论</div></div><div class="folio">03 / 22<small>产业研究 · V1</small></div></header><div class="lead">一句话：真正影响上线的，是指定系统和站址的接口；全球电量、行业订单不能替代现场验收。</div><section class="grid"><article class="card blue"><h2><i class="dot"></i><span>光互联 · 七步分别看</span></h2><div class="summary">原料晶体 → 衬底外延 → 光源 → 光引擎 → 耦合组装 → 测试 → 光纤连接。</div><div class="rows"><div class="row"><b>业务例子</b>AXT（AXTI，美）偏衬底；Lumentum（LITE，美）/Coherent（COHR，美）含光源器件。</div><div class="row"><b>下游例子</b>Fabrinet（FN，美）含组装；FormFactor（FORM，美）含测试；Corning（GLW，美）含连接。</div><div class="row"><b>要拆什么</b>自用/外售、许可/产能、客户资格、EML/CW不同路线。</div></div><div class="callout">反证：旧pBN单一供应商短缺假说未获支持；不能沿上游无限外推短缺。</div><div class="source">依据：BRIEF 链条5；S08—S10（07—08月）</div></article><article class="card amber"><h2><i class="dot"></i><span>CPO导入 · 初单后面还有门</span></h2><div class="summary">共封装光学改变材料清单，可能增加工序，也可能减少旧器件。</div><div class="rows"><div class="row"><b>已有材料</b>Lumentum在2026-08-11披露ELS初始订单及不同光学导入进展。</div><div class="row"><b>完整路径</b>初单 → 认证 → 量产 → 客户验收 → 重复采购。</div><div class="row"><b>仍然未知</b>全行业迁移日期、规模维护成本与各供应商实际盈利。</div></div><div class="callout">反证：可靠性、成本或维修拖慢导入；铜、可插拔光与CPO可能长期共存。</div><div class="source">依据：S09；BRIEF 链条5、MH04</div></article><article class="card amber"><h2><i class="dot"></i><span>机柜与散热 · 配置决定约束</span></h2><div class="summary">机柜功率密度改变冷板、管路、配电、连接器和维护设计。</div><div class="rows"><div class="row"><b>系统接口</b>加速器接网络/PCB/电源；机柜接交换网络、调度与冗余。</div><div class="row"><b>谁做什么</b>整机厂负责集成，网络厂提供互联，电源/液冷厂管理电热，工程方完成现场交付。</div><div class="row"><b>要核什么</b>同配置交期、现场可靠性、良率、验收与成交报价。</div></div><div class="callout">反证：标准化、多供认证、库存增加或客户自研，可能降低外部供应商收益。</div><div class="source">依据：BRIEF 链条6；对应卡点 C35—C47、C57—C62</div></article><article class="card amber"><h2><i class="dot"></i><span>电力与燃机 · 设备不等于供电</span></h2><div class="summary">燃机、变压器、开关、输配网、许可与机电，是独立接口。</div><div class="rows"><div class="row"><b>行业材料</b>IEA 10月指出地区接入约束，也提示队列有重复或投机申请。</div><div class="row"><b>公司口径</b>GE Vernova（GEV，美）7月披露116GW积压＋槽位预留；不是全部已发货或AI订单。</div><div class="row"><b>未来计划</b>2028年24GW年产出是GEV计划，不是某站址投运日。</div></div><div class="callout">看什么：同址许可、燃料、接网与可靠性；分期/换址可改变局部约束。</div><div class="source">依据：S05（10-14）；S11（07-22）</div></article><article class="card orange"><h2><i class="dot"></i><span>园区与资金 · 验收到实收</span></h2><div class="summary">资金可用 → 电力可得 → 工程完成 → 集群接受 → 使用 → 收费回款。</div><div class="rows"><div class="row"><b>口径区别</b>长期合同、投资承诺、预留电力、剩余履约义务，均不能直接当最终消费。</div><div class="row"><b>要核什么</b>具名项目负载、客户来源、非关联净付款及可提款资金。</div><div class="row"><b>新样本</b>IREN（IREN，美）—微软（MSFT，美）Childress四批次，详见第06张。</div></div><div class="callout">反证：付款依赖再融资、项目延期或投入闲置，应从需求和资金端重审订单。</div><div class="source">依据：BRIEF 链条8；交付/资金账本；CH01</div></article><article class="card blue"><h2><i class="dot"></i><span>延伸观察 · 不提前升级结论</span></h2><div class="summary">国产替代、机器人与端侧都在覆盖边界，证据门槛分别设置。</div><div class="rows"><div class="row"><b>国产替代</b>许可与政策变化可能改变可得供给，须核客户资格与规模交付。</div><div class="row"><b>机器人</b>样机性能要走向批量可靠性、客户部署和单位经济性。</div><div class="row"><b>端侧AI</b>看终端任务与付费、端云分工，不能直接推成云端需求消失。</div></div><div class="callout">等什么：真实客户、重复部署、可持续付款；不由演示或政策表态确认短缺。</div><div class="source">依据：BRIEF 全景边界、链条8；17层结构索引</div></article></section><section class="band"><h3>跨行业共同核验</h3><p>合同电力 ≠ 当地可靠可用电力；机柜交付 ≠ 集群上线；技术认证 ≠ 客户接受；客户接受 ≠ 成功任务与实际回款。每道门保留原始文件和实际事件日。</p></section><footer class="footer"><span>BRIEF.md 关键链条5—8；S05、S08—S11；10-22 Childress原版约定</span><span>AI产业链研究 · 2026-10-22</span></footer></main></body></html>

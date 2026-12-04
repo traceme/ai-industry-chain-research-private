@@ -1,0 +1,61 @@
+{
+  "verifiedAt": "2026-10-18T12:29:23.549411+00:00",
+  "results": [
+    {
+      "route": "/",
+      "status": 200,
+      "sha256": "6d5cb6efb2468b7e82dcf3f5d2077a8a3aa5fd07335798cb2c7e8fe496f0cbb2",
+      "matches": true,
+      "sameAsPriorBuild": true
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sha256": "20a11c32c175a9a39a647b8aefcaac0dcabbc35bb5d5afbd5e0af6064bfd3410",
+      "matches": true,
+      "sameAsPriorBuild": true
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sha256": "c095584a70934b3e6dc6b2a0d9610ee86ce88af792373e31c5ae3fe29f579a47",
+      "matches": true,
+      "sameAsPriorBuild": true
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sha256": "32d1e6cfebb4c8f0c81595b9a9c3f577c8f3b142399b66a30fd72d5c0b276b9c",
+      "matches": true,
+      "sameAsPriorBuild": true
+    },
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "sha256": "3d9149eaedc0fb32bb543229e40d756f3076f07d990872a9b2df7463469c0ff5",
+      "matches": true,
+      "sameAsPriorBuild": false
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sha256": "dde1362613ae6af5c223768f61985d4126b79b65d972042b1d621b55e6fd901d",
+      "matches": true,
+      "sameAsPriorBuild": true
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sha256": "9ba4d6d7837827675d76f15af1e2bb2bfa8cf242e0596a75c1bb14c7e9acb48b",
+      "matches": true,
+      "sameAsPriorBuild": true
+    },
+    {
+      "route": "/reviews/2026-10-18-cdns-reinvestment-valuation/",
+      "status": 200,
+      "sha256": "24b2db4eca5754cf4369703a866a07f53fcbd692eb54c3c3ed1cfb5606e7371c",
+      "matches": true,
+      "sameAsPriorBuild": true
+    }
+  ]
+}

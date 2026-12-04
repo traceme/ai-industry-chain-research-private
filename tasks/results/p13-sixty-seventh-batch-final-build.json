@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "date": "2026-10-16",
+  "finalBuildExitCode": 0,
+  "unitTests": 129,
+  "pageChecks": 44,
+  "builtPages": 166,
+  "liveRoutes": 11,
+  "httpEvidence": "tasks/results/p13-sixty-seventh-batch-http.json",
+  "searchEvidence": "tasks/results/p13-sixty-seventh-batch-search.json",
+  "layoutEvidence": "tasks/results/p13-sixty-seventh-batch-layout.json",
+  "buildLog": "/tmp/ai-chain-p13-20261015/batch67-final-build.log",
+  "buildLogSha256": "541f1a28343620d793382f7af2a13d0ced6ce28f707c2233daf795a62c357df7",
+  "files": {
+    "companies/MRVL.md": "b509a9ed8803a6f5cd833ca60924f4d458b44e76b9e10a30674c7aa65306e8ea",
+    "constraints/C02-custom-asic.md": "1e0df57f2dc2be7bb26976cbe430de36d341d13796b7051bc58babaf01e83131",
+    "signals/_evidence-series.md": "3054ebcf421a63812a3dd6a24d1026ddf83be2e73d4a77f88fa291265f7904e7",
+    "signals/_scan-list.md": "b067264a8c11a2ab67c11b9bdfb7043cc265626e151cab5d68e4f47c42c794ca",
+    "signals/_funding-quality.md": "5181a6008a99f43059f33aa6e81b42524c673840a1dcbf6030daea43db85e891",
+    "reviews/2026-10-15-next-phase-review.md": "d2a8e87534e6b8b5d1eb3bda8928ca10024e8c2b9c3b551f550f121fe72675fd",
+    "tasks/results/p13-company-audit.json": "f6a4b5b5d76fbd87c2a61ca35b1f1684feec759c21db350ef7a6bf10a6f2af09",
+    "tasks/results/p13-company-audit.md": "fe5ff7fdfc3d1b695910ccb4e765241a0352a12330bf72fa21128f136007dacf",
+    "docs/NEXT-PHASE.md": "725bfd4d856f56542469dd0b854db497e02c7617d50796f885f5e3bd476dad92",
+    "docs/BRIEF.md": "b6eacc5d51b7ff2f0cc66e451de48764dee6f342a33749643e57e910f7c86522",
+    "docs/PHASE.md": "e1f689d5d4c8d07d2f9a01af8c6063e7af0ea96034a26eb77ab3d89b1f785363",
+    "handoff.md": "403c9bd283883fba89495415b91250befaeef193ec730ffa0cfd0baa1efda188"
+  },
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

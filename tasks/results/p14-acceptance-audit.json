@@ -1,0 +1,96 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T03:50:17.077723+00:00",
+  "status": "progress; published; full goal remains active",
+  "scope": "Local method/classification acceptance and shared-status review; no new market facts",
+  "validation": {
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 184,
+    "HTTPRoutes": 6,
+    "companyClassificationRows": 22,
+    "classificationAndNextInputCells": 66,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "actualPagefindClick": true,
+    "requiredCardFields": 54,
+    "originalInputCodeHashesCurrent": 19,
+    "originalModelArtifactsUnchanged": 8
+  },
+  "coverage": {
+    "companies": 22,
+    "cashFragmentsComputable": 21,
+    "cashFactsMissing": 1,
+    "conditionalValuation": 19,
+    "missingValuationFacts": 3,
+    "operatingDCF": 15,
+    "assetCashExpressions": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "operatingPaths": 79,
+    "annualRows": 790,
+    "finiteExpressionWindows": 28,
+    "actualCurrentPointValues": 0,
+    "nineCardsWithSixFields": 9
+  },
+  "statusCompression": {
+    "previousCharacters": 3109,
+    "currentCharacters": 1421,
+    "previousChanges": 14,
+    "currentChanges": 3,
+    "previousStatusArchive": "docs/archive/weekly-status-through-2026-10-19-before-acceptance.md",
+    "archiveSHA256": "6473d3b5d6befa216d476fed70d793fe695fe4732577b68d0b3278718defee30"
+  },
+  "evidence": [
+    "p14-valuation-acceptance.json",
+    "p14-acceptance-http.json",
+    "p14-acceptance-layout.json",
+    "p14-acceptance-search.json"
+  ],
+  "hashes": {
+    "tasks/p14_valuation_acceptance.py": "dfdfee6f685759ae5422f1863d8bb5c90984084905f5cfc26a5d2e0a8ad3e5fc",
+    "signals/_valuation-readiness.md": "be72d21f9bc46aa56b63600e445aa2edbbd655ddb33ee99768817bc1ec97660f",
+    "signals/_weekly-status.md": "196ccbdc5df17853dd159b5d98bcf84f07179bd2eac7069ece629bd0c6cfb4e6",
+    "docs/archive/weekly-status-through-2026-10-19-before-acceptance.md": "6473d3b5d6befa216d476fed70d793fe695fe4732577b68d0b3278718defee30",
+    "watchlist.md": "1a04624f03e852ef40e739f93ab9e1b5fa347bc35c13e1647d0a0b8d60a26469",
+    "docs/BRIEF.md": "833b9497e6b9153af34fb94f26ec34b47cf4eae08d60966f845411aa979ae766",
+    "docs/PHASE.md": "6b1a6f0c8043b637bfcda6fcda3675083beef7450eff619b9004093c4cebb3d9",
+    "docs/NEXT-PHASE.md": "8f1f50e576921b1c1cbeeace6ff6329c8083663aa972c5d0f0a30823093334fe",
+    "handoff.md": "5367a87231149a0d71a3ce1ac44930e2dfd33e0f19e79ccb60bedf2dbe76548e"
+  },
+  "evidenceHashes": {
+    "p14-valuation-acceptance.json": "d571c2fa6cd64f30248ce02baa2ab8cfbf21e89e5d50fbfab94c4a3d95efb112",
+    "p14-acceptance-http.json": "ea63f460402262c3db2edbdb8500354ac4776778b412db9a5c9d72422cf9e026",
+    "p14-acceptance-layout.json": "745fceda9a495413755491be7979a3e5ce5a268d5e820026e0c7f24a3cde44c0",
+    "p14-acceptance-search.json": "059f04d5a412d2a7ef567ea32045794356a3ea7d1fa0bb32ae073b6770f692ce"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "searchLimitations": {
+    "quotedFullChineseTitle": "No result for quoted 公司现金流与估值核验",
+    "unquotedFullTitle": "Not checked in this turn",
+    "genericChineseQueries": "Broad ranking; target was not among first five for 公司现金流 or 分层验收",
+    "keywordNavigation": "事实输入 returned the target second and its actual result link opened the correct section"
+  },
+  "completionAudit": {
+    "1_disclosures": "Prior official six-node checks and closed high-value gaps retained; future actual reports remain pending. No fresh calendar or market information claimed.",
+    "2_cards": "Nine cards with all six fields checked; strict product/core evidence remains incomplete.",
+    "3_cashValuation": "Explicit 19 conditional/3 missing-fact valuation labels now match artifacts; 79 operating paths,790 annual rows,28 asset-cash windows audited. Full normalized/current valuation remains incomplete.",
+    "4_status": "Shared status reduced from14 to3 change bullets, prior version preserved exactly; four shared main pages and watchlist synchronized, classification page verified live."
+  },
+  "previousGoalTurn": "Progress: CDNS source-bound debt/lease/tax reconciliation and publication; no blocking streak",
+  "thisGoalTurn": "Progress: corrected method acceptance classification, separated facts/judgment/risk and shortened current status; existing financial values unchanged",
+  "nextAction": "Use existing official originals to test BESI tax-arrangement duration/continuation assumptions; distinguish ruling validity from statutory benefit expiry before changing long-term tax. Validate normalization/investment judgments and collect actual scheduled disclosures.",
+  "remaining": {
+    "factual": "Actual receipts/cash scope/current capital where required remain unverified",
+    "analytical": "Normalization, tax-duration assumptions and investment budgets require evidence-based research judgment; not all are waiting for disclosure",
+    "nonGating": "CDNS current operating lease stock does not enter the selected expense-method bridge; underlying risk gap retained"
+  },
+  "modelValuesChanged": false,
+  "stagesRatingsAccessChanged": false,
+  "browserSession": "p14-acceptance closed after terminal confirmation",
+  "legacyFullAcceptance": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "goalComplete": false
+}

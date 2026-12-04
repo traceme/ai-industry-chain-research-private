@@ -1,0 +1,710 @@
+{
+  "passed": true,
+  "checkCount": 176,
+  "checks": [
+    {
+      "name": "protected AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "protected watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "protected docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "protected signals/_scan-list.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C34-optical-dsp.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C31-laser-chips-inp.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C60-chillers.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C68-eda.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C03-server-cpu.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C22-photoresist.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C46-bmc.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C49-power-transformers.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C33-cpo.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C08-memory-interface-chips.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C28-euv-supply-chain-parts.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C12-cowos-soic.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C65-power-ready-campuses.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C13-abf-substrate.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C36-aec-retimer.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C45-mlcc.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C77-planetary-roller-screw.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C07-nand-essd.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C37-connectors-copper-cable.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C09-hbm-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C32-silicon-photonics-tfln.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C57-liquid-cooling.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C10-hbm-materials.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C50-goes-steel.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C69-processor-interface-ip.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C56-china-power-equipment-export.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C83-nearline-hdd.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C63-electrical-contractors.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C24-abf-resin.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/_status.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C05-hbm.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C21-silicon-wafers.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C02-custom-asic.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C25-t-glass.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C19-semiconductor-test.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C61-diesel-generators.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C29-cmp-consumables.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C30-optical-transceivers.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C18-deposition-etch.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C26-ccl-resin-fillers.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C06-dram-cycle.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C55-hvdc.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C54-power-cable-copper.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C82-mass-flow-controller.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C52-power-availability-ipp.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C01-gpu-cuda.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C39-high-end-pcb.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C44-power-semis.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C64-dc-reit.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C58-ups-bbu.md",
+      "passed": true
+    },
+    {
+      "name": "protected constraints/C53-nuclear-fuel.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/TLN.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/ASML.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/6920-T.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/6146-T.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/SNPS.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/MRVL.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/APLD.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/ONTO.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/600089-SS.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/CAMT.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/298040-KS.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/267260-KS.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/NRG.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/AVGO.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/CEG.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/3661-TW.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/WULF.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/VST.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/3443-TW.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/BESI-AS.md",
+      "passed": true
+    },
+    {
+      "name": "protected companies/2330-TW.md",
+      "passed": true
+    },
+    {
+      "name": "source hash q2",
+      "passed": true
+    },
+    {
+      "name": "source hash annual",
+      "passed": true
+    },
+    {
+      "name": "source hash q2Index",
+      "passed": true
+    },
+    {
+      "name": "source hash annualIndex",
+      "passed": true
+    },
+    {
+      "name": "source hash ir",
+      "passed": true
+    },
+    {
+      "name": "source hash market",
+      "passed": true
+    },
+    {
+      "name": "source hash forecast",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Cash paid for interest $ 63,629 $ 55,971",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Cash paid for income taxes, net 333,744 154,807",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Stock-based compensation 285,073 225,938",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Interest income $ 9,937 $ 25,978 $ 28,202 $ 52,200",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Pro forma total revenue $ 1,584,451 $ 1,348,687 $ 3,122,266 $ 2,675,666",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Net cash provided by operating activities 990,711 864,624",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Purchases of property, plant and equipment (101,448) (67,146)",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Purchases of intangible assets (6,975) —",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Operating lease liabilities $ 169,159 $ 136,289",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Total available-for-sale securities $ 80,392 $ 375 $ (540) $ 80,227",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Marketable equity securities 11,165",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Issuance of common stock in a business combination 3,224 902,208",
+      "passed": true
+    },
+    {
+      "name": "q2 source field 275,393,000",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Total long-term debt $ 2,500,000 $ (17,800) $ 2,482,200",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Cash paid in business combinations, net of cash acquired (2,100,292) (122,146)",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Gain on divestitures and investments, net (85,817) (36,654)",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Proceeds from revolving credit facility 600,000 —",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Payments on revolving credit facility (600,000) —",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Proceeds from issuance of common stock 88,840 78,322",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Stock received for payment of employee taxes on vesting of restricted stock (140,722) (94,334)",
+      "passed": true
+    },
+    {
+      "name": "q2 source field Payments for repurchases of common stock (400,006) (525,016)",
+      "passed": true
+    },
+    {
+      "name": "q2 source field no outstanding borrowings under the Credit Facility",
+      "passed": true
+    },
+    {
+      "name": "annual source field Stock-based compensation 455,175 391,219 325,611",
+      "passed": true
+    },
+    {
+      "name": "annual source field Cash paid for interest $ 111,951 $ 43,219 $ 34,934",
+      "passed": true
+    },
+    {
+      "name": "annual source field Total $ 247,367",
+      "passed": true
+    },
+    {
+      "name": "annual source field U.S. Federal $ 76,724",
+      "passed": true
+    },
+    {
+      "name": "annual source field U.S. State & Local 29,980",
+      "passed": true
+    },
+    {
+      "name": "annual source field Foreign 140,663",
+      "passed": true
+    },
+    {
+      "name": "annual source field Interest income $ 101,584 $ 62,484 $ 29,637",
+      "passed": true
+    },
+    {
+      "name": "annual source field Net cash provided by operating activities 1,728,781",
+      "passed": true
+    },
+    {
+      "name": "annual source field Purchases of property, plant and equipment (141,871)",
+      "passed": true
+    },
+    {
+      "name": "annual source field Purchases of intangible assets — — (166)",
+      "passed": true
+    },
+    {
+      "name": "annual source field Accounts payable and accrued liabilities 49,889 41,554",
+      "passed": true
+    },
+    {
+      "name": "annual source field Other long-term liabilities 136,289 108,893",
+      "passed": true
+    },
+    {
+      "name": "annual source field Total lease liabilities $ 186,178 $ 150,447",
+      "passed": true
+    },
+    {
+      "name": "annual source field Operating lease expense $ 70,846",
+      "passed": true
+    },
+    {
+      "name": "annual source field Cash paid for amounts included in the measurement of operating lease liabilities $ 55,244",
+      "passed": true
+    },
+    {
+      "name": "q2Index source field Filing Date 2026-07-29",
+      "passed": true
+    },
+    {
+      "name": "q2Index source field 2026-07-28 17:45:28",
+      "passed": true
+    },
+    {
+      "name": "q2Index source field 2026-06-30",
+      "passed": true
+    },
+    {
+      "name": "annualIndex source field Filing Date 2026-02-19",
+      "passed": true
+    },
+    {
+      "name": "annualIndex source field 2026-02-18 17:45:19",
+      "passed": true
+    },
+    {
+      "name": "annualIndex source field 2025-12-31",
+      "passed": true
+    },
+    {
+      "name": "ir source field $324.38",
+      "passed": true
+    },
+    {
+      "name": "ir source field October 15, 2026 4:00 PM",
+      "passed": true
+    },
+    {
+      "name": "ir source field October 26, 2026",
+      "passed": true
+    },
+    {
+      "name": "market source field 324.38",
+      "passed": true
+    },
+    {
+      "name": "market source field 89.33B",
+      "passed": true
+    },
+    {
+      "name": "market source field 90.45B",
+      "passed": true
+    },
+    {
+      "name": "market source field 65.50",
+      "passed": true
+    },
+    {
+      "name": "market source field 1.53B",
+      "passed": true
+    },
+    {
+      "name": "market source field 2.65B",
+      "passed": true
+    },
+    {
+      "name": "market source field Oct 15, 2026, 4:00 PM EDT",
+      "passed": true
+    },
+    {
+      "name": "forecast source field 13.51%",
+      "passed": true
+    },
+    {
+      "name": "forecast source field 7.18B",
+      "passed": true
+    },
+    {
+      "name": "forecast source field 6.32B",
+      "passed": true
+    },
+    {
+      "name": "forecast source field Oct 7, 2026",
+      "passed": true
+    },
+    {
+      "name": "forecast source field EPS and Forward PE are based on non-GAAP adjusted numbers",
+      "passed": true
+    },
+    {
+      "name": "TTM ocf",
+      "passed": true
+    },
+    {
+      "name": "TTM ppe",
+      "passed": true
+    },
+    {
+      "name": "TTM intangibles",
+      "passed": true
+    },
+    {
+      "name": "TTM sbc",
+      "passed": true
+    },
+    {
+      "name": "TTM cashInterest",
+      "passed": true
+    },
+    {
+      "name": "TTM cashTax",
+      "passed": true
+    },
+    {
+      "name": "TTM interestIncomeAccrued",
+      "passed": true
+    },
+    {
+      "name": "TTM FCF",
+      "passed": true
+    },
+    {
+      "name": "SBC proxy",
+      "passed": true
+    },
+    {
+      "name": "price share arithmetic",
+      "passed": true
+    },
+    {
+      "name": "EV arithmetic",
+      "passed": true
+    },
+    {
+      "name": "net debt reproduction",
+      "passed": true
+    },
+    {
+      "name": "CAP residual 10月8日冻结快照",
+      "passed": true
+    },
+    {
+      "name": "CAP residual 10月14日已发布快照",
+      "passed": true
+    },
+    {
+      "name": "CAP residual 10月15日固定参数行情更新",
+      "passed": true
+    },
+    {
+      "name": "CAP residual 10月15日当前参数复核：共识g未变，f仍为冻结代理",
+      "passed": true
+    },
+    {
+      "name": "prior CDNS research unchanged",
+      "passed": true
+    },
+    {
+      "name": "published computed value 89,331.98134",
+      "passed": true
+    },
+    {
+      "name": "published computed value 90,373.73834",
+      "passed": true
+    },
+    {
+      "name": "published computed value 1,157.410",
+      "passed": true
+    },
+    {
+      "name": "published computed value 426.304",
+      "passed": true
+    },
+    {
+      "name": "published computed value 18.1297",
+      "passed": true
+    },
+    {
+      "name": "full acceptance remains incomplete",
+      "passed": true
+    },
+    {
+      "name": "all 22 remain accurately incomplete",
+      "passed": true
+    }
+  ]
+}

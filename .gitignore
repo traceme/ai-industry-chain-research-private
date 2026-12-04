@@ -1,0 +1,57 @@
+site/node_modules/
+site/dist/
+site/.astro/
+
+# 本机缓存与 Python 运行环境
+.DS_Store
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+
+# 本地凭证配置；示例文件可以入库
+.env
+.env.*
+!.env.example
+!.env.sample
+
+# 付费资料原件不入库（2026-10-09）
+sources/inbox/paid/*
+!sources/inbox/paid/README.md
+
+# 可复现的分享压缩包；PNG与排版源码已入库
+/artifacts/ai-industry-brief-v1.zip
+
+/artifacts/ai-industry-brief-v2.zip
+/artifacts/ai-industry-brief-v2-mobile.zip
+
+# V3分享包由已核验PNG与离线阅读器重建
+/artifacts/ai-industry-brief-v3.zip
+/artifacts/ai-industry-brief-v3-mobile.zip
+
+/artifacts/ai-industry-brief-v4.zip
+/artifacts/ai-industry-brief-v4-mobile.zip
+
+/artifacts/ai-industry-brief-v5.zip
+/artifacts/ai-industry-brief-v5-mobile.zip
+
+# 可从固定输入完整重建的研究查询库
+/var/research/
+
+# Local development-assistant configuration and session records
+.claude/
+.codex/
+.agents/
+AGENTS.md
+CLAUDE.md
+CLAUDE.local.md
+AGENTS.override.md
+.mcp.json
+.codexrc*
+.clauderc*
+*.jsonl
+/tasks/prompts/
+/tasks/templates/
+/tasks/dispatch.py
+/tasks/watch.py

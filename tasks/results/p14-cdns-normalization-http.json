@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:47:58.201784+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "52e81b62027595e10c708a4a014bb0489c0352b936d89bf748a72ab2be5d8f72"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "7fa980b21214122241daf879a13029db2568356ce301fb2c6cd0ad6c2e2e5e6e"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "7b652f2e374b0bf1dc1436f41b47c94be9e414e50bdd42990f9c82151f9eacdc"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "00a7a64b8976c2c70e6866edd9a92bd9b2a9753594faf6017710e0ed49b17b0b"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2d12a355fa353397b08d0958e15685bf821e2cbb32f1ff61c9c4c2c419141b0e"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "e71fab582cdcd480a561dcd4fc37af7da560f6c817472252b640e9e620e21807"
+    },
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "ef2142995665624794dbfbe4ed72e3c27ca23f4cbfe8e27c9578273fea519ca1"
+    },
+    {
+      "route": "/reviews/2026-10-18-cdns-reinvestment-valuation/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9f22639ed8cecb7ff10ac32c63db95e021c02bccb3fe0007d78d8180f770a7ff"
+    },
+    {
+      "route": "/reviews/2026-10-19-cdns-normalized-maintenance/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "eea4840f1c3c61ddf497c886b2500853d8707cfa5e2cb27d47075761e4133178"
+    }
+  ],
+  "reportTables": 4,
+  "reportNumericCellsMatched": 33,
+  "operatingValueMatched": true,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalRows": 19,
+  "missingValuationRows": 3,
+  "workingBases": [
+    "BESI",
+    "DISCO",
+    "CDNS"
+  ],
+  "currentFairValueClaimed": false
+}

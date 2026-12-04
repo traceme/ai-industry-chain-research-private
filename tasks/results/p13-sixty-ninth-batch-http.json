@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/ASML/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "EUV机型收入与Intel验收复核",
+        "11,602.7",
+        "交付与现场验收分开"
+      ],
+      "sha256": "211711cbb3d45624ef838d1d1fecfed248092a933b9833e543026699374af8e5"
+    },
+    {
+      "route": "/c/C16/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Intel EXE:5200B单机认证",
+        "精确日未知",
+        "2025年12月"
+      ],
+      "sha256": "582f6bc9eceede96ac9caf25e31c3da8904d63a98cb95f2deb51a93eb843c905"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十九批",
+        "Intel单机SAT"
+      ],
+      "sha256": "e35874111e1aa7b98b006264002e0c33a96289a02265a9ee381a6ff2ab727913"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十九批历史节点补核"
+      ],
+      "sha256": "569f8b109e38174fd3bac37ce247c8973ce0c7aeddbfedd687e9dedbdf4519f6"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "4f2927f1a5f4cddaa07b124c07c98c914cf7a40bfa61e9784d2f4f306a50ca96"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "c57ca205163ce7ca44da8f0dcee7a6dbd4436333b0aa6b6d8d41818461869ef2"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "0ae39c83bdfe5657c6424c69dae5839e5be3e01f4c7f8654abc0306bbf6d6707"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十九批"
+      ],
+      "sha256": "9512035f25d327d6868670ad19575e54b6966615a4a34a37457cbf03e170b79d"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十九批：EUV机型与验收节点补正"
+      ],
+      "sha256": "5655efab91249d784772047cde98840012a1bda42d4cd0ee848827d124233ced"
+    }
+  ]
+}

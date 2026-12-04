@@ -1,0 +1,33 @@
+---
+import Base from '../../layouts/Base.astro';
+import DecisionNav from '../../components/DecisionNav.astro';
+import { loadKnowledgeBase } from '../../lib/load';
+import { loadGuide } from '../../lib/load-guide';
+import { loadOutlook } from '../../lib/load-outlook';
+const reviews = loadKnowledgeBase().reviews;
+const guide = loadGuide();
+const outlook = loadOutlook();
+const ledger = reviews.find(review => review.slug === '_candidates');
+const featured = [...new Set([guide.review, ...outlook.cases.map(c => c.slug)])].flatMap(slug => reviews.filter(r => r.slug === slug));
+const archive = reviews.filter(r => r !== ledger && !featured.includes(r)).sort((a, b) => (b.date ?? '').localeCompare(a.date ?? ''));
+---
+<Base title="历史复盘目录" active="/evidence/" wide><div class="decision">
+<header><p class="kicker">研究归档</p><h1>先读当前结论，再查历史依据。</h1><p>同一对象可能有多轮复核。各记录保留原日期和观察窗口，旧结论不自动代表当前判断。</p></header><DecisionNav active="/evidence/" />
+<section><h2>重点阅读</h2><ul class="archive-list">{featured.map(review => <li><time>{review.date}</time><a href={`/reviews/${review.slug}/`}>{review.title}</a></li>)}</ul></section>
+<section class="decision-section"><h2>查找历史记录</h2><form class="decision-filters" data-review-search role="search"><label>标题或日期<input type="search" name="query" placeholder="例如：IREN、过滤、2026-11" /></label><button type="reset">重置</button><output data-review-count aria-live="polite">{archive.length}份归档</output></form>
+<details class="fold-section" id="all-reviews"><summary>展开全部历史复盘与候选评估</summary><ul class="archive-list">{archive.map(review => <li data-review data-query={`${review.title} ${review.date} ${review.slug}`.toLowerCase()}><time>{review.date ?? '日期未填'}</time><a href={`/reviews/${review.slug}/`}>{review.title}</a></li>)}</ul><p data-review-empty hidden>没有匹配记录。请更换关键词。</p></details>
+{ledger && <p><a href={`/reviews/${ledger.slug}/`}>候选账本：保留、否定与复核条件</a></p>}
+</section></div></Base>
+<script>
+ const form = document.querySelector<HTMLFormElement>('[data-review-search]')!;
+ const input = form.querySelector<HTMLInputElement>('input')!;
+ const records = [...document.querySelectorAll<HTMLElement>('[data-review]')];
+ function apply() {
+   const query = input.value.trim().toLowerCase(); let count = 0;
+   for (const record of records) { record.hidden = !!query && !record.dataset.query?.includes(query); if (!record.hidden) count++; }
+   document.querySelector('[data-review-count]')!.textContent = `${count} / ${records.length}份归档`;
+   document.querySelector<HTMLElement>('[data-review-empty]')!.hidden = count !== 0;
+   if (query) document.querySelector<HTMLDetailsElement>('#all-reviews')!.open = true;
+ }
+ input.addEventListener('input', apply); form.addEventListener('submit', e => e.preventDefault()); form.addEventListener('reset', () => setTimeout(apply));
+</script>

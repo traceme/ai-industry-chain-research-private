@@ -1,0 +1,121 @@
+{
+  "asOf": "2026-10-15",
+  "accessResults": [
+    {
+      "key": "guc-index",
+      "url": "https://www.guc-asic.com/en/investor/financial",
+      "classification": "privacy_overlay_not_financial_source"
+    },
+    {
+      "key": "alchip-index",
+      "url": "https://www.alchip.com/en/Investors/financials/report",
+      "classification": "privacy_overlay_not_financial_source"
+    },
+    {
+      "key": "tbea-index",
+      "url": "https://www.tbea.com/investor.html",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "onto-index",
+      "url": "https://investors.ontoinnovation.com/financials/quarterly-results/default.aspx",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "guc-q2-management",
+      "url": "https://www.guc-asic.com/upload/2026_07_30/8_20260730150614vk7g0sPpn4.pdf",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "guc-q1-management",
+      "url": "https://www.guc-asic.com/upload/2026_04_30/8_20260430170804zqdqffIba1.pdf",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "alchip-q2",
+      "url": "https://www.alchip.com/upload/2026_08_20/3_20260820142747byzwj5qm60.pdf",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "alchip-fy25",
+      "url": "https://www.alchip.com/upload/2026_03_13/3_20260313132602g9r1x7xce0.pdf",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "onto-q2-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "onto-q2-release",
+      "url": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2026-Second-Quarter-Results/default.aspx",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "onto-q1-release",
+      "url": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2026-First-Quarter-Results/default.aspx",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "onto-q425-release",
+      "url": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2025-Fourth-Quarter-Results/default.aspx",
+      "classification": "404_not_financial_source"
+    },
+    {
+      "key": "onto-q325-release",
+      "url": "https://investors.ontoinnovation.com/news/news-details/2025/Onto-Innovation-Reports-2025-Third-Quarter-Results/default.aspx",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "onto-fy25-jina",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526143707/onto_annualreport_2026.pdf",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "onto-rigaku-close",
+      "url": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Completes-Strategic-Investment-in-Rigaku-Holdings-Corporation/default.aspx",
+      "classification": "body_candidate"
+    },
+    {
+      "key": "alchip-q2-release",
+      "url": "https://www.alchip.com/en/Newsroom/Alchip_2026_Q2_financial_results",
+      "classification": "privacy_overlay_not_financial_source"
+    },
+    {
+      "key": "guc-statistics",
+      "url": "https://stockanalysis.com/quote/tpe/3443/statistics/",
+      "classification": "access_challenge"
+    },
+    {
+      "key": "guc-forecast",
+      "url": "https://stockanalysis.com/quote/tpe/3443/forecast/",
+      "classification": "access_challenge"
+    },
+    {
+      "key": "alchip-statistics",
+      "url": "https://stockanalysis.com/quote/tpe/3661/statistics/",
+      "classification": "access_challenge"
+    },
+    {
+      "key": "alchip-forecast",
+      "url": "https://stockanalysis.com/quote/tpe/3661/forecast/",
+      "classification": "access_challenge"
+    },
+    {
+      "key": "tbea-statistics",
+      "url": "https://stockanalysis.com/quote/sha/600089/statistics/",
+      "classification": "access_challenge"
+    },
+    {
+      "key": "onto-statistics",
+      "url": "https://stockanalysis.com/stocks/onto/statistics/",
+      "classification": "access_challenge"
+    },
+    {
+      "key": "onto-forecast",
+      "url": "https://stockanalysis.com/stocks/onto/forecast/",
+      "classification": "access_challenge"
+    }
+  ],
+  "note": "候选正文不自动算验证通过；公开行情网页回退证据见batch9财务JSON。"
+}

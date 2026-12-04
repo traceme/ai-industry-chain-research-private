@@ -1,0 +1,19 @@
+{
+  "retrieved_date": "2026-10-23",
+  "source": "https://www.sec.gov/Archives/edgar/data/1817652/000181765226000005/13F-Q22026_XML.xml",
+  "retrieval": "SEC原文经Jina Reader取得；XML从返回正文提取，非直接HTTP原始字节",
+  "artifacts": [
+    {
+      "path": "cover-via-jina.txt",
+      "sha256": "743a98e68decf270a06d30a567704cd807e036076be6ef5f5cd382215d59633e"
+    },
+    {
+      "path": "index-via-jina.txt",
+      "sha256": "cdcdaaebf7499684e31461bcfe85390f9fba0bee85f1eeb4550c501cd978aae9"
+    },
+    {
+      "path": "information-table.xml",
+      "sha256": "f102760308cf708b102ba2b30c0f79b33870816ca261acf8bfe7d12c42e2a9fb"
+    }
+  ]
+}

@@ -1,0 +1,316 @@
+{
+  "asOf": "2026-10-16",
+  "sources": {
+    "annual": {
+      "url": "https://ourbrand.asml.com/m/71076aaad607de4d/original/asml-2025-annual-report-based-on-us-gaap.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch43-asml-fy25-usgaap.pdf",
+      "sha256": "add58be9d9822ca12584b63c55c089b36e1ae5bf7a1825ebf1d1572628f2c52c",
+      "accessDate": "2026-10-16",
+      "method": "official PDF direct",
+      "publicationDate": "2026-02-25",
+      "reportPeriod": "2025-12-31",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch43-asml-fy25-usgaap-layout.txt",
+      "textSha256": "682159237ebdd1ef61b23d78da298d3ccf4241434cf2a24d180027008891a4c2",
+      "visualPages": [
+        284,
+        286
+      ],
+      "contentVerified": true,
+      "nature": "集团US GAAP年度实绩与收入确认政策；本批复读缓存并目视两页",
+      "independence": "Intel与ASML为交易双方各自披露；ASML电话稿和演示稿同源，不作三个独立验收事件"
+    },
+    "call": {
+      "url": "https://ourbrand.asml.com/m/285dcba22c2bf203/original/2026_01_28-ASML-Transcript-investor-call-Q4-2025.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch69-asml-q425-call.pdf",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch69-asml-q425-call.txt",
+      "publicationDate": "2026-01-28",
+      "eventPeriod": "2025-12",
+      "visualPages": [
+        4
+      ],
+      "nature": "供应商明确确认Intel认证验收；未来量产为计划",
+      "sha256": "c5d5096b3e692fb9e00a48ef14947d33cb04ab5b3a66fb74e820de364bd654be",
+      "accessDate": "2026-10-16",
+      "independence": "Intel与ASML为交易双方各自披露；ASML电话稿和演示稿同源，不作三个独立验收事件",
+      "textSha256": "14e5116c223692d483e47f56bdda7f0eed9e2ed2810aa2c0c5a8339e6d86af37"
+    },
+    "deck": {
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/a2026_01x28xpresentation.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch69-asml-q425-deck.txt",
+      "publicationDate": "2026-01-28",
+      "eventPeriod": "FY2025",
+      "nature": "发行人向SEC提交演示稿；完成首台EXE:5200B的SAT后确认收入",
+      "sha256": "f4b386db437a4d5b709e9aa09ed439a4d6b907507a5be060dab91e33b92bec38",
+      "accessDate": "2026-10-16",
+      "independence": "Intel与ASML为交易双方各自披露；ASML电话稿和演示稿同源，不作三个独立验收事件"
+    },
+    "intel": {
+      "url": "https://community.intel.com/t5/Blogs/Intel-Foundry/Systems-Foundry-for-the-AI-Era/How-Collaboration-in-High-NA-EUV-and-Transistor-R-D-Are-Shaping/post/1730050?profile.language=zh-CN",
+      "path": "/tmp/ai-chain-p13-20261015/batch69-intel-web.txt",
+      "publicationDate": "2025-12-15",
+      "eventPeriod": "截至2025-12-15",
+      "nature": "Intel员工在官方Foundry栏目发布的客户历史说明；仅原文验收测试里程碑",
+      "retrievalLimitation": "网页阅读器返回历史正文、标抓取两周前；本次Jina两种URL均404，当前页面可访问性未通过，不声称新下载到实时正文",
+      "sha256": "04c918194bc6f591eaf6d1f54bba55c5a1f5e84cb86c87b24092c07f2461d9fa",
+      "accessDate": "2026-10-16",
+      "independence": "Intel与ASML为交易双方各自披露；ASML电话稿和演示稿同源，不作三个独立验收事件"
+    },
+    "annual24": {
+      "url": "https://ourbrand.asml.com/m/79d325b168e0fd7e/original/2024-Annual-Report-based-on-US-GAAP.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch69-asml-fy24.pdf",
+      "sha256": "24570fe735f00c8c8b3305568c1b343be9051626ca04a465e8f505d2b97726a8",
+      "accessDate": "2026-10-16",
+      "reportPeriod": "2024-12-31",
+      "publicationDate": null,
+      "nature": "年度US GAAP报告；本批未另核具体发布日，只交叉核对2023零EXE与NXE数量",
+      "visualPages": [
+        57
+      ]
+    }
+  },
+  "sourceBindings": [
+    {
+      "source": "call",
+      "claim": "Intel认证验收月份",
+      "raw": "Intel announced last month the qualification and acceptance of their EXE:5200B system"
+    },
+    {
+      "source": "deck",
+      "claim": "首台SAT后收入确认",
+      "raw": "Revenue recognition on the first EXE:5200B system after completion of Site Acceptance Test"
+    },
+    {
+      "source": "intel",
+      "claim": "客户原文仅称验收测试里程碑",
+      "raw": "reached the milestone of “acceptance testing”"
+    },
+    {
+      "source": "intel",
+      "claim": "设备表现175片每小时",
+      "raw": "175 wafers per hour"
+    },
+    {
+      "source": "intel",
+      "claim": "设备表现套刻0.7纳米",
+      "raw": "0.7"
+    },
+    {
+      "source": "annual",
+      "claim": "成熟机型交付确认",
+      "raw": "for which customer acceptance at FAT is proven, will occur upon delivery of the system."
+    },
+    {
+      "source": "annual",
+      "claim": "未验证机型SAT确认",
+      "raw": "will occur after successful installation upon customer acceptance of the system at SAT."
+    },
+    {
+      "source": "annual",
+      "claim": "EXE年度数量及收入",
+      "raw": "EXE                                      —                  —                      2           465.0           4         1,156.9      The majority of our customer contracts result in both asset and liability positions. At the end of each reporting period,"
+    },
+    {
+      "source": "annual",
+      "claim": "NXE年度数量及收入",
+      "raw": "NXE                                      53           9,124.0                    42          7,856.4          44       10,445.8       these positions are netted on a contract basis and presented as either an asset or a liability in the Consolidated"
+    },
+    {
+      "source": "annual24",
+      "claim": "2023零EXE明示",
+      "raw": "0 EXE and 53 NXE systems in 2023"
+    }
+  ],
+  "annualSeries": [
+    {
+      "year": 2023,
+      "nxeUnits": 53,
+      "nxeRevenue": "9124.0",
+      "exeUnits": 0,
+      "exeRevenue": "0",
+      "exeZeroBasis": "报表破折号且2024年报明示2023年0台",
+      "euvUnits": 53,
+      "euvRevenue": "9124.0",
+      "nxeRevenuePerRecognizedUnit": "172.1509433962264150943396226",
+      "exeRevenuePerRecognizedUnit": null
+    },
+    {
+      "year": 2024,
+      "nxeUnits": 42,
+      "nxeRevenue": "7856.4",
+      "exeUnits": 2,
+      "exeRevenue": "465.0",
+      "exeZeroBasis": null,
+      "euvUnits": 44,
+      "euvRevenue": "8321.4",
+      "nxeRevenuePerRecognizedUnit": "187.0571428571428571428571429",
+      "exeRevenuePerRecognizedUnit": "232.5"
+    },
+    {
+      "year": 2025,
+      "nxeUnits": 44,
+      "nxeRevenue": "10445.8",
+      "exeUnits": 4,
+      "exeRevenue": "1156.9",
+      "exeZeroBasis": null,
+      "euvUnits": 48,
+      "euvRevenue": "11602.7",
+      "nxeRevenuePerRecognizedUnit": "237.4045454545454545454545455",
+      "exeRevenuePerRecognizedUnit": "289.225"
+    }
+  ],
+  "units": "系统收入百万欧元，数量为确认收入台数；非出货/验收/净价",
+  "customerNode": {
+    "customer": "Intel",
+    "model": "TWINSCAN EXE:5200B",
+    "eventMonth": "2025-12",
+    "exactAcceptanceDay": null,
+    "acceptanceConfirmed": true,
+    "acceptanceBasis": "ASML 2026-01-28明确称上月Intel认证验收；FY2025首台SAT后确认收入；客户12-15仅称验收测试里程碑",
+    "cashReceived": null,
+    "independentEventCount": 1,
+    "threePeriodAcceptanceSeriesComplete": false
+  },
+  "limitations": [
+    "年报三期收入确认序列不是三期客户验收/回款",
+    "收入均额受产品组合、选件及确认时点影响，不作同规格净价",
+    "175片/小时与0.7纳米为客户设备表现描述，曝光剂量/完整测试条件和连续生产良率缺",
+    "Intel历史正文取得受迁移影响，保留来源限制",
+    "同客户单机节点不代表全行业缓解或所有客户合格供给"
+  ],
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "publicationVerified": true,
+  "changedFiles": [
+    "companies/ASML.md",
+    "constraints/C16-euv-lithography.md",
+    "signals/_evidence-series.md",
+    "signals/_scan-list.md",
+    "reviews/2026-10-15-next-phase-review.md",
+    "tasks/results/p13-company-audit.json",
+    "tasks/results/p13-company-audit.md",
+    "docs/NEXT-PHASE.md",
+    "docs/BRIEF.md",
+    "docs/PHASE.md",
+    "handoff.md",
+    "site/src/lib/kb.ts",
+    "site/tests/kb.test.mjs"
+  ],
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "signals/2026-10-15-scan-a.md": "59f64cc7bb73b45e47f91977b988f87c94784eda0613ab71a6c342872a4511e9",
+    "signals/2026-10-15-scan-b.md": "06e9c46465f43442dca8bd0c1fa26ad638a83e9401d1e3120e51f4fad4bfc5b3",
+    "companies/TLN.md": "bc0e80b880ca40b2f44f4b134169aacd4b605165ee3fd505d7b71c96ac88cfd0",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336",
+    "companies/SNPS.md": "390fda058e5178de604c5ed838bd4f38c3df4293c505c774f6cc68f3e8dbf0f1",
+    "companies/CDNS.md": "1e92d6797faf3201b23dc03b14e4913b7310bf4fdb50edd54850bc67d79f7b9f",
+    "companies/MRVL.md": "b509a9ed8803a6f5cd833ca60924f4d458b44e76b9e10a30674c7aa65306e8ea",
+    "companies/APLD.md": "beaf8ad70a6fedbea347ec4337c709d08ccf51b89393a596a1f6a084f57366e6",
+    "companies/ONTO.md": "f44b2330c464ee742cf420af9dd88bd3478536f28c592c65db18859f4fa8871b",
+    "companies/600089-SS.md": "6a11d4b50b9dece840eaa9761ff1a75675fb975384cf0cd97324cf3e73367ace",
+    "companies/CAMT.md": "fa92d2d860dbac6c29ddc32c84e25a593fc1e01590cd6d49540e70123eec2324",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "0115ec615d1e09c9617b0066e67da33d17e6e185a98c5d9037dd2feacd8e73bc",
+    "companies/AVGO.md": "d37c0d303fa9fdb3517d22371053b0b10ed012295e5fcf54d7df9817210f7810",
+    "companies/CEG.md": "b29ef9af68fb4e2ca0d9a1f4fefb981455e5d8c77880bb2e07b03f20055cb3dc",
+    "companies/3661-TW.md": "7311478c67789569f32e1dcaab7087705c20103ccb15f4b09f66b2c90aa26476",
+    "companies/WULF.md": "c5cf4117cc905135211bf4f1769ac89af05fec570a2681eb86258b94dfa29974",
+    "companies/VST.md": "03b25798565a53bf5bd9a1cc163a5e17e85d7c2f706ab8a2fd0ac0566e65d350",
+    "companies/3443-TW.md": "ad648d4f3dbac088a0962487667a5fde25e378cd18d0fb6dec413ad30e0f58c7",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "e130a37c55aa273e23341c907e8d85771cd6ab7d0be3f9deaba4cd71799ba05a",
+    "constraints/C11-leading-edge-foundry.md": "2d4b8fc4bc9984c3e979e2034b965a817c334d96983ed7bf71f955ead0f62332",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "eb1ab465c6f04523ec764a0253fdcde270acbf040c98364c678bc62b4df4b364",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "4dc245c7facf49a222797dd4ab2940efd14fd0a7e19d08ac265e7325ea01fc72",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "144d1503a5917df0d2d5e052c69ecb94511b2fc6eee5f5781fb37e8f6afab76c",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "d7e8d6a5c77f15d3bb8e52287116ed545fc627fd8d0eb3fff7bf4d675de5524e",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "1e0df57f2dc2be7bb26976cbe430de36d341d13796b7051bc58babaf01e83131",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "e72830da4d9f53fb21bf239c5ad69b05a5ed9da3ad1156cf155a48acc53e6eaa",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6"
+  },
+  "nodeCorrection": {
+    "previous": "| 客户认证 | 未知 | 未知 | 未知 | 「技术替代风险」有 Intel 部分层量产，但未单列设备客户认证／验收文件及完成日期，不从量产记录补推认证节点。 |",
+    "current": "| 客户认证 | 已发生 | 2025年12月：Intel EXE:5200B单机认证／现场验收；精确日未知，其他客户与机型不外推。 | 验收 | [ASML 2026-01-28电话会稿](https://ourbrand.asml.com/m/285dcba22c2bf203/original/2026_01_28-ASML-Transcript-investor-call-Q4-2025.pdf)第4页明确上月Intel认证验收；[同日演示稿](https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/a2026_01x28xpresentation.htm)第7页列首台SAT后确认收入。客户历史文章及访问限制见本批补记。 |",
+    "reason": "新增明确验收完成依据；非依据量产反推认证，非阶段变更"
+  },
+  "evidenceSummaryCorrection": {
+    "previous": "| C16 EUV | 系统验收、服务升级、预收与现金兑现；NXE／EXE 分拆待补 | 三季集团／服务及EUV销售已补；产品出货/逐台验收未完成 | 订单延期、同规格净价下降；下次客户及供应链核验 |",
+    "current": "| C16 EUV | 系统验收、服务升级、预收与现金兑现；当期逐台与回款待补 | 三年NXE／EXE确认收入和Intel单机SAT已补；当期逐台验收／产品回款仍缺 | 收入、交付与SAT分别核对；下一客户公告及实际季报 |"
+  },
+  "scanUpdates": {
+    "C16-1": {
+      "previousReading": "【事实／实绩】2026Q3集团收入116.620亿欧元、服务及升级32.888亿、毛利率57.5%；【指引】Q4收入142–152亿、服务约37亿，2026全年440–450亿；EUV全年增速>45%为指引。未取NXE/EXE出货和收入确认的完整分拆，不以集团系统台数替代（来源：https://www.investor.asml.com/static-files/7ec38683-352c-4cc9-923e-c2af8199e876，2026-10-14；金额精度见companies/ASML.md）",
+      "reading": "【第六十九批补核2026-10-16】2023/24/25年度NXE确认53/42/44台、EXE0/2/4台；产品收入分拆见ASML补记。年报FAT/SAT条件不同，确认台数不作当季现场验收；同机净价和回款仍缺。来源：https://ourbrand.asml.com/m/71076aaad607de4d/original/asml-2025-annual-report-based-on-us-gaap.pdf第284/286页（2026-02-25）。",
+      "date": "2026Q3；发布 2026-10-14；核验 2026-10-15",
+      "status": "部分读数"
+    },
+    "C16-3": {
+      "previousReading": "【事实／供应商陈述】ASML称Intel继续High-NA量产并增层；转述Samsung计划2028量产、TSMC约2030。具名采用层数、良率、吞吐的可比验收实绩仍未取；客户原文尚待交叉验证，不算三份独立证据（来源：https://www.investor.asml.com/static-files/7ec38683-352c-4cc9-923e-c2af8199e876，2026-10-14）",
+      "reading": "【第六十九批历史节点补核2026-10-16】ASML 2026-01-28电话会明确Intel上月EXE:5200B认证验收，同日演示稿列首台SAT后确认收入；节点限定2025年12月，精确日未知，不当本周新增或三期验收。客户12-15文章只有验收测试里程碑，当前Jina404限制保留。来源：https://ourbrand.asml.com/m/285dcba22c2bf203/original/2026_01_28-ASML-Transcript-investor-call-Q4-2025.pdf第4页、https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/a2026_01x28xpresentation.htm第7页；同公司材料不作独立事件。",
+      "date": "发布 2026-10-14；核验 2026-10-15",
+      "status": "部分读数"
+    }
+  },
+  "engineeringFix": {
+    "symptom": "研究正文的相对公司Markdown链接渲染为无href文本",
+    "cause": "sourceLink未映射companies目录",
+    "fix": "保留公司文件名与章节锚点映射至/companies/路由；知识库原文不改",
+    "regression": "site/tests/kb.test.mjs：约束、信号、复盘三种来源及公司互链",
+    "beforeLog": "/tmp/ai-chain-p13-20261015/batch69-link-before.log"
+  }
+}

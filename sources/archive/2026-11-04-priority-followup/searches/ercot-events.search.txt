@@ -1,0 +1,310 @@
+Title: VOLTAGE AND FREQUENCY RIDE-THROUGH
+URL: https://www.ercot.com/files/docs/2026/09/04/4-Voltage-and-Frequency-Ride-through-for-large-computational-loads-State-of-the-Art.pdf
+Published: N/A
+Author: Hatfield, Laura Emily
+Highlights:
+### VOLTAGE AND FREQUENCY RIDE-THROUGH
+
+### FOR LARGE COMPUTATIONAL LOADS
+
+Ryan Elliott and Matthew Reno
+
+##### State of the Art
+
+Electric Power Systems Research
+
+September 14, 2026
+
+• Background 
+• Enabling Technologies for Voltage Ride-Through ▪
+
+...
+
+• Frequency Ride-Through for Large Computational Loads
+
+...
+
+• ERCOT identified 26 events between 2023–2025 in which large computational loads tripped during routine voltage disturbances. ▪ These events are becoming more frequent and more severe. 
+• On July 22, 2026, a single line fault in northern Virginia caused ~3.8 GW of data center load to disconnect from PJM within seconds. 
+• Under stressed system conditions, sudden load loss of this magnitude could trigger cascading trips across the system. 
+• Today we'll survey technologies that enable data centers to ride through such events.
+
+...
+
+TECHNOLOGY COMPARISON PREVIEW • Estimated one-time costs to achieve NOGRR 282 ride-through compliance for a 100 MW facility.
+
+...
+
+• Between 2023–2025, ERCOT identified 26 events in which large computational loads tripped during routine voltage disturbances that the grid was designed to handle.
+
+• NOGRR 282 establishes ride-through requirements to prevent large computational loads from amplifying routine disturbances into system-wide events.
+
+...
+
+Available here.
+
+NOGRR 282 REQUIREMENTS AT A GLANCE • Voltage: Ride through all voltages ≤ 1.20 pu for the specified duration; return to 90% of pre-fault demand within 2 seconds.
+
+• Frequency: Remain connected between 57.5–63.0 Hz; maintain consumption within 10% of pre-disturbance level.
+
+Frequency (f) in (Hz)
+
+Minimum Ride-Through Time (seconds)
+
+f > 63.0 May ride-through or trip 
+61.2 < f ≤ 63.0 299 
+58.8 ≤ f ≤ 61.2 continuous 
+57.5 ≤ f < 58.8 299 
+f < 57.5 May ride-through or trip 
+
+Root-Mean-Square Voltage (p.u. of nominal)
+
+Minimum Ride-Through 
+Time (seconds) 
+V > 1.20 May ride-through or trip 
+1.10 < V ≤ 1.20 1.0 
+0.90 ≤ V ≤ 1.10 Continuous 
+0.80 ≤ V < 0.90 2.0 
+0.50 ≤ V < 0.80 0.5 
+0.35 ≤ V < 0.50 0.25 
+V < 0.35 0.15
+
+---
+
+Title: QSA Results and Large Load
+URL: https://www.ercot.com/files/docs/2026/09/16/QSA-Results-and-Large-Load-IROL-Mitigation-Plans_final.pdf
+Published: N/A
+Author: Patrick Gravois
+Highlights:
+### QSA Results and Large Load
+
+### IROL Mitigation Plans
+
+Patrick Gravois Principal Operations Engineer
+
+ERCOT LLWG September 17, 2026 Key Takeaways
+
+• ERCOT Operations has developed 3 Mitigation Plans for identified Large Load IROL groups based on 2026 Q4 QSA results. LL consumption has not yet reached a level in which Mitigation Plans are active.
+
+...
+
+##### PUBLIC Reliability Concern of Large Load Ride-Through
+
+• System fault occurs and Large Computational Loads w/o ride through capability trip or transfer load to backup generation 
+• This large amount of customer-initiated load reduction causes high system frequency and overvoltage conditions 
+
+Reliability Concern
+
+• ERCOT identified that 3,200 MW of Load loss results in frequency overshoot to 60.4 HZ under certain system conditions. 
+• System frequency of 60.4 Hz leads to potential cascading outages and frequency instability 
+
+Frequency Limit
+
+• ERCOT performs VRT assessment for Large Loads in each QSA 
+• Assessment identifies trip groups in which a single voltage disturbance may cause >3,200 MW of Load loss from LLs 
+• IROLs and Mitigation Plans developed for identified LL trip groups
+
+...
+
+##### QSA / Large Load VRT Assessment Overview
+
+#### Study Case
+
+• Approved DWG 2029 HRML case with 2026 Q4 transmission and generation condition
+
+#### CTGs
+
+• 4-cycle 3P fault applied to 147 buses (345kV) • 6-cycle 3P fault applied to 19 buses (138 kV)
+
+#### Large Loads included in case
+
+• 11 planned LLs with 2675 expected MW per LCP was studied ➢3719 MW Approved Capacity 
+• Study included ~22 GW of LL 
+
+##### PUBLIC QSA Results for Large Load VRT Assessment
+
+Source: ERCOT Quarterly Stability Assessment for Q4 2026 4
+
+• “Total Study Capacity” represents the total approved capacity of Large Loads that tripped or reduced consumption in each group. 
+• The table above serves as a guide for developing operating constraints and mitigation plans. A single Large Load can appear in multiple groups shown in the table. 
+
+##### PUBLIC North and Central Texas IROL Groups
+
+• ERCOT verified Approved Capacity and Load Type of affected Loads with TSPs 
+• Multiple LLs had lesser Approved Capacity than used in QSA 
+• ERCOT Operations modified QSA results and IROL groups based on TSP verification and feedback 
+• The IROL groups in North and Central Texas include most of the same LLs 
+• ERCOT Operations combined 5 groups into 2 IROL groups based on location and total Approved Capacity 
+• *Original Group 4 now <3,200 MW, so LLs in Group 4 only were removed from IROL groups 
+• Marginal increase in total Approved Capacity of combined IROL groups 
+• More manageable for ERCOT Operations and TSPs to implement 2 IROLs rather than 4 
+
+Group 1 Group 3 Group 2 Group 4* Group 5 
+QSA Approved Capacity 4,944 5,464 4,964 4,280 5,540 
+Adjusted Approved Capacity 4,745 5,365 4,440 3,056 5,040 
+Combined Group 1: NORTH_LL Combined Group 2: CENTRAL_LL 
+
+Total Approved Capacity in Combined Groups
+
+5,465 5,240
+
+##### PUBLIC West Texas IROL Group
+
+• Previous QSA and draft Mitigation Plans defined two IROL groups in West TX 
+• West Tx Group 3: FARWEST_LL 
+• West Tx Group 4: WESTTX_LL 
+• The West TX Group 4: WESTTX_LL IROL is not needed based on QSA Q4 results 
+• Updated models showing ride-through capability removed a couple of LCLs 
+• Multiple loads had significantly less approved capacity (<75 MW) based on TSP feedback 
+• Total Approved Capacity for trip group now less than 3,200 MW 
+• The West TX Group 3: FARWEST_LL IROL is still needed for monitoring purposes but unlikely to become active in the upcoming quarter 
+• Total adjusted approved capacity is 4,198 MW 
+• ~1,400 MW of this approved capacity is a single LCL that has not received approval to energize; which brings total under 3,200 MW 
+• Maximum simultaneous consumption is currently ~1,000 MW 
+• Some LLs in previous QSA trip groups were on the very edge of voltage sag <0.7pu 
+◦ Did not trip in Q4 QSA assessment, but were kept in Mitigation Plans
+
+...
+
+| IROL Group | Total Approved Capacity (MW) |
+| --- | --- |
+| NORTH_LL | 5,465 |
+| CENTRAL_LL | 5,240 |
+| FARWEST_LL | 4,198 |
+
+PUBLIC Current Consumption Levels • ERCOT is monitoring simultaneous consumption level of each IROL group in EMS
+
+| IROL Group | NORTH_LL | CENTRAL_LL | FARWEST_LL |
+| --- | --- | --- | --- |
+| Adjusted Approved Capacity | 5,465 | 5,240 | 4,198 |
+| Maximum non-simultaneous consumption | 1,825 | 1,670 | 1,463 |
+| Maximum simultaneous consumption | 1,615 | 1,560 | 1,035 |
+
+• Chart above has been updated from chart shown at 9/14 BOD meeting
+
+---
+
+Title: NERC Update
+URL: https://www.ercot.com/files/docs/2026/09/16/260917-ERCOT-LLWG_NERC-Update-.pdf
+Published: N/A
+Author: N/A
+Highlights:
+### NERC Update
+
+ERCOT Large Load Working Group
+
+Mark Henry Chief Engineer & Director, Reliability Outreach
+
+September 17, 2026
+
+NERC Large Loads Action Plan: 2026-2027 Status Update
+
+NERC Large Loads Action Plan: 2026-2027 Status Update
+
+• NERC filed a report to FERC on the Level 3 Essential Action Alert for Large Computational Loads (LCLs); a public report will follow in late Fall 
+• Data Center Load Modeling Technical Reference virtual workshop held Sept. 15-16, 2026 
+• Proposed new CLO-001/002/003 Standards (Project 2026-02) & revised registry criteria (>50 MW computational loads, connected to >100kV transmission) posted for comments/initial ballot on Aug.19 – Sept. 18
+
+...
+
+• Disturbance Performance white paper recommending interconnection-specific FRT requirements, and nationwide VRT requirements, favoring ERCOT VRT requirements with modifications. Comments received through August 29. 
+• Standards Authorization Request (SAR) for Disturbance Performance Requirements for Computational Loads – posted for public comment August 26 – September 24, 2026. 
+• Work plan additions ▪ SAR Studying Computational Load Loss in Planning and Near-Term Reliability Studies (for Q4) ▪ SAR Computational Load Event Reporting, and Model Validation, and Quality Assessment (for Q4) ▪ Reliability Guideline: Commissioning for Computational Loads (for Q3 2027) - volunteers sought ▪ Studies and Simulation whitepaper, joint with Load Modelling WG and Electro Magnetic Transient WG -(from July meeting; drafting currently underway for Q2 2027) September 15 Webex: Consensus, seek approval to post drafts of August's new SARs October 1 Hybrid Meeting (AEP, Columbus, OH) agenda: ▪ Industry panels: disturbance performance, commissioning, simulation and study considerations ▪ Commissioning experiences from the Inverter-based Resource Performance Subcommittee ▪ Project updates and work plan discussions
+
+---
+
+Title: ERCOT Monthly Operational Overview
+URL: https://www.ercot.com/files/docs/2026/10/16/ERCOT-Monthly-Operational-Overview-September.pdf
+Published: N/A
+Author: Kelm, Kasey
+Highlights:
+## ERCOT Monthly Operational Overview (September 2026)
+
+...
+
+PUBLIC
+
+Interconnection Queue Capacity by Fuel Type Totals: Solar 155 GW (34.2%), Wind 50 GW (11%), Gas 81 GW (17.9%), Battery 163 GW / 390 GWh (35.8%), Other 5 GW (1.2%) (Excludes capacity associated with projects designated as Inactive per Planning Guide Section 5.2.5)
+
+...
+
+### Planning Summary
+
+• ERCOT is tracking 1,874 active generation interconnection requests totaling 453,782 MW as of September 30. This includes 155,123 MW of solar, 49,746 MW of wind, 162,580 MW of battery, and 81,034 MW of gas projects; 175 projects were categorized as inactive, up from 168 in August. 
+• ERCOT is currently reviewing proposed transmission improvements with a total estimated cost of $22.699 billion as of September 30, 2026. 
+• Transmission Projects endorsed in 2026 total $12.446 billion as of September 30, 2026. 
+• All projects (in engineering, routing, licensing and construction) total approximately $55.536 billion as of July 17, 2026. 
+• Transmission Projects energized in 2026 total approximately $595.737 million as of July 17, 2026. 
+• Transmission Projects planned to energize during the remainder of 2026 total approximately $6.526 billion as of July 17, 2026.
+
+...
+
+### PUBLIC IBR Ride-Through Events
+
+12 Key Takeaway: There were no IBR Ride Through Events in September.
+
+### PUBLIC Large Load Ride-Through Events
+
+### PUBLIC 2026 Year-to-Date (YTD) Event Analysis Summary
+
+| Event Type | Number of Events (All 2026) | Number of Events (September 2026) |
+| --- | --- | --- |
+| NERC Reportable by ERCOT* | 1 | 0 |
+| Inverter Based Resource (IBR) Ride-Through Events | 10 | 0 |
+| Large Load Ride-Through Events | 10 | 2 |
+| Large Load Oscillation Events | 1 | 0 |
+| IBR Oscillation Events | 33 | 9 |
+| IBR Large MW Change Events (no fault associated) | 42 | 5 |
+| Miscellaneous (transmission or telemetry event) | 13 | 2 |
+
+Key Takeaway: The Event Analysis team investigates each event to keep the system reliable and prevent reoccurring issues.
+
+*Meeting the criteria for NERC’s Electric Reliability Organization Event Analysis Process and requiring ERCOT to submit a report.
+
+---
+
+Title: ERCOT Template
+URL: https://www.ercot.com/files/docs/2026/09/09/4-High-Impact-Policy-Discussions-in-the-Stakeholder-Process.pdf
+Published: N/A
+Author: Zerwas, Rebecca
+Highlights:
+Board of Directors Meeting September 14-15, 2026
+
+Key Takeaways
+
+• New key initiative regarding Advanced Grid Support has been added this cycle. 
+• Large Load integration remains a priority. Several key initiatives will be kicking off in the next few months as the PUC continues to approve SB 6 related rulemakings. 
+Purpose 
+Provide an update on key policy issues currently in the 
+stakeholder process
+
+...
+
+### PUBLIC Large Load Issues - Senate Bill (SB) 6 (89R) Implementation
+
+### PUBLIC Large Loads – Batch Study Process and Ride-Through Issues
+
+ERCOT is entering the next phase of Large Load integration as discussions transition from Batch Zero to ongoing batch based planning, modeling, and reliability studies as a single Comprehensive Transmission Planning (CTP) framework.
+
+Q3 2026 Q4 2026 – Q1 2027 April 2027 Board
+
+| | • Initial revision requests | |
+| --- | --- | --- |
+| • Interviews with | filed in November 2026 | |
+| Transmission Service | | • ERCOT Board |
+| | • Additional workshops | |
+| Providers (TSPs) | | consideration of |
+| | focused on CTP design | |
+| | | ongoing Batch Study |
+| • First stakeholder | | |
+| | • Development of portal to | revision requests and |
+| | provide visibility to Large | CTP |
+| | Load Interconnection | |
+| workshops scheduled for August 31st and September 24th | process | |
+
+NOGRR289 Extension for LCL Cooling Load Ride-Through Compliance
+
+Revision request seeks to amend the NOGRR282 timelines and permit a Large Computational Load (LCL) to achieve compliance with the applicable ride-through requirements within 365 days after its in-service date where the LCL’s cooling load is unable to satisfy such requirements as of the in-service date due to ongoing design and manufacturing limitations.
+
+• Posted: July 21, 2026 (Sponsor – SB Energy) 
+• Current Status: granted Urgent status; tabled at ROS

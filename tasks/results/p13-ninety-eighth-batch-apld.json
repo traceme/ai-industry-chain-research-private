@@ -1,0 +1,121 @@
+{
+  "date": "2026-10-16",
+  "company": "APLD",
+  "core": "C65",
+  "sources": {
+    "fy": {
+      "url": "https://www.sec.gov/Archives/edgar/data/67716/000006771626000014/mdu-20251231.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch98-mdu-fy.txt",
+      "sha256": "49775e69245551490733cb8e44dc6f6c45a9563dda9cdb84a85c6521204f570c",
+      "publicationDate": "2026-02-20",
+      "reportPeriod": "2025-12-31",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader正文",
+      "independence": "MDU是供电方的独立申报主体，非终端算力客户；三份MDU申报为同一来源跨期"
+    },
+    "q1": {
+      "url": "https://www.sec.gov/Archives/edgar/data/67716/000006771626000050/mdu-20260331.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch98-mdu-q1.txt",
+      "sha256": "d121afcf843ec83bdf6b859d6c2df8e397e3a5c9e63327b497f85508e94deeac",
+      "publicationDate": "2026-05-07",
+      "reportPeriod": "2026-03-31",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader正文",
+      "independence": "MDU是供电方的独立申报主体，非终端算力客户；三份MDU申报为同一来源跨期"
+    },
+    "h1": {
+      "url": "https://www.sec.gov/Archives/edgar/data/67716/000006771626000072/mdu-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch98-mdu-h1.txt",
+      "sha256": "53eb641132e2acd20fa72ce46b2ab3b9d5dfc0a1979e829bc8e56df129da1280",
+      "publicationDate": "2026-08-06",
+      "reportPeriod": "2026-06-30",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader正文",
+      "independence": "MDU是供电方的独立申报主体，非终端算力客户；三份MDU申报为同一来源跨期"
+    },
+    "apld": {
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000057/apldq127earningsrelease.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch98-apld-release.txt",
+      "sha256": "df7c85e17760b411177f946ff3201569478892bb0041436d4837a6620891266d",
+      "publicationDate": "2026-10-07",
+      "reportPeriod": "2026-08-31",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader正文",
+      "independence": "APLD自身RFS声明，不与MDU相加为同一容量"
+    },
+    "q1Index": {
+      "url": "https://www.sec.gov/Archives/edgar/data/67716/000006771626000050/0000067716-26-000050-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch98-mdu-000050-index.txt",
+      "sha256": "da16f47058c66c8d47870187c5f6c16d6fcc07bd4378dfccd43568310a3ee83f",
+      "publicationDate": "2026-05-07",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader申报目录",
+      "independence": "对应正文的目录，不增加独立来源"
+    },
+    "h1Index": {
+      "url": "https://www.sec.gov/Archives/edgar/data/67716/000006771626000072/0000067716-26-000072-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch98-mdu-000072-index.txt",
+      "sha256": "e2fe73ac99243967c87853c4a7406382b199cac8a1b8c2077ba5ea70b71f4b65",
+      "publicationDate": "2026-08-06",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader申报目录",
+      "independence": "对应正文的目录，不增加独立来源"
+    }
+  },
+  "observations": [
+    {
+      "source": "fy",
+      "reportedOnlineMW": null,
+      "plannedMW": 100,
+      "target": "2026Q2",
+      "nature": "plan"
+    },
+    {
+      "source": "q1",
+      "reportedOnlineMW": 50,
+      "additionalPlannedMW": 50,
+      "target": "2026Q2末",
+      "nature": "actual disclosure plus plan"
+    },
+    {
+      "source": "h1",
+      "reportedOnlineMW": 60,
+      "nature": "actual disclosure",
+      "remainingService": "available awaiting customer request",
+      "secondHpcBuildingRampPlan": "2026Q3",
+      "thirdHpcBuildingRampPlan": "2027-01"
+    }
+  ],
+  "scope": {
+    "site": "Ellendale",
+    "utility": "Montana-Dakota Utilities / MDU Resources",
+    "incrementalApprovedServiceMW": 350,
+    "existingDataCenterFullLoadMW": 180,
+    "exactMeasurementDatesKnown": false,
+    "perHallMappingVerified": false,
+    "firmCurtailmentTermsVerified": false,
+    "independentUtilityEntity": true,
+    "independentComputeCustomerAcceptance": false
+  },
+  "scanRowChange": {
+    "before": "| D07-11 | D07 | 站址电力转化：同批次获批、签约、带电、关键 IT 可用 MW 分列；禁止混总负荷与 IT 负荷；对应 C52 获批电力到关键 IT 供给，站址记录挂 D07。 | https://www.entergy.com/news/entergy-louisiana-receives-lpsc-approval-for-major-infrastructure-investments-to-support-metas-data-center-and-improve-reliability；https://iren.com/childress；https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results；https://investors.terawulf.com/news-events/press-releases/detail/144/terawulf-reports-second-quarter-2026-results；https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-delivers-horizon-1-microsoft-and-achieves-nvidia-exemplar | 季度及事件 | 同批次获批签约带电与关键 IT 分列，禁止混总负荷和 IT，不当利用率。 | 【实绩/计划分列】APLD10-1园区250ITMW RFS；WULF6末81、7初102ITMW产生收入；IREN8-13首50ITMW获接受（公司主张）。Entergy旧LPSC批准/2028—29计划及新签1GW电力均非已交付IT。站址全链仍缺，见交付账本。 | 2025-08-20及2026-08-05/08-13/10-07；核验10-16 | 区域电力与调试 | 部分读数 |",
+    "after": "| D07-11 | D07 | 站址电力转化：同批次获批、签约、带电、关键 IT 可用 MW 分列；禁止混总负荷与 IT 负荷；对应 C52 获批电力到关键 IT 供给，站址记录挂 D07。 | https://www.entergy.com/news/entergy-louisiana-receives-lpsc-approval-for-major-infrastructure-investments-to-support-metas-data-center-and-improve-reliability；https://iren.com/childress；https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results；https://investors.terawulf.com/news-events/press-releases/detail/144/terawulf-reports-second-quarter-2026-results；https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-delivers-horizon-1-microsoft-and-achieves-nvidia-exemplar | 季度及事件 | 同批次获批签约带电与关键 IT 分列，禁止混总负荷和 IT，不当利用率。 | 【实绩/计划分列】APLD10-1园区250ITMW RFS；WULF6末81、7初102ITMW产生收入；IREN8-13首50ITMW获接受（公司主张）。Entergy旧LPSC批准/2028—29计划及新签1GW电力均非已交付IT。站址全链仍缺，见交付账本。  【第九十八批补核10-16】MDU05-07/08-06申报分别称APLD新增负载约50/60MW已上线，原100MW为Q2计划；供电负载不与RFS ITMW混算，准确测量时点/逐厅接受/实收仍缺。来源：https://www.sec.gov/Archives/edgar/data/67716/000006771626000050/mdu-20260331.htm；https://www.sec.gov/Archives/edgar/data/67716/000006771626000072/mdu-20260630.htm。 | 2025-08-20及2026-08-05/08-13/10-07；核验10-16 ；MDU披露2026-05-07/08-06，历史补核10-16 | 区域电力与调试 | 部分读数 |"
+  },
+  "ledgerRowChange": {
+    "before": "| C65 有电园区 | 分批验收、租金实收、剩余建设资本与索取权 | 三期租赁确认代理、WULF首款/预算及APLD PF2合同用途已核；租金实收/完整资本仍缺 | 按项目核起租/回款、账户限制及完整完工支出；拒收、补资及净覆盖下降触发复核 |",
+    "after": "| C65 有电园区 | 分批验收、租金实收、剩余建设资本与索取权 | 三期租赁确认代理、WULF处置/预算、APLD合同及MDU两次供电负载已核；租金实收/完整资本仍缺 | 同站址分开供电负载和RFS；核客户接受/回款、账户限制及完整完工支出，拒收/补资触发复核 |"
+  },
+  "actualLoadDisclosures": 2,
+  "threeComparableCorePeriods": false,
+  "actualRentCashVerified": false,
+  "goalComplete": false,
+  "limits": [
+    "供电方跨期同一来源；独立主体不等于逐厅客户验收",
+    "MDU当前上线措辞无精确测量时点，不当季末瞬时读数",
+    "不同日期及负载/RFS定义不相除，不推GPU利用率",
+    "180既有、350获批及50/60新增已上线不可相加",
+    "100为计划而非第三期实绩；不能证明计划已兑现或直接认定违约",
+    "MDU半年报新增负载不外推Harwood PF2起租",
+    "完整现金流/估值、纯度与流动性要求保留"
+  ]
+}

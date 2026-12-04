@@ -1,0 +1,7 @@
+---
+import Base from '../layouts/Base.astro';
+import DecisionNav from '../components/DecisionNav.astro';
+import { loadOutlook } from '../lib/load-outlook';
+const outlook = loadOutlook();
+---
+<Base title="变化追踪" active="/changes/" wide><div class="decision"><header><p class="kicker">CHANGE LOG / JUDGMENT & EVIDENCE</p><h1>记录变化，也记录没有改变的部分。</h1><p>事实补入、分析补充、边界沿用和研究组织分开列示。事件发生时间与本项目登记时间不同，登记新记录不等于新经营期间。</p></header><DecisionNav active="/changes/" /><ul class="change-list">{outlook.changes.map(item => <li data-change={item.id}><div><span class="priority">{item.kind}</span><p class="event-date">事件期 {item.eventDate}<br />登记日 {item.recordedAt}</p></div><article><h2>{item.subject}</h2><p>{item.change}</p><p><strong>判断影响：</strong>{item.impact}</p>{item.slug && <a href={`/reviews/${item.slug}/`}>阅读依据、计算与缺项 →</a>}</article></li>)}</ul><aside class="decision-note">本季为季度裁决层首版，尚无上季裁决可比较，也不回填预测成绩。旧阶段标签、原协议与历史估值保持原日期；后续季度保留旧版，再记录改判理由。</aside><div class="support-links"><a href="/panel/">完整周面板</a><a href="/reviews/">历史复盘</a><a href="/timeline/">阶段演化</a><a href="/signals/_migration-hypotheses/">原假设与窗口</a></div></div></Base>

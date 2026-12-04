@@ -1,0 +1,422 @@
+{
+  "date": "2026-10-23",
+  "base_commit": "3ea9c2cd4801b992bfaccb142f3a0e3e4f6f3522",
+  "company": "Bloom Energy",
+  "ticker": "BE",
+  "exchange": "NYSE",
+  "price": {
+    "close": 217.77,
+    "currency": "USD",
+    "as_of": "2026-10-22 16:00 America/New_York",
+    "primary": "S2",
+    "cross_check": "https://finance.yahoo.com/quote/BE/history/",
+    "after_hours_not_used": {
+      "value": 202.54,
+      "as_of": "2026-10-22 19:59 America/New_York",
+      "source": "https://stockanalysis.com/stocks/be/"
+    },
+    "limitation": "Not a live October 23 quote; Q3 financials were released after this regular close."
+  },
+  "sources": [
+    {
+      "id": "S1",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-reports-record-third-quarter-2026-financial-results-and-raises-full-year-2026-guidance/",
+      "role": "issuer quarterly release",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "15d8c1f7f4da62691589fb0ec6435cadb0216d5f9cda5eda596216304ed6fbbb",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S2",
+      "url": "https://stockanalysis.com/stocks/be/history/",
+      "role": "market data aggregator",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "d125f4a931d29fe99ad9c653f87da4c91da0d11e2924b32510ce947727346fef",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S3",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050325/be-20260630.htm",
+      "role": "issuer SEC amended quarterly filing",
+      "accessed": "2026-10-23",
+      "retrieval": "web tool primary-page read",
+      "http_status": 403,
+      "sha256": null,
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S4",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026006516/be-20251231.htm",
+      "role": "issuer SEC annual filing",
+      "accessed": "2026-10-23",
+      "retrieval": "web tool primary-page read",
+      "http_status": null,
+      "sha256": null,
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S5",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
+      "role": "issuer contract announcement",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "955c63102a2e8f6413565db9ef57412f598d26d2a7300cb4b72c34ad9fff1f61",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S6",
+      "url": "https://www.aep.com/news/stories/view/12314/",
+      "role": "customer/project owner",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "92791f002f35f32fb92917379c7fd4c367466bf77536e8f12895a58311c879c0",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S7",
+      "url": "https://bip.brookfield.com/sites/brookfield-bip-v2/files/Brookfield-BIP-IR-V2/2026/Q2/BIP-Supplemental-Information-Q2-2026-vF.pdf",
+      "role": "financing partner",
+      "accessed": "2026-10-23",
+      "retrieval": "web tool primary-page read",
+      "http_status": 403,
+      "sha256": null,
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S8",
+      "url": "https://www.mainspringenergy.com/news/mainspring-energy-signs-landmark-1-6-gw-agreement-with-aep-for-reliable-affordable-power-capacity",
+      "role": "competitor",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "253c9733d20e856661ff4e6a60795d780564b0d42fc8263e464c1eee81eb5be5",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S9",
+      "url": "https://www.ceres.tech/who-we-are/our-partners/",
+      "role": "competing technology licensor",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "59498782648e7964bc13c070659562b1273c505f2bbd3a6e8afac70930a08175",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S10",
+      "url": "https://www.energy.gov/cmei/fuels/types-fuel-cells",
+      "role": "government technology reference",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "b1bb8aab98f8e29ae1921e750f3eabd2f2233224dd23cc9a48f482a68850b5d7",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S11",
+      "url": "https://uscode.house.gov/us/usc/119-118/t26/s48E/",
+      "role": "statutory text",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "493bc29925fa82122ce4002ce3173f6547d585d2afffa2196d5cf851aa6f1f84",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S12",
+      "url": "https://uscode.house.gov/us/usc/119-120/t26/s48/",
+      "role": "statutory effective-date note",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "c267f1e4cb0e28b0ddc990592088caabd6ac713a068f8b34a9608140f915dc4d",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S13",
+      "url": "https://www.bloomenergy.com/blog/statement-regarding-october-12-blog-post/",
+      "role": "issuer correction",
+      "accessed": "2026-10-23",
+      "retrieval": "web tool primary-page read",
+      "http_status": 403,
+      "sha256": null,
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S14",
+      "url": "https://www.bloomenergy.com/news/the-new-rules-of-ai-power-report/",
+      "role": "issuer economic model",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "70d91c263d8fcd7fbb74c2dc17c922a86aa454805ae326c9291f90b06a691fe7",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S15",
+      "url": "https://s29.q4cdn.com/452919417/files/doc_financials/2026/q1/Q1-26-Earnings-release.pdf",
+      "role": "issuer Q1 release",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "5b81d6905dd13855b8c12aa2c0559909aedeb5aec880e682f0985a733c4563d4",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S16",
+      "url": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Record-Second-Quarter-2026-Financial-Results-and-Raises-Full-Year-2026-Guidance/default.aspx",
+      "role": "issuer Q2 release",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "05ef870e0beb1fbbd6e93506153f03f8c710c3aa0e4c8f1dccacc178171119c3",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S17",
+      "url": "https://www.fool.com/earnings/call-transcripts/2026/10/22/bloom-energy-be-q3-2026-earnings-call-transcript/",
+      "role": "third-party transcript: lead only",
+      "accessed": "2026-10-23",
+      "retrieval": "web search transcript excerpt only",
+      "http_status": null,
+      "sha256": null,
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    },
+    {
+      "id": "S18",
+      "url": "https://www.irs.gov/instructions/i3468",
+      "role": "IRS instructions with date discrepancy",
+      "accessed": "2026-10-23",
+      "retrieval": "direct HTTP",
+      "http_status": 200,
+      "sha256": "8e37713058a855c8b728ece18b5b60513586b77691282705b35f899721c542cb",
+      "independence": "Different origin is not independent of economic interest; SEC republishes issuer information."
+    }
+  ],
+  "financial_facts": {
+    "units": "USD millions except shares in millions and EPS",
+    "source": "S1",
+    "quarter": "2026Q3",
+    "quarter_end": "2026-09-30",
+    "release_date": "2026-10-22",
+    "revenue": 1235.837,
+    "product_revenue": 1073.61,
+    "gaap_gross_profit": 417.104,
+    "gaap_opex": 191.655,
+    "gaap_ebit": 225.449,
+    "non_gaap_ebit": 285.691,
+    "net_income_to_common": 250.271,
+    "pretax_income": 249.793,
+    "tax": 0.817,
+    "gaap_diluted_eps": 0.78,
+    "adjusted_diluted_eps": 0.94,
+    "service_revenue": 67.557,
+    "service_cogs": 55.508,
+    "installation_gross_loss": -4.099,
+    "quarter_ocf": -27.147,
+    "quarter_capex_cash": 153.487,
+    "deferred_revenue_and_customer_deposits_cash_contribution": 309.333,
+    "quarter_working_capital_cash_uses": {
+      "contract_assets": 430.348,
+      "accounts_receivable": 175.235,
+      "inventories": 170.401,
+      "other_long_term_assets": 178.028
+    },
+    "sbc_gaap_to_adjusted_ebit": 60.109,
+    "sbc_cashflow_addback": 57.209,
+    "actual_shares_outstanding": 295.537217,
+    "actual_shares_2025_year_end": 280.045459,
+    "weighted_average_diluted_shares": 324.289,
+    "cash_excluding_restricted": 2486.702,
+    "recourse_debt_book": 2473.499,
+    "nonrecourse_debt_book": 2.95,
+    "financing_obligations": 184.995,
+    "minority_interest_book": 30.233,
+    "customer_consideration_asset": 306.5
+  },
+  "guidance": {
+    "source": "S1",
+    "period": "FY2026",
+    "revenue": [
+      4400,
+      4600
+    ],
+    "adjusted_ebit": [
+      960,
+      1030
+    ],
+    "adjusted_diluted_eps": [
+      3.1,
+      3.4
+    ],
+    "not_actual_results": true
+  },
+  "prior_quarters": {
+    "Q1": {
+      "source": "S15",
+      "ocf": 73.61,
+      "capex_cash": 26.182,
+      "deferred_revenue_and_customer_deposits_cash_contribution": 89.539
+    },
+    "Q2": {
+      "source": "S1/S16",
+      "ocf": 226.432,
+      "capex_cash": 51.641,
+      "deferred_revenue_and_customer_deposits_cash_contribution": 211.693,
+      "service_gross_profit": 12.875
+    }
+  },
+  "contracts": [
+    {
+      "source": "S5",
+      "name": "Oracle",
+      "firm_first_tranche_MW": 1200,
+      "framework_ceiling_MW": 2800,
+      "original_window": "deployments continue into 2027",
+      "accepted_MW": null,
+      "warning": "First tranche is inside total ceiling; site acceptance and cash unknown."
+    },
+    {
+      "source": "S6",
+      "name": "AEP / Google / Cheyenne Fuel Cell",
+      "planned_MW": 702,
+      "planned_project_capex_million": 4000,
+      "ppa_years": 20,
+      "original_start_window": "2026",
+      "original_full_operations_window": "2028 year end",
+      "accepted_MW": null,
+      "warning": "Project capex is not Bloom revenue. Carbon capture planned, not verified operating."
+    },
+    {
+      "source": "S7",
+      "name": "Brookfield",
+      "framework_million": 25000,
+      "capex_committed_under_framework_million": 2000,
+      "BIP_prospective_share_million": 80,
+      "warning": "Framework and committed capital are not BE backlog or cash received."
+    },
+    {
+      "source": "S8",
+      "name": "Mainspring / AEP",
+      "first_order_MW": 190,
+      "framework_ceiling_MW": 1600,
+      "initial_delivery_year": 2027,
+      "framework_end_year": 2034,
+      "warning": "Different technology and projects; not proof of same-site substitution or commissioning."
+    }
+  ],
+  "q2_footnotes": {
+    "source": "S3",
+    "as_of": "2026-06-30",
+    "customer_risk": {
+      "Q2_largest_contractual_counterparty_revenue_share": 0.73,
+      "H1_top_two_shares": [
+        0.44,
+        0.21
+      ],
+      "second_H1_related": true,
+      "ultimate_user_not_identified": true
+    },
+    "oracle": {
+      "shares_issued": 2154231,
+      "fair_value_million": 324.4,
+      "cashless": true,
+      "do_not_deduct_entire_value_from_OCF_again": true
+    },
+    "main_convertible": {
+      "principal_million": 2500,
+      "maturity": "2030-11-15",
+      "initial_conversion_price": 194.97,
+      "coupon": 0,
+      "current_conversion_and_settlement_details_not_verified": true
+    }
+  },
+  "unknowns": [
+    "Q3 full footnotes not obtained; do not state they have not been filed",
+    "Site-specific qualified output, acceptance, net repeat pricing, stack replacement cost and cash",
+    "Current actual factory qualified throughput; unverified 5GW claims are not installed capacity",
+    "Maintenance versus growth capex and normalized owner earnings/ROIC",
+    "Q3 other long-term-asset cash-use details",
+    "Full fair-value EV and October issuance/conversion events",
+    "Next earnings announcement date"
+  ],
+  "disclosure_and_policy_conflicts": [
+    {
+      "source": "S13",
+      "issue": "Issuer withdrew unapproved October 12 blog; excluded its capacity representations."
+    },
+    {
+      "sources": [
+        "S11",
+        "S12",
+        "S18",
+        "S4"
+      ],
+      "issue": "48E statutory effective note says construction after 2025-12-31; IRS Form 3468 page says after 2026. Retain conflict, use statute for general direction, do not certify project tax qualification."
+    }
+  ],
+  "scan_supplement": {
+    "ids": [
+      "C48-7",
+      "C52-6",
+      "C52-9"
+    ],
+    "all_statuses_remain": "部分读数",
+    "full_scan_snapshot_rewritten": false,
+    "triggers_reassessed_as_full_scan": false,
+    "scope": "Company-specific supplement after completed 2026-10-23 full scan."
+  },
+  "calculation_script": "tasks/be_20261023_valuation.py",
+  "calculation_output": "tasks/results/be-2026-10-23-valuation.json",
+  "failed_direct_attempts": [
+    {
+      "key": "q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050325/be-20260630.htm",
+      "readAt": "2026-10-23T14:04:57.570739+00:00",
+      "httpStatus": 403,
+      "error": "403 Client Error: Forbidden for url: https://www.sec.gov/Archives/edgar/data/1664703/000162828026050325/be-20260630.htm"
+    },
+    {
+      "key": "submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001664703.json",
+      "readAt": "2026-10-23T14:04:57.570804+00:00",
+      "httpStatus": 403,
+      "error": "403 Client Error: Forbidden for url: https://data.sec.gov/submissions/CIK0001664703.json"
+    },
+    {
+      "key": "ir",
+      "url": "https://investor.bloomenergy.com/financials/quarterly-results/default.aspx",
+      "readAt": "2026-10-23T14:04:57.570935+00:00",
+      "httpStatus": 404,
+      "error": "404 Client Error: Not Found for url: https://investor.bloomenergy.com/financials/quarterly-results/default.aspx"
+    },
+    {
+      "key": "price2",
+      "url": "https://finance.yahoo.com/quote/BE/history/",
+      "readAt": "2026-10-23T14:04:58.540062+00:00",
+      "httpStatus": 429,
+      "error": "429 Client Error: Too Many Requests for url: https://finance.yahoo.com/quote/BE/history/"
+    },
+    {
+      "key": "brookfield",
+      "url": "https://bip.brookfield.com/sites/brookfield-bip-v2/files/Brookfield-BIP-IR-V2/2026/Q2/BIP-Supplemental-Information-Q2-2026-vF.pdf",
+      "readAt": "2026-10-23T14:12:46.078184+00:00",
+      "httpStatus": 403,
+      "error": "403 Client Error: Forbidden for url: https://bip.brookfield.com/sites/brookfield-bip-v2/files/Brookfield-BIP-IR-V2/2026/Q2/BIP-Supplemental-Information-Q2-2026-vF.pdf"
+    },
+    {
+      "key": "correction",
+      "url": "https://www.bloomenergy.com/blog/statement-regarding-october-12-blog-post/",
+      "readAt": "2026-10-23T14:12:47.258915+00:00",
+      "httpStatus": 403,
+      "error": "403 Client Error: Forbidden for url: https://www.bloomenergy.com/blog/statement-regarding-october-12-blog-post/"
+    }
+  ],
+  "interpretation": "Differentiated onsite power supplier with real commercialization, not a monopoly of all power solutions; valuation requires sustained execution. No trade instruction or stage change."
+}

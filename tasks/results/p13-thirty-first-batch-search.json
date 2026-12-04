@@ -1,0 +1,32 @@
+{
+  "asOf": "2026-10-16",
+  "query": "272000",
+  "resultCount": 1,
+  "before": {
+    "query": "272000",
+    "resultText": "找到 1 条结果",
+    "links": [
+      {
+        "text": "需求付费与融资质量账本",
+        "href": "http://172.16.22.239:4322/signals/_funding-quality/"
+      },
+      {
+        "text": "272000：上下文加价档必须保留",
+        "href": "http://172.16.22.239:4322/signals/_funding-quality/#272000%E4%B8%8A%E4%B8%8B%E6%96%87%E5%8A%A0%E4%BB%B7%E6%A1%A3%E5%BF%85%E9%A1%BB%E4%BF%9D%E7%95%99"
+      }
+    ]
+  },
+  "after": {
+    "url": "http://172.16.22.239:4322/signals/_funding-quality/#272000%E4%B8%8A%E4%B8%8B%E6%96%87%E5%8A%A0%E4%BB%B7%E6%A1%A3%E5%BF%85%E9%A1%BB%E4%BF%9D%E7%95%99",
+    "targetText": "272000：上下文加价档必须保留",
+    "targetTop": 90.3125,
+    "width": 1280,
+    "scrollWidth": 1280
+  },
+  "clicked": true,
+  "screenshot": "/tmp/ai-chain-p13-20261015/batch31-search.png",
+  "screenshotSha256": "2259946f32944b69c035d08175ac1c9a3f8a65af270c41e1a21f4c86b8be235a",
+  "screenshotVisuallyReviewed": true,
+  "sessionClosed": true,
+  "limitations": "只验证本次查询及资金账本新锚点；未改UI，未重复手机/双主题。"
+}

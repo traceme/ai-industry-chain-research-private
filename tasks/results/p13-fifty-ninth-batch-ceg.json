@@ -1,0 +1,1507 @@
+{
+  "asOf": "2026-10-16",
+  "ticker": "CEG",
+  "unit": "USD million unless stated",
+  "sources": {
+    "H126": {
+      "path": "/tmp/ai-chain-p13-20261015/batch59-ceg-h1.txt",
+      "sha256": "abed959cb1e881597c2c369cad56f9f89a816562865eb7159719cf8626132c72",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm",
+      "publicationDate": "2026-08-06",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach Jina",
+      "independence": "发行人一手；同发行人不同期及IR镜像不计独立来源"
+    },
+    "Q126": {
+      "path": "/tmp/ai-chain-p13-20261015/ceg-q1-10q.txt",
+      "sha256": "96d3c3656ac414b9d73a06a9b168e8b4e37de1ec28c2ee8180cdae7135e6d04c",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000067/ceg-20260331.htm",
+      "publicationDate": "2026-05-11",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach Jina",
+      "independence": "发行人一手；同发行人不同期及IR镜像不计独立来源"
+    },
+    "9M25": {
+      "path": "/tmp/ai-chain-p13-20261015/ceg-q325-10q.txt",
+      "sha256": "9481f80e36eacd27c7d683ff17298dc919657d4bf8c2c9d45c2d674fb19d24c7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000092/ceg-20250930.htm",
+      "publicationDate": "2025-11-07",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach Jina",
+      "independence": "发行人一手；同发行人不同期及IR镜像不计独立来源"
+    },
+    "FY25": {
+      "path": "/tmp/ai-chain-p13-20261015/ceg-fy25.txt",
+      "sha256": "e9f520786044e66edb35fd6a55be0fcd348e795c3341fb6ce473e8a2abf81826",
+      "url": "https://investors.constellationenergy.com/static-files/2eb8d8fa-d637-412d-a3e7-c0b78df3f7ab",
+      "publicationDate": "2026-02-24",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach Jina",
+      "independence": "发行人一手；同发行人不同期及IR镜像不计独立来源"
+    },
+    "closing": {
+      "path": "/tmp/ai-chain-p13-20261015/batch59-closing.txt",
+      "sha256": "7096c70d89ebd6d25b8ac579e3fcb1d8b4bb4137c49d75693ee0ab8fa15c98af",
+      "url": "https://www.constellationenergy.com/news/2026/10/constellation-completes-sale-of-brazos-valley-energy-center-to-ls-power.html",
+      "publicationDate": "2026-10-14",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach Jina",
+      "independence": "发行人一手；同发行人不同期及IR镜像不计独立来源"
+    },
+    "buyer": {
+      "path": "/tmp/ai-chain-p13-20261015/batch59-buyer.txt",
+      "sha256": "fbaf7f983d8319533fdb576778c258cbd83cb76efd12bb8db3aaf4a40466726f",
+      "url": "https://www.lspower.com/news/ls-power-completes-acquisition-of-natural-gas-plant-in-ercot-from-constellation/",
+      "publicationDate": "2026-10-14",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach Jina",
+      "independence": "交易对手自行公告，仅交割事实交叉印证"
+    }
+  },
+  "bindings": [
+    {
+      "source": "H126",
+      "line": 346,
+      "label": "Operating revenues",
+      "literal": "7,504$6,101$18,626$12,889",
+      "excerpt": "Operating revenues$7,504$6,101$18,626$12,889"
+    },
+    {
+      "source": "H126",
+      "line": 428,
+      "label": "operating activities",
+      "literal": "1,553 1,584",
+      "excerpt": "Net cash flows provided by (used in) operating activities 1,553 1,584"
+    },
+    {
+      "source": "H126",
+      "line": 430,
+      "label": "Capital expenditures",
+      "literal": "(2,521)(1,573)",
+      "excerpt": "Capital expenditures(2,521)(1,573)"
+    },
+    {
+      "source": "H126",
+      "line": 361,
+      "label": "Interest expense, net",
+      "literal": "(283)(118)(536)(264)",
+      "excerpt": "Interest expense, net(283)(118)(536)(264)"
+    },
+    {
+      "source": "Q126",
+      "line": 345,
+      "label": "Operating revenues",
+      "literal": "11,122$6,788",
+      "excerpt": "Operating revenues$11,122$6,788"
+    },
+    {
+      "source": "Q126",
+      "line": 427,
+      "label": "operating activities",
+      "literal": "425 107",
+      "excerpt": "Net cash flows provided by (used in) operating activities 425 107"
+    },
+    {
+      "source": "Q126",
+      "line": 429,
+      "label": "Capital expenditures",
+      "literal": "(1,275)(806)",
+      "excerpt": "Capital expenditures(1,275)(806)"
+    },
+    {
+      "source": "9M25",
+      "line": 413,
+      "label": "operating activities",
+      "literal": "3,432(1,448)",
+      "excerpt": "Net cash flows provided by (used in) operating activities 3,432(1,448)"
+    },
+    {
+      "source": "9M25",
+      "line": 415,
+      "label": "Capital expenditures",
+      "literal": "(1,963)(1,836)",
+      "excerpt": "Capital expenditures(1,963)(1,836)"
+    },
+    {
+      "source": "FY25",
+      "line": 4550,
+      "label": "operating activities",
+      "literal": "4,237",
+      "excerpt": "Cash provided by operating activities was $4,237 million for the year ended December  31, 2025, compared to cash used in operating activities of ($2,464) million for the year ended December  31, "
+    },
+    {
+      "source": "FY25",
+      "line": 5588,
+      "label": "Capital expenditures",
+      "literal": "(2,949)",
+      "excerpt": "Capital expenditures  (2,949)  (2,565)  (2,422) "
+    },
+    {
+      "source": "FY25",
+      "line": 4015,
+      "label": "Interest expense, net",
+      "literal": "(511)",
+      "excerpt": "Interest expense, net  (511)  (506)  (5) "
+    },
+    {
+      "source": "H126",
+      "line": 499,
+      "label": "Short-term borrowings",
+      "literal": "5,226$1,650",
+      "excerpt": "Short-term borrowings$5,226$1,650"
+    },
+    {
+      "source": "H126",
+      "line": 500,
+      "label": "Long-term debt due within one year",
+      "literal": "363 92",
+      "excerpt": "Long-term debt due within one year 363 92"
+    },
+    {
+      "source": "H126",
+      "line": 510,
+      "label": "Long-term debt",
+      "literal": "19,111 7,250",
+      "excerpt": "Long-term debt 19,111 7,250"
+    },
+    {
+      "source": "H126",
+      "line": 473,
+      "label": "Cash and cash equivalents",
+      "literal": "697$3,641",
+      "excerpt": "Cash and cash equivalents$697$3,641"
+    },
+    {
+      "source": "H126",
+      "line": 530,
+      "label": "Noncontrolling interests",
+      "literal": "345 336",
+      "excerpt": "Noncontrolling interests 345 336"
+    },
+    {
+      "source": "H126",
+      "line": 2554,
+      "label": "Restricted cash and cash equivalents",
+      "literal": "380 353",
+      "excerpt": "Restricted cash and cash equivalents 380 353"
+    },
+    {
+      "source": "H126",
+      "line": 2560,
+      "label": "Restricted cash and cash equivalents",
+      "literal": "107 79",
+      "excerpt": "Restricted cash and cash equivalents 107 79"
+    },
+    {
+      "source": "H126",
+      "line": 488,
+      "label": "Nuclear decommissioning trust funds",
+      "literal": "20,492 19,336",
+      "excerpt": "Nuclear decommissioning trust funds 20,492 19,336"
+    },
+    {
+      "source": "H126",
+      "line": 1821,
+      "label": "Senior unsecured notes(a)",
+      "literal": "13,033",
+      "excerpt": "Senior unsecured notes(a)3.75% - 6.50%2028 - 2066$13,033$5,688"
+    },
+    {
+      "source": "H126",
+      "line": 1822,
+      "label": "Tax-exempt notes(b)",
+      "literal": "412 412",
+      "excerpt": "Tax-exempt notes(b)4.10% - 4.45%2029 - 2053 412 412"
+    },
+    {
+      "source": "H126",
+      "line": 1823,
+      "label": "Notes payable and other",
+      "literal": "85 53",
+      "excerpt": "Notes payable and other 1.71% - 8.18%2026 - 2035 85 53"
+    },
+    {
+      "source": "H126",
+      "line": 1825,
+      "label": "Variable rates",
+      "literal": "5,172 597",
+      "excerpt": "Variable rates 4.13% - 6.11%2027 - 2030 5,172 597"
+    },
+    {
+      "source": "H126",
+      "line": 1826,
+      "label": "Fixed rates",
+      "literal": "904 653",
+      "excerpt": "Fixed rates 2.29% - 8.64%2031 - 2048 904 653"
+    },
+    {
+      "source": "H126",
+      "line": 1827,
+      "label": "Total long-term debt",
+      "literal": "19,606 7,403",
+      "excerpt": "Total long-term debt 19,606 7,403"
+    },
+    {
+      "source": "H126",
+      "line": 1828,
+      "label": "Unamortized debt discount",
+      "literal": "(20)(1)",
+      "excerpt": "Unamortized debt discount and premium, net(20)(1)"
+    },
+    {
+      "source": "H126",
+      "line": 1829,
+      "label": "Unamortized fair value of debt",
+      "literal": "(18)",
+      "excerpt": "Unamortized fair value of debt(18)—"
+    },
+    {
+      "source": "H126",
+      "line": 1830,
+      "label": "Unamortized debt issuance costs",
+      "literal": "(94)(60)",
+      "excerpt": "Unamortized debt issuance costs(94)(60)"
+    },
+    {
+      "source": "H126",
+      "line": 2005,
+      "label": "Long-Term Debt, including",
+      "literal": "19,474$16,190$3,446$19,636",
+      "excerpt": "Long-Term Debt, including amounts due within one year$19,474$16,190$3,446$19,636$7,342$6,995$666$7,661"
+    },
+    {
+      "source": "FY25",
+      "line": 10877,
+      "label": "Interest (net of amount capitalized)",
+      "literal": "412  $ 375  $ 264",
+      "excerpt": "Interest (net of amount capitalized)  $ 412  $ 375  $ 264 "
+    },
+    {
+      "source": "FY25",
+      "line": 7959,
+      "label": "Total income taxes paid",
+      "literal": "446  $ 436  $ 466",
+      "excerpt": "Total income taxes paid (net of refunds)  $ 446  $ 436  $ 466 "
+    },
+    {
+      "source": "FY25",
+      "line": 7758,
+      "label": "Cash paid for amounts included",
+      "literal": "90  $ 87  $ 102",
+      "excerpt": "Cash paid for amounts included in the measurement of operating lease liabilities  $ 90  $ 87  $ 102 "
+    },
+    {
+      "source": "FY25",
+      "line": 7681,
+      "label": "Operating lease costs",
+      "literal": "104  $ 105  $ 96",
+      "excerpt": "Operating lease costs  $ 104  $ 105  $ 96 "
+    },
+    {
+      "source": "FY25",
+      "line": 7683,
+      "label": "Variable lease costs",
+      "literal": "109  145  146",
+      "excerpt": "Variable lease costs  109  145  146 "
+    },
+    {
+      "source": "FY25",
+      "line": 7706,
+      "label": "Total operating lease liabilities",
+      "literal": "505  $ 583",
+      "excerpt": "Total operating lease liabilities  $ 505  $ 583 "
+    },
+    {
+      "source": "FY25",
+      "line": 7702,
+      "label": "Other current liabilities",
+      "literal": "72  72",
+      "excerpt": "Other current liabilities  72  72 "
+    },
+    {
+      "source": "FY25",
+      "line": 7704,
+      "label": "Other deferred credits and other liabilities",
+      "literal": "433  511",
+      "excerpt": "Other deferred credits and other liabilities  433  511 "
+    },
+    {
+      "source": "H126",
+      "line": 908,
+      "label": "Fair value of CEG Parent",
+      "literal": "17,603",
+      "excerpt": "Fair value of CEG Parent common stock issued(a)$17,603"
+    },
+    {
+      "source": "H126",
+      "line": 909,
+      "label": "Cash consideration",
+      "literal": "4,342",
+      "excerpt": "Cash consideration(b)4,342"
+    },
+    {
+      "source": "H126",
+      "line": 910,
+      "label": "Fair value of common stock subject",
+      "literal": "(96)",
+      "excerpt": "Fair value of common stock subject to vesting period attributable to post-combination expense(c)(96)"
+    },
+    {
+      "source": "H126",
+      "line": 911,
+      "label": "Effective settlement",
+      "literal": "(14)",
+      "excerpt": "Effective settlement of preexisting relationships(14)"
+    },
+    {
+      "source": "H126",
+      "line": 937,
+      "label": "Cash and cash equivalents",
+      "literal": "1,540",
+      "excerpt": "Cash and cash equivalents$1,540"
+    },
+    {
+      "source": "H126",
+      "line": 938,
+      "label": "Restricted cash and cash equivalents",
+      "literal": "261",
+      "excerpt": "Restricted cash and cash equivalents 261"
+    },
+    {
+      "source": "H126",
+      "line": 433,
+      "label": "Acquisition of Calpine, net",
+      "literal": "(2,537)",
+      "excerpt": "Acquisition of Calpine, net of cash and restricted cash acquired(2,537)—"
+    },
+    {
+      "source": "H126",
+      "line": 947,
+      "label": "Total assets acquired",
+      "literal": "32,788",
+      "excerpt": "Total assets acquired$32,788"
+    },
+    {
+      "source": "H126",
+      "line": 958,
+      "label": "Total liabilities assumed",
+      "literal": "22,060",
+      "excerpt": "Total liabilities assumed 22,060"
+    },
+    {
+      "source": "H126",
+      "line": 960,
+      "label": "Goodwill(d)",
+      "literal": "11,107",
+      "excerpt": "Goodwill(d)11,107"
+    },
+    {
+      "source": "H126",
+      "line": 951,
+      "label": "Long-term debt (including",
+      "literal": "12,551",
+      "excerpt": "Long-term debt (including amounts due within one year)(c)12,551"
+    },
+    {
+      "source": "Q126",
+      "line": 1137,
+      "label": "Calpine",
+      "literal": "2,395(1,269)1,126",
+      "excerpt": "Calpine 2,395(1,269)1,126"
+    },
+    {
+      "source": "Q126",
+      "line": 994,
+      "label": "Operating revenues attributable to Calpine",
+      "literal": "3,136",
+      "excerpt": "As discussed in Note 5 — Segment Information, Calpine is now presented as a reportable segment, and RNF is the segment performance metric, a component of which includes revenue. From the Acquisition Date through March 31, 2026, Operating revenues attributable to Calpine were $3,136 million. However, as a result of the commencement of integration activities for certain functions and the consolidation of financing activities (see Note 13 — Debt and Credit Agreements), it is impracticable to determine Calpine’s earnings since the Acquisition Date."
+    },
+    {
+      "source": "H126",
+      "line": 1240,
+      "label": "Calpine",
+      "literal": "2,147(1,119)1,028",
+      "excerpt": "Calpine 2,147(1,119)1,028———"
+    },
+    {
+      "source": "H126",
+      "line": 1251,
+      "label": "Calpine",
+      "literal": "4,541(2,388)2,153",
+      "excerpt": "Calpine 4,541(2,388)2,153———"
+    },
+    {
+      "source": "H126",
+      "line": 1036,
+      "label": "Operating revenues attributable to Calpine",
+      "literal": "1,907 million and $5,043 million",
+      "excerpt": "As discussed in Note 5 — Segment Information, Calpine is now presented as a reportable segment, and RNF is the segment performance metric, a component of which includes revenue. Operating revenues attributable to Calpine following the Acquisition Date were $1,907 million and $5,043 million for the three and six months ended June 30, 2026. However, as a result of the commencement of integration activities for certain functions and the consolidation of financing activities (see Note 13 — Debt and Credit Agreements), it is impracticable to determine Calpine’s earnings since the Acquisition Date."
+    },
+    {
+      "source": "H126",
+      "line": 1027,
+      "label": "Operating revenues",
+      "literal": "7,504$8,479$18,856$17,800",
+      "excerpt": "Operating revenues$7,504$8,479$18,856$17,800"
+    },
+    {
+      "source": "H126",
+      "line": 1336,
+      "label": "Aggregate receivables sold",
+      "literal": "2,040",
+      "excerpt": "Aggregate receivables sold during the period$2,040"
+    },
+    {
+      "source": "H126",
+      "line": 1337,
+      "label": "Proceeds collected on sold receivables",
+      "literal": "2,066",
+      "excerpt": "Proceeds collected on sold receivables 2,066"
+    },
+    {
+      "source": "H126",
+      "line": 1333,
+      "label": "There was $459",
+      "literal": "343",
+      "excerpt": "There was $459 million in gross accounts receivable outstanding that were sold at a nominal discount under the Calpine AR Facility as of June 30, 2026, and $343 million of the $500 million facility amount was utilized. The following table summarizes certain activity for the period under the Calpine AR Facility:"
+    },
+    {
+      "source": "H126",
+      "line": 1278,
+      "label": "we refunded or offset",
+      "literal": "920",
+      "excerpt": "Many of the state-sponsored programs providing compensation for the emissions-free attributes of generation from certain of our nuclear units include contractual or other provisions that require us to refund that compensation up to the amount of the nuclear PTC received or pass through the entirety of the nuclear PTC received. As of June 30, 2026 and December 31, 2025, we have recognized approximately $270 million and $1,190 million, respectively, of estimated payables within Other deferred credits and other liabilities, Accounts payable and accrued expenses or as offsets to Accounts receivable, net in our Consolidated Balance Sheets associated with programs requiring refunds or pass through of the nuclear PTC. In general, we expect to remit refunds or pass-throughs of state-sponsored program compensation related to nuclear PTCs in the year following the filing of the related tax return. During the six months ended June 30, 2026, we refunded or offset against outstanding receivables approximately $920 million associated with state-sponsored program compensation relating to the nuclear PTCs recorded in 2024. During the three and six months ended June 30, 2026, we recognized an increase to net operating revenue (pre-tax) of approximately $10 million and a reduction to net operating revenue of approximately $275 million, respectively, associated with these programs in our Consolidated Statements of Operations and Comprehensive Income, compared to an increase to net operating revenue (pre-tax) of approximately $75 million and $190 million during the three and six months ended June 30, 2025, respectively."
+    },
+    {
+      "source": "H126",
+      "line": 1382,
+      "label": "Balance as of December 31, 2025",
+      "literal": "12,908",
+      "excerpt": "Balance as of December 31, 2025$12,908"
+    },
+    {
+      "source": "H126",
+      "line": 1384,
+      "label": "Accretion expense",
+      "literal": "318",
+      "excerpt": "Accretion expense 318"
+    },
+    {
+      "source": "H126",
+      "line": 1385,
+      "label": "Net decrease due to changes",
+      "literal": "(1,277)",
+      "excerpt": "Net decrease due to changes in, and timing of, estimated future cash flows(1,277)"
+    },
+    {
+      "source": "H126",
+      "line": 1386,
+      "label": "Costs incurred related to decommissioning",
+      "literal": "(7)",
+      "excerpt": "Costs incurred related to decommissioning plants(7)"
+    },
+    {
+      "source": "H126",
+      "line": 1388,
+      "label": "Balance as of June 30, 2026",
+      "literal": "11,942",
+      "excerpt": "Balance as of June 30, 2026$11,942"
+    },
+    {
+      "source": "H126",
+      "line": 1392,
+      "label": "The 2026 ARO updates",
+      "literal": "285",
+      "excerpt": "The 2026 ARO updates resulted in a decrease of $285 million in Operating and maintenance expense for the six months ended June 30, 2026 in the Consolidated Statements of Operations and Comprehensive income."
+    },
+    {
+      "source": "closing",
+      "line": 352,
+      "label": "completed the sale",
+      "literal": "Brazos",
+      "excerpt": "**BALTIMORE – OCT. 14, 2026 –**Constellation (Nasdaq: CEG) today announced that it has completed the sale of the Brazos Valley Energy Center to LS Power. The 606-megawatt (MW) natural gas-fired combined-cycle facility is located outside Houston and operates in the ERCOT market."
+    },
+    {
+      "source": "buyer",
+      "line": 178,
+      "label": "completed its acquisition",
+      "literal": "606",
+      "excerpt": "Today, LS Power completed its acquisition of the Brazos Valley Energy Center from Constellation, adding a 606-megawatt (MW) natural gas-fired combined-cycle facility outside Houston, Texas, to its approximately 10-gigawatt (GW) fleet of more than 125 natural gas-fired and renewable generation facilities across the U.S."
+    },
+    {
+      "source": "H126",
+      "line": 902,
+      "label": "In August 2026",
+      "literal": "860",
+      "excerpt": "In January 2026, we completed the divestiture of Calpine's minority ownership interest in the Gregory Power Plant, as required under the terms of the DOJ resolution. In March 2026, we entered into an agreement with LS Power Equity Advisors, LLC (LS Power) whereby we will sell five generation assets in PJM to LS Power, which comprise approximately 4.4 GW of predominantly natural gas-fired generation capacity located in Delaware and Pennsylvania, for aggregate consideration of $5.0 billion before closing adjustments. In August 2026, we entered into an agreement with LS Power to divest the Brazos Valley Energy Center (f/k/a Jack A. Fusco Energy Center), a 606 MW natural gas-fired plant in ERCOT for $860 million before closing adjustments, which is the last asset sale required to satisfy our regulatory commitments under the acquisition. Closing of these sales is subject to receipt of applicable regulatory approvals and other customary closing conditions. We expect the transactions to close by the end of this year. The Brazos Valley Energy Center is currently secured under a project financing arrangement, see Note 13 — Debt and Credit Agreements for additional information."
+    },
+    {
+      "source": "H126",
+      "line": 438,
+      "label": "Change in short-term borrowings",
+      "literal": "2,586",
+      "excerpt": "Change in short-term borrowings 2,586—"
+    },
+    {
+      "source": "H126",
+      "line": 439,
+      "label": "Proceeds from short-term borrowings",
+      "literal": "4,500",
+      "excerpt": "Proceeds from short-term borrowings with maturities greater than 90 days 4,500 900"
+    },
+    {
+      "source": "H126",
+      "line": 440,
+      "label": "Repayments of short-term borrowings",
+      "literal": "(3,500)",
+      "excerpt": "Repayments of short-term borrowings with maturities greater than 90 days(3,500)—"
+    },
+    {
+      "source": "H126",
+      "line": 441,
+      "label": "Issuance of long-term debt",
+      "literal": "5,001",
+      "excerpt": "Issuance of long-term debt 5,001—"
+    },
+    {
+      "source": "H126",
+      "line": 442,
+      "label": "Retirement of long-term debt",
+      "literal": "(5,352)",
+      "excerpt": "Retirement of long-term debt(5,352)(1,008)"
+    },
+    {
+      "source": "H126",
+      "line": 443,
+      "label": "Dividends paid",
+      "literal": "(309)",
+      "excerpt": "Dividends paid on common stock(309)(244)"
+    },
+    {
+      "source": "H126",
+      "line": 444,
+      "label": "Repurchases of common stock",
+      "literal": "(1,971)",
+      "excerpt": "Repurchases of common stock(1,971)(400)"
+    },
+    {
+      "source": "H126",
+      "line": 445,
+      "label": "Other financing activities",
+      "literal": "(78)",
+      "excerpt": "Other financing activities(78)(141)"
+    },
+    {
+      "source": "H126",
+      "line": 446,
+      "label": "Net cash flows provided by (used in) financing activities",
+      "literal": "877",
+      "excerpt": "Net cash flows provided by (used in) financing activities 877(893)"
+    },
+    {
+      "source": "H126",
+      "line": 436,
+      "label": "Net cash flows provided by (used in) investing activities",
+      "literal": "(5,101)",
+      "excerpt": "Net cash flows provided by (used in) investing activities(5,101)(1,758)"
+    }
+  ],
+  "financialBridge": {
+    "inputs": {
+      "FY2025": {
+        "revenue": 25533,
+        "operatingIncome": 3086,
+        "ocf": 4237,
+        "capex": 2949,
+        "source": "ceg-fy25"
+      },
+      "9M2025": {
+        "revenue": 19459,
+        "operatingIncome": 2488,
+        "ocf": 3432,
+        "capex": 1963,
+        "source": "ceg-q325-10q"
+      },
+      "Q12026": {
+        "revenue": 11122,
+        "operatingIncome": 2332,
+        "ocf": 425,
+        "capex": 1275,
+        "source": "ceg-q1-10q"
+      },
+      "H12026": {
+        "revenue": 18626,
+        "operatingIncome": 2912,
+        "ocf": 1553,
+        "capex": 2521,
+        "source": "ceg-q2-10q"
+      },
+      "H12025": {
+        "revenue": 12889,
+        "operatingIncome": 1402,
+        "ocf": 1584,
+        "capex": 1573,
+        "source": "ceg-q2-10q"
+      }
+    },
+    "quarters": {
+      "2025Q4": {
+        "revenue": 6074,
+        "operatingIncome": 598,
+        "ocf": 805,
+        "capex": 986,
+        "afterCapex": -181
+      },
+      "2026Q1": {
+        "revenue": 11122,
+        "operatingIncome": 2332,
+        "ocf": 425,
+        "capex": 1275,
+        "afterCapex": -850
+      },
+      "2026Q2": {
+        "revenue": 7504,
+        "operatingIncome": 580,
+        "ocf": 1128,
+        "capex": 1246,
+        "afterCapex": -118
+      }
+    },
+    "ttm": {
+      "revenue": 31270,
+      "operatingIncome": 4596,
+      "ocf": 4206,
+      "capex": 3897,
+      "afterCapex": 309
+    },
+    "quote": {
+      "price": 279.54,
+      "marketCap": 99040,
+      "vendorEV": 123050,
+      "asOf": "2026-10-14 16:00 EDT",
+      "source": "https://stockanalysis.com/stocks/ceg/statistics/",
+      "accessDate": "2026-10-15",
+      "oldNetDebt": 24003,
+      "quoteOnlyEV": 123043,
+      "oldEV": 125003
+    },
+    "modelInputs": {
+      "g": 0.0341,
+      "frozenTTM": 295,
+      "frozenMedian": [
+        -4071,
+        24440
+      ],
+      "proxyTTM": 896.25,
+      "proxyMedian": [
+        1597,
+        25533
+      ],
+      "currentFY26Growth": 0.4117,
+      "currentFY27Growth": 0.0345,
+      "currentFY26RevenueBillions": 36.05,
+      "currentFY27RevenueBillions": 37.29,
+      "forecastSource": "https://stockanalysis.com/stocks/ceg/forecast/",
+      "forecastAccessDate": "2026-10-15"
+    },
+    "completed": false,
+    "scenarios": [
+      {
+        "version": "旧F冻结",
+        "band": "TTM",
+        "F0": 295,
+        "g": 0.0341,
+        "r": 0.08,
+        "h": 0.03,
+        "EV": 125003,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.4368245213830716,
+        "value0": 6076.999999999999,
+        "valueInfinity": 6646.176470588235
+      },
+      {
+        "version": "旧F冻结",
+        "band": "TTM",
+        "F0": 295,
+        "g": 0.0341,
+        "r": 0.1,
+        "h": 0.03,
+        "EV": 125003,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.5064336700786531,
+        "value0": 4340.714285714285,
+        "valueInfinity": 4629.127465857359
+      },
+      {
+        "version": "旧F冻结",
+        "band": "Median",
+        "F0": -5208.681260229133,
+        "g": 0.0341,
+        "r": 0.08,
+        "h": 0.03,
+        "EV": 125003,
+        "status": "负率失效",
+        "N": null,
+        "impliedGrowth10": null
+      },
+      {
+        "version": "旧F冻结",
+        "band": "Median",
+        "F0": -5208.681260229133,
+        "g": 0.0341,
+        "r": 0.1,
+        "h": 0.03,
+        "EV": 125003,
+        "status": "负率失效",
+        "N": null,
+        "impliedGrowth10": null
+      },
+      {
+        "version": "旧B冻结",
+        "band": "TTM",
+        "F0": 896.25,
+        "g": 0.0341,
+        "r": 0.08,
+        "h": 0.03,
+        "EV": 125003,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.2782722537400645,
+        "value0": 18462.749999999996,
+        "valueInfinity": 20191.985294117647
+      },
+      {
+        "version": "旧B冻结",
+        "band": "TTM",
+        "F0": 896.25,
+        "g": 0.0341,
+        "r": 0.1,
+        "h": 0.03,
+        "EV": 125003,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.33895190957620114,
+        "value0": 13187.67857142857,
+        "valueInfinity": 14063.916919575111
+      },
+      {
+        "version": "旧B冻结",
+        "band": "Median",
+        "F0": 1955.8293189206126,
+        "g": 0.0341,
+        "r": 0.08,
+        "h": 0.03,
+        "EV": 125003,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.17434931256390784,
+        "value0": 40290.083969764615,
+        "valueInfinity": 44063.684067446746
+      },
+      {
+        "version": "旧B冻结",
+        "band": "Median",
+        "F0": 1955.8293189206126,
+        "g": 0.0341,
+        "r": 0.1,
+        "h": 0.03,
+        "EV": 125003,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.22892106305489712,
+        "value0": 28778.631406974728,
+        "valueInfinity": 30690.790572015252
+      },
+      {
+        "version": "行情更新_旧B现金及增长冻结",
+        "band": "TTM",
+        "F0": 896.25,
+        "g": 0.0341,
+        "r": 0.08,
+        "h": 0.03,
+        "EV": 123043,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.276114171667294,
+        "value0": 18462.749999999996,
+        "valueInfinity": 20191.985294117647
+      },
+      {
+        "version": "行情更新_旧B现金及增长冻结",
+        "band": "TTM",
+        "F0": 896.25,
+        "g": 0.0341,
+        "r": 0.1,
+        "h": 0.03,
+        "EV": 123043,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.3366694994321918,
+        "value0": 13187.67857142857,
+        "valueInfinity": 14063.916919575111
+      },
+      {
+        "version": "行情更新_旧B现金及增长冻结",
+        "band": "Median",
+        "F0": 1955.8293189206126,
+        "g": 0.0341,
+        "r": 0.08,
+        "h": 0.03,
+        "EV": 123043,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.17229388864580641,
+        "value0": 40290.083969764615,
+        "valueInfinity": 44063.684067446746
+      },
+      {
+        "version": "行情更新_旧B现金及增长冻结",
+        "band": "Median",
+        "F0": 1955.8293189206126,
+        "g": 0.0341,
+        "r": 0.1,
+        "h": 0.03,
+        "EV": 123043,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.22674195554390664,
+        "value0": 28778.631406974728,
+        "valueInfinity": 30690.790572015252
+      },
+      {
+        "version": "行情及同口径增长更新_旧B现金冻结",
+        "band": "TTM",
+        "F0": 896.25,
+        "g": 0.0345,
+        "r": 0.08,
+        "h": 0.03,
+        "EV": 123043,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.276114171667294,
+        "value0": 18462.749999999996,
+        "valueInfinity": 20377.37637362637
+      },
+      {
+        "version": "行情及同口径增长更新_旧B现金冻结",
+        "band": "TTM",
+        "F0": 896.25,
+        "g": 0.0345,
+        "r": 0.1,
+        "h": 0.03,
+        "EV": 123043,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.3366694994321918,
+        "value0": 13187.67857142857,
+        "valueInfinity": 14155.276717557252
+      },
+      {
+        "version": "行情及同口径增长更新_旧B现金冻结",
+        "band": "Median",
+        "F0": 1955.8293189206126,
+        "g": 0.0345,
+        "r": 0.08,
+        "h": 0.03,
+        "EV": 123043,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.17229388864580641,
+        "value0": 40290.083969764615,
+        "valueInfinity": 44468.25121809613
+      },
+      {
+        "version": "行情及同口径增长更新_旧B现金冻结",
+        "band": "Median",
+        "F0": 1955.8293189206126,
+        "g": 0.0345,
+        "r": 0.1,
+        "h": 0.03,
+        "EV": 123043,
+        "status": "现值上限不足",
+        "N": null,
+        "impliedGrowth10": 0.22674195554390664,
+        "value0": 28778.631406974728,
+        "valueInfinity": 30890.159243104943
+      }
+    ]
+  },
+  "cash": {
+    "H126": {
+      "shortDebt": 5226,
+      "currentLongDebt": 363,
+      "noncurrentLongDebt": 19111,
+      "cash": 697,
+      "restrictedCash": 380,
+      "nciBook": 345,
+      "debt": 24700,
+      "cashTotal": 1077,
+      "netDebtExOperatingLease": 24003
+    },
+    "FY25": {
+      "shortDebt": 1650,
+      "currentLongDebt": 92,
+      "noncurrentLongDebt": 7250,
+      "cash": 3641,
+      "restrictedCash": 107,
+      "nciBook": 336,
+      "debt": 8992,
+      "cashTotal": 3748,
+      "netDebtExOperatingLease": 5351,
+      "operatingLease": 505,
+      "netDebtIncludingOperatingLease": 5856
+    }
+  },
+  "debt": {
+    "senior": 13033,
+    "taxExempt": 412,
+    "otherNotes": 85,
+    "projectVariable": 5172,
+    "projectFixed": 904,
+    "discount": 20,
+    "fairValueAdjustment": 18,
+    "issuanceCosts": 94,
+    "fairValue": 19636,
+    "face": 19606,
+    "book": 19474
+  },
+  "annualCash": {
+    "FY25": {
+      "cashInterestNetCapitalized": 412,
+      "cashTaxNetRefunds": 446,
+      "leaseCash": 90,
+      "leaseExpense": 104,
+      "variableLeaseExpense": 109
+    },
+    "FY24": {
+      "cashInterestNetCapitalized": 375,
+      "cashTaxNetRefunds": 436,
+      "leaseCash": 87,
+      "leaseExpense": 105,
+      "variableLeaseExpense": 145
+    },
+    "FY23": {
+      "cashInterestNetCapitalized": 264,
+      "cashTaxNetRefunds": 466,
+      "leaseCash": 102,
+      "leaseExpense": 96,
+      "variableLeaseExpense": 146
+    }
+  },
+  "acquisition": {
+    "stockFair": 17603,
+    "stockVesting": 96,
+    "cashPaid": 4342,
+    "settlement": 14,
+    "acquiredCash": 1540,
+    "acquiredRestricted": 261,
+    "reportedNetCash": 2537,
+    "assets": 32788,
+    "liabilities": 22060,
+    "goodwill": 11107,
+    "assumedDebt": 12551,
+    "total": 21835,
+    "cashBridge": 2541,
+    "unexplainedCashDifference": 4
+  },
+  "segment": {
+    "Q126Original": {
+      "revenue": 2395,
+      "purchasedFuel": 1269,
+      "rnf": 1126,
+      "acquisitionNoteRevenue": 3136
+    },
+    "Q226": {
+      "revenue": 2147,
+      "purchasedFuel": 1119,
+      "rnf": 1028,
+      "acquisitionNoteRevenue": 1907
+    },
+    "H126": {
+      "revenue": 4541,
+      "purchasedFuel": 2388,
+      "rnf": 2153,
+      "acquisitionNoteRevenue": 5043
+    },
+    "Q126ByH1Difference": {
+      "revenue": 2394,
+      "purchasedFuel": 1269,
+      "rnf": 1125,
+      "acquisitionNoteRevenue": 3136
+    },
+    "unexplainedQ1RevenueDifference": 1
+  },
+  "quality": {
+    "arSoldH1": 2040,
+    "arProceedsH1": 2066,
+    "arSoldOutstanding": 459,
+    "arFacilityUtilized": 343,
+    "arFacilityLimit": 500,
+    "ptcRefundOrOffset": 920,
+    "aroStart": 12908,
+    "aroAccretion": 318,
+    "aroEstimateDecrease": 1277,
+    "aroCashCosts": 7,
+    "aroEnd": 11942,
+    "aroOMBenefit": 285
+  },
+  "financing": {
+    "shortNet": 2586,
+    "shortIssued": 4500,
+    "shortRepaid": -3500,
+    "longIssued": 5001,
+    "longRetired": -5352,
+    "dividends": -309,
+    "buybacks": -1971,
+    "other": -78
+  },
+  "valuation": {
+    "marketCap": 97430,
+    "price": 275,
+    "quoteTime": "2026-10-15 16:00 EDT",
+    "vendorEV": 121440,
+    "oldCap": 99040,
+    "oldNetDebt": 24003,
+    "nciBook": 345,
+    "quoteOnlyEV": 121433,
+    "bookClaimsEV": 121778,
+    "faceClaimsEV": 121910,
+    "fairClaimsEV": 121940,
+    "vendorResidual": 7
+  },
+  "scenarios": [
+    {
+      "version": "旧参数冻结",
+      "EV": 123043,
+      "g": 0.0341,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 20191.985294117647,
+      "impliedGrowth10": 0.276114171667294
+    },
+    {
+      "version": "旧参数冻结",
+      "EV": 123043,
+      "g": 0.0341,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 14063.916919575111,
+      "impliedGrowth10": 0.3366694994321918
+    },
+    {
+      "version": "旧参数冻结",
+      "EV": 123043,
+      "g": 0.0341,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 44063.684067446746,
+      "impliedGrowth10": 0.17229388864580641
+    },
+    {
+      "version": "旧参数冻结",
+      "EV": 123043,
+      "g": 0.0341,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 30690.790572015252,
+      "impliedGrowth10": 0.22674195554390664
+    },
+    {
+      "version": "仅行情更新",
+      "EV": 121433,
+      "g": 0.0341,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 20191.985294117647,
+      "impliedGrowth10": 0.2743174438852515
+    },
+    {
+      "version": "仅行情更新",
+      "EV": 121433,
+      "g": 0.0341,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 14063.916919575111,
+      "impliedGrowth10": 0.33476919106508685
+    },
+    {
+      "version": "仅行情更新",
+      "EV": 121433,
+      "g": 0.0341,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 44063.684067446746,
+      "impliedGrowth10": 0.1705821342863777
+    },
+    {
+      "version": "仅行情更新",
+      "EV": 121433,
+      "g": 0.0341,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 30690.790572015252,
+      "impliedGrowth10": 0.2249270989799218
+    },
+    {
+      "version": "行情及增长更新",
+      "EV": 121433,
+      "g": 0.0345,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 20377.37637362637,
+      "impliedGrowth10": 0.2743174438852515
+    },
+    {
+      "version": "行情及增长更新",
+      "EV": 121433,
+      "g": 0.0345,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 14155.276717557252,
+      "impliedGrowth10": 0.33476919106508685
+    },
+    {
+      "version": "行情及增长更新",
+      "EV": 121433,
+      "g": 0.0345,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 44468.25121809613,
+      "impliedGrowth10": 0.1705821342863777
+    },
+    {
+      "version": "行情及增长更新",
+      "EV": 121433,
+      "g": 0.0345,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 30890.159243104943,
+      "impliedGrowth10": 0.2249270989799218
+    },
+    {
+      "version": "账面债务加少数",
+      "EV": 121778,
+      "g": 0.0345,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 20377.37637362637,
+      "impliedGrowth10": 0.2747043119267808
+    },
+    {
+      "version": "账面债务加少数",
+      "EV": 121778,
+      "g": 0.0345,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 14155.276717557252,
+      "impliedGrowth10": 0.3351783673054719
+    },
+    {
+      "version": "账面债务加少数",
+      "EV": 121778,
+      "g": 0.0345,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 44468.25121809613,
+      "impliedGrowth10": 0.1709507443131214
+    },
+    {
+      "version": "账面债务加少数",
+      "EV": 121778,
+      "g": 0.0345,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 30890.159243104943,
+      "impliedGrowth10": 0.22531791869811946
+    },
+    {
+      "version": "债务本金加少数",
+      "EV": 121910,
+      "g": 0.0345,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 20377.37637362637,
+      "impliedGrowth10": 0.2748520617708782
+    },
+    {
+      "version": "债务本金加少数",
+      "EV": 121910,
+      "g": 0.0345,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 14155.276717557252,
+      "impliedGrowth10": 0.33533463614887304
+    },
+    {
+      "version": "债务本金加少数",
+      "EV": 121910,
+      "g": 0.0345,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 44468.25121809613,
+      "impliedGrowth10": 0.17109151562709213
+    },
+    {
+      "version": "债务本金加少数",
+      "EV": 121910,
+      "g": 0.0345,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 30890.159243104943,
+      "impliedGrowth10": 0.22546717073739464
+    },
+    {
+      "version": "六月债务公允值加少数",
+      "EV": 121940,
+      "g": 0.0345,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 20377.37637362637,
+      "impliedGrowth10": 0.2748856205558251
+    },
+    {
+      "version": "六月债务公允值加少数",
+      "EV": 121940,
+      "g": 0.0345,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧TTM代理",
+      "F0": 896.25,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 14155.276717557252,
+      "impliedGrowth10": 0.33537012981450676
+    },
+    {
+      "version": "六月债务公允值加少数",
+      "EV": 121940,
+      "g": 0.0345,
+      "r": 0.08,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 44468.25121809613,
+      "impliedGrowth10": 0.17112348893347307
+    },
+    {
+      "version": "六月债务公允值加少数",
+      "EV": 121940,
+      "g": 0.0345,
+      "r": 0.1,
+      "h": 0.03,
+      "band": "旧Median代理",
+      "F0": 1955.8293189206126,
+      "N": null,
+      "status": "现值上限不足",
+      "limit": 30890.159243104943,
+      "impliedGrowth10": 0.22550107018096754
+    }
+  ],
+  "marketSource": {
+    "path": "/tmp/ai-chain-p13-20261015/batch59-market-web.txt",
+    "sha256": "6e1dea00e19e9b3a53bd5514393a38deb084ba0801f58c7dba78f3fa28808408",
+    "urls": [
+      "https://stockanalysis.com/stocks/ceg/statistics/",
+      "https://stockanalysis.com/stocks/ceg/forecast/"
+    ],
+    "accessDate": "2026-10-16",
+    "claim": "二手报价及预测；忽略盘后报价"
+  },
+  "failedAttempts": [
+    {
+      "url": "https://investors.constellationenergy.com/static-files/ffe5acb1-a976-4963-85f7-28551efd3929",
+      "result": "403"
+    },
+    {
+      "url": "https://constellationenergy.gcs-web.com/static-files/ffe5acb1-a976-4963-85f7-28551efd3929",
+      "result": "403"
+    }
+  ],
+  "goalComplete": false,
+  "coreComplete": false,
+  "companyComplete": false,
+  "publicationVerified": true,
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "companies/TLN.md": "55b233e44b2a156025dcdebdfeef2841d877dc612527fc8fb78a94e9fcd845fd",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "ed3cfaa6d1ad01df2fd3ac722292b8f015f88d407d102b17af6996241cb927c3",
+    "companies/APLD.md": "6318327c61feb50013c299a9aa9435558544a1950cb0309708ec2093db1930e4",
+    "companies/ONTO.md": "030c1bafdc2f5273c9f795d26cfd7e293436d8682f8304746b8e512a73dd0860",
+    "companies/600089-SS.md": "6a11d4b50b9dece840eaa9761ff1a75675fb975384cf0cd97324cf3e73367ace",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "c855553fa2bcae35721ac97dfb82cec2d86f40348be5876855cbabd18798ceea",
+    "companies/AVGO.md": "e067c44f9198390badff1ddd94ae5e0666beda3c1fc324aae7376e85b34a0d49",
+    "companies/3661-TW.md": "f9fe2c0ef0ab286aef75f08616fa3fc7af9422f0cfc134d7037262e1c4e61ef2",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "57c67396d072c4809febdcd2a15c5d879ed57539e962225c3625b90e1d2b2d77",
+    "companies/3443-TW.md": "eb6e2cb65731acb8954c4d7a77c44ff4f9ff79219073b882a081423910147df4",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "ae0eb9113a49add0143dd56f5bae00c651ea5624c9cad03ac4e539ddc3b041b6",
+    "constraints/C11-leading-edge-foundry.md": "2d4b8fc4bc9984c3e979e2034b965a817c334d96983ed7bf71f955ead0f62332",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "4dc245c7facf49a222797dd4ab2940efd14fd0a7e19d08ac265e7325ea01fc72",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "d7e8d6a5c77f15d3bb8e52287116ed545fc627fd8d0eb3fff7bf4d675de5524e",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "72d4105a1e70a3cda9e54734716dcbeb14e17ad31a241f30f82d0846a4c11bbc",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6"
+  },
+  "scanUpdates": {
+    "C52-4": {
+      "previousReading": "【事实／实绩·一手】【计算】CEG/VST/TLN/NRG三季集团OCF与全额资本支出已核，TTM投资后现金309/2255/444/348百万美元；三期原始桥见tasks/results/p13-sixth-batch-financials.md。来源：https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm（2026-08-06）、https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm（2026-08-07）、https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm（2026-08-05）、https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-second-quarter-2026-results-and-reaffirms（2026-08-04）。【合同／计划】CEG Google890MW首批目标2028，既有2700MW另列，来源https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html（2026-10-06）。TLN Q2股权奖励现金495保留，VST核燃料/保险/付息口径分开；并购非同资产增长。已供MWh、净新增可靠MW、维护资本和PPA净现金未齐，维持部分读数。",
+      "reading": "【第五十九批补核2026-10-16】CEG六月现金697与受限380分列；旧净债务24,003已复现，实付息税/租赁TTM仍缺。10月14日Brazos606MW已交割，原协议860百万美元不当净到账或自动偿债，PJM约4.4GW仍计划。来源：https://www.constellationenergy.com/news/2026/10/constellation-completes-sale-of-brazos-valley-energy-center-to-ls-power.html；https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm附注2/7/9/13/18。",
+      "previousDate": "财务至2026-06-30；合同2026-10-06；补核2026-10-15",
+      "date": "财务至2026-06-30；合同2026-10-06；处置实绩2026-10-14；补核2026-10-16",
+      "status": "部分读数"
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "asOf": "2026-10-16",
+  "scope": "Aixtron初步披露与C31-14状态纠正",
+  "sources": [
+    {
+      "url": "https://www.aixtron.com/en/investors/AIXTRON%20Q3%202026%20Order%20intake%20and%20operating%20profitability%20significantly%20exceed%20market%20expectations_n5412642",
+      "published": "2026-10-15",
+      "collected": "2026-10-16",
+      "period": "2026Q3",
+      "nature": "preliminary_actual",
+      "independence": "issuer; same-origin as ad-hoc",
+      "localFile": "/tmp/ai-chain-p13-20261015/batch100-aixtron-finance.txt",
+      "sha256": "327929b34dc67ef8eb525d77d54e018b2215688d8c7ee657e8304418ed45e3b4"
+    },
+    {
+      "url": "https://www.aixtron.com/en/investors/AIXTRON%20Q3%202026%20Order%20intake%20and%20operating%20profitability%20significantly%20exceed%20market%20expectations_n5412641",
+      "readVia": "web tool",
+      "independence": "same issuer, not independent confirmation"
+    }
+  ],
+  "inputsEURmillion": {
+    "Q3ordersApprox": 275,
+    "Q2orders": 214.5,
+    "priorYearQ3orders": 124.0,
+    "Q3revenueApprox": 184
+  },
+  "calculations": {
+    "orderQoqPercent": 28.205128205128215,
+    "orderYoyPercent": 121.7741935483871,
+    "inputPrecision": "rounded preliminary amounts; derived percentages approximate"
+  },
+  "oldRow": "| C31-14 | C31 | Aixtron（AIXA.DE，Xetra）Q3 光电订单：新订单、同比／环比、取消、设备积压和预收款占比；分开光电与 GaN／SiC，报告计划 2026-10-29 发布（来源：https://www.aixtron.com/en/press/events，2026-10-10 核验，独立；计划） | https://www.aixtron.com/en/press/events；https://www.aixtron.com/en/investors | 季；周查公告 | 【推断】光电订单、不可取消比例及预收款同向才复核二阶设备约束；集团积压不全归 AI 光电，不据指引或设备出货直接升级卡点 | Q3计划2026-10-29发布，实际复评待完成。【历史基线】H1集团订单€386.0m、Q2€214.5m；Q2光电占设备订单约75%不套集团分母。设备积压€456.9m、集团预收€197.5m，43.2%仅跨范围代理，非同批预付比例。Q3光电新单/取消/专属预收未取。来源：https://www.aixtron.com/investoren/publikationen/2026/englisch/Half-Year%20Group%20Financial%20Report_2026.pdf，2026-07-30，核验2026-10-15，第2/3/16/24页。 | 历史2026H1；Q3未来发布2026-10-29；核验2026-10-15 | 新增订单质量 | 季度待发布 |",
+  "newRow": "| C31-14 | C31 | Aixtron（AIXA.DE，Xetra）Q3 光电订单：新订单、同比／环比、取消、设备积压和预收款占比；分开光电与 GaN／SiC，报告计划 2026-10-29 发布（来源：https://www.aixtron.com/en/press/events，2026-10-10 核验，独立；计划） | https://www.aixtron.com/en/press/events；https://www.aixtron.com/en/investors | 季；周查公告 | 【推断】光电订单、不可取消比例及预收款同向才复核二阶设备约束；集团积压不全归 AI 光电，不据指引或设备出货直接升级卡点 | 【初步实绩·公司一手】Aixtron Q3集团订单约€275m，Q2€214.5m、上年同期€124.0m；【计算】环比约+28.2%、同比约+121.8%。【管理层解释】AI数据中心通信激光设备需求推动订单，未拆光电/GaN/SiC。FY26指引维持；光电新单/取消/积压/预收仍缺，完整报告计划10月29日。来源：[公司初步业绩公告](https://www.aixtron.com/en/investors/AIXTRON%20Q3%202026%20Order%20intake%20and%20operating%20profitability%20significantly%20exceed%20market%20expectations_n5412642)，2026-10-15，采集2026-10-16。 | 2026Q3初步实绩；公告2026-10-15；采集2026-10-16；完整报告计划2026-10-29 | 新增订单质量 | 部分读数 |",
+  "oldScanRow": "| C31-14 | Q3计划2026-10-29发布，实际复评待完成。【历史基线】H1集团订单€386.0m、Q2€214.5m；Q2光电占设备订单约75%不套集团分母。设备积压€456.9m、集团预收€197.5m，43.2%仅跨范围代理，非同批预付比例。Q3光电新单/取消/专属预收未取。来源：https://www.aixtron.com/investoren/publikationen/2026/englisch/Half-Year%20Group%20Financial%20Report_2026.pdf，2026-07-30，核验2026-10-15，第2/3/16/24页。 | 历史2026H1；Q3未来发布2026-10-29；核验2026-10-15；季度待发布 |",
+  "statusCounts": {
+    "有读数": 49,
+    "部分读数": 219,
+    "本周未取": 37,
+    "季度待发布": 2
+  },
+  "missing": [
+    "optoelectronics-specific orders and cancellations",
+    "equipment backlog and same-scope advances",
+    "customer delivery and acceptance",
+    "full quarterly review"
+  ],
+  "scheduledFullReport": "2026-10-29",
+  "fullRecheckComplete": false,
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false,
+  "previousGoalTurnClassification": "no_progress: project status review only",
+  "currentGoalTurnClassification": "progress: new preliminary disclosure changes indicator status and next required evidence",
+  "summary": "第一百批取得Aixtron Q3初步业绩，C31-14由季度待发布改部分读数；光电订单、取消、积压和预收专属字段仍缺，10月29日完整复评保留。扫描当前49有读数/219部分/37未取/2待发布；九项核心完整0/9、公司完整0/22。"
+}

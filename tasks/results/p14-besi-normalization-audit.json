@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:14:13.949380+00:00",
+  "status": "progress; published; goal active",
+  "validation": {
+    "sourceCashBudgetChecks": 32,
+    "newFinancialTests": 7,
+    "sharedFinancialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 186,
+    "HTTPRoutes": 9,
+    "numericCells": 43,
+    "classificationAndInputCells": 66,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "sourcePdfPagesViewed": 5,
+    "actualSearchClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "researchDecision": {
+    "workingBaseSelected": true,
+    "workingEbit": "192.460",
+    "actualNormalizedEbitVerified": false,
+    "originalBesiPaths": 5,
+    "normalizationComparisons": 1,
+    "newGrowthPaths": 0,
+    "conditionalOperatingValue": 1714.8577700508515,
+    "currentFairValue": null,
+    "unknownCapitalU": null
+  },
+  "coverage": {
+    "conditionalCompanies": 19,
+    "missingValuationFactsCompanies": 3,
+    "originalOperatingPaths": 79,
+    "operatingDCF": 15,
+    "assetCashExpressions": 4,
+    "groupBudget": 1,
+    "projectFramework": 2
+  },
+  "sources": {
+    "annual": {
+      "url": "https://view.publitas.com/60602/2853139/pdfs/31ed4b55-0aa2-4bf7-ac62-a9d6983b4d99.pdf",
+      "sha256": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+      "pdfPages": [
+        9,
+        48,
+        195,
+        196,
+        198,
+        220,
+        233
+      ],
+      "period": "FY2021—FY2025"
+    },
+    "half": {
+      "url": "https://www.besi.com/fileadmin/data/Investor_Relations/_Semi__Annual_Reports/Half_Year_2026_Report.pdf",
+      "sha256": "78dc23e51c10a9223c7b56217025907841161fa3cb990ddba2a97383c69da735",
+      "pdfPages": [
+        9,
+        10,
+        12
+      ],
+      "publicationDate": "2026-07-23",
+      "freshDownload": true
+    },
+    "q2": {
+      "url": "https://www.besi.com/fileadmin/user_upload/PR_Q2-2026.pdf",
+      "sha256": "c7c177c4ee9bc7d9a49ee582ba0a55fb718e87b1a4ff0799494e463e52f44a44",
+      "pdfPages": [
+        8
+      ],
+      "publicationDate": "2026-07-23",
+      "freshBinaryDownload": false,
+      "freshJinaRead": true
+    }
+  },
+  "originalModelsUnchanged": {
+    "tasks/results/p14-besi-conditional-dcf.json": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+    "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+    "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+    "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+    "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+    "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+    "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+    "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431"
+  },
+  "hashes": {
+    "tasks/p14_besi_normalization.py": "76a293ac7acc892c9019f5b1a947999bf25721671c7a9ac67b36e98cd1c5d809",
+    "tasks/test_p14_besi_normalization.py": "39ad6ff48207b5763ee025d5c92114fdca7af6a29df2af472fb58392b6c3d446",
+    "reviews/2026-10-19-besi-normalized-budget.md": "9c7115416c59bb64b6bfa91b0a9d6529f8dec3d08e7db711d94285428cceede6",
+    "reviews/2026-10-19-besi-rd-cash.md": "74328e058808ce37872f8a9d4a4a8d553a68913c7286cac2d2c32ae52b7b57ec",
+    "companies/BESI-AS.md": "f1ff3f2754f81077deab1a13b7bc4ad9c2147796518ddf0472f7a9a6aef7aed7",
+    "signals/_weekly-status.md": "1f900236e1adbef95c20da8ea731a3e7e2c50df448b9d6e72e7f494a50625d19",
+    "signals/_valuation-readiness.md": "c21e0a3eb4e7f743f7296efbe0a96615a6c2545db3a60f078bbb6aa3fe5ef1ae",
+    "watchlist.md": "94cd7c4ea21b94eaf2b137921744e5206dc5a0ccf72227f4c0c558c21e22a746",
+    "docs/BRIEF.md": "0a6974edfe138e18b2784016248f4ba0ae50529fdc1e6f11c6619320b171c3ec",
+    "docs/PHASE.md": "dea3b13a8c668ee03297c9ca595e11274597be6b2e96e283495b341880962cd3",
+    "docs/NEXT-PHASE.md": "fae7ec77f74b2ef3608f9ed9506d9d735ba06b8e4e26dd14a84c606285850a42",
+    "handoff.md": "21d3bcecd555db79f3882ca6e90497e88d7b8d31b26f822c13f515ac5b96972e"
+  },
+  "evidenceHashes": {
+    "p14-besi-normalization.json": "be68380ff84ca1bff51214271e60a28779b02757648f44248a7af580cd3210d8",
+    "p14-besi-normalization-source-check.json": "aea67413227a1b14678ebf632972526d6441c8eee374af07ff81429fae51d5aa",
+    "p14-besi-normalization-http.json": "76a12e680f9e8272b589717c6060d0c24bc6736026258da841c48d4a78584850",
+    "p14-besi-normalization-layout.json": "a7073570d901414c0e27e2a97eb609e30f12b26a1bdcbe862a3716943b191d5a",
+    "p14-besi-normalization-search.json": "377b2f516bf6aa708a4cab4b72a4c80417fe4aa5228e9c426b68eb76b65d8fc9"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": {
+      "evidence": "Prior six-node report retained; p14-besi-normalization-source-check.json",
+      "status": "Specific high-value accounting/cash gaps closed: sales hedge classification and full annual new-ROU/working-capital investment. No fresh calendar or reporting period claimed; actual scheduled results remain follow-up tasks."
+    },
+    "2_cards": {
+      "evidence": "signals/_focus-cards.md",
+      "status": "Nine concise cards with54 required fields verified. Core product data gaps kept separate."
+    },
+    "3_cashValuation": {
+      "evidence": "p14-besi-normalization.json and signals/_valuation-readiness.md",
+      "status": "BESI now has a selected evidence-constrained working earnings base paired with retained investment per revenue. This is a conditional judgment, not a verified normal tax/current equity. Other priority companies still need normalization/budget review; necessary capital facts remain open.22-company classification retained."
+    },
+    "4_status": {
+      "evidence": "p14-besi-normalization-http.json",
+      "status": "Shared source and four main routes synchronized, watchlist summary/readiness/company/BRIEF/handoff reflect selected working base. Three current-change bullets retained."
+    }
+  },
+  "scopeGuard": "Do not substitute P13 full-core0/9 or company0/22 as the sole completion gate. Goal remains active because requested priority cash/valuation pairing still has necessary work, not merely because legacy counts are zero.",
+  "publicationCorrection": "Original B first-year NOPAT display214.673 corrected to214.672 after numeric-cell check; model unchanged",
+  "previousGoalTurn": "Progress:source-grounded tax durations,finite tax asset reconciliation and unit tax exposure.",
+  "thisGoalTurn": "Progress:selected a working normalization base,closed hedge classification and annual investment facts,paired profit/revenue budgets with consistent returns,and published verified results.",
+  "nextAction": "Review DISCO annual cash,normalized investment and necessary capital under its selected operating-rent method;then other priority companies. BESI actual hedge settlements/tax/initial derivative mapping remain factual calibration gaps, not a reason to repeat closed sources.",
+  "remaining": {
+    "otherPriorityNormalizationReview": true,
+    "actualOperatingCashTax": null,
+    "actualTTMNewROU": null,
+    "completeCurrentCapitalBridge": null,
+    "hedgeCashSettlementAndCapitalMapping": null
+  },
+  "browserSession": "p14-besi-normalization closed; terminal exit0",
+  "modelValuesChanged": false,
+  "stagesRatingsAccessChanged": false,
+  "goalComplete": false
+}

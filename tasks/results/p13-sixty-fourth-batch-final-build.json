@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "date": "2026-10-16",
+  "finalBuildExitCode": 0,
+  "unitTests": 129,
+  "pageChecks": 44,
+  "builtPages": 165,
+  "liveRoutes": 11,
+  "httpEvidence": "tasks/results/p13-sixty-fourth-batch-http.json",
+  "searchEvidence": "tasks/results/p13-sixty-fourth-batch-search.json",
+  "layoutEvidence": "tasks/results/p13-sixty-fourth-batch-layout.json",
+  "buildLog": "/tmp/ai-chain-p13-20261015/batch64-final-build.log",
+  "buildLogSha256": "5e75eeeee4380cee08e655da75f557ca1a4feab7abf5c74280801ee582149346",
+  "files": {
+    "companies/WULF.md": "36bdbde8c41eac1e40ecf430f773bbd846dea186a1e9bdbef16a1ac17fdeeb38",
+    "constraints/C65-power-ready-campuses.md": "144d1503a5917df0d2d5e052c69ecb94511b2fc6eee5f5781fb37e8f6afab76c",
+    "signals/_evidence-series.md": "ae6d7a0513a6e920d7436c2ede4c2d74887bb5dd39fe8fd35393e2267076050c",
+    "signals/_scan-list.md": "cbbf0dcccd28baba56168554671cb9c1b321aa5bb06ec38386096a27204b233e",
+    "signals/_funding-quality.md": "3206ba160d8fb91fd87f7bc20a27999ae1f72e1781f24a0bd67e8197e071ca1f",
+    "reviews/2026-10-15-next-phase-review.md": "cfb0d4eea7865c84617cb6316fb5c91c7d494c2614797cb8e365a2c0c8e08325",
+    "tasks/results/p13-company-audit.json": "7195a2f0abfbc6e402efa22dff77e343cf18cf79acad9fb0589da269aeed4a43",
+    "tasks/results/p13-company-audit.md": "732e56ea5a8c046be754117fc2f43a71a7b6dfd83d8fb3db3dbf285b4698090d",
+    "docs/NEXT-PHASE.md": "f4816138a496f561e4d257b31978b8f33f95267eec78998a55076c80e66f53a7",
+    "docs/BRIEF.md": "38a087e5f03177bf5016dfc8677587c613b45d4d5d929740231a45b8b5d4e4fb",
+    "docs/PHASE.md": "5fffadd7cbea2921acde288fbc54635e248e3fd7e425c9d5b8f12f2f61298a6d",
+    "handoff.md": "9ecd16b0c6955a7e599e294b43b53c0ee249c27e63bafa24b90eef9ce3c7d02e"
+  },
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

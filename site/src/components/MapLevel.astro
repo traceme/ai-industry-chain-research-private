@@ -1,0 +1,19 @@
+---
+import type { mapLevels } from '../lib/views';
+interface Props { level: ReturnType<typeof mapLevels>[number] }
+const { level } = Astro.props;
+const { counts, leads } = level;
+---
+<article class="map-tile" data-map-level={level.id}>
+  <a class="map-tile-jump" href={`#map-level-${level.id}`} data-level-jump={level.id}>
+    <p class="map-question">{level.question}</p>
+    <h2><span class="map-level-number">{level.id}</span> {level.label}</h2>
+    {level.id === 0 ? <p class="map-counts">需求指标 <b data-count="demand">{level.demandCount}</b> · 账本 <b data-count="ledgers">{level.ledgerCount}</b><br />观察层，不建档</p> :
+      <p class="map-counts">卡点 档案 <b data-count="dossier">{counts.dossier}</b>／登记 <b data-count="register">{counts.register}</b><br />当前紧张 <b data-count="current">{counts.current}</b> · 接下来 <b data-count="upcoming">{counts.upcoming}</b><br />公司档案 <b data-count="companies">{counts.companies}</b></p>}
+  </a>
+  <div class="map-leads" aria-label="代表美股">
+    {leads.tickers.map((t) => <a href={`/targets/#${t.ticker}`} title={`${t.company} · 纯度${t.purity}`}><code>{t.ticker}</code></a>)}
+    {leads.none && <span class="map-muted">无美股{leads.fallback && <> · {leads.fallback.company}（<a href={`/targets/#${leads.fallback.ticker}`}><code class:list={{ 'map-taiwan': leads.fallback.market === '台湾' }}>{leads.fallback.ticker}</code></a>，{leads.fallback.market}）</>}</span>}
+  </div>
+  <p class="map-next" data-claim="推断"><span>若本层缓解 →</span><span data-next-text>{level.next}</span></p>
+</article>

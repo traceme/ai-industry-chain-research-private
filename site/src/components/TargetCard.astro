@@ -1,0 +1,83 @@
+---
+import { evidenceTags, STAGE_NAMES } from '../lib/kb';
+import { admissionLabel, targetText, type targetCard } from '../lib/views';
+interface Props { card: ReturnType<typeof targetCard>; visible: boolean }
+const { card, visible } = Astro.props;
+const primary = card.tickers.find((t) => t.primary)!;
+const marketLabel = (market: string) => ({ 美国: '美', 欧洲: '欧', 日本: '日', 韩国: '韩', 台湾: '台（仅 ADR）', 香港: '港' }[market] || market);
+const taiwan = card.tickers.some((t) => t.market === '台湾');
+const admissionConfirmation = primary.access.raw.match(/准入已确认[（(]委托人\s+\d{4}-\d{2}-\d{2}[）)]/)?.[0];
+const text = (value: string) => evidenceTags(targetText(value));
+---
+<article class:list={['target-card', { 'muted-card': primary.market === '台湾' }]} id={`target-${card.key}`} data-target-card data-key={card.key} data-primary={primary.ticker} hidden={!visible}>
+  <header>
+    <div><p class="card-kicker">{card.registerOnly ? '登记，未核验' : '上市公司'}<span class="outline">研究深度 · {card.depth}</span></p>
+      <h2>{card.companySlug ? <a href={`/companies/${card.companySlug}/`}>{card.name}</a> : card.name}</h2>
+    </div>
+    <button type="button" class="star" data-star={card.key} aria-pressed="false" aria-label={`${card.name} 关注（本机）`}>☆ <span>关注（本机）</span></button>
+  </header>
+  <p class="thesis" data-claim="推断"><span class="ev" data-ev="推断">推断</span> <Fragment set:html={text(card.thesis)} /></p>
+  <div class="carriers">{card.tickers.map((t, index) => <div class="carrier" id={card.tickers.findIndex((other) => other.ticker === t.ticker) === index ? t.ticker : undefined} data-carrier={t.ticker}>
+    {t.primary ? <strong class="mono primary-ticker">{t.ticker}</strong> : <span class="mono">{t.ticker}</span>}
+    <span class="market-tag">{marketLabel(t.market)} · {t.vehicle === '本地' ? '本地普通股' : t.vehicle}</span>
+    {t.primary && <small>主载体</small>}
+    {t.market === '台湾' && <small>其他载体 · 暂不交易</small>}
+    {(t.market.startsWith('范围外') || t.admission === '范围外') && <small>范围外·待确认</small>}
+    {t.vehicle === 'OTC' && <small>{admissionLabel(t.admission)}</small>}
+  </div>)}</div>
+  <div class="card-badges"><span class="admission" data-admission={admissionLabel(card.admission)}>{admissionLabel(card.admission)}</span>
+    {card.changedRecently && <span class="outline">本期变更</span>}
+    {card.rejected && <span class="outline">相关假说被否定（{card.rejectedDate}）</span>}
+  </div>
+  {taiwan && <p class="carrier-note">暂不交易（委托人 2026-10-09 决定；台股仅看 ADR 载体）{primary.market !== '台湾' && '；此限制仅指台湾本地载体。'}</p>}
+  {card.admission === '已确认' && admissionConfirmation && <p class="carrier-note">{admissionConfirmation}</p>}
+  <details class="exposure"><summary>业务暴露 · {card.constraints.length} 个相关卡点 · {card.constraints[0].stage}</summary><ul class="related">{card.constraints.map((c, index) => <li>
+    <a href={`/c/${c.id}/`}><span class="mono">{c.id}</span> {targetText(c.name)}</a>
+    <span class="pill" data-stage={c.stage}>{c.stage} · {STAGE_NAMES[c.stage]}</span>
+    <span class="purity-label" data-purity={c.purity}>纯度 {c.purity}</span>{index === 0 && <small>主卡点</small>}
+  </li>)}</ul></details>
+  <p class="supply" title={targetText(card.supplyDetail)}>供需状态 <b>{card.supply}</b><span>暴露纯度 {card.purity}</span></p>
+
+  <div class="card-facts">
+    <p class="valuation">估值快照 {card.valuation.date} · {card.valuation.wording}</p>
+    <p>档案最近变更 <time>{card.updated}</time></p>
+    <p>来源 {card.sourceCount} 条（链接数，不代表独立性）{card.independentCount > 0 && <span> · 独立来源 {card.independentCount}</span>}</p>
+  </div>
+  <details class="judgements"><summary>判断记录 {card.records.length} 条</summary>
+    {card.records.length ? <ol>{card.records.map((record) => <li><time>{record.date}</time> <span class="outline">{record.label}</span><p><Fragment set:html={text(record.text)} /> <a href={record.href}>原文 ↗</a></p></li>)}</ol> : <p>未填</p>}
+  </details>
+  <footer>准入不等于推荐{card.companySlug && <a href={`/companies/${card.companySlug}/`}>公司档案 ↗</a>}</footer>
+</article>
+<style>
+  .target-card { min-width: 0; padding: 24px; background: var(--bg-card); border: 1px solid var(--rule); border-radius: 7px; scroll-margin-top: 90px; }
+  .target-card[hidden] { display: none; }
+  .muted-card { background: var(--bg-soft); color: var(--muted); }
+  header { display: flex; align-items: start; justify-content: space-between; gap: 12px; }
+  h2 { font-size: 1.4rem; margin: 5px 0 12px; padding: 0; border: 0; overflow-wrap: anywhere; }
+  .card-kicker { margin: 0; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; font-size: .72rem; color: var(--muted); }
+  .star { flex: none; background: transparent; border: 0; padding: 3px; color: var(--muted); cursor: pointer; font-size: 1.15rem; }
+  .star span { display: block; font-size: .65rem; }
+  .star[aria-pressed="true"] { color: var(--accent); }
+  .carrier { display: flex; align-items: baseline; gap: 8px; flex-wrap: wrap; font-size: .84rem; }
+  .primary-ticker { font-size: 1.18rem; }
+  .market-tag, small { color: var(--muted); }
+  .card-badges { display: flex; gap: 8px; flex-wrap: wrap; margin-block: 12px; }
+  .outline, .admission { border: 1px solid var(--rule); border-radius: 4px; padding: 1px 6px; font-size: .71rem; }
+  .admission[data-admission="已确认"] { color: var(--accent); border-color: var(--accent); }
+  .carrier-note { font-size: .75rem; color: var(--muted); }
+  .exposure { margin: 16px 0; font-size: .8rem; }
+  .exposure summary { cursor: pointer; color: var(--accent); }
+  .related { list-style: none; margin: 16px 0 10px; padding: 12px 0; border-block: 1px solid var(--rule); }
+  .related li { display: flex; flex-wrap: wrap; align-items: center; gap: 5px 8px; margin-block: 6px; font-size: .8rem; }
+  .related .pill { font-size: .65rem; }
+  .supply { display: flex; flex-wrap: wrap; gap: 8px; font-size: .8rem; }
+  .supply span { margin-left: auto; color: var(--muted); }
+  .thesis { line-height: 1.8; font-size: .9rem; overflow-wrap: anywhere; }
+  .card-facts { color: var(--muted); font-size: .75rem; }
+  .card-facts p { margin: 4px 0; }
+  .judgements { font-size: .8rem; margin-top: 15px; }
+  .judgements ol { padding-left: 20px; max-height: 28rem; overflow: auto; }
+  .judgements p { overflow-wrap: anywhere; }
+  footer { display: flex; justify-content: space-between; gap: 8px; margin-top: 16px; padding-top: 10px; border-top: 1px solid var(--rule); font-size: .72rem; color: var(--muted); }
+  @media (max-width: 600px) { .target-card { padding: 18px; } h2 { font-size: 1.2rem; } }
+</style>

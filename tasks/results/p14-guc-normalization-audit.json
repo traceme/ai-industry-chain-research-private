@@ -1,0 +1,156 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:58:58.280942+00:00",
+  "status": "progress;published;goal active",
+  "validation": {
+    "sourceFundingChecks": 32,
+    "newFinancialTests": 6,
+    "sharedBudgetTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 189,
+    "HTTPRoutes": 9,
+    "reportNumericCells": 32,
+    "additionalTextNumbers": 7,
+    "classificationAndInputCells": 66,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "sourcePdfPagesViewed": 5,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "conditionalCompanies": 19,
+    "missingValuationFactsCompanies": 3,
+    "operatingDCF": 15,
+    "assetCashExpressions": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "originalGUCPaths": 6,
+    "newGrowthPaths": 0,
+    "selectedWorkingBases": [
+      "BESI",
+      "DISCO",
+      "CDNS",
+      "GUC"
+    ]
+  },
+  "researchDecision": {
+    "revenue": "60000",
+    "grossMargin": "0.22",
+    "quarterExpenses": "1317.671",
+    "annualizedQuarterExpenses": "5270.684",
+    "workingEBIT": "7929.316"
+  },
+  "funding": {
+    "workingCapitalCashSupport": "1466.784",
+    "inventoryAndProcurementUse": "6212.475",
+    "contractNetSupport": "5875.835",
+    "inventoryAfterContract": "-336.640",
+    "netFixedIncludingROU": "795.117",
+    "newROU": "50.31",
+    "ROUDepreciation": "47.986",
+    "netInvestmentAfterWorkingCapital": "-671.667",
+    "cashAfterCapexAndNewROU": "4023.346",
+    "depositNet": "74.432",
+    "staticZeroContractSupportOCF": "-652.289",
+    "actualGrossCustomerCashReceived": null
+  },
+  "sources": {
+    "fy25": {
+      "url": "https://www.guc-asic.com/upload/2026_01_29/8_20260129161502ryd2n2II41.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-fy25-fs.pdf",
+      "sha256": "2105370bb75e6d8cdbe0d844924682e4ed28cd56638a52316b40601672277521",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-fy25-fs-layout.txt",
+      "textSha256": "9b167ecb9128a266117fcd018773389d1dbf7e56a14d4c4d9fd4358e2de55b61",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源"
+    },
+    "q2": {
+      "url": "https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-q2-fs.pdf",
+      "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-q2-fs-layout.txt",
+      "textSha256": "e43185d0c851183265ad9d13217db0b8a5ce6489ba1378259c36fda035e52a1d",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源",
+      "downloadReverified": {
+        "path": "/tmp/ai-chain-p13-20261015/batch56-h1.pdf",
+        "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5"
+      }
+    },
+    "freshReader": {
+      "path": "/tmp/ai-chain-p14-guc-normalization/half-jina.txt",
+      "url": "https://r.jina.ai/https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "sha256": "fd865e3fa5607ae76c27bc58a28271c9ed08c010b41f0b7e8c0fb72a12285d9f",
+      "accessDate": "2026-10-19"
+    }
+  },
+  "fundingStress": {
+    "amount": "1175.16700",
+    "year": 1,
+    "assumedFraction": ".20",
+    "notProbability": true,
+    "notQ3Forecast": true,
+    "notChargedAgainInCapitalBridge": true
+  },
+  "originalModelsUnchanged": {
+    "tasks/results/p14-besi-conditional-dcf.json": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+    "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+    "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+    "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+    "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+    "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+    "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+    "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431"
+  },
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "hashes": {
+    "tasks/p14_guc_normalization.py": "a99a22cfd81a3b8612c341f445455d38914f67806316e71528af0384fce3fa67",
+    "tasks/test_p14_guc_normalization.py": "de8e2f1cfcac5f3d3d2835dfa47829ede36443efee1bff4620038e498b5891ab",
+    "tasks/p14_besi_normalization.py": "76a293ac7acc892c9019f5b1a947999bf25721671c7a9ac67b36e98cd1c5d809",
+    "reviews/2026-10-19-guc-normalized-funding.md": "1b51c7d10da5141699a8442c8612115e67638bfbf0cfdc9081be0983224e1e1e",
+    "reviews/2026-10-18-priority-reinvestment-valuation.md": "37e5513b011691e05a4e15cbc28a163bde5ee9f3d78665f5767915c2113bc7d3",
+    "companies/3443-TW.md": "70fd6cc13a61eee1d2d3973493aea7c8da95d9186b20fd61410dcd0ec6c82995",
+    "signals/_weekly-status.md": "b6cfcf8efa142c73613420aa8d3d810b3661359da95e0d9d820576c567d6d888",
+    "signals/_valuation-readiness.md": "d4a72724c0b56fcfb01cae5e7dcaed8b25bec7d6dfd89b591cf2ba54ed09aea7",
+    "watchlist.md": "b1368204e09b68a2aa18ab9263e501c707116291796a652fcfb9e321b8ec9382",
+    "docs/BRIEF.md": "55ffc6dec451000d6b3b442d212db0f1fc2116e9db8ad30340732c884dc53a62",
+    "docs/PHASE.md": "55476a1dea918b9dc7ab46b6abb41446c9562b6f1a2234e6f8780da7fa628e6a",
+    "docs/NEXT-PHASE.md": "50779d31cdc3329bddff432a38e2d4228ae739c842a65fe43798e91b596757b4",
+    "handoff.md": "b284bb270ef7192ae396d19244fd0d4b4da6a997a300e56dc95c8ab52600e54e",
+    "tasks/results/p14-guc-normalization-checks.md": "07df15bc36d4fc8875ae66e40d9cbad4bf9569b49164f0bd5fae0fce39b678a2"
+  },
+  "evidenceHashes": {
+    "p14-guc-normalization-search.json": "d79f5e22a59a01f3b7fe74122942599f2718a51f360f23a469cbd568670e5716",
+    "p14-guc-normalization-source-check.json": "86ac4203db950d5887dbb7b10afdbc0682d8ec7ec6ae0f53ec81572294b9476c",
+    "p14-guc-normalization-http.json": "222699da5cf9d392b3937ba601c2ee4344331cb664ca2d2c0e0b00432b9298b5",
+    "p14-guc-normalization-layout.json": "ca583597403bf858653930e44d791b401cf98625acd3e4da2e7135a8b7704a0d",
+    "p14-guc-normalization.json": "fe6edf4decd945b578defddc61ae6ddcf72ea6b4b8a52676fd3124c890d53dcf"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": "Recent-node plan retained;GUC nine-row cash funding and newROU/capex mapping closed from original half report. No future actual disclosure marked done.",
+    "2_cards": "Nine six-field cards verified;product and cash gaps remain explicit.",
+    "3_cashValuation": "GUC working consolidated earnings selected and paired to unit-revenue total investment;one additional funding mismatch quantified once. Four priority work bases exist;Lasertec normalization and factual cash/tax/current-capital calibration still required.22-company classification retained.",
+    "4_status": "Single weekly status drives homepage/targets/progress/brief;watchlist and company/readiness/phase/next/handoff synchronized;9HTTP routes,32table+7text numbers,66classification/input cells,4viewedlayouts and actual search clicked."
+  },
+  "scopeGuard": "P13 core0/9 and company0/22 are historical quality indicators,not the sole completion gate. Requested priority financial closure remains incomplete.",
+  "previousGoalTurn": "Review yielded current-state evidence of missing CDNS final QA and stale handoff;134tests and188page output check confirmed.",
+  "thisGoalTurn": "Completed CDNS publication/mobile QA and archival;then source-bound GUC funding bridge,working earnings,paired investment and one funding-pressure test published and verified.",
+  "nextAction": "Review Lasertec advance-payment/acceptance cash and working earnings/maintenance budget;then calibrate actual tax/cash/current capital of priority companies. Do not repeat closed GUC rows or add uncalibrated growth grids.",
+  "remaining": {
+    "LasertecNormalizationReview": true,
+    "actualQ3Cash": null,
+    "actualOperatingCashTax": null,
+    "independentProductMargins": null,
+    "necessaryCash": null,
+    "completeCurrentCapital": null
+  },
+  "browserSession": "p14-guc-normalization closed;terminalexit0",
+  "modelValuesChanged": false,
+  "stagesRatingsAccessChanged": false,
+  "goalComplete": false
+}

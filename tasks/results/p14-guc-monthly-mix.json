@@ -1,0 +1,87 @@
+{
+  "accessDate": "2026-10-18",
+  "publicationDate": "2026-10-05 (official calendar; download path corroborates)",
+  "periodEnd": "2026-09-30",
+  "source": "https://www.guc-asic.com/upload/2026_10_05/8_20261005133848zct98rlBl0.xlsx",
+  "officialLanding": "https://www.guc-asic.com/en/investor/financial?financial-tab=option2",
+  "sha256": "e246b5d95bc63fdf9877657f8aab2273a51bd9ad8d5571fce652fbaae42ab179",
+  "unit": "thousand TWD",
+  "binding": {
+    "A1": "Unit: NT$K ",
+    "B2": "202601",
+    "C2": "202602",
+    "D2": "202603",
+    "E2": "202604",
+    "F2": "202605",
+    "G2": "202606",
+    "H2": "202607",
+    "I2": "202608",
+    "J2": "202609",
+    "A3": "Turnkey",
+    "B3": "3671951",
+    "C3": "2811364",
+    "D3": "3321758",
+    "E3": "3878949",
+    "F3": "3730784",
+    "G3": "3976355",
+    "H3": "4936101",
+    "I3": "5271663",
+    "J3": "6463308",
+    "A4": "NRE & Others",
+    "B4": "563891",
+    "C4": "540136",
+    "D4": "538712",
+    "E4": "415084",
+    "F4": "943228",
+    "G4": "952157",
+    "H4": "833069",
+    "I4": "568431",
+    "J4": "681928",
+    "A5": "Total",
+    "B5": "4235842",
+    "C5": "3351500",
+    "D5": "3860470",
+    "E5": "4294033",
+    "F5": "4674012",
+    "G5": "4928512",
+    "H5": "5769170",
+    "I5": "5840094",
+    "J5": "7145236"
+  },
+  "periods": {
+    "2026Q1": {
+      "turnkey": 9805073,
+      "nreAndOthers": 1642739,
+      "total": 11447812,
+      "nreAndOthersShare": 0.1434980763136222
+    },
+    "2026Q2": {
+      "turnkey": 11586088,
+      "nreAndOthers": 2310469,
+      "total": 13896557,
+      "nreAndOthersShare": 0.16626197409905202
+    },
+    "2026Q3": {
+      "turnkey": 16671072,
+      "nreAndOthers": 2083428,
+      "total": 18754500,
+      "nreAndOthersShare": 0.11108949852035511
+    }
+  },
+  "qoq": {
+    "turnkey": 0.4388870514361707,
+    "nreAndOthers": -0.0982661961705611,
+    "total": 0.34957889209535864
+  },
+  "webJune": 4928513,
+  "excelJune": 4928512,
+  "webVersusExcelJuneDifferenceThousandTWD": 1,
+  "verifiedScope": "2026 Jan-Sep workbook cells; monthly management categories only",
+  "notVerified": [
+    "Q3 gross profit",
+    "Q3 project cash",
+    "NRE-only series from combined NRE & Others",
+    "reason for 1 thousand TWD June difference"
+  ],
+  "finding": "Q3 turnkey increase accompanies NRE & Others decrease; no inference to profit deterioration or core completion"
+}

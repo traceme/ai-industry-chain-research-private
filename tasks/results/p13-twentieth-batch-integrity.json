@@ -1,0 +1,1106 @@
+{
+  "asOf": "2026-10-16",
+  "checkCount": 274,
+  "passed": true,
+  "sourceRecords": 14,
+  "distinctDocuments": 13,
+  "checks": [
+    {
+      "name": "source hash delta-q2-transcript",
+      "passed": true
+    },
+    {
+      "name": "source size delta-q2-transcript",
+      "passed": true
+    },
+    {
+      "name": "source metadata delta-q2-transcript",
+      "passed": true
+    },
+    {
+      "name": "source hash liteon-ocp",
+      "passed": true
+    },
+    {
+      "name": "source size liteon-ocp",
+      "passed": true
+    },
+    {
+      "name": "source metadata liteon-ocp",
+      "passed": true
+    },
+    {
+      "name": "source hash liteon-september",
+      "passed": true
+    },
+    {
+      "name": "source size liteon-september",
+      "passed": true
+    },
+    {
+      "name": "source metadata liteon-september",
+      "passed": true
+    },
+    {
+      "name": "source hash delta-ocp",
+      "passed": true
+    },
+    {
+      "name": "source size delta-ocp",
+      "passed": true
+    },
+    {
+      "name": "source metadata delta-ocp",
+      "passed": true
+    },
+    {
+      "name": "source hash nvidia-2026",
+      "passed": true
+    },
+    {
+      "name": "source size nvidia-2026",
+      "passed": true
+    },
+    {
+      "name": "source metadata nvidia-2026",
+      "passed": true
+    },
+    {
+      "name": "source hash coilcraft-slv",
+      "passed": true
+    },
+    {
+      "name": "source size coilcraft-slv",
+      "passed": true
+    },
+    {
+      "name": "source metadata coilcraft-slv",
+      "passed": true
+    },
+    {
+      "name": "source hash slv1211-pdf",
+      "passed": true
+    },
+    {
+      "name": "source size slv1211-pdf",
+      "passed": true
+    },
+    {
+      "name": "source metadata slv1211-pdf",
+      "passed": true
+    },
+    {
+      "name": "source hash coilcraft-prices",
+      "passed": true
+    },
+    {
+      "name": "source size coilcraft-prices",
+      "passed": true
+    },
+    {
+      "name": "source metadata coilcraft-prices",
+      "passed": true
+    },
+    {
+      "name": "source hash jx-rolled",
+      "passed": true
+    },
+    {
+      "name": "source size jx-rolled",
+      "passed": true
+    },
+    {
+      "name": "source metadata jx-rolled",
+      "passed": true
+    },
+    {
+      "name": "source hash jx-electrodeposited",
+      "passed": true
+    },
+    {
+      "name": "source size jx-electrodeposited",
+      "passed": true
+    },
+    {
+      "name": "source metadata jx-electrodeposited",
+      "passed": true
+    },
+    {
+      "name": "source hash jx-surface",
+      "passed": true
+    },
+    {
+      "name": "source size jx-surface",
+      "passed": true
+    },
+    {
+      "name": "source metadata jx-surface",
+      "passed": true
+    },
+    {
+      "name": "source hash ocp-sst-web",
+      "passed": true
+    },
+    {
+      "name": "source size ocp-sst-web",
+      "passed": true
+    },
+    {
+      "name": "source metadata ocp-sst-web",
+      "passed": true
+    },
+    {
+      "name": "source hash ocp-sst-cover",
+      "passed": true
+    },
+    {
+      "name": "source size ocp-sst-cover",
+      "passed": true
+    },
+    {
+      "name": "source metadata ocp-sst-cover",
+      "passed": true
+    },
+    {
+      "name": "source hash mouser-web",
+      "passed": true
+    },
+    {
+      "name": "source size mouser-web",
+      "passed": true
+    },
+    {
+      "name": "source metadata mouser-web",
+      "passed": true
+    },
+    {
+      "name": "distinct documents",
+      "passed": true
+    },
+    {
+      "name": "artifact batch20-delta-q2-p4.png",
+      "passed": true
+    },
+    {
+      "name": "artifact batch20-delta-q2-p6.png",
+      "passed": true
+    },
+    {
+      "name": "artifact batch20-slv1211-p1.png",
+      "passed": true
+    },
+    {
+      "name": "artifact batch20-coilcraft-browser-challenge.txt",
+      "passed": true
+    },
+    {
+      "name": "unchanged file AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged file watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged file constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged file docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C43-rack-power-800v.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C43-rack-power-800v.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C43-rack-power-800v.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C43-rack-power-800v.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C43-rack-power-800v.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C43-rack-power-800v.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "name": "dated changelog constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C40-high-end-ccl.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C40-high-end-ccl.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C40-high-end-ccl.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C40-high-end-ccl.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C40-high-end-ccl.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "unchanged field constraints/C40-high-end-ccl.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "name": "dated changelog constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "name": "scope",
+      "passed": true
+    },
+    {
+      "name": "six due",
+      "passed": true
+    },
+    {
+      "name": "review counters",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedItems",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedDueItems",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedNonDueItems",
+      "passed": true
+    },
+    {
+      "name": "progress dueItemsAwaitingManualReview",
+      "passed": true
+    },
+    {
+      "name": "307 scan rows",
+      "passed": true
+    },
+    {
+      "name": "status counters",
+      "passed": true
+    },
+    {
+      "name": "inventory counters",
+      "passed": true
+    },
+    {
+      "name": "scan C43-1",
+      "passed": true
+    },
+    {
+      "name": "inventory C43-1",
+      "passed": true
+    },
+    {
+      "name": "status not promoted C43-1",
+      "passed": true
+    },
+    {
+      "name": "scan C43-2",
+      "passed": true
+    },
+    {
+      "name": "inventory C43-2",
+      "passed": true
+    },
+    {
+      "name": "status not promoted C43-2",
+      "passed": true
+    },
+    {
+      "name": "scan C43-6",
+      "passed": true
+    },
+    {
+      "name": "inventory C43-6",
+      "passed": true
+    },
+    {
+      "name": "status not promoted C43-6",
+      "passed": true
+    },
+    {
+      "name": "scan C43-7",
+      "passed": true
+    },
+    {
+      "name": "inventory C43-7",
+      "passed": true
+    },
+    {
+      "name": "status not promoted C43-7",
+      "passed": true
+    },
+    {
+      "name": "scan C43-8",
+      "passed": true
+    },
+    {
+      "name": "inventory C43-8",
+      "passed": true
+    },
+    {
+      "name": "status not promoted C43-8",
+      "passed": true
+    },
+    {
+      "name": "scan C40-6",
+      "passed": true
+    },
+    {
+      "name": "inventory C40-6",
+      "passed": true
+    },
+    {
+      "name": "status not promoted C40-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C01-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C01-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C02-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C02-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C02-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C02-7",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C03-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C05-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C05-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C05-7",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C06-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C06-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C06-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C09-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C09-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C11-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C11-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C12-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C12-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C12-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C12-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C13-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C13-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C13-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C16-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C16-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C16-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C17-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C17-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C17-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C19-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C19-8",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C20-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C20-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C20-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C20-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C24-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C24-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C24-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C24-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C25-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C25-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C25-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C25-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C31-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C33-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C33-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C33-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C35-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C35-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C35-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C35-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C35-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C35-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C38-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C38-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C38-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C39-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C39-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C39-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C39-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C39-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C40-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C40-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C40-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C49-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C49-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C49-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C52-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C52-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C68-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C68-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C68-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C68-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C68-5",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C68-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D05-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D05-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D08-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D09-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D14-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C07-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C08-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C35-7",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C36-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C52-8",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C65-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C65-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D08-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D08-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D08-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D09-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D11-3",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D12-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained D14-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C83-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C83-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C07-4",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C38-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C29-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C23-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C23-2",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C32-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C14-1",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C33-6",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C49-8",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C06-7",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C06-8",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C31-9",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C31-10",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C31-11",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C31-12",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C31-13",
+      "passed": true
+    },
+    {
+      "name": "prior item retained C31-14",
+      "passed": true
+    },
+    {
+      "name": "original batch20-delta-q2-transcript.txt July 30, 2026",
+      "passed": true
+    },
+    {
+      "name": "original batch20-delta-q2-transcript.txt ±400V and 800V products in the third quarter",
+      "passed": true
+    },
+    {
+      "name": "original batch20-delta-q2-transcript.txt shipments will s",
+      "passed": true
+    },
+    {
+      "name": "original batch20-delta-q2-transcript.txt meaningful volume un",
+      "passed": true
+    },
+    {
+      "name": "original batch20-delta-q2-transcript.txt Some Rubin products",
+      "passed": true
+    },
+    {
+      "name": "original batch20-delta-q2-transcript.txt depend on whether data center operators",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-ocp.txt 2026-10-14",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-ocp.txt showcasing",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-ocp.txt 95kW DC/DC Power Shelf",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-ocp.txt 280kW",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-ocp.txt 180kW Power Shelf",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-ocp.txt 108kW",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-september.txt 2026/10/08",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-september.txt NT$18.8 billion",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-september.txt 22% Y-o-Y",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-september.txt 59%",
+      "passed": true
+    },
+    {
+      "name": "original batch20-liteon-september.txt over 50%",
+      "passed": true
+    },
+    {
+      "name": "original batch20-nvidia-2026.txt August 11, 2026",
+      "passed": true
+    },
+    {
+      "name": "original batch20-nvidia-2026.txt second half of 2026",
+      "passed": true
+    },
+    {
+      "name": "original batch20-nvidia-2026.txt hybrid architecture",
+      "passed": true
+    },
+    {
+      "name": "original batch20-nvidia-2026.txt up to 2 megawatts per row",
+      "passed": true
+    },
+    {
+      "name": "original batch20-nvidia-2026.txt availability expected in 2027",
+      "passed": true
+    },
+    {
+      "name": "original batch20-nvidia-2026.txt 80+ companies",
+      "passed": true
+    },
+    {
+      "name": "original batch20-delta-ocp.txt plans to begin mass production of the Project Deschutes Open CDU in Q1 2027",
+      "passed": true
+    },
+    {
+      "name": "original batch20-ocp-sst-web.json 800Vdc unipolar system",
+      "passed": true
+    },
+    {
+      "name": "original batch20-ocp-sst-web.json 150% under constant current",
+      "passed": true
+    },
+    {
+      "name": "original batch20-ocp-sst-web.json 150 milliseconds",
+      "passed": true
+    },
+    {
+      "name": "original batch20-ocp-sst-web.json Detailed profiles will be provided in future versions",
+      "passed": true
+    },
+    {
+      "name": "original batch20-ocp-sst-cover-web.json Revision 0.3.0",
+      "passed": true
+    },
+    {
+      "name": "original batch20-ocp-sst-cover-web.json 6/22/2026",
+      "passed": true
+    },
+    {
+      "name": "original batch20-ocp-sst-cover-web.json 5/20/26",
+      "passed": true
+    },
+    {
+      "name": "original batch20-mouser-web.json Crawled: 2 months ago",
+      "passed": true
+    },
+    {
+      "name": "original batch20-mouser-web.json Non-Stocked",
+      "passed": true
+    },
+    {
+      "name": "original batch20-mouser-web.json 16 Weeks Estimated factory production time",
+      "passed": true
+    },
+    {
+      "name": "original batch20-mouser-web.json 761.17",
+      "passed": true
+    },
+    {
+      "name": "original batch20-mouser-web.json 27,402.12",
+      "passed": true
+    },
+    {
+      "name": "original batch20-slv1211-pdf.txt SLV1211-101KED 100 0.125 0.41 138 125 102 97 43 60",
+      "passed": true
+    },
+    {
+      "name": "original batch20-slv1211-pdf.txt inductance drop of 20%",
+      "passed": true
+    },
+    {
+      "name": "original batch20-slv1211-pdf.txt 25°C ambient",
+      "passed": true
+    },
+    {
+      "name": "original batch20-slv1211-pdf.txt Revised 03/12/26",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-rolled.txt HA-V2",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-rolled.txt HG",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-rolled.txt TPC",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-rolled.txt FPC",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-electrodeposited.txt JXEFL",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-electrodeposited.txt JTCS-P1",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-electrodeposited.txt JDLC",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-electrodeposited.txt HLP",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-surface.txt 12μm",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-surface.txt 0.40μm",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-surface.txt 0.70μm",
+      "passed": true
+    },
+    {
+      "name": "original batch20-jx-surface.txt 代表値",
+      "passed": true
+    },
+    {
+      "name": "original batch20-coilcraft-browser-challenge.txt 安全验证",
+      "passed": true
+    },
+    {
+      "name": "original batch20-delta-pdb-reader.txt Terms Of Use",
+      "passed": true
+    },
+    {
+      "name": "original batch20-mouser.txt Access to this page has been denied",
+      "passed": true
+    },
+    {
+      "name": "historical quote multiplication",
+      "passed": true
+    },
+    {
+      "name": "failed page not factual source mouser",
+      "passed": true
+    },
+    {
+      "name": "failed page not factual source delta-pdb-reader",
+      "passed": true
+    },
+    {
+      "name": "failed page not factual source coilcraft-slv1211",
+      "passed": true
+    },
+    {
+      "name": "failed page not factual source coilcraft-products",
+      "passed": true
+    },
+    {
+      "name": "current documentation docs/NEXT-PHASE.md",
+      "passed": true
+    },
+    {
+      "name": "current documentation handoff.md",
+      "passed": true
+    },
+    {
+      "name": "current documentation docs/BRIEF.md",
+      "passed": true
+    },
+    {
+      "name": "phase current",
+      "passed": true
+    },
+    {
+      "name": "future incomplete",
+      "passed": true
+    }
+  ],
+  "limitations": "验证字段、算术和保留状态；不证明当前报价/验收齐备，不能代替四项总体验收"
+}

@@ -1,0 +1,923 @@
+{
+  "date": "2026-10-19",
+  "unit": "million TWD",
+  "sources": {
+    "fy25": {
+      "url": "https://www.guc-asic.com/upload/2026_01_29/8_20260129161502ryd2n2II41.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-fy25-fs.pdf",
+      "sha256": "2105370bb75e6d8cdbe0d844924682e4ed28cd56638a52316b40601672277521",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-fy25-fs-layout.txt",
+      "textSha256": "9b167ecb9128a266117fcd018773389d1dbf7e56a14d4c4d9fd4358e2de55b61",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源"
+    },
+    "q2": {
+      "url": "https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-q2-fs.pdf",
+      "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-q2-fs-layout.txt",
+      "textSha256": "e43185d0c851183265ad9d13217db0b8a5ce6489ba1378259c36fda035e52a1d",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源",
+      "downloadReverified": {
+        "path": "/tmp/ai-chain-p13-20261015/batch56-h1.pdf",
+        "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5"
+      }
+    },
+    "freshReader": {
+      "path": "/tmp/ai-chain-p14-guc-normalization/half-jina.txt",
+      "url": "https://r.jina.ai/https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "sha256": "fd865e3fa5607ae76c27bc58a28271c9ed08c010b41f0b7e8c0fb72a12285d9f",
+      "accessDate": "2026-10-19"
+    }
+  },
+  "bindings": {
+    "fy25:revenue": {
+      "pdfPage": 8,
+      "labelRegex": "NET REVENUE \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "NET REVENUE (Notes 17 and 28) $ 34,140,978 100 $ 25,044,192 100 COST OF REVENUE (Notes 24 and 28) 25,687,156 75 16,936,638 68 GROSS PROFIT 8,453,822 25 8,107,554 32 OPERATING EXPENSES Sales and marketing (Notes 24 and 28) 379,040 1 407,068 2 General",
+      "tokens": [
+        "34,140,978",
+        "100",
+        "25,044,192",
+        "100"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:revenue": {
+      "pdfPage": 5,
+      "labelRegex": "NET REVENUE \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "NET REVENUE (Notes 18 and 29) $ 13,896,557 100 $ 6,104,577 100 $ 25,344,369 100 $ 13,128,221 100 COST OF REVENUE (Notes 25 and 29) 10,902,540 78 4,070,659 67 19,237,045 76 9,121,688 69 GROSS PROFIT 2,994,017 22 2,033,918 33 6,107,324 24 4,006,533 31",
+      "tokens": [
+        "13,896,557",
+        "100",
+        "6,104,577",
+        "100",
+        "25,344,369",
+        "100",
+        "13,128,221",
+        "100"
+      ],
+      "unitDivisor": 1000
+    },
+    "fy25:cost": {
+      "pdfPage": 8,
+      "labelRegex": "COST OF REVENUE \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "COST OF REVENUE (Notes 24 and 28) 25,687,156 75 16,936,638 68 GROSS PROFIT 8,453,822 25 8,107,554 32 OPERATING EXPENSES Sales and marketing (Notes 24 and 28) 379,040 1 407,068 2 General and administrative (Notes 24 and 28) 541,078 2 528,209 2 Research a",
+      "tokens": [
+        "25,687,156",
+        "75",
+        "16,936,638",
+        "68"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:cost": {
+      "pdfPage": 5,
+      "labelRegex": "COST OF REVENUE \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "COST OF REVENUE (Notes 25 and 29) 10,902,540 78 4,070,659 67 19,237,045 76 9,121,688 69 GROSS PROFIT 2,994,017 22 2,033,918 33 6,107,324 24 4,006,533 31 OPERATING EXPENSES Sales and marketing (Notes 25 and 29) 118,751 1 93,772 1 243,275 1 190,413 1 Gene",
+      "tokens": [
+        "10,902,540",
+        "78",
+        "4,070,659",
+        "67",
+        "19,237,045",
+        "76",
+        "9,121,688",
+        "69"
+      ],
+      "unitDivisor": 1000
+    },
+    "fy25:grossProfit": {
+      "pdfPage": 8,
+      "labelRegex": "GROSS PROFIT",
+      "excerpt": "GROSS PROFIT 8,453,822 25 8,107,554 32 OPERATING EXPENSES Sales and marketing (Notes 24 and 28) 379,040 1 407,068 2 General and administrative (Notes 24 and 28) 541,078 2 528,209 2 Research and development (Notes 24 and 28) 3,330,11",
+      "tokens": [
+        "8,453,822",
+        "25",
+        "8,107,554",
+        "32"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:grossProfit": {
+      "pdfPage": 5,
+      "labelRegex": "GROSS PROFIT",
+      "excerpt": "GROSS PROFIT 2,994,017 22 2,033,918 33 6,107,324 24 4,006,533 31 OPERATING EXPENSES Sales and marketing (Notes 25 and 29) 118,751 1 93,772 1 243,275 1 190,413 1 General and administrative (Notes 25 and 29) 152,732 1 159,497 3 303,91",
+      "tokens": [
+        "2,994,017",
+        "22",
+        "2,033,918",
+        "33",
+        "6,107,324",
+        "24",
+        "4,006,533",
+        "31"
+      ],
+      "unitDivisor": 1000
+    },
+    "fy25:marketing": {
+      "pdfPage": 8,
+      "labelRegex": "Sales and marketing \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "Sales and marketing (Notes 24 and 28) 379,040 1 407,068 2 General and administrative (Notes 24 and 28) 541,078 2 528,209 2 Research and development (Notes 24 and 28) 3,330,111 10 3,223,366 13 Expected credit impairment loss (gain) (Note 7) (146,023) (1) 146",
+      "tokens": [
+        "379,040",
+        "1",
+        "407,068",
+        "2"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:marketing": {
+      "pdfPage": 5,
+      "labelRegex": "Sales and marketing \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "Sales and marketing (Notes 25 and 29) 118,751 1 93,772 1 243,275 1 190,413 1 General and administrative (Notes 25 and 29) 152,732 1 159,497 3 303,914 1 287,189 2 Research and development (Notes 25 and 29) 1,046,188 8 836,987 14 2,059,611 8 1,636,655 12 Expe",
+      "tokens": [
+        "118,751",
+        "1",
+        "93,772",
+        "1",
+        "243,275",
+        "1",
+        "190,413",
+        "1"
+      ],
+      "unitDivisor": 1000
+    },
+    "fy25:admin": {
+      "pdfPage": 8,
+      "labelRegex": "General and administrative \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "General and administrative (Notes 24 and 28) 541,078 2 528,209 2 Research and development (Notes 24 and 28) 3,330,111 10 3,223,366 13 Expected credit impairment loss (gain) (Note 7) (146,023) (1) 146,023 - Total operating expenses 4,104,206 12 4,304,666 17 INCOME ",
+      "tokens": [
+        "541,078",
+        "2",
+        "528,209",
+        "2"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:admin": {
+      "pdfPage": 5,
+      "labelRegex": "General and administrative \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "General and administrative (Notes 25 and 29) 152,732 1 159,497 3 303,914 1 287,189 2 Research and development (Notes 25 and 29) 1,046,188 8 836,987 14 2,059,611 8 1,636,655 12 Expected credit impairment gain (Note 7) - - - - - - (146,023) (1 ) Total operating expe",
+      "tokens": [
+        "152,732",
+        "1",
+        "159,497",
+        "3",
+        "303,914",
+        "1",
+        "287,189",
+        "2"
+      ],
+      "unitDivisor": 1000
+    },
+    "fy25:rd": {
+      "pdfPage": 8,
+      "labelRegex": "Research and development \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "Research and development (Notes 24 and 28) 3,330,111 10 3,223,366 13 Expected credit impairment loss (gain) (Note 7) (146,023) (1) 146,023 - Total operating expenses 4,104,206 12 4,304,666 17 INCOME FROM OPERATIONS 4,349,616 13 3,802,888 15 NON-OPERATING INCOME ",
+      "tokens": [
+        "3,330,111",
+        "10",
+        "3,223,366",
+        "13"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:rd": {
+      "pdfPage": 5,
+      "labelRegex": "Research and development \\(Notes \\d+ and \\d+\\)",
+      "excerpt": "Research and development (Notes 25 and 29) 1,046,188 8 836,987 14 2,059,611 8 1,636,655 12 Expected credit impairment gain (Note 7) - - - - - - (146,023) (1 ) Total operating expenses 1,317,671 10 1,090,256 18 2,606,800 10 1,968,234 14 INCOME FROM OPERATIONS 1,6",
+      "tokens": [
+        "1,046,188",
+        "8",
+        "836,987",
+        "14",
+        "2,059,611",
+        "8",
+        "1,636,655",
+        "12"
+      ],
+      "unitDivisor": 1000
+    },
+    "fy25:ebit": {
+      "pdfPage": 8,
+      "labelRegex": "INCOME FROM OPERATIONS",
+      "excerpt": "INCOME FROM OPERATIONS 4,349,616 13 3,802,888 15 NON-OPERATING INCOME AND EXPENSES Interest income (Notes 18 and 28) 181,605 - 153,858 1 Other income (Notes 11 and 19) 29,546 - 11,987 - Other gains and losses (Note 20) (113,929) - 97,857 - Fi",
+      "tokens": [
+        "4,349,616",
+        "13",
+        "3,802,888",
+        "15"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:ebit": {
+      "pdfPage": 5,
+      "labelRegex": "INCOME FROM OPERATIONS",
+      "excerpt": "INCOME FROM OPERATIONS 1,676,346 12 943,662 15 3,500,524 14 2,038,299 17 NON-OPERATING INCOME AND EXPENSES Interest income (Notes 19 and 29) 56,399 1 45,249 1 107,659 1 91,103 1 Other income (Notes 12 and 20) 20,794 - 6,277 - 22,514 - 10,062 ",
+      "tokens": [
+        "1,676,346",
+        "12",
+        "943,662",
+        "15",
+        "3,500,524",
+        "14",
+        "2,038,299",
+        "17"
+      ],
+      "unitDivisor": 1000
+    },
+    "fy25:creditGain": {
+      "pdfPage": 8,
+      "labelRegex": "Expected credit impairment loss \\(gain\\) \\(Note 7\\)",
+      "excerpt": "Expected credit impairment loss (gain) (Note 7) (146,023) (1) 146,023 - Total operating expenses 4,104,206 12 4,304,666 17 INCOME FROM OPERATIONS 4,349,616 13 3,802,888 15 NON-OPERATING INCOME AND EXPENSES Interest income (Notes 18 and 28) 181,605 - 153,858 1 Other i",
+      "tokens": [
+        "(146,023)",
+        "(1)",
+        "146,023",
+        "-"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:creditGain": {
+      "pdfPage": 5,
+      "labelRegex": "Expected credit impairment gain \\(Note 7\\)",
+      "excerpt": "Expected credit impairment gain (Note 7) - - - - - - (146,023) (1 ) Total operating expenses 1,317,671 10 1,090,256 18 2,606,800 10 1,968,234 14 INCOME FROM OPERATIONS 1,676,346 12 943,662 15 3,500,524 14 2,038,299 17 NON-OPERATING INCOME AND EXPENSES Interest",
+      "tokens": [
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "-",
+        "(146,023)",
+        "(1 )"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:ocf": {
+      "pdfPage": 7,
+      "labelRegex": "Net cash generated from \\(used in\\) operating activities",
+      "excerpt": "Net cash generated from (used in) operating activities 5,223,546 (248,983) CASH FLOWS FROM INVESTING ACTIVITIES Acquisitions of: Financial assets at amortized cost (948,539) (1,350,000) Property, plant and equipment (848,752) (234,577) Intangible assets (301,138) (116,897) ",
+      "tokens": [
+        "5,223,546",
+        "(248,983)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:cashGenerated": {
+      "pdfPage": 7,
+      "labelRegex": "Cash generated from \\(used in\\) operations",
+      "excerpt": "Cash generated from (used in) operations 5,427,498 (1,019) Income tax paid (203,952) (247,964) Net cash generated from (used in) operating activities 5,223,546 (248,983) CASH FLOWS FROM INVESTING ACTIVITIES Acquisitions of: Financial assets at amortized cost (",
+      "tokens": [
+        "5,427,498",
+        "(1,019)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:tax": {
+      "pdfPage": 7,
+      "labelRegex": "Income\\ tax\\ paid",
+      "excerpt": "Income tax paid (203,952) (247,964) Net cash generated from (used in) operating activities 5,223,546 (248,983) CASH FLOWS FROM INVESTING ACTIVITIES Acquisitions of: Financial assets at amortized cost (948,539) (1,350,000) Property, pla",
+      "tokens": [
+        "(203,952)",
+        "(247,964)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:depreciation": {
+      "pdfPage": 7,
+      "labelRegex": "Depreciation",
+      "excerpt": "Depreciation 180,326 131,264 Amortization 224,757 199,757 Expected credit impairment gain - (146,023) Gain on financial assets at fair value through profit or loss (13,999) (22,828) Finance costs 3,266 1,689 Interest income (107,659",
+      "tokens": [
+        "180,326",
+        "131,264"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:amortization": {
+      "pdfPage": 7,
+      "labelRegex": "Amortization",
+      "excerpt": "Amortization 224,757 199,757 Expected credit impairment gain - (146,023) Gain on financial assets at fair value through profit or loss (13,999) (22,828) Finance costs 3,266 1,689 Interest income (107,659) (91,103) Gain on disposal o",
+      "tokens": [
+        "224,757",
+        "199,757"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:capex": {
+      "pdfPage": 7,
+      "labelRegex": "Property,\\ plant\\ and\\ equipment",
+      "excerpt": "Property, plant and equipment (848,752) (234,577) Intangible assets (301,138) (116,897) ",
+      "tokens": [
+        "(848,752)",
+        "(234,577)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:intangible": {
+      "pdfPage": 7,
+      "labelRegex": "Intangible\\ assets",
+      "excerpt": "Intangible assets (301,138) (116,897) ",
+      "tokens": [
+        "(301,138)",
+        "(116,897)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:inventory": {
+      "pdfPage": 7,
+      "labelRegex": "Inventories",
+      "excerpt": "Inventories (4,391,627) (3,321,403) Prepayment for purchases (1,820,848) (580,171) Other current assets 457,975 (111,093) Contract liabilities 5,875,835 1,645,191 Accounts payable (including related parties) 1,993,199 (213,763) Acc",
+      "tokens": [
+        "(4,391,627)",
+        "(3,321,403)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:purchasePrepay": {
+      "pdfPage": 7,
+      "labelRegex": "Prepayment\\ for\\ purchases",
+      "excerpt": "Prepayment for purchases (1,820,848) (580,171) Other current assets 457,975 (111,093) Contract liabilities 5,875,835 1,645,191 Accounts payable (including related parties) 1,993,199 (213,763) Accrued employees’ compensation and remuneration to ",
+      "tokens": [
+        "(1,820,848)",
+        "(580,171)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:contractFunding": {
+      "pdfPage": 7,
+      "labelRegex": "Contract\\ liabilities",
+      "excerpt": "Contract liabilities 5,875,835 1,645,191 Accounts payable (including related parties) 1,993,199 (213,763) Accrued employees’ compensation and remuneration to directors 247,780 (52,393) Accrued expenses and other current liabilities (379,132",
+      "tokens": [
+        "5,875,835",
+        "1,645,191"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:receivables": {
+      "pdfPage": 7,
+      "labelRegex": "Accounts receivable, net \\(including related parties\\)",
+      "excerpt": "Accounts receivable, net (including related parties) (515,772) 551,866 Inventories (4,391,627) (3,321,403) Prepayment for purchases (1,820,848) (580,171) Other current assets 457,975 (111,093) Contract liabilities 5,875,835 1,645,191 Accounts payable (including related pa",
+      "tokens": [
+        "(515,772)",
+        "551,866"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:otherCurrent": {
+      "pdfPage": 7,
+      "labelRegex": "Other\\ current\\ assets",
+      "excerpt": "Other current assets 457,975 (111,093) Contract liabilities 5,875,835 1,645,191 Accounts payable (including related parties) 1,993,199 (213,763) Accrued employees’ compensation and remuneration to directors 247,780 (52,393) Accrued expenses",
+      "tokens": [
+        "457,975",
+        "(111,093)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:payables": {
+      "pdfPage": 7,
+      "labelRegex": "Accounts payable \\(including related parties\\)",
+      "excerpt": "Accounts payable (including related parties) 1,993,199 (213,763) Accrued employees’ compensation and remuneration to directors 247,780 (52,393) Accrued expenses and other current liabilities (379,132) (38,843) Net defined benefit liabilities (626) (408) Cash gener",
+      "tokens": [
+        "1,993,199",
+        "(213,763)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:bonus": {
+      "pdfPage": 7,
+      "labelRegex": "Accrued\\ employees’\\ compensation\\ and\\ remuneration\\ to\\ directors",
+      "excerpt": "Accrued employees’ compensation and remuneration to directors 247,780 (52,393) Accrued expenses and other current liabilities (379,132) (38,843) Net defined benefit liabilities (626) (408) Cash generated from (used in) operations 5,427,498 (1,019) Income tax paid (203,952) (247,96",
+      "tokens": [
+        "247,780",
+        "(52,393)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:accrued": {
+      "pdfPage": 7,
+      "labelRegex": "Accrued\\ expenses\\ and\\ other\\ current\\ liabilities",
+      "excerpt": "Accrued expenses and other current liabilities (379,132) (38,843) Net defined benefit liabilities (626) (408) Cash generated from (used in) operations 5,427,498 (1,019) Income tax paid (203,952) (247,964) Net cash generated from (used in) operating activities 5,223,",
+      "tokens": [
+        "(379,132)",
+        "(38,843)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:pension": {
+      "pdfPage": 7,
+      "labelRegex": "Net\\ defined\\ benefit\\ liabilities",
+      "excerpt": "Net defined benefit liabilities (626) (408) Cash generated from (used in) operations 5,427,498 (1,019) Income tax paid (203,952) (247,964) Net cash generated from (used in) operating activities 5,223,546 (248,983) CASH FLOWS FROM INVESTING ACTIVITIES ",
+      "tokens": [
+        "(626)",
+        "(408)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:depositPaid": {
+      "pdfPage": 7,
+      "labelRegex": "Refundable\\ deposits\\ paid",
+      "excerpt": "Refundable deposits paid (89,531) (2,849) Refundable deposits refunded 15,099 3,932 Pledged time deposits paid (31,019) - Interest received 105,804 93,855 Net cash generated from (used in) investing activities 858,965 (1,206,536) (Continued) - ",
+      "tokens": [
+        "(89,531)",
+        "(2,849)"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:depositRefunded": {
+      "pdfPage": 7,
+      "labelRegex": "Refundable\\ deposits\\ refunded",
+      "excerpt": "Refundable deposits refunded 15,099 3,932 Pledged time deposits paid (31,019) - Interest received 105,804 93,855 Net cash generated from (used in) investing activities 858,965 (1,206,536) (Continued) - 7 - ",
+      "tokens": [
+        "15,099",
+        "3,932"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:newROU": {
+      "pdfPage": 14,
+      "labelRegex": "Additions",
+      "excerpt": "Additions - 50,310 - 50,310 Lease expired - (70,174) - (70,174) Effect of exchange rate changes - 662 - 662 Balance on June 30, 2026 $ 57,233 $ 598,551 $ 5,915 $ 661,699 Accumulated depreciation Balance on January 1, 2026 $ 11,24",
+      "tokens": [
+        "-",
+        "50,310",
+        "-",
+        "50,310"
+      ],
+      "unitDivisor": 1000
+    },
+    "q2:rouDep": {
+      "pdfPage": 14,
+      "labelRegex": "Depreciation",
+      "excerpt": "Depreciation 777 46,617 592 47,986 Lease expired - (70,174) - (70,174) Effect of exchange rate changes - 1,988 - 1,988 Balance on June 30, 2026 $ 12,026 $ 396,921 $ 4,289 $ 413,236 Carrying amounts on January 1, 2026 $ 45,984 $ 199,",
+      "tokens": [
+        "777",
+        "46,617",
+        "592",
+        "47,986"
+      ],
+      "unitDivisor": 1000
+    }
+  },
+  "checks": [
+    "fy25 verified original PDF",
+    "q2 verified original PDF",
+    "fresh Jina matches verified half text",
+    "revenue annual and half amount columns",
+    "cost annual and half amount columns",
+    "grossProfit annual and half amount columns",
+    "marketing annual and half amount columns",
+    "admin annual and half amount columns",
+    "rd annual and half amount columns",
+    "ebit annual and half amount columns",
+    "TTM full operating cost bridge",
+    "old credit gain already outside TTM",
+    "cash tax reconciliation",
+    "nine working capital rows support1466.784",
+    "inventory and procurement consume6212.475",
+    "customer funding does not fully cover those uses",
+    "reported OCF5223.546",
+    "supplier financing1993.199",
+    "ROU addition50.310 and depreciation47.986",
+    "all depreciation includes ROU",
+    "net fixed/intangible/ROU investment795.117",
+    "historical funding distorts net investment",
+    "historical cash after cash capex and newROU4023.346",
+    "deposit net74.432 remains separate",
+    "static zero contract support OCF minus652.289",
+    "latest quarterly expenses1317.671",
+    "working EBIT7929.316",
+    "TTM source agrees original model",
+    "cash identity and extra funding",
+    "funding cost enters once at first year",
+    "terminal budget not erased by stress",
+    "unknown fair value retained"
+  ],
+  "checksPassed": 32,
+  "income": {
+    "revenue": {
+      "FY2025": "34140.978",
+      "Q22026": "13896.557",
+      "H12026": "25344.369",
+      "H12025": "13128.221",
+      "TTM": "46357.126"
+    },
+    "cost": {
+      "FY2025": "25687.156",
+      "Q22026": "10902.54",
+      "H12026": "19237.045",
+      "H12025": "9121.688",
+      "TTM": "35802.513"
+    },
+    "grossProfit": {
+      "FY2025": "8453.822",
+      "Q22026": "2994.017",
+      "H12026": "6107.324",
+      "H12025": "4006.533",
+      "TTM": "10554.613"
+    },
+    "marketing": {
+      "FY2025": "379.04",
+      "Q22026": "118.751",
+      "H12026": "243.275",
+      "H12025": "190.413",
+      "TTM": "431.902"
+    },
+    "admin": {
+      "FY2025": "541.078",
+      "Q22026": "152.732",
+      "H12026": "303.914",
+      "H12025": "287.189",
+      "TTM": "557.803"
+    },
+    "rd": {
+      "FY2025": "3330.111",
+      "Q22026": "1046.188",
+      "H12026": "2059.611",
+      "H12025": "1636.655",
+      "TTM": "3753.067"
+    },
+    "ebit": {
+      "FY2025": "4349.616",
+      "Q22026": "1676.346",
+      "H12026": "3500.524",
+      "H12025": "2038.299",
+      "TTM": "5811.841"
+    }
+  },
+  "halfCash": {
+    "ocf": [
+      "5223.546",
+      "-248.983"
+    ],
+    "cashGenerated": [
+      "5427.498",
+      "-1.019"
+    ],
+    "tax": [
+      "-203.952",
+      "-247.964"
+    ],
+    "depreciation": [
+      "180.326",
+      "131.264"
+    ],
+    "amortization": [
+      "224.757",
+      "199.757"
+    ],
+    "capex": [
+      "-848.752",
+      "-234.577"
+    ],
+    "intangible": [
+      "-301.138",
+      "-116.897"
+    ],
+    "inventory": [
+      "-4391.627",
+      "-3321.403"
+    ],
+    "purchasePrepay": [
+      "-1820.848",
+      "-580.171"
+    ],
+    "contractFunding": [
+      "5875.835",
+      "1645.191"
+    ],
+    "receivables": [
+      "-515.772",
+      "551.866"
+    ],
+    "otherCurrent": [
+      "457.975",
+      "-111.093"
+    ],
+    "payables": [
+      "1993.199",
+      "-213.763"
+    ],
+    "bonus": [
+      "247.78",
+      "-52.393"
+    ],
+    "accrued": [
+      "-379.132",
+      "-38.843"
+    ],
+    "pension": [
+      "-0.626",
+      "-0.408"
+    ],
+    "depositPaid": [
+      "-89.531",
+      "-2.849"
+    ],
+    "depositRefunded": [
+      "15.099",
+      "3.932"
+    ]
+  },
+  "funding": {
+    "workingCapitalCashSupport": "1466.784",
+    "inventoryAndProcurementUse": "6212.475",
+    "contractNetSupport": "5875.835",
+    "inventoryAfterContract": "-336.640",
+    "netFixedIncludingROU": "795.117",
+    "newROU": "50.31",
+    "ROUDepreciation": "47.986",
+    "netInvestmentAfterWorkingCapital": "-671.667",
+    "cashAfterCapexAndNewROU": "4023.346",
+    "depositNet": "74.432",
+    "staticZeroContractSupportOCF": "-652.289",
+    "actualGrossCustomerCashReceived": null
+  },
+  "chosenWorkingBase": {
+    "revenue": "60000",
+    "grossMargin": "0.22",
+    "quarterExpenses": "1317.671",
+    "annualizedQuarterExpenses": "5270.684",
+    "workingEBIT": "7929.316"
+  },
+  "originalCase": "B 持续增长",
+  "originalAssumptions": {
+    "name": "B 持续增长",
+    "growth": 0.2,
+    "tax": 0.2,
+    "wacc": 0.1,
+    "incremental_return": 0.3,
+    "terminal_return": 0.12,
+    "terminal_growth": 0.03,
+    "first_growth": null
+  },
+  "revenueScale": 1.29429939207189,
+  "result": {
+    "years": [
+      {
+        "year": 1,
+        "growth": 0.2,
+        "nopat": 7612.143359999999,
+        "netReinvestment": 4814.24785479583,
+        "fcff": 2797.8955052041692,
+        "impliedIncrementalReturn": 0.31623396175653806,
+        "presentValue": 2543.5413683674265,
+        "discountFactor": 0.9090909090909091
+      },
+      {
+        "year": 2,
+        "growth": 0.2,
+        "nopat": 9134.572031999998,
+        "netReinvestment": 5777.097425754996,
+        "fcff": 3357.474606245002,
+        "impliedIncrementalReturn": 0.31623396175653806,
+        "presentValue": 2774.772401855373,
+        "discountFactor": 0.8264462809917354
+      },
+      {
+        "year": 3,
+        "growth": 0.2,
+        "nopat": 10961.486438399997,
+        "netReinvestment": 6932.516910905994,
+        "fcff": 4028.969527494003,
+        "impliedIncrementalReturn": 0.31623396175653806,
+        "presentValue": 3027.0244383876798,
+        "discountFactor": 0.7513148009015775
+      },
+      {
+        "year": 4,
+        "growth": 0.2,
+        "nopat": 13153.783726079997,
+        "netReinvestment": 8319.020293087193,
+        "fcff": 4834.763432992804,
+        "impliedIncrementalReturn": 0.31623396175653806,
+        "presentValue": 3302.2084782411057,
+        "discountFactor": 0.6830134553650705
+      },
+      {
+        "year": 5,
+        "growth": 0.2,
+        "nopat": 15784.540471295997,
+        "netReinvestment": 9982.824351704632,
+        "fcff": 5801.716119591365,
+        "impliedIncrementalReturn": 0.31623396175653806,
+        "presentValue": 3602.409248990297,
+        "discountFactor": 0.6209213230591549
+      },
+      {
+        "year": 6,
+        "growth": 0.166,
+        "nopat": 18404.774189531134,
+        "netReinvestment": 10978.611080787168,
+        "fcff": 7426.1631087439655,
+        "impliedIncrementalReturn": 0.2782858863457535,
+        "presentValue": 4191.875475213082,
+        "discountFactor": 0.5644739300537772
+      },
+      {
+        "year": 7,
+        "growth": 0.132,
+        "nopat": 20834.204382549244,
+        "netReinvestment": 11442.70627995622,
+        "fcff": 9391.498102593023,
+        "impliedIncrementalReturn": 0.24033781093496892,
+        "presentValue": 4819.323493693885,
+        "discountFactor": 0.5131581182307065
+      },
+      {
+        "year": 8,
+        "growth": 0.098,
+        "nopat": 22875.95641203907,
+        "netReinvestment": 11076.864755880575,
+        "fcff": 11799.091656158496,
+        "impliedIncrementalReturn": 0.20238973552418438,
+        "presentValue": 5504.363337369021,
+        "discountFactor": 0.4665073802097331
+      },
+      {
+        "year": 9,
+        "growth": 0.064,
+        "nopat": 24340.01762240957,
+        "netReinvestment": 9473.032118259891,
+        "fcff": 14866.98550414968,
+        "impliedIncrementalReturn": 0.1644416601133998,
+        "presentValue": 6305.053144688131,
+        "discountFactor": 0.42409761837248455
+      },
+      {
+        "year": 10,
+        "growth": 0.03,
+        "nopat": 25070.21815108186,
+        "netReinvestment": 5945.807815476559,
+        "fcff": 19124.410335605302,
+        "impliedIncrementalReturn": 0.12649358470261524,
+        "presentValue": 7373.288069189397,
+        "discountFactor": 0.3855432894295314
+      }
+    ],
+    "terminalNextNopat": 25822.324695614312,
+    "terminalNetReinvestment": 6124.182049940856,
+    "terminalValue": 281402.03779533505,
+    "terminalPresentValue": 108492.6673037868,
+    "impliedTerminalReturn": 0.12649358470261524,
+    "conditionalOperatingValue": 151936.5267597822,
+    "currentFairValue": null
+  },
+  "fundingStress": {
+    "assumedFraction": ".20",
+    "reference": "H12026 net contract-liability cash support;not gross customer receipts",
+    "year": 1,
+    "extraInvestment": "1175.16700",
+    "result": {
+      "years": [
+        {
+          "year": 1,
+          "growth": 0.2,
+          "nopat": 7612.143359999999,
+          "netReinvestment": 5989.41485479583,
+          "fcff": 1622.7285052041693,
+          "impliedIncrementalReturn": 0.31623396175653806,
+          "presentValue": 1475.2077320037902,
+          "discountFactor": 0.9090909090909091,
+          "extraFundingInvestment": 1175.167
+        },
+        {
+          "year": 2,
+          "growth": 0.2,
+          "nopat": 9134.572031999998,
+          "netReinvestment": 5777.097425754996,
+          "fcff": 3357.474606245002,
+          "impliedIncrementalReturn": 0.31623396175653806,
+          "presentValue": 2774.772401855373,
+          "discountFactor": 0.8264462809917354,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 3,
+          "growth": 0.2,
+          "nopat": 10961.486438399997,
+          "netReinvestment": 6932.516910905994,
+          "fcff": 4028.969527494003,
+          "impliedIncrementalReturn": 0.31623396175653806,
+          "presentValue": 3027.0244383876798,
+          "discountFactor": 0.7513148009015775,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 4,
+          "growth": 0.2,
+          "nopat": 13153.783726079997,
+          "netReinvestment": 8319.020293087193,
+          "fcff": 4834.763432992804,
+          "impliedIncrementalReturn": 0.31623396175653806,
+          "presentValue": 3302.2084782411057,
+          "discountFactor": 0.6830134553650705,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 5,
+          "growth": 0.2,
+          "nopat": 15784.540471295997,
+          "netReinvestment": 9982.824351704632,
+          "fcff": 5801.716119591365,
+          "impliedIncrementalReturn": 0.31623396175653806,
+          "presentValue": 3602.409248990297,
+          "discountFactor": 0.6209213230591549,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 6,
+          "growth": 0.166,
+          "nopat": 18404.774189531134,
+          "netReinvestment": 10978.611080787168,
+          "fcff": 7426.1631087439655,
+          "impliedIncrementalReturn": 0.2782858863457535,
+          "presentValue": 4191.875475213082,
+          "discountFactor": 0.5644739300537772,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 7,
+          "growth": 0.132,
+          "nopat": 20834.204382549244,
+          "netReinvestment": 11442.70627995622,
+          "fcff": 9391.498102593023,
+          "impliedIncrementalReturn": 0.24033781093496892,
+          "presentValue": 4819.323493693885,
+          "discountFactor": 0.5131581182307065,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 8,
+          "growth": 0.098,
+          "nopat": 22875.95641203907,
+          "netReinvestment": 11076.864755880575,
+          "fcff": 11799.091656158496,
+          "impliedIncrementalReturn": 0.20238973552418438,
+          "presentValue": 5504.363337369021,
+          "discountFactor": 0.4665073802097331,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 9,
+          "growth": 0.064,
+          "nopat": 24340.01762240957,
+          "netReinvestment": 9473.032118259891,
+          "fcff": 14866.98550414968,
+          "impliedIncrementalReturn": 0.1644416601133998,
+          "presentValue": 6305.053144688131,
+          "discountFactor": 0.42409761837248455,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 10,
+          "growth": 0.03,
+          "nopat": 25070.21815108186,
+          "netReinvestment": 5945.807815476559,
+          "fcff": 19124.410335605302,
+          "impliedIncrementalReturn": 0.12649358470261524,
+          "presentValue": 7373.288069189397,
+          "discountFactor": 0.3855432894295314,
+          "extraFundingInvestment": 0
+        }
+      ],
+      "terminalNextNopat": 25822.324695614312,
+      "terminalNetReinvestment": 6124.182049940856,
+      "terminalValue": 281402.03779533505,
+      "terminalPresentValue": 108492.6673037868,
+      "impliedTerminalReturn": 0.12649358470261524,
+      "conditionalOperatingValue": 150868.19312341855,
+      "currentFairValue": null,
+      "fundingPresentCost": 1068.3336363636363
+    },
+    "policy": "Additional capital beyond the original total budget;no automatic release;not a Q3 cash forecast or probability."
+  },
+  "capital": {
+    "originalKnownBridge": 10100.085000000001,
+    "balanceDate": "2026-06-30",
+    "necessaryCash": null,
+    "remainingU": null,
+    "currentFairValue": null
+  },
+  "originalModelSHA256": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+  "originalModelsChanged": false,
+  "workingBaseSelected": true,
+  "actualNormalizedEarningsVerified": false,
+  "actualOperatingCashTax": null,
+  "actualQ3Cash": null,
+  "productMargins": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limits": [
+    "Current quarterly expenses include employee compensation;no blanket recurring expense addback.",
+    "NRE & Others monthly data are not independently disclosed product margins or Q3 cash.",
+    "Debt method retains ROU depreciation and includes new ROU;lease financing principal/interest not charged again.",
+    "Original total investment budget covers fixed,intangible,ROU,working capital and deposit needs;do not automatically add the same historical uses again.",
+    "Cash tax20% and original growth20% are scenarios;June cash bridge remains subject to actual required cash and later claims.",
+    "Remaining USD25m packaging deposit,license payments and construction require timing and overlap checks;not automatic debt or a second total-budget charge."
+  ]
+}

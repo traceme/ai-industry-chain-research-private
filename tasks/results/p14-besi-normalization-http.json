@@ -1,0 +1,70 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:12:20.522121+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "bd73fe430cba21bc5d9f9339d815f1e0c8eff585ed8da8b74057211285455e32"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "c081b0319515a5f2a3ccd090e4039cda82709c64c43f4cb5b2912566eb288af4"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "83e4efe6b4e4586ae2177b5667552928aba7ee7141dce9ab61d7e1b50bd44d1c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "3279c8671063560f279f22e1ee47348671a81999d600e238cf7066df67dcac17"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "1f6343496b5bf583f59f7cc7968ab52893253b1ee010b426517cc24e1424e050"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "bff44625db4e228e603f49fae86cc06e05ba8c5785d1b36b1f61f42889539262"
+    },
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a7984e1406d8c4429c25296753a1fed55a39ab2b8f93da146017481038e5eedf"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-rd-cash/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "993dde67cf681a27bdf0f8c76fc92971069fcd9eabd33324addc1c597046294a"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-normalized-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "be4bef3099204fe253cda59fa1ef36227c9f5b99ebee2ed917cd5619a4997ff8"
+    }
+  ],
+  "reportTables": 4,
+  "reportNumericCellsMatched": 43,
+  "companyRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalRows": 19,
+  "missingValuationRows": 3,
+  "workingBaseSelected": true,
+  "originalFiveBesiPathsUnchanged": true,
+  "currentFairValueClaimed": false,
+  "publicationCorrection": "Original B first-year NOPAT display214.673 corrected to214.672 after numeric-cell check; model unchanged"
+}

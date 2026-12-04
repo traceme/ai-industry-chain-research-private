@@ -1,0 +1,81 @@
+{
+  "status": "passed",
+  "date": "2026-10-22",
+  "scope": "V2 report presentation; no new evidence retrieval",
+  "baselineCommit": "fc92d55",
+  "counts": {
+    "boards": 22,
+    "mobile": 44,
+    "constraints": 84,
+    "filed": 60,
+    "candidates": 24,
+    "companyOccurrences": 393
+  },
+  "sourceSnapshotByteEqualV1": true,
+  "all66PngHashesAndDimensions": "passed",
+  "eachVariantCoverage": "84 unique constraints, 60 filed, 24 candidates, 393 company occurrences",
+  "geometry": "66 pages without text overflow; callout spacer max 14px",
+  "comparison": {
+    "v1BoardHeightTotal": 46761,
+    "v2BoardHeightTotal": 47063,
+    "maxInternalSpacer": 14
+  },
+  "browser": {
+    "desktopViewport": [
+      1280,
+      900
+    ],
+    "desktopC57Matches": 1,
+    "emptyQueryMatches": 22,
+    "nonexistentQueryMatches": 0,
+    "mobileViewport": [
+      390,
+      844
+    ],
+    "mobileC57Matches": 1,
+    "nativeGalleryClick": "passed",
+    "imageNaturalWidth": 900,
+    "imageDisplayWidth": 366,
+    "horizontalOverflow": false,
+    "originalAndSaveHref": "mobile/18-constraints-10-b.png"
+  },
+  "visualReview": {
+    "contactSheets": 12,
+    "coverage": "22 boards and 44 mobile layouts",
+    "originalSamples": [
+      "01 panorama",
+      "06A Childress",
+      "14B company-dense mobile",
+      "18B mobile viewer"
+    ],
+    "finalContactCaptionRecheck": "06 mobile, with all 12 captions geometry-checked"
+  },
+  "protected": {
+    "AGENTS": "unchanged",
+    "v1": "unchanged",
+    "researchMarkdown": "unchanged",
+    "site": "unchanged",
+    "P14": "unchanged"
+  },
+  "packages": [
+    {
+      "path": "ai-industry-brief-v2.zip",
+      "images": 22,
+      "bytes": 18232126,
+      "sha256": "35a54b0142bc52a98edd68b1957db4bae9ba5b5fd6c361e2599028d4d8c1cee7",
+      "crc": "passed",
+      "allMembersEqualSources": true,
+      "galleryLinks": "passed"
+    },
+    {
+      "path": "ai-industry-brief-v2-mobile.zip",
+      "images": 44,
+      "bytes": 26459175,
+      "sha256": "abb1e9999a0d2531ba001318dd4653ff9a91f75b382ea114d893aade3e6b81c7",
+      "crc": "passed",
+      "allMembersEqualSources": true,
+      "galleryLinks": "passed"
+    }
+  ],
+  "notRun": "Site tests/build: no site or research inputs changed"
+}

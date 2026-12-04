@@ -1,0 +1,237 @@
+{
+  "date": "2026-10-19",
+  "units": {
+    "capital": "million JPY",
+    "shares": "ordinary shares",
+    "exercisePrice": "JPY per ordinary share"
+  },
+  "source": {
+    "path": "/tmp/ai-chain-p13-20261015/batch49-lt-annual-edinet.pdf",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf",
+    "publicationDate": "2026-09-24",
+    "accessDate": "2026-10-16",
+    "sha256": "268c272e297aea328cab7fe708fa27ae2afd353cc195566d83ba149673af662e",
+    "nature": "发行人/监管原始披露，同发行人不计独立经营证据",
+    "reviewDate": "2026-10-19",
+    "freshJina": {
+      "path": "/tmp/ai-chain-p14-lasertec-equity-events/annual-jina.txt",
+      "sha256": "e4b16cad3af54818a929d305c1f1543b68be7ba07b89e6ce9aee2e5092e25c8d"
+    },
+    "pdfPages": [
+      23,
+      29,
+      82
+    ]
+  },
+  "bindings": {
+    "issued shares unchanged": {
+      "pdfPage": 23,
+      "pattern": "普通株式94,286,40094,286,400",
+      "matchedText": "普通株式94,286,40094,286,400"
+    },
+    "95 warrants become zero": {
+      "pdfPage": 23,
+      "pattern": "新株予約権の数\\(個\\)※95\\[0\\]",
+      "matchedText": "新株予約権の数(個)※95[0]"
+    },
+    "76000 shares become zero": {
+      "pdfPage": 23,
+      "pattern": "普通株式76,000\\[0\\]",
+      "matchedText": "普通株式76,000[0]"
+    },
+    "exercise price1 per ordinary share": {
+      "pdfPage": 23,
+      "pattern": "払込金額\\(円\\)※1株当たり1",
+      "matchedText": "払込金額(円)※1株当たり1"
+    },
+    "all exercised August20": {
+      "pdfPage": 23,
+      "pattern": "当新株予約権は、2026年8月20日に全て行使されました",
+      "matchedText": "当新株予約権は、2026年8月20日に全て行使されました"
+    },
+    "brackets August31 cutoff": {
+      "pdfPage": 23,
+      "pattern": "2026年8月31日",
+      "matchedText": "2026年8月31日"
+    },
+    "treasury exercise disposal": {
+      "pdfPage": 29,
+      "pattern": "その他\\(新株予約権の行使\\)76,00021",
+      "matchedText": "その他(新株予約権の行使)76,00021"
+    },
+    "oddlot acquisition": {
+      "pdfPage": 29,
+      "pattern": "当期間における取得自己株式512",
+      "matchedText": "当期間における取得自己株式512"
+    },
+    "treasury count before after": {
+      "pdfPage": 29,
+      "pattern": "保有自己株式数4,655,734−4,579,785",
+      "matchedText": "保有自己株式数4,655,734−4,579,785"
+    },
+    "post Aug31 exclusions": {
+      "pdfPage": 29,
+      "pattern": "2026年9月1日から",
+      "matchedText": "2026年9月1日から"
+    },
+    "June option balance76000": {
+      "pdfPage": 82,
+      "pattern": "未行使残76,000",
+      "matchedText": "未行使残76,000"
+    },
+    "June price confirmation": {
+      "pdfPage": 82,
+      "pattern": "権利行使価格\\(円\\)1",
+      "matchedText": "権利行使価格(円)1"
+    }
+  },
+  "checks": [
+    "annual original fingerprint",
+    "fresh official annual body",
+    "issued shares unchanged original row",
+    "95 warrants become zero original row",
+    "76000 shares become zero original row",
+    "exercise price1 per ordinary share original row",
+    "all exercised August20 original row",
+    "brackets August31 cutoff original row",
+    "treasury exercise disposal original row",
+    "oddlot acquisition original row",
+    "treasury count before after original row",
+    "post Aug31 exclusions original row",
+    "June option balance76000 original row",
+    "June price confirmation original row",
+    "fresh full-exercise statement",
+    "fresh ordinary and treasury values",
+    "treasury arithmetic matches source",
+    "ordinary counts89630666 to89706615",
+    "old grant explicitly zero",
+    "net new ordinary75949",
+    "contract exercise consideration0.076 not21",
+    "prior working model preserved",
+    "all payment classifications same partial bridge",
+    "old book bridge diff19.076 not value claim",
+    "one billion JPY adjustment11.14745 per share",
+    "unknown equity remains unknown"
+  ],
+  "checksPassed": 26,
+  "exerciseDate": "2026-08-20",
+  "shareCutoff": "2026-08-31",
+  "filingDate": "2026-09-24",
+  "shareRoll": {
+    "issued": 94286400,
+    "treasuryBefore": 4655734,
+    "treasuryAfter": 4579785,
+    "ordinaryBefore": 89630666,
+    "ordinaryAfter": 89706615,
+    "remainingOldOptionShares": 0,
+    "ordinaryIncrease": 75949
+  },
+  "exercisePriceJPY": "1",
+  "contractExerciseConsideration": "0.076",
+  "reportedTreasuryDisposalValue": "21",
+  "reportedOddlotAcquisitionConsideration": "2",
+  "reportedJuneOptionBookProxy": "21",
+  "paymentClassifications": [
+    {
+      "cash": "91503",
+      "exerciseReceivable": "0.076",
+      "distributionAndAcquisitionPayable": "17659",
+      "partialBridge": "73697.076",
+      "exerciseReceivedIllustration": false,
+      "repurchasePaidIllustration": false,
+      "dividendPaidIllustration": false
+    },
+    {
+      "cash": "73846",
+      "exerciseReceivable": "0.076",
+      "distributionAndAcquisitionPayable": "2",
+      "partialBridge": "73697.076",
+      "exerciseReceivedIllustration": false,
+      "repurchasePaidIllustration": false,
+      "dividendPaidIllustration": true
+    },
+    {
+      "cash": "91501",
+      "exerciseReceivable": "0.076",
+      "distributionAndAcquisitionPayable": "17657",
+      "partialBridge": "73697.076",
+      "exerciseReceivedIllustration": false,
+      "repurchasePaidIllustration": true,
+      "dividendPaidIllustration": false
+    },
+    {
+      "cash": "73844",
+      "exerciseReceivable": "0.076",
+      "distributionAndAcquisitionPayable": "0",
+      "partialBridge": "73697.076",
+      "exerciseReceivedIllustration": false,
+      "repurchasePaidIllustration": true,
+      "dividendPaidIllustration": true
+    },
+    {
+      "cash": "91503.076",
+      "exerciseReceivable": "0",
+      "distributionAndAcquisitionPayable": "17659",
+      "partialBridge": "73697.076",
+      "exerciseReceivedIllustration": true,
+      "repurchasePaidIllustration": false,
+      "dividendPaidIllustration": false
+    },
+    {
+      "cash": "73846.076",
+      "exerciseReceivable": "0",
+      "distributionAndAcquisitionPayable": "2",
+      "partialBridge": "73697.076",
+      "exerciseReceivedIllustration": true,
+      "repurchasePaidIllustration": false,
+      "dividendPaidIllustration": true
+    },
+    {
+      "cash": "91501.076",
+      "exerciseReceivable": "0",
+      "distributionAndAcquisitionPayable": "17657",
+      "partialBridge": "73697.076",
+      "exerciseReceivedIllustration": true,
+      "repurchasePaidIllustration": true,
+      "dividendPaidIllustration": false
+    },
+    {
+      "cash": "73844.076",
+      "exerciseReceivable": "0",
+      "distributionAndAcquisitionPayable": "0",
+      "partialBridge": "73697.076",
+      "exerciseReceivedIllustration": true,
+      "repurchasePaidIllustration": true,
+      "dividendPaidIllustration": true
+    }
+  ],
+  "paymentClassificationsAreAccountingIllustrations": true,
+  "partialCapitalBridge": "73697.076",
+  "oldPartialBookBridge": "73678",
+  "bridgeDifference": "19.076",
+  "operatingValueUnchanged": "1129116.012798435",
+  "knownEquityNumeratorIntercept": "1202813.088798435",
+  "perShareExpression": "(1202813.088798435 - U_other)*1000000/89706615",
+  "capitalAdjustmentPerSharePerBillionJPY": "11.14744994000721128536619066",
+  "unknownOtherCapital": null,
+  "conditionalPerShareValue": null,
+  "actualCurrentCash": null,
+  "actualPaymentCash": null,
+  "actualCurrentShares": null,
+  "oldGrantFairValueStillInOtherU": false,
+  "otherAwardsResolved": false,
+  "originalWorkingModelSHA256": "8d573ec5fc7be0013a904aa001e42af7a70eb9905e98535101bdb0a0cc0f52bd",
+  "originalWorkingModelValuesChanged": false,
+  "currentFairValue": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limits": [
+    "Reported21 treasury disposal value is not contractual exercise cash0.076;no reconciliation to a new bank receipt is claimed.",
+    "Reported2 acquisition consideration and June capital lines are rounded to millionJPY;computed decimals do not create statement precision.",
+    "Dated August ordinary shares are not an October current count or annual EPS weighted-average shares.",
+    "The exercised old grant is removed from option claims and not added again to the already-expanded ordinary denominator.",
+    "Other employee/director awards,new grants,remaining distributions and post-balance flows remain in U as applicable.",
+    "Do not carry the previous option fair-value residual unchanged into the new ordinary-pool definition.",
+    "Eight payment classifications are accounting equivalences,not probabilities,growth models or bank evidence."
+  ]
+}

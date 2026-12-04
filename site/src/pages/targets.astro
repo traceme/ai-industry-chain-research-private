@@ -1,0 +1,225 @@
+---
+import Base from '../layouts/Base.astro';
+import CurrentStatus from '../components/CurrentStatus.astro';
+import ResearchNav from '../components/ResearchNav.astro';
+import { themesFor } from '../lib/research';
+import Glossary from '../components/Glossary.astro';
+import RiskNotes from '../components/RiskNotes.astro';
+import TargetCard from '../components/TargetCard.astro';
+import { loadKnowledgeBase } from '../lib/load';
+import { targets, targetCard, targetText, MAP_LEVELS, admissionLabel } from '../lib/views';
+import { DEFAULT_TARGET_FILTERS, targetMatches } from '../lib/target-filters';
+import { STAGES, STAGE_NAMES, SUPPLY_STATES } from '../lib/kb';
+const kb = loadKnowledgeBase();
+const cards = targets(kb).map((target) => {
+  const card = targetCard(target, kb);
+  return { ...card, filter: { ...card.filter, themes: themesFor(card.constraints.map((c) => c.id), kb.research.themes) } };
+});
+const visible = (card: typeof cards[number]) => targetMatches(card.filter, DEFAULT_TARGET_FILTERS);
+const count = cards.filter(visible).length;
+const markets = [...new Set(cards.flatMap((card) => card.markets))].sort();
+const columns = kb.entries.filter((e) => cards.some((c) => c.constraints.some((r) => r.id === e.id)));
+const filters = [
+  { name: 'market', label: '市场', options: markets.map((m) => [m, m === '美国' ? '美股（含 ADR）' : m]) },
+  { name: 'level', label: '层级', options: MAP_LEVELS.map((l) => [String(l.id), l.label]) },
+  { name: 'segment', label: '环节', options: kb.segments.map((s) => [s.id, s.title]) },
+  { name: 'purity', label: '纯度', options: ['高', '中', '低', '未填'].map((v) => [v, v]) },
+  { name: 'admission', label: '准入', options: ['已确认', '待确认', '暂不交易', '未填'].map((v) => [v, v]) },
+  { name: 'stage', label: '主卡点阶段', options: STAGES.map((v) => [v, `${v} ${STAGE_NAMES[v]}`]) },
+  { name: 'supply', label: '供需', options: [...SUPPLY_STATES, '未填'].map((v) => [v, v]) },
+];
+const tableHeaders = [['name', '公司'], ['key', '主载体'], ['markets', '市场'], ['purity', '纯度'], ['admission', '准入'], ['stage', '主卡点阶段'], ['supply', '供需'], ['updated', '档案最近变更']];
+---
+<Base title="全球证券载体库" active="/targets/" wide>
+  <div class="page-heading"><p class="kicker">上市公司 / 业务暴露与证据</p><h1>全球证券载体库</h1><p class="lead">从产业主线，找到承担具体环节的上市公司。</p><p class="source-note">默认美股（含 ADR），可切换其他市场；这里核对业务暴露与证券准入。价格和现金判断请进入美股筛查。</p></div>
+  <RiskNotes />
+  <ResearchNav active="targets" />
+  <p class="decision-note"><a href="/compare/us/">按收费机制筛查美股</a> · <a href="/compare/#company-values">比较最近公司现金与价格</a></p><details class="fold-section"><summary>研究执行与历史验收状态</summary><CurrentStatus status={kb.currentStatus} /></details>
+  <section class="target-controls" aria-label="标的筛选">
+    <div class="search-row"><label for="target-search">代码或公司名<input id="target-search" type="search" placeholder="搜索代码或公司名" autocomplete="off" /></label><p class="target-count" aria-live="polite"><strong id="target-count">{count}</strong>／<span>{cards.length}</span> 家公司</p></div>
+    <div class="research-pills" role="group" aria-label="公司研究主题"><button type="button" data-target-theme="" aria-pressed="true">全部主线</button>{kb.research.themes.map((theme) => <button type="button" data-target-theme={theme.id} aria-pressed="false">{theme.title}</button>)}</div>
+    <div class="target-primary-controls"><label>市场<select name="market" data-filter="market"><option value="">全部市场</option>{filters[0].options.map(([value, label]) => <option value={value} selected={value === '美国'} data-label={label}>{label}</option>)}</select></label><label class="star-filter"><input type="checkbox" id="only-starred" /> 只看关注（本机）</label><a id="theme-rotation-link" href="/rotation/#research-scenarios">验证这条主线 →</a></div>
+    <details class="advanced-filters"><summary>进阶筛选 · 层级、环节、纯度与状态</summary><div class="filter-grid">{filters.slice(1).map((filter) => <label>{filter.label}<select name={filter.name} data-filter={filter.name}>
+      <option value="">全部</option>{filter.options.map(([value, label]) => <option value={value} selected={filter.name === 'market' && value === '美国'} data-label={label}>{label}</option>)}
+    </select></label>)}</div></details>
+    <div class="filter-bottom"><label><input type="checkbox" id="has-company" /> 只看有公司档案</label><label><input type="checkbox" id="include-register" /> 含登记未核验</label><button type="button" id="reset-targets">重置筛选</button></div>
+  </section>
+  <p id="selected-theme-question" class="theme-question" aria-live="polite">从全部主线浏览，或按上方主题缩小研究范围。</p>
+  <div class="view-bar"><div role="group" aria-label="标的视图"><button type="button" data-view="cards" aria-pressed="true">卡片</button><button type="button" data-view="table" aria-pressed="false">表格</button><button type="button" data-view="market" aria-pressed="false">按市场矩阵</button></div><p>默认排序：主卡点重要程度 → 纯度 → 代码</p></div>
+  <p id="targets-empty" class="notice" hidden>没有符合条件的公司，请调整筛选。</p>
+  <section id="view-cards" class="target-grid" aria-label="公司卡片">{cards.map((card) => <TargetCard card={card} visible={visible(card)} />)}</section>
+  <section id="view-table" hidden aria-label="公司表格"><div class="table-scroll" tabindex="0" role="region" aria-label="可排序公司表格"><table>
+    <thead><tr>{tableHeaders.map(([key, label]) => <th scope="col" aria-sort="none"><button type="button" data-sort={key}>{label} ↕</button></th>)}<th scope="col">相关卡点</th></tr></thead>
+    <tbody id="target-table-body">{cards.map((card) => <tr data-target-row data-key={card.key} data-purity={card.purity} hidden={!visible(card)}>
+      <th scope="row"><a href={card.companySlug ? `/companies/${card.companySlug}/` : `/c/${card.constraints[0].id}/`}>{card.name}</a>{card.registerOnly && <small>登记，未核验</small>}</th>
+      <td class="mono"><b>{card.key}</b></td><td>{card.markets.join('／')}</td><td>{card.purity}</td><td>{admissionLabel(card.admission)}</td><td>{card.constraints[0].stage}</td><td>{card.supply}</td><td>{card.updated}</td>
+      <td>{card.constraints.map((c) => <a class="table-constraint" href={`/c/${c.id}/`}>{c.id}</a>)}</td>
+    </tr>)}</tbody>
+  </table></div></section>
+  <section id="view-market" hidden aria-label="市场矩阵"><p class="source-note">行是市场，列是卡点；公司按该卡点内纯度着色。多地载体可出现在多行。<span class="matrix-chip" data-purity="高">高</span> <span class="matrix-chip" data-purity="中">中</span> <span class="matrix-chip" data-purity="低">低</span> <span class="matrix-chip">未填</span></p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="市场与卡点矩阵"><table class="market-matrix"><thead><tr><th scope="col">市场／卡点</th>{columns.map((e) => <th scope="col" data-column={e.id}><a href={`/c/${e.id}/`}>{e.id}<br />{targetText(e.name)}</a></th>)}</tr></thead>
+      <tbody>{markets.map((market) => <tr data-market-row={market}><th scope="row">{market}</th>{columns.map((entry) => <td data-column={entry.id}>{cards.filter((c) => c.markets.includes(market) && c.constraints.some((r) => r.id === entry.id)).map((card) => <a class="matrix-chip" data-key={card.key} data-matrix-company data-purity={card.constraints.find((r) => r.id === entry.id)!.purity} href={card.companySlug ? `/companies/${card.companySlug}/` : `/c/${entry.id}/`} hidden={!visible(card)}>{card.name}<br /><span class="mono">{card.tickers.filter((t) => t.market === market).map((t) => t.ticker).join('／')}</span>{card.registerOnly && <small>登记，未核验</small>}</a>)}</td>)}</tr>)}</tbody>
+    </table></div>
+  </section>
+  <Glossary kb={kb} />
+  <script type="application/json" id="research-theme-data" set:html={JSON.stringify(kb.research.themes).replace(/</g, '\\u003c')} />
+  <script type="application/json" id="target-data" set:html={JSON.stringify(cards.map((c, order) => ({ key: c.key, name: c.name, updated: c.updated, order, ...c.filter }))).replace(/</g, '\\u003c')} />
+</Base>
+
+<script>
+  import { DEFAULT_TARGET_FILTERS, targetMatches, type TargetFilters, type TargetFilterRow } from '../lib/target-filters';
+  const rows: (TargetFilterRow & { key: string; name: string; updated: string; order: number })[] = JSON.parse(document.getElementById('target-data')!.textContent!);
+  const selects = [...document.querySelectorAll<HTMLSelectElement>('[data-filter]')];
+  const search = document.querySelector<HTMLInputElement>('#target-search')!;
+  const company = document.querySelector<HTMLInputElement>('#has-company')!;
+  const registered = document.querySelector<HTMLInputElement>('#include-register')!;
+  let filters: TargetFilters = { ...DEFAULT_TARGET_FILTERS };
+  const themeButtons = [...document.querySelectorAll<HTMLButtonElement>('[data-target-theme]')];
+  const themeData: { id: string; question: string }[] = JSON.parse(document.getElementById('research-theme-data')!.textContent!);
+  const onlyStarred = document.querySelector<HTMLInputElement>('#only-starred')!;
+  let stars = new Set<string>();
+  try { const saved = JSON.parse(localStorage.getItem('kb-target-stars') || '[]'); if (Array.isArray(saved)) stars = new Set(saved.filter((s) => typeof s === 'string')); } catch { /* Session-only fallback. */ }
+  const matches = (row: typeof rows[number], state: TargetFilters) => targetMatches(row, state) && (!onlyStarred.checked || stars.has(row.key));
+  function syncUrl() {
+    const url = new URL(location.href);
+    for (const [key, value] of Object.entries(filters)) {
+      if (value === DEFAULT_TARGET_FILTERS[key as keyof TargetFilters] || value === undefined) url.searchParams.delete(key);
+      else url.searchParams.set(key, String(value));
+    }
+    if (onlyStarred.checked) url.searchParams.set('stars', 'true'); else url.searchParams.delete('stars');
+    history.replaceState(null, '', url);
+  }
+  function restoreFilters() {
+    const params = new URLSearchParams(location.search);
+    filters = { ...DEFAULT_TARGET_FILTERS };
+    const theme = params.get('theme') || '';
+    filters.theme = themeData.some((t) => t.id === theme) ? theme : '';
+    for (const select of selects) {
+      const key = select.dataset.filter!;
+      const value = params.get(key) ?? String(DEFAULT_TARGET_FILTERS[key as keyof TargetFilters] ?? '');
+      select.value = [...select.options].some((o) => o.value === value) ? value : String(DEFAULT_TARGET_FILTERS[key as keyof TargetFilters] ?? '');
+    }
+    search.value = params.get('search') || ''; company.checked = params.get('company') === 'true'; registered.checked = params.get('registered') === 'true'; onlyStarred.checked = params.get('stars') === 'true';
+    if (selects.some((s) => s.dataset.filter !== 'market' && s.value)) document.querySelector<HTMLDetailsElement>('.advanced-filters')!.open = true;
+  }
+  const byKey = new Map(rows.map((r) => [r.key, r]));
+  function update() {
+    filters = { ...filters, search: search.value, company: company.checked, registered: registered.checked };
+    for (const select of selects) (filters as unknown as Record<string, unknown>)[select.dataset.filter!] = select.value;
+    const selected = new Set(rows.filter((row) => matches(row, filters)).map((r) => r.key));
+    document.getElementById('target-count')!.textContent = String(selected.size);
+    document.getElementById('targets-empty')!.hidden = selected.size !== 0;
+    document.querySelectorAll<HTMLElement>('[data-target-card], [data-target-row], [data-matrix-company]').forEach((element) => {
+      element.hidden = !selected.has(element.dataset.key!);
+    });
+    themeButtons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.targetTheme === filters.theme)));
+    document.getElementById('selected-theme-question')!.textContent = themeData.find((t) => t.id === filters.theme)?.question || '从全部主线浏览，或按上方主题缩小研究范围。';
+    document.querySelector<HTMLAnchorElement>('#theme-rotation-link')!.href = `/rotation/${filters.theme ? `?theme=${filters.theme}` : ''}#research-scenarios`;
+    syncUrl();
+    // Facet counts apply every other filter (AND); the denominator remains all companies.
+    for (const select of selects) for (const option of select.options) {
+      if (!option.value) continue;
+      const count = rows.filter((r) => matches(r, { ...filters, [select.dataset.filter!]: option.value })).length;
+      option.textContent = `${option.dataset.label}（${count}）`;
+    }
+    document.querySelectorAll<HTMLElement>('[data-market-row]').forEach((row) => { row.hidden = !row.querySelector('[data-matrix-company]:not([hidden])'); });
+    for (const heading of document.querySelectorAll<HTMLElement>('th[data-column]')) {
+      const id = heading.dataset.column!;
+      const cells = [...document.querySelectorAll<HTMLElement>(`td[data-column="${id}"]`)];
+      const empty = !cells.some((cell) => cell.querySelector('[data-matrix-company]:not([hidden])'));
+      heading.hidden = empty; cells.forEach((cell) => { cell.hidden = empty; });
+    }
+  }
+  themeButtons.forEach((button) => button.addEventListener('click', () => { filters.theme = button.dataset.targetTheme!; update(); }));
+  onlyStarred.addEventListener('change', update);
+  selects.forEach((select) => select.addEventListener('change', update));
+  [company, registered].forEach((input) => input.addEventListener('change', update));
+  search.addEventListener('input', update);
+  document.getElementById('reset-targets')!.addEventListener('click', () => {
+    filters = { ...DEFAULT_TARGET_FILTERS }; search.value = ''; company.checked = false; registered.checked = false; onlyStarred.checked = false;
+    selects.forEach((select) => { select.value = (filters as unknown as Record<string, string>)[select.dataset.filter!]; }); update();
+  });
+  function setView(view: string) {
+    if (!['cards', 'table', 'market'].includes(view)) view = 'cards';
+    document.querySelectorAll<HTMLElement>('[id^="view-"]').forEach((panel) => { panel.hidden = panel.id !== `view-${view}`; });
+    document.querySelectorAll<HTMLButtonElement>('[data-view]').forEach((button) => button.setAttribute('aria-pressed', String(button.dataset.view === view)));
+  }
+  document.querySelectorAll<HTMLButtonElement>('[data-view]').forEach((button) => button.addEventListener('click', () => {
+    setView(button.dataset.view!); const url = new URL(location.href); url.searchParams.set('view', button.dataset.view!); history.replaceState(null, '', url);
+  }));
+  window.addEventListener('popstate', () => { restoreFilters(); update(); setView(new URLSearchParams(location.search).get('view') || 'cards'); });
+  setView(new URLSearchParams(location.search).get('view') || 'cards');
+  let sortKey = '', direction = 1;
+  document.querySelectorAll<HTMLButtonElement>('[data-sort]').forEach((button) => button.addEventListener('click', () => {
+    const key = button.dataset.sort!; direction = sortKey === key ? -direction : 1; sortKey = key;
+    const value = (row: typeof rows[number]) => key === 'purity' ? String(['未填', '低', '中', '高'].indexOf(row.purity)) : String((row as unknown as Record<string, unknown>)[key]);
+    const sorted = [...document.querySelectorAll<HTMLTableRowElement>('[data-target-row]')].sort((a, b) => direction * value(byKey.get(a.dataset.key!)!).localeCompare(value(byKey.get(b.dataset.key!)!), 'zh-CN', { numeric: true }) || byKey.get(a.dataset.key!)!.order - byKey.get(b.dataset.key!)!.order);
+    document.getElementById('target-table-body')!.append(...sorted);
+    document.querySelectorAll('[aria-sort]').forEach((th) => th.setAttribute('aria-sort', 'none'));
+    button.closest('th')!.setAttribute('aria-sort', direction === 1 ? 'ascending' : 'descending');
+  }));
+  document.querySelectorAll<HTMLButtonElement>('[data-star]').forEach((button) => {
+    const key = button.dataset.star!;
+    const paint = () => { button.setAttribute('aria-pressed', String(stars.has(key))); button.firstChild!.textContent = stars.has(key) ? '★ ' : '☆ '; };
+    button.addEventListener('click', () => { if (stars.has(key)) stars.delete(key); else stars.add(key); try { localStorage.setItem('kb-target-stars', JSON.stringify([...stars])); } catch { /* Remains usable in this tab. */ } paint(); update(); });
+    paint();
+  });
+  function revealTarget() {
+    let id;
+    try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    const target = id ? document.getElementById(id)?.closest<HTMLElement>('[data-target-card]') : null;
+    if (!target) return;
+    selects.forEach((select) => { select.value = ''; });
+    search.value = ''; company.checked = false; registered.checked = true; onlyStarred.checked = false; filters.theme = '';
+    const url = new URL(location.href); url.searchParams.set('view', 'cards'); history.replaceState(null, '', url);
+    setView('cards'); update(); target.scrollIntoView({ block: 'start' });
+  }
+  window.addEventListener('hashchange', revealTarget);
+  restoreFilters();
+  update();
+  revealTarget();
+</script>
+<style>
+  .advanced-filters { margin-top: 20px; font-size: 12px; color: var(--muted); }
+  .advanced-filters summary { cursor: pointer; padding: 10px 0; }
+  .advanced-filters[open] .filter-grid { margin-top: 10px; }
+  .target-primary-controls { display: flex; align-items: end; gap: 20px; flex-wrap: wrap; }
+  .target-primary-controls > label:first-child { width: 210px; }
+  .target-primary-controls .star-filter { padding-bottom: 9px; }
+  #theme-rotation-link { margin-left: auto; padding-bottom: 9px; font-size: 12px; }
+  .theme-question { font-size: 15px; font-family: var(--font-serif); padding-left: 14px; border-left: 2px solid var(--accent); }
+
+  .target-controls { margin: 24px 0 14px; padding: 18px; border: 1px solid var(--rule); border-radius: 7px; background: var(--bg-card); }
+  .search-row { display: flex; align-items: end; justify-content: space-between; gap: 16px; margin-bottom: 16px; }
+  .search-row label { width: min(100%, 450px); }
+  label { display: block; font-size: .75rem; color: var(--muted); }
+  select, input[type="search"] { display: block; width: 100%; min-width: 0; margin-top: 5px; padding: 8px; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg); color: var(--ink); font: inherit; }
+  .target-count { margin: 0; white-space: nowrap; color: var(--muted); font-size: .85rem; }
+  .target-count strong { font: 1.65rem Georgia, serif; color: var(--accent); }
+  .filter-grid { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; }
+  .filter-bottom { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; margin-top: 15px; }
+  button { font: inherit; color: var(--ink); cursor: pointer; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg-card); padding: 6px 12px; }
+  #reset-targets { margin-left: auto; font-size: .75rem; }
+  .view-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 10px; margin-block: 20px; }
+  .view-bar p { font-size: .72rem; color: var(--muted); margin: 0; }
+  .view-bar button { font-size: .82rem; }
+  button[aria-pressed="true"] { background: var(--accent); color: var(--bg-card); border-color: var(--accent); }
+  .target-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); align-items: start; gap: 20px; }
+  [hidden] { display: none !important; }
+  th button { padding: 0; border: 0; background: transparent; text-align: left; white-space: nowrap; }
+  .table-constraint { display: inline-block; margin-right: 7px; }
+  .market-matrix { width: max-content; min-width: 100%; }
+  .market-matrix th, .market-matrix td { min-width: 170px; max-width: 220px; vertical-align: top; }
+  .market-matrix th:first-child { min-width: 85px; position: sticky; left: 0; background: var(--bg-soft); z-index: 1; }
+  .matrix-chip { display: inline-block; border: 1px solid var(--rule); border-radius: 4px; background: var(--bg-soft); padding: 5px 8px; margin: 3px; font-size: .75rem; }
+  small { display: block; color: var(--muted); }
+  :global(.purity-label[data-purity="高"]), .matrix-chip[data-purity="高"] { color: var(--accent); background: color-mix(in srgb, var(--accent) 9%, var(--bg-card)); }
+  :global(.purity-label[data-purity="中"]), .matrix-chip[data-purity="中"] { color: var(--s3); background: color-mix(in srgb, var(--s3) 9%, var(--bg-card)); }
+  .matrix-chip[data-purity="低"] { color: var(--muted); }
+  :global(.target-card .ev) { border-radius: 3px; padding: 1px 5px; font-size: .7rem; background: var(--bg-soft); }
+  :global(.target-card [data-ev="事实"]) { color: var(--accent); }
+  :global(.target-card [data-ev="推断"]) { color: var(--s1); }
+  :global(.target-card [data-ev="共识"]) { color: var(--s3); }
+  @media (max-width: 1099px) { .target-grid { grid-template-columns: 1fr; } .filter-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+  @media (max-width: 600px) { .filter-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .target-controls { padding: 14px; } .search-row { flex-wrap: wrap; } .search-row label { width: 100%; } .filter-bottom { gap: 10px; } }
+</style>

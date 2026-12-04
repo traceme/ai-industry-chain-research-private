@@ -1,0 +1,76 @@
+{
+  "verifiedAt": "2026-10-18T09:24:41.424110+00:00",
+  "baseUrl": "http://172.16.22.239:4322",
+  "results": [
+    {
+      "route": "/",
+      "httpSuccess": true,
+      "servedSha256": "20ac0af26354a8f9f650b42f8e3e26284a4870c9f2f227cc60907085a0325f46",
+      "distSha256": "20ac0af26354a8f9f650b42f8e3e26284a4870c9f2f227cc60907085a0325f46",
+      "matches": true
+    },
+    {
+      "route": "/brief/",
+      "httpSuccess": true,
+      "servedSha256": "7e7f92a30199cd19a8bfa9b0f88355176e408cbd99a6475e6772260b4bd92f6f",
+      "distSha256": "7e7f92a30199cd19a8bfa9b0f88355176e408cbd99a6475e6772260b4bd92f6f",
+      "matches": true
+    },
+    {
+      "route": "/progress/",
+      "httpSuccess": true,
+      "servedSha256": "f68de8dd42aa14980d5a213df2359f146eca19b4f549fb3f1808da6efd8686d7",
+      "distSha256": "f68de8dd42aa14980d5a213df2359f146eca19b4f549fb3f1808da6efd8686d7",
+      "matches": true
+    },
+    {
+      "route": "/targets/",
+      "httpSuccess": true,
+      "servedSha256": "58395ad96daea8005eee7b79726efd37b7c383a35932adc8081716eba025331c",
+      "distSha256": "58395ad96daea8005eee7b79726efd37b7c383a35932adc8081716eba025331c",
+      "matches": true
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "httpSuccess": true,
+      "servedSha256": "6bf0486c3f39c640b79c81b556b83306e68e8a9381991bea5fee64c059218b23",
+      "distSha256": "6bf0486c3f39c640b79c81b556b83306e68e8a9381991bea5fee64c059218b23",
+      "matches": true
+    },
+    {
+      "route": "/signals/_focus-cards/",
+      "httpSuccess": true,
+      "servedSha256": "30fcd0078121db178e7d452698a4709c5c46ad47eb6f901fab5d27b68cb4fa90",
+      "distSha256": "30fcd0078121db178e7d452698a4709c5c46ad47eb6f901fab5d27b68cb4fa90",
+      "matches": true
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "httpSuccess": true,
+      "servedSha256": "9b2126a5eaa9de9e5ea80b6b95b24da8bc2eac0ee05f1c65491b1b754499c145",
+      "distSha256": "9b2126a5eaa9de9e5ea80b6b95b24da8bc2eac0ee05f1c65491b1b754499c145",
+      "matches": true
+    },
+    {
+      "route": "/reviews/2026-10-18-disclosure-checkpoints/",
+      "httpSuccess": true,
+      "servedSha256": "4dc7d736226d8705e614a741646216a61b472d3d4c8c641c1904f1794be91c09",
+      "distSha256": "4dc7d736226d8705e614a741646216a61b472d3d4c8c641c1904f1794be91c09",
+      "matches": true
+    },
+    {
+      "route": "/companies/3443-TW/",
+      "httpSuccess": true,
+      "servedSha256": "918813a06e9a62e1f34a01fd7b8f87935bf38ec6b576f1a712965de10019f078",
+      "distSha256": "918813a06e9a62e1f34a01fd7b8f87935bf38ec6b576f1a712965de10019f078",
+      "matches": true
+    },
+    {
+      "route": "/framework/",
+      "httpSuccess": true,
+      "servedSha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a",
+      "distSha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a",
+      "matches": true
+    }
+  ]
+}

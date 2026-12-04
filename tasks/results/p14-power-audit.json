@@ -1,0 +1,92 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T02:34:36.209633+00:00",
+  "status": "progress; published; goal remains active",
+  "validation": {
+    "sourceCapitalChecks": 24,
+    "newCashTimingTests": 8,
+    "sharedFinancialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 181,
+    "HTTPRoutes": 11,
+    "numericCellsMatched": 89,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "actualPagefindClick": true
+  },
+  "coverage": {
+    "operatingDCFCompanies": [
+      "2330-TW",
+      "267260-KS",
+      "298040-KS",
+      "3443-TW",
+      "3661-TW",
+      "6146-T",
+      "6920-T",
+      "ASML",
+      "AVGO",
+      "BESI-AS",
+      "CAMT",
+      "CDNS",
+      "MRVL",
+      "ONTO",
+      "SNPS"
+    ],
+    "assetCashConditionalCompanies": [
+      "CEG",
+      "NRG",
+      "TLN",
+      "VST"
+    ],
+    "groupBudgetCompanies": [
+      "600089-SS"
+    ],
+    "remainingCompanies": [
+      "APLD",
+      "WULF"
+    ],
+    "newFiniteWindows": 28,
+    "symbolicValuesNotClaimedAsPointFairValue": true
+  },
+  "evidence": [
+    "p14-power-source-recheck.json",
+    "p14-power-http.json",
+    "p14-power-forward-layout.json",
+    "p14-power-search.json"
+  ],
+  "logs": [
+    "/tmp/ai-chain-p14-power-model.log",
+    "/tmp/ai-chain-p14-power-tests.log",
+    "/tmp/ai-chain-p14-power-build.log"
+  ],
+  "hashes": {
+    "tasks/p14_power_cash.py": "b0be009140602c8c5408b9923fc8c6ac3beddd93a7bbad4b193aed6a1d4afb1c",
+    "tasks/test_p14_power_cash.py": "91b97d004db12ad41d93f24cf2a7e57efc9ce890a65e6d6b6a3dad3ffebc61d2",
+    "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+    "reviews/2026-10-19-power-asset-cash.md": "31fac86ae22f3754e1ccfb4448fa3dd876757cef28310d64ea12ace69d55edae",
+    "companies/CEG.md": "ea07d03c8fae4df4ec8f4b491010e469e9a38ec090721387003914a61e76b4ed",
+    "companies/NRG.md": "fb143ef6ab5041008364b6ed56a5064ebbf9d806a692a4c6112bfaf3f292b923",
+    "companies/TLN.md": "34669940f5162c1f6d84eb55cddd84f4b1676b3355336649158d3475ba96f2de",
+    "companies/VST.md": "b3972c567b1ea118563d14e60003ce77104df1db2b784693d9a285ad91d9cdd4",
+    "signals/_weekly-status.md": "cd900d319ea700162901c98639208419e1c7d69a111c5089d6f70eee9465a76d",
+    "signals/_valuation-readiness.md": "696743e9c9865482e933d0211d5f7dcce0083ce5909db54ecb7d2a571de7b326",
+    "watchlist.md": "ce8c4a2762646b946c48aac42cdbe676cff037dc66accefdba1bef6994e024a0",
+    "docs/BRIEF.md": "d8f8cc3b64ed9b3596e5f28f87d1e161813baa36d960d1ca2319608b74dd8f09",
+    "docs/PHASE.md": "a985f1e0979eae3096ee9680c75bb3edd0d085a7aec2b97802cd66c2b0a410f7",
+    "docs/NEXT-PHASE.md": "4d9d9f668e63ee10ca66ef127d13250da3b8e1da3f3119a74bad5b5bd3ed2e78"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": "Previous node verification and high-value closures retained; future actual scheduled results not fabricated. Additional CEG SNF claim identified in original H1 note, not represented as a new reporting period.",
+    "2_cards": "Nine six-field evidence cards retained; no new product-level reading invented.",
+    "3_cashValuation": "Four finite asset-cash expressions added; normalization delta, terminal net value, actual TLN assignment cash and capital U remain unknown. Fifteen operating DCFs, four asset-cash frames, one group budget; two projects and full normalized current valuation still incomplete.",
+    "4_status": "Homepage/targets/progress/brief share latest Markdown status, watchlist aligned, types explicit. Handoff updated with verification and remaining scope."
+  },
+  "previousGoalTurn": "progress: manufacturing/ASIC delivery; this turn adds four power cash models and CEG SNF claim; no blocker streak",
+  "legacyFullAcceptance": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "goalComplete": false
+}

@@ -1,0 +1,78 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T03:22:42.647954+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "f35e979cc80ad33b7171623785f4222f31ece5fa7d92fe986786a98da8d1c193"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "f881d117b9c241416c543661131d9afcfd03ee3292cdc86dc5b458b8fdce0080"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b2a2e1160180dbbf49527fe13d515fb1b2aa61af80ea192371b409e392df0828"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "344e0a380100e1ff70c27c5da77019d8284b1a143acb6061fb8734d92ddba809"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "618a1c741eaddf00b8c19e4fcb2489838c5a1d0474a965519151ef082d071676"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "13ae268e4e212a8acd5366bcd74e9654500f2801fdbd557e90142ec64b732729"
+    },
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a0f27c908e38f5d0ec1e4db03ee2adee85593d888241dc5180cd217ed1ed41cf"
+    },
+    {
+      "route": "/reviews/2026-10-19-cdns-lease-tax-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "56ec28a6c5ee4ea7aabdbde31abbf0286c9ed2753c4c84d6d64b1c187f1ac6af"
+    },
+    {
+      "route": "/reviews/2026-10-18-cdns-reinvestment-valuation/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "d3d72be532bd3906ea8f2a5418b7db02f7e4ddb112e498ae04fa0dbc6de9abf9"
+    },
+    {
+      "route": "/reviews/2026-10-18-cdns-capital-cash/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2cea880150371ef22c5004167d6bb3438969f42534c30fb6891411d1d5a906c3"
+    }
+  ],
+  "numericCellsMatched": 57,
+  "tableRows": [
+    3,
+    9,
+    5,
+    4
+  ],
+  "originalOperatingPathsUnchanged": 6,
+  "annualCashRowsUnchanged": 60,
+  "knownPrefixChangeBalancedByU": true,
+  "currentEquityValueUnknown": true,
+  "verificationNote": "Initial publication assertion used wrong equation text; corrected to actual old-U/new-U identity; no application change needed"
+}

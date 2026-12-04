@@ -1,0 +1,554 @@
+{
+  "date": "2026-10-21",
+  "checkedAtUtc": "2026-10-21T15:07:11.978059+00:00",
+  "status": "pass",
+  "scope": "覆盖缺口与迁移科学性审计及文档/展示更新的交付验收；不是产业预测准确率验收",
+  "baselineCommit": "60c832a0af843a46c9e7b7b8f4e96f50d60a0ad7",
+  "research": {
+    "finding": "条件迁移机制有依据，但现有五条路径未具备完整可评分约定，尚未做样本外检验",
+    "snapshot": {
+      "entries": 84,
+      "dossiers": 60,
+      "maps": 17,
+      "indicators": 307,
+      "indicatorStatuses": {
+        "有读数": 24,
+        "部分读数": 245,
+        "本周未取": 37,
+        "季度待发布": 1
+      },
+      "candidates": 19,
+      "current": 22,
+      "groups": [
+        {
+          "label": "到期待核对",
+          "count": 1
+        },
+        {
+          "label": "阶段变更记录",
+          "count": 33
+        },
+        {
+          "label": "观察窗到期未变",
+          "count": 0
+        },
+        {
+          "label": "被否定假说",
+          "count": 4
+        },
+        {
+          "label": "退出复核条件",
+          "count": 9
+        }
+      ],
+      "pairedDateDeviations": 0,
+      "cards": [
+        {
+          "label": "缓解中",
+          "count": 0,
+          "evaluationCount": 0
+        },
+        {
+          "label": "共识顶",
+          "count": 10,
+          "evaluationCount": 0
+        },
+        {
+          "label": "确认中",
+          "count": 12,
+          "evaluationCount": 0
+        },
+        {
+          "label": "接下来",
+          "count": 12,
+          "evaluationCount": 0
+        },
+        {
+          "label": "候选",
+          "count": 9,
+          "evaluationCount": 19
+        }
+      ],
+      "qualityReview": "2026-10-21-weekly-evidence-review",
+      "rejectedReview": "2026-10-21-weekly-evidence-review",
+      "companies": 22,
+      "targets": 292
+    },
+    "registeredHypotheses": 5,
+    "scoreableHypotheses": 0,
+    "newUnnumberedObservations": 2,
+    "newCIds": 0,
+    "readinessReviewDate": "2027-01-31",
+    "readinessDateIsIndustryForecast": false,
+    "frozenStagesGradesAccessAndHistoricalModels": true,
+    "nineCardCoreCompleteBaseline": "0/9，沿用此前周扫，未重新验收为齐备"
+  },
+  "tests": {
+    "commands": [
+      "cd site && npm test",
+      "cd site && npm run build",
+      "git diff --check"
+    ],
+    "unit": 151,
+    "pages": 51,
+    "builtPages": 211,
+    "indexedPages": 210,
+    "distCheck": "pass",
+    "http": {
+      "routes": [
+        {
+          "route": "/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "508764f8d8c8db31f426be1780fa1f6241c23e26eafced78b9c8eb17a9baa2c0"
+        },
+        {
+          "route": "/rotation/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "10de049ffce0f308b50040d7da458a2779e9fe3680e81d66d5b6c7404bf82a50"
+        },
+        {
+          "route": "/timeline/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "41c113f9520b210de69c90e3f19b11f9c8c9e351641e747e23b4a425ce06ee49"
+        },
+        {
+          "route": "/framework/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "6c2777a7af40142eb28c8af23a50c0f87c21e7a68b31e3d07f8e5e62d1513401"
+        },
+        {
+          "route": "/progress/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "f39deedd753fb251645ffc69f8e8145699a1d3c9fa32e5d156f9183141567074"
+        },
+        {
+          "route": "/targets/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "c4cca4192c869830772f2105ec0cbaf9ffb034372a42f5b4b186b6d7e92c30fa"
+        },
+        {
+          "route": "/brief/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "e38fb698973b0fb281945306514ca0d6302d0bda21ca2aecf1ad1e3e9d10ce9a"
+        },
+        {
+          "route": "/brief/slides/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "ac892dadcdc2531f2b3b262df6a5c8718590d958eec649cc4ac7f4f41e1272df"
+        },
+        {
+          "route": "/panel/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "e83dbc297a7b6ee2baa03398cd14d7dba98c918c7d9d8ee41c64df819f3ae90e"
+        },
+        {
+          "route": "/c/C17/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "263f0182552e66166911cc0d39e940fb3db1f3ba63dca0cd44dc089f75b6baea"
+        },
+        {
+          "route": "/reviews/2026-10-21-coverage-rotation-science-review/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "0e5c015257b757e81d12d33a6d009f0085b794874cb2fda04bfbc2174d4064ef"
+        },
+        {
+          "route": "/signals/_migration-hypotheses/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "e482dd90cf2afee2aa653dabc0da7bb1275db7474b3c6b855fb0f1b878aa5a67"
+        },
+        {
+          "route": "/map/04-半导体设备与材料/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "116d74f2369dd1a96c1da9d7a36a5c973c7309f58e904410de2fe0fb24da3797"
+        },
+        {
+          "route": "/map/14-AI运行软件/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "68f4dca626af087c39df7e41ee282e3320ed8fa351c7797f7b0d0836f362916b"
+        },
+        {
+          "route": "/search/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "debfe7ee279b495dabb5cbe4eb89b33a881c8781da5423777340ed98909eadb9"
+        }
+      ],
+      "internalTargetsAndAnchorsChecked": 126,
+      "brokenLinks": [],
+      "builtPages": 211,
+      "protection": {
+        "baselineCommit": "60c832a0af843a46c9e7b7b8f4e96f50d60a0ad7",
+        "trackedFilesCompared": 1849,
+        "changed": [],
+        "AGENTSSha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+        "newSignalsLedgerOnly": true
+      },
+      "finalHttpCheckedAtUtc": "2026-10-21T15:01:48.457782+00:00"
+    },
+    "browser": {
+      "method": "agent-browser独立session；原生主题按钮、主线筛选、两个新增入口及全文搜索点击",
+      "checks": [
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "theme": "light",
+          "rotation": {
+            "width": 1280,
+            "docWidth": 1280,
+            "theme": "light",
+            "banner": "阶段分组不代表已检验的迁移顺序。 五条条件路径已登记，均缺完整对象、基线或原始窗口，暂不评分。查看覆盖与方法复核及迁移假设账本。",
+            "source": "档案标记当前紧张 22 个（共识顶 + 确认中），并非全系统关键路径计算 · 阶段档案截至 2026-10-18 · 方法复核 2026-10-21 · 各卡条目可纵向滚动 · 层级矩阵 ↓ · 缓解时间轴 ↓",
+            "methodOverflows": false,
+            "linkHitTests": [
+              {
+                "text": "覆盖与方法复核",
+                "rects": 1,
+                "centerHitsLink": true
+              },
+              {
+                "text": "迁移假设账本",
+                "rects": 1,
+                "centerHitsLink": true
+              }
+            ]
+          },
+          "nativeReviewLink": {
+            "url": "/reviews/2026-10-21-coverage-rotation-science-review/",
+            "width": 1280,
+            "docWidth": 1280,
+            "title": "2026-10-21 覆盖盲区与卡点迁移科学性审计"
+          },
+          "nativeLedgerLink": {
+            "url": "/signals/_migration-hypotheses/",
+            "width": 1280,
+            "docWidth": 1280,
+            "hasBoundary": true,
+            "rows": 5
+          },
+          "screenshots": [
+            "tasks/results/coverage-rotation-2026-10-21/rotation-1280-light.png",
+            "tasks/results/coverage-rotation-2026-10-21/review-1280-light.png"
+          ]
+        },
+        {
+          "viewport": {
+            "width": 1280,
+            "height": 900
+          },
+          "theme": "dark",
+          "rotation": {
+            "width": 1280,
+            "docWidth": 1280,
+            "theme": "dark",
+            "banner": "阶段分组不代表已检验的迁移顺序。 五条条件路径已登记，均缺完整对象、基线或原始窗口，暂不评分。查看覆盖与方法复核及迁移假设账本。",
+            "source": "档案标记当前紧张 22 个（共识顶 + 确认中），并非全系统关键路径计算 · 阶段档案截至 2026-10-18 · 方法复核 2026-10-21 · 各卡条目可纵向滚动 · 层级矩阵 ↓ · 缓解时间轴 ↓",
+            "methodOverflows": false,
+            "linkHitTests": [
+              {
+                "text": "覆盖与方法复核",
+                "rects": 1,
+                "centerHitsLink": true
+              },
+              {
+                "text": "迁移假设账本",
+                "rects": 1,
+                "centerHitsLink": true
+              }
+            ]
+          },
+          "nativeReviewLink": {
+            "url": "/reviews/2026-10-21-coverage-rotation-science-review/",
+            "width": 1280,
+            "docWidth": 1280,
+            "title": "2026-10-21 覆盖盲区与卡点迁移科学性审计"
+          },
+          "nativeLedgerLink": {
+            "url": "/signals/_migration-hypotheses/",
+            "width": 1280,
+            "docWidth": 1280,
+            "hasBoundary": true,
+            "rows": 5
+          },
+          "screenshots": [
+            "tasks/results/coverage-rotation-2026-10-21/rotation-1280-dark.png",
+            "tasks/results/coverage-rotation-2026-10-21/review-1280-dark.png"
+          ]
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "theme": "light",
+          "rotation": {
+            "width": 390,
+            "docWidth": 390,
+            "theme": "light",
+            "banner": "阶段分组不代表已检验的迁移顺序。 五条条件路径已登记，均缺完整对象、基线或原始窗口，暂不评分。查看覆盖与方法复核及迁移假设账本。",
+            "source": "档案标记当前紧张 22 个（共识顶 + 确认中），并非全系统关键路径计算 · 阶段档案截至 2026-10-18 · 方法复核 2026-10-21 · 各卡条目可纵向滚动 · 层级矩阵 ↓ · 缓解时间轴 ↓",
+            "methodOverflows": false,
+            "linkHitTests": [
+              {
+                "text": "覆盖与方法复核",
+                "rects": 1,
+                "centerHitsLink": true
+              },
+              {
+                "text": "迁移假设账本",
+                "rects": 1,
+                "centerHitsLink": true
+              }
+            ]
+          },
+          "nativeReviewLink": {
+            "url": "/reviews/2026-10-21-coverage-rotation-science-review/",
+            "width": 390,
+            "docWidth": 390,
+            "title": "2026-10-21 覆盖盲区与卡点迁移科学性审计"
+          },
+          "nativeLedgerLink": {
+            "url": "/signals/_migration-hypotheses/",
+            "width": 390,
+            "docWidth": 390,
+            "hasBoundary": true,
+            "rows": 5
+          },
+          "screenshots": [
+            "tasks/results/coverage-rotation-2026-10-21/rotation-390-light.png",
+            "tasks/results/coverage-rotation-2026-10-21/review-390-light.png"
+          ]
+        },
+        {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "theme": "dark",
+          "rotation": {
+            "width": 390,
+            "docWidth": 390,
+            "theme": "dark",
+            "banner": "阶段分组不代表已检验的迁移顺序。 五条条件路径已登记，均缺完整对象、基线或原始窗口，暂不评分。查看覆盖与方法复核及迁移假设账本。",
+            "source": "档案标记当前紧张 22 个（共识顶 + 确认中），并非全系统关键路径计算 · 阶段档案截至 2026-10-18 · 方法复核 2026-10-21 · 各卡条目可纵向滚动 · 层级矩阵 ↓ · 缓解时间轴 ↓",
+            "methodOverflows": false,
+            "linkHitTests": [
+              {
+                "text": "覆盖与方法复核",
+                "rects": 1,
+                "centerHitsLink": true
+              },
+              {
+                "text": "迁移假设账本",
+                "rects": 1,
+                "centerHitsLink": true
+              }
+            ]
+          },
+          "nativeReviewLink": {
+            "url": "/reviews/2026-10-21-coverage-rotation-science-review/",
+            "width": 390,
+            "docWidth": 390,
+            "title": "2026-10-21 覆盖盲区与卡点迁移科学性审计"
+          },
+          "nativeLedgerLink": {
+            "url": "/signals/_migration-hypotheses/",
+            "width": 390,
+            "docWidth": 390,
+            "hasBoundary": true,
+            "rows": 5
+          },
+          "screenshots": [
+            "tasks/results/coverage-rotation-2026-10-21/rotation-390-dark.png",
+            "tasks/results/coverage-rotation-2026-10-21/review-390-dark.png"
+          ]
+        }
+      ],
+      "scenarioFilter": {
+        "visible": [
+          "optics"
+        ],
+        "pressed": "true"
+      },
+      "search": [
+        {
+          "query": "迁移假设账本",
+          "results": [
+            {
+              "title": "卡点迁移假设账本",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "五条路径与不可评分原因",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "资料充分性复查",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "原始来源与验证范围",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "2026-10-21 覆盖盲区与卡点迁移科学性审计",
+              "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+            },
+            {
+              "title": "4. 现有轮动到底科学到哪一步",
+              "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+            },
+            {
+              "title": "6. 把假设变成可检验记录",
+              "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+            },
+            {
+              "title": "8. 对项目的具体改动与验证边界",
+              "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+            },
+            {
+              "title": "17 资金、合同与交付",
+              "path": "/map/17-%E8%B5%84%E9%87%91%E5%90%88%E5%90%8C%E4%B8%8E%E4%BA%A4%E4%BB%98/"
+            },
+            {
+              "title": "迁移逻辑（推断）",
+              "path": "/map/17-%E8%B5%84%E9%87%91%E5%90%88%E5%90%8C%E4%B8%8E%E4%BA%A4%E4%BB%98/"
+            },
+            {
+              "title": "2026-10-10 补记",
+              "path": "/map/17-%E8%B5%84%E9%87%91%E5%90%88%E5%90%8C%E4%B8%8E%E4%BA%A4%E4%BB%98/"
+            },
+            {
+              "title": "变更日志",
+              "path": "/map/17-%E8%B5%84%E9%87%91%E5%90%88%E5%90%8C%E4%B8%8E%E4%BA%A4%E4%BB%98/"
+            },
+            {
+              "title": "11 模型与应用：付费任务到有效算力",
+              "path": "/map/11-%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%BA%94%E7%94%A8-%E9%9C%80%E6%B1%82%E4%BE%A7%E6%8C%87%E6%A0%87/"
+            },
+            {
+              "title": "缺口指标（待登记候选）",
+              "path": "/map/11-%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%BA%94%E7%94%A8-%E9%9C%80%E6%B1%82%E4%BE%A7%E6%8C%87%E6%A0%87/"
+            },
+            {
+              "title": "迁移逻辑（推断）",
+              "path": "/map/11-%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%BA%94%E7%94%A8-%E9%9C%80%E6%B1%82%E4%BE%A7%E6%8C%87%E6%A0%87/"
+            },
+            {
+              "title": "变更日志",
+              "path": "/map/11-%E6%A8%A1%E5%9E%8B%E4%B8%8E%E5%BA%94%E7%94%A8-%E9%9C%80%E6%B1%82%E4%BE%A7%E6%8C%87%E6%A0%87/"
+            },
+            {
+              "title": "复盘 2026-10-10（Phase 4 深研）",
+              "path": "/reviews/2026-10-10-phase4/"
+            },
+            {
+              "title": "与上次相比变化了什么",
+              "path": "/reviews/2026-10-10-phase4/"
+            },
+            {
+              "title": "研究质量指标",
+              "path": "/reviews/2026-10-10-phase4/"
+            },
+            {
+              "title": "下次要核验的事",
+              "path": "/reviews/2026-10-10-phase4/"
+            }
+          ],
+          "clickedPath": "/signals/_migration-hypotheses/"
+        },
+        {
+          "query": "科学性审计",
+          "results": [
+            {
+              "title": "2026-10-21 覆盖盲区与卡点迁移科学性审计",
+              "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+            },
+            {
+              "title": "2. 哪些遗漏值得认真补",
+              "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+            },
+            {
+              "title": "4. 现有轮动到底科学到哪一步",
+              "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+            },
+            {
+              "title": "五条既有路径的逐条审计",
+              "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+            },
+            {
+              "title": "候选评估与复盘",
+              "path": "/reviews/"
+            },
+            {
+              "title": "卡点迁移假设账本",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "五条路径与不可评分原因",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "资料充分性复查",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "原始来源与验证范围",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "从建账，到持续复盘。",
+              "path": "/progress/"
+            },
+            {
+              "title": "研究质量指标",
+              "path": "/progress/"
+            },
+            {
+              "title": "退出复核条件原文 9 条",
+              "path": "/progress/"
+            },
+            {
+              "title": "8. Phase 1 执行记录",
+              "path": "/progress/"
+            }
+          ],
+          "clickedPath": "/reviews/2026-10-21-coverage-rotation-science-review/"
+        }
+      ]
+    }
+  },
+  "fixedDuringVerification": [
+    "候选账本新增两行后，真实库数量断言17更新为19；原全部测试仍通过",
+    "手机新增账本链接换行导致包围框中心落在非链接文字；改为inline-block，四组主题/视口中心命中和原生点击通过"
+  ],
+  "knownLimits": [
+    "客户采购净价、合格良率及集群作业日志未全部公开；技术必要性不证明经济租",
+    "五条路径的对象、基线、阈值或原始窗口未齐，不输出命中率或概率",
+    "本轮未重跑P16打印、未恢复P14估值，也未新增全量307项扫描",
+    "Pagefind中文分词影响召回：连续短语“覆盖盲区”未直接召回报告；“科学性审计”与“迁移假设账本”两项检索及结果点击通过"
+  ],
+  "primaryEvidence": "tasks/results/coverage-rotation-2026-10-21-evidence.json",
+  "review": "reviews/2026-10-21-coverage-rotation-science-review.md",
+  "overview": "docs/PROJECT-OVERVIEW.md",
+  "repository": {
+    "name": "traceme/ai-industry-chain-research",
+    "visibilityVerified": "private",
+    "noGeneratedDistOrDependenciesAdded": true
+  }
+}

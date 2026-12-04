@@ -1,0 +1,112 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESI客户分类与机型验证阶段",
+        "混合键合客户分类对照",
+        "3300 HYBRID N50",
+        "其他19家"
+      ],
+      "sha256": "84af30549dc4625fd7d028ca7ef6d689b9e6b9fa08ea91a55a89be699518ca70"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESI分类采用与研发阶段",
+        "冲突保留"
+      ],
+      "sha256": "8af41ffd3615e082f197e618b0e11afa51a999d686976832c0051af7aaed9193"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESI客户分类与机型阶段",
+        "50nm"
+      ],
+      "sha256": "dbdd768c05072fc893b8a63f216174177a9718aafe7dd922b02916a776b58416"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十二批补核",
+        "研发3"
+      ],
+      "sha256": "f39622c4f6b5d7a5dbf0b833558960c623c5dc47c3f138aea78b5f9c6a286d1a"
+    },
+    {
+      "route": "/reviews/2026-10-16-p13-acceptance-gaps/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十二批补核",
+        "18/15冲突"
+      ],
+      "sha256": "7a89b3439b1736226106fe228a2fe3e5e731e07955fb171fedaea3a6f44c86b3"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十二批"
+      ],
+      "sha256": "d73c69225a1054e80793770723eaaedde7442692d3e2c434a3f00a6afacd58d2"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十二批"
+      ],
+      "sha256": "697fbe00030546bf31d85c01829f56ed1c6e88b6e618cf9091d79de6be51ea00"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十二批",
+        "0／22"
+      ],
+      "sha256": "711e9954d7cfe211185c81c619ff50c6d20c043124ce519c150985514fdf4742"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "4d77383e97ea462d651a5c1d116a511b372bf8c5f1364cea9f85065385b9ce61"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    }
+  ]
+}

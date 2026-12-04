@@ -1,0 +1,86 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sha256": "94ce30039c708dae49e85e8ffe14a00c4ec60f57d67845ef0ccb2b3a8b6432eb",
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true
+    },
+    {
+      "route": "/c/C01/",
+      "status": 200,
+      "sha256": "8d3379f223a846b5e0458cf8cfd0908de2fcfd67335c23db918cd625bfec7401",
+      "matchesDist": true,
+      "term": "Helion",
+      "termFound": true
+    },
+    {
+      "route": "/c/C12/",
+      "status": 200,
+      "sha256": "7d0d4ec2fa3af2c00145cdb7e83900285257d3f94cf45d41e0c9a1700da6c0f0",
+      "matchesDist": true,
+      "term": "封装原始口径补核",
+      "termFound": true
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "sha256": "2666f96a3be4b20d7c8818e8a07b191ac22199cd2a6d789c1255574c24640461",
+      "matchesDist": true,
+      "term": "累计37行",
+      "termFound": true
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sha256": "3f6de60b30d22a460b675b8a9ff7d8b7194cedab1302cded1c9eee2f3450aad2",
+      "matchesDist": true,
+      "term": "第八批",
+      "termFound": true
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "sha256": "42832d0d2e36ae18f9eeb87d7bf06b85b31651cfd1801cd6e2512e0162803663",
+      "matchesDist": true,
+      "term": "2026-10-09",
+      "termFound": true
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c",
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sha256": "a80a90fff43ed1733144db9ba68d60acc1b7538ef38317773bc9858f41d22c37",
+      "matchesDist": true,
+      "term": "SNPS",
+      "termFound": true
+    },
+    {
+      "route": "/companies/SNPS/",
+      "status": 200,
+      "sha256": "fbdbc39f91564a9c7542340173bdd5b643217d2884ba6fb8b4e804e50bc6fed7",
+      "matchesDist": true,
+      "term": "2,747.706",
+      "termFound": true
+    },
+    {
+      "route": "/companies/CEG/",
+      "status": 200,
+      "sha256": "9ad8bf7b93fa71081b484d008e41b7430d93a5893c960e793f12603d46c84517",
+      "matchesDist": true,
+      "term": "3.45%",
+      "termFound": true
+    }
+  ]
+}

@@ -1,0 +1,189 @@
+{
+  "asOf": "2026-10-16",
+  "verifiedAtUTC": "2026-10-16T15:02:16.988423+00:00",
+  "passed": true,
+  "kind": "等待外部证据状态同步，非新增研究批次",
+  "unitTests": 130,
+  "pageChecks": 44,
+  "builtPages": 168,
+  "http": [
+    {
+      "route": "/brief/",
+      "sha256": "98efce8f0e1ef7f20f99774743b7648c4a27afce6104cf0cb21577446623b267",
+      "terms": [
+        "当前执行状态",
+        "当前等待客户/项目验收与实收",
+        "0/22"
+      ],
+      "matchesBuild": true
+    },
+    {
+      "route": "/progress/",
+      "sha256": "2eac9473ce5a392b57bc2448118fd7ca2c64d31d0549e9abe6f953319a71889c",
+      "terms": [
+        "等待外部证据",
+        "第114批"
+      ],
+      "matchesBuild": true
+    },
+    {
+      "route": "/panel/",
+      "sha256": "a45b78fbe773f61000491e891d998b4d8c7b82fd09eeb9d6d9bbb56ed9227558",
+      "terms": [
+        "本周"
+      ],
+      "matchesBuild": true
+    },
+    {
+      "route": "/framework/",
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a",
+      "terms": [
+        "研究主线"
+      ],
+      "matchesBuild": true
+    },
+    {
+      "route": "/targets/",
+      "sha256": "77ba3692a5e608ee53233ccaf8f5b1c682d0cc2e39e8d98710dcf9ab6a04f518",
+      "terms": [
+        "标的"
+      ],
+      "matchesBuild": true
+    },
+    {
+      "route": "/rotation/",
+      "sha256": "07a9751ffb819607dd2bbdfe6ed1d3f91d84bcc818f9bb8a51548ee7d242b7ec",
+      "terms": [
+        "轮动"
+      ],
+      "matchesBuild": true
+    },
+    {
+      "route": "/search/",
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42",
+      "terms": [
+        "搜索"
+      ],
+      "matchesBuild": true
+    },
+    {
+      "route": "/c/C32/",
+      "sha256": "467c2f6395c10ad99b94ac391eba8ffb735face33d31b465a67f55f6c511b3f5",
+      "terms": [
+        "合同负债不等于已收保证金"
+      ],
+      "matchesBuild": true
+    }
+  ],
+  "search": {
+    "query": "连续三轮复核",
+    "method": "Pagefind原生输入、结果链接实际点击",
+    "results": [
+      {
+        "text": "重点跟踪连续证据账本",
+        "href": "/signals/_evidence-series/"
+      },
+      {
+        "text": "C68：Cadence三季可比披露与有机口径缺口",
+        "href": "/signals/_evidence-series/#c68cadence%E4%B8%89%E5%AD%A3%E5%8F%AF%E6%AF%94%E6%8A%AB%E9%9C%B2%E4%B8%8E%E6%9C%89%E6%9C%BA%E5%8F%A3%E5%BE%84%E7%BC%BA%E5%8F%A3"
+      },
+      {
+        "text": "C52：四家电力公司的三期现金",
+        "href": "/signals/_evidence-series/#c52%E5%9B%9B%E5%AE%B6%E7%94%B5%E5%8A%9B%E5%85%AC%E5%8F%B8%E7%9A%84%E4%B8%89%E6%9C%9F%E7%8E%B0%E9%87%91"
+      },
+      {
+        "text": "C49：2026-10-16 Santa Clara客户付款与采购边界",
+        "href": "/signals/_evidence-series/#c492026-10-16-santa-clara%E5%AE%A2%E6%88%B7%E4%BB%98%E6%AC%BE%E4%B8%8E%E9%87%87%E8%B4%AD%E8%BE%B9%E7%95%8C"
+      },
+      {
+        "text": "AI 产业链卡点研究",
+        "href": "/brief/"
+      },
+      {
+        "text": "预计缓解卡点 · 缩略演化图",
+        "href": "/brief/#brief-chart"
+      },
+      {
+        "text": "当前执行状态",
+        "href": "/brief/#%E5%BD%93%E5%89%8D%E6%89%A7%E8%A1%8C%E7%8A%B6%E6%80%81"
+      },
+      {
+        "text": "本轮更新进度",
+        "href": "/brief/#%E6%9C%AC%E8%BD%AE%E6%9B%B4%E6%96%B0%E8%BF%9B%E5%BA%A6"
+      },
+      {
+        "text": "卡点轮动",
+        "href": "/rotation/"
+      },
+      {
+        "text": "沿供给变化，追踪下一处约束",
+        "href": "/rotation/#rotation-questions"
+      },
+      {
+        "text": "主线的验证与反证",
+        "href": "/rotation/#research-scenarios"
+      },
+      {
+        "text": "缓解时间轴",
+        "href": "/rotation/#relief-timeline"
+      },
+      {
+        "text": "重型燃气轮机",
+        "href": "/c/C48/"
+      },
+      {
+        "text": "预付款、资产处置与经营现金分列",
+        "href": "/c/C48/#%E9%A2%84%E4%BB%98%E6%AC%BE%E8%B5%84%E4%BA%A7%E5%A4%84%E7%BD%AE%E4%B8%8E%E7%BB%8F%E8%90%A5%E7%8E%B0%E9%87%91%E5%88%86%E5%88%97"
+      },
+      {
+        "text": "天然气机组三期：燃气轮机与蒸汽部分分列",
+        "href": "/c/C48/#%E5%A4%A9%E7%84%B6%E6%B0%94%E6%9C%BA%E7%BB%84%E4%B8%89%E6%9C%9F%E7%87%83%E6%B0%94%E8%BD%AE%E6%9C%BA%E4%B8%8E%E8%92%B8%E6%B1%BD%E9%83%A8%E5%88%86%E5%88%86%E5%88%97"
+      },
+      {
+        "text": "变更日志",
+        "href": "/c/C48/#%E5%8F%98%E6%9B%B4%E6%97%A5%E5%BF%97"
+      },
+      {
+        "text": "领先指标扫描清单",
+        "href": "/signals/_scan-list/"
+      },
+      {
+        "text": "Phase 4 追加扫描口径（2026-10-10）",
+        "href": "/signals/_scan-list/#phase-4-%E8%BF%BD%E5%8A%A0%E6%89%AB%E6%8F%8F%E5%8F%A3%E5%BE%842026-10-10"
+      },
+      {
+        "text": "R5 候选处置追加观察（2026-10-10）",
+        "href": "/signals/_scan-list/#r5-%E5%80%99%E9%80%89%E5%A4%84%E7%BD%AE%E8%BF%BD%E5%8A%A0%E8%A7%82%E5%AF%9F2026-10-10"
+      },
+      {
+        "text": "变更日志",
+        "href": "/signals/_scan-list/#%E5%8F%98%E6%9B%B4%E6%97%A5%E5%BF%97"
+      }
+    ],
+    "destination": {
+      "url": "http://172.16.22.239:4322/brief/#%E5%BD%93%E5%89%8D%E6%89%A7%E8%A1%8C%E7%8A%B6%E6%80%81",
+      "heading": "当前执行状态",
+      "notice": "截至2026-10-16，原四项任务范围不变。本轮扫描已验收，九项核心完整0/9、公司完整0/22；缺口逐项保留。连续三轮复核未取得关闭关键缺口的新实绩或完整财务输入，当前等待客户/项目验收与实收、正式财报或更正、存托及流动性明细。已取得资料支持的现金桥与条件估值已计算，不能以假设、集团代理或重复访问补齐事实。"
+    }
+  },
+  "logs": {
+    "/tmp/ai-chain-p13-20261015/dependency-status-test.log": "1d2117f2a0eb7be4aae0621f0e99e3d36e94998671fda80fe804d34855ba6d24",
+    "/tmp/ai-chain-p13-20261015/dependency-status-build.log": "e65c48aaca8f4ae842af48a5abf8c3b953bbb1b6b2f284f2e742341bd62f5c73"
+  },
+  "files": {
+    "docs/PHASE.md": "2cedfe0f05afae55af771f1f2c7c018f4ac1b87b319461b3e3fee43bf99057a1",
+    "docs/NEXT-PHASE.md": "200b0fdaa7279c733a9c82c2f468a9d3c9963c9639207856464e90f5455f8545",
+    "docs/BRIEF.md": "dba0f1d7dac02f071269eae6619bb2cd570aa6bda148eab32226a45f37ec1d32",
+    "handoff.md": "7b9df4037642d6484b40b654e486a48377ac0b32881139053c5e55c6c7ff6c7b",
+    "tasks/results/p13-acceptance-gaps.json": "f10494641a3a8f8ac9fd64d2ee58782551caa2edb56cb54d752616fdcd83ecd7",
+    "tasks/results/p13-external-dependency-audit.json": "74eb79160d89def86700a554840f1f567316c2d9b20310bbd574abf1fd957785"
+  },
+  "previousResearchPublication": "tasks/results/p13-114th-batch-final-build.json",
+  "researchContentUnchanged": true,
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalStatus": "blocked",
+  "goalComplete": false,
+  "consecutiveNoMaterialProgressTurns": 3,
+  "note": "首个HTTP断言误要求BRIEF正文出现仅写在文件前言的状态短语；已按实际渲染章节与等待说明核对，正文未因检查改动。仅状态文本变更，无网站代码或研究数字变更。"
+}

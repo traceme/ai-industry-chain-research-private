@@ -1,0 +1,114 @@
+{
+  "asOf": "2026-10-16",
+  "passed": true,
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "2026-10-15"
+      ],
+      "sha256": "eca773c6218b4c045a0203ef7a1bbd17c9ae081a611e30cbccffe1cc098e04b5"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本",
+        "22家公司均有局部更新",
+        "暂停用未重述旧同比"
+      ],
+      "sha256": "522af4cbc6dfa32b52de91ebeb25b8e7e6e3461e9ad1b2eaf37f90ea60af2cae"
+    },
+    {
+      "route": "/signals/2026-10-15-scan-a/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "证据截止2026-10-16",
+        "保留：C01-1",
+        "T7：触发"
+      ],
+      "sha256": "c138c509ed066e37108d7fd0ab15b5335f54ca6e5c32b69f6cf56a13f74f5698"
+    },
+    {
+      "route": "/signals/2026-10-15-scan-b/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "证据截止2026-10-16",
+        "保留：C43-3",
+        "全库立即复核事项统一登记"
+      ],
+      "sha256": "b81366cb9772025d84d45f13cec1afb9848557f1a47ee3c496412be442d70132"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "九项核心证据验收",
+        "完整验收0家"
+      ],
+      "sha256": "55b1bccc9ee92cc878c984dff5eeedca5513b6ea7f8be2554310dea47bbd27b0"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "234项应取均已人工审阅"
+      ],
+      "sha256": "c61606a2f6c3927a331f67cb04cdec4b63b9cd41e11b75fae29908e309cecc25"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "2026-10-16"
+      ],
+      "sha256": "9d7f47a66447e50d20ccd7be9e4e86b34d29f9e1b3a90ab23766fc257cbe7ec0"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十一批"
+      ],
+      "sha256": "5464e9fac84c693bac657c8a49f500e435712deafd6b6c7ffbb8360766764b13"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "2026-10-15",
+        "本轮完整验收0／22",
+        "22／22具备段落"
+      ],
+      "sha256": "0ed41fad13ad020594e81ea1458f084e0f698f05941aac16e4e7d01742e94af1"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

@@ -1,0 +1,593 @@
+{
+  "asOf": "2026-10-16",
+  "scope": [
+    "D02-3",
+    "D02-4",
+    "D02-5",
+    "D02-6",
+    "D02-7",
+    "D02-8",
+    "D02-9",
+    "D02-16",
+    "D02-17"
+  ],
+  "updates": {
+    "D02-3": {
+      "reading": "【定义已核；生产未取】vLLM v0.31.0分列ttft/client_queue_time/e2el_including_client_queue，默认P99；SGLang非流式TTFT等于总延迟，不与流式混接。缺固定负载中位/尾部生产记录。 来源：https://docs.vllm.ai/en/stable/cli/bench/serve/；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无生产观测期",
+      "status": "本周未取",
+      "review": "核计时边界与非流式例外，定义不升级生产读数"
+    },
+    "D02-4": {
+      "reading": "【定义已核；生产未取】SGLang TPOT=(latency−ttft)/(tokens−1)，ITL为逐Token间隔；输出≤1应单列排除TPOT，失败/重试保留成本分母。缺逐请求明细。 来源：https://docs.sglang.io/docs/developer_guide/bench_serving；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无生产观测期",
+      "status": "本周未取",
+      "review": "补TPOT/ITL不可互换及短输出边界，未填性能值"
+    },
+    "D02-5": {
+      "reading": "【定义已核；生产未取】SGLang报告并发=请求耗时合计/墙钟；并发上限、request-rate、排队及调度Token批分列。vLLM限并发可使实际到达低于设置值；无生产排队/批量记录。 来源：https://docs.sglang.io/docs/developer_guide/bench_serving；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无生产观测期",
+      "status": "本周未取",
+      "review": "区分实测平均并发/配置上限/调度批次，维持未取"
+    },
+    "D02-6": {
+      "reading": "【历史配置】2025-10-09 InferenceMAX输入/输出1024/1024、1024/8192、8192/1024，输入取设定80—100%、随机序列避缓存；当前AgentX多轮另档，不能拼旧序列。生产上下文/共享前缀未取。 来源：https://inferencex.semianalysis.com/blog/inferencemax-open-source-inference-benchmarking；详见连续证据账本第三十二批。",
+      "date": "历史方法2025-10-09；新方法访问2026-10-16",
+      "status": "部分读数",
+      "review": "补摘要配置和输入分布，历史随机单轮与当前AgentX隔离"
+    },
+    "D02-7": {
+      "reading": "【规则已核；有效吞吐未取】MLPerf分Server/Interactive与Offline、质量/时延及可售状态；vLLM goodput时延目标不替代质量门槛。缺同次合格输出和全部分配GPU秒，不能用榜单Token/s替代。 来源：https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc；详见连续证据账本第三十二批。",
+      "date": "2026-10-16规则快照；无生产观测期",
+      "status": "本周未取",
+      "review": "补质量/场景可比规则，未把基准阈值当实测吞吐"
+    },
+    "D02-8": {
+      "reading": "【报价代理】Together H100专用推理按需5.49、GPU集群按需3.99/可抢占1.99美元/GPU小时；B200对应8.99/8.19/4.09。区域/质量SLA及CPU存储网络全成本缺，由未取改部分；历史TCO非实付。 来源：https://www.together.ai/pricing；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；报价生效日未知",
+      "status": "部分读数",
+      "review": "补明确产品租价，未完成同质量任务总成本；不能把产品差当时间降价"
+    },
+    "D02-9": {
+      "reading": "【方法已核；成本未取】MLPerf E2E-RAG首版Offline分别报摄入文档/s、问答任务/s；质量/输出长度门槛不提供美元/成功任务。缺同次全链路成本和合格成功数，失败重试不能漏。 来源：https://mlcommons.org/2026/08/endtoend-inference/；详见连续证据账本第三十二批。",
+      "date": "v6.1发布2026-09-16；访问10-16；无实际成本期",
+      "status": "本周未取",
+      "review": "基准链路扩至检索/重排/多模型，实际成功任务成本缺口保留"
+    },
+    "D02-16": {
+      "reading": "【报价查新；毛利未取】Together PTU计算器按24/7约43800分钟/月与商业模型挂牌价比较，默认输出非客户实绩。无账户实收及模型/基础设施/检索/工具成本，不能推算实现毛利。 来源：https://www.together.ai/pricing；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无实现毛利期",
+      "status": "本周未取",
+      "review": "查原价目表及模拟边界，没有用报价差构造实际利润"
+    },
+    "D02-17": {
+      "reading": "【商业条款已核；收费权未取】Baseten Basic平台费0/月但计算按量，Pro/Enterprise可议价、自托管及定制SLA；Together多产品单列。无同客续约/折后价/迁移投入/扣算力贡献利润。 来源：https://www.baseten.co/pricing/；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无客户续约观测期",
+      "status": "本周未取",
+      "review": "区分可收费产品与收费权证据，客户标识不当续费"
+    }
+  },
+  "sources": [
+    {
+      "key": "vllm-serve",
+      "url": "https://docs.vllm.ai/en/stable/cli/bench/serve/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-vllm-serve.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "3725f8c736756e636b6275dcd50e2be110217d80b1dba795d1a2bc3d8520c04c",
+      "bytes": 19775,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "vllm-bench",
+      "url": "https://docs.vllm.ai/en/stable/benchmarking/cli/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-vllm-bench.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f8d5580091223d662665018f877695410262a5879b45dbbe86a21fbf518a16aa",
+      "bytes": 6099,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "sglang-bench",
+      "url": "https://docs.sglang.io/docs/developer_guide/bench_serving",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-sglang-bench.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "46c3af82517d4dc8d6019974de57402b1f7f1e33a9dbbfd50dd2e1c33ff21da2",
+      "bytes": 13670,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "inferencex-repo",
+      "url": "https://github.com/SemiAnalysisAI/InferenceX",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-inferencex-repo.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1df7daf8db1afd1ed647bb1a63be46f8081def7bf21257c9806d70344ddd01a6",
+      "bytes": 12946,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "inferencex-blog",
+      "url": "https://inferencex.semianalysis.com/blog/inferencemax-open-source-inference-benchmarking",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-inferencex-blog.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "92e8d3c3f9141479872658b467ed9771e0bd023d467f6a9a5844af95bba38f89",
+      "bytes": 72383,
+      "publicationDate": "2025-10-09",
+      "reportPeriod": "历史InferenceMAX v1方法，不是本周实测",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "mlperf-data",
+      "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-mlperf-data.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "67912d0d5128e163d3d7e74f1e1febfe32cac251afb5600af3808e39aca06e19",
+      "bytes": 5369,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "mlperf-v61",
+      "url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-mlperf-v61.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "10518dab639969510b4c7d6832843b2eccc8ea391b3022f6d5ca4d834ca39a7a",
+      "bytes": 10412,
+      "publicationDate": "2026-09-16",
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "inferencex",
+      "url": "https://inferencex.com/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-inferencex.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "00f4116ac0759e81e3da31f177c2970dd7f75399d13a0da2e13283c4071c2914",
+      "bytes": 1476,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "together",
+      "url": "https://www.together.ai/pricing",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-together.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "61f4dce8fecf73d387e9c0b071e85e45f8749516a0a051552374be5f302b97e4",
+      "bytes": 27487,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "baseten",
+      "url": "https://www.baseten.co/pricing/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-baseten.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "363ff68ffcad0e4eff38ea91e8fa069e92b2a619712d3971c22dd6ef2f09faa7",
+      "bytes": 56609,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "mlperf-rules",
+      "url": "https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-mlperf-rules.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "eb79d3797ce0a2d43df6111b4e0aee120816917d0c42747c7f8bd1224b013bf1",
+      "bytes": 94758,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "mlperf-rag",
+      "url": "https://mlcommons.org/2026/08/endtoend-inference/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-mlperf-rag.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9617dc2e31238a51b68d32a8f9444c9a3fc75d3c6c354b146aaac21e0fb479ec",
+      "bytes": 19111,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    },
+    {
+      "key": "agentx-standalone",
+      "url": "https://github.com/SemiAnalysisAI/InferenceX/blob/main/inferencex-e2e/docs/agentx-standalone.md",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-agentx-standalone.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a7dc62396ccb8f3b94570e99edc05c209aeff147584e085728e94886a7db4e01",
+      "bytes": 3134,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16读取的定义/报价/基准范围；非生产实绩",
+      "claimNature": "作者原始基准方法/规则/供应商报价，各段分列",
+      "independence": "一手文档；同项目不同入口不算独立验证"
+    }
+  ],
+  "sourceDocumentCount": 13,
+  "attempts": [
+    {
+      "key": "vllm-serve",
+      "url": "https://docs.vllm.ai/en/stable/cli/bench/serve/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-vllm-serve.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "3725f8c736756e636b6275dcd50e2be110217d80b1dba795d1a2bc3d8520c04c",
+      "bytes": 19775
+    },
+    {
+      "key": "vllm-bench",
+      "url": "https://docs.vllm.ai/en/stable/benchmarking/cli/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-vllm-bench.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f8d5580091223d662665018f877695410262a5879b45dbbe86a21fbf518a16aa",
+      "bytes": 6099
+    },
+    {
+      "key": "sglang-bench",
+      "url": "https://docs.sglang.io/docs/developer_guide/bench_serving",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-sglang-bench.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "46c3af82517d4dc8d6019974de57402b1f7f1e33a9dbbfd50dd2e1c33ff21da2",
+      "bytes": 13670
+    },
+    {
+      "key": "inferencex-repo",
+      "url": "https://github.com/SemiAnalysisAI/InferenceX",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-inferencex-repo.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1df7daf8db1afd1ed647bb1a63be46f8081def7bf21257c9806d70344ddd01a6",
+      "bytes": 12946
+    },
+    {
+      "key": "inferencex-blog",
+      "url": "https://inferencex.semianalysis.com/blog/inferencemax-open-source-inference-benchmarking",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-inferencex-blog.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "92e8d3c3f9141479872658b467ed9771e0bd023d467f6a9a5844af95bba38f89",
+      "bytes": 72383
+    },
+    {
+      "key": "mlperf-data",
+      "url": "https://mlcommons.org/benchmarks/inference-datacenter/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-mlperf-data.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "67912d0d5128e163d3d7e74f1e1febfe32cac251afb5600af3808e39aca06e19",
+      "bytes": 5369
+    },
+    {
+      "key": "mlperf-v61",
+      "url": "https://mlcommons.org/2026/09/mlperf-inference-v6-1-results/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-mlperf-v61.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "10518dab639969510b4c7d6832843b2eccc8ea391b3022f6d5ca4d834ca39a7a",
+      "bytes": 10412
+    },
+    {
+      "key": "inferencex",
+      "url": "https://inferencex.com/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-inferencex.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "00f4116ac0759e81e3da31f177c2970dd7f75399d13a0da2e13283c4071c2914",
+      "bytes": 1476
+    },
+    {
+      "key": "together",
+      "url": "https://www.together.ai/pricing",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-together.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "61f4dce8fecf73d387e9c0b071e85e45f8749516a0a051552374be5f302b97e4",
+      "bytes": 27487
+    },
+    {
+      "key": "baseten",
+      "url": "https://www.baseten.co/pricing/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-baseten.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "363ff68ffcad0e4eff38ea91e8fa069e92b2a619712d3971c22dd6ef2f09faa7",
+      "bytes": 56609
+    },
+    {
+      "key": "mlperf-rules",
+      "url": "https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-mlperf-rules.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "eb79d3797ce0a2d43df6111b4e0aee120816917d0c42747c7f8bd1224b013bf1",
+      "bytes": 94758
+    },
+    {
+      "key": "mlperf-rag",
+      "url": "https://mlcommons.org/2026/08/endtoend-inference/",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-mlperf-rag.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9617dc2e31238a51b68d32a8f9444c9a3fc75d3c6c354b146aaac21e0fb479ec",
+      "bytes": 19111
+    },
+    {
+      "key": "agentx-standalone",
+      "url": "https://github.com/SemiAnalysisAI/InferenceX/blob/main/inferencex-e2e/docs/agentx-standalone.md",
+      "path": "/tmp/ai-chain-p13-20261015/batch32-agentx-standalone.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a7dc62396ccb8f3b94570e99edc05c209aeff147584e085728e94886a7db4e01",
+      "bytes": 3134
+    }
+  ],
+  "counts": {
+    "有读数": 48,
+    "部分读数": 213,
+    "本周未取": 43,
+    "季度待发布": 3
+  },
+  "summary": "第三十二批补推理性能定义、基准可比范围与成本/软件收费权边界；9行应取人工复核回写。累计199行（应取188、主动补核11），234项应取仍46项待审；当前48有读数/213部分/43未取/3待发布。",
+  "manualReview": {
+    "total": 199,
+    "due": 188,
+    "extra": 11,
+    "pending": 46
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "signals/_delivery-ledger.md": "56bd98e6066511aea64ab6a5cb187890bfb362f82f252670cdba08484f08e0d9",
+    "signals/_funding-quality.md": "5e713c194a52c2433cab4d9474fa7ecb4b7bc1ac9b1b56b9a48c97ae656dca89",
+    "signals/2026-10-09-scan-a.md": "0dd2eb3c9e94c5206776407874fec58033f9b27fb30fe945420a3d6f7d68f331",
+    "signals/2026-10-09-scan-b.md": "9da51d1efb9929fb05d356ebf404070d032b7a5d46bf504acf87916f86deacf5",
+    "constraints/C11-leading-edge-foundry.md": "151df94ba99325917189914777944df3a52a231733548b1e588d92fb2add11c5",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "50c169ccfa1eeedac0b9bb74a982a206586ab3dc1015655e67d7880feadb8fbc",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "2f69c9f2a558f75a59e33c0ff51ca2dbbe4c593c1b82adba00642b1c07b4e364",
+    "constraints/C48-gas-turbines.md": "ae285c79a2b58e414bbf229cb1c5d15fade4b4b789bddf7715f5ebce1bbda8be",
+    "constraints/C03-server-cpu.md": "d6bf0155f3acde9b23e62f84999fa38e196df178ccc373c78775e0dfa0febd12",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "a541ca3655a31fc7743cd0dc68af771ab00daf21d65a684b2739b6e7311c0f46",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "9d63536ac27a317a6780c727d4995a7172333e5eb4cf4faad9011b32ff9144d2",
+    "constraints/C12-cowos-soic.md": "53bdee959719edb44c034a7e82e33f75e5823b08922bd69b84013c5be64db39a",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "66e799ba2c8a9771e804b6d56bc482e72d028bd2b4bcd39c11cf279f5c6281bf",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "fe4d8db1d27cf836e2e60256d5e21f3ba9590514900fbaabaf4d0bdca5ecb8b6",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "f05295a46b3c6c25bb7a20cebd1608fe2dab369400fd4b0553455df48472f73a",
+    "constraints/C05-hbm.md": "e46c00c01ff6398e110505fbe8b2e5b54cd51ef5aab88960371489fcb3ca5db3",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "038597f25e7ddb76fba3ec35a426fe633676c4cc902f892cb731f323fef4dff2",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "15936282e6d4f00eddc3e2943ca4de06258e71899132b9ea06a397de8012a1ed",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "c27b59f45017b18546af1c1ab15b48cda3d89c94738a5f0208b2f3398bc42b24",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "eb9fc3e48ea1fa1541b6d269b79ec7a00ddff05852b2398e19097df5e8c12b5b",
+    "constraints/C01-gpu-cuda.md": "c526f8600e163545255552fb8694f7b16935404c1789ef61a8ab1b4a34fd215e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "d009cdc567d7747ac4f32115c5cc529943370ff858c1bb2096fff5963bd587a3",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "companies/TLN.md": "d3cd827b6c4b4981ed7ff6bbff180d49ff1f31034bafe422e356af55dcfc8458",
+    "companies/ASML.md": "f601b15c7e35a9877c97ae925a26f8b3592d53266ca1c4c3713648ce52f2e779",
+    "companies/6920-T.md": "aa9ab0aeec19aa2a4eee668e381a84540c4227cb1cd3c764b1182c1b69cdf751",
+    "companies/6146-T.md": "8cccc9728a0edcc7e4a0b78446df325de5149d61c81ec25fd465a163785c22ce",
+    "companies/SNPS.md": "71a6d660a67674acd704baa246f91839f2bd0589f255d1fe347dc16559e5571f",
+    "companies/CDNS.md": "eb486e5c1baadb0842ddf49a58b4489eecd9617035ec0a8ead68c96d3a8378de",
+    "companies/MRVL.md": "edd40a8ed019641737225f790a110347a38d88391c652c06ec0355fe83a465ee",
+    "companies/APLD.md": "e279f1576b4dd9812ec5e8d99541538ff16483c8358608bd0f12e2461666aeb8",
+    "companies/ONTO.md": "96ae2c78edf690f147756f1d8ac58536c3cbcf64274a29e44b5a9e24e0c9e608",
+    "companies/600089-SS.md": "ff5079d4606e9e41c18cca8b3870284273f80ee0862964d977dda08139a15f33",
+    "companies/CAMT.md": "31e130ca3f893a919c88d5143a663d52656469867bb7e494248e6949580c08f5",
+    "companies/298040-KS.md": "416c93b1f08ec10d998c87d32ac940ad438ca5da1dcd1f62c20a3ff2804f3d1b",
+    "companies/267260-KS.md": "d16b9a960d218b544238bde5f3ead1617cfc7f8f2e79a950b26a196f9a8df004",
+    "companies/NRG.md": "144b546e2b7e7b53f131731065c67ad24ab6350192fe1b7eae065175bd208e0d",
+    "companies/AVGO.md": "eaee44244ab8964d88c33f878d17910530783d8af537b9230b9e0143843df06c",
+    "companies/CEG.md": "11d2e74fbd3a9a910555207107d607904aaea84763a248322e4b369940dbfede",
+    "companies/3661-TW.md": "82ca2804c4450d1fa20687aadc2ff1b8976f18a669689fcb8d1799200f8466cc",
+    "companies/WULF.md": "10b8c0e721f032c67add4c538c0ddb8c8b64b0f2bcc449a27f2c232f0675007a",
+    "companies/VST.md": "b3be74b8162dcf2106cce6f08195fb79e85b487813a4e30719ba114dd5fb1468",
+    "companies/3443-TW.md": "5c087a119c120a6831c9d0a2d3f51b85bce66774590e1c55b8213267ff3118f0",
+    "companies/BESI-AS.md": "18ee672ae0eb4690ca2ea57951dbb84e6163ec1476f59701baec97ce3205daf0",
+    "companies/2330-TW.md": "7c146952252600bc853322266806f7ae7232091db5511c6f9e944b5b67c69c71"
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch32-browser-together.txt",
+      "sha256": "5e5b6dfc23e4dac215644ec1891a60324966a5209c47c4f896787761af0425de",
+      "accessDate": "2026-10-16",
+      "note": "同源浏览器产品表格核对"
+    }
+  ],
+  "raw": {
+    "historicalConfig": {
+      "publicationDate": "2025-10-09",
+      "inputOutputPairs": [
+        [
+          1024,
+          1024
+        ],
+        [
+          1024,
+          8192
+        ],
+        [
+          8192,
+          1024
+        ]
+      ],
+      "inputLengthFraction": [
+        0.8,
+        1
+      ],
+      "randomTokens": true,
+      "requestRate": "infinite",
+      "production": false
+    },
+    "agentxExample": {
+      "version": "1.0.10",
+      "model": "moonshotai/Kimi-K3",
+      "dataset": "semianalysis_cc_traces_weka_062126",
+      "concurrency": 8,
+      "durationHours": 1,
+      "warmupsPerLane": 10,
+      "seed": 42,
+      "executed": false
+    },
+    "togetherUSDPerGPUHour": {
+      "dedicatedOnDemand": {
+        "H100": "5.49",
+        "B200": "8.99"
+      },
+      "clusterOnDemand": {
+        "H100": "3.99",
+        "B200": "8.19"
+      },
+      "clusterPreemptible": {
+        "H100": "1.99",
+        "B200": "4.09"
+      },
+      "clusterReserved3to30": {
+        "H100": "3.69",
+        "B200": "7.99"
+      },
+      "clusterReserved31to90": {
+        "H100": "3.45",
+        "B200": "7.79"
+      },
+      "clusterReserved91to180": {
+        "H100": "3.19",
+        "B200": "6.79"
+      },
+      "effectiveDate": null
+    },
+    "actualProductionPerformance": null,
+    "actualAllInCost": null,
+    "actualGrossMargin": null,
+    "customerRenewal": null
+  },
+  "futureRechecksActualComplete": false
+}

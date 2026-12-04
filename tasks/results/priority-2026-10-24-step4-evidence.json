@@ -1,0 +1,222 @@
+{
+  "checkedAt": "2026-10-24",
+  "step": 4,
+  "executionStatus": "targeted-research-and-stage-review-complete",
+  "objectiveSatisfied": false,
+  "remainingObjective": "客户合格采购、同规格净价与全套正常化估值证据未取得；阶段未获确认。",
+  "report": "reviews/2026-10-24-c32-c37-stage-evidence-review.md",
+  "sources": [
+    {
+      "key": "tower-japan",
+      "url": "https://towersemi.com/2026/07/14/07142026/",
+      "retrievedAt": "2026-10-24T20:53:43.687168+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/tower-japan.txt",
+      "bytes": 11513,
+      "sha256": "eb0c59822c13fae6b972615e133598dbc0c070a27a3bb8ff379e0a621be5884d",
+      "adoptedScope": "Jina正文不完整；采用同一官方公告的web正文及IR版本，双路径均为计划，Track1目标2027Q4。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-tower-japan.txt"
+    },
+    {
+      "key": "xfab-erfurt",
+      "url": "https://www.xfab.com/news/details/article/grant-notification-presented-x-fab-develops-erfurt-site-into-a-center-for-microsystems-technology",
+      "retrievedAt": "2026-10-24T20:53:44.602745+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/xfab-erfurt.txt",
+      "bytes": 9355,
+      "sha256": "14d5ef58a4556f21d5e3cf3387b30b8423e1be546c5fb14edb90399b34388c8e",
+      "adoptedScope": "2026-06-23公告：Fab4Micro初始生产目标2028年底；MEMS/微系统/光子混合，不能全部归光子。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-xfab-erfurt.txt"
+    },
+    {
+      "key": "gf-amf",
+      "url": "https://gf.com/gf-press-release/globalfoundries-acquires-advanced-micro-foundry-accelerating-silicon-photonics-global-leadership-and-expanding-ai-infrastructure-portfolio/",
+      "retrievedAt": "2026-10-24T20:53:46.847837+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/gf-amf.txt",
+      "bytes": 7138,
+      "sha256": "b44f46aff9e422b8b252c21ed3c303405ab4752dafea78e5e4d049dd87594dc6",
+      "adoptedScope": "2025-11-17公告为收购安排与技术布局；并购不自动增加全球产能。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-gf-amf.txt"
+    },
+    {
+      "key": "nvidia-usfp",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Cisco-Introduce-New-Pluggable-Optics-Form-Factor-to-Scale-AI-Factories/default.aspx",
+      "retrievedAt": "2026-10-24T20:53:45.226501+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/nvidia-usfp.txt",
+      "bytes": 12840,
+      "sha256": "9d1aefe7213615c3c54c98dd09a17117f64a1bbe1a590bfe3d233cd0977ee943",
+      "adoptedScope": "2026-10-12系统侧点名TE与Amphenol，开放多来源计划；无逐型号采购/接受/净价。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-nvidia-usfp.txt"
+    },
+    {
+      "key": "aph-mgx",
+      "url": "https://www.amphenol-cs.com/connect/connecting-the-ai-factory-amphenol-and-nvidia-mgx.html",
+      "retrievedAt": "2026-10-24T20:53:58.675254+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/aph-mgx.txt",
+      "bytes": 179,
+      "sha256": "b3b22ae5910e8ac2b0ca81152989a3135a0d60a056940ac3acb49b0b7d1cfdae",
+      "adoptedScope": "Jina仅图片；web正文6月1日供应商合作自述。相关产品卡不能当NVIDIA BOM。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-aph-mgx.txt"
+    },
+    {
+      "key": "aph-q2",
+      "url": "https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Second-Quarter-2026-Results/default.aspx",
+      "retrievedAt": "2026-10-24T20:53:48.601078+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/aph-q2.txt",
+      "bytes": 46094,
+      "sha256": "be023c975eda83cc37e149a6d4e987a328f52bc15d5336b456a6274cd6273750",
+      "adoptedScope": "2026-07-29集团Q2原报，含并购及关税回收影响；不能当高速铜组件利润。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-aph-q2.txt"
+    },
+    {
+      "key": "aph-split",
+      "url": "https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Announces-Two-for-One-Stock-Split-and-Third-Quarter-2026-Dividend/default.aspx",
+      "retrievedAt": "2026-10-24T20:53:45.442931+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/aph-split.txt",
+      "bytes": 2365,
+      "sha256": "b4a499b4cabe19f7903ee678474f958839eb5c55dc5a260aa1e47ea0bfe3faaa",
+      "adoptedScope": "2026-08-06拆股公告，Q3调整EPS指引1.40—1.42拆为0.70—0.71；非Q3实绩。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-aph-split.txt"
+    },
+    {
+      "key": "tsem-ratio",
+      "url": "https://wallstreetnumbers.com/stocks/tsem/pe-ratio",
+      "retrievedAt": "2026-10-24T20:54:01.219956+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/tsem-ratio.txt",
+      "bytes": 7211,
+      "sha256": "62d3a861693a4d8336ad6f00aad0694bdc35e9beb0b2ab1a8cb8c636d758fbcf",
+      "adoptedScope": "第三方10-23集团TTM P/E66.09，价格167.56；一年峰147.17。分母未逐季重建，只作线索。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-tsem-ratio.txt"
+    },
+    {
+      "key": "gfs-ratio",
+      "url": "https://wallstreetnumbers.com/stocks/gfs/pe-ratio",
+      "retrievedAt": "2026-10-24T20:53:52.577995+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/gfs-ratio.txt",
+      "bytes": 6663,
+      "sha256": "5ba618d42b96397f5f0b386100d1f6c17dad8a0ec96af1070cbe01fe210393ba",
+      "adoptedScope": "第三方10-23集团TTM P/E34.65，价格44.39；一年峰64.63。分母未逐季重建，只作线索。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-gfs-ratio.txt"
+    },
+    {
+      "key": "lc-july",
+      "url": "https://lightcounting.com/newsletter/en/july-2026-cloud-data-center-optics-385",
+      "retrievedAt": "2026-10-24T20:54:26.524791+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/lc-july.txt",
+      "bytes": 4552,
+      "sha256": "5a2ca50c97c75762a3847e84850ad9e15a88f2168ac50c32dbbe1263d094bd37",
+      "adoptedScope": "独立研究机构公开通讯，讨论热度、重复下单及NPO开发；非逐客户生产原件。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-lc-july.txt"
+    },
+    {
+      "key": "lc-august",
+      "url": "https://www.lightcounting.com/research-note/august-2026-more-suppliers-switch-to-the-fast-lane-as-ai-boom-continues-452",
+      "retrievedAt": "2026-10-24T20:54:26.732846+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/lc-august.txt",
+      "bytes": 6051,
+      "sha256": "61b3ab2428fa4465656bda6eca72b6e8f9d69febeb0d9fc1ab443825e99a120b",
+      "adoptedScope": "同一机构8月13日摘要讨论短缺、供应商增加及资格管理；所列公司财务仍取发行人。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-lc-august.txt"
+    },
+    {
+      "key": "lc-may",
+      "url": "https://www.lightcounting.com/newsletter/en/may-2026-optical-vendor-landscape-376",
+      "retrievedAt": "2026-10-24T20:54:25.631710+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/lc-may.txt",
+      "bytes": 6217,
+      "sha256": "4dfdd8c396667031befc836a309ed51d7faeb272e871ebce41686991cfa44854",
+      "adoptedScope": "同一机构公开判断区分CPO专用/通用代工；非第三个独立调查样本。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-lc-may.txt"
+    },
+    {
+      "key": "tower-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326003776/exhibit_99-1.htm",
+      "retrievedAt": "2026-10-24T20:54:42.722024+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/tower-q2.txt",
+      "bytes": 21431,
+      "sha256": "e5bc5c70d03ba309be1812d63d03818590cd5e3f3a42e194e00a5bc6ce056c09",
+      "adoptedScope": "2026-08-04原报GAAP及调整口径，未完整重建TTM正常化利润。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-tower-q2.txt"
+    },
+    {
+      "key": "gf-q2",
+      "url": "https://investors.gf.com/news-releases/news-release-details/globalfoundries-reports-second-quarter-2026-financial-results",
+      "retrievedAt": "2026-10-24T20:54:29.991633+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/gf-q2.txt",
+      "bytes": 28719,
+      "sha256": "66bba90f563e40fa3a0e0267a4a9ee5bda41f98852472b75160edb6cc6ee86e4",
+      "adoptedScope": "2026-08-05原报IFRS及Non-IFRS口径，未完整重建TTM正常化利润。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-gf-q2.txt"
+    },
+    {
+      "key": "tower-japan-ir",
+      "url": "https://ir.towersemi.com/news-releases/news-release-details/tower-semiconductor-meti-support-announces-strategic-capacity",
+      "retrievedAt": "2026-10-24T20:54:33.986830+08:00",
+      "http": "200",
+      "error": "",
+      "cache": "/tmp/ai-chain-priority-20261024/tower-japan-ir.txt",
+      "bytes": 20084,
+      "sha256": "91f81e0925f2e48860f6817e1681e36d4079114f4a9e3d98d1af4e305550af1f",
+      "adoptedScope": "同一发行人公告副本，不增加独立性；SiPho、SiGe及封装范围不混为纯硅光。",
+      "archive": "sources/archive/2026-10-24-priority/text/step4-tower-japan-ir.txt"
+    }
+  ],
+  "sourceIndependence": {
+    "LightCounting": "一机构多篇公开观点；财务转述不作独立实绩",
+    "NVIDIA_Cisco": "一个联合公告；具名合作非采购接受",
+    "Tower_GF_XFAB": "不同发行主体分别自述供给计划，非独立验收"
+  },
+  "decisions": {
+    "C32": "历史S3未确认；不赋新阶段，不外推TFLN",
+    "C37": "历史S2未确认；具名合作前进，但不补作2024Q1资格证据"
+  },
+  "valuation": {
+    "date": "2026-10-23",
+    "provider": "Wall Street Numbers",
+    "scope": "third-party group TTM indicators only; not normalized or product valuation",
+    "TSEM": {
+      "priceUSD": 167.56,
+      "reportedPE": 66.09,
+      "reportedOneYearHigh": 147.17
+    },
+    "GFS": {
+      "priceUSD": 44.39,
+      "reportedPE": 34.65,
+      "reportedOneYearHigh": 64.63
+    },
+    "primaryEarningsBridgeComplete": false,
+    "P14Changed": false
+  },
+  "accessLimitations": [
+    "Exa已遇免费额度限制，本轮使用web搜索和Jina原网页；未取付费报告",
+    "Amphenol MGX Jina仅图片，web正文补取",
+    "第三方估值搜索缓存与现页日期不同，采用本次10-23现页，未混用10-22缓存",
+    "未检索到APH Q3原报不证明未披露"
+  ]
+}

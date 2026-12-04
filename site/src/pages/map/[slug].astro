@@ -1,0 +1,19 @@
+---
+import Base from '../../layouts/Base.astro';
+import Chip from '../../components/Chip.astro';
+import { loadKnowledgeBase } from '../../lib/load';
+export function getStaticPaths() {
+  const kb = loadKnowledgeBase();
+  return kb.maps.map((map) => ({ params: { slug: map.slug }, props: { map,
+    entries: kb.entries.filter((e) => e.segmentId === map.slug.slice(0, 2) || map.ids.includes(e.id)) } }));
+}
+const { map, entries } = Astro.props;
+---
+<Base title={map.title} active="/">
+  <nav class="breadcrumbs" aria-label="面包屑"><a href="/">全景</a><span>/</span>结构层</nav>
+  <header class="page-heading"><p class="kicker">产业链结构 / 环节 {map.slug.slice(0, 2)}</p><h1>{map.title}</h1><p class="lead">谁在这里、集中度如何、卡点在哪里。</p></header>
+  <section class="related-panel" aria-label="本环节与关联卡点"><h2>本环节与关联卡点 <small>{entries.length} 项</small></h2>
+    {entries.length ? <div class="chips">{entries.map((entry) => <Chip entry={entry} />)}</div> : <p>索引层：暂无登记卡点，保留结构与风险观察。</p>}
+  </section>
+  <article class="prose map-body" data-research-body set:html={map.html} />
+</Base>

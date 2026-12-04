@@ -1,0 +1,457 @@
+{
+  "asOf": "2026-10-16",
+  "units": "现金与应收金额百万美元；认股权股数为股",
+  "sources": {
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-annual.pdf",
+      "sha256": "f85505510d8bf15e877f08298013d088c16c7a40e0810a6dea8c87ca8a376ed8",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000011/0001835632-26-000011.pdf",
+      "publicationDate": "2026-03-11",
+      "period": "2026-01-31",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管披露；同源不算独立客户证据",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch52-annual.txt",
+      "textSha256": "2754bf727a3149beba5212db0b8df179ac6ec389c92cae1f78f06d257b62b96d"
+    },
+    "q2": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-q2.pdf",
+      "sha256": "f83d2076858ae2c3a9d265860c7903bf56eb12a807abcac291fe6e958ac32720",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf",
+      "publicationDate": "2026-08-28",
+      "period": "2026-08-01",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管披露；同源不算独立客户证据",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch52-q2.txt",
+      "textSha256": "c498c3232ec22c852279b3280412d999d4522dd6092eeb615577a6925a3ec25e"
+    },
+    "q3": {
+      "path": "/tmp/ai-chain-p13-20261015/batch67-q3.txt",
+      "sha256": "52b78c41fbe538beac435152de986580b9f3dc0cf48eb40ee9afba26396ccb07",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch67-q3.txt",
+      "textSha256": "52b78c41fbe538beac435152de986580b9f3dc0cf48eb40ee9afba26396ccb07",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-25-000197/mrvl-20251101.htm",
+      "publicationDate": "2025-12-03",
+      "period": "2025-11-01",
+      "accessDate": "2026-10-16",
+      "nature": "监管披露/发行人镜像；同源不算独立客户证据"
+    },
+    "q1": {
+      "path": "/tmp/ai-chain-p13-20261015/batch67-q1.txt",
+      "sha256": "06a4f7b50a90872fa62f27a79ace4fbf5cc7a3d9a6d4cdeea6450a8cb26e1e92",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch67-q1.txt",
+      "textSha256": "06a4f7b50a90872fa62f27a79ace4fbf5cc7a3d9a6d4cdeea6450a8cb26e1e92",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000019/mrvl-20260502.htm",
+      "publicationDate": "2026-05-28",
+      "period": "2026-05-02",
+      "accessDate": "2026-10-16",
+      "nature": "监管披露/发行人镜像；同源不算独立客户证据"
+    },
+    "warrant": {
+      "path": "/tmp/ai-chain-p13-20261015/batch67-google-warrant.txt",
+      "sha256": "b90bb4c6f046bd5a7b629ef6dcacef5fa6cacf7940f24d19d2486f915e36b903",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch67-google-warrant.txt",
+      "textSha256": "b90bb4c6f046bd5a7b629ef6dcacef5fa6cacf7940f24d19d2486f915e36b903",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-356217/d412696dex41.htm",
+      "publicationDate": "2026-08-19",
+      "period": "2026-08-18",
+      "accessDate": "2026-10-16",
+      "nature": "监管披露/发行人镜像；同源不算独立客户证据"
+    },
+    "companyfacts": {
+      "path": "/tmp/ai-chain-p13-20261015/batch67-mrvl-companyfacts.json",
+      "sha256": "2190d7525c2749e96636b0f95376c5f7d73d9cb47a7452b3a94f70e156ec1169",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch67-mrvl-companyfacts.json",
+      "textSha256": "2190d7525c2749e96636b0f95376c5f7d73d9cb47a7452b3a94f70e156ec1169",
+      "url": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001835632.json",
+      "publicationDate": null,
+      "period": null,
+      "accessDate": "2026-10-16",
+      "nature": "监管披露/发行人镜像；同源不算独立客户证据"
+    }
+  },
+  "bindings": [
+    {
+      "key": "annualFactoring",
+      "source": "annual",
+      "offset": 515317,
+      "excerpt": "The Company sells certain of its trade accounts receivable on a non-recourse basis to a third-party financial institution pursuant to a factoring arrangement. The Company\naccounts for these transactions as sales of receivables and presents cash proceeds as cash provided by operating activities in the consolidated statements of cash flows. After the\nsale of its trade accounts receivable, the Company will collect payment from the customer and remit it to the third-party financial institution. Total trade accounts receivable\nsold under the factoring arrangement were $735.5 million, $868.8 million, and $335.7 million for the years ended January 31, 2026, February 1, 2025, and February 3, 2024,\nrespectively. $108.5 million and $101.8 million remained subject to servicing by the Company as of January 31, 2026 and February 1, 2025, respectively. Factoring fees for the\nsales of receivables were recorded in interest income and other, net and were not material for fiscal 2026, 2025 and 2024.\n\n                                                                                                                                          January 31,              February 1,\n                                                                                                                                             2026                     2025\nInventories:\n    Work-in-process                                                                                                                 $             1,105.6   $                709.0\n    Finished goods                                                                                                                                  282.4                    320.7\n           Inventories                                                                                                              $             1,388.0   $              1,029.7\n\n\n\n\n                                                                                       100\n\fTable of Contents\n                                                              MARVELL TECHNOLOGY, INC.\n                                                NOTES TO CONSOLIDATED FINANCIAL STATEMENTS — (Continued)\n\n\n\n                                                                                                                                           January 31,              February 1,\n                                                                                                                                              2026                     2025\nProperty and equipment, net:\n   Machinery and equipment                                                                                                           $             1,825.2 $                1,570.2\n   Land, buildings, and leasehold improvements                                                                                                       338.8                    306.6\n   Computer software                                        ",
+      "values": [
+        "735.5",
+        "868.8",
+        "335.7",
+        "108.5",
+        "101.8",
+        "cash provided by operating activities"
+      ]
+    },
+    {
+      "key": "q3Factoring",
+      "source": "q3",
+      "offset": 62623,
+      "excerpt": "The Company sells certain of its trade accounts receivable on a non-recourse basis to a third-party financial institution pursuant to a factoring arrangement. The Company accounts for these transactions as sales of receivables and presents cash proceeds as cash provided by operating activities in the unaudited condensed consolidated statements of cash flows. After the sale of its trade accounts receivable, the Company will collect payment from the customer and remit it to the third-party financial institution. Total trade accounts receivable sold under the factoring arrangement was $100.3 million and $627.1 million for the three and nine months ended November 1, 2025, respectively, of which $100.3 million remained subject to servicing by the Company as of November 1, 2025. Total trade accounts receivable sold under the factoring arrangement were $248.8 million and $743.2 million for the three and nine months ended November 2, 2024, respectively, of which $284.3 million remained subject to servicing by the Company as of November 2, 2024. Factoring fees for the sales of receivables were recorded in interest income and other, net and were not material.\n\n\n\t\t\t\t\t\t\t\t\t\t\t\n\tNovember 1,\n2025\t\tFebruary 1,\n2025\nInventories:\t\t\t\nWork-in-process\t$\t765.5 \t\t\t$\t709.0 \t\nFinished goods\t249.0 \t\t\t320.7 \t\n               Inventories\t$\t1,014.5 \t\t\t$\t1,029.7 \t\n\n\n\t\t\t\t\t\t\t\t\t\t\t\n\tNovember 1,\n2025\t\tFebruary 1,\n2025\nProperty and equipment, net:\t\t\t\nMachinery and equipment\t$\t1,706.6 \t\t\t$\t1,570.2 \t\nLand, buildings, and leasehold improvements\t332.0 \t\t\t306.6 \t\nComputer software\t133.8 \t\t\t126.4 \t\nFurniture and fixtures\t39.9 \t\t\t34.3 \t\n\t2,212.3 \t\t\t2,037.5 \t\nLess: Accumulated depreciation\t(1,357.5)\t\t\t(1,247.0)\t\n               Property and equipment, net\t$\t854.8 \t\t\t$\t790.5 \t\n\n\n\t\t\t\t\t\t\t\t\t\t\t\n\tNovember 1,\n2025\t\tFebruary 1,\n2025\nOther non-current assets:\t\t\t\nPrepaid ship and debits\t$\t637.1 \t\t\t$\t516.9 \t\nTechnology licenses\t316.6 \t\t\t401.3 \t\nPrepayments on supply capacity reservation agreements\t293.6 \t\t\t307.8 \t\nOperating right-of-use assets\t272.4 \t\t\t246.0 \t\n\n\nNon-marketable equity investments\t128.4 \t\t\t48.2 \t\nOther\t119.6 \t\t\t74.8 \t\n               Other non-current assets\t$\t1,767.7 \t\t\t$\t1,595.0 \t\n\n\n21\nTable of Contents\nMARVELL TECHNOLOGY, INC.\nNOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS ‑ (Continued)\n\n\n\t\t\t\t\t\t\t\t\t\t\t\n \tNovember 1,\n2025\t\tFebruary 1,\n2025\nAccrued liabilities:\t\t\t\nVariable consideration estimates (1)\t$\t650.5 \t\t\t$\t517.9 \t\nAccrued income tax payable\t333.6 \t\t\t55.6 \t\nTechnology license obligations\t77.9 \t\t\t101.8 \t\nAccrued restructuring\t56.0 \t\t\t91.5 \t\nLease liabilities - current portion\t53.6 \t\t\t48.3 \t\nAccrued interest\t40.1 \t\t\t43.5 \t\nDeferred revenue\t32.2 \t\t\t22.1 \t\nAccrued royalties\t25.2 \t\t\t11.7 \t\n\n\nAccrued legal reserve\t15.7 \t\t\t11.7 \t\nOther\t66.3 \t\t\t68.5 \t\n               Accrued liabilities\t$\t1,351.1 \t\t\t$\t972.6 \t\n\n\n(1)Substantially all of the variable consideration estimate is comprised of the ship and debit claims accrual, but also includes estimated customer returns, price discou",
+      "values": [
+        "100.3",
+        "627.1",
+        "743.2",
+        "284.3"
+      ]
+    },
+    {
+      "key": "q1Factoring",
+      "source": "q1",
+      "offset": 78794,
+      "excerpt": "The Company sells certain of its trade accounts receivable on a non-recourse basis to a third-party financial institution pursuant to a factoring arrangement. Total trade accounts receivable sold under the factoring arrangement was $300.9 million and $289.6 million for the three months ended May 2, 2026 and May 3, 2025, respectively. $295.8 million and $279.5 million remained subject to servicing by the Company as of May 2, 2026 and May 3, 2025, respectively. Factoring fees for the sales of receivables were recorded in Other expense, net and were not material for three months ended May 2, 2026 and May 3, 2025.\n\nMay 2,  \n2026 January 31,  \n2026\nInventories:\nWork-in-process$1,166.5$1,105.6\nFinished goods 234.4 282.4\nInventories$1,400.9$1,388.0\n\nMay 2,  \n2026 January 31,  \n2026\nProperty and equipment, net:\nMachinery and equipment$1,909.1$1,825.2\nLand, buildings, and leasehold improvements 344.4 338.8\nComputer software 142.4 137.1\nFurniture and fixtures 44.2 41.5\n2,440.1 2,342.6\nLess: Accumulated depreciation(1,467.6)(1,407.6)\nProperty and equipment, net$972.5$935.0\n\nMay 2,  \n2026 January 31,  \n2026\nOther non-current assets:\nPrepaid ship and debits$572.4$584.2\nOperating right-of-use assets 283.7 284.1\nTechnology licenses 280.6 296.3\nPrepayments on supply capacity reservation agreements 263.1 278.8\n\nNon-marketable equity investments 140.1 129.6\nOther 203.3 153.9\nOther non-current assets$1,743.2$1,726.9\n\n24\n\n* * *\n\nMARVELL TECHNOLOGY, INC.\n\nNOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS ‑ (Continued)\n\nMay 2,  \n2026 January 31,  \n2026\nAccrued liabilities:\nVariable consideration estimates (1)$702.2$713.8\nAccrued income tax payable 192.6 228.3\nTechnology license obligations 100.0 84.1\nDeferred revenue 63.7 40.1\nAccrued restructuring 57.2 55.1\nLease liabilities - current portion 54.5 56.5\nAccrued interest 39.9 45.7\nAccrued royalties 28.7 25.1\n\nOther 96.8 88.4\nAccrued liabilities$1,335.6$1,337.1\n\n(1)Substantially all of the variable consideration estimate is comprised of the ship and debit claims accrual, but also includes estimated customer returns, price discounts, price protection, rebates, and stock rotation programs.\n\nMay 2,  \n2026 January 31,  \n2026\nOther non-current liabilities:\nContingent consideration liability$647.6$—\nLease liabilities - non-current 261.4 263.2\nNon-current restructuring liabilities 184.8 193.9\nTechnology license obligations 145.2 160.4\nNon-current income tax payable 119.8 117.4\nDeferred tax liabilities 95.7 20.5\nOther 36.1 30.2\nOther non-current liabilities$1,490.6$785.6\n\nAccumulated Other Comprehensive Income (Loss)\n\nThe changes in accumulated other comprehensive income (loss), net of tax, by components for the comparative periods are presented in the following table (in millions):\n\nFor the three months ended May 2, 2026, there were no reconciling differences between net income and comprehensive income.\n\nUnrealized Gain (Loss) on Cash Flow Hedges\nBalance at February 1, 2025$0.4\nOther comprehensive income (loss) be",
+      "values": [
+        "300.9",
+        "289.6",
+        "295.8",
+        "279.5"
+      ]
+    },
+    {
+      "key": "q2Factoring",
+      "source": "q2",
+      "offset": 129660,
+      "excerpt": "The Company sells certain of its trade accounts receivable on a non-recourse basis to a third-party financial institution pursuant to a factoring arrangement. Total trade\naccounts receivable sold under the factoring arrangement was $111.1 million and $412.0 million for the three and six months ended August 1, 2026, respectively, of which\n$111.1 million remained subject to servicing by the Company as of August 1, 2026. Total trade accounts receivable sold under the factoring arrangement was $237.2 million\nand $526.8 million for the three and six months ended August 2, 2025, respectively, of which $142.0 million remained subject to servicing by the Company as of August 2,\n2025. Factoring fees for the sales of receivables were recorded in Other expense, net and were not material for three and six months ended August 1, 2026 and August 2, 2025.\n\n\n                                                                                                                                             August 1,                 January 31,\n                                                                                                                                               2026                       2026\nInventories:\n Work-in-process                                                                                                                         $          1,057.0      $             1,105.6\n Finished goods                                                                                                                                       303.6                      282.4\n          Inventories                                                                                                                    $          1,360.6      $             1,388.0\n\n\n\n\n                                                                                        25\n\fTable of Contents\n                                                        MARVELL TECHNOLOGY, INC.\n                                NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS ‑ (Continued)\n\n\n                                                                                                                                            August 1,               January 31,\n                                                                                                                                              2026                     2026\nProperty and equipment, net:\n Machinery and equipment                                                                                                            $              2,053.7      $           1,825.2\n Land, buildings, and leasehold improvements                                                                                                         349.9                    338.8\n Computer software                                                                                                                                   147.3                    137.1\n Furni",
+      "values": [
+        "111.1",
+        "412.0",
+        "237.2",
+        "526.8",
+        "142.0"
+      ]
+    },
+    {
+      "key": "debtInterest",
+      "source": "q2",
+      "offset": 92478,
+      "excerpt": "During the three and six months ended August 1, 2026, the Company recognized $58.9 million and $108.9 million, respectively, of interest expense in its unaudited\ncondensed consolidated statements of operations related to interest, amortization of debt issuance costs and accretion of discount associated with the outstanding debt.\n\n     During the three and six months August 2, 2025, the Company recognized $46.8 million and $91.6 million, respectively, of interest expense in its unaudited condensed\nconsolidated statements of operations related to interest, amortization of debt issuance costs and accretion of discount associated with the outstanding debt.\n\n        As of August 1, 2026, the aggregate future contractual maturities of the Company’s outstanding debt, at face value, are as follows (in millions):\n\nFiscal Year                                                                                                                                                             Amount\nRemainder of 2027                                                                                                                                            $                    —\n2028                                                                                                                                                                              —\n2029                                                                                                                                                                         1,249.9\n2030                                                                                                                                                                           500.0\n2031                                                                                                                                                                           500.0\nThereafter                                                                                                                                                                   2,750.0\nTotal                                                                                                                                                        $               4,999.9\n\n\n    For additional information about the Company’s debt, see “Note 7 – Debt” in the Notes to Consolidated Financial Statements within Part II, Item 8 of the Company’s\nAnnual Report on Form 10-K for the fiscal year ended January 31, 2026.\n\n\n\n\n                                                                                          18\n\fTable of Contents\n                                                        MARVELL TECHNOLOGY, INC.\n                                NOTES TO UNAUDITED CONDENSED CONSOLIDATED FINANCIAL STATEMENTS ‑ (Continued)\n\n\nNote 8. Restructuring\n\n      The Company continuously evaluates its existing operations to increase operational efficiency, decrease costs and increase profitability. A restructuring plan was ini",
+      "values": [
+        "108.9",
+        "amortization of debt issuance costs",
+        "accretion of discount"
+      ]
+    },
+    {
+      "key": "warrantParty",
+      "source": "warrant",
+      "offset": 866,
+      "excerpt": "AGREEMENT**, dated as of August 18, 2026 (this “**_Warrant_**”), is by and between (a)Marvell Technology, Inc., a Delaware corporation (the “**_Corporation_**”), and (b)Google LLC, a Delaware limited liability company (the “**_Initial_****_Warrantholder_**” and together with any permitted successors, transferees, or assigns that holds this Warrant, each a “**_Warrantholder_**”). The Corporation and the Warrantholder are sometimes referred to herein collectively as the “**_Parties_**” or individually as a “**_Party_**.”\n\n**WHEREAS**, as of the Issue Date, the Corporation and/or any of its subsidiaries have entered into and may enter into certain commercial arrangements with the Initial Warrantholder and/or any of its subsidiaries under which the Corporation and/or its subsidiaries may from time to time provide products and/or services to the Initial Warrantholder and/or its subsidiaries (collectively, the “**_Commercial_****_Arrangements_**”);\n\n**WHEREAS**, in connection with the transactions contemplated hereby, and subject to the terms and conditions hereof, the Corporation desires to issue to the Initial Warrantholder, and the Initial Warrantholder desires to acquire from the Corporation, upon the execution and delivery hereof, a warrant to purchase a specified number of shares of the Corporation’s common stock, $0.002 par value per share (the “**_Common_****_Stock_**”); and\n\n**WHEREAS**, each of the Parties wishes to set forth in this Warrant certain terms and conditions regarding, among other things, Warrantholder’s ownership of the Warrant and Warrant Shares, as applicable.\n\n**NOW**, **THEREFORE**, in consideration of the premises, and of the representations, warranties, covenants, and agreements contained herein and other good and valuable consideration, the receipt and sufficiency of which are hereby acknowledged, the Parties agree as follows:\n\n1\n\n* * *\n\n**Article I**\n\n**Definitions and References**\n\n**Section****1.01****Definitions**. As used herein, the following terms have the respective meanings:\n\n(a)“**_Affiliate_**” means, with respect to any Person, any other Person (for all purposes hereunder, including any entities or individuals) that directly or indirectly, through one or more intermediaries, controls, is controlled by, or is under common control with such first Person. It is expressly agreed that, for purposes of this definition, none of the Corporation or any of its subsidiaries is an Affiliate of the Warrantholder or any of its subsidiaries or other Affiliates (and vice versa).\n\n(b)“**_Aggregate_****_Exercise_****_Price_**” means an amount equal to the product of (a)the number of Warrant Shares in respect of which this Warrant is then being exercised pursuant to Section 3.01,multiplied by (b)the then-current Exercise Price.\n\n(c)“**_Antitrust Laws_**” means the HSR Act, the Sherman Act, as amended, the Clayton Act, as amended, the Federal Trade Commission Act, as amended, and any other federal, state, local, domestic, foreign,",
+      "values": [
+        "Google LLC"
+      ]
+    },
+    {
+      "key": "warrantVesting",
+      "source": "warrant",
+      "offset": 17906,
+      "excerpt": "(ww)“**_Vesting_****_Event_**” means (a)with respect to an aggregate of 1,360,867 Warrant Shares (i)the date that is three months following the Issue Date in respect of 340,216 of such Time-Based Warrant Shares, (ii)the date that is six months following the Issue Date in respect of an additional 340,217 of such Time-Based Warrant Shares, (iii)the date that is nine months following the Issue Date in respect of an additional 340,217 of such Time-Based Warrant Shares, and (iv)the date that is twelve months following the Issue Date in respect of an additional 340,217 of such Time-Based Warrant Shares (such that the entirety of the 1,360,867 Time-Based Warrant Shares shall have vested on the date that is twelve months following the Issue Date), and (b)with respect to the remaining 57,610,040 Warrant Shares (the “**_Performance-Based Warrant Shares_**”), each time at which the Corporation and/or its Affiliates have collectively achieved Qualifying Revenue totaling $500,000,000 (_i.e._, $500,000,000, $1,000,000,000, $1,500,000,000, $2,000,000,000, and so on), upon which 240,042 Performance-Based Warrant Shares shall vest in each of the first 239 instances in which such Qualifying Revenue is achieved and 240,002 Performance-Based Warrant Shares shall vest in 240 th instance in which such Qualifying Revenue is achieved. For the avoidance of doubt, (i)the Vesting Events set forth in the preceding sentence must occur during the Measuring Period, (ii)Vesting Events shall stop occurring once this Warrant has vested in its entirety in accordance with such Vesting Events, subject to any adjustments as provided for herein.\n\n(xx)“**_VWAP_****_Price_**” means, as of any date, the volume-weighted average price per share of the Common Stock, or any successor security thereto (rounded to the nearest second decimal place) on the Principal Trading Market (as reported by Bloomberg L.P. (or its successor) or if not available, by Dow Jones& Company Inc., or if neither is available, by another authoritative source mutually agreed by the Corporation and the Warrantholder) from and including the Trading Day that is 30 Trading Days preceding such date to and including the last Trading Day immediately preceding such date.\n\n(yy)“**_Warrant_**” has the meaning set forth in the preamble.\n\n(zz)“**_Warrantholder_**” has the meaning set forth in the preamble.\n\n(aaa)“**_Warrant_****_Register_**” has the meaning assigned to such term in Section 8.02.\n\n7\n\n* * *\n\n(bbb)“**_Warrant_****_Shares_**” has the meaning assigned to such term in Section 2.01.\n\n**Section****1.02****Rules****of****Construction**. Unless the context otherwise requires or except as otherwise expressly provided:\n\n(a)“herein,” “hereto,” or “hereof” and other words of similar import refer to this Warrant as a whole and not to any particular Section, Article, or other subdivision;\n\n(b)the word “including” is not limiting and means “including without limitation”;\n\n(c)definitions will be equally applicable to both the sing",
+      "values": [
+        "1,360,867",
+        "340,216",
+        "340,217",
+        "57,610,040",
+        "500,000,000",
+        "240,042",
+        "239",
+        "240,002"
+      ]
+    },
+    {
+      "key": "warrantPeriod",
+      "source": "warrant",
+      "offset": 10676,
+      "excerpt": "(aa)“**_Measuring_****_Period_**” means the period beginning on August 1, 2026 and ending on January 29, 2033.\n\n(bb)“**_NASDAQ_**” means The Nasdaq Stock Market LLC.\n\n(cc)“**_Notice_****_of_****_Exercise_**” means a duly completed notice of exercise in substantially the form attached as Annex B hereto and executed by Warrantholder.\n\n(dd)“**_Notice_****_of_****_Transfer_**” means a Notice of Transfer substantially in the form of Annex C.\n\n4\n\n* * *\n\n(ee)“**_Parties_**” has the meaning set forth in the preamble.\n\n(ff)“**_Person_**” means any individual, sole proprietorship, partnership, limited liability company, corporation, joint venture, trust, incorporated organization or government or department or agency thereof means an individual, company, corporation, partnership, limited liability company, trust, body corporate (wherever located), or other entity, organization, or unincorporated association, including any Governmental Entity.\n\n(gg)“**_Principal_****_Trading_****_Market_**” means the trading market on which the Common Stock, or any successor security thereto, is primarily listed and quoted for trading, and which, as of the Issue Date is The Nasdaq Stock Market LLC.\n\n(hh)“**_Qualifying_****_Products_**” means (i)each custom semiconductor product manufactured and sold by the Corporation or its Affiliates to the Initial Warrantholder or its Affiliates or a third party authorized purchaser for which (a)there is a written Statement of Work or Product Exhibit entered into under the Commercial Arrangements for custom development of such product; and (b)such Statement of Work or Product Exhibit gives the Initial Warrantholder or its Affiliates, either expressly or by function of its intellectual property provisions, the right to determine whether the Corporation or its Affiliates may sell such product to any customer other than the Initial Warrantholder and its Affiliates (such right, the “**_Sale Control Right_**”); and (ii)such other products that the Parties mutually agree in writing to be designated as “**_Qualifying Products_**” for purposes of this Warrant.\n\nFor the avoidance of doubt:(x) the Sale Control Right referenced in subsection (i)(b) above must apply to a product in its entirety, and a right of the Initial Warrantholder or its Affiliates to control the sale of, exclusivity with respect to, or availability of any individual feature, function, or component of a product (as opposed to the product as a whole) shall not cause such product to constitute a Qualifying Product; and (y)the Parties agree that, as of the date of this Warrant, the products set forth on Exhibit A hereto are the only Qualifying Products, and that the Parties will use reasonable efforts to determine whether future products constitute Qualifying Products as part of the design award and/or Statement of Work process for such future products.\n\n(ii)“**_Qualifying_****_Revenue_**” means revenue recognized in accordance with U.S. generally accepted accounting principles ap",
+      "values": [
+        "August 1, 2026",
+        "January 29, 2033"
+      ]
+    },
+    {
+      "key": "warrantQualifying",
+      "source": "warrant",
+      "offset": 13548,
+      "excerpt": "(ii)“**_Qualifying_****_Revenue_**” means revenue recognized in accordance with U.S. generally accepted accounting principles applied in accordance with the Corporation’s then-existing corporate policies by the Corporation or its Affiliates during the Measuring Period (but adjusted to exclude any contra revenue impact resulting from any allocation of the value of this Warrant) from or on behalf of the Initial Warrantholder and/or any of its Affiliates, in each case for purchases of Qualifying Products, which includes adjustments (“**_Revenue Adjustments_**”) for rebates, refunds, credits, and returns actually issued by Corporation or its Affiliates; _provided_ that any Revenue Adjustments shall be calculated in good faith. In connection with its calculation, the Corporation shall not take any affirmative\n\n5\n\n* * *\n\nactions (including changing its applicable corporate policies) in which the specific intent of such action is to prejudice or reduce what qualifies as Qualifying Revenue for any particular fiscal quarter. Following any Fundamental Transaction meeting the requirements of clauses (c)or (e) of such definition or the requirements of clause (d)of such definition in which a third party acquiror acquires greater than 50% of the outstanding Common Stock or greater than 50% of the voting power of the common equity of the Corporation, Qualifying Revenue will exclude revenue received in respect of the products of, and Qualifying Products will exclude products or solutions of, a third-party acquiror in such a Fundamental Transaction and such entity’s Affiliates (immediately prior to the consummation of such Fundamental Transaction) that were sold by such third party and its Affiliates immediately prior to the consummation of such Fundamental Transaction (in each case, other than products of the Corporation and its Affiliates (x)existing immediately prior to the consummation of the Fundamental Transaction and any evolutions thereof or (y)set forth on Exhibit A hereto).\n\n(jj)“**_Registrable_****_Securities_**” has the meaning assigned to such term in Section 11.05(a).\n\n(kk)“**_Registrable_****_Securityholder_**” has the meaning assigned to such term in Section 11.05(b).\n\n(ll)“**_Reporting_****_Company_**” means a company that is required to file periodic reports with the SEC under Sections 12, 13, or 15(d) of the Exchange Act.\n\n(mm)“**_Representatives_**” with respect to a Person means such Person’s directors, managers, officers, employees, and authorized representatives who have a need to know (including attorneys, accountants, consultants, bankers, and financial advisors thereof).\n\n(nn)“**_Securities_**” has the meaning assigned to such term in Section 5.01.\n\n(oo)“**_Securities_****_Act_**” means the Securities Act of 1933, as amended.\n\n(pp)“**_Shelf Offering_**” has the meaning assigned to such term in Section 11.01(e).\n\n(qq)“**_SRO_**” means any (i) “self-regulatory organization” as defined in Section 3(a)(26) of the Exchange Act, (ii)other Unit",
+      "values": [
+        "contra revenue",
+        "rebates",
+        "refunds",
+        "credits",
+        "returns"
+      ]
+    },
+    {
+      "key": "warrantCashless",
+      "source": "warrant",
+      "offset": 32388,
+      "excerpt": "payment to the Corporation of the Aggregate Exercise Price for such exercise by, at the sole election of the Warrantholder, either (i)wire transfer of immediately available funds to an account designated by the Corporation (such manner of exercise, a “**_Cash Exercise_**”) or (ii)without payment of cash, reducing the number of Warrant Shares obtainable upon the exercise of this Warrant (either in full or in part, as applicable) so as to yield a number of Warrant Shares obtainable upon the exercise of this Warrant (either in full or in two or more parts, as applicable) equal to the product of (x)the number of Warrant Shares issuable upon the exercise of this Warrant (either in full or in two or more parts, as applicable) and (y)the Cashless Exercise Ratio (such manner of exercise, a “**_Cashless Exercise_**”).\n\n11\n\n* * *\n\n**Section****3.02****Conditional****Exercise**. The Warrantholder may exercise the vested and earned portions of this Warrant conditioned upon (and effective immediately prior to) consummation of a Fundamental Transaction by so indicating in the Exercise Notice (and for the avoidance of doubt, such exercise shall be inclusive of any vesting that would occur upon the consummation of or immediately prior to such Fundamental Transaction but not be deemed to be effective until immediately prior to the consummation of such Fundamental Transaction). If such Fundamental Transaction is not consummated, such conditional exercise shall be deemed void if so requested by Warrantholder in a Notice of Exercise.\n\n**Section****3.03****Exercise****Date**. This Warrant or any applicable portion thereof shall be deemed to have been exercised, and the Warrant Shares issuable upon such exercise shall be deemed to have been issued, (i)immediately prior to the close of business on the date of the later of (x)the delivery of the Exercise Notice as provided in Section 3.01(a) and (y)in connection with a Cash Exercise, payment of the Aggregate Exercise Price as provided in Section 3.01(b) or (ii)upon an automatic exercise in accordance with Section 3.0 7 (the “**_Exercise Date_**”), and the Warrantholder shall be treated for all purposes as the holder of record of such Warrant Shares as of the close of business on the Exercise Date notwithstanding that the stock transfer books of the Corporation or Transfer Agent may then be closed or book-entries representing such Warrant Shares may not be actually delivered on such date or credited to the Warrantholder’s DTC account, as the case may be.\n\n**Section****3.04****Delivery****of****Warrant****Shares**; **Listing**.\n\n(a)As promptly as reasonably practicable on or after the Exercise Date, and in any event within two Business Days thereafter, the Corporation shall, or shall cause the Transfer Agent to, in either case, at its sole cost and expense (including any expenses of the Transfer Agent):\n\n(i)if the to-be-issued Warrant Shares remain subject to any restrictive legends, issue such Warrant Shares in book-entr",
+      "values": [
+        "without payment of cash",
+        "Cashless"
+      ]
+    }
+  ],
+  "raw": {
+    "annualSold": {
+      "FY2024": "335.7",
+      "FY2025": "868.8",
+      "FY2026": "735.5"
+    },
+    "fy26NineMonthsSold": "627.1",
+    "fy26H1Sold": "526.8",
+    "fy27H1Sold": "412.0",
+    "fy26Q3Sold": "100.3",
+    "fy27Q1Sold": "300.9",
+    "fy27Q2Sold": "111.1",
+    "servicing": {
+      "2025-02-01": "101.8",
+      "2025-08-02": "142.0",
+      "2025-11-01": "100.3",
+      "2026-01-31": "108.5",
+      "2026-05-02": "295.8",
+      "2026-08-01": "111.1"
+    },
+    "ocf": {
+      "FY2026": "1750.5",
+      "FY2026H1": "794.5",
+      "FY2026Q3YTD": "1376.8",
+      "FY2027Q1": "638.8",
+      "FY2027H1": "1244.3"
+    }
+  },
+  "calculations": {
+    "fy26Q4Sold": "108.4",
+    "ttmSold": "620.7",
+    "h1SoldChange": "-114.8",
+    "servicingVsYearEnd": "2.6",
+    "servicingYoY": "-30.9",
+    "ocfQ4": "373.7",
+    "ocfQ1": "638.8",
+    "ocfQ2": "605.5",
+    "ocfTTM": "2200.3",
+    "debtVsStatementH1": "5.5",
+    "debtVsStatementQ2": "2.7"
+  },
+  "warrant": {
+    "issueDate": "2026-08-18",
+    "counterparty": "Google LLC",
+    "maxShares": 58970907,
+    "exercisePriceUSD": "206.58",
+    "timeBased": 1360867,
+    "performanceBased": 57610040,
+    "firstTimeTranche": 340216,
+    "laterTimeTranche": 340217,
+    "revenueStepUSD": 500000000,
+    "first239TrancheShares": 240042,
+    "lastTrancheShares": 240002,
+    "totalPerformanceSteps": 240,
+    "measuringStart": "2026-08-01",
+    "measuringEnd": "2033-01-29",
+    "allowsCashless": true,
+    "fullVestingRevenueThresholdUSD": 120000000000,
+    "hypotheticalAllCashExerciseUSD": "12182209968.06",
+    "actualVested": null,
+    "currentFairValue": null,
+    "actualCashReceived": null
+  },
+  "standardTagReview": {
+    "InterestPaidNet": [
+      {
+        "start": "2024-02-04",
+        "end": "2025-02-01",
+        "val": 173400000,
+        "accn": "0001835632-25-000057",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2025-03-12"
+      },
+      {
+        "start": "2024-02-04",
+        "end": "2025-02-01",
+        "val": 173400000,
+        "accn": "0001835632-26-000011",
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-11",
+        "frame": "CY2024"
+      },
+      {
+        "start": "2025-02-02",
+        "end": "2026-01-31",
+        "val": 177700000,
+        "accn": "0001835632-26-000011",
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-11",
+        "frame": "CY2025"
+      }
+    ],
+    "IncomeTaxesPaidNet": [
+      {
+        "start": "2024-02-04",
+        "end": "2025-02-01",
+        "val": 40100000,
+        "accn": "0001835632-25-000057",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2025-03-12"
+      },
+      {
+        "start": "2024-02-04",
+        "end": "2025-02-01",
+        "val": 40100000,
+        "accn": "0001835632-26-000011",
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-11",
+        "frame": "CY2024"
+      },
+      {
+        "start": "2025-02-02",
+        "end": "2026-01-31",
+        "val": 92100000,
+        "accn": "0001835632-26-000011",
+        "fy": 2026,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-03-11",
+        "frame": "CY2025"
+      }
+    ]
+  },
+  "ttmCashInterest": null,
+  "ttmCashTaxes": null,
+  "normalizedFCFF": null,
+  "currentEV": null,
+  "priorConditionalModel": "第五十二批条件输入和CAP原样保留；未计本次发现的客户认股权，不能当完整当前EV",
+  "pdfVisualPages": {
+    "annual": [
+      103
+    ],
+    "q2": [
+      26
+    ]
+  },
+  "retrievalLimit": "Q3 PDF直取未成功，改用发行人HTML经Jina读取；Q1亦读发行人HTML。不声称这两份PDF已目视。",
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "changedFiles": [
+    "companies/MRVL.md",
+    "constraints/C02-custom-asic.md",
+    "signals/_evidence-series.md",
+    "signals/_scan-list.md",
+    "signals/_funding-quality.md",
+    "reviews/2026-10-15-next-phase-review.md",
+    "tasks/results/p13-company-audit.json",
+    "tasks/results/p13-company-audit.md",
+    "docs/NEXT-PHASE.md",
+    "docs/BRIEF.md",
+    "docs/PHASE.md",
+    "handoff.md"
+  ],
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "companies/TLN.md": "bc0e80b880ca40b2f44f4b134169aacd4b605165ee3fd505d7b71c96ac88cfd0",
+    "companies/ASML.md": "e8753383e7df6385c086b016873843b2b47d910ed8c8cbe57c64667545c57cbf",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336",
+    "companies/SNPS.md": "390fda058e5178de604c5ed838bd4f38c3df4293c505c774f6cc68f3e8dbf0f1",
+    "companies/CDNS.md": "e95a23bad32a0e8e4582407cc14603561c919d367234badf608e5145bc4bfa8f",
+    "companies/APLD.md": "beaf8ad70a6fedbea347ec4337c709d08ccf51b89393a596a1f6a084f57366e6",
+    "companies/ONTO.md": "f44b2330c464ee742cf420af9dd88bd3478536f28c592c65db18859f4fa8871b",
+    "companies/600089-SS.md": "6a11d4b50b9dece840eaa9761ff1a75675fb975384cf0cd97324cf3e73367ace",
+    "companies/CAMT.md": "fa92d2d860dbac6c29ddc32c84e25a593fc1e01590cd6d49540e70123eec2324",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "0115ec615d1e09c9617b0066e67da33d17e6e185a98c5d9037dd2feacd8e73bc",
+    "companies/AVGO.md": "d37c0d303fa9fdb3517d22371053b0b10ed012295e5fcf54d7df9817210f7810",
+    "companies/CEG.md": "b29ef9af68fb4e2ca0d9a1f4fefb981455e5d8c77880bb2e07b03f20055cb3dc",
+    "companies/3661-TW.md": "7311478c67789569f32e1dcaab7087705c20103ccb15f4b09f66b2c90aa26476",
+    "companies/WULF.md": "c5cf4117cc905135211bf4f1769ac89af05fec570a2681eb86258b94dfa29974",
+    "companies/VST.md": "03b25798565a53bf5bd9a1cc163a5e17e85d7c2f706ab8a2fd0ac0566e65d350",
+    "companies/3443-TW.md": "ad648d4f3dbac088a0962487667a5fde25e378cd18d0fb6dec413ad30e0f58c7",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "e130a37c55aa273e23341c907e8d85771cd6ab7d0be3f9deaba4cd71799ba05a",
+    "constraints/C11-leading-edge-foundry.md": "2d4b8fc4bc9984c3e979e2034b965a817c334d96983ed7bf71f955ead0f62332",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "4dc245c7facf49a222797dd4ab2940efd14fd0a7e19d08ac265e7325ea01fc72",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "144d1503a5917df0d2d5e052c69ecb94511b2fc6eee5f5781fb37e8f6afab76c",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "d7e8d6a5c77f15d3bb8e52287116ed545fc627fd8d0eb3fff7bf4d675de5524e",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "e72830da4d9f53fb21bf239c5ad69b05a5ed9da3ad1156cf155a48acc53e6eaa",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "signals/2026-10-15-scan-a.md": "59f64cc7bb73b45e47f91977b988f87c94784eda0613ab71a6c342872a4511e9",
+    "signals/2026-10-15-scan-b.md": "06e9c46465f43442dca8bd0c1fa26ad638a83e9401d1e3120e51f4fad4bfc5b3",
+    "signals/_liquidity.md": "e676872cf730610704aa296f9e2271d7ae8e4b688accd8837bed5ad7ff752033",
+    "tasks/results/p13-adr-audit.json": "6610df1fe9a030caf8a9fdae406901a4bbf1ef9ff40ec6d255e1ed489f47fae7"
+  },
+  "scanUpdates": {
+    "C02-3": {
+      "previousReading": "【事实／公司目标·一手】10月6日投资者日第28页把FY2029 custom收入目标由100亿美元上调为120亿美元以上、相对FY2028超过3倍；均为目标。Q2财报仅披露数据中心收入21.715亿美元，占79%，不是custom实际收入。原5月13日约25%占比仍是旧期，不与79%相乘；同项目量产时间及custom三期实际收入未取得。来源：https://d1io3yog0oux5.cloudfront.net/_ae5866d878a09f08b5b89a421aa4d890/marvell/files/654831/marvell-investor-day-2026-presentaion-deck.pdf；Q2来源：https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results；PDF文本及第28页图像复核2026-10-15。 【第五十二批补核，2026-10-16】集团TTM扣设备/两类许可后现金1,592.2百万美元；半年经营加投资现金−307.4，优先融资不当客户付款。租赁负债323.2、许可220.0，收购现金与两家PPA净现金差26.2尚未解释。custom独立利润/回款及TTM息税仍缺，目标不当实绩。来源：https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf附注4/6/10/14及https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000011/0001835632-26-000011.pdf。",
+      "reading": "【第六十七批补核2026-10-16】TTM转让应收620.7百万美元不等于终端实收；Google权证最多58,970,907股，收入条件完全归属门槛1,200亿美元不是订单或指引，合格收入排除权证抵减。旧资本桥未纳新增权证，完整估值和custom核心仍缺。来源：https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf附注14/15、https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-356217/d412696dex41.htm（发行08-18、披露08-19）。",
+      "date": "FY2024—FY2026及TTM至2026-08-01；补核2026-10-16",
+      "status": "部分读数"
+    }
+  }
+}

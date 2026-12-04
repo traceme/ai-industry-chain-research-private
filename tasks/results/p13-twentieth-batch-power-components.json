@@ -1,0 +1,610 @@
+{
+  "asOf": "2026-10-16",
+  "scope": [
+    "C43-1",
+    "C43-2",
+    "C43-6",
+    "C43-7",
+    "C43-8",
+    "C40-6"
+  ],
+  "sources": [
+    {
+      "key": "delta-q2-transcript",
+      "url": "https://filecenter.deltaww.com/IR/download/calendar/2Q26_Transcript.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-q2-transcript.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1d3cf7fb34d23713300c694b86e0af732115eb937b24996b649591aad107916b",
+      "bytes": 259508,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": "2026-07-30",
+      "reportPeriod": "Q2投资者会；Q3/Q4与2027出货预期",
+      "claimNature": "公司IR英文译稿；原中文口述优先",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "liteon-ocp",
+      "url": "https://www.liteon.com/en/news/press-center/content/liteon-ocp-2026",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-liteon-ocp.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "720409337f87c73c1ac3d7b52c808be788daac6c9efde32b1fe17c6de57c7c58",
+      "bytes": 10604,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": "2026-10-14",
+      "reportPeriod": "2026 OCP展品和架构展示",
+      "claimNature": "公司一手产品公告，非客户验收",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "liteon-september",
+      "url": "https://www.liteon.com/en/news/press-center/content/liteon-monthly-sales-sep-2026",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-liteon-september.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9ba9fdb646fd187bfdca6da557676d355ab0ccedcb0aba397daeb3fc13f2eb08",
+      "bytes": 51474,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": "2026-10-08",
+      "reportPeriod": "2026年9月集团及业务组营收",
+      "claimNature": "公司一手月报，非高压电源专属",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "delta-ocp",
+      "url": "https://www.deltapowersolutions.com/en/mcis/news-2026-delta-showcases-energy-saving-grid-to-chip-infrastructure-solutions-for-sustainable-ai-at-ocp-global-summit.php",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-ocp.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "40f80dbd658f2620592cfcdb5ad951897b12b76cb8e5ec372213ce26447095c9",
+      "bytes": 35830,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": null,
+      "reportPeriod": "2026 OCP展品；CDU未来2027Q1计划",
+      "claimNature": "公司一手，当前正文未单列月日，不以抓取日期充当发布日",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "nvidia-2026",
+      "url": "https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-nvidia-2026.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "eacc037db4c26c59557f255d668f8c75fe01df58bc34da233ef342039a8ce257",
+      "bytes": 28380,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": "2026-08-11",
+      "reportPeriod": "2026H2混合电源架构及2027行级方案计划",
+      "claimNature": "平台商一手，生态数量非合格供应商数",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "coilcraft-slv",
+      "url": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/tlvr-inductors/slv/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-coilcraft-slv.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "923c146cb7d7dd5c2dcf16ccd8436ca38e500852b7011173a59c2dc658136e62",
+      "bytes": 19526,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": null,
+      "reportPeriod": "SLV系列型号规格",
+      "claimNature": "公司一手规格，不代表已获指定客户认证",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "slv1211-pdf",
+      "url": "https://www.coilcraft.com/getmedia/1314dd11-c839-4e26-a620-7609fda77d44/slv1211.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-slv1211-pdf.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "3313d1dc00c1373e6d8e4125cee11a5d3b51a85824a468654f9f1bdca5bc0b47",
+      "bytes": 226765,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": "2026-03-12",
+      "reportPeriod": "Document1827规格修订03/12/26",
+      "claimNature": "公司一手规格PDF，非采购成交",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "coilcraft-prices",
+      "url": "https://www.coilcraft.com/en-us/partupload/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-coilcraft-prices.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1ba0069dbb6d8d2afac599ee5b48e56a102056ec9948bd0146cbb9eff77b4e24",
+      "bytes": 19764,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": null,
+      "reportPeriod": "动态询价入口，静态未返回具体型号价格/库存",
+      "claimNature": "公司入口；网页模板不是有效报价",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "jx-rolled",
+      "url": "https://www.jx-nmm.com/products/copper_foil_and_alloy/rolled_copper_foil/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-jx-rolled.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "8d6d79afa9b3f9a00100f85054e0bfa65dc49787ab8dd5e99e952e741a250b61",
+      "bytes": 32020,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": null,
+      "reportPeriod": "压延铜箔类型、适用场景与代表性质",
+      "claimNature": "公司一手规格，非高端刚性PCB验收",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "jx-electrodeposited",
+      "url": "https://www.jx-nmm.com/products/copper_foil_and_alloy/electrodeposited_copper_foil/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-jx-electrodeposited.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "fc460710ad23c3f05063eeaaf7bfdbf96aec0effed7359bdc863d65ae1835c60",
+      "bytes": 29205,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": null,
+      "reportPeriod": "电解铜箔类型与适用场景",
+      "claimNature": "公司一手规格",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "jx-surface",
+      "url": "https://www.jx-nmm.com/products/copper_foil_and_alloy/rolled_copper_foil/surface_treatment.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-jx-surface.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c533c4b105d385c044d2a1defa9a15313b1af03805424d57c65f36b22310e84b",
+      "bytes": 30409,
+      "contentAssessment": "body_available_not_automatically_verified",
+      "publicationDate": null,
+      "reportPeriod": "12微米铜箔参考粗糙度与树脂适配",
+      "claimNature": "公司一手代表值，非保证值或客户合格供应商名录",
+      "independence": "一手；同公司多页、其公告转载及同份文档不同取数后端不算独立证据"
+    },
+    {
+      "key": "ocp-sst-web",
+      "url": "https://www.opencompute.org/documents/ocp-sst-design-specification-v0-3-final-pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-ocp-sst-web.json",
+      "publicationDate": null,
+      "reportPeriod": "Revision0.3.0；封面生效2026-06-22、版本历史2026-05-20；NVIDIA称7月公布",
+      "claimNature": "规范要求与未定义项，非客户测试结果",
+      "accessDate": "2026-10-16",
+      "backend": "web official page text fallback",
+      "status": "retrieved",
+      "sha256": "18a0286e60a88a7a582ffe293e10cd557e29dc9d36753704f136c6336233140a",
+      "bytes": 13124,
+      "independence": "原始发布方；缓存/多后端不是独立确认"
+    },
+    {
+      "key": "ocp-sst-cover",
+      "url": "https://www.opencompute.org/documents/ocp-sst-design-specification-v0-3-final-pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-ocp-sst-cover-web.json",
+      "publicationDate": null,
+      "reportPeriod": "封面/历史日期核对，与上条为同一文档",
+      "claimNature": "规范日期，不算第二独立来源",
+      "accessDate": "2026-10-16",
+      "backend": "web official page text fallback",
+      "status": "retrieved",
+      "sha256": "22d182f474b65fbf431d661088ad898cd5477d04247689885234cc7cf858449f",
+      "bytes": 14293,
+      "independence": "原始发布方；缓存/多后端不是独立确认"
+    },
+    {
+      "key": "mouser-web",
+      "url": "https://www.mouser.com/en/ProductDetail/Advanced-Energy-Artesyn/700-015746-0100?qs=vvQtp7zwQdPWCjnjWd2W5Q%3D%3D",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-mouser-web.json",
+      "publicationDate": null,
+      "reportPeriod": "工具标抓取约两个月前；具体报价生效日不明",
+      "claimNature": "经销商缓存挂牌，非2026-10-16现时报价",
+      "accessDate": "2026-10-16",
+      "backend": "web official page text fallback",
+      "status": "retrieved",
+      "sha256": "41c0b68ff72dc25e52841c0e31a3e503919a93ce4cccd0dfbd0a15bd8f7e8bb5",
+      "bytes": 10392,
+      "independence": "原始发布方；缓存/多后端不是独立确认"
+    }
+  ],
+  "sourceDocumentCount": 13,
+  "attempts": [
+    {
+      "key": "delta-q2-transcript",
+      "url": "https://filecenter.deltaww.com/IR/download/calendar/2Q26_Transcript.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-q2-transcript.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1d3cf7fb34d23713300c694b86e0af732115eb937b24996b649591aad107916b",
+      "bytes": 259508,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "liteon-ocp",
+      "url": "https://www.liteon.com/en/news/press-center/content/liteon-ocp-2026",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-liteon-ocp.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "720409337f87c73c1ac3d7b52c808be788daac6c9efde32b1fe17c6de57c7c58",
+      "bytes": 10604,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "liteon-september",
+      "url": "https://www.liteon.com/en/news/press-center/content/liteon-monthly-sales-sep-2026",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-liteon-september.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9ba9fdb646fd187bfdca6da557676d355ab0ccedcb0aba397daeb3fc13f2eb08",
+      "bytes": 51474,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "delta-datacenter",
+      "url": "https://www.deltaww.com/en-US/products/data-center",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-datacenter.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "aa520871a60b3de2d12cc6c39e3d3f3e7b2dd7d1b5c449b9f4881a1d6b58baf1",
+      "bytes": 29055,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "coilcraft-products",
+      "url": "https://www.coilcraft.com/en-us/products/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-coilcraft-products.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "4d3f046f6ca5cda52fecd8e83a29c4e8d6110f3ab55e9ec7e23937eb1516d030",
+      "bytes": 277,
+      "contentAssessment": "security_challenge"
+    },
+    {
+      "key": "jx-products",
+      "url": "https://www.jx-nmm.com/products/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-jx-products.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "d03679f82cdece25ea214f90a289ddb2d76c4f8bf8a95f6d9e1516390d685dd7",
+      "bytes": 34194,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "delta-ocp",
+      "url": "https://www.deltapowersolutions.com/en/mcis/news-2026-delta-showcases-energy-saving-grid-to-chip-infrastructure-solutions-for-sustainable-ai-at-ocp-global-summit.php",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-ocp.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "40f80dbd658f2620592cfcdb5ad951897b12b76cb8e5ec372213ce26447095c9",
+      "bytes": 35830,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "delta-pdb",
+      "url": "https://filecenter.deltaww.com/Products/download/2510/202510160921259104.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-pdb.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "failed",
+      "sha256": "621c14b48e1eacd21295d24777ee5ed1449ab3a2024f0f5a06ea58d5b0d57c8e",
+      "bytes": 323669,
+      "error": "Command '['pdftotext', '-layout', '/tmp/ai-chain-p13-20261015/batch20-delta-pdb.pdf', '/tmp/ai-chain-p13-20261015/batch20-delta-pdb.txt']' returned non-zero exit status 1.",
+      "contentAssessment": "not_pdf_terms_page"
+    },
+    {
+      "key": "delta-inrow",
+      "url": "https://www.deltaww.com/en-US/products/dc-power-systems/800-vdc-in-row-power",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-inrow.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "95b7e81fb50dba436feee99f94045d9c81c6b5bb16b6f46fa4e3bf20e1f63242",
+      "bytes": 6290,
+      "contentAssessment": "product_heading_only"
+    },
+    {
+      "key": "coilcraft-tlvr",
+      "url": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/tlvr-inductors/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-coilcraft-tlvr.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6115909a31ab625d678222f51c7bd0def32c2ed16cb16b0bfe277583b2799a39",
+      "bytes": 19954,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "mouser",
+      "url": "https://www.mouser.com/en/ProductDetail/Advanced-Energy-Artesyn/700-015746-0100?qs=vvQtp7zwQdPWCjnjWd2W5Q%3D%3D",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-mouser.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "712b33e0f75f705e26786ec4bd0bc0a5e439fca6655b4fcadfa222f92594a8fc",
+      "bytes": 1259,
+      "contentAssessment": "access_denied"
+    },
+    {
+      "key": "jx-rolled",
+      "url": "https://www.jx-nmm.com/products/copper_foil_and_alloy/rolled_copper_foil/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-jx-rolled.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "8d6d79afa9b3f9a00100f85054e0bfa65dc49787ab8dd5e99e952e741a250b61",
+      "bytes": 32020,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "jx-electrodeposited",
+      "url": "https://www.jx-nmm.com/products/copper_foil_and_alloy/electrodeposited_copper_foil/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-jx-electrodeposited.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "fc460710ad23c3f05063eeaaf7bfdbf96aec0effed7359bdc863d65ae1835c60",
+      "bytes": 29205,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "coilcraft-slv",
+      "url": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/tlvr-inductors/slv/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-coilcraft-slv.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "923c146cb7d7dd5c2dcf16ccd8436ca38e500852b7011173a59c2dc658136e62",
+      "bytes": 19526,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "delta-pdb-reader",
+      "url": "https://filecenter.deltaww.com/Products/download/2510/202510160921259104.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-pdb-reader.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a26db3e017513507ff1b3267653b94f46a4871a07b572927360ce27fd53c0936",
+      "bytes": 20243,
+      "contentAssessment": "terms_page_not_requested_document"
+    },
+    {
+      "key": "coilcraft-slv1211",
+      "url": "https://www.coilcraft.com/en-us/products/power/shielded-inductors/tlvr-inductors/slv/slv1211/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-coilcraft-slv1211.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5ab61ceaeee5e7d449f0f63a69a8c887d394df7df2e50e8114a1e1b22d02b304",
+      "bytes": 531,
+      "contentAssessment": "security_challenge"
+    },
+    {
+      "key": "jx-surface",
+      "url": "https://www.jx-nmm.com/products/copper_foil_and_alloy/rolled_copper_foil/surface_treatment.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-jx-surface.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c533c4b105d385c044d2a1defa9a15313b1af03805424d57c65f36b22310e84b",
+      "bytes": 30409,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "nvidia-2026",
+      "url": "https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-nvidia-2026.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "eacc037db4c26c59557f255d668f8c75fe01df58bc34da233ef342039a8ce257",
+      "bytes": 28380,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "nvidia-architecture",
+      "url": "https://www.nvidia.com/en-us/data-center/technologies/800-vdc-architecture/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-nvidia-architecture.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "69f640e70bfe22471e6c873ddd7ffb938b455883d61c2c14f1cf48cae9d50006",
+      "bytes": 24385,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "ocp-sst",
+      "url": "https://www.opencompute.org/documents/ocp-sst-design-specification-v0-3-final-pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-ocp-sst.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden",
+      "contentAssessment": "direct_download_403_web_text_available"
+    },
+    {
+      "key": "ocp-lvdc",
+      "url": "https://www.opencompute.org/documents/dcf-power-distribution-lvdc-white-paper-version-1-0-final-pdf-1",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-ocp-lvdc.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden",
+      "contentAssessment": "direct_download_403"
+    },
+    {
+      "key": "slv1211-pdf",
+      "url": "https://www.coilcraft.com/getmedia/1314dd11-c839-4e26-a620-7609fda77d44/slv1211.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-slv1211-pdf.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "3313d1dc00c1373e6d8e4125cee11a5d3b51a85824a468654f9f1bdca5bc0b47",
+      "bytes": 226765,
+      "contentAssessment": "body_available_not_automatically_verified"
+    },
+    {
+      "key": "coilcraft-prices",
+      "url": "https://www.coilcraft.com/en-us/partupload/",
+      "path": "/tmp/ai-chain-p13-20261015/batch20-coilcraft-prices.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1ba0069dbb6d8d2afac599ee5b48e56a102056ec9948bd0146cbb9eff77b4e24",
+      "bytes": 19764,
+      "contentAssessment": "body_available_not_automatically_verified"
+    }
+  ],
+  "updates": {
+    "C43-1": {
+      "reading": "【缓存报价／非当前】Jina拒绝访问；web缓存标抓取约两个月前，700-015746-0100非备货、工厂16周；USD36件档761.17/件、合27,402.12。报价有效日及现时库存未确认，不生成第二次周读数。来源：https://www.mouser.com/en/ProductDetail/Advanced-Energy-Artesyn/700-015746-0100?qs=vvQtp7zwQdPWCjnjWd2W5Q%3D%3D，发布月日未单列核实，核验2026-10-16。",
+      "date": "具体报价日未知（工具缓存约两个月前）；核验2026-10-16",
+      "review": "固定SKU缓存数量/币种已核，非当前新报价；继续部分",
+      "status": "部分读数"
+    },
+    "C43-2": {
+      "reading": "【指引／展品】台达7月纪要Q3量产计划同时限定全年出货有限、明显放量或到次年；部分Rubin仍可低压。光宝10月14日展示800V与95kW DC/DC，未披露逐客户验收或高压专属量产收入；9月Cloud&AIoT占59%是混合业务。来源：https://filecenter.deltaww.com/IR/download/calendar/2Q26_Transcript.pdf，2026-07-30，核验2026-10-16；https://www.liteon.com/en/news/press-center/content/liteon-ocp-2026，2026-10-14，核验2026-10-16；https://www.liteon.com/en/news/press-center/content/liteon-monthly-sales-sep-2026，2026-10-08，核验2026-10-16。",
+      "date": "计划2026-07-30；月报2026-09；展示2026-10-14；核验2026-10-16",
+      "review": "补量产计划的出货限制和新品展示，逐客户实际兑现仍缺",
+      "status": "部分读数"
+    },
+    "C43-6": {
+      "reading": "【架构计划】NVIDIA 8月11日区分2026H2混合800V电源架、2027行级中心（≤2MW/行）与设施级DC block。80多家生态公司不是同客户第二供方验收；台达称部分Rubin可继续低压，实际出货取决采用。未核得具名批次替代/延迟实绩。来源：https://blogs.nvidia.com/blog/800-vdc-power-architecture-ai-factory/，2026-08-11，核验2026-10-16；https://filecenter.deltaww.com/IR/download/calendar/2Q26_Transcript.pdf，2026-07-30，核验2026-10-16。",
+      "date": "2026-07-30／08-11计划口径；核验2026-10-16",
+      "review": "混合/行级/设施级路线分开，不能将生态名单作验收",
+      "status": "部分读数"
+    },
+    "C43-7": {
+      "reading": "目标批量验收、复购及同架构净价交期未取。OCP SST0.3.0为800V单极设计规范，150%恒流150ms是故障协调建议；详细负载测试曲线留未来版本。规范非测试结果，PDB入口仅返回条款页。来源：https://www.opencompute.org/documents/ocp-sst-design-specification-v0-3-final-pdf，发布月日未单列核实，核验2026-10-16，PDF10/14页。",
+      "date": "规范封面生效2026-06-22；实际验收未取；核验2026-10-16",
+      "review": "规范/批次验收分列；PDB正文未取",
+      "status": "本周未取"
+    },
+    "C43-8": {
+      "reading": "目标批量净价/交期未取。SLV1211-101KED为100nH±10%，25/100/125°C的Isat125/102/97A按20%电感下降定义，温升20/40°C的Irms43/60A非同概念。价格入口安全验证，免费样品不当供给。来源：https://www.coilcraft.com/getmedia/1314dd11-c839-4e26-a620-7609fda77d44/slv1211.pdf，2026-03-12，核验2026-10-16，PDF1页；https://www.coilcraft.com/en-us/partupload/，发布月日未单列核实，核验2026-10-16。",
+      "date": "规格修订2026-03-12；批量报价未取；核验2026-10-16",
+      "review": "固定料号/温度/饱和与热条件已核，净价交期仍缺",
+      "status": "本周未取"
+    },
+    "C40-6": {
+      "reading": "目标净报价/交期/客户合格供方未取。JX压延FPC与电解刚性板分别列型，12μm参考表面处理GHY5/BHM的Rz代表值0.40/0.70μm非保证值；不能把产品目录当客户认证。铜基价与加工费尚未分离。来源：https://www.jx-nmm.com/products/copper_foil_and_alloy/rolled_copper_foil/surface_treatment.html，发布月日未单列核实，核验2026-10-16；https://www.jx-nmm.com/products/copper_foil_and_alloy/rolled_copper_foil/，发布月日未单列核实，核验2026-10-16；https://www.jx-nmm.com/products/copper_foil_and_alloy/electrodeposited_copper_foil/，发布月日未单列核实，核验2026-10-16。",
+      "date": "规格页无发布日期；报价/交期未取；核验2026-10-16",
+      "review": "工艺/粗糙度/树脂范围已核，目标量价资格缺",
+      "status": "本周未取"
+    }
+  },
+  "preservedFields": {
+    "constraints/C43-rack-power-800v.md": {
+      "阶段": "| 阶段 | 【推断】S2，标注日期 2026-10-09；推翻登记表 S1，依据见下文主题、重估与扩产证据 |",
+      "供需状态": "| 供需状态 | 未证实；2026-10-09；范围：低压机架电源及高压整架产品，全球总量与逐客户交付分别判断；依据「供给响应与距缓解时间」及「投资结论」，单一渠道货架交期不足以外推行业短缺，AEIS 管理层称自身制造产能不受限，高压整架交期仍未核实。 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-09；租金来源：认证、生态（候选）；依据「投资结论」及「技术替代风险」，认证先发溢价有待客户付费验收与现金兑现，多源认证及转换级删除限制持续租金。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【推断】【假设】3/5；联合设计与认证延长优势，但开放接口、多家供货和转换级减少限制租期 |",
+      "对象属性": "| 对象属性 | 主：新路线观察。【推断】依据「供给响应与距缓解时间」及「技术替代风险」，高压机架仍需客户验证、平台导入与全面量产，公开架构设计尚非全行业量产实绩。次：技术-生态收费权。【推断】依据「机制：为什么卡」及「投资结论」，联合设计与整柜认证可能带来先发溢价，持续租金仍需同规格售价及利润兑现验证。 |"
+    },
+    "constraints/C40-high-end-ccl.md": {
+      "阶段": "| 阶段 | 【推断】S3；标注日期 2026-10-09。扩产密集且估值重估，见供给与估值两节；将登记表“S2 到 S3”收敛为 S3。 |",
+      "供需状态": "| 供需状态 | 【推断】未证实；范围：M8/M9 同等低损耗 CCL 及半固化片，台湾、中国大陆、日韩厂商及海外基地供应的服务器／网络客户；日期：2026-10-09；依据：「供给响应与距缓解时间」未核实分级合格产能与厂商级交期，「机制：为什么卡」的提价公告仅证明报价和成本传导。 |",
+      "优势状态": "| 优势状态 | 【推断】验证中；租金来源：认证；范围：获服务器／网络客户量产认证的 M8/M9 材料组合，台湾及日韩、中国大陆供应商；日期：2026-10-09；依据：「机制：为什么卡」台光电毛利改善与「持久性评分」的转换成本支持候选优势，但分级利润、现金回报及持续性未核实。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【推断】【假设】3/5；认证提高转换成本，但同行扩产、混压与光互联限制租金持续期。 |",
+      "对象属性": "| 对象属性 | 【推断】主：技术-生态收费权——「持久性评分」指出认证提高转换成本，「机制：为什么卡」记录台光电毛利率同比扩大，支持已认证材料组合的收费权候选；持续超额资本回报尚未证实。 |"
+    }
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5"
+  },
+  "counts": {
+    "有读数": 53,
+    "部分读数": 196,
+    "本周未取": 52,
+    "季度待发布": 6
+  },
+  "summary": "第二十批补高压电源计划/展示与架构、SST规范、磁性元件及铜箔规格边界；六行应取人工复核回写。累计120行（应取109、主动补核11），234项应取仍125项待审；当前53有读数/196部分/52未取/6待发布。",
+  "manualReview": {
+    "total": 120,
+    "due": 109,
+    "extra": 11,
+    "pending": 125
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-q2-p4.png",
+      "sha256": "2b01466bdefbe88b016ea4f58a7c2bf428057874405892f547e63d32eae9ff6d"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch20-delta-q2-p6.png",
+      "sha256": "fc6c3fe5db3e8d8605d75bdf5e0392ad68fa70b9d76a785a3476f2209de6dd81"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch20-slv1211-p1.png",
+      "sha256": "3ff5d569dd53da154a4934528e4d8edc715f50decc231a4160dce17984233f1b"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch20-coilcraft-browser-challenge.txt",
+      "sha256": "75ce940b69e8c57df6cda8b073ed311e98ae51b0152c5807740f53b61631b185"
+    }
+  ],
+  "calculations": {
+    "historicalMouserQuantity": 36,
+    "historicalMouserUSDunit": 761.17,
+    "historicalMouserUSDtotal": 27402.12
+  },
+  "limitations": [
+    "所有六项目标字段仍有缺口，规格/缓存不是当前完整量价或客户资格",
+    "OCP文本通过web读取，本地原PDF未取；不声称完成现场测试",
+    "当前范围仍为10月15日审计的307/234项，10月16日逐项核验日保留"
+  ],
+  "futureRechecksActualComplete": false
+}

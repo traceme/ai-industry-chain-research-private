@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T06:43:40.925934+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "BESI lease and liquidity budgets published; original cash paths retained; real progress.",
+  "thisGoalTurn": "Resolved known RS scope and new374-share future in-kind plan; approved fixed gross bonus paired once into capital; published.",
+  "validation": {
+    "sourceMeasurementCapitalAndFingerprintChecks": 70,
+    "lasertecFinancialTests": 21,
+    "newFinancialTests": 7,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 194,
+    "indexedPages": 193,
+    "httpRoutes": 10,
+    "reportNumericCellsMatched": 20,
+    "classificationAndInputCellsMatched": 66,
+    "visuallyInspectedLayouts": 4,
+    "actualSearchClickVerified": true
+  },
+  "source": {
+    "annualArchivedOriginalMatched": true,
+    "annualSameDayJinaReused": true,
+    "agmJinaFresh": true,
+    "rsOriginalAndJinaFresh": true,
+    "rsAnnouncementDate": "2026-10-01",
+    "newRs374IsPlanNotDelivered": true,
+    "annualPagesVisuallyInspected": [
+      52,
+      60,
+      65,
+      73,
+      83,
+      103
+    ],
+    "agmAndRsOriginalPageVisuallyInspected": true,
+    "bookTaxFlowAuthorizationMeasurementsSeparated": true,
+    "newQuote": false,
+    "newReportingPeriod": false,
+    "newCalendarCheck": false
+  },
+  "model": {
+    "approvedBonusGross": "818.295969",
+    "partialCapitalAfterBonus": "72878.780031",
+    "awardNetAdjustment": null,
+    "compensationCostRetained": true,
+    "oldModelOperatingValueUnchanged": true,
+    "bookProvisionUsedAsCash": false,
+    "taxDtaUsedAsExpenseOrRefund": false,
+    "inKindContributionUsedAsNewBankCash": false,
+    "authorizationUsedAsActualGrantCount": false,
+    "sameAwardCashAndDilutionChargedTwice": false,
+    "currentCapitalOrFairValueClaimed": false
+  },
+  "completionAudit": [
+    {
+      "requirement": "1. Close recent high-value evidence gaps",
+      "state": "partial",
+      "evidence": [
+        "reviews/2026-10-18-disclosure-checkpoints.md",
+        "reviews/2026-10-19-besi-lease-liquidity-budget.md",
+        "reviews/2026-10-19-lasertec-awards-bonus-capital.md"
+      ],
+      "remaining": "Scheduled actual reports, cash/product evidence and capital remain incomplete."
+    },
+    {
+      "requirement": "2. Nine concise six-field cards",
+      "state": "structure complete",
+      "evidence": "signals/_focus-cards.md",
+      "cards": 9,
+      "fields": 54,
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": "3. Priority cash/valuation closure extended to22",
+      "state": "incomplete",
+      "evidence": "signals/_valuation-readiness.md",
+      "conditionalCompanies": 19,
+      "missingValuationFacts": 3,
+      "remaining": [
+        "Necessary operating cash, actual tax/settlement and current capital",
+        "Same-grant award fair claims and embedded FCFF burdens, matched after tax",
+        "Actual374-share delivery after October22 and other post-August changes",
+        "Evidence of adequate replacement, working-capital and cash budgets"
+      ]
+    },
+    {
+      "requirement": "4. Shared current status",
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-lasertec-awards-http.json"
+      ],
+      "currentAndHistoricalHandoffsSeparated": true
+    }
+  ],
+  "nextAction": "Lasertec necessary cash and other post-balance capital; verify374 delivery afterOctober22; seek only matched same-grant service/settlement/tax evidence.",
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "priorLasertecWorkingAndSharesJsonUnchanged": true,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_lasertec_awards.py": "ba1415a4c9e3c9620341e259e5a82730e09345e6bf96e969a5c238f5dc46e974",
+    "tasks/test_p14_lasertec_awards.py": "0120d8f87bcafdca2c0e0f02d53be3a887e80f4926ffc304f7b0c11082d5a447",
+    "reviews/2026-10-19-lasertec-awards-bonus-capital.md": "c8e4a2e1548bbaf4c1bf2aa5a6dfc8f76195ea9fbeceea45b1b8ff910de78efd",
+    "reviews/2026-10-19-lasertec-exercise-share-pairing.md": "09b1d3627cdda842145f01f0fa70767565f53d43d3c844d23128ca538e286cc1",
+    "reviews/2026-10-19-lasertec-maintenance-capital.md": "539a0a1315d5b574c9483c6ace896c7b9d4eea4372916637ae6b5f67363f54c1",
+    "companies/6920-T.md": "466dd9fb94cded942b7a628a09d21f51eec4a80fb83ec09f9804aed0cacb09a2",
+    "signals/_weekly-status.md": "28890ceba7a1b2c9bdfaf9a64fa503048ab37be692314b2ba30798c77799a4c4",
+    "signals/_valuation-readiness.md": "2f2e7ebe247f7978db1e775b376e17636afc84ed2cfae089f655797117999b73",
+    "watchlist.md": "70e765d996b852e47c1aed744d41302cb52faa41694cbda06f98d1882e9384b0",
+    "docs/BRIEF.md": "65bd508134113560cf7111b770207b86bf149249b492982b4989afa8f0f306df",
+    "docs/PHASE.md": "1b26330ad25a5b55d46cf49d86a8fa7ee33d7c3afb74362517f4348784e49443",
+    "docs/NEXT-PHASE.md": "a8669d76d76f9c99dcf6606ecfba2066bf39a4728b159099931037cac8262531",
+    "handoff.md": "803e65ef9ae29f0a936380135ae931a67fe42c6899936d84f2cdd9128814a44c",
+    "tasks/results/p14-lasertec-awards-checks.md": "01d182e25a99c17158d5d689385775d44c2aa8864fab30d0119c0684eace9ada"
+  },
+  "evidenceHashes": {
+    "tasks/results/p14-lasertec-awards.json": "43ba852d9d7d36d74552fa78ba1f21ca4261f1d90afbe9378b1dcbab53c6c9dc",
+    "tasks/results/p14-lasertec-awards-http.json": "1cacf897d26ec0bb40fcc8211996362ae8432bb92e38ee5ed99def783514bf51",
+    "tasks/results/p14-lasertec-awards-layout.json": "59345723f989abc8d4705fd78800d44e93170ebc179d3196f689724efcfd7533",
+    "tasks/results/p14-lasertec-awards-search.json": "8b4b05b014eddb5add372a07a48373c51a6f63fc192f371df7624321d3efc0d9"
+  },
+  "sourceVisualEvidenceHashes": {
+    "/tmp/ai-chain-p14-lasertec-awards/annual-52.png": "f8ac7fee12b405da3989109bc9a30b704b0b7ee39ee76d936f220fab431eca2f",
+    "/tmp/ai-chain-p14-lasertec-awards/annual-60.png": "ea13667c4daef5506af11535baf1cb34b2f3cae8337db6a8ea1a309b9e95c51a",
+    "/tmp/ai-chain-p14-lasertec-awards/annual-65.png": "2701a26b714a5154361fff66131b80f2d8ca3a1250b141cbaa54ea4318ebbbec",
+    "/tmp/ai-chain-p14-lasertec-awards/annual-73.png": "ac3f9d2ba8e24abdccf9131c355efc392c264de6daaeed0e07c1869a912e8c26",
+    "/tmp/ai-chain-p14-lasertec-awards/annual-83.png": "eada3b1e1b4374874be9e7bb22fb8db371720c39f90384b516aa02e49b01094e",
+    "/tmp/ai-chain-p14-lasertec-awards/annual-103.png": "413ba4e9ae7d66d4ff8b60fe591518365f291aa3404dbb98c021fc844763b56c",
+    "/tmp/ai-chain-p14-lasertec-awards/agm-1.png": "bf73ac245701f534b01761026a8efd8e3eebf88649638b65012142d3d05b2156",
+    "/tmp/ai-chain-p14-lasertec-awards/rs-1.png": "4ee25578028294819842a2a2a5797336075f850fde7b12be863d3099d3130445"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "browserSession": "p14-lasertec-awards closed; native input and observed hit-tested pointer search click",
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "consecutiveExternalBlockerTurns": 0
+}

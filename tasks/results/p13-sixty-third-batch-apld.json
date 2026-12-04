@@ -1,0 +1,1042 @@
+{
+  "asOf": "2026-10-16",
+  "ticker": "APLD",
+  "unit": "USD million unless stated",
+  "sources": {
+    "FY26": {
+      "path": "/tmp/ai-chain-p13-20261015/batch63-apld-fy26.txt",
+      "sha256": "ece6b696c47191bdb0f73ec9b21e413ec11938747e27a85f88d1df998ba3a015",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000048/apld-20260531.htm",
+      "publicationDate": "2026-07-29",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；IR与监管镜像及跨期不当独立验证"
+    },
+    "Q127": {
+      "path": "/tmp/ai-chain-p13-20261015/batch42-apld-q1.txt",
+      "sha256": "aa231429bae706716ca97046809c4320ec5aed8be27e2b9858de77df9720f277",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm",
+      "publicationDate": "2026-10-07",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；IR与监管镜像及跨期不当独立验证"
+    },
+    "H126": {
+      "path": "/tmp/ai-chain-p13-20261015/apld-h1.txt",
+      "sha256": "30e1d1bfe6da1e53435c6972a54e429d1b019654c910a081675a1a0c58b27591",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000006/apld-20251130.htm",
+      "publicationDate": "2026-01-08",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；IR与监管镜像及跨期不当独立验证"
+    },
+    "9M26": {
+      "path": "/tmp/ai-chain-p13-20261015/apld-q3-10q.txt",
+      "sha256": "bd29f12876aaec6f2f2affbc58021b79393cec3fa10cb5bfc77d21f7b8e277bf",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000030/apld-20260228.htm",
+      "publicationDate": "2026-04-08",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；IR与监管镜像及跨期不当独立验证"
+    },
+    "news": {
+      "path": "/tmp/ai-chain-p13-20261015/batch63-apld-news.txt",
+      "sha256": "8100e7a9bac1d378bd950f4b5b851294be4e6a3abf3340ff239cf7e9ee67e030",
+      "url": "https://ir.applieddigital.com/news-events/press-releases",
+      "publicationDate": null,
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；IR与监管镜像及跨期不当独立验证"
+    }
+  },
+  "bindings": [
+    {
+      "source": "FY26",
+      "line": 1916,
+      "span": 1,
+      "label": "Interest paid",
+      "literal": "263,402",
+      "excerpt": "Interest paid\t$\t263,402 \t\t\t$\t62,712 \t\t\t$\t17,782 \t"
+    },
+    {
+      "source": "FY26",
+      "line": 1917,
+      "span": 1,
+      "label": "Income taxes paid",
+      "literal": "241",
+      "excerpt": "Income taxes paid\t$\t241 \t\t\t$\t105 \t\t\t$\t5 \t"
+    },
+    {
+      "source": "FY26",
+      "line": 1878,
+      "span": 1,
+      "label": "Repayment of finance leases",
+      "literal": "99,455",
+      "excerpt": "Repayment of finance leases\t(99,455)\t\t\t(125,073)\t\t\t(59,967)\t"
+    },
+    {
+      "source": "FY26",
+      "line": 1920,
+      "span": 1,
+      "label": "Finance right-of-use assets obtained",
+      "literal": "25,214",
+      "excerpt": "Finance right-of-use assets obtained by lease obligation\t$\t25,214 \t\t\t$\t113,674 \t\t\t$\t227,047 \t"
+    },
+    {
+      "source": "H126",
+      "line": 457,
+      "span": 1,
+      "label": "Repayment of finance leases",
+      "literal": "(70,050)",
+      "excerpt": "Repayment of finance leases(70,050)(62,170)"
+    },
+    {
+      "source": "9M26",
+      "line": 457,
+      "span": 1,
+      "label": "Repayment of finance leases",
+      "literal": "(94,455)",
+      "excerpt": "Repayment of finance leases(94,455)(93,992)"
+    },
+    {
+      "source": "H126",
+      "line": 503,
+      "span": 1,
+      "label": "Finance right-of-use assets obtained",
+      "literal": "$24,292",
+      "excerpt": "Finance right-of-use assets obtained by lease obligation$24,292$97,489"
+    },
+    {
+      "source": "9M26",
+      "line": 503,
+      "span": 1,
+      "label": "Finance right-of-use assets obtained",
+      "literal": "$25,214",
+      "excerpt": "Finance right-of-use assets obtained by lease obligation$25,214$106,754"
+    },
+    {
+      "source": "Q127",
+      "line": 411,
+      "span": 1,
+      "label": "Interest paid",
+      "literal": "$242,852$9,039",
+      "excerpt": "Interest paid$242,852$9,039"
+    },
+    {
+      "source": "Q127",
+      "line": 369,
+      "span": 1,
+      "label": "Repayment of finance leases",
+      "literal": "(14,252)(29,932)",
+      "excerpt": "Repayment of finance leases(14,252)(29,932)"
+    },
+    {
+      "source": "Q127",
+      "line": 415,
+      "span": 1,
+      "label": "Finance right-of-use assets obtained",
+      "literal": "$—$3,966",
+      "excerpt": "Finance right-of-use assets obtained by lease obligation$—$3,966"
+    },
+    {
+      "source": "Q127",
+      "line": 414,
+      "span": 1,
+      "label": "Operating right-of-use assets obtained",
+      "literal": "$5,497$—",
+      "excerpt": "Operating right-of-use assets obtained by lease obligation$5,497$—"
+    },
+    {
+      "source": "Q127",
+      "line": 362,
+      "span": 1,
+      "label": "CASH FLOW PROVIDED BY (USED IN) OPERATING ACTIVITIES",
+      "literal": "63,921(81,531)",
+      "excerpt": "CASH FLOW PROVIDED BY (USED IN) OPERATING ACTIVITIES 63,921(81,531)"
+    },
+    {
+      "source": "Q127",
+      "line": 364,
+      "span": 1,
+      "label": "Purchases of property and equipment and other assets",
+      "literal": "(2,074,698)(249,914)",
+      "excerpt": "Purchases of property and equipment and other assets(2,074,698)(249,914)"
+    },
+    {
+      "source": "Q127",
+      "line": 366,
+      "span": 1,
+      "label": "Investment in companies",
+      "literal": "(8,181)",
+      "excerpt": "Investment in companies(8,181)—"
+    },
+    {
+      "source": "Q127",
+      "line": 258,
+      "span": 1,
+      "label": "Tax payments for restricted stock upon vesting",
+      "literal": "(99,413)",
+      "excerpt": "Tax payments for restricted stock upon vesting———————(99,413)—(99,413)—(99,413)"
+    },
+    {
+      "source": "Q127",
+      "line": 384,
+      "span": 1,
+      "label": "Dividends issued on preferred stock",
+      "literal": "(1,543)",
+      "excerpt": "Dividends issued on preferred stock(1,543)(1,576)"
+    },
+    {
+      "source": "Q127",
+      "line": 416,
+      "span": 1,
+      "label": "Property and equipment in accounts payable",
+      "literal": "142,284",
+      "excerpt": "Property and equipment in accounts payable and accrued liabilities$142,284$132,113"
+    },
+    {
+      "source": "Q127",
+      "line": 691,
+      "span": 1,
+      "label": "The Company capitalizes a portion of the interest",
+      "literal": "$35.7 million and $8.7 million",
+      "excerpt": "The Company capitalizes a portion of the interest on funds borrowed to finance its capital expenditures. Capitalized interest is recorded as part of an asset’s cost and is depreciated over the same period as the related asset. Capitalized interest costs were $35.7 million and $8.7 million for the three months ended August 31, 2026 and August 31, 2025, respectively."
+    },
+    {
+      "source": "Q127",
+      "line": 198,
+      "span": 1,
+      "label": "Interest expense 77,383",
+      "literal": "8,013",
+      "excerpt": "Interest expense 77,383 8,013"
+    },
+    {
+      "source": "Q127",
+      "line": 199,
+      "span": 1,
+      "label": "Interest income (2)",
+      "literal": "(35,821)(857)",
+      "excerpt": "Interest income (2)(35,821)(857)"
+    },
+    {
+      "source": "Q127",
+      "line": 205,
+      "span": 1,
+      "label": "Income tax expense",
+      "literal": "1,886 8",
+      "excerpt": "Income tax expense 1,886 8"
+    },
+    {
+      "source": "Q127",
+      "line": 114,
+      "span": 1,
+      "label": "Cash and cash equivalents$",
+      "literal": "$2,949,909$1,591,988",
+      "excerpt": "Cash and cash equivalents$2,949,909$1,591,988"
+    },
+    {
+      "source": "Q127",
+      "line": 115,
+      "span": 1,
+      "label": "Restricted cash",
+      "literal": "313,385 2,381,027",
+      "excerpt": "Restricted cash 313,385 2,381,027"
+    },
+    {
+      "source": "Q127",
+      "line": 133,
+      "span": 1,
+      "label": "Current portion of debt",
+      "literal": "112,645 16,422",
+      "excerpt": "Current portion of debt 112,645 16,422"
+    },
+    {
+      "source": "Q127",
+      "line": 146,
+      "span": 1,
+      "label": "Long-term debt 6,263,947",
+      "literal": "4,959,516",
+      "excerpt": "Long-term debt 6,263,947 4,959,516"
+    },
+    {
+      "source": "Q127",
+      "line": 865,
+      "span": 1,
+      "label": "2031 7.000% Senior Secured Notes 7.00%",
+      "literal": "1,590,000",
+      "excerpt": "2031 7.000% Senior Secured Notes 7.00%June 2031 1,590,000—"
+    },
+    {
+      "source": "Q127",
+      "line": 867,
+      "span": 1,
+      "label": "Bridge Facility (4)",
+      "literal": "April 2027—300,000",
+      "excerpt": "Bridge Facility (4)See below April 2027—300,000"
+    },
+    {
+      "source": "Q127",
+      "line": 871,
+      "span": 1,
+      "label": "Deferred financing costs, net of amortization",
+      "literal": "(345,013)(330,742)",
+      "excerpt": "Deferred financing costs, net of amortization(345,013)(330,742)"
+    },
+    {
+      "source": "Q127",
+      "line": 914,
+      "span": 1,
+      "label": "Total$6,721,605",
+      "literal": "$6,721,605",
+      "excerpt": "Total$6,721,605"
+    },
+    {
+      "source": "Q127",
+      "line": 1462,
+      "span": 1,
+      "label": "Total lease liabilities",
+      "literal": "60,869 45,947 106,816",
+      "excerpt": "Total lease liabilities 60,869 45,947 106,816"
+    },
+    {
+      "source": "Q127",
+      "line": 271,
+      "span": 1,
+      "label": "Balance, August 31, 2026",
+      "literal": "2,010,873",
+      "excerpt": "Balance, August 31, 2026 190,581$181,302$2,010,873 304,232,295$305(7,165,300)$(52,737)$2,492,725$(837,821)$1,602,472$5,684$1,608,156"
+    },
+    {
+      "source": "Q127",
+      "line": 264,
+      "span": 1,
+      "label": "Contributions from noncontrolling interest, net of costs",
+      "literal": "1,349",
+      "excerpt": "Contributions from noncontrolling interest, net of costs——1,349—————————"
+    },
+    {
+      "source": "Q127",
+      "line": 266,
+      "span": 1,
+      "label": "Noncontrolling interest preferred stock dividends",
+      "literal": "60,051",
+      "excerpt": "Noncontrolling interest preferred stock dividends——60,051————(60,051)—(60,051)—(60,051)"
+    },
+    {
+      "source": "Q127",
+      "line": 270,
+      "span": 1,
+      "label": "Net loss——(6,830)",
+      "literal": "(6,830)",
+      "excerpt": "Net loss——(6,830)—————(175,488)(175,488)(1,737)(177,225)"
+    },
+    {
+      "source": "Q127",
+      "line": 153,
+      "span": 1,
+      "label": "Series E-1 preferred stock,",
+      "literal": "61,831 shares",
+      "excerpt": "Series E-1 preferred stock, $0.001 par value, 62,500 shares authorized, 61,831 shares issued and outstanding at August 31, 2026, and 61,909 shares issued and outstanding at May 31, 2026 56,373 56,460"
+    },
+    {
+      "source": "Q127",
+      "line": 154,
+      "span": 1,
+      "label": "Series G preferred stock,",
+      "literal": "124,929",
+      "excerpt": "Series G preferred stock, $0.001 par value, 1,030,000 shares authorized, 128,750 shares issued and outstanding at August 31, 2026, and no shares issued and outstanding at May 31, 2026 124,929—"
+    },
+    {
+      "source": "Q127",
+      "line": 1689,
+      "span": 1,
+      "label": "Subsequent to the quarter, 128,750 shares",
+      "literal": "5.2 million shares",
+      "excerpt": "Subsequent to the quarter, 128,750 shares of Series G Preferred Stock were converted into an aggregate of 5.2 million shares of the Company’s common stock."
+    },
+    {
+      "source": "Q127",
+      "line": 69,
+      "span": 1,
+      "label": "As of October 6, 2026,",
+      "literal": "302,387,140",
+      "excerpt": "As of October 6, 2026, 302,387,140 shares of common stock, $0.001 par value, were outstanding."
+    },
+    {
+      "source": "Q127",
+      "line": 157,
+      "span": 1,
+      "label": "Common stock, $0.001",
+      "literal": "297,066,995 shares outstanding",
+      "excerpt": "Common stock, $0.001 par value, 600,000,000 shares authorized, 304,232,295 shares issued and 297,066,995 shares outstanding at August 31, 2026, and 295,048,903 shares issued and 287,883,603 shares outstanding at May 31, 2026 305 296"
+    },
+    {
+      "source": "Q127",
+      "line": 1382,
+      "span": 1,
+      "label": "There were no material changes to the terms of the redeemable",
+      "literal": "three months ended August 31, 2026",
+      "excerpt": "There were no material changes to the terms of the redeemable noncontrolling interest during the three months ended August 31, 2026."
+    },
+    {
+      "source": "FY26",
+      "line": 2985,
+      "span": 1,
+      "label": "The preferred units accrue dividends",
+      "literal": "12.75%",
+      "excerpt": "The preferred units accrue dividends at a rate of 12.75% per annum, which accrue daily and compound semi-annually, and which, if not redeemed by then, will increase by 87.5 basis points on each of October 7, 2030 and October 7, 2031, and by 200 basis points on October 7, 2035 and each one-year anniversary thereof, up to a maximum rate of 16.75%. The dividend rate will be further increased (i) by the amount that the weighted average all-in annual interest rate on certain indebtedness exceeds 8.75% per annum for so long as such indebtedness is outstanding and (ii) for so long as certain significant events of default or other “trigger events” under the A&R LLCA remain uncured, by 200 basis points per annum. Subject to limited exceptions, the dividends are payable (i) from the initial closing through October 6, 2035, at TopCo 2’s election, either in cash or in kind, and (ii) after October 6, 2035, in cash only."
+    },
+    {
+      "source": "FY26",
+      "line": 2986,
+      "span": 1,
+      "label": "Additionally, the preferred units carry",
+      "literal": "minimum 1.80x",
+      "excerpt": "Additionally, the preferred units carry a minimum 1.80x multiple of invested capital liquidation preference, inclusive of the value of the common units; provided, that (x) in connection with an initial public offering or a drag-along sale in which the sellers receive highly liquid securities, the minimum multiple of invested capital increases to 2.00x and (y) with respect to any additional equity contributions with respect to the Polaris Forge 1 (other than pursuant to the additional closings under the A&R UPA), the then applicable minimum multiple of invested capital will be reduced by an amount that reflects the time between when MIP HPC Holdings, LLC first committed to make the investment and when the actual contribution is made, calculated as interest at a fixed annual rate of 12.75%, accruing daily, on the amount of such additional equity contribution for such period."
+    },
+    {
+      "source": "FY26",
+      "line": 2987,
+      "span": 1,
+      "label": "The preferred units and the common units are redeemable",
+      "literal": "April 6, 2028",
+      "excerpt": "The preferred units and the common units are redeemable after April 6, 2028, in exchange for: (i) from April 6, 2028 up to October 6, 2029, the sum of (x) the applicable minimum multiple of invested capital, plus (y) 120% of the fair market value of such common unit(s); (ii) from October 6, 2029 up to October 6, 2030, the sum of (x) the applicable minimum multiple of invested capital, plus (y) 112.5% of the fair market value of such common unit(s); and (iii) from and after October 6, 2030, the greater of (x) the accreted amount, plus any accrued and unpaid dividend, plus the fair market value of such common units, plus certain indemnity payments by TopCo 2 for breaches of business representations of the TopCo 2 under the A&R UPA, if any, and (y) the applicable multiple of invested capital minus certain indemnity payments by the"
+    },
+    {
+      "source": "Q127",
+      "line": 1410,
+      "span": 2,
+      "label": "Minimum Contracted Payments",
+      "literal": "FY27$467,961",
+      "excerpt": "Minimum Contracted Payments\nFY27$467,961"
+    },
+    {
+      "source": "Q127",
+      "line": 1417,
+      "span": 1,
+      "label": "Total$35,731,035",
+      "literal": "$35,731,035",
+      "excerpt": "Total$35,731,035"
+    },
+    {
+      "source": "Q127",
+      "line": 1408,
+      "span": 1,
+      "label": "Reimbursements of operating expenses and variable rent increases",
+      "literal": "excluded from the table",
+      "excerpt": "A summary of minimum lease payments due from these leases is shown below. These amounts do not reflect future rental revenues from renewal or replacement of existing leases unless the Company is reasonably certain it will exercise the option or the lessee has the sole ability to exercise the option. Reimbursements of operating expenses and variable rent increases are excluded from the table below (in thousands):"
+    },
+    {
+      "source": "Q127",
+      "line": 1498,
+      "span": 1,
+      "label": "The Company routinely engages with construction vendors",
+      "literal": "work that has been completed or in process",
+      "excerpt": "The Company routinely engages with construction vendors for the construction of our facilities. These engagements are governed by contracts containing standard terms and conditions, including certain milestones that obligate the Company to pay as work is completed. In the event of termination of any of these contracts by the Company, the Company would be liable for all work that has been completed or in process, plus any applicable fees. The Company generally has the right to cancel these open purchase orders prior to delivery or terminate the contracts without cause."
+    },
+    {
+      "source": "Q127",
+      "line": 719,
+      "span": 1,
+      "label": "assets balance was $103.1 million",
+      "literal": "included in “accounts receivable, net” and “other assets”",
+      "excerpt": "assets balance was $103.1 million and $43.1 million as of August 31, 2026 and May 31, 2026, respectively, and is included in “accounts receivable, net” and “other assets” in the unaudited condensed consolidated balance sheet."
+    },
+    {
+      "source": "Q127",
+      "line": 824,
+      "span": 1,
+      "label": "As of August 31, 2026, the principal balance",
+      "literal": "$58.5 million",
+      "excerpt": "In the prior fiscal year, Base Electron entered into a promissory note with the Company (“Demand Grid Promissory Note”) for up to $100.0 million which is payable on-demand. As of August 31, 2026, the principal balance of the Demand Grid Promissory Note was $58.5 million, which was recorded as a related party loan receivable and presented within Prepaid expense and other current assets on the unaudited condensed consolidated balance sheets. During the three months ended August 31, 2026, approximately $0.7 million of interest income was recognized. Further, no allowance for credit loss and no credit loss expense have been recognized for the three months ended August 31, 2026, and receivables are presented at their gross amount, which approximates the net amount expected to be collected."
+    },
+    {
+      "source": "Q127",
+      "line": 1707,
+      "span": 1,
+      "label": "On October 4, 2026",
+      "literal": "1,200 MW",
+      "excerpt": "On October 4, 2026, the Company entered into a Power Purchase Agreement with Base Electron, for the purchase of capacity and energy from an approximately 1,200 MW natural gas-fired generation facility to be developed by Base Electron in North Dakota, which is intended to provide dedicated generation for the Company’s Polaris Forge 3 campus expansion."
+    },
+    {
+      "source": "Q127",
+      "line": 574,
+      "span": 1,
+      "label": "As of August 31, 2026, the Company owns",
+      "literal": "96%",
+      "excerpt": "As a result of the transaction, at closing, the Company owned approximately 97% of ChronoScale’s outstanding common stock, and legacy Ekso shareholders retained approximately 3% (before giving effect to any dilution from new investments) which represents a noncontrolling interest in ChronoScale. As of August 31, 2026, the Company owns approximately 96% of ChronoScale’s outstanding common stock."
+    },
+    {
+      "source": "Q127",
+      "line": 1693,
+      "span": 1,
+      "label": "On September 30, 2026, ChronoScale",
+      "literal": "sale of its legacy Ekso business",
+      "excerpt": "On September 30, 2026, ChronoScale, through its wholly-owned subsidiary ChronoScale Intermediate LLC, completed the sale of its legacy Ekso business through two related transactions: Ekso and its wholly-owned German subsidiary sold substantially all of the assets of Ekso’s “EksoWorks” industrial exoskeleton business, including the EVO product line, to DynaWear Tech, Inc. under an asset purchase agreement, and immediately thereafter, ChronoScale Intermediate LLC sold all of the outstanding capital stock of Ekso, which held the remaining neuro-rehabilitation business, to WanderEkso Inc., a subsidiary of Wandercraft SAS, under a stock purchase agreement."
+    },
+    {
+      "source": "Q127",
+      "line": 811,
+      "span": 1,
+      "label": "Net cash used in operating activities - discontinued operations",
+      "literal": "(1,257)",
+      "excerpt": "Net cash used in operating activities - discontinued operations$(1,257)"
+    },
+    {
+      "source": "FY26",
+      "line": 1905,
+      "span": 1,
+      "label": "Redeemable noncontrolling interest contributions",
+      "literal": "1,825,000",
+      "excerpt": "Redeemable noncontrolling interest contributions\t1,825,000 \t\t\t— \t\t\t— \t"
+    },
+    {
+      "source": "Q127",
+      "line": 522,
+      "span": 1,
+      "label": "Restricted cash included in other assets",
+      "literal": "414,649 180,415",
+      "excerpt": "Restricted cash included in other assets 414,649 180,415"
+    },
+    {
+      "source": "Q127",
+      "line": 515,
+      "span": 1,
+      "label": "The Company’s restricted cash balances consist",
+      "literal": "debt service reserves and letters of credit",
+      "excerpt": "The Company’s restricted cash balances consist of debt service reserves and letters of credit secured by cash. The debt service reserves are held in separate accounts and are to be used to fund interest and principal on senior secured notes during construction. See further discussion in Note 9 - Debt. These balances are held in a combination of money market funds and demand deposit accounts, each of which the Company considers to be Level 1 which the Company believes approximates fair value."
+    }
+  ],
+  "quarters": [
+    {
+      "period": "FY26Q3",
+      "end": "2026-02-28",
+      "baseRent": 44.1,
+      "fitOut": 18.9,
+      "recoveries": 8.1,
+      "hpcRevenue": 71.0,
+      "ocf": 55.008,
+      "ppeOther": 775.207,
+      "cashInterest": 72.812,
+      "cashAfterPPE": -720.199,
+      "rentCashReceived": null,
+      "financeLeasePrincipal": 24.405,
+      "newFinanceLeaseAsset": 0.921999999999997,
+      "afterLeasePrincipal": -744.6039999999999
+    },
+    {
+      "period": "FY26Q4",
+      "end": "2026-05-31",
+      "baseRent": 44.1,
+      "fitOut": 152.4,
+      "recoveries": 6.5,
+      "hpcRevenue": 203.0,
+      "ocf": 132.545,
+      "ppeOther": 1289.068,
+      "cashInterest": 169.947,
+      "cashAfterPPE": -1156.523,
+      "rentCashReceived": null,
+      "financeLeasePrincipal": 5.0,
+      "newFinanceLeaseAsset": 0.0,
+      "afterLeasePrincipal": -1161.523
+    },
+    {
+      "period": "FY27Q1",
+      "end": "2026-08-31",
+      "baseRent": 65.8,
+      "fitOut": 183.5,
+      "recoveries": 13.3,
+      "hpcRevenue": 262.6,
+      "ocf": 63.921,
+      "ppeOther": 2074.698,
+      "cashInterest": 242.852,
+      "cashAfterPPE": -2010.777,
+      "rentCashReceived": null,
+      "financeLeasePrincipal": 14.252,
+      "newFinanceLeaseAsset": 0,
+      "afterLeasePrincipal": -2025.029
+    }
+  ],
+  "ttm": {
+    "ocf": 235.137,
+    "ppeOther": 4690.549,
+    "cashInterest": 497.215,
+    "revenue": 872.252,
+    "cashAfterPPE": -4455.412,
+    "normalisedFCFF": null,
+    "financeLeasePrincipal": 83.77499999999999,
+    "newFinanceLeaseAsset": 21.247999999999998,
+    "afterLeasePrincipal": -4539.187,
+    "afterNewLeaseInvestmentProxy": -4476.66
+  },
+  "cash": {
+    "FY26": {
+      "free": 1591.988,
+      "currentRestricted": 2381.027,
+      "noncurrentRestricted": 180.415,
+      "total": 4153.43
+    },
+    "Q127": {
+      "free": 2949.909,
+      "currentRestricted": 313.385,
+      "noncurrentRestricted": 414.649,
+      "total": 3677.943
+    },
+    "change": {
+      "free": 1357.921,
+      "restricted": -1833.408,
+      "totalContinuing": -475.487,
+      "totalIncludingDiscontinued": -475.486
+    }
+  },
+  "debt": {
+    "book": 6376.592000000001,
+    "principal": 6721.605,
+    "financingCosts": 345.013,
+    "financeLease": 45.947,
+    "operatingLease": 60.869,
+    "bridgePrior": 300,
+    "bridgeCurrent": 0,
+    "newNotes": 1590,
+    "currentBook": 112.645,
+    "remainderFY27Principal": 108.739,
+    "preferredE1Book": 56.373,
+    "preferredE1Stated": 61.831,
+    "preferredGBook": 124.929,
+    "preferredGConvertedShares": 5200000,
+    "redeemableNCI": 2010.873,
+    "ordinaryNCI": 5.684,
+    "cash": 2949.909
+  },
+  "nci": {
+    "start": 1956.303,
+    "PIK": 60.051,
+    "contribution": 1.349,
+    "allocatedLoss": 6.83,
+    "end": 2010.873,
+    "initialPreferredUnits": 1825000,
+    "originalContribution": 1825,
+    "preferredRate": 0.1275,
+    "minMultiple": 1.8,
+    "illustrativeCombinedFloor": 3285,
+    "redemptionStart": "2028-04-06",
+    "notCurrentFairValue": true
+  },
+  "lease": {
+    "futureMinimumPayments": [
+      467.961,
+      1579.517,
+      2360.558,
+      2371.42,
+      2371.42,
+      26580.159
+    ],
+    "totalFutureMinimum": 35731.035,
+    "actualRentReceipts": null,
+    "remainingConstructionCash": null,
+    "baseRentQ127": 65.8,
+    "unbilledStart": 43.1,
+    "unbilledEnd": 103.1,
+    "excludedVariableAndExpenseRecoveries": true
+  },
+  "tax": {
+    "FY26Paid": 0.241,
+    "FY25Paid": 0.105,
+    "FY24Paid": 0.005,
+    "Q127Paid": null,
+    "TTMPaid": null,
+    "Q127Accounting": 1.886,
+    "FY26Accounting": 1.787,
+    "oldQ1Accounting": 0.008,
+    "TTMAccounting": 3.665
+  },
+  "related": {
+    "BaseElectronStake": 0.1,
+    "equityCost": 2,
+    "loanReceivable": 58.5,
+    "loanLimit": 100,
+    "recognizedInterest": 0.7,
+    "purchaseAgreementDate": "2026-10-04",
+    "plannedPlantMW": 1200,
+    "actualPowerDelivery": null,
+    "ChronoScaleOwnership": 0.96,
+    "EksoSaleDate": "2026-09-30",
+    "EksoNetProceeds": null
+  },
+  "market": {
+    "price": 20.39,
+    "cap": 6170,
+    "vendorEV": 9700,
+    "vendorShares": 302390000,
+    "companyShares": 302387140,
+    "companySharesDate": "2026-10-06",
+    "quoteTime": "2026-10-15 16:00 EDT",
+    "source": "https://stockanalysis.com/stocks/apld/statistics/",
+    "forecastSource": "https://stockanalysis.com/stocks/apld/forecast/",
+    "gFY27": 0.565,
+    "path": "/tmp/ai-chain-p13-20261015/batch63-web.txt",
+    "sha256": "1172b4a2fbdfff49a4eef0db5552680176475b160c172e5169474b04b9596a2a"
+  },
+  "conditionalEV": {
+    "供应商快照": 9700,
+    "八月旧账面桥": 11840.489,
+    "转换后账面桥": 11715.56,
+    "转换后本金及E1面额桥": 12066.031
+  },
+  "coverage": [
+    {
+      "version": "供应商快照",
+      "EV": 9700,
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5155.422,
+      "coverage": 0.5314868041237113,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "供应商快照",
+      "EV": 9700,
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 3085.677,
+      "coverage": 0.31811103092783505,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "供应商快照",
+      "EV": 9700,
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 3315.138,
+      "coverage": 0.34176680412371135,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "供应商快照",
+      "EV": 9700,
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 1300.308,
+      "coverage": 0.13405237113402063,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "八月旧账面桥",
+      "EV": 11840.489,
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5155.422,
+      "coverage": 0.43540617283627386,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "八月旧账面桥",
+      "EV": 11840.489,
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 3085.677,
+      "coverage": 0.2606038483714651,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "八月旧账面桥",
+      "EV": 11840.489,
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 3315.138,
+      "coverage": 0.27998320001817495,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "八月旧账面桥",
+      "EV": 11840.489,
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 1300.308,
+      "coverage": 0.10981877522119231,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "转换后账面桥",
+      "EV": 11715.56,
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5155.422,
+      "coverage": 0.4400491312408455,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "转换后账面桥",
+      "EV": 11715.56,
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 3085.677,
+      "coverage": 0.2633828003100151,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "转换后账面桥",
+      "EV": 11715.56,
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 3315.138,
+      "coverage": 0.2829688038813339,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "转换后账面桥",
+      "EV": 11715.56,
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 1300.308,
+      "coverage": 0.11098982891129404,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "转换后本金及E1面额桥",
+      "EV": 12066.031,
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5155.422,
+      "coverage": 0.4272674253861936,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "转换后本金及E1面额桥",
+      "EV": 12066.031,
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 3085.677,
+      "coverage": 0.2557325602760344,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "转换后本金及E1面额桥",
+      "EV": 12066.031,
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 3315.138,
+      "coverage": 0.2747496670611902,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "version": "转换后本金及E1面额桥",
+      "EV": 12066.031,
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 1300.308,
+      "coverage": 0.10776600855741211,
+      "numeratorDate": "2026-10-10",
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    }
+  ],
+  "cap": [
+    {
+      "label": "第五批现金代理",
+      "F0": -4455.412,
+      "r": 0.08,
+      "g": 0.755,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金率下每期现金及终值均负，正EV无有限非负N；真实正常化FCFF仍未知"
+    },
+    {
+      "label": "第五批现金代理",
+      "F0": -4455.412,
+      "r": 0.08,
+      "g": 0.565,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金率下每期现金及终值均负，正EV无有限非负N；真实正常化FCFF仍未知"
+    },
+    {
+      "label": "第五批现金代理",
+      "F0": -4455.412,
+      "r": 0.1,
+      "g": 0.755,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金率下每期现金及终值均负，正EV无有限非负N；真实正常化FCFF仍未知"
+    },
+    {
+      "label": "第五批现金代理",
+      "F0": -4455.412,
+      "r": 0.1,
+      "g": 0.565,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金率下每期现金及终值均负，正EV无有限非负N；真实正常化FCFF仍未知"
+    },
+    {
+      "label": "新增租赁资产投资代理",
+      "F0": -4476.66,
+      "r": 0.08,
+      "g": 0.755,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金率下每期现金及终值均负，正EV无有限非负N；真实正常化FCFF仍未知"
+    },
+    {
+      "label": "新增租赁资产投资代理",
+      "F0": -4476.66,
+      "r": 0.08,
+      "g": 0.565,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金率下每期现金及终值均负，正EV无有限非负N；真实正常化FCFF仍未知"
+    },
+    {
+      "label": "新增租赁资产投资代理",
+      "F0": -4476.66,
+      "r": 0.1,
+      "g": 0.755,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金率下每期现金及终值均负，正EV无有限非负N；真实正常化FCFF仍未知"
+    },
+    {
+      "label": "新增租赁资产投资代理",
+      "F0": -4476.66,
+      "r": 0.1,
+      "g": 0.565,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金率下每期现金及终值均负，正EV无有限非负N；真实正常化FCFF仍未知"
+    }
+  ],
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "changedFiles": [
+    "companies/APLD.md",
+    "constraints/C65-power-ready-campuses.md",
+    "signals/_evidence-series.md",
+    "signals/_scan-list.md",
+    "signals/_funding-quality.md",
+    "signals/2026-10-15-scan-a.md",
+    "signals/2026-10-15-scan-b.md",
+    "reviews/2026-10-15-next-phase-review.md",
+    "tasks/results/p13-company-audit.json",
+    "tasks/results/p13-company-audit.md",
+    "docs/NEXT-PHASE.md",
+    "docs/BRIEF.md",
+    "docs/PHASE.md",
+    "handoff.md"
+  ],
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "companies/TLN.md": "8f1ec0fac664c808f317399576fe1f7e4c753b9b81975ed3b5213af8abecd97c",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "ed3cfaa6d1ad01df2fd3ac722292b8f015f88d407d102b17af6996241cb927c3",
+    "companies/ONTO.md": "030c1bafdc2f5273c9f795d26cfd7e293436d8682f8304746b8e512a73dd0860",
+    "companies/600089-SS.md": "6a11d4b50b9dece840eaa9761ff1a75675fb975384cf0cd97324cf3e73367ace",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "f92ac4fd913b80682b6ca9b1e0f9acadb4b6bad9cae1e335d0d9cfeee0310a34",
+    "companies/AVGO.md": "e067c44f9198390badff1ddd94ae5e0666beda3c1fc324aae7376e85b34a0d49",
+    "companies/CEG.md": "5aabcc109dfa707313255e45ada7619f87d9c00328f7c0ff39283348cbf4a6b0",
+    "companies/3661-TW.md": "f9fe2c0ef0ab286aef75f08616fa3fc7af9422f0cfc134d7037262e1c4e61ef2",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "20c8d5a6fda7a88d86894b45c78d611f65a0296fba6a092f677018eea3d589b8",
+    "companies/3443-TW.md": "eb6e2cb65731acb8954c4d7a77c44ff4f9ff79219073b882a081423910147df4",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "ae0eb9113a49add0143dd56f5bae00c651ea5624c9cad03ac4e539ddc3b041b6",
+    "constraints/C11-leading-edge-foundry.md": "2d4b8fc4bc9984c3e979e2034b965a817c334d96983ed7bf71f955ead0f62332",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "4dc245c7facf49a222797dd4ab2940efd14fd0a7e19d08ac265e7325ea01fc72",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "d7e8d6a5c77f15d3bb8e52287116ed545fc627fd8d0eb3fff7bf4d675de5524e",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "72d4105a1e70a3cda9e54734716dcbeb14e17ad31a241f30f82d0846a4c11bbc",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "e72830da4d9f53fb21bf239c5ad69b05a5ed9da3ad1156cf155a48acc53e6eaa",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6"
+  },
+  "scanUpdates": {
+    "C65-2": {
+      "previousReading": "【事实／实绩·一手】APLD FY26Q3/Q4/FY27Q1基础租金44.1/44.1/65.8、装修18.9/152.4/183.5、费用及附属回收8.1/6.5/13.3百万美元；WULF 2025Q4/2026Q1/Q2固定租赁8.003/17.561/26.924、浮动1.694/3.461/5.008。APLD未开票资产103.1与应收重叠；WULF递延租金81.469/70.718/50.626含预收抵扣。来源：https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm（2026-10-07）、https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm（2026-08-05），完整三期源见signals/_evidence-series.md；复核10月15日。实收租金未闭环，CRWV/NBIS等原指标其他主体未完成，维持部分。",
+      "reading": "【第六十三批补核2026-10-16】APLD未来最低租金35,731.035百万美元不等于实收，未开票资产103.1含租赁及装修；关联Base Electron应收贷款58.5、拟建供电PPA不当客户租金。来源：https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm。",
+      "date": "APLD至2026-08-31；WULF至2026-06-30；补核2026-10-15",
+      "status": "部分读数"
+    },
+    "C65-3": {
+      "previousReading": "【事实／实绩·一手】【计算】APLD三季OCF55.008/132.545/63.921、购置775.207/1289.068/2074.698、现金利息72.812/169.947/242.852百万美元；WULF三季OCF−88.171/−17.591/−136.709、设备614.990/522.954/855.560，后两季另有资产收购201.350/30.000。来源：https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm、https://ir.applieddigital.com/news-events/press-releases/detail/159/applied-digital-reports-fiscal-fourth-quarter-and-full-year、https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm；原始累计桥见tasks/results/p13-fifth-batch-financials.json，复核2026-10-15。均为集团现金，不除单批IT MW；同批经济折旧、维护资本、全部优先回报及IREN仍缺。",
+      "reading": "【第六十三批补核2026-10-16】APLD TTM融资租赁本金83.775与新增租赁资产21.248分开；桥贷300已偿清、季末G类优先股期后转换，项目60.051实物计息增加优先权；16格覆盖仅分母敏感性，剩余资本仍缺。来源：https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm、https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000048/apld-20260531.htm。",
+      "date": "APLD至2026-08-31；WULF至2026-06-30；补核2026-10-15",
+      "status": "部分读数"
+    }
+  }
+}

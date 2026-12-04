@@ -1,0 +1,102 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "5f49d709adb89a7e110bbec2a8f31d919157a7c0fddc862126fc70cb134ffaef"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "40a1f02f7cd4415cde5aac51318e79a960ebbd60f675b01ee9cb22205f8c1123"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十八批更新",
+      "termFound": true,
+      "sha256": "979bb520a1019d770c00b3563e3bcbbd1787b77f587dd9da36ef194f4dd46177"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "036e6b006b860168e985be7a7c107786735b73bf3eca41d086b9f5a6f3b6f781"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "8f6b2815c5348bcf9cee68dae8627010b9412bcf4e0639a1a65ca8d7ee046932"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计108行",
+      "termFound": true,
+      "sha256": "53b0d09927148c1205cd72497c0dfbba0e7125cc6021ebbc370bbd4c08684d89"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Arista递延收入与采购承诺",
+      "termFound": true,
+      "sha256": "b23ad51064f2162db7d73fa0b93f1c4e95defb0c63797ed501b2657a433f5093"
+    },
+    {
+      "route": "/c/C35/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Arista递延收入与采购承诺",
+      "termFound": true,
+      "sha256": "6ea516814045694e9089fb5ae5892a7d4092c0c043887ddff5a5687e0f537034"
+    },
+    {
+      "route": "/c/C38/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "光纤连接认证与MT插芯口径",
+      "termFound": true,
+      "sha256": "0f18c05482160f84c14db119fb67454f29c2cc6025fad1d3dbbefebd490482e2"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C23",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

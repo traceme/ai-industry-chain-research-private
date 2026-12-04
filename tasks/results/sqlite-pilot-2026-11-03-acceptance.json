@@ -1,0 +1,123 @@
+{
+  "date": "2026-11-03",
+  "status": "passed",
+  "scope": "派生SQLite试点；无新增产业实绩，无网站运行时数据库依赖",
+  "baseCommit": "a59d7574d1ae3cdf350760cad5936729ad8687e8",
+  "python": "3.14.4",
+  "sqlite": "3.51.3",
+  "manifest": "research_data/pilot.json",
+  "manifestSha256": "13635ef4e7ddaf6b31942d3bc572c8e1163b7bcd03e0a9d1f8affdcbb200ebe9",
+  "protectedInputs": {
+    "count": 62,
+    "allHashesUnchanged": true
+  },
+  "database": {
+    "path": "var/research/pilot.sqlite3",
+    "bytes": 10223616,
+    "integrity": "ok",
+    "foreignKeys": "ok",
+    "logicalSha256": "e3dcc47960505bd6075c3a1380aebcde749d02a9d4e5414befb400a5b046459f",
+    "counts": {
+      "indicators": 307,
+      "scan_runs": 2,
+      "scan_reviews": 614,
+      "reading_versions": 346,
+      "sources": 789,
+      "fetch_attempts": 675,
+      "protocols": 2,
+      "tranches": 8,
+      "audits": 26
+    },
+    "latestScan": "2026-10-24",
+    "latestStatuses": [
+      {
+        "status_raw": "季度待发布",
+        "count": 1
+      },
+      {
+        "status_raw": "有读数",
+        "count": 24
+      },
+      {
+        "status_raw": "本周未取",
+        "count": 37
+      },
+      {
+        "status_raw": "部分读数",
+        "count": 245
+      }
+    ],
+    "boundary": "数据库为派生查询层；扫描日不是观测日，来源链接数不是独立证据数，文本变化不是新实绩。"
+  },
+  "validation": {
+    "pilotTests": {
+      "command": "python3 -m unittest discover -s tasks -p 'test_research_db.py' -v",
+      "passed": 23,
+      "log": "tasks/results/sqlite-pilot-2026-11-03-tests.txt",
+      "logSha256": "220767d5d2dde36860e9d0a60cf18138bcc9a4bcac41daeebdf7384ce9685dee",
+      "warnings": 0
+    },
+    "siteUnitTests": {
+      "command": "cd site && npm test",
+      "passed": 165
+    },
+    "siteBuild": {
+      "command": "cd site && npm run build",
+      "pageChecksPassed": 57
+    },
+    "t3DomCheck": "passed",
+    "httpPreview": [
+      {
+        "route": "/",
+        "status": 200,
+        "matchesBuiltFile": true,
+        "sha256": "2231f8da8303c4191a4ec165b0804efd465d8574e767adf6484872bc46dbc121"
+      },
+      {
+        "route": "/progress/",
+        "status": 200,
+        "matchesBuiltFile": true,
+        "sha256": "e806a488df0ba6af2a1db064b7bff615d597607d8fbe641ab4ad69690942cbdf"
+      },
+      {
+        "route": "/brief/slides/",
+        "status": 200,
+        "matchesBuiltFile": true,
+        "sha256": "e4fd4d6a002fb940297313559e406d8dbce0f4ce061f45e0b14ec19d54198231"
+      }
+    ],
+    "rebuildLogicalEquality": "tested after deleting disposable database; see test_delete_and_rebuild_same_logical_content",
+    "failureAtomicity": "tested drift, duplicate IDs, overwritten windows, broken revision links and NULL-to-zero edits; old database bytes retained",
+    "readOnly": "write attempts rejected; default queries refuse stale inputs",
+    "rawRoundTrip": "all 614 scan reviews, 307 definitions, protocols, fetch records and 26 audit raw objects checked",
+    "historicalQueries": "scan cutoff and protocol UTC/timezone cutoff tested; no future baseline backfill",
+    "unknownAndWindowPreservation": "H2-H4 acceptance/cash NULL; 50 lower bound; exact total NULL; original timezone windows unchanged"
+  },
+  "textDiffVsDeclaredUpdates": {
+    "textDispositionDifferences": 39,
+    "sourceDeclaredChanged": 20,
+    "note": "文本/日期/状态差异不等于产业新读数。源文件changed按其原比较基准记录，两种计数不可互换。"
+  },
+  "cacheAudit": {
+    "counts": {
+      "missing": 402,
+      "hash_match": 0,
+      "hash_mismatch": 0,
+      "no_expected_hash": 0
+    },
+    "scope": "仅检查原缓存路径；缺失不代表其他归档位置没有副本。不会抓取外网或宣称原件已归档。"
+  },
+  "limitations": [
+    "不是任意数值时间序列：307项复合读数保留原文和日期文本",
+    "URL引用默认待评估独立性；IREN三份材料按发行人分组，不等于三份独立客户确认",
+    "冻结协议不代表今天的进度，不自动判E1/M1/Q1",
+    "历史临时缓存未修复，未抓取外网",
+    "没有迁移全部历史JSON或接入网站数据读取层"
+  ],
+  "nextUse": [
+    "python3 tasks/research_db.py summary",
+    "python3 tasks/research_db.py history C03-3",
+    "python3 tasks/research_db.py childress",
+    "python3 tasks/research_db.py audits"
+  ]
+}

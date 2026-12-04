@@ -1,0 +1,51 @@
+{
+  "date": "2026-10-19",
+  "sources": [
+    {
+      "key": "WULF",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm",
+      "sha256": "3b3e96bbf659207342a2064d6c15de2b388158c59242b83adeb240a401a0787a",
+      "freshBody": true,
+      "reviewDate": "2026-10-19"
+    },
+    {
+      "key": "APLD",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm",
+      "sha256": "aa231429bae706716ca97046809c4320ec5aed8be27e2b9858de77df9720f277",
+      "freshBody": true,
+      "reviewDate": "2026-10-19"
+    },
+    {
+      "key": "WULF-budget",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000162/terawulfq22026investorpr.htm",
+      "sha256": "928505f14f2338004fa7eb0fafa5f3f7016387cf0aab0fc3529298adf9aa01c6",
+      "freshBody": false,
+      "reviewDate": "2026-10-19"
+    },
+    {
+      "key": "APLD-annual",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000048/apld-20260531.htm",
+      "sha256": "ece6b696c47191bdb0f73ec9b21e413ec11938747e27a85f88d1df998ba3a015",
+      "freshBody": false,
+      "reviewDate": "2026-10-19"
+    },
+    {
+      "key": "APLD-PF2-contract",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-009538/0001493152-26-009538.pdf",
+      "sha256": "d1d4c8354c256a6cf69d3e5205f52ac2b3270d363b135d9ff9f13c930f8e46f4",
+      "freshBody": false,
+      "reviewDate": "2026-10-19"
+    }
+  ],
+  "freshOfficialQuarterBodies": 2,
+  "archivedOriginals": 3,
+  "officialWebCrosschecked": [
+    "WULF H1 rent table",
+    "APLD Q1 rent table",
+    "APLD FY26 preferred terms"
+  ],
+  "WULFBudgetImageViewed": true,
+  "sourceModelChecks": 23,
+  "initialPythonJinaAttempts": "Local CA verification failed; curl with normal certificate verification retrieved both bodies HTTP 200",
+  "currentPricesRefreshed": false
+}

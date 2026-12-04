@@ -1,0 +1,69 @@
+{
+  "checkedAt": "2026-10-25",
+  "baseCommit": "cf645fc64993ebc38f7903391f9f883b8b2e4d08",
+  "scope": "依1至5顺序定向接续；不是新一轮完整扫描",
+  "overallObjectiveSatisfied": false,
+  "newEvidence": {
+    "source": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem.htm",
+    "filingDate": "2026-02-05",
+    "periodOfReport": "2025-12-31",
+    "claimType": "historical_contract",
+    "independentAcceptanceConfirmation": false,
+    "acceptancePeriod": {
+      "value": 5,
+      "unit": "days as written"
+    },
+    "rejectionCurePeriod": {
+      "value": 15,
+      "unit": "business days"
+    },
+    "minimumGPUQuantity": null,
+    "validationThresholds": null,
+    "acceptanceCriteria": null,
+    "redactedExhibits": [
+      "B",
+      "C"
+    ],
+    "newH2H3H4Acceptance": false,
+    "sameBatchCash": null,
+    "newContractOrAmendment": false
+  },
+  "decisions": [
+    {
+      "step": 1,
+      "result": "补历史接受流程及删节边界；未补实际接受和现金"
+    },
+    {
+      "step": 2,
+      "result": "定向检索未取得具名资格及产品现金；原五字段缺项保留"
+    },
+    {
+      "step": 3,
+      "result": "规则仍Pending；未得两事件逐站根因与复测"
+    },
+    {
+      "step": 4,
+      "result": "未得阶段确认新证据；当前26份审核、v3及文件哈希保持"
+    },
+    {
+      "step": 5,
+      "result": "已完成10-24扫描沿用；本日非完整扫描",
+      "newFullScan": false
+    }
+  ],
+  "preserved": {
+    "reportedAcceptedLowerBoundITMW": 50,
+    "currentTotalAcceptedITMW": null,
+    "eventDeadline": "2026-12-31 America/Chicago end-of-day",
+    "evidenceDeadline": "2027-01-31 Asia/Shanghai end-of-day",
+    "E1OriginalProtocolChanged": false,
+    "scanDate": "2026-10-24",
+    "currentDossierAudit": "tasks/results/current-audit-2026-10-24-priority.json"
+  },
+  "sources": "sources/archive/2026-10-25-priority/manifest.json",
+  "accessLimits": [
+    "SEC原图403；正文经两路径读取不算独立来源",
+    "IREN Jina仅Cookie，目录采用web正文",
+    "缺资料不证明事项不存在；未核实所有后续合同修订"
+  ]
+}

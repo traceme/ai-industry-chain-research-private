@@ -1,0 +1,82 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/CAMT/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Camtek现金核验",
+        "560,000",
+        "127.072",
+        "6,131.265094",
+        "5,803.925094",
+        "3.5138"
+      ],
+      "sha256": "96efd65e68b592a1c2e2ad5821360a99a1c19346089405f9884feab664e5b99b"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十六批：Camtek现金转化与转债核验"
+      ],
+      "sha256": "942025aa645edac028e9c6dcfb960f36036a24837d95bd75455c88d0d31a1895"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "2213c7c93707eb19b5cf8ac21a666f90e48b677db9abfa6cf4f05daafd2cf623"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "bc92892d3477bfa0543bc21cde079c3a6d50cbabba2cbae2dd0d3af00fca7528"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "372fcd7b4ae0816e5e450573ddf00e4bf217ac8ee83ed4f44403b6b9aa92e116"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十六批"
+      ],
+      "sha256": "dc06e876f27612b03b262d8e3bb187b3d2329591be82f61b69effb8597c7e10c"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

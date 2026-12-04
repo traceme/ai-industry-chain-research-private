@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "date": "2026-10-16",
+  "finalBuildExitCode": 0,
+  "unitTests": 130,
+  "pageChecks": 44,
+  "builtPages": 166,
+  "liveRoutes": 10,
+  "httpEvidence": "tasks/results/p13-seventy-fifth-batch-http.json",
+  "searchEvidence": "tasks/results/p13-seventy-fifth-batch-search.json",
+  "layoutEvidence": "tasks/results/p13-seventy-fifth-batch-layout.json",
+  "buildLog": "/tmp/ai-chain-p13-20261015/batch75-final-build.log",
+  "buildLogSha256": "7ab112b7af3ffb04b9e6d8093f9639e556e95a0b83d2a7bb72b175a2174e044f",
+  "testLog": "/tmp/ai-chain-p13-20261015/batch75-test.log",
+  "testLogSha256": "f5e48183b4eeaecc29415b6820767d39d195fb5ec50a209b1c9ca832947eaa7a",
+  "files": {
+    "companies/ASML.md": "4fc4e32e623c5d66fbbf646f5db24b2a22fb1d623689def1b5dbeca9e1349912",
+    "constraints/C16-euv-lithography.md": "94a4e8b100b46d13cf205c5cd039032018b90d33fa6886f3b5b71e875e48db48",
+    "signals/_evidence-series.md": "e6fcc633c76acc03b9101a642a7dc572736a1669397d1198a50283607dff0cf6",
+    "reviews/2026-10-15-next-phase-review.md": "b1e7196c7d61f2ea36650324560bcb087a1994b3abd5b647861b26b49762d7d4",
+    "tasks/results/p13-company-audit.json": "143a6b186b0f991e2915afb83bbb9a88185225a76c6f5608f5b80b4f2eafa173",
+    "tasks/results/p13-company-audit.md": "29083f0c5759230ccb0b6df3b584de2d13887d20b798299c42a59fe3d16a9345",
+    "docs/NEXT-PHASE.md": "2f0053c03217c809d9a4a4fa784fb086e415d07091e6caaebc367c6c3d787186",
+    "docs/BRIEF.md": "69bf5dcdf936d61612c86c9c75666157310b9fcf43ce5bf9f3b2625f4c4687da",
+    "docs/PHASE.md": "6fbb7b38a48d652d14f51db5297775b8f94594a3f9616495bcfe6efaf390d46f",
+    "handoff.md": "be78e15150705595ab951f5f52d1f7a310a72ff62051598f63a3d3053c2c86f5"
+  },
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

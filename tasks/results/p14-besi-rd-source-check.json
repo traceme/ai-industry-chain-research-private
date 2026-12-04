@@ -1,0 +1,34 @@
+{
+  "date": "2026-10-19",
+  "sources": [
+    {
+      "key": "annual",
+      "url": "https://view.publitas.com/60602/2853139/pdfs/31ed4b55-0aa2-4bf7-ac62-a9d6983b4d99.pdf",
+      "sha256": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+      "freshDownload": false
+    },
+    {
+      "key": "half",
+      "url": "https://www.besi.com/fileadmin/data/Investor_Relations/_Semi__Annual_Reports/Half_Year_2026_Report.pdf",
+      "sha256": "78dc23e51c10a9223c7b56217025907841161fa3cb990ddba2a97383c69da735",
+      "freshDownload": false
+    },
+    {
+      "key": "q2",
+      "url": "https://www.besi.com/fileadmin/user_upload/PR_Q2-2026.pdf",
+      "sha256": "c7c177c4ee9bc7d9a49ee582ba0a55fb718e87b1a4ff0799494e463e52f44a44",
+      "freshDownload": true
+    }
+  ],
+  "Q2FreshOfficialPDFHTTP": 200,
+  "Q2JinaHTTP": 200,
+  "webPDFOpen": "failed; official binary retrieved normally and matched archive",
+  "PDFPagesRenderedAndViewed": [
+    "Q2 p8",
+    "annual p51"
+  ],
+  "otherSourcePages": "Existing cash inputs retained from hashed tax-bridge artifact; annual p198/215 and half p12 excerpts checked",
+  "sourceCashChecks": 25,
+  "currentPricesRefreshed": false,
+  "newReportingPeriod": false
+}

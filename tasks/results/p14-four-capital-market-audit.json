@@ -1,0 +1,163 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T09:09:57.447072+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "GUC dated close/issued record, financing-guarantee claim and scoped reference published; substantive progress.",
+  "thisGoalTurn": "Four-company common-close references plus BESI paired repurchases and CDNS gross nonoperating securities classification; operating cash/value preserved; published.",
+  "validation": {
+    "sourceCloseShareCapitalReferenceFingerprintChecks": 73,
+    "newFinancialTests": 6,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 201,
+    "indexedPages": 200,
+    "httpRoutes": 14,
+    "inputAndComparisonValues": 20,
+    "classificationAndInputCells": 66,
+    "visuallyInspectedLayouts": 4,
+    "actualSearchClickVerified": true,
+    "nineCardsWithSixFields": 9
+  },
+  "sourceScope": {
+    "acquired": "2026-10-19",
+    "commonComparisonClose": "2026-10-16",
+    "gucSeparateClose": "2026-10-19",
+    "jpxPdfPages": 398,
+    "jpxPagesActuallyViewed": [
+      19,
+      26
+    ],
+    "newFinancialPeriod": false,
+    "newCalendarCheck": false,
+    "prices": "Euronext/IEX; JPX afternoon close/Yahoo; Yahoo/ChartExchange regular close",
+    "rejectedSources": {
+      "stockanalysis": "Reader returned security verification, not price data",
+      "exa": "Some searches hit free-MCP rate limit; no credentials requested",
+      "nasdaqReader": "No usable historical row",
+      "Oct19JapaneseQuotes": "Cross-source differences excluded from common16 benchmark"
+    }
+  },
+  "capitalScope": {
+    "besiPostJuneShares": 82298,
+    "besiReportedTransactionEUR": "17182153.054",
+    "besiAfterReserve": "-42.305153054",
+    "besiOtherShareTaxFeeOrSettlementVerified": false,
+    "cdnsGrossJuneSecurities": "91.392",
+    "cdnsAfterReserve": "-2636.165",
+    "cdnsGrossSecuritiesClassifiedAsFreeCash": false,
+    "cdnsMoneyFundTrustOrPrivateAssetsAddedAgain": false,
+    "discoMinorityOrOptionBookProxyDeductedAgain": false,
+    "lasertecOldGrantOrPlanned374AddedAgain": false,
+    "originalOperatingFcffAndValuesUnchanged": true,
+    "verifiedCurrentMarketCapitalization": null,
+    "currentFairValue": null,
+    "safetyMargin": null,
+    "crossCurrencySumComputed": false
+  },
+  "completionAudit": [
+    {
+      "requirement": 1,
+      "state": "completed for available disclosures; follow-up tracked",
+      "evidence": "reviews/2026-10-18-disclosure-checkpoints.md; GUC business mix, BESI cash attribution, DISCO scope comparison and newly paired CDNS dated cash allocation guidance",
+      "remaining": "Future actual disclosures remain dated follow-up tasks; not all are prerequisites for the requested limited evidence batch"
+    },
+    {
+      "requirement": 2,
+      "state": "complete as requested",
+      "evidence": "signals/_focus-cards.md;9 cards x6 nonempty fields",
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": 3,
+      "state": "incomplete; five dated reference comparisons available",
+      "evidence": [
+        "signals/_valuation-readiness.md",
+        "reviews/2026-10-19-four-capital-market.md",
+        "reviews/2026-10-19-guc-capital-market.md"
+      ],
+      "remaining": "Evidence-backed normal cash/tax/settlement and material residual capital/net-share effects. Reference prices and algebra do not verify full valuation."
+    },
+    {
+      "requirement": 4,
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-four-capital-market-http.json",
+        "tasks/results/p14-four-capital-market-search.json"
+      ],
+      "remaining": []
+    }
+  ],
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "sourceWorkingModelHashes": {
+    "p14-besi-lease-liquidity.json": "5f9acf3e6cd6d1c3d4d14f17a528dd59c54c3efd53b564ba1a43dd026d74b9c1",
+    "p14-disco-liquidity.json": "af55219b0bf015a3cbc9b3a1aafb708620e4fde2b9d8128402691febeaef9b4e",
+    "p14-cdns-liquidity.json": "5d608ed4f88c3acf9837a91e49e3540077876b8c7b816dbf3ad4b11781f73659",
+    "p14-lasertec-liquidity.json": "2ca085f98ef53c812a3bfa9460587c9232f156e9e3587377adcedd190c81e352"
+  },
+  "gucReferenceUnchanged": true,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_four_capital_market.py": "1a0f77b388bc5dfa0a059317d72832140468644c196ff42971f6a81a7f2c8174",
+    "tasks/test_p14_four_capital_market.py": "0d00091936933f951f196cbc077ae4a066af77c10691d105611b04449653aafb",
+    "reviews/2026-10-19-four-capital-market.md": "a68103bdf6fd9e495b687e1380c9df835eacba089d60f3087b70c61d3c3b04dc",
+    "reviews/2026-10-19-besi-lease-liquidity-budget.md": "55d71bd046928231f87dc85e4c46c67c1a02e6e92e37e080c05ec801951bbc51",
+    "reviews/2026-10-19-cdns-liquidity-budget.md": "de07d2fe48ae2ef50b9688f616f7b4f02f8c1532710dd5f3c2a2bdad4581b2fb",
+    "companies/BESI-AS.md": "f27036172c0a49e5412847db529bdb4a4d2a3e061cdd7cb310c967df22cddc9f",
+    "companies/6146-T.md": "4281e2ce43a27b40f9f8e8a804833581ae46a1f32c8916b4461369dc6019713f",
+    "companies/CDNS.md": "f27bc7c889c3c47b8fd6fca0949d3ca3da04f5000b94ee77491918dc265924a6",
+    "companies/6920-T.md": "0739afb600e82120cd383cdf1dd20d331fc5361a5fb2bcac7c01eaacc7d68351",
+    "signals/_weekly-status.md": "9b7c779eeaf52de16189b182d4867bc9df14c3abc40a4f76e9b8c0ae40122814",
+    "signals/_valuation-readiness.md": "c181be2da4180d6be71b4fdce10c2a4479ea61b19e35ea5f8d35add2e3a11e07",
+    "watchlist.md": "0ea33b184f75d11490160e827a736b42442d6862426fd5c4a8c7c5da3640ddb1",
+    "docs/BRIEF.md": "656e840570f169ef45e29eaf4da4b9f9f56ca4c5ed756e75c210321d42f240c4",
+    "docs/PHASE.md": "d5735461d2674e041b4822643ccdd53b76861e6f49cd1f72367c1e2c1f653675",
+    "docs/NEXT-PHASE.md": "d84d3b46d4141d8c66425bb711d9bee6e2ca975489903410c30a7ddfe5ad81bf",
+    "handoff.md": "22f695067c42d28d7fc4ba8c15ced5135d8c3bdfe10430eb4f384737f0cddcf7",
+    "tasks/results/p14-four-capital-market-checks.md": "842e335d747e08c8da1ef8c82f9c10d848dbf51a0f7b25cdec279886ddbd19ce"
+  },
+  "evidenceHashes": {
+    "p14-four-capital-market.json": "ad56e559144a577c0e9a9d51898547bddf3493332d52775102c4614f95a479c0",
+    "p14-four-capital-market-http.json": "f575f6432564186f09ccdd7e8174357818f084e62bd87107707e9414ba1e6e1f",
+    "p14-four-capital-market-layout.json": "86c9043edcbe8d9d87812b6c1935411bf89ed63410db14b6ac64fd3d86680b08",
+    "p14-four-capital-market-search.json": "2caf4deddee621786ae845095fd9748bebf3a84d1880b49d258a02eb87f74168"
+  },
+  "usedAcquisitionHashes": {
+    "euronext-besi.txt": "5884524ac433b7765ac741b6fc14380d9ec863c8baa42668136a2a2e5b0391ac",
+    "iex-besi.txt": "a099a7fdf245461e6a4d61ebf824e27f2f15f0fbe4910813505cc974879d5184",
+    "yahoo-cdns.txt": "582fb22521c441e9ec5aa72697074b5c9e112455dc9f245c93a573dbe7adde91",
+    "yahoo-disco.txt": "dec80d209861eb84408f87b1e1d2bbddf65c4b8983e68e0b6e479eab6e24c453",
+    "yahoo-lasertec.txt": "948521c5eda6ad516649391ca66162b511d336e00026548401b5f57555b78966",
+    "chartexchange-cdns.txt": "76bb69312675c118b9736da086494ce1bcf3c8b941f6555b9f73e8fa8d55dfea",
+    "jpx-daily.txt": "8354a4f40bfc75e46e11149f1564197d008c2740a03042c24c2ae61a8cf80147",
+    "jpx-20261016.pdf": "f2df17f8fc571d10dce5838ba7a79e9e921c47fa44e5bed30a18765afbfdb484",
+    "besi-buybacks-current.txt": "c9d39e58da28b33002b9fcf1a6b5fb407a42203fe254df7ee3aa7e220859c26e"
+  },
+  "sourceImageHashes": {
+    "jpx-19.png": "4fd3fb64f1d850c08a4885ff1ffd4283d663792eef73a3f2793a67fcccfd834b",
+    "jpx-26.png": "838a296ca5648f421b37bb054822c7bd00d5251eaf55ac8611d5eb3ae57eacf4"
+  },
+  "screenshotHashes": {
+    "/tmp/ai-chain-p14-four-capital-market/report-1440-light.png": "39c125c0c5c8e162e6ebe11fa21cc5694c96b707f37eea96101b5018394bafa0",
+    "/tmp/ai-chain-p14-four-capital-market/report-1440-dark.png": "33683bc8a6156a49a6c87acd6a9c2701ac6d1b3d52dc71da0625f330c0326daa",
+    "/tmp/ai-chain-p14-four-capital-market/report-390-light.png": "ac7c84c245535ae72c4746828c06d6c1729bac1aa70b12c6e71934e23f569f61",
+    "/tmp/ai-chain-p14-four-capital-market/report-390-dark.png": "3ce32fea0509643a09482cd1c21933f786fa1b0d9b95119227a2faf47a5944e1"
+  },
+  "validationLogHashes": {
+    "/tmp/ai-chain-p14-four-capital-market/site-test.log": "a21cad0f21d2d96eb4f8df8f1a07c00ece8a976c7d9659c758f7db59dad1d1dd",
+    "/tmp/ai-chain-p14-four-capital-market/site-build.log": "248f56204da85e880f5c17734130d6654597bba4d7a64359e105c7b25afa25f0"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "briefArchiveUnchanged": true,
+  "browserSession": "p14-four-capital-market closed; native input and observed hit-tested pointer search result click",
+  "nextAction": "Verify decisive remaining cash/tax/settlement and residual capital evidence for five priorities. Separate publicly resolvable facts from fields truly awaiting new disclosure; no more price/growth grids or repeated resolved balances.",
+  "companyComplete": false,
+  "goalComplete": false,
+  "stagesRatingsAccessChanged": false,
+  "consecutiveExternalBlockerTurns": 0
+}

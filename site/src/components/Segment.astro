@@ -1,0 +1,19 @@
+---
+import Chip from './Chip.astro';
+import { STAGES, type Entry, type Document } from '../lib/kb';
+interface Props { map?: Document; entries: Entry[]; id?: string; title?: string }
+const { map, entries, id, title } = Astro.props;
+const segmentId = id ?? map?.slug.slice(0, 2) ?? entries[0]?.segmentId ?? '未填';
+const counts = STAGES.map((stage) => ({ stage, count: entries.filter((e) => e.stage === stage).length })).filter((s) => s.count);
+---
+<section class="segment" data-segment={segmentId}>
+  <header>
+    <h3>{map ? <a href={`/map/${map.slug}/`}>{map.title.replace(/^\d+\s*/, '')}</a> : (entries[0]?.segment ?? title ?? '未填').replace(/^\d+\s*/, '')}</h3>
+    <span class="segment-number">{segmentId}</span>
+  </header>
+  <div class="stack" role="img" aria-label={counts.map(({ stage, count }) => `${stage}：${count}`).join('，') || '暂无登记卡点'}>
+    {counts.map(({ stage, count }) => <span data-stage={stage} style={`flex-grow:${count}`} title={`${stage}：${count}`} />)}
+  </div>
+  <div class="chips">{entries.map((entry) => <Chip entry={entry} compact />)}</div>
+  {!entries.length && <p class="index-layer">{map ? <a href={`/map/${map.slug}/`}>索引层 →</a> : '索引层 · 结构文档未填'}</p>}
+</section>

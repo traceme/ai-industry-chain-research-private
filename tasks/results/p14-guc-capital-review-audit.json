@@ -1,0 +1,201 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T08:42:29.305533+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "New CDNS dated cash/capital-allocation plan and five-company method audit published; substantive progress.",
+  "thisGoalTurn": "New TWSE observed close/basic record and GUC financing guarantee capital claim; scoped asset/liability classification, dated issued-share reference and preserved operating model published.",
+  "validation": {
+    "sourceDateClaimCapitalMarketFingerprintChecks": 65,
+    "newFinancialTests": 6,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 200,
+    "indexedPages": 199,
+    "httpRoutes": 10,
+    "reportNumericCells": 9,
+    "capitalScopeRows": 5,
+    "classificationAndInputCells": 66,
+    "visuallyInspectedReportLayouts": 4,
+    "actualSearchClickVerified": true
+  },
+  "sources": {
+    "half": {
+      "url": "https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-q2-fs.pdf",
+      "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5",
+      "originalPeriod": "2026-06-30",
+      "pagesActuallyViewed": [
+        4,
+        11,
+        18,
+        28,
+        29
+      ]
+    },
+    "daily": {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261019&stockNo=3443",
+      "path": "/tmp/ai-chain-p14-guc-capital-review/twse-daily.txt",
+      "sha256": "072539fca011eb78809bea0d44b0618da8d971e1b86e6c876aba582fc26ccf5c",
+      "observedTradeDate": "2026-10-19"
+    },
+    "basic": {
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
+      "path": "/tmp/ai-chain-p14-guc-capital-review/twse-basic.txt",
+      "sha256": "0a72299774827760554136198fe80417d860be595cacfa4b4c37e9cfb54f3591",
+      "recordDate": "2026-10-18"
+    },
+    "profile": {
+      "url": "https://www.twse.com.tw/pdf/ch/3443_ch.pdf",
+      "path": "/tmp/ai-chain-p14-guc-capital-review/twse-profile.pdf",
+      "sha256": "09fa451701bc1da79c1444109146295dd5426014e172da5e7c24d48b7e773995",
+      "productionDate": "2026-10-19",
+      "lastDisplayedTradeDate": "2026-10-16"
+    }
+  },
+  "sourcePagesActuallyViewed": {
+    "half": [
+      4,
+      11,
+      18,
+      28,
+      29
+    ],
+    "twseProfile": [
+      1
+    ]
+  },
+  "scope": {
+    "newPrice": true,
+    "newFinancialPeriod": false,
+    "newCalendarCheck": false,
+    "tradeDate": "2026-10-19",
+    "issuedRecordDate": "2026-10-18",
+    "financialCapitalDate": "2026-06-30",
+    "profileProductionDate": "2026-10-19",
+    "profileLastTradeDate": "2026-10-16",
+    "sourceIndependence": "Same exchange sources do not constitute independent business evidence; issuer half report separately scoped."
+  },
+  "capital": {
+    "guaranteeClaim": "3.510",
+    "financialSubset": "3.228",
+    "knownBridge": "10096.575",
+    "afterReserve": "-9903.425",
+    "workingNumerator": "142033.1017597822",
+    "oldUIdentity": "old U_other =3.510+U_rest",
+    "originalFcffAndOperatingValueUnchanged": true,
+    "financingCashRepaidInFcffAgain": false,
+    "refundableDepositAddedAsFreeCash": false,
+    "pensionOrDeferredTaxesMechanicallyDeducted": false,
+    "juneWholeOwnedSubsidiaries": 7,
+    "preferredZeroExplicitInOct18Record": true
+  },
+  "market": {
+    "issuedReference": "1049313.26313",
+    "actualCurrentTreasuryShares": null,
+    "actualCurrentOutstandingShares": null,
+    "actualCurrentMarketCapitalization": null,
+    "actualCurrentCapital": null,
+    "currentFairValue": null,
+    "safetyMargin": null,
+    "comparisonDifferenceFormula": "907280.1613702178 + U_rest",
+    "issuedReferenceClaimedAsCompleteMarketCapitalization": false
+  },
+  "completionAudit": [
+    {
+      "requirement": 1,
+      "state": "completed for available disclosures; follow-up tracked",
+      "evidence": "reviews/2026-10-18-disclosure-checkpoints.md; GUC business mix, BESI cash attribution, DISCO scope comparison and newly paired CDNS dated cash allocation guidance",
+      "remaining": "Future actual disclosures remain dated follow-up tasks; not all are prerequisites for the requested limited evidence batch"
+    },
+    {
+      "requirement": 2,
+      "state": "complete as requested",
+      "evidence": "signals/_focus-cards.md;9 cards x6 nonempty fields",
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": 3,
+      "state": "incomplete; GUC dated capital/market reference advanced",
+      "evidence": [
+        "signals/_valuation-readiness.md",
+        "reviews/2026-10-19-guc-capital-market.md",
+        "tasks/results/p14-guc-capital-review.json"
+      ],
+      "remaining": "Other priority capital/market comparisons; GUC treasury/subsequent capital, customer/payment and pension/tax settlement net effects; normalized cash adequacy not fully verified."
+    },
+    {
+      "requirement": 4,
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-guc-capital-review-http.json",
+        "tasks/results/p14-guc-capital-review-search.json"
+      ],
+      "remaining": []
+    }
+  ],
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "originalGucNormalizationAndLiquidityJsonAndCodeUnchanged": true,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_guc_capital_review.py": "e9e1b47e1823b2eb6d3f6e25af1cdb5752b55be901982d352f0c0d3569c2eb5b",
+    "tasks/test_p14_guc_capital_review.py": "d66879efd60b08ee30b14fd64dc69642d821f8df80c284b3e4871e2a241e933e",
+    "reviews/2026-10-19-guc-capital-market.md": "62994cfe45533414fafa5b21d3174c5c34f87a22becb2a62f9c10c9b05b89442",
+    "reviews/2026-10-19-guc-liquidity-budget.md": "e76e3f48af0797b031abb63a2bf9abe58ca99ac81002f1a9a683a986a1f19646",
+    "companies/3443-TW.md": "d9b3c54985ab155030f0c7be87eb146aaea67fc48ea50cc6f482b0c623f479e6",
+    "signals/_weekly-status.md": "85dc16f5de8e77ee9db62d5e283ac70ca59513e799e6a812370b8400656e3380",
+    "signals/_valuation-readiness.md": "68d3d125562b2a069644dca3286713e7faabe284f294620e19dd4460906b13c2",
+    "watchlist.md": "bf7e9005fb1231747896c9f7537b6d765654da3ceea01969c2f26b734e0500dc",
+    "docs/BRIEF.md": "400d7ad83b52680d6d0f7cd8299743efe2b94b18190a80e3a221fad4248973aa",
+    "docs/PHASE.md": "0bc6c51e85fbe15cc8de6a2443f291cd443608b2a731ef19d85325a71e8ad8dc",
+    "docs/NEXT-PHASE.md": "5d74f8a6a1e8b13656775cb431f96a88dace245d0bbc5b61471fd4f77f2a2ca2",
+    "handoff.md": "5026fbb0893766ff4a086d448b080e055ae7a9227aba9093ff2e29a27869565d",
+    "tasks/results/p14-guc-capital-review-checks.md": "ae47a0442fd3f6a391880d4790af994f6d59a257dcaa5329c9e78f2186ac1eb1"
+  },
+  "evidenceHashes": {
+    "p14-guc-capital-review.json": "6bad9eed5dd6068ae1ec13fb94070a71d75e16af1c50a70ba62c43d1a7ef6407",
+    "p14-guc-capital-review-http.json": "5066f377f26e89fb345defdcd1c281ac0e60fd2e5c5df03eb77df27b844915e4",
+    "p14-guc-capital-review-layout.json": "3dfb3fb59b07cf6485268b995104294caf2f12390385b0277d052b0f89e9cb09",
+    "p14-guc-capital-review-search.json": "2ff3ce995c6e48860a65c858d037ad5fa1ad10c9c132a248d75d4be707dae821"
+  },
+  "externalAcquisitionHashes": {
+    "twse-search.txt": "d03ea1f443b022f6a14e1a3e427014cf7981974e21e3c2695be7f170e18e507d",
+    "twse-basic.txt": "0a72299774827760554136198fe80417d860be595cacfa4b4c37e9cfb54f3591",
+    "issuer-shares-search.txt": "09330444f5d129cd58899f161cbdae567181d9f300df0a7384e16383b644694d",
+    "twse-profile-layout.txt": "c6fcc7cd288681db79028244971d3d8379d093466d4199fdd7e0d5689c7eca32",
+    "twse-profile.txt": "f929884fa72470a737b6b61fb38cf02ae03e3c0baf615ea9338393ae65251b2d",
+    "twse-daily.txt": "072539fca011eb78809bea0d44b0618da8d971e1b86e6c876aba582fc26ccf5c",
+    "twse-profile.pdf": "09fa451701bc1da79c1444109146295dd5426014e172da5e7c24d48b7e773995"
+  },
+  "sourceImageHashes": {
+    "half-4.png": "1ce9d79033b5c65426dd12120f6d87e6e5cf9f81178096e08f631e4ed519b74e",
+    "half-11.png": "d3e0e3ca6f3aeaea982ef491da981007d31dbe49c5be9b21a6680d48884c7c68",
+    "half-18.png": "e0641e1ab36d472967238c2f7cbdf716ef0cc577d5a8c7db3e8b89e45fc695c2",
+    "half-28.png": "3794bb816138cdd93e9c4eec4c78baf715be3f141263398ee67ea68855f9e81f",
+    "half-29.png": "04f66ad9329b7238ca6aac028598b34f65c520e607a71b1728bacb388a692a44"
+  },
+  "profileImageHash": "1bd462c1c97084bde9702f41eaa124241da15dd12f3122cdccb9d167a2a4869d",
+  "screenshotHashes": {
+    "/tmp/ai-chain-p14-guc-capital-review/report-1440-light.png": "c88ea6be44917b310900e4226b84071803dcedfcbe7951b075c252b8952fef33",
+    "/tmp/ai-chain-p14-guc-capital-review/report-1440-dark.png": "c07c1d2f73cb7e7a00e1379369c044fe0abd54cbd1dd19093428ede480020370",
+    "/tmp/ai-chain-p14-guc-capital-review/report-390-light.png": "2f54993305902fc8532b714f7da7ff86dc5c08132e37189bd295239052362b3b",
+    "/tmp/ai-chain-p14-guc-capital-review/report-390-dark.png": "85b830ddecc6e3cc78bd7f232637274a52a797d51c39ce620527ee713c344b9b"
+  },
+  "validationLogHashes": {
+    "/tmp/ai-chain-p14-guc-capital-review/site-test.log": "1a78d3c1f67288556fcd2162752346a725e5da6a8200551bcf63092470b89169",
+    "/tmp/ai-chain-p14-guc-capital-review/site-build.log": "ad3f60d4f3691f17ff09b0e2eb8a6548956817753d5085def00bc72ebee55221"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "briefArchiveUnchanged": true,
+  "browserSession": "p14-guc-capital-review closed after native input and observed hit-tested pointer result click",
+  "nextAction": "Review material unclosed capital claims and dated market comparisons for the other four priority companies; preserve GUC unresolved receipts/contract overlap, pension/tax settlement and treasury/subsequent capital. No new reserve or growth grids.",
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "consecutiveExternalBlockerTurns": 0
+}

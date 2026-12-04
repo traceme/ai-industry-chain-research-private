@@ -1,0 +1,117 @@
+---
+import Base from '../layouts/Base.astro';
+import CurrentStatus from '../components/CurrentStatus.astro';
+import ResearchNav from '../components/ResearchNav.astro';
+import ResearchPaths from '../components/ResearchPaths.astro';
+import Glossary from '../components/Glossary.astro';
+import RiskNotes from '../components/RiskNotes.astro';
+import MapLevel from '../components/MapLevel.astro';
+import MapSegment from '../components/MapSegment.astro';
+import MapRow from '../components/MapRow.astro';
+import { mapLevels, mapRows, levelPosition, changesFeed, staleness, currentCount, upcoming, briefWording } from '../lib/views';
+import { loadKnowledgeBase } from '../lib/load';
+import { ATTRIBUTES, attributeSymbol, STAGES, STAGE_NAMES, evidenceTags, parseScanItems, quarterIndex } from '../lib/kb';
+import '../styles/map.css';
+const kb = loadKnowledgeBase();
+const levels = mapLevels(kb);
+const next = upcoming(kb).entries;
+const freshness = staleness(kb, new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' }));
+const feed = changesFeed(kb).slice(0, 3);
+const candidates = parseScanItems(`## 阶段变动候选\n${kb.stageCandidates}`, kb.latestScan?.date ?? kb.updated).filter((i) => i.kind === '候选').length;
+const immediate = parseScanItems(`## 立即复核\n${kb.immediateReview}`, kb.latestScan?.date ?? kb.updated).filter((i) => i.kind === '立即复核').length;
+const latest = (dates: (string | null)[]) => dates.filter((d) => d && /^\d{4}-\d{2}-\d{2}$/.test(d)).sort().at(-1) ?? '未知';
+const boundary = kb.brief.sections.find((s) => s.title === '跟踪计划与证据边界');
+const background = mapRows(kb, 'background');
+const backgroundPrimary = background.flatMap((g) => g.rows).filter((r) => r.isCurrent || r.isUpcoming);
+const nextThree = [...next].sort((a, b) => (quarterIndex(a.dossier?.next?.window?.[0] ?? '') ?? Infinity) - (quarterIndex(b.dossier?.next?.window?.[0] ?? '') ?? Infinity) || a.id.localeCompare(b.id)).slice(0, 3);
+const levelFor = (id: string) => levels.find((l) => mapRows(kb, l.id).some((g) => g.rows.some((r) => r.id === id)))?.label ?? '背景与延伸';
+---
+<Base title="瓶颈图谱" active="/atlas/" wide>
+  <div class="bottleneck-map">
+    <header class="research-hero"><div><p class="kicker">AI INDUSTRY CHAIN / RESEARCH ATLAS</p><h1>瓶颈图谱</h1><p class="hero-statement">沿产业链寻找约束，<br />在证据中辨认持续性。</p></div><div class="hero-note">从需求与资金，沿约束逐层检查。<br />连接产业机制、上市公司与供给变化，<br />让每个判断都有验证入口。<br /><a href="/framework/">研究方法与范围 ↗</a><p class="hero-coverage">{kb.entries.length} 个登记项 · {kb.constraints.length} 份卡点档案</p><div class="hero-shortcuts"><a href="#optics-path">光互联链条 ↓</a><a href="#full-register">全产业链台账 ↓</a></div></div></header>
+    <ResearchNav active="map" />
+    <details class="fold-section"><summary>研究执行状态与历史汇报</summary><CurrentStatus status={kb.currentStatus} />
+    <aside class="notice" data-image-brief-entry><strong>项目全局精简汇报 · V5</strong> · 三栏总览与手机大字版，覆盖研究目标、机制、进度与全部登记卡点。<a href="/brief/images/">阅读新版图卡与下载 →</a></aside></details>
+    {kb.supplyRelations.length > 0 && <aside class="notice" data-supply-entry><strong>供给依赖与替代关系</strong> · {kb.supplyRelations.length} 条待验证关系，检查材料、设备、交付和资金怎样相互限制。<a href="/rotation/#supply-relations">查看支持、否定与下一原件 →</a></aside>}
+    <details class="fold-section"><summary>产业主线与光互联路径</summary><ResearchPaths kb={kb} /></details>
+    <div class="research-full-heading" id="full-register"><p class="kicker">FULL COVERAGE / LIVE REGISTER</p><h2>全产业链约束台账</h2><p class="source-note">按建设层级逐项检查，以下计数、状态与来源均从现有档案生成。</p></div>
+    <section class:list={['map-changes', { 'map-stale': freshness.stale }]} aria-label="本周变化" data-scan-date={freshness.date ?? '未知'}>
+      <div class="map-changes-heading"><h2>本周变化</h2><span>最近扫描 <b>{freshness.date ?? '未知'}</b></span><span>阶段变动候选 <b data-scan-count="candidates">{candidates}</b> · 立即复核 <b data-scan-count="immediate">{immediate}</b></span><a href="/panel/">本周面板 →</a></div>
+      {freshness.stale && <p class="map-stale-note">本周扫描未更新（{freshness.days} 天）</p>}
+      {!freshness.date && <p>扫描状态：未知</p>}
+      <ul class="map-change-feed">{feed.map((item) => <li><time>{item.date}</time><a href={kb.entries.some((e) => e.id === item.cid) ? `/c/${item.cid}/` : '/panel/'}>{item.cid || item.category}</a><span set:html={evidenceTags(briefWording(item.text))} /></li>)}</ul>
+      {!feed.length && <p>变化流：未知</p>}
+    </section>
+    <section class="kpi-bar map-kpis" aria-label="研究概况">
+      {[['register', '登记', kb.register.length], ['dossier', '档案', kb.constraints.length], ['current', '当前紧张', currentCount(kb)], ['upcoming', '接下来', next.length]].map(([id, label, count]) => <div data-map-kpi={id}><strong>{count}</strong><span>{label}</span></div>)}
+      <div class="map-dates"><span>最近更新</span><span>扫描 <b data-update="scan">{freshness.date ?? '未知'}</b> · 档案 <b data-update="dossier">{latest(kb.constraints.map((c) => c.updated))}</b> · 复盘 <b data-update="review">{latest(kb.reviews.map((r) => r.date))}</b></span><details class="map-phase"><summary>当前阶段 · {kb.phase.match(/(?:Phase\s*\d+|P\d+)/)?.[0] ?? '持续验证'}</summary><p>{briefWording(kb.phase)}</p></details></div>
+    </section>
+    <form class="map-filters" data-map-filters aria-label="图谱筛选"><label><input type="checkbox" name="us" />只看有美股载体</label><label><input type="checkbox" name="grade" />只看 A 级</label><label><input type="checkbox" name="expand" />全部展开</label><output data-map-results aria-live="polite">默认展开 {currentCount(kb) + next.length} / {kb.entries.length} 条</output></form>
+    <Glossary kb={kb} />
+    <section class="map-grid" aria-label="建设图 · 需求与六级约束">{levels.map((level) => <MapLevel level={level} />)}</section>
+    <div class="map-levels">
+      {levels.map((level) => {
+        const groups = mapRows(kb, level.id);
+        const ids = new Set(groups.flatMap((g) => g.rows.map((r) => r.id)));
+        const segments = [...new Set([...level.segments, ...level.indexes, ...groups.map((g) => g.id)])];
+        return <section class="map-level-section" id={`map-level-${level.id}`} data-level-section={level.id} tabindex="-1">
+          <header class="map-level-heading"><div><p class="kicker">{level.question}</p><h2>{level.id} · {level.label}</h2></div><p>{level.id === 0 ? `需求指标 ${level.demandCount} · 账本 ${level.ledgerCount} · 观察层，不建档` : `卡点 档案 ${level.counts.dossier}／登记 ${level.counts.register} · 当前紧张 ${level.counts.current} · 接下来 ${level.counts.upcoming} · 公司档案 ${level.counts.companies}`}</p></header>
+          <p class="map-position">{levelPosition(kb.entries.filter((e) => ids.has(e.id)), kb.updated)}</p>
+          {segments.map((id) => <MapSegment kb={kb} id={id} rows={groups.find((g) => g.id === id)?.rows ?? []} talent={level.id === 6} />)}
+          {level.id === 0 && <div class="map-demand">{kb.demand.map((d) => <a href="/panel/">{d.id} {d.name}</a>)}</div>}
+        </section>;
+      })}
+    </div>
+    <section class="map-next-station" aria-label="下一站"><header><h2>下一站</h2><a href="/rotation/">卡点轮动 →</a></header><ol>{nextThree.map((e) => <li data-next-id={e.id}><a href={`/c/${e.id}/`}><code>{e.id}</code> {e.name}</a><span>{levelFor(e.id)}</span><span data-next-window>{e.dossier?.next?.windowText || '未知'}</span><small>（推断）</small></li>)}</ol>{!nextThree.length && <p>未知</p>}</section>
+    <section class="map-background" data-level-section="background" aria-label="背景与延伸">
+      {!!backgroundPrimary.length && <div class="map-background-primary"><h2>背景与延伸 · 当前紧张与接下来</h2>{backgroundPrimary.map((row) => <MapRow row={row} grade={kb.entries.find((e) => e.id === row.id)?.grade ?? '未填'} />)}</div>}
+      <details data-background-fold><summary>背景与延伸 · 12、13</summary>{background.map((g) => <MapSegment kb={kb} id={g.id} rows={g.rows} primaryOutside />)}</details>
+    </section>
+    <section class="legend map-legend" aria-label="图例与边界"><h2>图例与边界</h2><div>{STAGES.map((stage) => <span class="pill" data-stage={stage}>{stage} {stage === '待定' ? '' : STAGE_NAMES[stage]}</span>)}</div><p>{ATTRIBUTES.map((a) => `${attributeSymbol(a)} ${a}`).join(' · ')}</p><p>A 完整档案 · B 简档 · C 登记 · D 背景。纯度 H 高 · M 中 · L 低 · — 未填。灰色为非美公司，删除线为台湾本地代码。登记数含已建档案。</p><p>加粗左边线表示供需普遍紧张，或 S2／S3、局部紧张、A 级且重要程度高。阶段只表示周期位置。</p><p class="charter-rule">S3 触发退出复核（研究触发，不是交易指令）。</p><p>代表代码由规则产生，不是推荐</p><div class="prose map-boundary" data-map-boundary set:html={boundary?.html ?? '<p>质量与边界：未填</p>'} /></section>
+    <RiskNotes />
+  </div>
+  <script is:inline>
+    (() => {
+      const form = document.querySelector('[data-map-filters]');
+      const rows = [...document.querySelectorAll('[data-map-row]')];
+      const folds = [...document.querySelectorAll('[data-map-remainder], [data-background-fold]')];
+      const output = document.querySelector('[data-map-results]');
+      const countVisible = () => {
+        const count = rows.filter((row) => !row.hidden && !row.closest('details:not([open])')).length;
+        output.textContent = `展开 ${count} / ${rows.length} 条`;
+        form.elements.expand.checked = folds.every((fold) => fold.open);
+      };
+      const applyFilters = () => {
+        rows.forEach((row) => { row.hidden = (form.elements.us.checked && row.dataset.us !== 'true') || (form.elements.grade.checked && row.dataset.grade !== 'A'); });
+        document.querySelectorAll('[data-map-remainder]').forEach((fold) => {
+          const count = [...fold.querySelectorAll('[data-map-row]')].filter((row) => !row.hidden).length;
+          fold.hidden = count === 0;
+          fold.querySelector('[data-remainder-count]').textContent = count;
+        });
+        document.querySelectorAll('[data-map-segment]').forEach((segment) => {
+          const members = [...segment.querySelectorAll('[data-map-row]')];
+          segment.querySelector('[data-segment-empty]').hidden = !members.length || members.some((row) => !row.hidden);
+        });
+        countVisible();
+      };
+      form.addEventListener('change', (event) => {
+        if (event.target.name === 'expand') folds.forEach((fold) => { fold.open = form.elements.expand.checked; });
+        applyFilters();
+      });
+      folds.forEach((fold) => fold.addEventListener('toggle', countVisible));
+      const revealLevel = (hash) => {
+        if (!/^#map-level-[0-6]$/.test(hash)) return;
+        const section = document.getElementById(hash.slice(1));
+        if (!section) return;
+        section.querySelectorAll('[data-map-remainder]').forEach((fold) => { fold.open = true; });
+        section.focus({ preventScroll: true });
+        section.scrollIntoView({ behavior: 'instant', block: 'start' });
+        countVisible();
+      };
+      document.querySelectorAll('[data-level-jump]').forEach((link) => link.addEventListener('click', () => revealLevel(link.hash)));
+      window.addEventListener('hashchange', () => revealLevel(location.hash));
+      applyFilters();
+      revealLevel(location.hash);
+    })();
+  </script>
+</Base>

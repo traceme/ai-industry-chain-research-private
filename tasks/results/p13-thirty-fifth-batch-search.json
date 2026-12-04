@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-10-16",
+  "query": "tooling",
+  "resultCount": 3,
+  "before": {
+    "url": "http://172.16.22.239:4322/search/",
+    "query": "tooling",
+    "resultText": "找到 3 条结果",
+    "links": [
+      {
+        "text": "服务器 CPU",
+        "url": "http://172.16.22.239:4322/c/C03/"
+      },
+      {
+        "text": "供给响应与距缓解时间",
+        "url": "http://172.16.22.239:4322/c/C03/#%E4%BE%9B%E7%BB%99%E5%93%8D%E5%BA%94%E4%B8%8E%E8%B7%9D%E7%BC%93%E8%A7%A3%E6%97%B6%E9%97%B4"
+      },
+      {
+        "text": "设备投入40%：全年计划不能记成已实现",
+        "url": "http://172.16.22.239:4322/c/C03/#%E8%AE%BE%E5%A4%87%E6%8A%95%E5%85%A540%E5%85%A8%E5%B9%B4%E8%AE%A1%E5%88%92%E4%B8%8D%E8%83%BD%E8%AE%B0%E6%88%90%E5%B7%B2%E5%AE%9E%E7%8E%B0"
+      },
+      {
+        "text": "重点跟踪连续证据账本",
+        "url": "http://172.16.22.239:4322/signals/_evidence-series/"
+      },
+      {
+        "text": "设备投入40%：全年计划不能记成已实现",
+        "url": "http://172.16.22.239:4322/signals/_evidence-series/#%E8%AE%BE%E5%A4%87%E6%8A%95%E5%85%A540%E5%85%A8%E5%B9%B4%E8%AE%A1%E5%88%92%E4%B8%8D%E8%83%BD%E8%AE%B0%E6%88%90%E5%B7%B2%E5%AE%9E%E7%8E%B0"
+      },
+      {
+        "text": "领先指标扫描清单",
+        "url": "http://172.16.22.239:4322/signals/_scan-list/"
+      },
+      {
+        "text": "C03 服务器 CPU",
+        "url": "http://172.16.22.239:4322/signals/_scan-list/#c03-%E6%9C%8D%E5%8A%A1%E5%99%A8-cpu"
+      }
+    ]
+  },
+  "after": {
+    "url": "http://172.16.22.239:4322/c/C03/#%E8%AE%BE%E5%A4%87%E6%8A%95%E5%85%A540%E5%85%A8%E5%B9%B4%E8%AE%A1%E5%88%92%E4%B8%8D%E8%83%BD%E8%AE%B0%E6%88%90%E5%B7%B2%E5%AE%9E%E7%8E%B0",
+    "targetText": "设备投入40%：全年计划不能记成已实现",
+    "targetTop": 89.59375,
+    "width": 1280,
+    "scrollWidth": 1280
+  },
+  "clicked": true,
+  "screenshot": "/tmp/ai-chain-p13-20261015/batch35-search.png",
+  "screenshotSha256": "d20f12bae7a96b92b5eaa2ee9658c19a3ea5ed78bbe511b215e3008bc13fdc0e",
+  "screenshotVisuallyReviewed": true,
+  "sessionClosed": true,
+  "limitations": "仅验本次查询/新锚点，无UI修改，未重复手机/双主题。"
+}

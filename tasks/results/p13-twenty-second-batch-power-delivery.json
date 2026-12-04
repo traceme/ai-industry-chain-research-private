@@ -1,0 +1,741 @@
+{
+  "asOf": "2026-10-16",
+  "scope": [
+    "C48-1",
+    "C48-3",
+    "C48-8",
+    "C48-10",
+    "C49-4",
+    "C49-5",
+    "C49-7",
+    "C51-1"
+  ],
+  "sources": [
+    {
+      "key": "gev-q1-call",
+      "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_04222026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-q1-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "00325288b518eb7a726ba6b1233b3406232ca077bf5e41e42af98991ad0c6fb1",
+      "bytes": 52796,
+      "publicationDate": "2026-04-22",
+      "reportPeriod": "2026Q1及2025年末积压比较",
+      "claimNature": "实绩/指引/定性供期",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "gev-q2",
+      "url": "https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_07222026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5f636a7f053426185687a876309354a97e20a470f1528d577cc1fcbd29985907",
+      "bytes": 34409,
+      "publicationDate": "2026-07-22",
+      "reportPeriod": "2026Q2燃机订单、SRA和出货",
+      "claimNature": "实绩；整数GW舍入口径",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "gev-q2-call",
+      "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_07222026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-q2-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f5e63f86b31f48744e72339dc89a15b885845476b5e938398ac5bea118e98b47",
+      "bytes": 50208,
+      "publicationDate": "2026-07-22",
+      "reportPeriod": "2026H1新订单价格及产能展望",
+      "claimNature": "管理层实绩描述/指引；混合机型",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "gev-september",
+      "url": "https://www.gevernova.com/sites/default/files/ge-vernova-morgan-stanley-laguna-conference-2026-transcript.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-september.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1cd7387dafd9805589f0cda035a1b887b9693886a5aa73bf3839ccceaff084e1",
+      "bytes": 34233,
+      "publicationDate": "2026-09-16",
+      "reportPeriod": "9月会议及2026Q3以后展望",
+      "claimNature": "在谈、签约与未来产出指引分列",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "gev-10q-original",
+      "url": "https://www.gevernova.com/sites/default/files/gev_webcast_10q_07222026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-10q-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0e8815cae7517920ed72e6bf6529113ed48995a9e7f2f249ea484ffe04c0e9ab",
+      "bytes": 607684,
+      "publicationDate": "2026-07-22",
+      "reportPeriod": "2026H1集团现金；6月末余额",
+      "claimNature": "US GAAP集团实绩",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "gev-q3-calendar",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-announce-third-quarter-2026-financial-results-october-28",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-q3-calendar.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "33608cba38698b7880ebe0e259957bee9b09b3b5a5d4d39ed0aa7d6e027e6fc4",
+      "bytes": 3108,
+      "publicationDate": "2026-10-13",
+      "reportPeriod": "预定2026-10-28发布Q3",
+      "claimNature": "披露日计划，不是新财报",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "siemens-q3-original",
+      "url": "https://assets.siemens-energy.com/dam/30018eed-275d-4e73-811e-b49d004cdc3d/2026-08-05-Earnings_Release_Q3_FY26_EN-pdf_Original%20file.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-siemens-q3-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ff0d7e573d4d946dc00ab4c555a49270e570fe079e12c823092066a8fc7b8d03",
+      "bytes": 644071,
+      "publicationDate": "2026-08-05",
+      "reportPeriod": "FY26Q3及九个月，至2026-06-30",
+      "claimNature": "IFRS集团现金/分部业绩，特殊项前后分列",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "mhi-q1-original",
+      "url": "https://www.mhi.com/finance/library/result/pdf/fy20261q/financial_results.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-q1-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ca08e0fe8e28089668e0ec7d13bcfc4282dd9901d517d3011a92d61eb28ea741",
+      "bytes": 1043704,
+      "publicationDate": "2026-08-04",
+      "reportPeriod": "FY26Q1，2026-04-01至06-30",
+      "claimNature": "IFRS集团现金，含终止经营",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "mhi-q1-deck",
+      "url": "https://www.mhi.com/finance/library/result/pdf/fy20261q/presentation_summary.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-q1-deck.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "414f57229ca94686ddf37d141b85ef6e50ae46039061c0ebd332840762b4ae1d",
+      "bytes": 32237,
+      "publicationDate": "2026-08-04",
+      "reportPeriod": "FY26Q1",
+      "claimNature": "公司FCF展示口径及持续经营分部业绩",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "mhi-q1-qa",
+      "url": "https://www.mhi.com/finance/library/result/pdf/fy20261q/qa_20261q.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-q1-qa.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a820d8f70dbb0b0862d21d231246b05bb7f287bda30262674b7953d987d85699",
+      "bytes": 15776,
+      "publicationDate": "2026-08-04",
+      "reportPeriod": "FY26Q1问答",
+      "claimNature": "产能规划及订单策略，不是实际交付",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "ls-press",
+      "url": "https://www.ls-electric.com/media/press/?c=359",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-ls-press.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "33bf381dfb8d6d0124ac65523bd1d5eba488386a02e669a0819a814206883165",
+      "bytes": 40381,
+      "publicationDate": null,
+      "reportPeriod": "同目录两篇：2026-07-23 Q2；2026-10-01 DC合同",
+      "claimNature": "公司生产进度描述/合同计划；两篇不算独立确认",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "ls-busan-city",
+      "url": "https://www.busan.go.kr/eng/ai-translated-press-releases/1708923",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-ls-busan-city.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "83421ab13345671061cea762b8bb289851a0b7582186e0a6ceab13a4395fa2d6",
+      "bytes": 33206,
+      "publicationDate": "2025-12-04",
+      "reportPeriod": "Busan第二生产楼竣工活动",
+      "claimNature": "地方政府活动报道，AI英译；不证明客户合格台数",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "hyosung-contract",
+      "url": "https://www.hyosung.com/en/newsroom/view/19333",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-hyosung-contract.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "28e85dbbbc79fc25fc220eceb95736bd5c36a0e877775e0dfa290c8ccb334018",
+      "bytes": 5213,
+      "publicationDate": "2026-09-15",
+      "reportPeriod": "两家匿名美国科技客户变压器合同",
+      "claimNature": "公司签约公告；日期由web原页面核对",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "gev-prolec",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-completes-prolec-ge-acquisition",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-prolec.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "072892988faf88c29b79bde641965f439ecbf316823158e157a6dbea66c79d02",
+      "bytes": 6939,
+      "publicationDate": "2026-02-02",
+      "reportPeriod": "Prolec剩余50%股权收购交割",
+      "claimNature": "交易实绩，不是物理扩产",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "woodmac-lead",
+      "url": "https://www.woodmac.com/news/opinion/mind-the-gap-tackling-supply-chain-challenges-in-the-electric-td-sector",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-woodmac-lead.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "09d1f774cbe77b1678cb8da2d918b0217b47f3aaa01b9c233cce249a6ed37e1d",
+      "bytes": 44582,
+      "publicationDate": "2025-10-15",
+      "reportPeriod": "2025Q2美国输配电设备调查",
+      "claimNature": "研究机构公开摘要，历史跨规格均值",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    },
+    {
+      "key": "eaton-faq",
+      "url": "https://www.eaton.com/ch/en-gb/markets/utilities/tomorrowsgrid/air-insulated-switchgear-sf6-free-eaton/knowledge-center/faq-guide-to-sf6-free.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-eaton-faq.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6431f82e886031596a5056a968fe8155daf630db07f557f3b8f89cc115bb0947",
+      "bytes": 37612,
+      "publicationDate": null,
+      "reportPeriod": "欧洲无SF6开关柜通用供期及交货条件",
+      "claimNature": "制造商供期说明，非本周固定型号报价",
+      "independence": "原始发布方；同公司多文档及同事件转述不算独立实绩验证"
+    }
+  ],
+  "sourceDocumentCount": 16,
+  "attempts": [
+    {
+      "key": "gev-q2",
+      "url": "https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_07222026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5f636a7f053426185687a876309354a97e20a470f1528d577cc1fcbd29985907",
+      "bytes": 34409,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-q2-call",
+      "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_07222026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-q2-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f5e63f86b31f48744e72339dc89a15b885845476b5e938398ac5bea118e98b47",
+      "bytes": 50208,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-ir",
+      "url": "https://www.gevernova.com/investors",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-ir.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "61d99728d4044b0632538efaba837dc2d5a4035b368f295d7f2dfa3f283956db",
+      "bytes": 2715,
+      "contentAssessment": "general corporate landing text; not complete financial disclosures"
+    },
+    {
+      "key": "siemens-q3",
+      "url": "https://assets.siemens-energy.com/dam/30018eed-275d-4e73-811e-b49d004cdc3d/2026-08-05-Earnings_Release_Q3_FY26_EN-pdf_Original%20file.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-siemens-q3.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f2d3bdfdffac5868bcce8dc7fe1ec4bb3d3079fcef1a65ea5ecb3270f326d1d8",
+      "bytes": 32238,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "bloom-q2",
+      "url": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Record-Second-Quarter-2026-Financial-Results-and-Raises-Full-Year-2026-Guidance/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-bloom-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5cc346ac534f4aaded5f85c46f71d4cf069f5deb3ff0f6afb38e38db8a97830d",
+      "bytes": 40200,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "bloom-oracle",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-bloom-oracle.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1fc99b9c5592e8de729d50bffd3ee698f4bf14447ffcdbaf7336a41d13134420",
+      "bytes": 6023,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "hyosung-contract",
+      "url": "https://www.hyosung.com/en/newsroom/view/19333",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-hyosung-contract.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "28e85dbbbc79fc25fc220eceb95736bd5c36a0e877775e0dfa290c8ccb334018",
+      "bytes": 5213,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "mhi-q1-index",
+      "url": "https://www.mhi.com/finance/library/result",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-q1-index.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9a5b5613781e1ebe03c543157f4655c566b141393e92db6ab10fed9404c1da27",
+      "bytes": 34109,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "ls-press",
+      "url": "https://www.ls-electric.com/media/press/?c=359",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-ls-press.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "33bf381dfb8d6d0124ac65523bd1d5eba488386a02e669a0819a814206883165",
+      "bytes": 40381,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "ls-busan-city",
+      "url": "https://www.busan.go.kr/eng/ai-translated-press-releases/1708923",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-ls-busan-city.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "83421ab13345671061cea762b8bb289851a0b7582186e0a6ceab13a4395fa2d6",
+      "bytes": 33206,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "hyosung-expansion",
+      "url": "https://www.hyosung.com/en/newsroom/view/19029",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-hyosung-expansion.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "161f1680b0940730f6f7b0bd0b6503128c460d4061abde0e21f8fa668a84f77b",
+      "bytes": 4346,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-prolec",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-completes-prolec-ge-acquisition",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-prolec.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "072892988faf88c29b79bde641965f439ecbf316823158e157a6dbea66c79d02",
+      "bytes": 6939,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "woodmac-lead",
+      "url": "https://www.woodmac.com/news/opinion/mind-the-gap-tackling-supply-chain-challenges-in-the-electric-td-sector",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-woodmac-lead.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "09d1f774cbe77b1678cb8da2d918b0217b47f3aaa01b9c233cce249a6ed37e1d",
+      "bytes": 44582,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "eaton-faq",
+      "url": "https://www.eaton.com/ch/en-gb/markets/utilities/tomorrowsgrid/air-insulated-switchgear-sf6-free-eaton/knowledge-center/faq-guide-to-sf6-free.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-eaton-faq.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6431f82e886031596a5056a968fe8155daf630db07f557f3b8f89cc115bb0947",
+      "bytes": 37612,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-q1-call",
+      "url": "https://www.gevernova.com/sites/default/files/gev_webcast_transcript_04222026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-q1-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "00325288b518eb7a726ba6b1233b3406232ca077bf5e41e42af98991ad0c6fb1",
+      "bytes": 52796,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1996810/000199681026000148/gev-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-10q.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6ed63517c82114b28e1107412ddfbd917ebcb900e0de673d1bc8c4735f96183f",
+      "bytes": 10895,
+      "contentAssessment": "SEC HTML extraction ends before financial statements; use official original PDF"
+    },
+    {
+      "key": "mhi-q1-financial",
+      "url": "https://www.mhi.com/finance/library/result/pdf/fy20261q/financial_results.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-q1-financial.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2a28b75778ec6a3aa018d7bf116037ea429ff3d4be2c44ffc313d0f0f6e8fca4",
+      "bytes": 30551,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "mhi-q1-deck",
+      "url": "https://www.mhi.com/finance/library/result/pdf/fy20261q/presentation_summary.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-q1-deck.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "414f57229ca94686ddf37d141b85ef6e50ae46039061c0ebd332840762b4ae1d",
+      "bytes": 32237,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "mhi-q1-qa",
+      "url": "https://www.mhi.com/finance/library/result/pdf/fy20261q/qa_20261q.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-q1-qa.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a820d8f70dbb0b0862d21d231246b05bb7f287bda30262674b7953d987d85699",
+      "bytes": 15776,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "siemens-q3-original",
+      "url": "https://assets.siemens-energy.com/dam/30018eed-275d-4e73-811e-b49d004cdc3d/2026-08-05-Earnings_Release_Q3_FY26_EN-pdf_Original%20file.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-siemens-q3-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ff0d7e573d4d946dc00ab4c555a49270e570fe079e12c823092066a8fc7b8d03",
+      "bytes": 644071,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "mhi-q1-original",
+      "url": "https://www.mhi.com/finance/library/result/pdf/fy20261q/financial_results.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-q1-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ca08e0fe8e28089668e0ec7d13bcfc4282dd9901d517d3011a92d61eb28ea741",
+      "bytes": 1043704,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-events",
+      "url": "https://www.gevernova.com/investors/events",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-events.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "63849077e868616ad940fa4a1f563602057bb6e002df734ad169b3b357299196",
+      "bytes": 17151,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-q3-calendar",
+      "url": "https://www.gevernova.com/news/press-releases/ge-vernova-announce-third-quarter-2026-financial-results-october-28",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-q3-calendar.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "33608cba38698b7880ebe0e259957bee9b09b3b5a5d4d39ed0aa7d6e027e6fc4",
+      "bytes": 3108,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-10q-original",
+      "url": "https://www.gevernova.com/sites/default/files/gev_webcast_10q_07222026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-10q-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0e8815cae7517920ed72e6bf6529113ed48995a9e7f2f249ea484ffe04c0e9ab",
+      "bytes": 607684,
+      "contentAssessment": "retrieved; manual claim verification required"
+    },
+    {
+      "key": "gev-september",
+      "url": "https://www.gevernova.com/sites/default/files/ge-vernova-morgan-stanley-laguna-conference-2026-transcript.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-september.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1cd7387dafd9805589f0cda035a1b887b9693886a5aa73bf3839ccceaff084e1",
+      "bytes": 34233,
+      "contentAssessment": "retrieved; manual claim verification required"
+    }
+  ],
+  "updates": {
+    "C48-1": {
+      "reading": "GEV三期正式/SRA余额40/43、44/56、53/63 GW；Q2新SRA18、直接订单2、转单10、出货3。SRA勾稽差-1GW未解释，不能当取消；9月在谈12GW不加期末余额。整项改部分，见C48本批补记",
+      "date": "2025年末/2026Q1/Q2；9-16展望；核验10-16",
+      "review": "三期余额及转单已核；差额/取消/延期未齐",
+      "status": "部分读数"
+    },
+    "C48-3": {
+      "reading": "GEV H1订单价较Q425高逾20%受航改机与联合循环范围影响；Siemens FY26Q3 Gas Services特殊项前利润率17.3%含服务，非设备毛利或净价。原有读数改部分；见C48",
+      "date": "GEV2026-07-22；Siemens08-05；核验10-16",
+      "review": "混合价格与分部利润已核；同型号净价/设备利润缺",
+      "status": "部分读数"
+    },
+    "C48-8": {
+      "reading": "三家集团OCF/资本现金/合同负债贡献分列：GEV H1 10680/783/13695百万USD；Siemens Q3 2525/414/881百万EUR；MHI Q1 284598/32459/307187百万JPY。MHI展示FCF含投资净流入，非燃机租；服务续约缺，见C48",
+      "date": "截至2026-06-30；H1/财年Q3/Q1分列；核验10-16",
+      "review": "原报现金与定义已核；燃机独立现金/服务续约缺",
+      "status": "部分读数"
+    },
+    "C48-10": {
+      "reading": "GEV9-16预计Q3/Q4各季5GW、2027H2升6GW、2028再升7GW；350多台工厂设备不是燃机交付。MHI不因未来扩产翻倍立即双倍接单；同机型站点净价/商运/供气缺，见C48",
+      "date": "计划2026-09-16／08-04；核验10-16",
+      "review": "产能阶梯与承诺边界已核；站址交付缺",
+      "status": "部分读数"
+    },
+    "C49-4": {
+      "reading": "LS釜山二生产楼2025-12-04竣工，2026-07-23公司称进入稳定生产；未给净增MVA/验收台数。GEV Prolec为并购，Q2积压含50亿美元带入，不算物理新增，见C49",
+      "date": "建设2025-12-04；运营2026-07-23；并购02-02；核验10-16",
+      "review": "补运营节点；净增合格产出/试验验收缺",
+      "status": "部分读数"
+    },
+    "C49-5": {
+      "reading": "Hyosung9-15正文可取：两匿名客户287百万USD（765kV 163、345kV 124）。LS10-01合同133.41百万USD，345kV、九变电站至2030分交；修改/取消/送电未知，不重复计标题概数，见C49",
+      "date": "合同2026-09-15／10-01；核验10-16",
+      "review": "原404正文已取并补LS合同；条款变更与客户送电缺",
+      "status": "部分读数"
+    },
+    "C49-7": {
+      "reading": "WoodMac文章发布2025-10-15、观测2025Q2：变压器128周、GSU143周、开关柜44周。重新访问不生成2026新期；同规格净价/交期/FAT/SAT缺，见C49",
+      "date": "历史2025Q2；发布2025-10-15；核验2026-10-16",
+      "review": "明确旧调查期与规格边界；当前配对缺",
+      "status": "部分读数"
+    },
+    "C51-1": {
+      "reading": "Eaton FAQ 12—28周依客户产品，CPT/FCA发自Hengelo/Ankara，可厂内FAT；页面无发布日期，非美国到站交期或本周净报价。规格/数量/取消配对缺，见C51",
+      "date": "页面未标更新日；核验2026-10-16",
+      "review": "补地区/物流/FAT条件；当前同规格净价缺",
+      "status": "部分读数"
+    }
+  },
+  "preservedFields": {
+    "constraints/C48-gas-turbines.md": {
+      "阶段": "| 阶段 | 【推断】**S2（确认，后段）**，标注日期 **2026-10-09**。保留登记表假设：远期交付槽位已商业化、订单价格仍强，满足确认期；扩产密集与估值偏高构成 S3 风险，但本次未核实同口径历史估值分位，不能确认“共识顶”。扩产兑现不自动等于 S4，尚缺订单价格企稳或下降、交期缩短的证据。具体依据见供给、估值及投资结论。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：大型固定式燃机，北美与亚洲公用事业、工业及数据中心项目，证据限核心 OEM 已接／在谈项目；日期：2026-10-09；依据：「供给响应与距缓解时间」三菱远期交付窗口及 Siemens 大机型供给受限，不外推全机型统一交期。 |",
+      "优势状态": "| 优势状态 | 【推断】增强；租金来源：短缺、交付权、生态；范围：核心 OEM 大型燃机设备与维护服务，北美及亚洲项目客户；日期：2026-10-09；依据：「机制：为什么卡」GEV 新订单价格上升及「谁拿租」三菱美国新机项目利润改善支持设备优势增强，服务租须单独验证。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【假设】**4/5**（本档案研究评分，非外部统计）：铸锻件、热端制造、工程验证与服务网络限制快速供给；但现有厂商扩产、模块化发电替代和需求延期能够压缩设备稀缺租，不能按永久垄断计价。 |",
+      "对象属性": "| 对象属性 | 【推断】主：物理短缺——「供给响应与距缓解时间」记录三菱已接大型燃机远期交付窗口及 Siemens 大机型供给受限，证明可靠可交付槽位受约束，而非仅凭寡头结构判断。 |"
+    },
+    "constraints/C49-power-transformers.md": {
+      "阶段": "| 阶段 | 【推断】**S2（确认，晚期；S3 风险显现），标注日期 2026-10-09**。保留登记表假设：长交期、持续新增订单和利润率上升得到核验；扩产密集已满足部分 S3 特征，但缺少核心公司估值历史分位和同口径最新交期，不能把高绝对倍数直接认定为周期顶。阶段依据及反证见下文。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：美国大型电力、发电升压及超高压主变，向美国供货的认证厂商与电网／数据中心客户；日期：2026-10-09；依据：「机制：为什么卡」历史长交期及「需求驱动」美国超高压新增订单支持局部约束，旧调查已见缩短，当前同规格程度待核。 |",
+      "优势状态": "| 优势状态 | 【推断】稳定；租金来源：认证、交付权、短缺；范围：向美国电网／数据中心客户供货的大型主变制造商；日期：2026-10-09；依据：「机制：为什么卡」客户标准与试验资格壁垒及「需求驱动」订单、利润代理支持优势延续，扩产后新订单租金仍待验证。 |",
+      "定价与证据状态": "| 定价与证据状态 | 【推断】市场隐含预期：集团估值要求持续高增长，HD 与 Hyosung 的年限随现金转化假设显著变化；研究情景：以原档暂设高增长承保上限对照供给缓解及盈利尾部，分部桥和现金流配对缺口保留；置信度：低；最新核验日：2026-10-09（沿用「市场隐含高增长年限」小节快照，未重新联网核验）。 |",
+      "持久性评分": "| 持久性评分 | 【假设】**3/5**，为本档案主观评分：认证、试验与熟练工限制扩产速度，但常规技术成熟、全球替代供给和棕地扩产能够削弱租金。 |",
+      "对象属性": "| 对象属性 | 【推断】主：物理短缺——「机制：为什么卡」美国电力／发电升压变压器历史长交期及「需求驱动」新增超高压订单支持制造时段约束；证据重心为美国，最新同规格交期仍未核实。 |"
+    },
+    "constraints/C51-switchgear.md": {
+      "阶段": "| 阶段 | S2（假设），2026-10-09；区域长交期与专用工厂扩建支持供给紧张假设，尚未核实当前重估程度 |",
+      "供需状态": "| 供需状态 | 未证实；2026-10-09；范围：中压开关及相邻配电，现有交期线索限美国东北区域历史统类样本，当前分电压及客户数据缺失；依据「机制：为什么卡」，历史交期与规划制造面积不能证明当前全球中压供需紧张。 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-09；租金来源：短缺、认证、交付权（候选）；依据「机制：为什么卡」及「投资结论」，定制设计、客户认证与工厂测试可能形成壁垒，但当前交期和涨价覆盖投入资本的能力未核实。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 简档阶段未填，升级为 A 级时补 |",
+      "对象属性": "| 对象属性 | 主：物理短缺。【推断，候选】依据「机制：为什么卡」，美国东北区域历史开关设备长交期提供供给约束线索，但统类样本不足以确认当前中压设备短缺。 |"
+    }
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5"
+  },
+  "counts": {
+    "有读数": 50,
+    "部分读数": 201,
+    "本周未取": 52,
+    "季度待发布": 4
+  },
+  "summary": "第二十二批补燃机订单/SRA勾稽、三家集团现金与产出计划、变压器投产/合同及开关柜交付条件；八行应取人工复核回写。累计135行（应取124、主动补核11），234项应取仍110项待审；当前50有读数/201部分/52未取/4待发布。",
+  "manualReview": {
+    "total": 135,
+    "due": 124,
+    "extra": 11,
+    "pending": 110
+  },
+  "calculations": {
+    "gevGW": {
+      "end2025": [
+        40,
+        43
+      ],
+      "q126": [
+        44,
+        56
+      ],
+      "q226": [
+        53,
+        63
+      ],
+      "newSRA": 18,
+      "newDirectOrders": 2,
+      "converted": 10,
+      "shipped": 3,
+      "sraResidual": -1
+    },
+    "cash": [
+      {
+        "company": "GEV",
+        "period": "2026H1",
+        "unit": "USDmillion",
+        "ocf": 10680,
+        "capex": 783,
+        "contractContribution": 13695,
+        "ocfLessCapex": 9897,
+        "lessContractSensitivity": -3798
+      },
+      {
+        "company": "Siemens",
+        "period": "FY26Q3",
+        "unit": "EURmillion",
+        "ocf": 2525,
+        "capex": 414,
+        "contractContribution": 881,
+        "ocfLessCapex": 2111,
+        "lessContractSensitivity": 1230
+      },
+      {
+        "company": "MHI",
+        "period": "FY26Q1",
+        "unit": "JPYmillion",
+        "ocf": 284598,
+        "capex": 32459,
+        "contractContribution": 307187,
+        "ocfLessCapex": 252139,
+        "lessContractSensitivity": -55048
+      }
+    ],
+    "mhiInvestingNet": 106913,
+    "mhiCompanyFCFComputed": 391511,
+    "mhiBusinessDisposalCash": 146166,
+    "hyosungContractsUSDmillion": [
+      163,
+      124,
+      287
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-cash.png",
+      "sha256": "5e049bc713afff5cd07d1a52f6fcd96e4bef950d178e9e2b694b237190a4aba0"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch22-mhi-investing.png",
+      "sha256": "f3f11cbadafb0446edc54c56fde40db04625dc91dab603065111a12d77096e21"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch22-siemens-cash.png",
+      "sha256": "849d9295be6bbf0b852da9abd7ea7e49f30464c16b2d2c64b0ae60d0745634a3"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch22-siemens-gas.png",
+      "sha256": "c057600a7ea835f8f28c8d5c501f58f20b1cfa5c80810efc6cca3ad28ffd588b"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch22-gev-cash.png",
+      "sha256": "8f7b75b849bb3208bc800d141fd29ab97021b9d160076fe4d705c95c0bffc300"
+    }
+  ],
+  "limitations": [
+    "整数GW差额未解释，不能当取消量",
+    "三家公司币种/期间/会计现金分类不同，不比较正常化现金率",
+    "本批八项均部分，未完成全库扫描或九项核心验证；未来复评未执行"
+  ],
+  "futureRechecksActualComplete": false
+}

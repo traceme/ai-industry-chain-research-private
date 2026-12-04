@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import ReadingPath from '../components/ReadingPath.astro';
+import UsReviewSummary from '../components/UsReviewSummary.astro';
+import { loadKnowledgeBase } from '../lib/load';
+import { loadOutlook } from '../lib/load-outlook';
+const kb = loadKnowledgeBase();
+const outlook = loadOutlook();
+---
+<Base title="全局判断" active="/" wide description="先理解收费机制，再检验竞争优势、现金、价格与反证。">
+  <div class="decision">
+    <header class="decision-hero"><div><p class="kicker">AI 产业链研究 / {outlook.quarter}</p><h1>找到卡点，<br />看清谁能留下现金。</h1><p class="lead">短缺会缓解，竞争优势未必消失。沿着收费、替换成本与现金，判断哪些机会值得继续研究。</p><div class="hero-actions"><a href="/compare/">开始比较机会</a><a href="/framework/">理解研究方法</a></div></div><aside class="decision-asof"><strong>本季聚焦三条主线</strong><p>合格产出 · 软件生态 · 区域交付</p><p>季度文稿 {outlook.date ?? '未知'}<br />完整扫描 {kb.latestScan?.date ?? '未知'}</p><p>各项证据保留独立日期。<br /><a href="/changes/">查看变化与原始期间</a></p></aside></header>
+    <ReadingPath />
+    <section aria-labelledby="quarter-calls"><div class="decision-heading"><h2 id="quarter-calls">本季判断，沿三条主线展开</h2><a href="/evidence/#maturity">证据支持到哪一层</a></div><div class="judgment-grid">{outlook.judgments.map(item => {
+      const sample = outlook.cases.find(c => c.id === item.sample);
+      return <article class="judgment-card" data-judgment={item.id}><span class="priority">{item.priority}</span><h3>{item.title}</h3><p>{item.judgment}</p><dl><dt>关键反证</dt><dd>{item.reversal}</dd></dl>{sample && <a class="decision-link" href={`/research/${sample.id}/`}>{sample.company} · 从卡点到现金的完整示范</a>}</article>;
+    })}</div>{!outlook.judgments.length && <p>季度判断尚未登记。</p>}</section>
+    <UsReviewSummary />
+    <section class="decision-section"><div class="decision-heading"><h2>最近改变了什么？</h2><a href="/changes/">全部变化</a></div><ul class="change-list">{outlook.changes.slice(0,2).map(item => <li><div><span class="priority">{item.kind}</span><p class="event-date">事件 {item.eventDate}<br />登记 {item.recordedAt}</p></div><div><h3>{item.subject}</h3><p>{item.impact}</p>{item.slug && <a href={`/reviews/${item.slug}/`}>核对依据与边界</a>}</div></li>)}</ul></section>
+    <section class="decision-section"><div class="decision-heading"><h2>证据与全景</h2><a href="/evidence/">进入资料目录</a></div><p>{kb.register.length}项卡点登记、{kb.constraints.length}份卡点档案、{kb.companies.length}份公司档案，为上述判断提供依据。</p><div class="support-links" data-supply-entry><a href="/atlas/">产业图谱与卡点</a><a href="/rotation/#supply-relations">迁移与依赖关系</a><a href="/evidence/#maturity">成熟度与缺项</a></div></section>
+  </div>
+  <script is:inline>
+    if (/^#(?:full-register|optics-path|map-level-|segment-)/.test(location.hash)) location.replace('/atlas/' + location.hash);
+  </script>
+</Base>

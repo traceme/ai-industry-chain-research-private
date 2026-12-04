@@ -1,0 +1,4571 @@
+{
+  "date": "2026-10-19",
+  "unit": "million USD; rates and coefficients separately labeled",
+  "period": "TTM ended 2026-06-30; capital events separately dated",
+  "modelType": "finite asset-cash expressions; not selected normalized value or licensed-life forecast",
+  "sources": {
+    "CEG:FY25": {
+      "path": "/tmp/ai-chain-p13-20261015/ceg-fy25.txt",
+      "sha256": "e9f520786044e66edb35fd6a55be0fcd348e795c3341fb6ce473e8a2abf81826",
+      "url": "https://investors.constellationenergy.com/static-files/2eb8d8fa-d637-412d-a3e7-c0b78df3f7ab",
+      "publicationDate": "2026-02-24",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach Jina",
+      "independence": "发行人一手；同发行人不同期及IR镜像不计独立来源",
+      "reviewDate": "2026-10-19",
+      "archiveBodyRetained": true,
+      "currentAccess": "Archived annual original rechecked; no fresh annual body claimed"
+    },
+    "CEG:H126": {
+      "path": "/tmp/ai-chain-p13-20261015/batch59-ceg-h1.txt",
+      "sha256": "abed959cb1e881597c2c369cad56f9f89a816562865eb7159719cf8626132c72",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm",
+      "publicationDate": "2026-08-06",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach Jina",
+      "independence": "发行人一手；同发行人不同期及IR镜像不计独立来源",
+      "reviewDate": "2026-10-19",
+      "archiveBodyRetained": true,
+      "currentAccess": "Official H1 SEC page opened online; Jina H1 refresh returned HTTP 403"
+    },
+    "NRG:FY25": {
+      "path": "/tmp/ai-chain-p13-20261015/batch62-nrg-fy25.txt",
+      "sha256": "f9bbf903f7273618780eebaaae909490e9686eb28e9a5b6e91929b1dace9a54b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm",
+      "publicationDate": "2026-02-24",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与监管/IR镜像不当独立证据",
+      "reviewDate": "2026-10-19",
+      "archiveBodyRetained": true,
+      "currentAccess": "Archived annual original rechecked; no fresh annual body claimed"
+    },
+    "NRG:H126": {
+      "path": "/tmp/ai-chain-p13-20261015/batch62-nrg-h1.txt",
+      "sha256": "9d2c515cc07800f4ba6919c7841c9c0053d3e178f0f8781f1e15a9920c79d3d7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000020/nrg-20260630.htm",
+      "publicationDate": "2026-08-04",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与监管/IR镜像不当独立证据",
+      "reviewDate": "2026-10-19",
+      "archiveBodyRetained": true,
+      "currentAccess": "Official H1 SEC page opened online; Jina H1 refresh returned HTTP 403"
+    },
+    "TLN:FY25": {
+      "path": "/tmp/ai-chain-p13-20261015/batch61-tln-fy25.txt",
+      "sha256": "999bdd17b2fbf5a4f8658c862afc9039204ddf9b823230f26c32ff8ddfc31632",
+      "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm",
+      "publicationDate": "2026-02-26",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期、IR与监管镜像不计独立验证",
+      "reviewDate": "2026-10-19",
+      "archiveBodyRetained": true,
+      "currentAccess": "Archived annual original rechecked; no fresh annual body claimed"
+    },
+    "TLN:H126": {
+      "path": "/tmp/ai-chain-p13-20261015/batch61-tln-h1.txt",
+      "sha256": "526923b5a984975355a68a872e521c3f2645eae2f939f5bac52c5efbbcef77cf",
+      "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm",
+      "publicationDate": "2026-08-05",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期、IR与监管镜像不计独立验证",
+      "reviewDate": "2026-10-19",
+      "archiveBodyRetained": true,
+      "currentAccess": "Official H1 SEC page opened online; Jina H1 refresh returned HTTP 403"
+    },
+    "VST:FY25": {
+      "path": "/tmp/ai-chain-p13-20261015/vst-fy25-sec.txt",
+      "sha256": "4b0925dc4bef9d72ca54b113744d607bc399c4b5f6ad34e99234e262a244f8d0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+      "publicationDate": "2026-02-27",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；不同期、IR及监管镜像不计独立验证",
+      "reviewDate": "2026-10-19",
+      "archiveBodyRetained": true,
+      "currentAccess": "Archived annual original rechecked; no fresh annual body claimed"
+    },
+    "VST:H126": {
+      "path": "/tmp/ai-chain-p13-20261015/batch60-vst-h1.txt",
+      "sha256": "8c528aea0f426f43b47df8451049d5d05bdcdd45430ed03f7e717a3e4d52bf18",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm",
+      "publicationDate": "2026-08-07",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；不同期、IR及监管镜像不计独立验证",
+      "reviewDate": "2026-10-19",
+      "archiveBodyRetained": true,
+      "currentAccess": "Official H1 SEC page opened online; Jina H1 refresh returned HTTP 403"
+    },
+    "TLN:ASR": {
+      "path": "/tmp/ai-chain-p13-20261015/batch61-september8k.txt",
+      "sha256": "b6efb2e7e0962a8d57d705c28cbdca853a861e97e71de0a9d8642cb6f266bda1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm",
+      "publicationDate": "2026-09-29",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期、IR与监管镜像不计独立验证",
+      "reviewDate": "2026-10-19"
+    },
+    "VST:notes": {
+      "path": "/tmp/ai-chain-p13-20261015/batch60-notes8k.txt",
+      "sha256": "6577b08a85b590bf4e994dc54bb2f0d2dd940a57802e523c5661bd3be3e5e829",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm",
+      "publicationDate": "2026-09-24",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；不同期、IR及监管镜像不计独立验证",
+      "reviewDate": "2026-10-19"
+    },
+    "VST:underwriting": {
+      "path": "/tmp/ai-chain-p13-20261015/batch60-underwriting.txt",
+      "sha256": "4df94de379f25180ff691de243fe831e20f24a775a474c21d9e66338e7d9334a",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_ex1-1.htm",
+      "publicationDate": "2026-09-24",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；不同期、IR及监管镜像不计独立验证",
+      "reviewDate": "2026-10-19"
+    },
+    "VST:redemption": {
+      "path": "/tmp/ai-chain-p13-20261015/batch60-redemption.txt",
+      "sha256": "ddcc6f06e13a6fc74c584a31988b6cab53b75485314a0e24032aa9e4b14ec264",
+      "url": "https://investor.vistracorp.com/2026-10-15-Vistra-Announces-Redemption-of-All-Outstanding-Series-A-Preferred-Stock",
+      "publicationDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；不同期、IR及监管镜像不计独立验证",
+      "reviewDate": "2026-10-19"
+    },
+    "VST:dividend": {
+      "url": "https://investor.vistracorp.com/2026-07-29-Vistra-Declares-Dividend-on-Common-Stock-and-Series-A-Preferred-Stock",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-vst-dividend.txt",
+      "sha256": "9315ad41296d73502b3f7287fe0ed302fc9f094259deed8ec4fc7febb13a608a",
+      "publicationOrReviewDate": "2026-07-29",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明"
+    }
+  },
+  "bindings": {
+    "CEG:FY25:Net cash flows provided by (used in) operating activities": {
+      "tokens": [
+        "4,237",
+        "(2,464)",
+        "(5,301)"
+      ],
+      "valuesMillionUSD": [
+        4237.0,
+        -2464.0,
+        -5301.0
+      ],
+      "excerpt": "liabilities (451) (11,174) (7,806) Net cash flows provided by (used in) operating activities 4,237 (2,464) (5,301) Cash flows from investing activities Capital expenditures (2,949) (2,565) ("
+    },
+    "CEG:H126:Net cash flows provided by (used in) operating activities": {
+      "tokens": [
+        "1,553",
+        "1,584"
+      ],
+      "valuesMillionUSD": [
+        1553.0,
+        1584.0
+      ],
+      "excerpt": "r assets and liabilities(813)(598) Net cash flows provided by (used in) operating activities 1,553 1,584 Cash flows from investing activities Capital expenditures(2,521)(1,573) Pro"
+    },
+    "CEG:FY25:Capital expenditures": {
+      "tokens": [
+        "(2,949)",
+        "(2,565)",
+        "(2,422)"
+      ],
+      "valuesMillionUSD": [
+        -2949.0,
+        -2565.0,
+        -2422.0
+      ],
+      "excerpt": "sh flows from investing activities Capital expenditures (2,949) (2,565) (2,422) Proceeds from NDT fund sales 6,946 6,005 5,822 Investment in NDT funds (7,2"
+    },
+    "CEG:H126:Capital expenditures": {
+      "tokens": [
+        "(2,521)",
+        "(1,573)"
+      ],
+      "valuesMillionUSD": [
+        -2521.0,
+        -1573.0
+      ],
+      "excerpt": "sh flows from investing activities Capital expenditures(2,521)(1,573) Proceeds from NDT fund sales 4,737 3,830 Investment in NDT funds(4,911)(3,9"
+    },
+    "NRG:FY25:Cash provided by operating activities": {
+      "tokens": [
+        "1,913",
+        "2,306",
+        "(393)"
+      ],
+      "valuesMillionUSD": [
+        1913.0,
+        2306.0,
+        -393.0
+      ],
+      "excerpt": " 31, (In millions)2025 2024 Change Cash provided by operating activities$1,913$2,306$(393) Cash used by investing activities(1,638)(24)(1,614) Cash provided/(used) by"
+    },
+    "NRG:H126:Cash provided by operating activities": {
+      "tokens": [
+        "948",
+        "1,306"
+      ],
+      "valuesMillionUSD": [
+        948.0,
+        1306.0
+      ],
+      "excerpt": "her assets and liabilities(119)(2) Cash provided by operating activities$948$1,306 Cash Flows from Investing Activities Payments for acquisitions of businesse"
+    },
+    "NRG:FY25:Capital expenditures": {
+      "tokens": [
+        "(1,147)",
+        "(472)",
+        "(598)"
+      ],
+      "valuesMillionUSD": [
+        -1147.0,
+        -472.0,
+        -598.0
+      ],
+      "excerpt": "f cash acquired$(596)$(38)$(2,523) Capital expenditures(1,147)(472)(598) Proceeds from sales of assets, net of cash disposed 6 501 2,007 Net purchas"
+    },
+    "NRG:H126:Capital expenditures": {
+      "tokens": [
+        "(655)",
+        "(595)"
+      ],
+      "valuesMillionUSD": [
+        -655.0,
+        -595.0
+      ],
+      "excerpt": "net of cash acquired$(7,101)$(586) Capital expenditures(655)(595) Proceeds from sales of assets, net 44 6 Purchases of emissions allowances(4"
+    },
+    "NRG:FY25:Net purchases of emissions allowances": {
+      "tokens": [
+        "(1)",
+        "(18)",
+        "(24)"
+      ],
+      "valuesMillionUSD": [
+        -1.0,
+        -18.0,
+        -24.0
+      ],
+      "excerpt": ", net of cash disposed 6 501 2,007 Net purchases of emissions allowances(1)(18)(24) Proceeds from insurance recoveries for property, plant and equipment, net 1"
+    },
+    "NRG:H126:Purchases of emissions allowances": {
+      "tokens": [
+        "(41)",
+        "(10)"
+      ],
+      "valuesMillionUSD": [
+        -41.0,
+        -10.0
+      ],
+      "excerpt": "eds from sales of assets, net 44 6 Purchases of emissions allowances(41)(10) Sales of emissions allowances 44 3 Proceeds from insurance recoveries for P"
+    },
+    "NRG:H126:Sales of emissions allowances": {
+      "tokens": [
+        "44",
+        "3"
+      ],
+      "valuesMillionUSD": [
+        44.0,
+        3.0
+      ],
+      "excerpt": "es of emissions allowances(41)(10) Sales of emissions allowances 44 3 Proceeds from insurance recoveries for Property, plant and equipment, net—1"
+    },
+    "TLN:FY25:Net cash provided by (used in) operating activities": {
+      "tokens": [
+        "704",
+        "256",
+        "402",
+        "462"
+      ],
+      "valuesMillionUSD": [
+        704.0,
+        256.0,
+        402.0,
+        462.0
+      ],
+      "excerpt": "(83) Other liabilities(231)9(38)41 Net cash provided by (used in) operating activities 704 256 402 462 Investing Activities Freedom and Guernsey Acquisitions, net (Note 17)(3,793"
+    },
+    "TLN:H126:Net cash provided by (used in) operating activities": {
+      "tokens": [
+        "27",
+        "(65)"
+      ],
+      "valuesMillionUSD": [
+        27.0,
+        -65.0
+      ],
+      "excerpt": ")(495)— Other liabilities(47)(101) Net cash provided by (used in) operating activities 27(65) Investing Activities Property, plant and equipment expenditures (Note 7)(18"
+    },
+    "TLN:FY25:Property, plant and equipment expenditures (Note 7)": {
+      "tokens": [
+        "(98)",
+        "(85)",
+        "(116)",
+        "(138)"
+      ],
+      "valuesMillionUSD": [
+        -98.0,
+        -85.0,
+        -116.0,
+        -138.0
+      ],
+      "excerpt": "ditures (Note 7)(108)(104)(45)(49) Property, plant and equipment expenditures (Note 7)(98)(85)(116)(138) Proceeds from AWS Data Campus Sale and ERCOT Sale (Note 17)—1,398—— Proceed"
+    },
+    "TLN:FY25:Nuclear fuel expenditures (Note 7)": {
+      "tokens": [
+        "(108)",
+        "(104)",
+        "(45)",
+        "(49)"
+      ],
+      "valuesMillionUSD": [
+        -108.0,
+        -104.0,
+        -45.0,
+        -49.0
+      ],
+      "excerpt": "eeds (Note 6)1,927 2,263 1,265 949 Nuclear fuel expenditures (Note 7)(108)(104)(45)(49) Property, plant and equipment expenditures (Note 7)(98)(85)(116)(138) Proce"
+    },
+    "TLN:H126:Property, plant and equipment expenditures (Note 7)": {
+      "tokens": [
+        "(181)",
+        "(51)"
+      ],
+      "valuesMillionUSD": [
+        -181.0,
+        -51.0
+      ],
+      "excerpt": "vities 27(65) Investing Activities Property, plant and equipment expenditures (Note 7)(181)(51) Nuclear fuel expenditures (Note 7)(66)(50) Nuclear decommissioning trust fu"
+    },
+    "TLN:H126:Nuclear fuel expenditures (Note 7)": {
+      "tokens": [
+        "(66)",
+        "(50)"
+      ],
+      "valuesMillionUSD": [
+        -66.0,
+        -50.0
+      ],
+      "excerpt": "ent expenditures (Note 7)(181)(51) Nuclear fuel expenditures (Note 7)(66)(50) Nuclear decommissioning trust funds investment purchases (Note 6)(195)(1,20"
+    },
+    "VST:FY25:Cash provided by operating activities": {
+      "tokens": [
+        "4,070",
+        "4,563",
+        "(493)"
+      ],
+      "valuesMillionUSD": [
+        4070.0,
+        4563.0,
+        -493.0
+      ],
+      "excerpt": "2025 2024 Change (in millions) Net cash provided by operating activities $ 4,070 $ 4,563 $ (493) Net cash used in investing activities $ (4,396) $ (5,276) $ 880 Net cash us"
+    },
+    "VST:H126:Cash provided by operating activities": {
+      "tokens": [
+        "2,222",
+        "1,171"
+      ],
+      "valuesMillionUSD": [
+        2222.0,
+        1171.0
+      ],
+      "excerpt": "assets and liabilities (336) (471) Cash provided by operating activities 2,222 1,171 Cash flows — investing activities: Capital expenditures, including nuclear "
+    },
+    "VST:FY25:Capital expenditures, including nuclear fuel purchases and LTSA prepayments": {
+      "tokens": [
+        "(2,752)",
+        "(2,078)",
+        "(1,676)"
+      ],
+      "valuesMillionUSD": [
+        -2752.0,
+        -2078.0,
+        -1676.0
+      ],
+      "excerpt": "Cash flows — investing activities: Capital expenditures, including nuclear fuel purchases and LTSA prepayments (2,752) (2,078) (1,676) Lotus acquisition (net of cash acquired) (1,140) — — Energy Harbor acquisit"
+    },
+    "VST:H126:Capital expenditures, including nuclear fuel purchases and LTSA prepayments": {
+      "tokens": [
+        "(1,572)",
+        "(1,458)"
+      ],
+      "valuesMillionUSD": [
+        -1572.0,
+        -1458.0
+      ],
+      "excerpt": "Cash flows — investing activities: Capital expenditures, including nuclear fuel purchases and LTSA prepayments (1,572) (1,458) Lotus acquisition purchase price adjustment 6 — Proceeds from sales of nucl"
+    },
+    "VST:FY25:Purchases of environmental allowances": {
+      "tokens": [
+        "(1,189)",
+        "(1,226)",
+        "(1,071)"
+      ],
+      "valuesMillionUSD": [
+        -1189.0,
+        -1226.0,
+        -1071.0
+      ],
+      "excerpt": "vironmental allowances 275 773 500 Purchases of environmental allowances (1,189) (1,226) (1,071) Insurance proceeds for recovery of damaged property, plant, and equipment 3"
+    },
+    "VST:FY25:Proceeds from sales of environmental allowances": {
+      "tokens": [
+        "275",
+        "773",
+        "500"
+      ],
+      "valuesMillionUSD": [
+        275.0,
+        773.0,
+        500.0
+      ],
+      "excerpt": "d securities (5,177) (2,239) (624) Proceeds from sales of environmental allowances 275 773 500 Purchases of environmental allowances (1,189) (1,226) (1,071) Insurance pro"
+    },
+    "VST:H126:Purchases of environmental allowances": {
+      "tokens": [
+        "(201)",
+        "(392)"
+      ],
+      "valuesMillionUSD": [
+        -201.0,
+        -392.0
+      ],
+      "excerpt": "of environmental allowances 128 25 Purchases of environmental allowances (201) (392) Insurance proceeds for recovery of damaged property, plant, and equipment 2"
+    },
+    "VST:H126:Proceeds from sales of environmental allowances": {
+      "tokens": [
+        "128",
+        "25"
+      ],
+      "valuesMillionUSD": [
+        128.0,
+        25.0
+      ],
+      "excerpt": "st fund securities (3,037) (3,035) Proceeds from sales of environmental allowances 128 25 Purchases of environmental allowances (201) (392) Insurance proceeds for re"
+    },
+    "CEG:H126:SNF Obligation(a)": {
+      "tokens": [
+        "1,454",
+        "1,342",
+        "—",
+        "1,342",
+        "1,426",
+        "1,406",
+        "—",
+        "1,406"
+      ],
+      "valuesMillionUSD": [
+        1454.0,
+        1342.0,
+        0.0,
+        1342.0,
+        1426.0,
+        1406.0,
+        0.0,
+        1406.0
+      ],
+      "excerpt": "3,446$19,636$7,342$6,995$666$7,661 SNF Obligation(a)1,454 1,342—1,342 1,426 1,406—1,406 __________ (a) SNF Obligation is included in Other deferred credits and oth"
+    },
+    "CEG:H126:Long-Term Debt, including amounts due within one year": {
+      "tokens": [
+        "19,474",
+        "16,190",
+        "3,446",
+        "19,636",
+        "7,342",
+        "6,995",
+        "666",
+        "7,661"
+      ],
+      "valuesMillionUSD": [
+        19474.0,
+        16190.0,
+        3446.0,
+        19636.0,
+        7342.0,
+        6995.0,
+        666.0,
+        7661.0
+      ],
+      "excerpt": "evel 3 Total Level 2 Level 3 Total Long-Term Debt, including amounts due within one year$19,474$16,190$3,446$19,636$7,342$6,995$666$7,661 SNF Obligation(a)1,454 1,342—1,342 1,426 1,406—1,406 __________ (a) SNF Obl"
+    },
+    "VST:declaredDividend": {
+      "perShareDividend": 40.0,
+      "redemptionPricePerShare": 1000.0,
+      "sharesMillion": 1.0,
+      "declaredDividendMillion": 40.0,
+      "dividendExcerpt": "Series A dividend is $40.00 per preferred share",
+      "redemptionExcerpt": "redeemed at a price of $1,000",
+      "actualPayment": null
+    }
+  },
+  "companies": {
+    "CEG": {
+      "cashBridge": {
+        "annualOCF": 4237.0,
+        "currentHalfOCF": 1553.0,
+        "priorHalfOCF": 1584.0,
+        "annualCapex": 2949.0,
+        "currentHalfCapex": 2521.0,
+        "priorHalfCapex": 1573.0,
+        "ttmOCF": 4206.0,
+        "ttmCapex": 3897.0,
+        "ttmEnvironmentalNetCash": 0.0,
+        "knownCashAnchor": 309.0
+      },
+      "capital": {
+        "intercept": -25852.0,
+        "cash": 697,
+        "shortDebtBook": 5226,
+        "longDebtFair": 19636.0,
+        "spentFuelFair": 1342.0,
+        "spentFuelBook": 1454.0,
+        "nciBook": 345,
+        "formula": "equity = asset-cash value - 25852 - U",
+        "rule": "SNF fair value deducted once: matching settlement excluded from annual delta, terminal net value and U. NDT/ARO require separate matched net treatment; restricted funds are not cash."
+      },
+      "windows": [
+        {
+          "horizon": 10,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            }
+          ],
+          "cashCoefficient": 6.710081398941442,
+          "knownCashTerm": 2073.4151522729057,
+          "valueChangePer100AnnualCash": 671.0081398941443,
+          "terminalCoefficient": 0.4631934880846842,
+          "baseCash": 309.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "10年·8%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4288828593376705,
+              "assignmentCoefficient": 0.4288828593376705
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3971137586459912,
+              "assignmentCoefficient": 0.3971137586459912
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.367697924672214,
+              "assignmentCoefficient": 0.367697924672214
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.34046104136316113,
+              "assignmentCoefficient": 0.34046104136316113
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3152417049658899,
+              "assignmentCoefficient": 0.3152417049658899
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.29189046756100917,
+              "assignmentCoefficient": 0.29189046756100917
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2702689514453788,
+              "assignmentCoefficient": 0.2702689514453788
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2502490291160915,
+              "assignmentCoefficient": 0.2502490291160915
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.231712063996381,
+              "assignmentCoefficient": 0.231712063996381
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.21454820740405647,
+              "assignmentCoefficient": 0.21454820740405647
+            }
+          ],
+          "cashCoefficient": 9.818147407449285,
+          "knownCashTerm": 3033.807548901829,
+          "valueChangePer100AnnualCash": 981.8147407449285,
+          "terminalCoefficient": 0.21454820740405647,
+          "baseCash": 309.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·8%"
+        },
+        {
+          "horizon": 30,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4288828593376705,
+              "assignmentCoefficient": 0.4288828593376705
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3971137586459912,
+              "assignmentCoefficient": 0.3971137586459912
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.367697924672214,
+              "assignmentCoefficient": 0.367697924672214
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.34046104136316113,
+              "assignmentCoefficient": 0.34046104136316113
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3152417049658899,
+              "assignmentCoefficient": 0.3152417049658899
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.29189046756100917,
+              "assignmentCoefficient": 0.29189046756100917
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2702689514453788,
+              "assignmentCoefficient": 0.2702689514453788
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2502490291160915,
+              "assignmentCoefficient": 0.2502490291160915
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.231712063996381,
+              "assignmentCoefficient": 0.231712063996381
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.21454820740405647,
+              "assignmentCoefficient": 0.21454820740405647
+            },
+            {
+              "year": 21,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19865574759634858,
+              "assignmentCoefficient": 0.19865574759634858
+            },
+            {
+              "year": 22,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.18394050703365605,
+              "assignmentCoefficient": 0.18394050703365605
+            },
+            {
+              "year": 23,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.17031528429042228,
+              "assignmentCoefficient": 0.17031528429042228
+            },
+            {
+              "year": 24,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.15769933730594654,
+              "assignmentCoefficient": 0.15769933730594654
+            },
+            {
+              "year": 25,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14601790491291344,
+              "assignmentCoefficient": 0.14601790491291344
+            },
+            {
+              "year": 26,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1352017638082532,
+              "assignmentCoefficient": 0.1352017638082532
+            },
+            {
+              "year": 27,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.12518681834097517,
+              "assignmentCoefficient": 0.12518681834097517
+            },
+            {
+              "year": 28,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1159137206860881,
+              "assignmentCoefficient": 0.1159137206860881
+            },
+            {
+              "year": 29,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.10732751915378527,
+              "assignmentCoefficient": 0.10732751915378527
+            },
+            {
+              "year": 30,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.09937733254980118,
+              "assignmentCoefficient": 0.09937733254980118
+            }
+          ],
+          "cashCoefficient": 11.257783343127475,
+          "knownCashTerm": 3478.65505302639,
+          "valueChangePer100AnnualCash": 1125.7783343127476,
+          "terminalCoefficient": 0.09937733254980118,
+          "baseCash": 309.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "30年·8%"
+        },
+        {
+          "horizon": 10,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            }
+          ],
+          "cashCoefficient": 6.14456710570468,
+          "knownCashTerm": 1898.671235662746,
+          "valueChangePer100AnnualCash": 614.456710570468,
+          "terminalCoefficient": 0.3855432894295314,
+          "baseCash": 309.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "10年·10%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            }
+          ],
+          "cashCoefficient": 8.513563719758558,
+          "knownCashTerm": 2630.6911894053947,
+          "valueChangePer100AnnualCash": 851.3563719758558,
+          "terminalCoefficient": 0.14864362802414344,
+          "baseCash": 309.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·10%"
+        },
+        {
+          "horizon": 30,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            },
+            {
+              "year": 21,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.13513057093103947,
+              "assignmentCoefficient": 0.13513057093103947
+            },
+            {
+              "year": 22,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.12284597357367225,
+              "assignmentCoefficient": 0.12284597357367225
+            },
+            {
+              "year": 23,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.11167815779424749,
+              "assignmentCoefficient": 0.11167815779424749
+            },
+            {
+              "year": 24,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.10152559799477044,
+              "assignmentCoefficient": 0.10152559799477044
+            },
+            {
+              "year": 25,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.09229599817706402,
+              "assignmentCoefficient": 0.09229599817706402
+            },
+            {
+              "year": 26,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.08390545288824001,
+              "assignmentCoefficient": 0.08390545288824001
+            },
+            {
+              "year": 27,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.07627768444385455,
+              "assignmentCoefficient": 0.07627768444385455
+            },
+            {
+              "year": 28,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.06934334949441323,
+              "assignmentCoefficient": 0.06934334949441323
+            },
+            {
+              "year": 29,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.06303940863128475,
+              "assignmentCoefficient": 0.06303940863128475
+            },
+            {
+              "year": 30,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.05730855330116795,
+              "assignmentCoefficient": 0.05730855330116795
+            }
+          ],
+          "cashCoefficient": 9.426914466988313,
+          "knownCashTerm": 2912.9165702993887,
+          "valueChangePer100AnnualCash": 942.6914466988313,
+          "terminalCoefficient": 0.05730855330116795,
+          "baseCash": 309.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "30年·10%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.1,
+          "shock": true,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 0.7,
+              "cashCoefficient": 0.6363636363636364,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 0.85,
+              "cashCoefficient": 0.7024793388429751,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            }
+          ],
+          "cashCoefficient": 8.116869504882525,
+          "knownCashTerm": 2508.1126770087003,
+          "valueChangePer100AnnualCash": 811.6869504882525,
+          "terminalCoefficient": 0.14864362802414344,
+          "baseCash": 309.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·前两年现金压力"
+        }
+      ],
+      "delta": null,
+      "terminalNetValue": null,
+      "otherCapitalU": null,
+      "currentFairValue": null,
+      "companyComplete": false
+    },
+    "NRG": {
+      "cashBridge": {
+        "annualOCF": 1913.0,
+        "currentHalfOCF": 948.0,
+        "priorHalfOCF": 1306.0,
+        "annualCapex": 1147.0,
+        "currentHalfCapex": 655.0,
+        "priorHalfCapex": 595.0,
+        "ttmOCF": 1555.0,
+        "ttmCapex": 1207.0,
+        "ttmEnvironmentalNetCash": -9.0,
+        "knownCashAnchor": 357.0
+      },
+      "capital": {
+        "intercept": -23744,
+        "cash": 162,
+        "debtIncludingFinanceLeases": 23256,
+        "preferredPriorityProxy": 650,
+        "formula": "equity = asset-cash value - 23744 - U",
+        "rule": "Operating rent retained, matching operating lease debt omitted; finance leases already in debt, investment still requires matching. Preferred fair value and other capital changes remain in U."
+      },
+      "windows": [
+        {
+          "horizon": 10,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            }
+          ],
+          "cashCoefficient": 6.710081398941442,
+          "knownCashTerm": 2395.499059422095,
+          "valueChangePer100AnnualCash": 671.0081398941443,
+          "terminalCoefficient": 0.4631934880846842,
+          "baseCash": 357.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "10年·8%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4288828593376705,
+              "assignmentCoefficient": 0.4288828593376705
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3971137586459912,
+              "assignmentCoefficient": 0.3971137586459912
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.367697924672214,
+              "assignmentCoefficient": 0.367697924672214
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.34046104136316113,
+              "assignmentCoefficient": 0.34046104136316113
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3152417049658899,
+              "assignmentCoefficient": 0.3152417049658899
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.29189046756100917,
+              "assignmentCoefficient": 0.29189046756100917
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2702689514453788,
+              "assignmentCoefficient": 0.2702689514453788
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2502490291160915,
+              "assignmentCoefficient": 0.2502490291160915
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.231712063996381,
+              "assignmentCoefficient": 0.231712063996381
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.21454820740405647,
+              "assignmentCoefficient": 0.21454820740405647
+            }
+          ],
+          "cashCoefficient": 9.818147407449285,
+          "knownCashTerm": 3505.0786244593946,
+          "valueChangePer100AnnualCash": 981.8147407449285,
+          "terminalCoefficient": 0.21454820740405647,
+          "baseCash": 357.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·8%"
+        },
+        {
+          "horizon": 30,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4288828593376705,
+              "assignmentCoefficient": 0.4288828593376705
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3971137586459912,
+              "assignmentCoefficient": 0.3971137586459912
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.367697924672214,
+              "assignmentCoefficient": 0.367697924672214
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.34046104136316113,
+              "assignmentCoefficient": 0.34046104136316113
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3152417049658899,
+              "assignmentCoefficient": 0.3152417049658899
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.29189046756100917,
+              "assignmentCoefficient": 0.29189046756100917
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2702689514453788,
+              "assignmentCoefficient": 0.2702689514453788
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2502490291160915,
+              "assignmentCoefficient": 0.2502490291160915
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.231712063996381,
+              "assignmentCoefficient": 0.231712063996381
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.21454820740405647,
+              "assignmentCoefficient": 0.21454820740405647
+            },
+            {
+              "year": 21,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19865574759634858,
+              "assignmentCoefficient": 0.19865574759634858
+            },
+            {
+              "year": 22,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.18394050703365605,
+              "assignmentCoefficient": 0.18394050703365605
+            },
+            {
+              "year": 23,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.17031528429042228,
+              "assignmentCoefficient": 0.17031528429042228
+            },
+            {
+              "year": 24,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.15769933730594654,
+              "assignmentCoefficient": 0.15769933730594654
+            },
+            {
+              "year": 25,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14601790491291344,
+              "assignmentCoefficient": 0.14601790491291344
+            },
+            {
+              "year": 26,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1352017638082532,
+              "assignmentCoefficient": 0.1352017638082532
+            },
+            {
+              "year": 27,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.12518681834097517,
+              "assignmentCoefficient": 0.12518681834097517
+            },
+            {
+              "year": 28,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1159137206860881,
+              "assignmentCoefficient": 0.1159137206860881
+            },
+            {
+              "year": 29,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.10732751915378527,
+              "assignmentCoefficient": 0.10732751915378527
+            },
+            {
+              "year": 30,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.09937733254980118,
+              "assignmentCoefficient": 0.09937733254980118
+            }
+          ],
+          "cashCoefficient": 11.257783343127475,
+          "knownCashTerm": 4019.0286534965085,
+          "valueChangePer100AnnualCash": 1125.7783343127476,
+          "terminalCoefficient": 0.09937733254980118,
+          "baseCash": 357.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "30年·8%"
+        },
+        {
+          "horizon": 10,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            }
+          ],
+          "cashCoefficient": 6.14456710570468,
+          "knownCashTerm": 2193.6104567365705,
+          "valueChangePer100AnnualCash": 614.456710570468,
+          "terminalCoefficient": 0.3855432894295314,
+          "baseCash": 357.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "10年·10%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            }
+          ],
+          "cashCoefficient": 8.513563719758558,
+          "knownCashTerm": 3039.3422479538053,
+          "valueChangePer100AnnualCash": 851.3563719758558,
+          "terminalCoefficient": 0.14864362802414344,
+          "baseCash": 357.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·10%"
+        },
+        {
+          "horizon": 30,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            },
+            {
+              "year": 21,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.13513057093103947,
+              "assignmentCoefficient": 0.13513057093103947
+            },
+            {
+              "year": 22,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.12284597357367225,
+              "assignmentCoefficient": 0.12284597357367225
+            },
+            {
+              "year": 23,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.11167815779424749,
+              "assignmentCoefficient": 0.11167815779424749
+            },
+            {
+              "year": 24,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.10152559799477044,
+              "assignmentCoefficient": 0.10152559799477044
+            },
+            {
+              "year": 25,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.09229599817706402,
+              "assignmentCoefficient": 0.09229599817706402
+            },
+            {
+              "year": 26,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.08390545288824001,
+              "assignmentCoefficient": 0.08390545288824001
+            },
+            {
+              "year": 27,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.07627768444385455,
+              "assignmentCoefficient": 0.07627768444385455
+            },
+            {
+              "year": 28,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.06934334949441323,
+              "assignmentCoefficient": 0.06934334949441323
+            },
+            {
+              "year": 29,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.06303940863128475,
+              "assignmentCoefficient": 0.06303940863128475
+            },
+            {
+              "year": 30,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.05730855330116795,
+              "assignmentCoefficient": 0.05730855330116795
+            }
+          ],
+          "cashCoefficient": 9.426914466988313,
+          "knownCashTerm": 3365.408464714828,
+          "valueChangePer100AnnualCash": 942.6914466988313,
+          "terminalCoefficient": 0.05730855330116795,
+          "baseCash": 357.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "30年·10%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.1,
+          "shock": true,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 0.7,
+              "cashCoefficient": 0.6363636363636364,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 0.85,
+              "cashCoefficient": 0.7024793388429751,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            }
+          ],
+          "cashCoefficient": 8.116869504882525,
+          "knownCashTerm": 2897.722413243061,
+          "valueChangePer100AnnualCash": 811.6869504882525,
+          "terminalCoefficient": 0.14864362802414344,
+          "baseCash": 357.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·前两年现金压力"
+        }
+      ],
+      "delta": null,
+      "terminalNetValue": null,
+      "otherCapitalU": null,
+      "currentFairValue": null,
+      "companyComplete": false
+    },
+    "TLN": {
+      "cashBridge": {
+        "annualOCF": 704.0,
+        "currentHalfOCF": 27.0,
+        "priorHalfOCF": -65.0,
+        "annualCapex": 206.0,
+        "currentHalfCapex": 247.0,
+        "priorHalfCapex": 101.0,
+        "ttmOCF": 796.0,
+        "ttmCapex": 352.0,
+        "ttmEnvironmentalNetCash": 0.0,
+        "knownCashAnchor": 444.0
+      },
+      "capital": {
+        "intercept": -9341,
+        "cash": 231,
+        "debtBook": 9572,
+        "formula": "equity = post-assignment asset-cash value - 9341 + P - A - U",
+        "rule": "P is actual discounted proceeds; A actual ASR cash; both unknown. Assigned receipts are already deducted inside asset-cash value, not deducted a second time in capital bridge. Operating/penalty duties retained. No automatic addition of nominal 1500."
+      },
+      "windows": [
+        {
+          "horizon": 10,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            }
+          ],
+          "cashCoefficient": 6.710081398941442,
+          "knownCashTerm": 2979.2761411300003,
+          "valueChangePer100AnnualCash": 671.0081398941443,
+          "terminalCoefficient": 0.4631934880846842,
+          "baseCash": 444.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "10年·8%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4288828593376705,
+              "assignmentCoefficient": 0.4288828593376705
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3971137586459912,
+              "assignmentCoefficient": 0.3971137586459912
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.367697924672214,
+              "assignmentCoefficient": 0.367697924672214
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.34046104136316113,
+              "assignmentCoefficient": 0.34046104136316113
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3152417049658899,
+              "assignmentCoefficient": 0.3152417049658899
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.29189046756100917,
+              "assignmentCoefficient": 0.29189046756100917
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2702689514453788,
+              "assignmentCoefficient": 0.2702689514453788
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2502490291160915,
+              "assignmentCoefficient": 0.2502490291160915
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.231712063996381,
+              "assignmentCoefficient": 0.231712063996381
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.21454820740405647,
+              "assignmentCoefficient": 0.21454820740405647
+            }
+          ],
+          "cashCoefficient": 9.818147407449285,
+          "knownCashTerm": 4359.257448907482,
+          "valueChangePer100AnnualCash": 981.8147407449285,
+          "terminalCoefficient": 0.21454820740405647,
+          "baseCash": 444.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·8%"
+        },
+        {
+          "horizon": 30,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4288828593376705,
+              "assignmentCoefficient": 0.4288828593376705
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3971137586459912,
+              "assignmentCoefficient": 0.3971137586459912
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.367697924672214,
+              "assignmentCoefficient": 0.367697924672214
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.34046104136316113,
+              "assignmentCoefficient": 0.34046104136316113
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3152417049658899,
+              "assignmentCoefficient": 0.3152417049658899
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.29189046756100917,
+              "assignmentCoefficient": 0.29189046756100917
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2702689514453788,
+              "assignmentCoefficient": 0.2702689514453788
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2502490291160915,
+              "assignmentCoefficient": 0.2502490291160915
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.231712063996381,
+              "assignmentCoefficient": 0.231712063996381
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.21454820740405647,
+              "assignmentCoefficient": 0.21454820740405647
+            },
+            {
+              "year": 21,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19865574759634858,
+              "assignmentCoefficient": 0.19865574759634858
+            },
+            {
+              "year": 22,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.18394050703365605,
+              "assignmentCoefficient": 0.18394050703365605
+            },
+            {
+              "year": 23,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.17031528429042228,
+              "assignmentCoefficient": 0.17031528429042228
+            },
+            {
+              "year": 24,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.15769933730594654,
+              "assignmentCoefficient": 0.15769933730594654
+            },
+            {
+              "year": 25,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14601790491291344,
+              "assignmentCoefficient": 0.14601790491291344
+            },
+            {
+              "year": 26,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1352017638082532,
+              "assignmentCoefficient": 0.1352017638082532
+            },
+            {
+              "year": 27,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.12518681834097517,
+              "assignmentCoefficient": 0.12518681834097517
+            },
+            {
+              "year": 28,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1159137206860881,
+              "assignmentCoefficient": 0.1159137206860881
+            },
+            {
+              "year": 29,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.10732751915378527,
+              "assignmentCoefficient": 0.10732751915378527
+            },
+            {
+              "year": 30,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.09937733254980118,
+              "assignmentCoefficient": 0.09937733254980118
+            }
+          ],
+          "cashCoefficient": 11.257783343127475,
+          "knownCashTerm": 4998.455804348599,
+          "valueChangePer100AnnualCash": 1125.7783343127476,
+          "terminalCoefficient": 0.09937733254980118,
+          "baseCash": 444.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "30年·8%"
+        },
+        {
+          "horizon": 10,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            }
+          ],
+          "cashCoefficient": 6.14456710570468,
+          "knownCashTerm": 2728.1877949328778,
+          "valueChangePer100AnnualCash": 614.456710570468,
+          "terminalCoefficient": 0.3855432894295314,
+          "baseCash": 444.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "10年·10%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            }
+          ],
+          "cashCoefficient": 8.513563719758558,
+          "knownCashTerm": 3780.0222915728,
+          "valueChangePer100AnnualCash": 851.3563719758558,
+          "terminalCoefficient": 0.14864362802414344,
+          "baseCash": 444.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·10%"
+        },
+        {
+          "horizon": 30,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            },
+            {
+              "year": 21,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.13513057093103947,
+              "assignmentCoefficient": 0.13513057093103947
+            },
+            {
+              "year": 22,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.12284597357367225,
+              "assignmentCoefficient": 0.12284597357367225
+            },
+            {
+              "year": 23,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.11167815779424749,
+              "assignmentCoefficient": 0.11167815779424749
+            },
+            {
+              "year": 24,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.10152559799477044,
+              "assignmentCoefficient": 0.10152559799477044
+            },
+            {
+              "year": 25,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.09229599817706402,
+              "assignmentCoefficient": 0.09229599817706402
+            },
+            {
+              "year": 26,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.08390545288824001,
+              "assignmentCoefficient": 0.08390545288824001
+            },
+            {
+              "year": 27,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.07627768444385455,
+              "assignmentCoefficient": 0.07627768444385455
+            },
+            {
+              "year": 28,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.06934334949441323,
+              "assignmentCoefficient": 0.06934334949441323
+            },
+            {
+              "year": 29,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.06303940863128475,
+              "assignmentCoefficient": 0.06303940863128475
+            },
+            {
+              "year": 30,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.05730855330116795,
+              "assignmentCoefficient": 0.05730855330116795
+            }
+          ],
+          "cashCoefficient": 9.426914466988313,
+          "knownCashTerm": 4185.550023342811,
+          "valueChangePer100AnnualCash": 942.6914466988313,
+          "terminalCoefficient": 0.05730855330116795,
+          "baseCash": 444.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "30年·10%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.1,
+          "shock": true,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 0.7,
+              "cashCoefficient": 0.6363636363636364,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 0.85,
+              "cashCoefficient": 0.7024793388429751,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            }
+          ],
+          "cashCoefficient": 8.116869504882525,
+          "knownCashTerm": 3603.890060167841,
+          "valueChangePer100AnnualCash": 811.6869504882525,
+          "terminalCoefficient": 0.14864362802414344,
+          "baseCash": 444.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·前两年现金压力"
+        }
+      ],
+      "delta": null,
+      "terminalNetValue": null,
+      "otherCapitalU": null,
+      "currentFairValue": null,
+      "companyComplete": false
+    },
+    "VST": {
+      "cashBridge": {
+        "annualOCF": 4070.0,
+        "currentHalfOCF": 2222.0,
+        "priorHalfOCF": 1171.0,
+        "annualCapex": 2752.0,
+        "currentHalfCapex": 1572.0,
+        "priorHalfCapex": 1458.0,
+        "ttmOCF": 5121.0,
+        "ttmCapex": 2866.0,
+        "ttmEnvironmentalNetCash": 620.0,
+        "knownCashAnchor": 1635.0
+      },
+      "capital": {
+        "juneIntercept": -22549.066,
+        "intercept": -22564.066,
+        "formula": "event-only equity = asset-cash value - 22564.066 - U",
+        "rule": "Only known note issue/redemption frozen against June balances; declared dividend, fees, operations and other cash changes remain unresolved. No actual October cash balance inferred."
+      },
+      "windows": [
+        {
+          "horizon": 10,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            }
+          ],
+          "cashCoefficient": 6.710081398941442,
+          "knownCashTerm": 10970.983087269258,
+          "valueChangePer100AnnualCash": 671.0081398941443,
+          "terminalCoefficient": 0.4631934880846842,
+          "baseCash": 1635.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "10年·8%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4288828593376705,
+              "assignmentCoefficient": 0.4288828593376705
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3971137586459912,
+              "assignmentCoefficient": 0.3971137586459912
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.367697924672214,
+              "assignmentCoefficient": 0.367697924672214
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.34046104136316113,
+              "assignmentCoefficient": 0.34046104136316113
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3152417049658899,
+              "assignmentCoefficient": 0.3152417049658899
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.29189046756100917,
+              "assignmentCoefficient": 0.29189046756100917
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2702689514453788,
+              "assignmentCoefficient": 0.2702689514453788
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2502490291160915,
+              "assignmentCoefficient": 0.2502490291160915
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.231712063996381,
+              "assignmentCoefficient": 0.231712063996381
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.21454820740405647,
+              "assignmentCoefficient": 0.21454820740405647
+            }
+          ],
+          "cashCoefficient": 9.818147407449285,
+          "knownCashTerm": 16052.67101117958,
+          "valueChangePer100AnnualCash": 981.8147407449285,
+          "terminalCoefficient": 0.21454820740405647,
+          "baseCash": 1635.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·8%"
+        },
+        {
+          "horizon": 30,
+          "discountRate": 0.08,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9259259259259258,
+              "assignmentCoefficient": 0.9259259259259258
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8573388203017831,
+              "assignmentCoefficient": 0.8573388203017831
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7938322410201696,
+              "assignmentCoefficient": 0.7938322410201696
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7350298527964533,
+              "assignmentCoefficient": 0.7350298527964533
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6805831970337529,
+              "assignmentCoefficient": 0.6805831970337529
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6301696268831045,
+              "assignmentCoefficient": 0.6301696268831045
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5834903952621338,
+              "assignmentCoefficient": 0.5834903952621338
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5402688845019757,
+              "assignmentCoefficient": 0.5402688845019757
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5002489671314589,
+              "assignmentCoefficient": 0.5002489671314589
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4631934880846842,
+              "assignmentCoefficient": 0.4631934880846842
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4288828593376705,
+              "assignmentCoefficient": 0.4288828593376705
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3971137586459912,
+              "assignmentCoefficient": 0.3971137586459912
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.367697924672214,
+              "assignmentCoefficient": 0.367697924672214
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.34046104136316113,
+              "assignmentCoefficient": 0.34046104136316113
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3152417049658899,
+              "assignmentCoefficient": 0.3152417049658899
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.29189046756100917,
+              "assignmentCoefficient": 0.29189046756100917
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2702689514453788,
+              "assignmentCoefficient": 0.2702689514453788
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2502490291160915,
+              "assignmentCoefficient": 0.2502490291160915
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.231712063996381,
+              "assignmentCoefficient": 0.231712063996381
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.21454820740405647,
+              "assignmentCoefficient": 0.21454820740405647
+            },
+            {
+              "year": 21,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19865574759634858,
+              "assignmentCoefficient": 0.19865574759634858
+            },
+            {
+              "year": 22,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.18394050703365605,
+              "assignmentCoefficient": 0.18394050703365605
+            },
+            {
+              "year": 23,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.17031528429042228,
+              "assignmentCoefficient": 0.17031528429042228
+            },
+            {
+              "year": 24,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.15769933730594654,
+              "assignmentCoefficient": 0.15769933730594654
+            },
+            {
+              "year": 25,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14601790491291344,
+              "assignmentCoefficient": 0.14601790491291344
+            },
+            {
+              "year": 26,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1352017638082532,
+              "assignmentCoefficient": 0.1352017638082532
+            },
+            {
+              "year": 27,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.12518681834097517,
+              "assignmentCoefficient": 0.12518681834097517
+            },
+            {
+              "year": 28,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1159137206860881,
+              "assignmentCoefficient": 0.1159137206860881
+            },
+            {
+              "year": 29,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.10732751915378527,
+              "assignmentCoefficient": 0.10732751915378527
+            },
+            {
+              "year": 30,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.09937733254980118,
+              "assignmentCoefficient": 0.09937733254980118
+            }
+          ],
+          "cashCoefficient": 11.257783343127475,
+          "knownCashTerm": 18406.47576601342,
+          "valueChangePer100AnnualCash": 1125.7783343127476,
+          "terminalCoefficient": 0.09937733254980118,
+          "baseCash": 1635.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "30年·8%"
+        },
+        {
+          "horizon": 10,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            }
+          ],
+          "cashCoefficient": 6.14456710570468,
+          "knownCashTerm": 10046.367217827152,
+          "valueChangePer100AnnualCash": 614.456710570468,
+          "terminalCoefficient": 0.3855432894295314,
+          "baseCash": 1635.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "10年·10%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            }
+          ],
+          "cashCoefficient": 8.513563719758558,
+          "knownCashTerm": 13919.676681805242,
+          "valueChangePer100AnnualCash": 851.3563719758558,
+          "terminalCoefficient": 0.14864362802414344,
+          "baseCash": 1635.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·10%"
+        },
+        {
+          "horizon": 30,
+          "discountRate": 0.1,
+          "shock": false,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.9090909090909091,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.8264462809917354,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            },
+            {
+              "year": 21,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.13513057093103947,
+              "assignmentCoefficient": 0.13513057093103947
+            },
+            {
+              "year": 22,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.12284597357367225,
+              "assignmentCoefficient": 0.12284597357367225
+            },
+            {
+              "year": 23,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.11167815779424749,
+              "assignmentCoefficient": 0.11167815779424749
+            },
+            {
+              "year": 24,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.10152559799477044,
+              "assignmentCoefficient": 0.10152559799477044
+            },
+            {
+              "year": 25,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.09229599817706402,
+              "assignmentCoefficient": 0.09229599817706402
+            },
+            {
+              "year": 26,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.08390545288824001,
+              "assignmentCoefficient": 0.08390545288824001
+            },
+            {
+              "year": 27,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.07627768444385455,
+              "assignmentCoefficient": 0.07627768444385455
+            },
+            {
+              "year": 28,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.06934334949441323,
+              "assignmentCoefficient": 0.06934334949441323
+            },
+            {
+              "year": 29,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.06303940863128475,
+              "assignmentCoefficient": 0.06303940863128475
+            },
+            {
+              "year": 30,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.05730855330116795,
+              "assignmentCoefficient": 0.05730855330116795
+            }
+          ],
+          "cashCoefficient": 9.426914466988313,
+          "knownCashTerm": 15413.005153525892,
+          "valueChangePer100AnnualCash": 942.6914466988313,
+          "terminalCoefficient": 0.05730855330116795,
+          "baseCash": 1635.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "30年·10%"
+        },
+        {
+          "horizon": 20,
+          "discountRate": 0.1,
+          "shock": true,
+          "rows": [
+            {
+              "year": 1,
+              "operatingMultiplier": 0.7,
+              "cashCoefficient": 0.6363636363636364,
+              "assignmentCoefficient": 0.9090909090909091
+            },
+            {
+              "year": 2,
+              "operatingMultiplier": 0.85,
+              "cashCoefficient": 0.7024793388429751,
+              "assignmentCoefficient": 0.8264462809917354
+            },
+            {
+              "year": 3,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.7513148009015775,
+              "assignmentCoefficient": 0.7513148009015775
+            },
+            {
+              "year": 4,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6830134553650705,
+              "assignmentCoefficient": 0.6830134553650705
+            },
+            {
+              "year": 5,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.6209213230591549,
+              "assignmentCoefficient": 0.6209213230591549
+            },
+            {
+              "year": 6,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5644739300537771,
+              "assignmentCoefficient": 0.5644739300537771
+            },
+            {
+              "year": 7,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.5131581182307065,
+              "assignmentCoefficient": 0.5131581182307065
+            },
+            {
+              "year": 8,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4665073802097331,
+              "assignmentCoefficient": 0.4665073802097331
+            },
+            {
+              "year": 9,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.4240976183724846,
+              "assignmentCoefficient": 0.4240976183724846
+            },
+            {
+              "year": 10,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3855432894295314,
+              "assignmentCoefficient": 0.3855432894295314
+            },
+            {
+              "year": 11,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3504938994813922,
+              "assignmentCoefficient": 0.3504938994813922
+            },
+            {
+              "year": 12,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.3186308177103565,
+              "assignmentCoefficient": 0.3186308177103565
+            },
+            {
+              "year": 13,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.28966437973668774,
+              "assignmentCoefficient": 0.28966437973668774
+            },
+            {
+              "year": 14,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.26333125430607973,
+              "assignmentCoefficient": 0.26333125430607973
+            },
+            {
+              "year": 15,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.23939204936916336,
+              "assignmentCoefficient": 0.23939204936916336
+            },
+            {
+              "year": 16,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.2176291357901485,
+              "assignmentCoefficient": 0.2176291357901485
+            },
+            {
+              "year": 17,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.19784466890013497,
+              "assignmentCoefficient": 0.19784466890013497
+            },
+            {
+              "year": 18,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.1798587899092136,
+              "assignmentCoefficient": 0.1798587899092136
+            },
+            {
+              "year": 19,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.16350799082655781,
+              "assignmentCoefficient": 0.16350799082655781
+            },
+            {
+              "year": 20,
+              "operatingMultiplier": 1.0,
+              "cashCoefficient": 0.14864362802414344,
+              "assignmentCoefficient": 0.14864362802414344
+            }
+          ],
+          "cashCoefficient": 8.116869504882525,
+          "knownCashTerm": 13271.081640482927,
+          "valueChangePer100AnnualCash": 811.6869504882525,
+          "terminalCoefficient": 0.14864362802414344,
+          "baseCash": 1635.0,
+          "normalizedAnnualAdjustments": null,
+          "terminalNetValue": null,
+          "assignedCashSchedule": null,
+          "actualCurrentOperatingValue": null,
+          "name": "20年·前两年现金压力"
+        }
+      ],
+      "delta": null,
+      "terminalNetValue": null,
+      "otherCapitalU": null,
+      "currentFairValue": null,
+      "companyComplete": false
+    }
+  },
+  "TLNTransfer": {
+    "assumptions": "Illustration only: split nominal 1500 equally at years 2/3, pricing rate 6%, valuation rate 10%, before tax/fees/penalties; not actual SOFR, proceeds, receipt dates or equity value.",
+    "cashSchedule": [
+      {
+        "year": 2,
+        "nominalReceipt": 750.0
+      },
+      {
+        "year": 3,
+        "nominalReceipt": 750.0
+      }
+    ],
+    "examples": [
+      {
+        "name": "保留折后资金",
+        "nominal": 1500.0,
+        "hypotheticalProceeds": 1297.211792284906,
+        "assignedReceiptPV": 1183.3208114199847,
+        "assumedASRCash": 0.0,
+        "preTaxNetCashAndRightsChange": 113.8909808649214
+      },
+      {
+        "name": "折后资金并配合ASR",
+        "nominal": 1500.0,
+        "hypotheticalProceeds": 1297.211792284906,
+        "assignedReceiptPV": 1183.3208114199847,
+        "assumedASRCash": 1500.0,
+        "preTaxNetCashAndRightsChange": -1386.1090191350786
+      }
+    ],
+    "actualProceeds": null,
+    "actualASRCash": null,
+    "actualAssignedAfterTaxCashSchedule": null
+  },
+  "VSTEvents": [
+    {
+      "name": "仅发行与本金赎回",
+      "illustrativeCash": 920.0,
+      "debt": 22008,
+      "preferredProxy": 1476.0659999999998,
+      "netClaims": 22564.066,
+      "changeFromJune": 15.0,
+      "dividendAssumedPaid": 0.0,
+      "actualCash": null
+    },
+    {
+      "name": "再假设已支付宣派股息",
+      "illustrativeCash": 880.0,
+      "debt": 22008,
+      "preferredProxy": 1476.0659999999998,
+      "netClaims": 22604.066,
+      "changeFromJune": 55.0,
+      "dividendAssumedPaid": 40.0,
+      "actualCash": null
+    }
+  ],
+  "checks": {
+    "CEG_cash_anchor": true,
+    "NRG_cash_anchor": true,
+    "TLN_cash_anchor": true,
+    "VST_cash_anchor": true,
+    "CEG_SNF_outside_borrowings": true,
+    "CEG_long_debt_fair_value": true,
+    "NRG_preferred_and_lease_match": true,
+    "TLN_June_claim_bridge": true,
+    "VST_issue_discount_not_free_cash": true,
+    "VST_declared_dividend_not_zero": true,
+    "TLN_discounted_not_nominal_proceeds": true,
+    "TLN_ASR_changes_total_equity_not_per_share_claim": true,
+    "CEG_constant_cash_annuity": true,
+    "CEG_stress_retains_assignment_duty": true,
+    "CEG_missing_inputs_not_zero": true,
+    "NRG_constant_cash_annuity": true,
+    "NRG_stress_retains_assignment_duty": true,
+    "NRG_missing_inputs_not_zero": true,
+    "TLN_constant_cash_annuity": true,
+    "TLN_stress_retains_assignment_duty": true,
+    "TLN_missing_inputs_not_zero": true,
+    "VST_constant_cash_annuity": true,
+    "VST_stress_retains_assignment_duty": true,
+    "VST_missing_inputs_not_zero": true
+  },
+  "archiveHashes": {
+    "CEG": "5933847e54dc8ae35eda48c559282c67d7e0a1544bec8e5f099db52b3e398209",
+    "NRG": "499025d7019316a6ed82b9ba02be5907fd267500a6fe99cecbe785f93eb64136",
+    "TLN": "c6c0dc1ecffc9408a898dfbf192778bed1ff65961e6db0b43e3545a8ffa396a7",
+    "VST": "8cd66a0a40e61f3b110312d4818e9c483a8d94bc80b345404746b55cdf56d72f"
+  },
+  "codeSha256": "b0be009140602c8c5408b9923fc8c6ac3beddd93a7bbad4b193aed6a1d4afb1c",
+  "formula": "asset value = sum(a_t*(C+delta_t) - d_t*assigned_t) + d_N*T; common equity adds separately matched capital bridge and unknown U",
+  "conventions": [
+    "C is historical OCF minus identified cash investment, not normalized FCFF. Delta covers financing neutralization, operating tax, actual interest received, SBC, maintenance/growth/lease investment, collateral/WC and same-asset scope adjustments.",
+    "No automatic addback of contract acquisition cost, stock settlement, NDT balances or tax credits. Match mandatory trust funding with annual cash and terminal net assets; security turnover is not automatically new corporate funding. Taxes already in historical cash are not deducted again.",
+    "The common scalar delta in tables is a sensitivity convention; complete cash paths can use annual deltas. Unknown delta, terminal value and assignments never evaluated as zero.",
+    "T is net value beyond the finite cash window, including continuation/residual value less matched retirement/cleanup obligations; not assumed zero. Do not double count the same net obligation in U.",
+    "10/20/30 years are cash horizons, not actual plant licenses, moat years or PPA terms. Cash stress is 70%/85%/100% of pre-assignment cash, obligations not cut.",
+    "No current market quotes or point equity values; group cash not attributed to AI PPAs."
+  ],
+  "refreshFailures": [
+    "All four Jina H1 refresh attempts returned HTTP 403; official SEC pages readable. Archived bodies retained and source hashes checked."
+  ],
+  "goalComplete": false
+}

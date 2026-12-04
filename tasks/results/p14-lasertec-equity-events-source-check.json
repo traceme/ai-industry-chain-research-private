@@ -1,0 +1,60 @@
+{
+  "date": "2026-10-19",
+  "passed": 26,
+  "checks": [
+    "annual original fingerprint",
+    "fresh official annual body",
+    "issued shares unchanged original row",
+    "95 warrants become zero original row",
+    "76000 shares become zero original row",
+    "exercise price1 per ordinary share original row",
+    "all exercised August20 original row",
+    "brackets August31 cutoff original row",
+    "treasury exercise disposal original row",
+    "oddlot acquisition original row",
+    "treasury count before after original row",
+    "post Aug31 exclusions original row",
+    "June option balance76000 original row",
+    "June price confirmation original row",
+    "fresh full-exercise statement",
+    "fresh ordinary and treasury values",
+    "treasury arithmetic matches source",
+    "ordinary counts89630666 to89706615",
+    "old grant explicitly zero",
+    "net new ordinary75949",
+    "contract exercise consideration0.076 not21",
+    "prior working model preserved",
+    "all payment classifications same partial bridge",
+    "old book bridge diff19.076 not value claim",
+    "one billion JPY adjustment11.14745 per share",
+    "unknown equity remains unknown"
+  ],
+  "source": {
+    "path": "/tmp/ai-chain-p13-20261015/batch49-lt-annual-edinet.pdf",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf",
+    "publicationDate": "2026-09-24",
+    "accessDate": "2026-10-16",
+    "sha256": "268c272e297aea328cab7fe708fa27ae2afd353cc195566d83ba149673af662e",
+    "nature": "发行人/监管原始披露，同发行人不计独立经营证据",
+    "reviewDate": "2026-10-19",
+    "freshJina": {
+      "path": "/tmp/ai-chain-p14-lasertec-equity-events/annual-jina.txt",
+      "sha256": "e4b16cad3af54818a929d305c1f1543b68be7ba07b89e6ce9aee2e5092e25c8d"
+    },
+    "pdfPages": [
+      23,
+      29,
+      82
+    ]
+  },
+  "sourcePdfPagesViewed": [
+    23,
+    29,
+    82
+  ],
+  "freshOfficialJinaRead": true,
+  "officialWebRowsMatched": true,
+  "freshBinaryDownload": false,
+  "newReportingPeriod": false,
+  "newMarketQuote": false
+}

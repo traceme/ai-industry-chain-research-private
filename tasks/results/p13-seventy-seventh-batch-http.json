@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/reviews/2026-10-16-p13-acceptance-gaps/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "九项核心证据缺口",
+        "22家公司逐项待办",
+        "IncomeTaxesPaidNet",
+        "Synopsys实付息税复查"
+      ],
+      "sha256": "cfad8efd5c1f330adb47499a9d788b7535930d1ed13fe3531cd640fbb07d1e57"
+    },
+    {
+      "route": "/companies/SNPS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "实付息税字段覆盖复查",
+        "InterestPaidNet"
+      ],
+      "sha256": "a83c0f21a67f0a2c423b699c9a405865b0294afe4698d62003100f77b25ff9bb"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十七批",
+        "第四十八批已补正式三季/TTM现金"
+      ],
+      "sha256": "ce7477cd7013be2a280fcd6f01b785cf68a94d1a289a504bb943225f583e482d"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "c1084108ff850b9e8b0382ccc8e52d34e83cf286c80ec293e9c0182faa9ae774"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "890811d1095db6d31a82bbc557480feace71a73ca407b5e2e73afabd9a2a50da"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "1110314c460314a128945f8761ee35b5799b2c0ff9a81b9d7729ef6c726a29a4"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十七批"
+      ],
+      "sha256": "abe3aecc1c73e1dacba0f08a1b8b609ae29f40bc19fe0921490d6973f326ce32"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十七批"
+      ],
+      "sha256": "94e9f669b29bbff9e2f0388e5f03822ffc49a70fb29c2937935c933d218affb2"
+    }
+  ]
+}

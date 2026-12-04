@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import ChangesFeed from '../components/ChangesFeed.astro';
+import Glossary from '../components/Glossary.astro';
+import RiskNotes from '../components/RiskNotes.astro';
+import { loadKnowledgeBase } from '../lib/load';
+import { PANEL_CATEGORIES, renderMarkdown } from '../lib/kb';
+import { panelCards } from '../lib/views';
+const kb = loadKnowledgeBase();
+const cards = panelCards(kb);
+const unassigned = kb.indicators.filter((i) => !PANEL_CATEGORIES.includes(i.panel));
+const source = kb.latestScan ? `signals/${kb.latestScan.slug}.md` : '';
+---
+<Base title="本周面板" active="/panel/" wide>
+  <div class="page-heading"><p class="kicker">本周面板 / 变化与例外</p><h1>本周需要复核什么？</h1><p class="lead">最近扫描：{kb.latestScans.map((scan) => scan.title).join('；') || '未知'}。季度资料保留季度口径；没有读数显示未知。</p></div>
+  <RiskNotes />
+  <ChangesFeed kb={kb} />
+  <Glossary kb={kb} />
+  <div class="panel-alerts">
+    {[{ title: '阶段变动候选', body: kb.stageCandidates }, { title: '立即复核', body: kb.immediateReview }].map(({ title, body }) => <section class="panel"><h2>{title}</h2><div class="prose" set:html={renderMarkdown(body || '未知', source)} /></section>)}
+  </div>
+  <p class="source-note">指标行数与状态来自扫描清单；变化与例外合并最新同日各份扫描的「本周面板」，不从历史读数推断本周变化。部分读数记「部分」，本周未取记「未取」。</p>
+  <div class="weekly-panel">{cards.map((card) => <section class="panel" data-category={card.category}>
+    <h2>{card.category}</h2><p><strong>{card.count}</strong> 行指标</p>
+    <dl class="panel-distribution">{card.statuses.map(({ status, count }) => <div><dt>{status}</dt><dd>{count}</dd></div>)}</dl>
+    <h3>变化与例外</h3><p class="panel-change">{card.text}</p>
+  </section>)}</div>
+  {unassigned.length > 0 && <p class="notice">{unassigned.length} 行面板类别未填或未识别，未计入十类分布；请查看扫描清单原文。</p>}
+  <section class="panel panel-sources" id="panel-sources"><h2>扫描与清单原文</h2><ul>
+    {kb.latestScans.map((scan) => <li><a href={`/signals/${scan.slug}/`}>{scan.title}</a></li>)}
+    {kb.ledgers.map((ledger) => <li><a href={`/signals/${ledger.slug}/`}>{ledger.title}</a></li>)}
+  </ul>{!kb.latestScan && <p>扫描：未知</p>}{!kb.ledgers.length && <p>清单与账本：未填</p>}</section>
+</Base>

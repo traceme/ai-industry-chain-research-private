@@ -1,0 +1,338 @@
+{
+  "asOf": "2026-11-24",
+  "priceDate": "2026-11-23",
+  "scope": "既有152项库内7家公司定向比较，非全美股排名",
+  "units": "USD billion，股数billion；原始桥另列币种和million单位",
+  "method": "10年股东现金DCF；增长为每股经济现金等价增长，SBC按经济成本扣除，不再重复扣同项稀释；无概率权重、不加超额现金、不再减债务，假设正常再融资且利息已在现金中。非当前EV/FCFF或历史P14模型。",
+  "companies": [
+    {
+      "ticker": "TEL",
+      "price": 212.97,
+      "priceDate": "2026-11-23",
+      "shareBillions": 0.287500549,
+      "shareBasis": "2026-09-25已发行296,288,773减库存8,788,224；11月20日估算，期后变动未知",
+      "equityBillions": 57.49148478353,
+      "source": "https://investors.te.com/news-releases/press-release-details/2026/TE-Connectivity-delivers-12-sales-increase-and-over-20-EPS-growth-in-fiscal-fourth-quarter/default.aspx",
+      "bridge": {
+        "period": "FY2026，2026-09-25",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 4525,
+        "capex": 1122,
+        "sbc": 168,
+        "ownerProxy": 3235,
+        "normalization": "全年OCF减全部资本开支、SBC为32.35亿美元；基准32亿美元略作折减，不加回营运资金。未来9%增长为研究假设，低于本年12%有机增长，仍需跨周期验证；不假设并购增长免费。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 2.5,
+          "growth": 0.03,
+          "discount": 0.11,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 3.2,
+          "growth": 0.09,
+          "discount": 0.1,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 3.6,
+          "growth": 0.12,
+          "discount": 0.095,
+          "terminal": 0.03
+        }
+      },
+      "priceSource": "https://stockanalysis.com/stocks/tel/history/",
+      "proposedEntryRange": [
+        175,
+        185
+      ],
+      "modelOrigin": "11-22现金与增长假设保留，仅换11-23价格",
+      "entryCondition": "客户资格/现金基准未破坏且债务及并购重新核验；非底部或收益承诺"
+    },
+    {
+      "ticker": "LRCX",
+      "price": 209.76,
+      "priceDate": "2026-11-23",
+      "shareBillions": 1.249171,
+      "shareBasis": "2026-10-20发行在外股数，SEC 10-Q；期后变动未知",
+      "equityBillions": 228.93556917,
+      "source": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+      "bridge": {
+        "period": "FY27Q1，2026-09-27",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 3497.652,
+        "capexAndIntangibles": 257.697,
+        "sbc": 114.696,
+        "workingCapitalInflow": 535.413,
+        "ownerProxyExWorkingCapital": 2589.846,
+        "normalization": "本季OCF减资本/无形投入、SBC及营运资金流入后25.90亿美元，机械年化103.59亿美元不是预测；基准95亿美元打折，仍高于滞后TTM，故明确为未来运行水平假设。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 6.5,
+          "growth": 0.03,
+          "discount": 0.12,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 9.5,
+          "growth": 0.12,
+          "discount": 0.105,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 11,
+          "growth": 0.16,
+          "discount": 0.1,
+          "terminal": 0.03
+        }
+      },
+      "priceSource": "https://stockanalysis.com/stocks/lrcx/history/",
+      "proposedEntryRange": [
+        120,
+        135
+      ],
+      "modelOrigin": "11-22现金与增长假设保留，仅换11-23价格",
+      "entryCondition": "客户资格/现金基准未破坏且债务及并购重新核验；非底部或收益承诺"
+    },
+    {
+      "ticker": "EME",
+      "price": 649.49,
+      "priceDate": "2026-11-23",
+      "shareBillions": 0.044245706,
+      "shareBasis": "2026Q3加权稀释股数代理，非期末精确股数；较聚合市值略保守",
+      "equityBillions": 26.694319343920004,
+      "source": "https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf",
+      "bridge": {
+        "period": "2026年九个月",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 1086.631,
+        "capex": 97.014,
+        "sbc": 19.695,
+        "acquisitions": 797.375,
+        "ownerProxy": 969.922,
+        "normalization": "九个月严格代理9.699亿美元；按4/3只作尺度参考12.93亿美元。基准14.5亿美元假设回款及有机规模继续改善，不返还全部营运资金；增长依靠有机业务，收购7.974亿美元另列资本配置成本。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 1,
+          "growth": 0.02,
+          "discount": 0.12,
+          "terminal": 0.015
+        },
+        "基准": {
+          "cash": 1.45,
+          "growth": 0.08,
+          "discount": 0.1,
+          "terminal": 0.02
+        },
+        "积极": {
+          "cash": 1.8,
+          "growth": 0.12,
+          "discount": 0.1,
+          "terminal": 0.025
+        }
+      },
+      "priceSource": "https://stockanalysis.com/stocks/eme/history/",
+      "proposedEntryRange": [
+        420,
+        450
+      ],
+      "modelOrigin": "11-22现金与增长假设保留，仅换11-23价格",
+      "entryCondition": "客户资格/现金基准未破坏且债务及并购重新核验；非底部或收益承诺"
+    },
+    {
+      "ticker": "AMAT",
+      "price": 346.87,
+      "priceDate": "2026-11-23",
+      "shareBillions": 0.798,
+      "shareBasis": "FY26Q4加权稀释798百万股代理，非期末精确股数",
+      "equityBillions": 241.49874,
+      "source": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
+      "bridge": {
+        "period": "FY2026，2026-10-25",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 8868,
+        "capex": 2672,
+        "sbc": 719,
+        "ownerProxy": 5477,
+        "normalization": "全年严格代理54.77亿美元；基准70亿美元只假设部分增长/营运资金投入恢复效率，不全部加回19.36亿美元营运资金流出。Q4现金不能直接乘四。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 5,
+          "growth": 0.03,
+          "discount": 0.12,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 7,
+          "growth": 0.1,
+          "discount": 0.105,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 9,
+          "growth": 0.14,
+          "discount": 0.1,
+          "terminal": 0.03
+        }
+      },
+      "priceSource": "https://stockanalysis.com/stocks/amat/history/",
+      "proposedEntryRange": [
+        125,
+        135
+      ],
+      "modelOrigin": "11-22现金与增长假设保留，仅换11-23价格",
+      "entryCondition": "客户资格/现金基准未破坏且债务及并购重新核验；非底部或收益承诺"
+    },
+    {
+      "ticker": "CDNS",
+      "price": 304.13,
+      "priceDate": "2026-11-23",
+      "shareBillions": 0.27438028269053205,
+      "shareBasis": "聚合商同日权益市值除收盘价的隐含股数，仅筛查估算；未核期后稀释",
+      "equityBillions": 77.26,
+      "source": "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "bridge": {
+        "period": "2026年九个月",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 1414.436,
+        "capex": 163.254,
+        "intangibles": 6.975,
+        "sbc": 429.836,
+        "acquisitions": 2143.429,
+        "ownerProxy": 814.371,
+        "normalization": "九个月OCF扣PPE、无形投入及SBC后8.144亿美元，年化参考10.858亿美元；基准17亿美元已假设回款/库存改善与增长。并购21.434亿美元未计作经常性FCF，但需另审核未来增长是否依赖继续收购。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 1.1,
+          "growth": 0.06,
+          "discount": 0.11,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 1.7,
+          "growth": 0.13,
+          "discount": 0.1,
+          "terminal": 0.03
+        },
+        "积极": {
+          "cash": 2.1,
+          "growth": 0.17,
+          "discount": 0.095,
+          "terminal": 0.03
+        }
+      },
+      "priceSource": "https://stockanalysis.com/stocks/cdns/history/",
+      "proposedEntryRange": [
+        125,
+        135
+      ],
+      "modelOrigin": "11-22现金与增长假设保留，仅换11-23价格",
+      "entryCondition": "客户资格/现金基准未破坏且债务及并购重新核验；非底部或收益承诺"
+    },
+    {
+      "ticker": "KLAC",
+      "shareBillions": 1.311064,
+      "shareBasis": "FY27Q1稀释加权股数1,311.064百万；2026-06-11十拆一已反映，非期末股数",
+      "source": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+      "bridge": {
+        "period": "2026-09-30季度及TTM",
+        "currency": "USD",
+        "unit": "million",
+        "quarterOcf": 1530.939,
+        "quarterCapex": 194.756,
+        "quarterSbc": 84.073,
+        "quarterOwnerProxy": 1252.11,
+        "ttmFcfBeforeSbc": 4037.62,
+        "normalization": "季度严格代理12.521亿美元；TTM公司FCF40.376亿美元尚未扣TTM SBC。基准50亿美元接近本季严格代理年化，但高于TTM，是增长兑现假设；不把营运资金流出全部加回。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 3.5,
+          "growth": 0.03,
+          "discount": 0.12,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 5,
+          "growth": 0.11,
+          "discount": 0.105,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 6,
+          "growth": 0.15,
+          "discount": 0.1,
+          "terminal": 0.03
+        }
+      },
+      "price": 145.85,
+      "priceDate": "2026-11-23",
+      "priceSource": "https://stockanalysis.com/stocks/klac/history/",
+      "proposedEntryRange": [
+        60,
+        65
+      ],
+      "modelOrigin": "11-24新增条件情景",
+      "entryCondition": "客户资格/现金基准未破坏且债务及并购重新核验；非底部或收益承诺"
+    },
+    {
+      "ticker": "APH",
+      "shareBillions": 2.5829,
+      "shareBasis": "2026Q3稀释加权2,582.9百万；2026-09-03二拆一已反映，非期末股数",
+      "source": "https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Third-Quarter-2026-Results-and-Announces-Dividend-Increase-and-New-Stock-Repurchase-Program/default.aspx",
+      "bridge": {
+        "period": "2026年九个月",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 4757.2,
+        "capex": 1104.3,
+        "sbc": 126.6,
+        "noncontrollingCash": 4.5,
+        "ownerProxy": 3521.8,
+        "acquisitions": 11055.8,
+        "debt": 17870.8,
+        "cashAndShortInvestments": 5301.4,
+        "normalization": "九个月扣毛资本开支、SBC及非控股分配/购买现金代理35.218亿美元；年化46.957亿美元仅尺度。基准52亿美元假设新增业务完整贡献及增长，不加回全部营运资金，不把未来收购作为免费增长。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 3.8,
+          "growth": 0.03,
+          "discount": 0.12,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 5.2,
+          "growth": 0.1,
+          "discount": 0.105,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 6.5,
+          "growth": 0.15,
+          "discount": 0.1,
+          "terminal": 0.03
+        }
+      },
+      "price": 77.41,
+      "priceDate": "2026-11-23",
+      "priceSource": "https://stockanalysis.com/stocks/aph/history/",
+      "proposedEntryRange": [
+        29,
+        31
+      ],
+      "modelOrigin": "11-24新增条件情景",
+      "entryCondition": "客户资格/现金基准未破坏且债务及并购重新核验；非底部或收益承诺"
+    }
+  ]
+}

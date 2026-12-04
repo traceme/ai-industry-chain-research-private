@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "d3cc7265e68febf415fe2c6287b71e5638c06a2c53a331a4378d789172808834"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "98fdf3d88d3fbef099f1ddbe1c41af9b24b1218dd5fefba60e6f0a85f1d6c617"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十九批更新",
+      "termFound": true,
+      "sha256": "7a330ffa6f50fded723ff5f926a4a231e6465d41bb720d09f9d4954b6128a16d"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "1c9c683bf4cdb0939d39fe0dd9733b5f66f73eaf5cf28ad33d9ce3b55fac42f2"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "cc9ceb1ebd56466fab3efe37ff072f9a68817af92f392ce945ec1cc088ae5b18"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计114行",
+      "termFound": true,
+      "sha256": "1696bbbaa455597e5502e11e5ef69dc9312c9228d6b636022820a42fe539ea4f"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "沪电现金转换与营运资金核对",
+      "termFound": true,
+      "sha256": "819e9c2e75f0f9b7e698d695bd719679241d104b8641d5c36ebb7e36481dfa3e"
+    },
+    {
+      "route": "/c/C39/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "沪电现金转换与营运资金核对",
+      "termFound": true,
+      "sha256": "81dc73b34ad6b40a56db0a915f69e921a4d3564d33fa803733002bca73a01ac4"
+    },
+    {
+      "route": "/c/C38/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "光纤扩产逐厂节点与投入边界",
+      "termFound": true,
+      "sha256": "e708706915cfd84288a9370ae39e968d7f240ec9129bfc4a459ff551eb7f2990"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C23",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    },
+    {
+      "route": "/c/C36/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "AEC型号、历史部署与推理用途",
+      "termFound": true,
+      "sha256": "522a37cb9d71bff27031a5d8381d8f626e27cd8d3c63accca8dbc39be897593b"
+    }
+  ]
+}

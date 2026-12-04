@@ -1,0 +1,601 @@
+{
+  "asOf": "2026-10-15",
+  "unit": "USD million except price, backlog in USD billion, percentages in industry arrays",
+  "inputs": {
+    "Q1": {
+      "revenue": 2408.798,
+      "operatingIncome": 203.046,
+      "ocf": 856.832,
+      "capex": 35.32,
+      "sbc": 258.724
+    },
+    "H1": {
+      "revenue": 4684.783,
+      "operatingIncome": 323.472,
+      "ocf": 1485.766,
+      "capex": 89.518,
+      "sbc": 481.027
+    },
+    "9M": {
+      "revenue": 7161.605,
+      "operatingIncome": 680.963,
+      "ocf": 2298.603,
+      "capex": 156.089,
+      "sbc": 712.631
+    },
+    "FY25": {
+      "revenue": 7054.178,
+      "operatingIncome": 914.927,
+      "ocf": 1518.608,
+      "capex": 169.454,
+      "sbc": 893.294
+    },
+    "9M25": {
+      "revenue": 4799.318,
+      "operatingIncome": 793.534,
+      "ocf": 878.87,
+      "capex": 134.908,
+      "sbc": 655.909
+    }
+  },
+  "quarters": {
+    "FY26Q1": {
+      "revenue": 2408.798,
+      "operatingIncome": 203.046,
+      "ocf": 856.832,
+      "capex": 35.32,
+      "sbc": 258.724,
+      "afterCapex": 821.512,
+      "afterSbcProxy": 562.788
+    },
+    "FY26Q2": {
+      "revenue": 2275.985,
+      "operatingIncome": 120.426,
+      "ocf": 628.934,
+      "capex": 54.198,
+      "sbc": 222.303,
+      "afterCapex": 574.736,
+      "afterSbcProxy": 352.433
+    },
+    "FY26Q3": {
+      "revenue": 2476.822,
+      "operatingIncome": 357.491,
+      "ocf": 812.837,
+      "capex": 66.571,
+      "sbc": 231.604,
+      "afterCapex": 746.266,
+      "afterSbcProxy": 514.662
+    }
+  },
+  "ttm": {
+    "revenue": 9416.465,
+    "operatingIncome": 802.356,
+    "ocf": 2938.341,
+    "capex": 190.635,
+    "sbc": 950.016,
+    "afterCapex": 2747.706,
+    "afterSbcProxy": 1797.69
+  },
+  "rpo": [
+    {
+      "period": "FY26Q1",
+      "backlog": 11.3,
+      "fsa": 1.9,
+      "next12Share": 0.47,
+      "next12Approx": 4.418
+    },
+    {
+      "period": "FY26Q2",
+      "backlog": 11.0,
+      "fsa": 1.8,
+      "next12Share": 0.49,
+      "next12Approx": 4.508
+    },
+    {
+      "period": "FY26Q3",
+      "backlog": 10.9,
+      "fsa": 1.9,
+      "next12Share": 0.49,
+      "next12Approx": 4.41
+    }
+  ],
+  "industry": {
+    "2025Q3": {
+      "CAE": [
+        2097.8,
+        9.1,
+        11.6
+      ],
+      "physical": [
+        865.4,
+        1.3,
+        -1.2
+      ],
+      "PCB": [
+        466.2,
+        3.4,
+        8.1
+      ],
+      "source": "semi-q325"
+    },
+    "2025Q4": {
+      "CAE": [
+        1887.4,
+        9.4,
+        10.8
+      ],
+      "physical": [
+        777.2,
+        -2.6,
+        -5.1
+      ],
+      "PCB": [
+        484.6,
+        1.8,
+        4.5
+      ],
+      "source": "semi-q425"
+    },
+    "2026Q1": {
+      "CAE": [
+        2018.4,
+        15.5,
+        13.1
+      ],
+      "physical": [
+        751.3,
+        8.3,
+        -0.9
+      ],
+      "PCB": [
+        419.2,
+        4.8,
+        4.3
+      ],
+      "source": "semi-q126"
+    }
+  },
+  "quote": {
+    "price": 479.93,
+    "marketCap": 91970,
+    "vendorEV": 99210,
+    "asOf": "2026-10-14 16:00 EDT",
+    "accessDate": "2026-10-15",
+    "source": "https://stockanalysis.com/stocks/snps/statistics/"
+  },
+  "bridge": {
+    "borrowings": 10037.36,
+    "cashAndShortTerm": 3607.669,
+    "operatingLeases": 804.429,
+    "preferredOutstanding": 0,
+    "noncontrollingBook": -1.16,
+    "netBorrowings": 6429.691,
+    "netBorrowingsPlusLeases": 7234.12,
+    "EVExOperatingLeases": 98399.691,
+    "EVWithOperatingLeases": 99204.12
+  },
+  "scenarios": [
+    {
+      "version": "旧快照冻结",
+      "band": "TTM",
+      "F0": 2748,
+      "r": 0.08,
+      "g": 0.1345,
+      "h": 0.03,
+      "EV": 102624,
+      "status": "有限条件解",
+      "N": 6.89695334733452,
+      "impliedGrowth10": 0.10527971708221162,
+      "value0": 56608.799999999996,
+      "valueInfinity": null
+    },
+    {
+      "version": "旧快照冻结",
+      "band": "TTM",
+      "F0": 2748,
+      "r": 0.1,
+      "g": 0.1345,
+      "h": 0.03,
+      "EV": 102624,
+      "status": "有限条件解",
+      "N": 12.595227912554364,
+      "impliedGrowth10": 0.15561744772854758,
+      "value0": 40434.85714285714,
+      "valueInfinity": null
+    },
+    {
+      "version": "旧快照冻结",
+      "band": "历史中位",
+      "F0": 2680.7992626570745,
+      "r": 0.08,
+      "g": 0.1345,
+      "h": 0.03,
+      "EV": 102624,
+      "status": "有限条件解",
+      "N": 7.22128998062478,
+      "impliedGrowth10": 0.10843114322169345,
+      "value0": 55224.46481073573,
+      "valueInfinity": null
+    },
+    {
+      "version": "旧快照冻结",
+      "band": "历史中位",
+      "F0": 2680.7992626570745,
+      "r": 0.1,
+      "g": 0.1345,
+      "h": 0.03,
+      "EV": 102624,
+      "status": "有限条件解",
+      "N": 13.024016688824277,
+      "impliedGrowth10": 0.15896587629161651,
+      "value0": 39446.046293382664,
+      "valueInfinity": null
+    },
+    {
+      "version": "仅行情更新",
+      "band": "TTM",
+      "F0": 2748,
+      "r": 0.08,
+      "g": 0.1345,
+      "h": 0.03,
+      "EV": 99204,
+      "status": "有限条件解",
+      "N": 6.457590010880606,
+      "impliedGrowth10": 0.10096925159517023,
+      "value0": 56608.799999999996,
+      "valueInfinity": null
+    },
+    {
+      "version": "仅行情更新",
+      "band": "TTM",
+      "F0": 2748,
+      "r": 0.1,
+      "g": 0.1345,
+      "h": 0.03,
+      "EV": 99204,
+      "status": "有限条件解",
+      "N": 12.016244328897516,
+      "impliedGrowth10": 0.1510368729603272,
+      "value0": 40434.85714285714,
+      "valueInfinity": null
+    },
+    {
+      "version": "仅行情更新",
+      "band": "历史中位",
+      "F0": 2680.7992626570745,
+      "r": 0.08,
+      "g": 0.1345,
+      "h": 0.03,
+      "EV": 99204,
+      "status": "有限条件解",
+      "N": 6.7780045428442,
+      "impliedGrowth10": 0.10411752747622016,
+      "value0": 55224.46481073573,
+      "valueInfinity": null
+    },
+    {
+      "version": "仅行情更新",
+      "band": "历史中位",
+      "F0": 2680.7992626570745,
+      "r": 0.1,
+      "g": 0.1345,
+      "h": 0.03,
+      "EV": 99204,
+      "status": "有限条件解",
+      "N": 12.438265615035132,
+      "impliedGrowth10": 0.15438250583878987,
+      "value0": 39446.046293382664,
+      "valueInfinity": null
+    },
+    {
+      "version": "行情及同口径增长更新",
+      "band": "TTM",
+      "F0": 2748,
+      "r": 0.08,
+      "g": 0.1366,
+      "h": 0.03,
+      "EV": 99204,
+      "status": "有限条件解",
+      "N": 6.31991865060137,
+      "impliedGrowth10": 0.10096925159517023,
+      "value0": 56608.799999999996,
+      "valueInfinity": null
+    },
+    {
+      "version": "行情及同口径增长更新",
+      "band": "TTM",
+      "F0": 2748,
+      "r": 0.1,
+      "g": 0.1366,
+      "h": 0.03,
+      "EV": 99204,
+      "status": "有限条件解",
+      "N": 11.713577756703492,
+      "impliedGrowth10": 0.1510368729603272,
+      "value0": 40434.85714285714,
+      "valueInfinity": null
+    },
+    {
+      "version": "行情及同口径增长更新",
+      "band": "历史中位",
+      "F0": 2680.7992626570745,
+      "r": 0.08,
+      "g": 0.1366,
+      "h": 0.03,
+      "EV": 99204,
+      "status": "有限条件解",
+      "N": 6.63274209861286,
+      "impliedGrowth10": 0.10411752747622016,
+      "value0": 55224.46481073573,
+      "valueInfinity": null
+    },
+    {
+      "version": "行情及同口径增长更新",
+      "band": "历史中位",
+      "F0": 2680.7992626570745,
+      "r": 0.1,
+      "g": 0.1366,
+      "h": 0.03,
+      "EV": 99204,
+      "status": "有限条件解",
+      "N": 12.122529372063976,
+      "impliedGrowth10": 0.15438250583878987,
+      "value0": 39446.046293382664,
+      "valueInfinity": null
+    },
+    {
+      "version": "原始现金及费用法租赁桥敏感性",
+      "band": "TTM",
+      "F0": 2747.706,
+      "r": 0.08,
+      "g": 0.1366,
+      "h": 0.03,
+      "EV": 98399.691,
+      "status": "有限条件解",
+      "N": 6.219004041696777,
+      "impliedGrowth10": 0.09994816328635359,
+      "value0": 56602.743599999994,
+      "valueInfinity": null
+    },
+    {
+      "version": "原始现金及费用法租赁桥敏感性",
+      "band": "TTM",
+      "F0": 2747.706,
+      "r": 0.1,
+      "g": 0.1366,
+      "h": 0.03,
+      "EV": 98399.691,
+      "status": "有限条件解",
+      "N": 11.581879831294188,
+      "impliedGrowth10": 0.1499516878054451,
+      "value0": 40430.531142857144,
+      "valueInfinity": null
+    },
+    {
+      "version": "原始现金及费用法租赁桥敏感性",
+      "band": "历史中位",
+      "F0": 2680.7992626570745,
+      "r": 0.08,
+      "g": 0.1366,
+      "h": 0.03,
+      "EV": 98399.691,
+      "status": "有限条件解",
+      "N": 6.529581397988867,
+      "impliedGrowth10": 0.10308211293290481,
+      "value0": 55224.46481073573,
+      "valueInfinity": null
+    },
+    {
+      "version": "原始现金及费用法租赁桥敏感性",
+      "band": "历史中位",
+      "F0": 2680.7992626570745,
+      "r": 0.1,
+      "g": 0.1366,
+      "h": 0.03,
+      "EV": 98399.691,
+      "status": "有限条件解",
+      "N": 11.987551060545377,
+      "impliedGrowth10": 0.15328222872371688,
+      "value0": 39446.046293382664,
+      "valueInfinity": null
+    }
+  ],
+  "sources": {
+    "snps-q1": {
+      "key": "snps-q1",
+      "url": "https://news.synopsys.com/2026-02-25-Synopsys-Posts-Financial-Results-for-First-Quarter-Fiscal-Year-2026",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 35605,
+      "sha256": "f528d05479e8142270ea2dfc6cdb86ca43ba64a72de79b582b0dfefc4dcc3703",
+      "status": "body_candidate",
+      "sourceDate": "2026-02-25",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "snps-q2": {
+      "key": "snps-q2",
+      "url": "https://news.synopsys.com/2026-05-27-Synopsys-Posts-Financial-Results-for-Second-Quarter-Fiscal-Year-2026",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 39684,
+      "sha256": "59808632c5c56c177e1b53f72ccbc63dad6cf51d98cfa5592a9010da5d120b7c",
+      "status": "body_candidate",
+      "sourceDate": "2026-05-27",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "snps-q3": {
+      "key": "snps-q3",
+      "url": "https://news.synopsys.com/2026-08-26-Synopsys-Posts-Financial-Results-for-Third-Quarter-Fiscal-Year-2026",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 40162,
+      "sha256": "92fbfa8974fa4bcdd231e8e7d5efbc5c0defc97887530f9835b06dab41668d83",
+      "status": "body_candidate",
+      "sourceDate": "2026-08-26",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "snps-fy25": {
+      "key": "snps-fy25",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 431216,
+      "sha256": "fb5df3a277b9b7e67fa129a2993a26c7cdf09a493fe5bf4f97adcd771e7afde2",
+      "status": "body_candidate",
+      "sourceDate": "FY2025，采集2026-10-15",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "semi-index": {
+      "key": "semi-index",
+      "url": "https://www.semi.org/en/products-services/market-data/electronic-design-article-archive",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 10396,
+      "sha256": "47a35fc2b4ba43cfda65ef8ccb7955b0c4da4c6714298b6bda169953b0900b32",
+      "status": "body_candidate",
+      "sourceDate": "访问2026-10-15",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "snps-q1-sec": {
+      "key": "snps-q1-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000014/snps-20260131.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 218776,
+      "sha256": "18663380c66352834acde65581902f0fcefc5c1eef501beca145db17684e2b35",
+      "status": "body_candidate",
+      "sourceDate": "2026-02-25",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "snps-q2-sec": {
+      "key": "snps-q2-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000018/snps-20260430.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 235267,
+      "sha256": "fa987fdcb0c7d270e0c72ea0dd5e4000025d4f010cfc5f9202a729f329254f36",
+      "status": "body_candidate",
+      "sourceDate": "2026-05-27",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "semi-q425": {
+      "key": "semi-q425",
+      "url": "https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.5-billion-dollars-in-revenue-in-q4-2025",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 6280,
+      "sha256": "62433f3fc6e3bcc73f3b0040a680343b44b8dd37b2659f9882a327b99e179c3a",
+      "status": "body_candidate",
+      "sourceDate": "2026-04-13",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "semi-q325": {
+      "key": "semi-q325",
+      "url": "https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.6-billion-dollars-in-revenue-in-q3-2025",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 6257,
+      "sha256": "4394a50050109553b857bbb5ef008f6020644d6b3a4a2fc44a3e32f7baf30437",
+      "status": "body_candidate",
+      "sourceDate": "2026-01-12",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "eda-alliance": {
+      "key": "eda-alliance",
+      "url": "https://www.tsmc.com/schinese/dedicatedFoundry/oip/eda_alliance",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 36064,
+      "sha256": "57ae04eb1463ebd6f97eb6c3771fa5b372050ed6fa4a98c41f5dc20f2962d704",
+      "status": "body_candidate",
+      "sourceDate": "认证表截至2026-07-10；伙伴名单截至2026-09-23",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "veloce-cloud": {
+      "key": "veloce-cloud",
+      "url": "https://blogs.sw.siemens.com/hardware-assisted-verification/2026/01/12/veloce-cloud-capacity/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 32785,
+      "sha256": "01c6f26789dca837477986f0e8f075ae5ed818c116d1031fbbb37572a210d9f6",
+      "status": "body_candidate",
+      "sourceDate": "2026-01-12",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "snps-tsmc": {
+      "key": "snps-tsmc",
+      "url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-and-TSMC-Partner-to-Accelerate-AI-Systems-Innovation-with-Agentic-AI-and-Advanced-Design/default.aspx?trk=article-ssr-frontend-pulse_little-text-block",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 10885,
+      "sha256": "6b1646bf618f359af335e1327f89112a49e068535f2f94c3519450d45b326254",
+      "status": "body_candidate",
+      "sourceDate": "2026-09-23",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "snps-q3-sec": {
+      "key": "snps-q3-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body, now manually reviewed",
+      "sha256": "f92b6218c0b0acd17de9918bb3e204301f39b9285953c54cb711c9798c0ebe33",
+      "bytes": 242104,
+      "localPath": "sources/a8b996852647e34a-supplement.txt",
+      "sourceDate": "2026-08-26",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "semi-q126": {
+      "key": "semi-q126",
+      "url": "https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.7-billion-dollars-in-revenue-in-q1-2026",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body, now manually reviewed",
+      "sha256": "ded2aa73a66bca82097776b2da30554a24c33ad8503421b20005ab2a3fe449a9",
+      "bytes": 6542,
+      "localPath": "sources/43bbafd73b69b496-supplement.txt",
+      "sourceDate": "2026-07-13",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "openroad": {
+      "key": "openroad",
+      "url": "https://github.com/The-OpenROAD-Project/OpenROAD",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body, now manually reviewed",
+      "sha256": "ade60227d7f40aa8733764b1b71a113be1cf9ddb911f8e3eb1d75cf41b752f20",
+      "bytes": 18717,
+      "localPath": "sources/17a3d0b8df13f74c-retry.txt",
+      "sourceDate": "访问2026-10-15，非成果发生日",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "zebu": {
+      "key": "zebu",
+      "url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Introduces-Software-Defined-Hardware-Assisted-Verification-to-Enable-AI-Proliferation/default.aspx",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body, now manually reviewed",
+      "sha256": "2b3e6314bde4821465586c6ef9055c78b28f9f6a53d53d32981e71615a5d16f6",
+      "bytes": 12145,
+      "localPath": "sources/b601caff2549c38a-retry.txt",
+      "sourceDate": "2026-03-11",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    },
+    "cdns-q2-sec": {
+      "key": "cdns-q2-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body, now manually reviewed",
+      "sha256": "8fcc83e9255b33188a08b84aae9933117d5fbf4a61012545935a1392c8de9fda",
+      "bytes": 153270,
+      "localPath": "sources/14b765b5f7edf351-supplement.txt",
+      "sourceDate": "2026-07-29",
+      "reviewScope": "仅本批明确列示字段，正文返回不等于全篇核验"
+    }
+  },
+  "completed": false,
+  "forecast": {
+    "source": "https://stockanalysis.com/stocks/snps/forecast/",
+    "updated": "2026-10-12",
+    "FY26RevenueBillions": 9.72,
+    "FY27RevenueBillions": 11.05,
+    "gFY27": 0.1366
+  },
+  "sourceIndependence": "同发行人多期和SEC/新闻稿同源；SEMI为另一报告主体但含厂商报送，非全部独立确认"
+}

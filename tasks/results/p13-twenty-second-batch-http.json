@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "e20f83580d057bba28b9b9b9ecdebbfa36e8a67466f3c3a713d0cf247b0f0637"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "b1ef2dd019277d3d101c69a44e9f78005208e22b9b8c97ca0eca2e14c3dc1610"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十二批更新",
+      "termFound": true,
+      "sha256": "9a9dec60f4e250ebc6ab6b0ac7d83e2a39d71ffeb8804d168ed15fb65371b6f6"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "c52dd57447bfbf9e5f149b174301ee2a956ca0a60a20d37ef0023415932ad601"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "841f21359dc532530fe43be89e868e7ade049a29532db01fcdc52291270a5583"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计135行",
+      "termFound": true,
+      "sha256": "36d23d962542a801313dcb5743e6d4454df9bcc6b444a2a42eb19206f624f956"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "变压器新厂投产与并购产能分开",
+      "termFound": true,
+      "sha256": "7c32d86e6931b326039a3032d7ff842c0eb507ccc8f0ed54476e78c2d6dc4a65"
+    },
+    {
+      "route": "/c/C48/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "燃机订单与预留槽位的余额核对",
+      "termFound": true,
+      "sha256": "cbb7c10c5b16cb7ed3867ca6108c629bcf5e7fcec805eff96411503fd0dee0a8"
+    },
+    {
+      "route": "/c/C49/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "数据中心变压器合同与送电结果",
+      "termFound": true,
+      "sha256": "916ea593894e80d5caec30811eddb906f2645b61935e71ea6d91158c08ae6efd"
+    },
+    {
+      "route": "/c/C51/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "无氟开关柜供期的地区和交货条件",
+      "termFound": true,
+      "sha256": "1b898228a1884bbcba215e3d0ae315d7be8ab454036d6e92220d4101707e7788"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C48",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+---
+import Base from '../../layouts/Base.astro';
+import { loadKnowledgeBase, loadBottleneckBrief } from '../../lib/load';
+import { STAGES, STAGE_NAMES } from '../../lib/kb';
+import { presentationDeck } from '../../lib/slide-deck';
+import { bottleneckBrief } from '../../lib/bottleneck-brief';
+const research = bottleneckBrief(loadBottleneckBrief());
+const kb = loadKnowledgeBase();
+const { coverage, cards } = presentationDeck(kb);
+const total = research.length + cards.length + 1;
+---
+<Base title="产业汇报演示版" active="/brief/" wide description="先看2027年首要瓶颈的逻辑裁决、投资理由与反证，再逐页查看原17层全景及84项卡点。">
+  <div class="deck-root" data-deck-root>
+    <header class="deck-toolbar" data-pagefind-ignore>
+      <div class="deck-brand"><a href="/brief/">← 长文汇报</a><span>2027专题＋全景</span></div>
+      <div class="deck-position"><span id="deck-current">1</span><span>/ {total}</span><span id="deck-current-name">2027最卡环节</span></div>
+      <div class="deck-actions"><button id="deck-outline-open" type="button">目录</button><button id="deck-notes-open" type="button">研究注释</button><button id="deck-fullscreen" type="button">全屏</button><button id="deck-print" type="button">打印全部{total}页</button></div>
+    </header>
+    <p class="sr-only" id="deck-announcement" aria-live="polite" aria-atomic="true"></p>
+    <div class="deck-stage" id="deck-slides">
+      {research.map((item, index) => <section class="slide research-slide" data-deck-slide data-research-slide data-slide-id={item.id} aria-labelledby={item.id}>
+        <header class="slide-heading"><div><p class="kicker">2027 BOTTLENECK VERDICT / 定向研究 · {item.date}</p><h2 id={item.id}>{item.title}</h2></div><span class="slide-folio">{String(index + 1).padStart(2, '0')} / {total}</span></header>
+        <div class="research-slide-body" set:html={item.html} />
+        <footer class="slide-footer"><p>研究裁决，不是交易指令 · 事实/公司预期/假设见原文</p><p><a href="/reviews/2026-11-02-bottleneck-verdict/" target="_blank" rel="noopener">全文与证据 ↗</a><a href="#overview" data-goto="overview">原17层全景 →</a></p></footer>
+        <div data-slide-notes hidden><h2>{item.title}</h2><p>本轮更新于{item.date}，只定向研究2027约束，不代表84项全部重新取证。全球硬件与具体场址的首位不同；研究优先级不等于已测缺口、股票收益或阶段调整。</p><a href="/reviews/2026-11-02-bottleneck-verdict/" target="_blank" rel="noopener">完整原件、最强反证与结论边界 ↗</a></div>
+      </section>)}
+      <section class="slide panorama-slide" data-deck-slide data-slide-id="overview" aria-labelledby="overview">
+        <header class="slide-heading"><div><p class="kicker">AI INDUSTRY CHAIN / 产业全景</p><h1 id="overview">从付费任务，到能上线的AI系统</h1><p class="slide-subtitle">先定位依赖，再检查约束。{coverage.layers.length}层 · {cards.length}登记项 · {coverage.filed}有档案</p></div><span class="slide-folio">{String(research.length + 1).padStart(2, '0')} / {total}</span></header>
+        <div class="panorama-path" aria-label="依赖路径"><span>付费与任务</span><i aria-hidden="true">→</i><span>有效算力</span><i aria-hidden="true">→</i><span>合格系统</span><i aria-hidden="true">→</i><span>站址上线</span><i aria-hidden="true">→</i><span>使用与收费</span></div>
+        <div class="panorama-groups">{coverage.groups.map((group, i) => <section class:list={['panorama-group', `panorama-group-${i}`]}><h2><small>0{i + 1}</small>{group.title}</h2><div class="panorama-nodes">{group.layers.map(layer => <div class="panorama-node" data-deck-layer={layer.id}>
+          {layer.entries.length ? <a href={`#${layer.entries[0].id}`} data-goto={layer.entries[0].id}><b>{layer.id}</b><span>{layer.title.replace(/^\d+\s*/, '')}</span><small>{layer.entries.length}项 / {layer.filed}档案</small></a> : <a href={layer.href || '/framework/'} target="_blank" rel="noopener"><b>{layer.id}</b><span>{layer.title.replace(/^\d+\s*/, '')}</span><small>索引层 ↗</small></a>}
+        </div>)}</div></section>)}</div>
+        <footer class="slide-footer"><p>资金、软件效率与客户资格贯穿交付；多处约束可以并存。节点可直达卡点或结构层。</p><p>后续{cards.length}页逐项展开 · {cards.length - coverage.filed}项候选单独标明 · 研究底稿 {kb.brief.updated}</p></footer>
+        <div data-slide-notes hidden><h2>怎样阅读这套演示</h2><p>先沿全景定位，再逐页看机制、公司和阶段。箭头表示交付依赖，不能当固定轮动次序。</p><p>阶段沿用档案原文和日期，S标签只表示研究周期位置，不能直接确认当前短缺。供需与客户范围见各页注释。</p><p>公司名单来自该项档案或登记行，不把一个环节的全部公司投射到其他子环节。纯度是该业务关联标签，不表示整家公司利润均来自本卡点。</p><p>研究底稿更新于{kb.brief.updated}，本页只重新编排，不代表84项本日重查。未建档候选保留“登记假设，未核验”。</p><a href="/brief/">阅读完整产业汇报 →</a></div>
+      </section>
+      {cards.map((card, index) => <section class:list={['slide', 'constraint-slide', { 'candidate-slide': !card.filed, 'dense-companies': card.companies.length > 9 }]} data-deck-slide data-slide-id={card.id} data-card-stage={card.stage} data-card-filed={String(card.filed)} aria-labelledby={card.id}>
+        <header class="slide-heading"><div><p class="kicker">{card.id} / {card.layerTitle} <span class="deck-grade">{card.grade}级{card.focus ? ' · 重点证据卡' : ''}</span></p><h2 id={card.id}>{card.name}</h2></div><span class="slide-folio">{String(index + research.length + 2).padStart(2, '0')} / {total}</span></header>
+        <div class="stage-strip"><div><span class="field-label">{card.filed ? '档案周期判断' : '登记阶段假设'}</span><strong data-stage-headline>{card.stageHeadline}</strong></div><ol class="stage-rail" aria-label={`阶段参考，原文：${card.stageHeadline}`}>{STAGES.filter(stage => stage !== '待定').map(stage => <li class:list={{ 'stage-active': card.stage === stage }} data-stage={stage} aria-current={card.stage === stage ? 'step' : undefined}><b>{stage}</b><span>{STAGE_NAMES[stage]}</span></li>)}</ol></div>
+        <div class="slide-content">
+          <div class="constraint-explanation">
+            <section class="mechanism"><h3>什么在卡</h3><p>{card.mechanism}</p><div class="slide-tags"><span>{card.attribute}</span><span>供需标签：{card.supply}</span></div></section>
+            <section class="condition"><h3>下一道验证门 <small>{card.conditionScope}</small></h3><p>{card.trigger}</p></section>
+            <section class="counter"><h3>什么会改变判断</h3><p>{card.reverse}</p></section>
+          </div>
+          <section class="carrier-panel"><header><h3>有哪些公司 <small>{card.companies.length ? `${card.companies.length}个关联条目` : '无已核直接载体'}</small></h3><span>{card.filed ? '业务与母公司关系见注释' : '登记载体 · 未核验'}</span></header>
+            {card.companies.length ? <ul class="carrier-grid">{card.companies.map(company => <li data-deck-company><strong>{company.name}</strong><span class="carrier-code">{company.code}</span><small>{company.market}</small></li>)}</ul> : <p class="no-carrier">{card.holderText}。本页不强配上市公司。</p>}
+          </section>
+        </div>
+        <footer class="slide-footer"><p class:list={{ 'candidate-label': !card.filed }}>{card.filed ? `阶段标注 ${card.annotated} · 档案变更 ${card.updated}` : '登记假设，未核验 · 未建立独立档案'}</p><p><a href={card.source} target="_blank" rel="noopener">{card.sourceLabel} ↗</a><a href="/targets/" target="_blank" rel="noopener">公司目录 ↗</a><button class="inline-notes" type="button" data-open-notes>阶段依据与公司说明 →</button></p></footer>
+        <div data-slide-notes hidden>
+          <h2>{card.id} {card.name}</h2>
+          <p class="note-status">{card.filed ? '档案研究判断；原文范围与日期保留' : '登记假设，未核验；下列主题条件不代表本项实绩'}</p>
+          <h3>阶段原文</h3><p>{card.stageText}</p><h3>供需范围</h3><p>{card.scope}</p><h3>优势状态</h3><p>{card.advantage}</p>
+          <h3>迁移时间与依据</h3><p>{card.window}</p><p>{card.basis}</p>
+          <h3>相关公司的具体业务说明</h3>{card.companies.length ? <dl>{card.companies.map(company => <><dt>{company.name} · {company.code}</dt><dd>{company.note}</dd></>)}</dl> : <p>{card.holderText}</p>}
+          <p>阶段/供需/优势分别核验。归一阶段{card.stageLabel}只用于索引；多阶段和迁移措辞以上方原文为准。资料更新日不替代每条事实的原观测期。</p><p><a href={card.source} target="_blank" rel="noopener">打开{card.sourceLabel}及原始来源 ↗</a></p>
+        </div>
+      </section>)}
+    </div>
+    <nav class="deck-pager" aria-label="幻灯片翻页" data-pagefind-ignore><button id="deck-prev" type="button" aria-controls="deck-slides">← 上一页</button><span>← → 翻页 · Home 2027首论 · 目录可按公司或编号查找</span><button id="deck-next" type="button" aria-controls="deck-slides">下一页 →</button></nav>
+  </div>
+  <dialog class="deck-dialog" id="deck-outline" aria-labelledby="outline-title" data-pagefind-ignore><header><div><p class="kicker">CONTENTS / 快速定位</p><h2 id="outline-title">从全景进入每一个卡点</h2></div><button type="button" data-close-dialog aria-label="关闭目录">关闭 ×</button></header><label class="outline-search">编号、卡点或公司<input id="deck-search" type="search" placeholder="例如：C05、HBM、NVDA" autocomplete="off" /></label><p id="outline-count" aria-live="polite">{cards.length}个卡点</p><div class="research-outline"><strong>2027定向研究 · {research[0].date}</strong>{research.map((item, i) => <a href={`#${item.id}`} data-goto={item.id}>{String(i + 1).padStart(2, '0')} {item.title} →</a>)}</div><a class="outline-overview" href="#overview" data-goto="overview">{String(research.length + 1).padStart(2, '0')} 产业全景 →</a><div class="outline-list">{cards.map((card, i) => <a href={`#${card.id}`} data-goto={card.id} data-outline-card data-search={[card.id, card.name, card.layerTitle, ...card.companies.map(c => `${c.name} ${c.code}`)].join(' ').toLowerCase()}><span>{String(i + research.length + 2).padStart(2, '0')}</span><b>{card.id} {card.name}</b><small>{card.filed ? card.stageHeadline : '候选 · 未核验'}</small></a>)}</div><p id="outline-empty" hidden>没有匹配项，请换一个编号或公司名称。</p></dialog>
+  <dialog class="deck-dialog" id="deck-notes" aria-label="当前幻灯片研究注释" data-pagefind-ignore><header><h2>研究注释</h2><button type="button" data-close-dialog aria-label="关闭研究注释">关闭 ×</button></header><div id="deck-notes-body" class="prose"></div></dialog>
+  <noscript><p>所有幻灯片按顺序展示，可通过页内标题阅读；卡点原文链接仍可打开。</p></noscript>
+</Base>
+<script>
+  import { deckIndex, deckStep, keyStep } from '../../lib/deck-navigation.mjs';
+  const root = document.querySelector<HTMLElement>('[data-deck-root]')!;
+  const slides = [...root.querySelectorAll<HTMLElement>('[data-deck-slide]')];
+  const ids = slides.map(s => s.dataset.slideId!);
+  const prev = document.querySelector<HTMLButtonElement>('#deck-prev')!;
+  const next = document.querySelector<HTMLButtonElement>('#deck-next')!;
+  const outline = document.querySelector<HTMLDialogElement>('#deck-outline')!;
+  const notes = document.querySelector<HTMLDialogElement>('#deck-notes')!;
+  const search = document.querySelector<HTMLInputElement>('#deck-search')!;
+  let current = 0;
+  const alignSlide = () => {
+    if (document.fullscreenElement === root) root.scrollTop = 0;
+    else {
+      const headerHeight = document.querySelector('.masthead')?.getBoundingClientRect().height || 64;
+      window.scrollTo(0, Math.max(0, root.getBoundingClientRect().top + window.scrollY - headerHeight - 8));
+    }
+  };
+  const activate = (index: number) => {
+    current = deckStep(index, 0, slides.length);
+    slides.forEach((slide, i) => { slide.hidden = i !== current; });
+    prev.disabled = current === 0; next.disabled = current === slides.length - 1;
+    const title = slides[current].querySelector('h1,h2')!.textContent!;
+    document.querySelector('#deck-current')!.textContent = String(current + 1);
+    document.querySelector('#deck-current-name')!.textContent = ids[current] === 'overview' ? '产业全景' : title;
+    document.querySelector('#deck-announcement')!.textContent = `第${current + 1}页，共${slides.length}页，${title}`;
+    root.dataset.ready = 'true';
+    requestAnimationFrame(alignSlide);
+  };
+  const go = (index: number) => {
+    const value = deckStep(index, 0, slides.length);
+    if (location.hash !== `#${ids[value]}`) history.pushState(null, '', `#${ids[value]}`);
+    activate(value);
+  };
+  const syncHash = () => activate(deckIndex(ids, location.hash));
+  prev.addEventListener('click', () => go(current - 1));
+  next.addEventListener('click', () => go(current + 1));
+  document.querySelectorAll<HTMLAnchorElement>('[data-goto]').forEach(link => link.addEventListener('click', event => {
+    event.preventDefault(); const index = ids.indexOf(link.dataset.goto!);
+    if (index < 0) return;
+    if (outline.open) outline.close();
+    go(index);
+  }));
+  document.querySelector('#deck-outline-open')!.addEventListener('click', () => { outline.showModal(); search.focus(); });
+  const openNotes = () => {
+    const source = slides[current].querySelector<HTMLElement>('[data-slide-notes]')!;
+    document.querySelector('#deck-notes-body')!.replaceChildren(...[...source.childNodes].map(node => node.cloneNode(true)));
+    notes.showModal();
+  };
+  document.querySelector('#deck-notes-open')!.addEventListener('click', openNotes);
+  document.querySelectorAll('[data-open-notes]').forEach(button => button.addEventListener('click', openNotes));
+  document.querySelectorAll('[data-close-dialog]').forEach(button => button.addEventListener('click', () => button.closest('dialog')!.close()));
+  search.addEventListener('input', () => {
+    const query = search.value.trim().toLowerCase(); let count = 0;
+    document.querySelectorAll<HTMLElement>('[data-outline-card]').forEach(link => { link.hidden = !link.dataset.search!.includes(query); if (!link.hidden) count++; });
+    document.querySelector('#outline-count')!.textContent = `${count}个卡点`;
+    document.querySelector<HTMLElement>('#outline-empty')!.hidden = count !== 0;
+  });
+  document.addEventListener('keydown', event => {
+    const target = event.target as HTMLElement;
+    if (outline.open || notes.open || event.altKey || event.ctrlKey || event.metaKey || target.closest('input,textarea,select,[contenteditable="true"]')) return;
+    if (event.key === ' ' && target.closest('button,a,summary')) return;
+    const delta = keyStep(event.key);
+    if (delta !== null) { event.preventDefault(); go(current + delta); }
+    if (event.key === 'Home' || event.key === 'End') { event.preventDefault(); go(event.key === 'Home' ? 0 : slides.length - 1); }
+  });
+  window.addEventListener('hashchange', syncHash); window.addEventListener('popstate', syncHash);
+  window.addEventListener('load', alignSlide);
+  const fullscreen = document.querySelector<HTMLButtonElement>('#deck-fullscreen')!;
+  fullscreen.addEventListener('click', async () => {
+    try { if (document.fullscreenElement) await document.exitFullscreen(); else await root.requestFullscreen(); }
+    catch { document.querySelector('#deck-announcement')!.textContent = '浏览器未启用全屏，仍可逐页演示。'; }
+  });
+  document.addEventListener('fullscreenchange', () => { fullscreen.textContent = document.fullscreenElement ? '退出全屏' : '全屏'; });
+  document.querySelector('#deck-print')!.addEventListener('click', () => window.print());
+  let printIndex = 0;
+  window.addEventListener('beforeprint', () => { printIndex = current; slides.forEach(slide => slide.hidden = false); });
+  window.addEventListener('afterprint', () => activate(printIndex));
+  syncHash();
+</script>
+<style>
+  .research-slide { border-top: 4px solid var(--accent); }
+  .research-slide-body { flex: 1; display: grid; grid-template-columns: 1fr; align-content: start; gap: 7px; font-size: 17px; line-height: 1.7; }
+  .research-slide-body :global(h3) { margin: 10px 0 0; color: var(--accent); font-size: 15px; }
+  .research-slide-body :global(p) { margin: 0 0 10px; max-width: 80ch; }
+  .research-slide-body :global(strong) { color: var(--ink); }
+  .research-outline { margin: 18px 0; padding: 14px; background: var(--bg-soft); border-left: 3px solid var(--accent); }
+  .research-outline strong { display: block; font-size: 12px; margin-bottom: 8px; }
+  .research-outline a { display: block; padding: 6px 0; font-size: 13px; }
+  @media(max-width: 680px) { .research-slide-body { font-size: 15px; } }
+  @media print { .research-slide-body { font-size: 13pt; line-height: 1.55; } }
+  .deck-root { max-width: 1440px; margin: 0 auto; }
+  .deck-toolbar { position: sticky; top: 64px; z-index: 25; display: flex; align-items: center; justify-content: space-between; gap: 16px; padding: 12px 0; background: var(--bg); border-bottom: 1px solid var(--rule); }
+  .deck-brand, .deck-position, .deck-actions { display: flex; align-items: center; gap: 12px; }
+  .deck-brand { font-size: 12px; white-space: nowrap; }
+  .deck-brand > span { padding-left: 12px; border-left: 1px solid var(--rule); color: var(--muted); }
+  .deck-position { font-variant-numeric: tabular-nums; font-size: 13px; }
+  #deck-current { color: var(--accent); font-size: 20px; font-weight: 700; }
+  #deck-current-name { max-width: 28ch; text-overflow: ellipsis; overflow: hidden; white-space: nowrap; color: var(--muted); }
+  .deck-actions { gap: 6px; }
+  .deck-actions button, .deck-pager button { font-size: 12px; padding: 7px 12px; }
+  .deck-stage { width: min(100%, calc((100svh - 218px) * 16 / 9)); margin: 18px auto; }
+  .slide { display: flex; flex-direction: column; gap: 18px; min-height: 600px; aspect-ratio: 16 / 9; padding: 28px 32px 20px; background: var(--bg-card); border: 1px solid var(--rule); border-radius: 12px; box-shadow: 0 12px 40px #14282008; }
+  .slide-heading { display: flex; align-items: start; justify-content: space-between; gap: 16px; }
+  .slide-heading .kicker { margin: 0 0 8px; font-size: 10px; }
+  .slide-heading h1, .slide-heading h2 { font-family: var(--font-serif); font-size: clamp(24px, 2.1vw, 34px); line-height: 1.28; margin: 0; max-width: 32ch; }
+  .slide-heading > div { min-width: 0; flex: 1; }
+  .slide-heading h2 { max-width: none; }
+  .slide-subtitle { margin: 8px 0 0; color: var(--muted); font-size: 13px; }
+  .slide-folio { font-size: 11px; color: var(--muted); white-space: nowrap; border-top: 2px solid var(--accent); padding-top: 5px; }
+  .deck-grade { margin-left: 12px; color: var(--muted); }
+  .panorama-path { display: flex; justify-content: space-between; gap: 8px; background: var(--bg-soft); border-radius: 6px; padding: 10px 16px; font-size: 13px; }
+  .panorama-path i { color: var(--accent); font-style: normal; }
+  .panorama-groups { display: grid; grid-template-columns: .85fr 1.8fr 1.25fr .85fr; gap: 16px; flex: 1; }
+  .panorama-group h2 { display: flex; align-items: center; gap: 8px; font-size: 18px; margin: 0 0 12px; padding-bottom: 10px; border-bottom: 2px solid var(--accent); }
+  .panorama-group h2 small { color: var(--muted); font: 10px var(--font-sans); }
+  .panorama-nodes { display: grid; gap: 8px; }
+  .panorama-group-1 .panorama-nodes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .panorama-node { min-width: 0; }
+  .panorama-node a { display: grid; grid-template-columns: 20px 1fr; gap: 3px 6px; height: 100%; min-height: 64px; padding: 8px; border: 1px solid var(--rule); border-radius: 5px; font-size: 14px; line-height: 1.4; color: var(--ink); }
+  .panorama-node a:hover { border-color: var(--accent); background: var(--bg-soft); text-decoration: none; }
+  .panorama-node b { grid-row: span 2; color: var(--accent); font: 10px var(--font-sans); margin-top: 2px; }
+  .panorama-node small { color: var(--muted); font-size: 11px; }
+  .stage-strip { display: flex; align-items: center; justify-content: space-between; gap: 20px; padding: 12px 0; border-block: 1px solid var(--rule); }
+  .field-label { display: block; color: var(--muted); font-size: 10px; margin-bottom: 3px; }
+  .stage-strip strong { font-size: 20px; line-height: 1.5; }
+  .stage-rail { display: flex; padding: 0; margin: 0; list-style: none; gap: 4px; flex-shrink: 0; }
+  .stage-rail li { display: flex; flex-direction: column; align-items: center; min-width: 54px; padding: 5px; border-top: 3px solid var(--rule); color: var(--muted); font-size: 10px; }
+  .stage-rail b { font-size: 12px; }
+  .stage-rail .stage-active { background: var(--bg-soft); color: var(--accent); border-color: var(--accent); }
+  .slide-content { display: grid; grid-template-columns: .95fr 1.2fr; gap: 28px; flex: 1; }
+  .constraint-explanation { display: grid; align-content: start; gap: 14px; min-width: 0; }
+  .slide h3 { font-size: 16px; margin: 0 0 6px; }
+  .slide h3 small { font-size: 9px; color: var(--muted); margin-left: 6px; font-weight: 400; }
+  .constraint-explanation p { margin: 0; font-size: 15px; line-height: 1.7; }
+  .mechanism p { font-size: 18px; line-height: 1.65; }
+  .slide-tags { display: flex; flex-wrap: wrap; gap: 5px; margin-top: 8px; }
+  .slide-tags span { font-size: 10px; padding: 2px 5px; border: 1px solid var(--rule); border-radius: 4px; color: var(--muted); }
+  .condition, .counter { border-top: 1px solid var(--rule); padding-top: 10px; }
+  .counter { border-left: 2px solid var(--secondary); padding-left: 10px; }
+  .carrier-panel { min-width: 0; border-left: 1px solid var(--rule); padding-left: 22px; }
+  .carrier-panel > header { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 4px; margin-bottom: 9px; }
+  .carrier-panel > header > span { font-size: 9px; color: var(--muted); }
+  .carrier-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 0; }
+  .carrier-grid li { min-width: 0; display: flex; flex-direction: column; border: 1px solid var(--rule); border-radius: 5px; padding: 8px 10px; }
+  .carrier-grid strong { font-size: 16px; line-height: 1.4; overflow-wrap: anywhere; }
+  .carrier-code { font-size: 14px; color: var(--accent); line-height: 1.5; overflow-wrap: anywhere; }
+  .carrier-grid small { color: var(--muted); font-size: 10px; }
+  .dense-companies .carrier-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; }
+  .dense-companies .carrier-grid li { padding: 6px 8px; }
+  .dense-companies .carrier-grid strong { font-size: 14px; }
+  .dense-companies .carrier-code { font-size: 12px; }
+  .no-carrier { background: var(--bg-soft); padding: 18px; font-size: 14px; }
+  .slide-footer { border-top: 1px solid var(--rule); padding-top: 9px; display: flex; justify-content: space-between; align-items: end; gap: 12px; font-size: 10px; color: var(--muted); margin-top: auto; }
+  .slide-footer p { margin: 0; }
+  .slide-footer p:last-child { display: flex; gap: 12px; flex-wrap: wrap; }
+  .slide-footer a, .inline-notes { font-size: 10px; }
+  .inline-notes { border: 0; background: none; color: var(--accent); padding: 0; }
+  .candidate-label { color: var(--secondary); font-weight: 600; }
+  .candidate-slide .stage-strip { border-left: 3px solid var(--secondary); padding-left: 12px; }
+  .deck-pager { display: flex; justify-content: space-between; align-items: center; gap: 12px; margin: 12px 0 22px; }
+  .deck-pager > span { font-size: 11px; color: var(--muted); }
+  .deck-pager button:disabled { opacity: .4; cursor: default; }
+  .deck-dialog { width: min(850px, calc(100% - 32px)); max-height: 86svh; overflow: auto; padding: 28px; color: var(--ink); background: var(--bg-card); border: 1px solid var(--rule); border-radius: 12px; }
+  .deck-dialog::backdrop { background: #0b1717b3; }
+  .deck-dialog > header { display: flex; justify-content: space-between; align-items: start; gap: 20px; border-bottom: 1px solid var(--rule); padding-bottom: 15px; margin-bottom: 18px; }
+  .deck-dialog h2 { font-size: 23px; margin: 0; }
+  .deck-dialog .kicker { margin: 0 0 5px; }
+  .deck-dialog button { font-size: 12px; padding: 6px 12px; flex-shrink: 0; }
+  .outline-search { display: grid; gap: 6px; font-size: 12px; color: var(--muted); }
+  .outline-search input { width: 100%; padding: 10px; color: var(--ink); }
+  #outline-count { font-size: 12px; color: var(--muted); }
+  .outline-overview { display: block; padding: 10px 0; border-bottom: 1px solid var(--rule); }
+  .outline-list a { display: grid; grid-template-columns: 28px 1fr; gap: 3px 10px; padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .outline-list a > span { grid-row: span 2; font-size: 11px; color: var(--muted); }
+  .outline-list b { font-size: 14px; font-weight: 500; }
+  .outline-list small { font-size: 11px; color: var(--muted); }
+  #deck-notes-body { max-width: none; font-size: 14px; overflow-wrap: anywhere; }
+  #deck-notes-body :global(dt) { font-weight: 600; margin-top: 15px; }
+  #deck-notes-body :global(dd) { margin: 4px 0 0; }
+  .deck-root:fullscreen { background: var(--bg); max-width: none; overflow: auto; padding: 0 24px; }
+  .deck-root:fullscreen .deck-toolbar { top: 0; }
+  .deck-root:fullscreen .deck-stage { width: min(100%, calc((100svh - 145px) * 16 / 9)); }
+  .deck-root:fullscreen .slide { box-shadow: none; }
+  @media(min-width: 1600px) { .constraint-explanation p { font-size: 17px; } .carrier-grid strong { font-size: 18px; } .carrier-code { font-size: 15px; } .dense-companies .carrier-grid strong { font-size: 16px; } }
+  @media(max-width: 1100px) {
+    .deck-stage { width: 100%; }
+    .slide { aspect-ratio: auto; min-height: 600px; }
+    .panorama-groups { grid-template-columns: 1fr 1.5fr; }
+    .stage-strip { align-items: start; flex-direction: column; gap: 10px; }
+    #deck-current-name { max-width: 16ch; }
+  }
+  @media(max-width: 680px) {
+    .deck-toolbar { top: 56px; flex-wrap: wrap; gap: 6px; padding: 8px 0; }
+    .deck-brand { display: none; }
+    .deck-position { gap: 6px; }
+    #deck-current-name { max-width: 13ch; font-size: 11px; }
+    .deck-actions { gap: 3px; }
+    .deck-actions button { font-size: 10px; padding: 5px; }
+    #deck-print { display: none; }
+    .deck-stage { margin: 12px auto; }
+    .slide { padding: 20px 16px; gap: 20px; border-radius: 8px; min-height: 0; }
+    .slide-heading h1, .slide-heading h2 { font-size: 26px; }
+    .slide-heading .kicker { font-size: 10px; }
+    .slide-folio { display: none; }
+    .deck-grade { margin-left: 4px; }
+    .panorama-path { flex-wrap: wrap; justify-content: start; gap: 4px 8px; font-size: 11px; padding: 10px; }
+    .panorama-groups { grid-template-columns: 1fr; gap: 20px; }
+    .panorama-nodes, .panorama-group-1 .panorama-nodes { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .slide-content { grid-template-columns: 1fr; gap: 24px; }
+    .constraint-explanation p { font-size: 14px; }
+    .stage-strip strong { font-size: 17px; }
+    .stage-rail { width: 100%; gap: 2px; }
+    .stage-rail li { flex: 1; min-width: 0; padding: 4px 1px; font-size: 9px; }
+    .carrier-panel { padding: 0; border: 0; }
+    .carrier-grid, .dense-companies .carrier-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .carrier-grid strong { font-size: 13px; }
+    .slide-footer { display: block; font-size: 10px; }
+    .slide-footer p:last-child { margin-top: 10px; }
+    .deck-pager { position: sticky; bottom: 60px; padding: 8px 0; background: var(--bg); }
+    .deck-pager > span { display: none; }
+    .deck-dialog { padding: 18px; }
+    .deck-dialog h2 { font-size: 20px; }
+  }
+  @media print {
+    @page { size: A4 landscape; margin: 8mm; }
+    .deck-toolbar, .deck-pager, .deck-dialog, .deck-announcement { display: none !important; }
+    .deck-stage { width: 100%; margin: 0; }
+    .slide { display: flex !important; break-after: page; break-inside: avoid; width: 100%; height: 190mm; min-height: 0; aspect-ratio: auto; box-shadow: none; padding: 7mm; gap: 3mm; border-radius: 0; }
+    .slide:last-child { break-after: auto; }
+    .slide-heading h1, .slide-heading h2 { font-size: 22pt; }
+    .slide-heading .kicker, .slide-subtitle { font-size: 8pt; }
+    .slide-content { grid-template-columns: .95fr 1.2fr; }
+    .constraint-explanation p, .mechanism p { font-size: 9pt; }
+    .carrier-grid strong { font-size: 9pt; }
+    .carrier-code { font-size: 8pt; }
+    .panorama-groups { grid-template-columns: .85fr 1.8fr 1.25fr .85fr; }
+    .panorama-node a { min-height: 13mm; padding: 2mm; }
+    .panorama-path, .slide-footer { font-size: 8pt; }
+    .deck-grade { color: var(--muted); }
+    .stage-strip { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 4mm; padding: 2mm 0; }
+    .stage-strip strong { font-size: 12pt; }
+    .stage-rail { width: auto; flex-shrink: 1; }
+    .stage-rail li { min-width: 42px; }
+    .dense-companies .carrier-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  }
+</style>

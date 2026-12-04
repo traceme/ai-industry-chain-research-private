@@ -1,0 +1,129 @@
+{
+  "date": "2026-10-16",
+  "sources": [
+    {
+      "name": "MDU/Center ESA公开签约原件",
+      "url": "https://www.psc.nd.gov/webdocs/case/26-0235/001-010.pdf",
+      "publishedOrFiledDate": "2026-06-26",
+      "period": "签署2026-06-17；条件为合同期限",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch111-center-esa.pdf",
+      "sha256": "e243849ed8a1c63269c93a0746cbbdae94c234d2897b826079b93e557568fe3c",
+      "visuallyReviewedPdfPages": [
+        11,
+        12
+      ],
+      "claimType": "提交监管的合同；不是批准令"
+    },
+    {
+      "name": "APLD FY26年报",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000048/apld-20260531.htm",
+      "publishedOrFiledDate": "2026-07-27",
+      "period": "截至2026-05-31；付款事件05-29",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch63-apld-fy26.txt",
+      "sha256": "ece6b696c47191bdb0f73ec9b21e413ec11938747e27a85f88d1df998ba3a015",
+      "visuallyReviewedPdfPages": [],
+      "claimType": "发行人财报Note7/18，历史付款及会计确认"
+    },
+    {
+      "name": "APLD FY27Q1季报",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm",
+      "publishedOrFiledDate": "2026-10-07",
+      "period": "截至2026-08-31；期后合同10-04",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch113-apld-q1.txt",
+      "sha256": "06c70fcb7fe9274960e0b7c981d5401b9e4cc19c6687f6a73b55e8087582b938",
+      "visuallyReviewedPdfPages": [],
+      "claimType": "发行人财报Note7/10/12及PartII Item5/6"
+    },
+    {
+      "name": "APLD年度代理投票文件",
+      "url": "https://www.sec.gov/Archives/edgar/data/1144879/000149315226044325/formdef14a.htm",
+      "publishedOrFiledDate": "2026-09-25",
+      "period": "历史担保终止05-29；贷款余额09-01",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch113-apld-proxy.txt",
+      "sha256": "a0346131dfa7567989eb20a30afd7ed75a042613b622ed8423c22509f48d7130",
+      "visuallyReviewedPdfPages": [],
+      "claimType": "同一发行人重述，不是独立对手确认"
+    }
+  ],
+  "ESA": {
+    "signed": "2026-06-17",
+    "filed": "2026-06-26",
+    "publicConditions": [
+      "NDPSC对ESA的可接受批准",
+      "Rate45允许15年合同期的豁免",
+      "MISO EPR",
+      "NDPSC CPCN",
+      "全部或部分System Additions投运足以供电",
+      "MDU认为必要或审慎的FERC批准"
+    ],
+    "redactedConditions": [
+      "e",
+      "h"
+    ],
+    "redactionsNotRecovered": true,
+    "Rate45TermWaiverNotCIACWaiver": true,
+    "agreementBindingButNoServiceUntilConditionsMetOrCompanyWaiver": true,
+    "regulatoryRequirementsWaivedByPrivateParty": false,
+    "outsideDate": "2028-07-31",
+    "noticeDays": 30,
+    "automaticTermination": false,
+    "NDPSCDenialDiscussionBusinessDays": 10,
+    "writtenFurtherActionElectionLimitsMDUTermination": true,
+    "fullConditionsSatisfiedVerified": false,
+    "systemAdditionsPaymentTermsInSeparateAgreements": true
+  },
+  "oldGuarantee": {
+    "counterparty": "Babcock & Wilcox",
+    "terminatedDate": "2026-05-29",
+    "paidBy": "APLD on behalf of Base Electron",
+    "paymentUSDmillion": "37.0",
+    "addedToRelatedPartyPromissoryNote": true,
+    "paymentEvidence": "发行人年报Note7及09-25代理文件；未取得银行回单或收款方单独确认",
+    "stillCurrentGuarantee": false,
+    "newOctoberPayment": false,
+    "loanRecoveryVerified": false,
+    "deductAgainFromFCFOrAddToExistingReceivable": false
+  },
+  "newPPA": {
+    "signedDate": "2026-10-04",
+    "generationNameplateMW": 1200,
+    "campus": "Polaris Forge 3 in Center",
+    "deliveryYears": 15,
+    "paymentMechanism": "fixed monthly payments based on target contract capacity",
+    "relatedCreditSupportAgreementSigned": true,
+    "financialCloseDeadline": "2027-03-31",
+    "terminationRightHolder": "Base Electron",
+    "automaticTermination": false,
+    "actualFinancialCloseVerified": false,
+    "actualSupplyVerified": false,
+    "fullAgreementObtained": false,
+    "monthlyAmountObtained": false,
+    "creditSupportAmountObtained": false,
+    "fullPaymentStartConditionsObtained": false,
+    "relatedPartyCommitteeReviewAndBoardApprovalDisclosed": true,
+    "add1200To430AsDeliverableITMW": false
+  },
+  "balanceBoundaries": {
+    "FY26Note7May31NoteUSDmillion": "58.6",
+    "FY27Q1Note7Aug31PrincipalUSDmillion": "58.5",
+    "FY27Q1Note10Aug31NoteUSDmillion": "59.2",
+    "FY27Q1Note10DeferredConstructionUSDmillion": "0.1",
+    "FY27Q1Note12Aug31NoteUSDmillion": "59.3",
+    "proxySep1NoteUSDmillion": "59.2",
+    "descriptionDifferenceResolved": false,
+    "useAug31VIEExposureAsOct4ObligationCap": false
+  },
+  "accessLimits": [
+    "Q1 Item6 exhibit index reviewed; new PPA and credit support full terms not present there; not a claim that no filing elsewhere contains them",
+    "MTEP26 draft feedback reader returned CAPTCHA; no authenticated project-of-record fetched and no revised51293/51404 date/cost claimed",
+    "May37 payment and Aug/Sep balances are historical facts, not new October cash observations"
+  ],
+  "nextAction": "优先核10月PPA及信用支持全文、金额/付款起点和2027-03-31融资条件；核37百万代付所形成贷款的后续回收。继续核永久CPCN/ESA及两类Rate45豁免、MISO51293/51404与FSA实付、Ellendale期限及各站址验收/租金",
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

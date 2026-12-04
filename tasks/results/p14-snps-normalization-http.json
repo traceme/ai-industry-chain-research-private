@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-18T23:31:25.023075+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "f653615ce7cd34bf8e943ccdfb1b6dcfb6d39cfc45d5e362e5cdbee1ef24173f"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "f5d1b56f75f0b499a26337095ae41d6bdea0f77dff63810d96f6b6dd3003a422"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "efd4580f3e4f1d230c3c1292a48dadd3525554160d4c22f4d88ac200f9875079"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "73e3201009dc364bda5d6820243455c9ec84c195b2549fb560ed1916717cae49"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "b05f49523cf4e6a05d026fc61231bc736532ba0b2dfe28d64df292df29f5bec9"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "2fe19d274e3b36f23639287a1b1b47da1caf2e4fad3cd8a4b116dc85e7ef7df4"
+    },
+    {
+      "route": "/companies/ASML/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "7b400b5d682d67676f9cc5d84c882b325558ebe0fd87f862d52c21a3d5d0c416"
+    },
+    {
+      "route": "/companies/2330-TW/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "226386839b2d6cb9e7bf75b744532bd8d73799974eb1b008eec47742c6be98e2"
+    },
+    {
+      "route": "/companies/AVGO/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "1f00494ce4762b9361e3a9a5474291b0529766b37637362dacd45fa7617bf230"
+    },
+    {
+      "route": "/companies/SNPS/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "3ed5ba15c449806bf3b1c4315309f03b0d85536f1f781635da02a26d58b43e06"
+    },
+    {
+      "route": "/reviews/2026-10-19-expanded-reinvestment-valuation/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "f62f265024248234ae7f456cab63e9af9bf41d3b69350ad0297a58c411e83495"
+    },
+    {
+      "route": "/reviews/2026-10-19-snps-normalization/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "bfe28d9e9ca359758baf5b477a3e12870f15bad5934cb9cc69a042278084c9a0"
+    }
+  ],
+  "priorFourCompanyNumericCells": 100,
+  "normalizationNumericCells": 40,
+  "sharedStatusRoutes": [
+    "/",
+    "/targets/",
+    "/progress/",
+    "/brief/"
+  ]
+}

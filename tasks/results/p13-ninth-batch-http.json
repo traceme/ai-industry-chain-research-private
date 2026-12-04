@@ -1,0 +1,126 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "801f480855ecd6db9dbdee2a6944a3f2e607d6c3b30fdf2b9694e07bda086621"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "a682508adb333fd3bd0ab180703d3344d52333870aaf104e15d870ff867b7e7a"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第九批更新",
+      "termFound": true,
+      "sha256": "ea69093ce378e7e9fa158f810a494e6fef90bc033eed5f61ddc10013391db8d1"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "9dc583f9cb27ad2ddc4a2dfd2ebf7c305ba47af7e605c875009f9b58d9e32669"
+    },
+    {
+      "route": "/companies/3443-TW/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "原始现金敏感性",
+      "termFound": true,
+      "sha256": "2dc92f10acb63cf0fe952f9d930e2901a204b035ce1e35a83aff9c6b59e280df"
+    },
+    {
+      "route": "/companies/3661-TW/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "GDR不是美股ADR",
+      "termFound": true,
+      "sha256": "a2961ab633d5d68244040bcb80d4a3afe2a1bfa61eb7b13a4e92bda798a4c260"
+    },
+    {
+      "route": "/companies/600089-SS/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "集团现金、合并范围与少数权益",
+      "termFound": true,
+      "sha256": "6ff036ab66132747755c55b0ab60b9d4567d176651a50bc4602b30af1d09f43f"
+    },
+    {
+      "route": "/companies/ONTO/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "期后投资",
+      "termFound": true,
+      "sha256": "9e9760a02de1b2045985d668256b46852813deeb289de279679ba3ad0a5432b2"
+    },
+    {
+      "route": "/c/C02/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "台湾设计服务",
+      "termFound": true,
+      "sha256": "9feb7fa91aa535abdb53d2789e7bd49ddf7e201bb9b780aba602d5cc9654cc0a"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Onto认证",
+      "termFound": true,
+      "sha256": "9c289a698ef75a693eb25e6118e7e5bd0277aae1b76499c8c8add9eabe7318a7"
+    },
+    {
+      "route": "/c/C49/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "特变电工集团现金边界",
+      "termFound": true,
+      "sha256": "4dcfb1f58dd2f35785e62f349ee8e9517fda5b22d0df676ab58cf35f65e73ac4"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计40行",
+      "termFound": true,
+      "sha256": "d90c9799655f009c3702bc893339a8eaadf7bce31407b18b0756ef33c3790739"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第九批补充",
+      "termFound": true,
+      "sha256": "a02bbb83c809086f482dc9c15930d602e4890a2b6b59f3eeab0cc3008a7b1fea"
+    }
+  ]
+}

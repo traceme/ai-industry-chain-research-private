@@ -1,0 +1,50 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-18T23:33:30.327438+00:00",
+  "status": "published; substantive progress; goal remains active",
+  "validation": {
+    "normalizationChecks": 10,
+    "expandedChecks": 19,
+    "sharedFinancialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 178,
+    "HTTPRoutes": 12,
+    "numericCellsMatched": 140,
+    "latestLayoutCombinations": 4,
+    "latestScreenshotsViewed": 4,
+    "actualPagefindClick": true
+  },
+  "hashes": {
+    "tasks/p14_snps_normalization.py": "f947ee2fc4dc85e1f991c860f471c606cb8445bdc975bd106951335f1a1ca5a7",
+    "tasks/results/p14-snps-normalization.json": "53bbfa08187ce27600bd45a64bd94ca2de40fbc985e0370004b2973160b11972",
+    "reviews/2026-10-19-snps-normalization.md": "6bc11187395a3413b1283a51819a7515acf9532622136cea891034a0ce6e01ae",
+    "companies/SNPS.md": "31f0c637cfc171e454c9c2c018ca11e31ab6552410edb64a4e1ae3e8a1db0cea",
+    "signals/_weekly-status.md": "160dd246044809b866350ab7950b2099f0cd359b3614005b7ef9abfcdb781e66",
+    "signals/_valuation-readiness.md": "078e5b949dc55f9e188795e05d53d304baf05266819f6aa4991ea86cad52f9d0",
+    "watchlist.md": "643fa043dc6ef56922dc7f9b927910c840154fc24a65443bc8cce9bf9224e3e1",
+    "docs/BRIEF.md": "755e357212ce451af846dde319a0197fcec9ab8441914334cdf77db3e021c70d",
+    "docs/PHASE.md": "ad46c6d64fb967ec86b8b092f4e4ea3cbdb7dab479d120fb2a3d858c7940453b"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "logs": [
+    "/tmp/ai-chain-p14-snps-normalization-tests.log",
+    "/tmp/ai-chain-p14-snps-normalization-build.log"
+  ],
+  "evidence": [
+    "p14-snps-normalization-http.json",
+    "p14-snps-normalization-layout.json",
+    "p14-snps-normalization-search.json",
+    "p14-expanded-forward-audit.json"
+  ],
+  "sourceReview": "SEC annual and Q3 opened online; Q3 re-fetched by Jina on October 19. Source hashes and original table bindings in model JSON. Annual archived October 16, not misrepresented as fresh binary.",
+  "completionAudit": {
+    "1_disclosures": "Recent node verification and prior high-value closures retained. Future actual announcements and key cash facts pending; no repeated calendar poll represented as progress.",
+    "2_cards": "Nine six-field cards present and live-library regression tests pass; product completeness still incomplete.",
+    "3_cashValuation": "Nine forward models published; SNPS rolling group profit reconciliation closed and economic maintenance/transition assumptions quantified. No selected normalized base, complete current valuation or remaining 13 models yet.",
+    "4_status": "Latest weekly status rendered identically across four entry pages; watchlist summary links to same source; handoff updated after verification."
+  },
+  "companyComplete": false,
+  "goalComplete": false,
+  "previousGoalTurn": "progress: actual unpublished route discovered, publication and financial normalization follow-up now executed"
+}

@@ -1,0 +1,44 @@
+---
+import Base from '../layouts/Base.astro';
+import DecisionNav from '../components/DecisionNav.astro';
+import ValuationBoard from '../components/ValuationBoard.astro';
+import { loadGuide } from '../lib/load-guide';
+import ExpectationLab from '../components/ExpectationLab.astro';
+import { loadOutlook } from '../lib/load-outlook';
+import { PRIORITIES } from '../lib/outlook';
+const outlook = loadOutlook();
+const guide = loadGuide();
+const mechanisms = [...new Set(outlook.comparisons.map(row => row.mechanism))];
+---
+<Base title="机会比较" active="/compare/" wide><div class="decision">
+  <header><p class="kicker">COMPARE / {outlook.quarter}</p><h1>先分清怎样赚钱，再比较值不值得。</h1><p>按收费机制理解生意，用现金与价格比较公司，再回到产业约束检查反证。研究优先级与投资价值分别判断。</p></header><DecisionNav active="/compare/" />
+  <nav class="page-index" aria-label="比较页目录"><span>本页</span><a href="#mechanisms">收费机制</a><a href="#company-values">公司现金与价格</a><a href="#industry-comparison">产业约束</a></nav>
+  <section id="mechanisms"><div class="decision-heading"><h2>按下一笔收入归组</h2><a href="/framework/">如何判断收费质量</a></div><p>同类业务放在一起比较，混合公司允许跨组。分类帮助理解驱动，不代表稳定性排名；未逐项核验的公司保留未知。</p><div class="family-grid">{guide.families.map(family => <article class="family-card" data-family={family.id}><h3>{family.title}</h3><p>{family.driver}</p><p class="family-risk">必查：{family.risk}</p><a href={`/compare/us/?family=${family.id}#company-screen`}>比较{family.tickers.join('、')}</a></article>)}</div></section>
+  <ValuationBoard />
+  <section id="industry-comparison" class="decision-section"><div class="decision-heading"><h2>回到产业：比较约束与迁移</h2><a href="/atlas/">查看完整图谱</a></div><p>七组产业对象保留原证据日期。产业卡点与公司的收费机制各自判断，不能直接互相替代。</p>
+  <form class="decision-filters" data-comparison-filters role="search"><label>机制<select name="mechanism"><option value="">全部机制</option>{mechanisms.map(x => <option>{x}</option>)}</select></label><label>研究优先级<select name="priority"><option value="">全部优先级</option>{PRIORITIES.map(x => <option>{x}</option>)}</select></label><label>对象或卡点<input name="query" type="search" placeholder="例如：EDA、C11" /></label><button type="reset">重置</button><output aria-live="polite" data-comparison-count>{outlook.comparisons.length}个对象</output></form>
+  <noscript><p>所有比较对象均在下方；筛选需要启用脚本。</p></noscript>
+  <div class="comparison-grid">{outlook.comparisons.map(row => <article class="comparison-card" data-comparison={row.id}><span class="priority">{row.priority} · {row.mechanism}</span><h2>{row.title}</h2><dl>{[['收入驱动与重复收费机制',row.revenue],['现金怎么验证',row.cash],['什么会推翻判断',row.reversal]].map(([label,value]) => <div><dt>{label}</dt><dd>{value}</dd></div>)}</dl><details><summary>约束、供给响应与证据日期</summary><dl><dt>经济租成立条件</dt><dd>{row.rent}</dd><dt>供给如何响应</dt><dd>{row.response}</dd><dt>预期需要什么支持</dt><dd>{row.expectation}</dd><dt>证据范围截至</dt><dd>{row.evidenceDate}</dd></dl></details><div class="card-foot">{row.ids.map(id => <a href={`/c/${id}/`}>{id}档案</a>)}{row.sample && <a href={`/research/${row.sample}/`}>贯通示范 →</a>}</div></article>)}</div>
+  <p data-comparison-empty hidden>没有匹配对象。可以清空搜索或选择全部机制。</p>
+  </section>
+  <details class="decision-section fold-section"><summary>估值练习：增长预期如何影响价格</summary><ExpectationLab />
+  <p class="decision-note">上述实验是通用假设。TSM/CDNS已另列集团现金与当前价格的条件情景，IREN仍未配对；实验倍数不能代替各公司的资本桥和正常化判断。</p>
+</details>
+</div></Base>
+<script type="application/json" id="comparison-data" set:html={JSON.stringify(outlook.comparisons).replace(/</g, '\\u003c')} />
+<script>
+  import { filterComparisons } from '../lib/outlook';
+  const form = document.querySelector<HTMLFormElement>('[data-comparison-filters]');
+  const dataNode = document.getElementById('comparison-data');
+  const rows = JSON.parse(dataNode?.textContent || '[]');
+  function apply() {
+    if (!form) return;
+    const data = new FormData(form);
+    const result = filterComparisons(rows, String(data.get('mechanism') || ''), String(data.get('priority') || ''), String(data.get('query') || ''));
+    const ids = new Set(result.map(row => row.id));
+    document.querySelectorAll<HTMLElement>('[data-comparison]').forEach(card => { card.hidden = !ids.has(card.dataset.comparison!); });
+    const output = document.querySelector('[data-comparison-count]'); if (output) output.textContent = `${result.length} / ${rows.length}个对象`;
+    const empty = document.querySelector<HTMLElement>('[data-comparison-empty]'); if (empty) empty.hidden = result.length !== 0;
+  }
+  form?.addEventListener('input', apply); form?.addEventListener('change', apply); form?.addEventListener('submit', event => event.preventDefault()); form?.addEventListener('reset', () => setTimeout(apply));
+</script>

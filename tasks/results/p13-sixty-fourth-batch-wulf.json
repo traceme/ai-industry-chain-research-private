@@ -1,0 +1,834 @@
+{
+  "asOf": "2026-10-16",
+  "ticker": "WULF",
+  "unit": "USD million unless stated",
+  "sources": {
+    "FY25": {
+      "path": "/tmp/ai-chain-p13-20261015/wulf-fy25.txt",
+      "sha256": "751c107d3399c2497bdad3b2c01c6b7e993c8dd92bd2dd4e9b28d290deb21983",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+      "publicationDate": "2026-02-27",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与镜像不当独立来源"
+    },
+    "9M25": {
+      "path": "/tmp/ai-chain-p13-20261015/wulf-q325.txt",
+      "sha256": "6afa6c2daba31605d23895486a6250d6b41d0b1b0fe3acea1439d67891d38169",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-25-000099/wulf-20250930.htm",
+      "publicationDate": "2025-11-10",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与镜像不当独立来源"
+    },
+    "Q126": {
+      "path": "/tmp/ai-chain-p13-20261015/wulf-q126.txt",
+      "sha256": "59a7db7f9d9422552c097d37db0d35b3fb20c729d10ac090747c6e3f784d20f2",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000092/wulf-20260331.htm",
+      "publicationDate": "2026-05-08",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与镜像不当独立来源"
+    },
+    "H126": {
+      "path": "/tmp/ai-chain-p13-20261015/batch42-wulf-q2.txt",
+      "sha256": "fe4951cb07709bbd0684656e32c1fdce84f871f77d471aad3395f477f8bd3371",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm",
+      "publicationDate": "2026-08-05",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与镜像不当独立来源"
+    },
+    "sale": {
+      "path": "/tmp/ai-chain-p13-20261015/batch64-wulf-sale.txt",
+      "sha256": "3973a4cce638b8580361b235d1edceea9c0d402b60fedc612161b19c04bcf752",
+      "url": "https://investors.terawulf.com/news-events/press-releases/detail/142/terawulf-announces-anthropic-lease-at-justified-data-campus-and-sale-of-majority-interest-in-abernathy-joint-venture-to-fluidstack",
+      "publicationDate": "2026-07-06",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与镜像不当独立来源"
+    },
+    "muskie": {
+      "path": "/tmp/ai-chain-p13-20261015/batch64-wulf-muskie.txt",
+      "sha256": "2535cc5c4a124c5b9667fda4d00382fce31017c1ca27e4f159aadb8db078c58b",
+      "url": "https://investors.terawulf.com/news-events/press-releases/detail/146/terawulf-expands-contracted-power-capacity-at-its-muskie-data-campus-to-1-gw",
+      "publicationDate": "2026-10-05",
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与镜像不当独立来源"
+    },
+    "news": {
+      "path": "/tmp/ai-chain-p13-20261015/batch64-wulf-news.txt",
+      "sha256": "4bd079b95e947df084977220c4e191a0bde4fa9c3766eeacf5b920b635968327",
+      "url": "https://investors.terawulf.com/news-events/press-releases",
+      "publicationDate": null,
+      "reviewDate": "2026-10-16",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；跨期与镜像不当独立来源"
+    }
+  },
+  "bindings": [
+    {
+      "source": "FY25",
+      "line": 1772,
+      "span": 1,
+      "label": "Principal payments on finance lease",
+      "literal": "(9,159)(941)",
+      "excerpt": "Principal payments on finance lease(9,159)(941)—"
+    },
+    {
+      "source": "9M25",
+      "line": 421,
+      "span": 1,
+      "label": "Principal payments on finance lease",
+      "literal": "(9,158)",
+      "excerpt": "Principal payments on finance lease(9,158)—"
+    },
+    {
+      "source": "FY25",
+      "line": 1791,
+      "span": 1,
+      "label": "Interest$",
+      "literal": "13,999$6,957$19,572",
+      "excerpt": "Interest$13,999$6,957$19,572"
+    },
+    {
+      "source": "FY25",
+      "line": 1792,
+      "span": 1,
+      "label": "Income taxes$",
+      "literal": "—$—$—",
+      "excerpt": "Income taxes$—$—$—"
+    },
+    {
+      "source": "Q126",
+      "line": 386,
+      "span": 1,
+      "label": "Interest$",
+      "literal": "5,310$5",
+      "excerpt": "Interest$5,310$5"
+    },
+    {
+      "source": "Q126",
+      "line": 387,
+      "span": 1,
+      "label": "Income taxes$",
+      "literal": "—$—",
+      "excerpt": "Income taxes$—$—"
+    },
+    {
+      "source": "H126",
+      "line": 429,
+      "span": 1,
+      "label": "Interest$",
+      "literal": "131,072$7,114",
+      "excerpt": "Interest$131,072$7,114"
+    },
+    {
+      "source": "H126",
+      "line": 430,
+      "span": 1,
+      "label": "Income taxes$",
+      "literal": "—$—",
+      "excerpt": "Income taxes$—$—"
+    },
+    {
+      "source": "FY25",
+      "line": 2590,
+      "span": 1,
+      "label": "During the year ended December 31, 2025, the Company recorded operating lease expense",
+      "literal": "cash lease payments of $2.7 million",
+      "excerpt": "During the year ended December 31, 2025, the Company recorded operating lease expense of $5.4 million, including variable expense of $1.4 million and made cash lease payments of $2.7 million. Of the total operating lease expenses, $3.7 million is included in operating expenses – related party, $0.9 million is included in selling, general and administrative expenses, and $0.8 million is included in selling, general and administrative expenses – related party, respectively, in the consolidated statement of operations. During the years ended December 31, 2024 and 2023, the Company recorded operating lease expense of $1.7 million and $1.3 million, respectively, including variable expense of $0.2 million and $0.2 million, respectively, in operating expenses – related party in the consolidated statements of operations and made cash lease payments of $11.5 million and $0.9 million, respectively, in addition to the issuance of the aforementioned Common Stock for the New Ground Lease."
+    },
+    {
+      "source": "9M25",
+      "line": 994,
+      "span": 1,
+      "label": "During the three and nine months ended September 30, 2025, the Company recorded operating lease expense",
+      "literal": "cash lease payments of $0.9 million and $1.7 million",
+      "excerpt": "During the three and nine months ended September 30, 2025, the Company recorded operating lease expense of $1.3 million and $3.1 million, respectively, including variable expense of $0.2 million and $0.5 million, respectively, in operating expenses – related party in the condensed consolidated statements of operations and made cash lease payments of $0.9 million and $1.7 million, respectively. During the three and nine months ended September 30, 2024, the Company recorded operating lease expense of $0.3 million and $1.0 million, respectively, including variable expense of $0.1 million and $0.2 million, respectively, in operating expenses – related party in the condensed consolidated statements of operations and made cash lease payments pursuant to the Ground Lease of $0.1 million and $0.2 million, respectively."
+    },
+    {
+      "source": "Q126",
+      "line": 931,
+      "span": 1,
+      "label": "During the three months ended March 31, 2026, the Company recorded operating lease expense",
+      "literal": "cash lease payments of $1.2 million",
+      "excerpt": "During the three months ended March 31, 2026, the Company recorded operating lease expense of $1.5 million, including variable expense of $0.2 million, and made cash lease payments of $1.2 million. Of the total operating lease expenses, $0.6 million is included in operating expenses – related party, $0.6 million is included in selling, general and administrative expenses, and $0.3 million is included in selling, general and administrative expenses – related party, respectively, in the condensed consolidated statement of operations. During the three months ended March 31, 2025, the Company recorded operating lease expense of $0.8 million, including variable expense of $0.2 million, which is included in operating expenses-related party in the condensed consolidated statement of operations, and made cash lease payments of $0.4 million."
+    },
+    {
+      "source": "H126",
+      "line": 1050,
+      "span": 1,
+      "label": "During the three and six months ended June 30, 2026, the Company recorded operating lease expense",
+      "literal": "cash lease payments of $1.0 million and $2.0 million",
+      "excerpt": "During the three and six months ended June 30, 2026, the Company recorded operating lease expense of $1.5 million and $3.0 million, respectively, including variable expense of $0 and $0.2 million, respectively, and made cash lease payments of $1.0 million and $2.0 million, respectively. Of the total operating lease expenses, $0.6 million and $1.2 million, respectively, is included in operating expenses – related party, $0.6 million and $1.2 million, respectively, is included in selling, general and administrative expenses, and $0.3 million and $0.6 million, respectively, is included in selling, general and administrative expenses – related party, respectively, in the condensed consolidated statements of operations."
+    },
+    {
+      "source": "H126",
+      "line": 1052,
+      "span": 1,
+      "label": "During the three and six months ended June 30, 2025, the Company recorded operating lease expense",
+      "literal": "cash lease payments of $0.4 million and $0.8 million",
+      "excerpt": "During the three and six months ended June 30, 2025, the Company recorded operating lease expense of $1.0 million and $1.8 million. respectively, including variable expense of $0.2 million and $0.3 million, and made cash lease payments of $0.4 million and $0.8 million, respectively."
+    },
+    {
+      "source": "Q126",
+      "line": 933,
+      "span": 1,
+      "label": "During the three months ended March 31, 2026 and 2025",
+      "literal": "cash payments of $6,000 and $6,000",
+      "excerpt": "During the three months ended March 31, 2026 and 2025, the Company recorded amortization of the right-of-use asset related to its finance lease of $1.0 million and $0.1 million, respectively, including variable expense of $0.3 million and $0, respectively, in operating expenses – related party in the condensed consolidated statements of operations and made cash payments of $6,000 and $6,000, respectively. The Company also recorded interest expense on finance lease liabilities of $5,000 and $5,000, respectively, included in interest expense in the condensed consolidated statements of operations for the three months ended March 31, 2026 and 2025, respectively."
+    },
+    {
+      "source": "H126",
+      "line": 1054,
+      "span": 1,
+      "label": "During the three and six months ended June 30, 2026, the Company recorded amortization",
+      "literal": "cash payments of $6,000 and $11,000",
+      "excerpt": "During the three and six months ended June 30, 2026, the Company recorded amortization of the right-of-use asset related to its finance lease of $0.8 million and $1.5 million, respectively, in addition to variable expense of $0.1 million and $0.4 million, respectively, in operating expenses – related party in the condensed consolidated statements of operations and made cash payments of $6,000 and $11,000, respectively. The Company also recorded interest expense on finance lease liabilities of $5,000 and $10,000, respectively, included in interest expense in the condensed consolidated statements of operations for the three and six months ended June 30, 2026."
+    },
+    {
+      "source": "H126",
+      "line": 1054,
+      "span": 1,
+      "label": "During the three and six months ended June 30, 2026, the Company recorded amortization",
+      "literal": "interest expense on finance lease liabilities of $5,000 and $10,000",
+      "excerpt": "During the three and six months ended June 30, 2026, the Company recorded amortization of the right-of-use asset related to its finance lease of $0.8 million and $1.5 million, respectively, in addition to variable expense of $0.1 million and $0.4 million, respectively, in operating expenses – related party in the condensed consolidated statements of operations and made cash payments of $6,000 and $11,000, respectively. The Company also recorded interest expense on finance lease liabilities of $5,000 and $10,000, respectively, included in interest expense in the condensed consolidated statements of operations for the three and six months ended June 30, 2026."
+    },
+    {
+      "source": "H126",
+      "line": 1046,
+      "span": 1,
+      "label": "In September 2025, the Company entered an equipment lease",
+      "literal": "determined the Equipment Lease is a short-term lease",
+      "excerpt": "In September 2025, the Company entered an equipment lease for certain standby power generation equipment which commenced in April 2026 (the “Equipment Lease”). The Equipment Lease includes fixed and variable payments over an initial term of six months with options to extend in six-month increments, up to four years. The Equipment Lease also includes a purchase option under which the Company may purchase the equipment with certain credits applied for fixed payments made during the term of the lease. As of December 31, 2025, the Company anticipated the lease would qualify as a finance lease upon commencement and classified the $6.2 million of prepaid rent and security deposits within other assets in the condensed consolidated balance sheet. As of the commencement date in April 2026, the Company determined it is not reasonably certain to exercise the options to extend or the purchase option and accordingly, determined the Equipment Lease is a short-term lease and reclassified the $6.2 million of prepaid rent and security deposits to other current assets in the condensed consolidated balance sheet as of June 30, 2026."
+    },
+    {
+      "source": "H126",
+      "line": 1046,
+      "span": 1,
+      "label": "In September 2025, the Company entered an equipment lease",
+      "literal": "$6.2 million of prepaid rent and security deposits to other current assets",
+      "excerpt": "In September 2025, the Company entered an equipment lease for certain standby power generation equipment which commenced in April 2026 (the “Equipment Lease”). The Equipment Lease includes fixed and variable payments over an initial term of six months with options to extend in six-month increments, up to four years. The Equipment Lease also includes a purchase option under which the Company may purchase the equipment with certain credits applied for fixed payments made during the term of the lease. As of December 31, 2025, the Company anticipated the lease would qualify as a finance lease upon commencement and classified the $6.2 million of prepaid rent and security deposits within other assets in the condensed consolidated balance sheet. As of the commencement date in April 2026, the Company determined it is not reasonably certain to exercise the options to extend or the purchase option and accordingly, determined the Equipment Lease is a short-term lease and reclassified the $6.2 million of prepaid rent and security deposits to other current assets in the condensed consolidated balance sheet as of June 30, 2026."
+    },
+    {
+      "source": "H126",
+      "line": 1028,
+      "span": 1,
+      "label": "On August 12, 2025",
+      "literal": "95.0 million",
+      "excerpt": "On August 12, 2025 (the “Effective Date”), the Company entered into a lease agreement (the “Cayuga Lease”), related to the Company’s Lake Hawkeye site in New York with a counterparty which is a related party due to control by a member of Company management (the “Cayuga Lease Lessor”), The Cayuga Lease leases a portion of Cayuga Lease Lessor’s real property consisting of approximately 183 acres, including all structures, equipment, facilities and fixtures located thereon which the Company expects to use primarily for HPC datacenter operations. The Cayuga Lease has an initial term of 80 years with no renewal rights and the Company prepaid rent consisting of (i) $95.0 million in the form of Common Stock determined on the basis of a 15-day trailing VWAP by issuing 18.6 million shares of Common Stock and (ii) $3.0 million in cash during the year ended December 31, 2025. The Company is also responsible for its proportionate share of certain costs, expenses and disbursements incurred by Cayuga Lease Lessor to own, operate and maintain any other portions of the real property necessary or useful to reasonably support the Company’s use of the premises."
+    },
+    {
+      "source": "H126",
+      "line": 1028,
+      "span": 1,
+      "label": "On August 12, 2025",
+      "literal": "3.0 million",
+      "excerpt": "On August 12, 2025 (the “Effective Date”), the Company entered into a lease agreement (the “Cayuga Lease”), related to the Company’s Lake Hawkeye site in New York with a counterparty which is a related party due to control by a member of Company management (the “Cayuga Lease Lessor”), The Cayuga Lease leases a portion of Cayuga Lease Lessor’s real property consisting of approximately 183 acres, including all structures, equipment, facilities and fixtures located thereon which the Company expects to use primarily for HPC datacenter operations. The Cayuga Lease has an initial term of 80 years with no renewal rights and the Company prepaid rent consisting of (i) $95.0 million in the form of Common Stock determined on the basis of a 15-day trailing VWAP by issuing 18.6 million shares of Common Stock and (ii) $3.0 million in cash during the year ended December 31, 2025. The Company is also responsible for its proportionate share of certain costs, expenses and disbursements incurred by Cayuga Lease Lessor to own, operate and maintain any other portions of the real property necessary or useful to reasonably support the Company’s use of the premises."
+    },
+    {
+      "source": "H126",
+      "line": 1174,
+      "span": 1,
+      "label": "Term debt$",
+      "literal": "3,200,000",
+      "excerpt": "Term debt$3,200,000$3,200,000"
+    },
+    {
+      "source": "H126",
+      "line": 1175,
+      "span": 1,
+      "label": "Debt issuance costs and debt discount",
+      "literal": "(89,947)",
+      "excerpt": "Debt issuance costs and debt discount(89,947)(101,444)"
+    },
+    {
+      "source": "H126",
+      "line": 1240,
+      "span": 1,
+      "label": "2030 Convertible notes$",
+      "literal": "500,000$(9,054)$490,946",
+      "excerpt": "2030 Convertible notes$500,000$(9,054)$490,946"
+    },
+    {
+      "source": "H126",
+      "line": 1241,
+      "span": 1,
+      "label": "2031 Convertible notes$",
+      "literal": "1,000,000$(388,970)611,030",
+      "excerpt": "2031 Convertible notes$1,000,000$(388,970)611,030"
+    },
+    {
+      "source": "H126",
+      "line": 1245,
+      "span": 1,
+      "label": "2032 Convertible notes$",
+      "literal": "1,025,000$(23,917)$1,001,083",
+      "excerpt": "2032 Convertible notes$1,025,000$(23,917)$1,001,083"
+    },
+    {
+      "source": "H126",
+      "line": 1401,
+      "span": 1,
+      "label": "Total principal maturities$",
+      "literal": "5,725,000",
+      "excerpt": "Total principal maturities$5,725,000"
+    },
+    {
+      "source": "H126",
+      "line": 1330,
+      "span": 1,
+      "label": "As of closing of the 2031 Convertible Notes",
+      "literal": "reclassified the fair value of the derivative liability of $511.2 million to additional paid in capital",
+      "excerpt": "As of closing of the 2031 Convertible Notes in August 2025, the Company was not initially allowed to elect combination settlement (cash and shares of Common Stock) until after the Company’s Articles of Incorporation were amended to increase the number of authorized shares of Common Stock, subject to stockholder approval, such that the conversion feature was required to be bifurcated from the 2031 Convertible Notes and accounted for separately as a derivative liability of $410.6 million. On September 30, 2025, the Company increased the number of authorized shares of Common Stock such that the Company may elect combination settlement (cash and shares of Common Stock) such that the conversion feature met the criteria for equity classification and the Company reclassified the fair value of the derivative liability of $511.2 million to additional paid in capital in the condensed consolidated balance sheet."
+    },
+    {
+      "source": "H126",
+      "line": 1214,
+      "span": 1,
+      "label": "On April 16, 2026",
+      "literal": "fully repaid",
+      "excerpt": "On April 16, 2026, the Company fully repaid the then outstanding $100.0 million principal amount under the Bridge Credit Facility, together with $0.4 million of accrued interest and agency fees, and terminated the Bridge Credit Agreement. In connection with the early termination of the Bridge Credit Agreement, the Company recorded a loss on extinguishment of debt of $7.1 million, representing the write-off of unamortized debt issuance costs which is included in the condensed consolidated statements of operations for the three and six months ended June 30, 2026. No prepayment premium or penalty was payable in connection with the repayment."
+    },
+    {
+      "source": "H126",
+      "line": 1232,
+      "span": 1,
+      "label": "Prior to the First Commencement Date",
+      "literal": "limited to $75.0 million",
+      "excerpt": "Prior to the First Commencement Date, borrowings and letters of credit outstanding under the Revolving Credit Facility are limited to $75.0 million in the aggregate. As the First Commencement Date had not occurred as of June 30, 2026, the Company’s borrowing and letter of credit capacity under the Revolving Credit Facility was limited to $75.0 million in the aggregate as of June 30, 2026. The Company did not make any borrowings or repayments under the Revolving Credit Facility and issued a letter of credit for $0.2 million during the three and six months ended June 30, 2026. As of June 30, 2026, no borrowings were outstanding and the Company had $74.8 million of remaining available letter of credit capacity. As of June 30, 2026, the effective interest rate on the outstanding letter of credit was 1.9%. In connection with entering into the Revolving Credit Agreement, the Company incurred debt issuance costs of $2.1 million, which were capitalized within other assets and are being amortized on a straight-line basis to interest expense over the term of the Revolving Credit Facility. As of June 30, 2026, the unamortized balance of such costs was approximately 2.0 million."
+    },
+    {
+      "source": "H126",
+      "line": 876,
+      "span": 1,
+      "label": "In July 2026, the Company posted letters of credit",
+      "literal": "deposit of $295.3 million",
+      "excerpt": "In July 2026, the Company posted letters of credit totaling $360.7 million consisting of $310.7 million to satisfy the collateral requirement under the ESA and $50.0 million to satisfy the initial collateral installment required under the LOA. Of this amount, $74.0 million was issued under the Company's Revolving Credit Facility (see Note 10) and $286.7 million was issued under a separate letter of credit facility that the Company cash collateralized through a deposit of $295.3 million, representing 103% of the related letters of credit, into a collateral account. Additional collateral will be required to be posted in future periods under the LOA."
+    },
+    {
+      "source": "H126",
+      "line": 874,
+      "span": 1,
+      "label": "The LOA, which provides",
+      "literal": "up to $320.2 million",
+      "excerpt": "The LOA, which provides for the transmission and related infrastructure necessary to serve the Muskie Data Campus, separately requires the Company to provide up to $320.2 million of collateral, in the form of one or more letters of credit or a parent guaranty, in scheduled installments through the third quarter of 2028, of which $50.0 million was required within 60 days of its effective date."
+    },
+    {
+      "source": "H126",
+      "line": 1429,
+      "span": 1,
+      "label": "On July 6, 2026, the TeraWulf Member",
+      "literal": "The sale was effective as of July 6, 2026",
+      "excerpt": "On July 6, 2026, the TeraWulf Member entered into a Membership Interest Purchase Agreement (the “Purchase Agreement”) with the Fluidstack Member and certain other purchasers (collectively, the “Purchasers”) to sell to the Purchasers all of the TeraWulf Member’s 50.1% membership interest in the Abernathy Joint Venture for aggregate cash consideration of approximately $530.0 million. The sale was effective as of July 6, 2026. The consideration is payable in three installments: $250.0 million within 14 days following the effective date; $150.0 million on or before December 31, 2026; and approximately $130.0 million, subject to adjustment as provided in the Purchase Agreement, on or before April 30, 2027. As a result of the transaction, the TeraWulf Member no longer holds any equity interest in the Abernathy Joint Venture."
+    },
+    {
+      "source": "H126",
+      "line": 1429,
+      "span": 1,
+      "label": "On July 6, 2026, the TeraWulf Member",
+      "literal": "$250.0 million within 14 days",
+      "excerpt": "On July 6, 2026, the TeraWulf Member entered into a Membership Interest Purchase Agreement (the “Purchase Agreement”) with the Fluidstack Member and certain other purchasers (collectively, the “Purchasers”) to sell to the Purchasers all of the TeraWulf Member’s 50.1% membership interest in the Abernathy Joint Venture for aggregate cash consideration of approximately $530.0 million. The sale was effective as of July 6, 2026. The consideration is payable in three installments: $250.0 million within 14 days following the effective date; $150.0 million on or before December 31, 2026; and approximately $130.0 million, subject to adjustment as provided in the Purchase Agreement, on or before April 30, 2027. As a result of the transaction, the TeraWulf Member no longer holds any equity interest in the Abernathy Joint Venture."
+    },
+    {
+      "source": "H126",
+      "line": 1447,
+      "span": 1,
+      "label": "In June 2026, the Company entered into an agreement regarding the sale",
+      "literal": "In July 2026, the Company paid $5.3 million",
+      "excerpt": "In June 2026, the Company entered into an agreement regarding the sale of certain electrical equipment and reimbursement of transmission system modification-related costs (the “Reimbursement Agreement”). Pursuant to the Reimbursement Agreement, the Company agreed to reimburse the generation and transmission cooperative for costs incurred to complete a transmission system modification to its substation in connection with the Justified Data Campus. The Company is expected to pay a net $11.2 million in the aggregate by the first quarter of 2027, which is net of a $0.6 million credit related to the sale of electrical equipment and is being credited against the costs of the transmission system modification. In July 2026, the Company paid $5.3 million of its obligations under the Reimbursement Agreement."
+    },
+    {
+      "source": "H126",
+      "line": 1447,
+      "span": 1,
+      "label": "In June 2026, the Company entered into an agreement regarding the sale",
+      "literal": "net $11.2 million",
+      "excerpt": "In June 2026, the Company entered into an agreement regarding the sale of certain electrical equipment and reimbursement of transmission system modification-related costs (the “Reimbursement Agreement”). Pursuant to the Reimbursement Agreement, the Company agreed to reimburse the generation and transmission cooperative for costs incurred to complete a transmission system modification to its substation in connection with the Justified Data Campus. The Company is expected to pay a net $11.2 million in the aggregate by the first quarter of 2027, which is net of a $0.6 million credit related to the sale of electrical equipment and is being credited against the costs of the transmission system modification. In July 2026, the Company paid $5.3 million of its obligations under the Reimbursement Agreement."
+    },
+    {
+      "source": "H126",
+      "line": 583,
+      "span": 1,
+      "label": "Purchases of and deposits on plant and equipment in accounts payable",
+      "literal": "530,594",
+      "excerpt": "Purchases of and deposits on plant and equipment in accounts payable, accrued construction liabilities, accrued interest, other current liabilities and long-term debt$530,594$45,910"
+    },
+    {
+      "source": "H126",
+      "line": 589,
+      "span": 1,
+      "label": "Deferred consideration in asset acquisition",
+      "literal": "47,065",
+      "excerpt": "Deferred consideration in asset acquisition$47,065$—"
+    },
+    {
+      "source": "H126",
+      "line": 590,
+      "span": 1,
+      "label": "Contingent consideration in asset acquisition",
+      "literal": "90,000",
+      "excerpt": "Contingent consideration in asset acquisition$90,000$—"
+    },
+    {
+      "source": "H126",
+      "line": 832,
+      "span": 1,
+      "label": "The minority equity interest had an estimated fair value",
+      "literal": "$100.6 million",
+      "excerpt": "(1)The consideration transferred included noncash consideration in the form of equity interests issued. The Company measured the cost of acquiring the assets based on the fair value of the net assets acquired which was more clearly evident and readily measurable than the fair value of the nonmonetary portion of consideration. The minority equity interest had an estimated fair value of $100.6 million as of the acquisition date, based on the difference between fair value of the net assets acquired on the acquisition date and the $200.0 million cash consideration, of which (i) $1.2 million represented the initial carrying amount of the 6.8% minority equity interest and was recorded as noncontrolling interest in the condensed consolidated balance sheet and (ii) $99.4 million represented the excess of the fair value of the minority equity interest over the carrying amount and was recorded as additional paid-in capital in the condensed consolidated balance sheet."
+    },
+    {
+      "source": "H126",
+      "line": 832,
+      "span": 1,
+      "label": "The minority equity interest had an estimated fair value",
+      "literal": "$99.4 million",
+      "excerpt": "(1)The consideration transferred included noncash consideration in the form of equity interests issued. The Company measured the cost of acquiring the assets based on the fair value of the net assets acquired which was more clearly evident and readily measurable than the fair value of the nonmonetary portion of consideration. The minority equity interest had an estimated fair value of $100.6 million as of the acquisition date, based on the difference between fair value of the net assets acquired on the acquisition date and the $200.0 million cash consideration, of which (i) $1.2 million represented the initial carrying amount of the 6.8% minority equity interest and was recorded as noncontrolling interest in the condensed consolidated balance sheet and (ii) $99.4 million represented the excess of the fair value of the minority equity interest over the carrying amount and was recorded as additional paid-in capital in the condensed consolidated balance sheet."
+    },
+    {
+      "source": "H126",
+      "line": 66,
+      "span": 1,
+      "label": "There were 498,968,677",
+      "literal": "July 31, 2026",
+      "excerpt": "There were 498,968,677 shares of Common Stock outstanding as of July 31, 2026."
+    },
+    {
+      "source": "H126",
+      "line": 216,
+      "span": 1,
+      "label": "Common stock, $0.001 par value",
+      "literal": "498,932,431",
+      "excerpt": "Common stock, $0.001 par value, 950,000,000 authorized at June 30, 2026 and December 31, 2025; 522,901,181 and 444,534,694 issued at June 30, 2026 and December 31, 2025, respectively; 498,932,431 and 420,065,944 outstanding at June 30, 2026 and December 31, 2025, respectively 523 444"
+    },
+    {
+      "source": "H126",
+      "line": 218,
+      "span": 1,
+      "label": "Treasury stock at cost",
+      "literal": "23,968,750",
+      "excerpt": "Treasury stock at cost, 23,968,750 and 24,468,750 at June 30, 2026 and December 31, 2025, respectively(148,309)(151,509)"
+    },
+    {
+      "source": "H126",
+      "line": 194,
+      "span": 1,
+      "label": "Warrant liabilities 1,816,690",
+      "literal": "844,698",
+      "excerpt": "Warrant liabilities 1,816,690 844,698"
+    },
+    {
+      "source": "H126",
+      "line": 180,
+      "span": 1,
+      "label": "Restricted trust investments 20,607",
+      "literal": "20,607",
+      "excerpt": "Restricted trust investments 20,607—"
+    },
+    {
+      "source": "H126",
+      "line": 1388,
+      "span": 1,
+      "label": "The Company recorded stated interest",
+      "literal": "135.8 million",
+      "excerpt": "The Company recorded stated interest on short-term debt, long-term debt and convertible notes of $68.4 million and $135.8 million for the three and six months ended June 30, 2026, respectively, of which (i) $21.8 million and $35.3 million was capitalized interest to property, plant and equipment, net in the condensed consolidated balance sheet as of June 30, 2026 and (ii) $46.6 million and $100.5 million was included within interest expense in the condensed consolidated statement of operations for the three and six months ended June 30, 2026, respectively."
+    },
+    {
+      "source": "H126",
+      "line": 969,
+      "span": 1,
+      "label": "The Company capitalizes a portion of the interest",
+      "literal": "$52.9 million",
+      "excerpt": "The Company capitalizes a portion of the interest on funds borrowed to finance its capital expenditures. Capitalized interest is recorded as part of an asset’s cost and is depreciated over the same period as the related asset. Capitalized interest costs were $32.7 million and $52.9 million for the three and six months ended June 30, 2026, respectively. The Company capitalized no interest costs during the three and six months ended June 30, 2025."
+    },
+    {
+      "source": "H126",
+      "line": 1390,
+      "span": 1,
+      "label": "During the three and six months ended June 30, 2026, the Company amortized",
+      "literal": "17.6 million",
+      "excerpt": "During the three and six months ended June 30, 2026, the Company amortized $21.1 million and $41.3 million, respectively, of debt issuance costs related to short-term debt, long-term debt and convertible notes, inclusive of the discount stemming from the bifurcation of the conversion feature for the 2031 Convertible Notes, of which (i) $10.9 million and $17.6 million was capitalized interest to property, plant and equipment, net and $0.4 million and $0.7 million was capitalized to equity in net assets of investee in the condensed consolidated balance sheet as of June 30, 2026 and (ii) $9.8 million and $23.0 million was included within interest expense in the condensed consolidated statement of operations for the three and six months ended June 30, 2026, respectively. The Company amortized $0.6 million and $1.2 million of debt issuance costs related to the 2030 Convertible Notes during the three and six months ended June 30, 2025, respectively, included within interest expense in the condensed consolidated statements of operations."
+    },
+    {
+      "source": "H126",
+      "line": 267,
+      "span": 1,
+      "label": "Income tax provision(28)",
+      "literal": "(56)",
+      "excerpt": "Income tax provision(28)—(56)—"
+    },
+    {
+      "source": "muskie",
+      "line": 12,
+      "span": 1,
+      "label": "The amendment advances planned delivery",
+      "literal": "subject to Kentucky Public Service Commission approval",
+      "excerpt": "The amendment advances planned delivery of Muskie’s second 500 MW phase from 2030 to 2029, subject to Kentucky Public Service Commission approval and Kentucky Power’s construction schedule. Development will proceed consistent with the requirements of Governor Beshear’s Executive Order on Data Center Development (2026-494). The first 500 MW phase remains targeted to begin ramping in 2028."
+    },
+    {
+      "source": "muskie",
+      "line": 12,
+      "span": 1,
+      "label": "The amendment advances planned delivery",
+      "literal": "first 500 MW phase remains targeted to begin ramping in 2028",
+      "excerpt": "The amendment advances planned delivery of Muskie’s second 500 MW phase from 2030 to 2029, subject to Kentucky Public Service Commission approval and Kentucky Power’s construction schedule. Development will proceed consistent with the requirements of Governor Beshear’s Executive Order on Data Center Development (2026-494). The first 500 MW phase remains targeted to begin ramping in 2028."
+    },
+    {
+      "source": "FY25",
+      "line": 2713,
+      "span": 1,
+      "label": "Income tax provision$76",
+      "literal": "$76$—$—",
+      "excerpt": "Income tax provision$76$—$—"
+    }
+  ],
+  "quarters": [
+    {
+      "period": "2025Q4",
+      "fixedLease": 8.003,
+      "variableLease": 1.694,
+      "hpcRevenue": 9.697,
+      "ocf": -88.171,
+      "ppe": 614.99,
+      "cashInterest": 6.88,
+      "cashAfterPPE": -703.161,
+      "rentCashReceived": null,
+      "assetAcquisition": 0,
+      "cashAfterPPEAndAssetAcquisition": -703.161
+    },
+    {
+      "period": "2026Q1",
+      "fixedLease": 17.561,
+      "variableLease": 3.461,
+      "hpcRevenue": 21.022,
+      "ocf": -17.591,
+      "ppe": 522.954,
+      "cashInterest": 5.31,
+      "cashAfterPPE": -540.545,
+      "rentCashReceived": null,
+      "assetAcquisition": 201.35,
+      "cashAfterPPEAndAssetAcquisition": -741.895
+    },
+    {
+      "period": "2026Q2",
+      "fixedLease": 26.924,
+      "variableLease": 5.008,
+      "hpcRevenue": 31.932,
+      "ocf": -136.709,
+      "ppe": 855.56,
+      "cashInterest": 125.762,
+      "cashAfterPPE": -992.269,
+      "rentCashReceived": null,
+      "assetAcquisition": 30.0,
+      "cashAfterPPEAndAssetAcquisition": -1022.269
+    }
+  ],
+  "ttm": {
+    "ocf": -279.157,
+    "ppe": 2225.074,
+    "cashInterest": 137.957,
+    "digitalSales": 93.588,
+    "revenue": 165.193,
+    "assetAcquisition": 231.35,
+    "normalisedFCFF": null,
+    "cashAfterPPE": -2504.231,
+    "cashAfterPPEAndAssetAcquisition": -2735.581
+  },
+  "lease": {
+    "operatingCash": {
+      "FY25": 2.7,
+      "M9_25": 1.7,
+      "Q4_25": 1.0,
+      "Q1_26": 1.2,
+      "Q2_26": 1.0,
+      "H1_26": 2.0,
+      "H1_25": 0.8,
+      "TTM": 3.9,
+      "quarterSumResidual": 0.2
+    },
+    "financeCash": {
+      "Q1_26": 0.006,
+      "Q2_26": 0.006,
+      "H1_26": 0.011,
+      "quarterSumResidual": 0.001
+    },
+    "financePrincipal": {
+      "FY25": 9.159,
+      "M9_25": 9.158,
+      "Q4_25": 0.001,
+      "H1_26": null,
+      "H1_25": null,
+      "TTM": null
+    },
+    "cashPaidIsNotPrincipal": true,
+    "standbyLease": {
+      "planned": "finance",
+      "actual": "short-term",
+      "commencement": "2026-04",
+      "depositAndPrepayment": 6.2
+    },
+    "cayuga": {
+      "stockPrepayment": 95,
+      "cashPrepayment": 3,
+      "termYears": 80
+    },
+    "remainingConstructionCash": null
+  },
+  "tax": {
+    "FY25": 0,
+    "FY24": 0,
+    "FY23": 0,
+    "Q1_26": 0,
+    "H1_26": 0,
+    "H1_25": 0,
+    "TTMPaid": 0,
+    "TTMAccounting": 0.132,
+    "shareWithholdingH1": 131.539
+  },
+  "debt": {
+    "book": 5213.112,
+    "principal": 5725,
+    "discountAndCosts": 511.88800000000003,
+    "financeLease": 0.29,
+    "operatingLease": 23.322,
+    "warrantBook": 1816.69,
+    "ordinaryNCI": 0.244,
+    "freeCash": 2619.191,
+    "restrictedCash": 409.417,
+    "restrictedTrust": 20.607,
+    "oldJV": 424.062,
+    "bridgeCurrent": 0,
+    "bridgeRepaid": 100,
+    "issuedShares": 522901181,
+    "treasuryShares": 23968750,
+    "JuneOutstanding": 498932431,
+    "JulyOutstanding": 498968677
+  },
+  "postBalance": {
+    "cashCollateral": 295.3,
+    "creditLetters": 360.7,
+    "creditLettersRevolver": 74,
+    "creditLettersCashSecured": 286.7,
+    "LOACollateralTotal": 320.2,
+    "LOACollateralPosted": 50,
+    "remainingLOACollateral": 270.2,
+    "transmissionTotal": 11.2,
+    "transmissionPaid": 5.3,
+    "transmissionRemaining": 5.9,
+    "sale": {
+      "effectiveDate": "2026-07-06",
+      "price": 530,
+      "installments": [
+        250,
+        150,
+        130
+      ],
+      "actualReceipts": null,
+      "receivableFairValue": null
+    },
+    "currentFreeCash": null
+  },
+  "market": {
+    "quoteTime": "2026-10-15 16:00 EDT",
+    "price": 12.62,
+    "cap": 6300,
+    "vendorEV": 8910,
+    "vendorShares": 498970000,
+    "gFY26": 0.5653,
+    "gFY27": 2.426,
+    "forecastUpdate": "2026-10-15",
+    "path": "/tmp/ai-chain-p13-20261015/batch64-market-web.txt",
+    "sha256": "a4860ae6e71ec6ea8c4ad20cc0455bac26c3dc358a4bbb01f60bd38fb5b02ac7",
+    "quoteSource": "https://stockanalysis.com/stocks/wulf/statistics/",
+    "forecastSource": "https://stockanalysis.com/stocks/wulf/forecast/"
+  },
+  "conditionalBridges": {
+    "供应商快照": 8910,
+    "仅换市值的历史桥": 10287.083000000004,
+    "移除旧合资扣项但未计处置债权": 10711.145000000004,
+    "再列七月抵押与输电付款": 11011.745000000003,
+    "再以本金替换账面债务": 11523.633000000003
+  },
+  "cap": [
+    {
+      "version": "历史冻结",
+      "F0": -2735.16,
+      "EV": 10887.083,
+      "r": 0.08,
+      "g": 0.5653,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金下每期及终值皆负，无有限非负N；非正常化FCFF"
+    },
+    {
+      "version": "历史冻结",
+      "F0": -2735.16,
+      "EV": 10887.083,
+      "r": 0.1,
+      "g": 0.5653,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金下每期及终值皆负，无有限非负N；非正常化FCFF"
+    },
+    {
+      "version": "原始现金更新",
+      "F0": -2735.581,
+      "EV": 10287.083000000004,
+      "r": 0.08,
+      "g": 0.5653,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金下每期及终值皆负，无有限非负N；非正常化FCFF"
+    },
+    {
+      "version": "原始现金更新",
+      "F0": -2735.581,
+      "EV": 10287.083000000004,
+      "r": 0.1,
+      "g": 0.5653,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金下每期及终值皆负，无有限非负N；非正常化FCFF"
+    },
+    {
+      "version": "数字资产变现另列",
+      "F0": -2641.993,
+      "EV": 10287.083000000004,
+      "r": 0.08,
+      "g": 0.5653,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金下每期及终值皆负，无有限非负N；非正常化FCFF"
+    },
+    {
+      "version": "数字资产变现另列",
+      "F0": -2641.993,
+      "EV": 10287.083000000004,
+      "r": 0.1,
+      "g": 0.5653,
+      "h": 0.03,
+      "N": null,
+      "reason": "固定负现金下每期及终值皆负，无有限非负N；非正常化FCFF"
+    }
+  ],
+  "normalisedFCFF": null,
+  "currentEV": null,
+  "currentContractCoverage": null,
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "changedFiles": [
+    "companies/WULF.md",
+    "constraints/C65-power-ready-campuses.md",
+    "signals/_evidence-series.md",
+    "signals/_scan-list.md",
+    "signals/_funding-quality.md",
+    "reviews/2026-10-15-next-phase-review.md",
+    "tasks/results/p13-company-audit.json",
+    "tasks/results/p13-company-audit.md",
+    "docs/NEXT-PHASE.md",
+    "docs/BRIEF.md",
+    "docs/PHASE.md",
+    "handoff.md"
+  ],
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "companies/TLN.md": "8f1ec0fac664c808f317399576fe1f7e4c753b9b81975ed3b5213af8abecd97c",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "ed3cfaa6d1ad01df2fd3ac722292b8f015f88d407d102b17af6996241cb927c3",
+    "companies/APLD.md": "8a0cc16c8db1520afaea14d2dc0e174e9a5610e3cec69b21ca0b2d1d29621ca2",
+    "companies/ONTO.md": "030c1bafdc2f5273c9f795d26cfd7e293436d8682f8304746b8e512a73dd0860",
+    "companies/600089-SS.md": "6a11d4b50b9dece840eaa9761ff1a75675fb975384cf0cd97324cf3e73367ace",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "f92ac4fd913b80682b6ca9b1e0f9acadb4b6bad9cae1e335d0d9cfeee0310a34",
+    "companies/AVGO.md": "e067c44f9198390badff1ddd94ae5e0666beda3c1fc324aae7376e85b34a0d49",
+    "companies/CEG.md": "5aabcc109dfa707313255e45ada7619f87d9c00328f7c0ff39283348cbf4a6b0",
+    "companies/3661-TW.md": "f9fe2c0ef0ab286aef75f08616fa3fc7af9422f0cfc134d7037262e1c4e61ef2",
+    "companies/VST.md": "20c8d5a6fda7a88d86894b45c78d611f65a0296fba6a092f677018eea3d589b8",
+    "companies/3443-TW.md": "eb6e2cb65731acb8954c4d7a77c44ff4f9ff79219073b882a081423910147df4",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "ae0eb9113a49add0143dd56f5bae00c651ea5624c9cad03ac4e539ddc3b041b6",
+    "constraints/C11-leading-edge-foundry.md": "2d4b8fc4bc9984c3e979e2034b965a817c334d96983ed7bf71f955ead0f62332",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "4dc245c7facf49a222797dd4ab2940efd14fd0a7e19d08ac265e7325ea01fc72",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "d7e8d6a5c77f15d3bb8e52287116ed545fc627fd8d0eb3fff7bf4d675de5524e",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "72d4105a1e70a3cda9e54734716dcbeb14e17ad31a241f30f82d0846a4c11bbc",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "e72830da4d9f53fb21bf239c5ad69b05a5ed9da3ad1156cf155a48acc53e6eaa",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "signals/2026-10-15-scan-a.md": "59f64cc7bb73b45e47f91977b988f87c94784eda0613ab71a6c342872a4511e9",
+    "signals/2026-10-15-scan-b.md": "06e9c46465f43442dca8bd0c1fa26ad638a83e9401d1e3120e51f4fad4bfc5b3"
+  },
+  "scanUpdates": {
+    "C65-3": {
+      "previousReading": "【事实／实绩·一手】【计算】APLD三季OCF55.008/132.545/63.921、购置775.207/1289.068/2074.698、现金利息72.812/169.947/242.852百万美元；WULF三季OCF−88.171/−17.591/−136.709、设备614.990/522.954/855.560，后两季另有资产收购201.350/30.000。来源：https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm、https://ir.applieddigital.com/news-events/press-releases/detail/159/applied-digital-reports-fiscal-fourth-quarter-and-full-year、https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm；原始累计桥见tasks/results/p13-fifth-batch-financials.json，复核2026-10-15。均为集团现金，不除单批IT MW；同批经济折旧、维护资本、全部优先回报及IREN仍缺。 【第六十三批补核2026-10-16】APLD TTM融资租赁本金83.775与新增租赁资产21.248分开；桥贷300已偿清、季末G类优先股期后转换，项目60.051实物计息增加优先权；16格覆盖仅分母敏感性，剩余资本仍缺。来源：https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm、https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000048/apld-20260531.htm。",
+      "reading": "【第六十四批补核2026-10-16】WULF经营租赁Q1/Q2实付合计2.2与半年2.0差0.2百万美元；TTM本金未单列。七月现金抵押295.3及输电实付5.3已核，处置分期仍未核到账，完整剩余建设资本未知。来源：https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000092/wulf-20260331.htm、https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm。",
+      "date": "APLD至2026-08-31；WULF至2026-06-30；补核2026-10-15",
+      "status": "部分读数"
+    }
+  }
+}

@@ -1,0 +1,98 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/companies/APLD/",
+      "status": 200,
+      "sha256": "5641637c08d07a5b981e863cd0734ab6db79bc33b12b7c828365f25219d9cad9",
+      "matchesDist": true,
+      "contentChecks": {
+        "受限资金与现金复核": true,
+        "728.034": true
+      }
+    },
+    {
+      "route": "/companies/WULF/",
+      "status": 200,
+      "sha256": "c05a41b98e5285bdd69b789a003f98cb84a36999297304a021685f0facbea16c",
+      "matchesDist": true,
+      "contentChecks": {
+        "预收抵扣与处置款复核": true,
+        "50.626": true
+      }
+    },
+    {
+      "route": "/c/C65/",
+      "status": 200,
+      "sha256": "335c5ad0fc94a8a9b524b7c91aa222abf2ea89e4f1cba613bed9890320839b41",
+      "matchesDist": true,
+      "contentChecks": {
+        "租赁现金与资本条款补核": true
+      }
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "sha256": "2c90c55a7c8e4240ce53a5ffe8ecb9620ed34699085cb8c34f74c30a17f46918",
+      "matchesDist": true,
+      "contentChecks": {
+        "PJM三期价格与上限补核": true
+      }
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "sha256": "3809fa7ce2fece7173017b53deb71b9fc4487c77d82805d3a2224c1964f48a48",
+      "matchesDist": true,
+      "contentChecks": {
+        "三期租赁确认与现金负担": true
+      }
+    },
+    {
+      "route": "/signals/_regional-power/",
+      "status": 200,
+      "sha256": "ddcd362b835a51f49100740bca5f65fdeb14fd50e9149d104c1b50939fedb67c",
+      "matchesDist": true,
+      "contentChecks": {
+        "PJM三次拍卖补核": true
+      }
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "sha256": "1817f2fcfdfd0ffb06e688b56078a42947a7a9f7e939bccf76b6fab785455d4e",
+      "matchesDist": true,
+      "contentChecks": {
+        "园区资金与保证条款补核": true
+      }
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sha256": "7cf84221ddde2f32bf6b6cd84d23e298625be6a5521fd01a66b5eed62cd88079",
+      "matchesDist": true,
+      "contentChecks": {
+        "24行": true
+      }
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "sha256": "6861f5b3d955f3af8c1857e6fa2f3bc8ca613671f1c611c275ccab5b957020fb",
+      "matchesDist": true,
+      "contentChecks": {
+        "2026-10-09": true
+      }
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c",
+      "matchesDist": true,
+      "contentChecks": {
+        "轮动的三个问题": true
+      }
+    }
+  ]
+}

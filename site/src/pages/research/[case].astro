@@ -1,0 +1,14 @@
+---
+import { revenueFor } from '../../lib/revenue';
+import Base from '../../layouts/Base.astro';
+import DecisionNav from '../../components/DecisionNav.astro';
+import ExpectationLab from '../../components/ExpectationLab.astro';
+import { loadOutlook, loadCase, loadRevenueMechanisms } from '../../lib/load-outlook';
+export function getStaticPaths() { return loadOutlook().cases.map(sample => ({ params: { case: sample.id }, props: { sample } })); }
+const { sample } = Astro.props;
+const doc = loadCase(sample.slug);
+const revenue = revenueFor(loadRevenueMechanisms().companies, sample.ticker);
+const labels = ['卡点','迁移','公司','现金','市场预期','反证'];
+const sections = labels.map(label => ({ label, section: doc.sections.find(s => s.title.startsWith(label)) }));
+---
+<Base title={sample.title} active="/evidence/" wide><div class="decision"><p class="source-note"><a href="/">全局判断</a> / <a href="/compare/">机会比较</a> / 贯通示范</p><header><p class="kicker">{sample.mechanism} / {sample.ticker} / {sample.constraint}</p><h1>{sample.title}</h1><p>{sample.conclusion}</p></header><DecisionNav active="/evidence/" /><nav class="case-chain" aria-label="贯通研究六环节">{sections.map(({label,section},i) => <a href={section ? `#${section.id}` : '#case-source'}><small>0{i+1}</small>{label}</a>)}</nav><aside class="decision-note" data-case-revenue><strong>收入驱动与重复收费机制</strong><p>{revenue.mechanism}</p><p class="source-note">{revenue.boundary} · 2026-11-24补充解释，原研究与价格日期见下文。<a href="/reviews/2026-11-24-revenue-mechanism-integration/">规则与来源 →</a></p></aside><div class="case-body"><article class="prose" data-case-body data-research-body set:html={doc.html.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/,'')} />{sample.id !== 'delivery' && <ExpectationLab />}<div class="support-links" id="case-source"><a href={`/reviews/${sample.slug}/`}>带日期的研究原文</a><a href={`/c/${sample.constraint}/`}>卡点档案</a><a href={`/targets/#${sample.ticker}`}>证券载体与准入</a><a href="/evidence/#maturity">成熟度与缺项</a></div></div></div></Base>

@@ -1,0 +1,1099 @@
+
+> ai-industry-chain-research-site@0.1.0 test
+> node --experimental-strip-types --test tests/*.test.mjs
+
+TAP version 13
+# Subtest: 审核索引：专项命名的原始整档审核保留原日期、原文和范围
+ok 1 - 审核索引：专项命名的原始整档审核保留原日期、原文和范围
+  ---
+  duration_ms: 17.907125
+  type: 'test'
+  ...
+# Subtest: 审核索引：执行completed和摘要中的通过字样均不授予整档通过
+ok 2 - 审核索引：执行completed和摘要中的通过字样均不授予整档通过
+  ---
+  duration_ms: 8.936459
+  type: 'test'
+  ...
+# Subtest: 审核索引：缺文件、越界路径和其他卡点审核不能生成原审
+ok 3 - 审核索引：缺文件、越界路径和其他卡点审核不能生成原审
+  ---
+  duration_ms: 11.641833
+  type: 'test'
+  ...
+# Subtest: 审核索引：缺索引时继续读取既有按编号命名的审核，缺记录保持未知
+ok 4 - 审核索引：缺索引时继续读取既有按编号命名的审核，缺记录保持未知
+  ---
+  duration_ms: 9.877167
+  type: 'test'
+  ...
+# Subtest: 审核日期：正文资料日期不冒充原审日期，生成索引不默认授予B档通过
+ok 5 - 审核日期：正文资料日期不冒充原审日期，生成索引不默认授予B档通过
+  ---
+  duration_ms: 5.806333
+  type: 'test'
+  ...
+# Subtest: 真实审核索引：60档显式处置，34份原审与26份待补分别统计
+ok 6 - 真实审核索引：60档显式处置，34份原审与26份待补分别统计
+  ---
+  duration_ms: 1814.035042
+  type: 'test'
+  ...
+# Subtest: 当前补审：哈希匹配、后续变更、错误对象与重复索引不授予历史通过
+ok 7 - 当前补审：哈希匹配、后续变更、错误对象与重复索引不授予历史通过
+  ---
+  duration_ms: 44.44625
+  type: 'test'
+  ...
+# Subtest: 当前补审采用6份整改v2及2份阶段v3，26份仍有保留且不授予历史通过
+ok 8 - 当前补审采用6份整改v2及2份阶段v3，26份仍有保留且不授予历史通过
+  ---
+  duration_ms: 1542.060584
+  type: 'test'
+  ...
+# Subtest: 2027摘要保留日期、证据链接和反证，独立于原卡点阶段
+ok 9 - 2027摘要保留日期、证据链接和反证，独立于原卡点阶段
+  ---
+  duration_ms: 13.441833
+  type: 'test'
+  ...
+# Subtest: 有效内容可增减页，不把八页硬编码到渲染模型
+ok 10 - 有效内容可增减页，不把八页硬编码到渲染模型
+  ---
+  duration_ms: 2.639791
+  type: 'test'
+  ...
+# Subtest: 缺日期、空文、重复或无效标识明确失败
+ok 11 - 缺日期、空文、重复或无效标识明确失败
+  ---
+  duration_ms: 1.858
+  type: 'test'
+  ...
+# Subtest: guide classifies only the 17 evidenced tickers, supports mixed mechanisms and exact matching
+ok 12 - guide classifies only the 17 evidenced tickers, supports mixed mechanisms and exact matching
+  ---
+  duration_ms: 9.041792
+  type: 'test'
+  ...
+# Subtest: guide preserves unknowns and rejects unsafe local source paths
+ok 13 - guide preserves unknowns and rejects unsafe local source paths
+  ---
+  duration_ms: 0.521625
+  type: 'test'
+  ...
+# Subtest: missing guide/model or incomplete scenario does not invent a company price
+ok 14 - missing guide/model or incomplete scenario does not invent a company price
+  ---
+  duration_ms: 2.558375
+  type: 'test'
+  ...
+# Subtest: latest values retain exact archived dates and calculations in authored reading order
+ok 15 - latest values retain exact archived dates and calculations in authored reading order
+  ---
+  duration_ms: 0.625083
+  type: 'test'
+  ...
+# Subtest: company filters intersect and distinguish unclassified from non-recurring
+ok 16 - company filters intersect and distinguish unclassified from non-recurring
+  ---
+  duration_ms: 0.1145
+  type: 'test'
+  ...
+# Subtest: V5图片清单拒绝路径注入、重复、缺字段与不完整手机配对
+ok 17 - V5图片清单拒绝路径注入、重复、缺字段与不完整手机配对
+  ---
+  duration_ms: 20.615583
+  type: 'test'
+  ...
+# Subtest: 总览与手机完整覆盖84项，与固定版次快照一致
+ok 18 - 总览与手机完整覆盖84项，与固定版次快照一致
+  ---
+  duration_ms: 20.809792
+  type: 'test'
+  ...
+# Subtest: V3保留，三个版本不争用阅读页地址
+ok 19 - V3保留，三个版本不争用阅读页地址
+  ---
+  duration_ms: 10.167916
+  type: 'test'
+  ...
+# Subtest: 最新复盘：同日优先上一次引用链的链尾，日期优先于链尾
+ok 20 - 最新复盘：同日优先上一次引用链的链尾，日期优先于链尾
+  ---
+  duration_ms: 16.99975
+  type: 'test'
+  ...
+# Subtest: 最新复盘：无法区分链尾时回退 slug 降序，包括循环引用
+ok 21 - 最新复盘：无法区分链尾时回退 slug 降序，包括循环引用
+  ---
+  duration_ms: 3.603583
+  type: 'test'
+  ...
+# Subtest: 最新复盘：质量与否定各自跳过空解析结果，缺节或全部为空时容错
+ok 22 - 最新复盘：质量与否定各自跳过空解析结果，缺节或全部为空时容错
+  ---
+  duration_ms: 9.200667
+  type: 'test'
+  ...
+# Subtest: 否定节：无列表时逐个非空段落解析，保留段内换行并去掉首尾空白
+ok 23 - 否定节：无列表时逐个非空段落解析，保留段内换行并去掉首尾空白
+  ---
+  duration_ms: 0.136625
+  type: 'test'
+  ...
+# Subtest: 真实仓库：历史否定记录保留，质量与反证读取最新有内容的复盘
+ok 24 - 真实仓库：历史否定记录保留，质量与反证读取最新有内容的复盘
+  ---
+  duration_ms: 0.185208
+  type: 'test'
+  ...
+# Subtest: F5：C09 Hanmi 仅归韩国，交易所名称不能成为美股 ticker
+ok 25 - F5：C09 Hanmi 仅归韩国，交易所名称不能成为美股 ticker
+  ---
+  duration_ms: 0.055583
+  type: 'test'
+  ...
+# Subtest: F5：C11 台积电同时归台湾与美国，ticker 不含 TWSE
+ok 26 - F5：C11 台积电同时归台湾与美国，ticker 不含 TWSE
+  ---
+  duration_ms: 0.093708
+  type: 'test'
+  ...
+# Subtest: F5：代码形态优先，交易所兜底，双上市与未知市场保留
+ok 27 - F5：代码形态优先，交易所兜底，双上市与未知市场保留
+  ---
+  duration_ms: 0.877958
+  type: 'test'
+  ...
+# Subtest: 真实仓库：档案数等于 constraints/C*.md 文件数
+ok 28 - 真实仓库：档案数等于 constraints/C*.md 文件数
+  ---
+  duration_ms: 0.401
+  type: 'test'
+  ...
+# Subtest: 真实仓库：C12 stage 为 S3，durability 为 3
+ok 29 - 真实仓库：C12 stage 为 S3，durability 为 3
+  ---
+  duration_ms: 0.2615
+  type: 'test'
+  ...
+# Subtest: 真实仓库：C16 highPurity 含 ASML
+ok 30 - 真实仓库：C16 highPurity 含 ASML
+  ---
+  duration_ms: 0.0835
+  type: 'test'
+  ...
+# Subtest: 真实仓库：登记表数量跟随实际 C 行且不少于 82，D01—D06 单独作为需求指标
+ok 31 - 真实仓库：登记表数量跟随实际 C 行且不少于 82，D01—D06 单独作为需求指标
+  ---
+  duration_ms: 0.455625
+  type: 'test'
+  ...
+# Subtest: C12 兼容审核后的 H3/列表拿租者，保留中、中、低与审核结论
+ok 32 - C12 兼容审核后的 H3/列表拿租者，保留中、中、低与审核结论
+  ---
+  duration_ms: 0.059667
+  type: 'test'
+  ...
+# Subtest: B 级简档保留未核实状态，不编造持久性与缓解区间
+ok 33 - B 级简档保留未核实状态，不编造持久性与缓解区间
+  ---
+  duration_ms: 0.075334
+  type: 'test'
+  ...
+# Subtest: 完全缺字段的档案与缺目录快照可以解析
+ok 34 - 完全缺字段的档案与缺目录快照可以解析
+  ---
+  duration_ms: 1.727625
+  type: 'test'
+  ...
+# Subtest: 不把登记假设覆盖到档案阶段
+ok 35 - 不把登记假设覆盖到档案阶段
+  ---
+  duration_ms: 1.968625
+  type: 'test'
+  ...
+# Subtest: 市场映射覆盖规定后缀，区分日本字母数字代码与美国
+ok 36 - 市场映射覆盖规定后缀，区分日本字母数字代码与美国
+  ---
+  duration_ms: 0.224292
+  type: 'test'
+  ...
+# Subtest: 业务与集团评级取第一个评级，在 note 保留限定原文
+ok 37 - 业务与集团评级取第一个评级，在 note 保留限定原文
+  ---
+  duration_ms: 0.3165
+  type: 'test'
+  ...
+# Subtest: F1：首评级不受后续最高修饰影响，C05 与 C12 均无高纯度
+ok 38 - F1：首评级不受后续最高修饰影响，C05 与 C12 均无高纯度
+  ---
+  duration_ms: 0.063667
+  type: 'test'
+  ...
+# Subtest: F2：垄断与寡头优先于短缺，其余类型保留其他
+ok 39 - F2：垄断与寡头优先于短缺，其余类型保留其他
+  ---
+  duration_ms: 0.125
+  type: 'test'
+  ...
+# Subtest: F3/F4：PHASE 第一行优先，登记假设计数只含未建档项
+ok 40 - F3/F4：PHASE 第一行优先，登记假设计数只含未建档项
+  ---
+  duration_ms: 7.440416
+  type: 'test'
+  ...
+# Subtest: Markdown 表格正确处理转义竖线；忽略代码块中的登记行
+ok 41 - Markdown 表格正确处理转义竖线；忽略代码块中的登记行
+  ---
+  duration_ms: 0.139375
+  type: 'test'
+  ...
+# Subtest: H2 目录有唯一锚点，正文标题对应同一锚点
+ok 42 - H2 目录有唯一锚点，正文标题对应同一锚点
+  ---
+  duration_ms: 0.321083
+  type: 'test'
+  ...
+# Subtest: 相对 Markdown 链接转为站内路由，中文 slug 保留
+ok 43 - 相对 Markdown 链接转为站内路由，中文 slug 保留
+  ---
+  duration_ms: 0.270917
+  type: 'test'
+  ...
+# Subtest: 研究正文的公司链接可点击并保留公司文件名和章节锚点
+ok 44 - 研究正文的公司链接可点击并保留公司文件名和章节锚点
+  ---
+  duration_ms: 0.667334
+  type: 'test'
+  ...
+# Subtest: 结构层、任务、设计文档、复盘与信号供 T2 直接复用
+ok 45 - 结构层、任务、设计文档、复盘与信号供 T2 直接复用
+  ---
+  duration_ms: 0.1475
+  type: 'test'
+  ...
+# Subtest: 公司身份：Nasdaq GM是市场层级，独立GM代码仍可识别
+ok 46 - 公司身份：Nasdaq GM是市场层级，独立GM代码仍可识别
+  ---
+  duration_ms: 0.048709
+  type: 'test'
+  ...
+# Subtest: 公司身份：澳洲交易所ASX不等于日月光ADR
+ok 47 - 公司身份：澳洲交易所ASX不等于日月光ADR
+  ---
+  duration_ms: 0.047542
+  type: 'test'
+  ...
+# Subtest: 公司身份：旁注中的ticker字样不能生成跨公司拿租者
+ok 48 - 公司身份：旁注中的ticker字样不能生成跨公司拿租者
+  ---
+  duration_ms: 0.064209
+  type: 'test'
+  ...
+# Subtest: 原始交易所语境在档案、演示与标的聚合一致保留
+ok 49 - 原始交易所语境在档案、演示与标的聚合一致保留
+  ---
+  duration_ms: 172.556709
+  type: 'test'
+  ...
+# Subtest: 缺市场的代码不默认美国；明确交易所和双市场载体分别保留
+ok 50 - 缺市场的代码不默认美国；明确交易所和双市场载体分别保留
+  ---
+  duration_ms: 0.942292
+  type: 'test'
+  ...
+# Subtest: 同一单元格的分号分隔载体各用自身交易所，不借用另一载体市场
+ok 51 - 同一单元格的分号分隔载体各用自身交易所，不借用另一载体市场
+  ---
+  duration_ms: 0.261084
+  type: 'test'
+  ...
+# Subtest: quarterly output covers three distinct mechanisms with partial group pricing and explicit delivery gaps
+ok 52 - quarterly output covers three distinct mechanisms with partial group pricing and explicit delivery gaps
+  ---
+  duration_ms: 0.612583
+  type: 'test'
+  ...
+# Subtest: absent, incomplete or unsupported fields stay unknown; duplicate IDs cannot inflate coverage
+ok 53 - absent, incomplete or unsupported fields stay unknown; duplicate IDs cannot inflate coverage
+  ---
+  duration_ms: 2.724833
+  type: 'test'
+  ...
+# Subtest: comparison combines mechanism, priority and case-insensitive query
+ok 54 - comparison combines mechanism, priority and case-insensitive query
+  ---
+  duration_ms: 0.238917
+  type: 'test'
+  ...
+# Subtest: reverse DCF matches perpetuity identity and invalid assumptions never produce zero
+ok 55 - reverse DCF matches perpetuity identity and invalid assumptions never produce zero
+  ---
+  duration_ms: 1.958459
+  type: 'test'
+  ...
+# Subtest: revenue column preserves old 12-column semantics and participates in comparison search
+ok 56 - revenue column preserves old 12-column semantics and participates in comparison search
+  ---
+  duration_ms: 0.738167
+  type: 'test'
+  ...
+# Subtest: 研究主线完整覆盖登记项且不引用未知编号
+ok 57 - 研究主线完整覆盖登记项且不引用未知编号
+  ---
+  duration_ms: 0.655541
+  type: 'test'
+  ...
+# Subtest: 光链每步能追溯到已建档卡点，保留 pBN 反证与空芯边界
+ok 58 - 光链每步能追溯到已建档卡点，保留 pBN 反证与空芯边界
+  ---
+  duration_ms: 0.134125
+  type: 'test'
+  ...
+# Subtest: 缺失或格式不完整的框架不虚构主线和关联
+ok 59 - 缺失或格式不完整的框架不虚构主线和关联
+  ---
+  duration_ms: 0.124542
+  type: 'test'
+  ...
+# Subtest: 公司主题来自所有关联卡点，主题与市场及搜索按 AND 匹配
+ok 60 - 公司主题来自所有关联卡点，主题与市场及搜索按 AND 匹配
+  ---
+  duration_ms: 167.628
+  type: 'test'
+  ...
+# Subtest: 子环节示例严格绑定具名美股业务，不从整份 C31 档案泛化
+ok 61 - 子环节示例严格绑定具名美股业务，不从整份 C31 档案泛化
+  ---
+  duration_ms: 206.913875
+  type: 'test'
+  ...
+# Subtest: 框架表格为每个单元格保留对应字段名，多表之间重新映射
+ok 62 - 框架表格为每个单元格保留对应字段名，多表之间重新映射
+  ---
+  duration_ms: 1701.513209
+  type: 'test'
+  ...
+# Subtest: 框架列标签正确转义并保留链接，其他文档不改变表格属性
+ok 63 - 框架列标签正确转义并保留链接，其他文档不改变表格属性
+  ---
+  duration_ms: 2.280666
+  type: 'test'
+  ...
+# Subtest: 现金表完整数值作为不可拆分单元，保留原始符号与精度
+ok 64 - 现金表完整数值作为不可拆分单元，保留原始符号与精度
+  ---
+  duration_ms: 4.618375
+  type: 'test'
+  ...
+# Subtest: 空项、日期、范围、错误分组与解释文字继续允许换行
+ok 65 - 空项、日期、范围、错误分组与解释文字继续允许换行
+  ---
+  duration_ms: 1.65275
+  type: 'test'
+  ...
+# Subtest: P13：最新同日分批扫描合并面板和复核事项，保留互相矛盾的证据
+ok 66 - P13：最新同日分批扫描合并面板和复核事项，保留互相矛盾的证据
+  ---
+  duration_ms: 29.645167
+  type: 'test'
+  ...
+# Subtest: P13：同日批次不受历史变化流四份上限截断，缺面板不回填旧周
+ok 67 - P13：同日批次不受历史变化流四份上限截断，缺面板不回填旧周
+  ---
+  duration_ms: 29.287208
+  type: 'test'
+  ...
+# Subtest: 当前指标统计包含无面板与未知状态，不沿用历史复盘读数
+ok 68 - 当前指标统计包含无面板与未知状态，不沿用历史复盘读数
+  ---
+  duration_ms: 29.311709
+  type: 'test'
+  ...
+# Subtest: 当前状态：缺少正文或分节时显示未知，不推断没有变化
+ok 69 - 当前状态：缺少正文或分节时显示未知，不推断没有变化
+  ---
+  duration_ms: 9.009959
+  type: 'test'
+  ...
+# Subtest: 当前状态：围栏中的标题不是分节，来源链接使用信号文件位置
+ok 70 - 当前状态：围栏中的标题不是分节，来源链接使用信号文件位置
+  ---
+  duration_ms: 1.40475
+  type: 'test'
+  ...
+# Subtest: 真实库：共用状态来源、九卡六字段及22家公司清单覆盖一致
+ok 71 - 真实库：共用状态来源、九卡六字段及22家公司清单覆盖一致
+  ---
+  duration_ms: 1887.304292
+  type: 'test'
+  ...
+# Subtest: P15：实际分布覆盖17层84唯一项与60档案，主线没有遗漏
+ok 72 - P15：实际分布覆盖17层84唯一项与60档案，主线没有遗漏
+  ---
+  duration_ms: 1711.403833
+  type: 'test'
+  ...
+# Subtest: P15：空库只保留结构索引，不伪造文件、条目或来源
+ok 73 - P15：空库只保留结构索引，不伪造文件、条目或来源
+  ---
+  duration_ms: 1.440333
+  type: 'test'
+  ...
+# Subtest: P15：缺字段、不认识的层与无档案候选均显式保留
+ok 74 - P15：缺字段、不认识的层与无档案候选均显式保留
+  ---
+  duration_ms: 1.585458
+  type: 'test'
+  ...
+# Subtest: P15：档案缺标签回退登记值，主题重复ID不重复计数
+ok 75 - P15：档案缺标签回退登记值，主题重复ID不重复计数
+  ---
+  duration_ms: 12.346083
+  type: 'test'
+  ...
+# Subtest: P15：汇报多张表格重置字段标签，保留转义与来源链接
+ok 76 - P15：汇报多张表格重置字段标签，保留转义与来源链接
+  ---
+  duration_ms: 3.16175
+  type: 'test'
+  ...
+# Subtest: P16：全景后84卡点，17层、60档案和24候选分别保留
+ok 77 - P16：全景后84卡点，17层、60档案和24候选分别保留
+  ---
+  duration_ms: 1752.919041
+  type: 'test'
+  ...
+# Subtest: P16：阶段完整原文保留，向S3迁移不自动确认为S3
+ok 78 - P16：阶段完整原文保留，向S3迁移不自动确认为S3
+  ---
+  duration_ms: 1472.989125
+  type: 'test'
+  ...
+# Subtest: P16：公司表说明行不当公司，未上市与缺代码的真实公司不丢
+ok 79 - P16：公司表说明行不当公司，未上市与缺代码的真实公司不丢
+  ---
+  duration_ms: 907.014917
+  type: 'test'
+  ...
+# Subtest: P16：候选公司不拆括号内市场，原母公司/私有说明留在注释
+ok 80 - P16：候选公司不拆括号内市场，原母公司/私有说明留在注释
+  ---
+  duration_ms: 623.911708
+  type: 'test'
+  ...
+# Subtest: P16：空库和缺字段不伪造公司、阶段或独立验证条件
+ok 81 - P16：空库和缺字段不伪造公司、阶段或独立验证条件
+  ---
+  duration_ms: 1.561708
+  type: 'test'
+  ...
+# Subtest: P16：编号深链接、非法哈希、首尾翻页和键盘映射
+ok 82 - P16：编号深链接、非法哈希、首尾翻页和键盘映射
+  ---
+  duration_ms: 0.110042
+  type: 'test'
+  ...
+# Subtest: P5：只有五类全文正文豁免；列表、侧栏、属性与跨标签禁词仍失败
+ok 83 - P5：只有五类全文正文豁免；列表、侧栏、属性与跨标签禁词仍失败
+  ---
+  duration_ms: 3.413125
+  type: 'test'
+  ...
+# Subtest: P5：展示改词保留数字、限定词、链接与全文，扫描器能独立捕获遗漏
+ok 84 - P5：展示改词保留数字、限定词、链接与全文，扫描器能独立捕获遗漏
+  ---
+  duration_ms: 0.748791
+  type: 'test'
+  ...
+# Subtest: P5：静态托管真实 301、参数保留、文件 HEAD 与非法路径
+ok 85 - P5：静态托管真实 301、参数保留、文件 HEAD 与非法路径
+  ---
+  duration_ms: 10.702417
+  type: 'test'
+  ...
+# Subtest: P6：C49 合并字段按公司和载体隔离准入
+ok 86 - P6：C49 合并字段按公司和载体隔离准入
+  ---
+  duration_ms: 2.587041
+  type: 'test'
+  ...
+# Subtest: P6：C30 中际旭创 A/H 准入分别判定
+ok 87 - P6：C30 中际旭创 A/H 准入分别判定
+  ---
+  duration_ms: 0.394125
+  type: 'test'
+  ...
+# Subtest: P6：OTC 的带日期确认仅适用于自身，非法日期不豁免
+ok 88 - P6：OTC 的带日期确认仅适用于自身，非法日期不豁免
+  ---
+  duration_ms: 0.541834
+  type: 'test'
+  ...
+# Subtest: P6：整格已确认仍报 OTC 真冲突，单格多冲突只计一次
+ok 89 - P6：整格已确认仍报 OTC 真冲突，单格多冲突只计一次
+  ---
+  duration_ms: 0.416791
+  type: 'test'
+  ...
+# Subtest: all valued companies and cases have explicit mechanisms, not sector inheritance
+ok 90 - all valued companies and cases have explicit mechanisms, not sector inheritance
+  ---
+  duration_ms: 1.508459
+  type: 'test'
+  ...
+# Subtest: missing, partial, duplicate and unsafe source values cannot imply recurring revenue
+ok 91 - missing, partial, duplicate and unsafe source values cannot imply recurring revenue
+  ---
+  duration_ms: 0.980959
+  type: 'test'
+  ...
+# Subtest: 关系解析保留未知，去重关联并拒绝无效和重复记录
+ok 92 - 关系解析保留未知，去重关联并拒绝无效和重复记录
+  ---
+  duration_ms: 1.115125
+  type: 'test'
+  ...
+# Subtest: 关系补充层不改变阶段、评级、准入、审核或原扫描结果
+ok 93 - 关系补充层不改变阶段、评级、准入、审核或原扫描结果
+  ---
+  duration_ms: 2767.194708
+  type: 'test'
+  ...
+# Subtest: 真实关系覆盖全部九类线索，未知与归属边界显式保留
+ok 94 - 真实关系覆盖全部九类线索，未知与归属边界显式保留
+  ---
+  duration_ms: 685.931208
+  type: 'test'
+  ...
+# Subtest: P2：筛选 AND、姓名/代码搜索和缺字段退回
+ok 95 - P2：筛选 AND、姓名/代码搜索和缺字段退回
+  ---
+  duration_ms: 5.253958
+  type: 'test'
+  ...
+# Subtest: P2：同代码双市场、注册普通股与 OTC 不混淆
+ok 96 - P2：同代码双市场、注册普通股与 OTC 不混淆
+  ---
+  duration_ms: 0.30225
+  type: 'test'
+  ...
+# Subtest: P4：按原始载体格计冲突，准入覆写不能掩盖冲突；缺格仍审计台湾本地
+ok 97 - P4：按原始载体格计冲突，准入覆写不能掩盖冲突；缺格仍审计台湾本地
+  ---
+  duration_ms: 1.546625
+  type: 'test'
+  ...
+# Subtest: P4：过期提示含合成跨年日期、10 天边界、未知及未来日期
+ok 98 - P4：过期提示含合成跨年日期、10 天边界、未知及未来日期
+  ---
+  duration_ms: 0.129792
+  type: 'test'
+  ...
+# Subtest: P4：节点季度偏差对提前、延后、缺实际同等保留，条件逐字保留
+ok 99 - P4：节点季度偏差对提前、延后、缺实际同等保留，条件逐字保留
+  ---
+  duration_ms: 7.348
+  type: 'test'
+  ...
+# Subtest: T4：对象属性取主属性，状态取正文首枚举，保留证据原文
+ok 100 - T4：对象属性取主属性，状态取正文首枚举，保留证据原文
+  ---
+  duration_ms: 2.192625
+  type: 'test'
+  ...
+# Subtest: T4：缺字段与空字段退回未填，未评估定价为 null，缺节点为空
+ok 101 - T4：缺字段与空字段退回未填，未评估定价为 null，缺节点为空
+  ---
+  duration_ms: 6.771833
+  type: 'test'
+  ...
+# Subtest: T4：六列与九列登记表兼容，三维状态不改前六列
+ok 102 - T4：六列与九列登记表兼容，三维状态不改前六列
+  ---
+  duration_ms: 0.515083
+  type: 'test'
+  ...
+# Subtest: T4：空章节及缺登记章节均保留十七层，map 无 C 行仍可关联
+ok 103 - T4：空章节及缺登记章节均保留十七层，map 无 C 行仍可关联
+  ---
+  duration_ms: 6.107083
+  type: 'test'
+  ...
+# Subtest: T4：档案三维状态优先，档案缺项回退登记值
+ok 104 - T4：档案三维状态优先，档案缺项回退登记值
+  ---
+  duration_ms: 2.671541
+  type: 'test'
+  ...
+# Subtest: T4：六属性符号与缺属性时的旧类型符号
+ok 105 - T4：六属性符号与缺属性时的旧类型符号
+  ---
+  duration_ms: 0.186291
+  type: 'test'
+  ...
+# Subtest: T4：六节点解析三种状态，空格回退且不会误取后续表格
+ok 106 - T4：六节点解析三种状态，空格回退且不会误取后续表格
+  ---
+  duration_ms: 0.322167
+  type: 'test'
+  ...
+# Subtest: T4：拿租者第六列及旧五列表/H3 列表均兼容
+ok 107 - T4：拿租者第六列及旧五列表/H3 列表均兼容
+  ---
+  duration_ms: 0.34125
+  type: 'test'
+  ...
+# Subtest: T4：扫描清单十列与旧八列位置正确，最后两列缺失不猜测
+ok 108 - T4：扫描清单十列与旧八列位置正确，最后两列缺失不猜测
+  ---
+  duration_ms: 0.268417
+  type: 'test'
+  ...
+# Subtest: T4：本周面板支持十类标题、列表项、多行与缺段
+ok 109 - T4：本周面板支持十类标题、列表项、多行与缺段
+  ---
+  duration_ms: 2.153958
+  type: 'test'
+  ...
+# Subtest: T4：最新扫描日期/文件名排序，旧面板不填入新扫描，账本独立
+ok 110 - T4：最新扫描日期/文件名排序，旧面板不填入新扫描，账本独立
+  ---
+  duration_ms: 7.288
+  type: 'test'
+  ...
+# Subtest: T4：面板固定十卡，状态别名与未知分别计数，不把未填算成未取
+ok 111 - T4：面板固定十卡，状态别名与未知分别计数，不把未填算成未取
+  ---
+  duration_ms: 0.861458
+  type: 'test'
+  ...
+# Subtest: T4：质量与否定假说各取最近含相应段落的复盘，缺单元格不抛错
+ok 112 - T4：质量与否定假说各取最近含相应段落的复盘，缺单元格不抛错
+  ---
+  duration_ms: 9.570125
+  type: 'test'
+  ...
+# Subtest: T4：真实 C43 使用技术升级口径，A 级字段及实际扫描行数可读
+ok 113 - T4：真实 C43 使用技术升级口径，A 级字段及实际扫描行数可读
+  ---
+  duration_ms: 36.272291
+  type: 'test'
+  ...
+# Subtest: T4：390px 单列阅读与主题色复用的静态布局约束
+ok 114 - T4：390px 单列阅读与主题色复用的静态布局约束
+  ---
+  duration_ms: 0.402084
+  type: 'test'
+  ...
+# Subtest: T5：季度工具与既有编号一致，非法季度返回 null
+ok 115 - T5：季度工具与既有编号一致，非法季度返回 null
+  ---
+  duration_ms: 0.884875
+  type: 'test'
+  ...
+# Subtest: T5：合法历程、首行不详、末行至今与来源链接，支持任意标题层级
+ok 116 - T5：合法历程、首行不详、末行至今与来源链接，支持任意标题层级
+  ---
+  duration_ms: 3.8225
+  type: 'test'
+  ...
+# Subtest: T5：缺节为空且不误取其他表或代码块，parseConstraint 接入
+ok 117 - T5：缺节为空且不误取其他表或代码块，parseConstraint 接入
+  ---
+  duration_ms: 8.573917
+  type: 'test'
+  ...
+# Subtest: T5：非法季度、特殊端点位置、倒序与非法阶段只丢弃本行并警告文件名
+ok 118 - T5：非法季度、特殊端点位置、倒序与非法阶段只丢弃本行并警告文件名
+  ---
+  duration_ms: 0.981708
+  type: 'test'
+  ...
+# Subtest: T5：观察窗区间、单季度、未知、不适用与维持优先于 S 码
+ok 119 - T5：观察窗区间、单季度、未知、不适用与维持优先于 S 码
+  ---
+  duration_ms: 1.405792
+  type: 'test'
+  ...
+# Subtest: T5：观察窗部分非法仍保留原文与触发条件，不降级成单季度
+ok 120 - T5：观察窗部分非法仍保留原文与触发条件，不降级成单季度
+  ---
+  duration_ms: 0.466417
+  type: 'test'
+  ...
+# Subtest: P15：产业汇报标题、十节结构、文首日期与证据边界
+ok 121 - P15：产业汇报标题、十节结构、文首日期与证据边界
+  ---
+  duration_ms: 1.919667
+  type: 'test'
+  ...
+# Subtest: T6：BRIEF 按 H2 分节、代码伪标题忽略、表格仅去标签且不改措辞
+ok 122 - T6：BRIEF 按 H2 分节、代码伪标题忽略、表格仅去标签且不改措辞
+  ---
+  duration_ms: 0.572792
+  type: 'test'
+  ...
+# Subtest: T6：缺 BRIEF/watchlist 容错，根文件与 docs 快照均接入
+ok 123 - T6：缺 BRIEF/watchlist 容错，根文件与 docs 快照均接入
+  ---
+  duration_ms: 13.356417
+  type: 'test'
+  ...
+# Subtest: T6：真实 watchlist 九行、链接 ID/名称与完整论点/阶段保留
+ok 124 - T6：真实 watchlist 九行、链接 ID/名称与完整论点/阶段保留
+  ---
+  duration_ms: 0.897167
+  type: 'test'
+  ...
+# Subtest: T6：watchlist 缺列/空列退回未填，ID 来自链接文字而非目标路径
+ok 125 - T6：watchlist 缺列/空列退回未填，ID 来自链接文字而非目标路径
+  ---
+  duration_ms: 0.248917
+  type: 'test'
+  ...
+# Subtest: T6：watchlist Markdown 链接、转义竖线、标签与强调正确转为纯文本
+ok 126 - T6：watchlist Markdown 链接、转义竖线、标签与强调正确转为纯文本
+  ---
+  duration_ms: 0.223875
+  type: 'test'
+  ...
+# Subtest: T6：briefKpis 所有数值等于知识库计数，级别不混入 D 指标
+ok 127 - T6：briefKpis 所有数值等于知识库计数，级别不混入 D 指标
+  ---
+  duration_ms: 0.688917
+  type: 'test'
+  ...
+# Subtest: T6：空知识库 KPI 为零与未填，不拿固定结构层数伪造文件计数
+ok 128 - T6：空知识库 KPI 为零与未填，不拿固定结构层数伪造文件计数
+  ---
+  duration_ms: 3.217792
+  type: 'test'
+  ...
+# Subtest: T7：真实档案美股代码与顺序，重复代码去重
+ok 129 - T7：真实档案美股代码与顺序，重复代码去重
+  ---
+  duration_ms: 1.603333
+  type: 'test'
+  ...
+# Subtest: T7：两字母代码须明确标注美国市场，交易所缩写始终排除
+ok 130 - T7：两字母代码须明确标注美国市场，交易所缩写始终排除
+  ---
+  duration_ms: 0.502
+  type: 'test'
+  ...
+# Subtest: T7：美股必须取原单元格，排除后缀、交易所、单字母与来源链接代码
+ok 131 - T7：美股必须取原单元格，排除后缀、交易所、单字母与来源链接代码
+  ---
+  duration_ms: 2.926125
+  type: 'test'
+  ...
+# Subtest: T7：合成快照的重要程度、缓解起点倒序、ID 顺序与长期停留
+ok 132 - T7：合成快照的重要程度、缓解起点倒序、ID 顺序与长期停留
+  ---
+  duration_ms: 11.493625
+  type: 'test'
+  ...
+# Subtest: T7：接下来表复用视图，未知窗口不猜日期，无美股展示前两家公司
+ok 133 - T7：接下来表复用视图，未知窗口不猜日期，无美股展示前两家公司
+  ---
+  duration_ms: 11.023584
+  type: 'test'
+  ...
+# Subtest: 汇报依据去掉字段前缀与证据标签，空表提示随拿租者数据修复自动消失
+ok 134 - 汇报依据去掉字段前缀与证据标签，空表提示随拿租者数据修复自动消失
+  ---
+  duration_ms: 10.05075
+  type: 'test'
+  ...
+# [T8] 忽略非法市场映射行
+# [T8] 02.md：忽略缺少说明的卡点条目
+# [T8] ：忽略缺少说明的卡点条目
+# [T8] 扫描日期非法，已忽略
+# T8 实际值：公司 22 / why 98（去重 84） / 扫描 136 / 候选 19
+# Subtest: P2：前缀载体语法保留档案主载体与全部次载体
+ok 135 - P2：前缀载体语法保留档案主载体与全部次载体
+  ---
+  duration_ms: 38.05575
+  type: 'test'
+  ...
+# Subtest: T8 company：结构字段、首条论点、去重 URL 与渲染兼容
+ok 136 - T8 company：结构字段、首条论点、去重 URL 与渲染兼容
+  ---
+  duration_ms: 0.696334
+  type: 'test'
+  ...
+# Subtest: T8 company：全角、双括号、多载体与无后缀旧 H1
+ok 137 - T8 company：全角、双括号、多载体与无后缀旧 H1
+  ---
+  duration_ms: 5.465292
+  type: 'test'
+  ...
+# Subtest: T8 company：缺字段、非法日期与畸形表不借其他日期
+ok 138 - T8 company：缺字段、非法日期与畸形表不借其他日期
+  ---
+  duration_ms: 1.621417
+  type: 'test'
+  ...
+# Subtest: T8 markets：解析标签、后缀、状态；缺失和坏表为空
+ok 139 - T8 markets：解析标签、后缀、状态；缺失和坏表为空
+  ---
+  duration_ms: 0.740917
+  type: 'test'
+  ...
+# Subtest: T8 access：五条硬规则与带日期的确认句
+ok 140 - T8 access：五条硬规则与带日期的确认句
+  ---
+  duration_ms: 2.684584
+  type: 'test'
+  ...
+# Subtest: T8 markets：合成后缀规则来自快照且互不污染
+ok 141 - T8 markets：合成后缀规则来自快照且互不污染
+  ---
+  duration_ms: 11.536917
+  type: 'test'
+  ...
+# Subtest: T8 map：定位、两种条目与去链接迁移首条
+ok 142 - T8 map：定位、两种条目与去链接迁移首条
+  ---
+  duration_ms: 0.880708
+  type: 'test'
+  ...
+# Subtest: T8 supply：首段优先，括注分号不拆，缺失与畸形保留
+ok 143 - T8 supply：首段优先，括注分号不拆，缺失与畸形保留
+  ---
+  duration_ms: 9.560375
+  type: 'test'
+  ...
+# Subtest: T8 source：两段、三段、链接括注、去重及非法日期
+ok 144 - T8 source：两段、三段、链接括注、去重及非法日期
+  ---
+  duration_ms: 0.811292
+  type: 'test'
+  ...
+# Subtest: T8 scan：候选、立即复核、多 cid、指标截断后仍取完整来源
+ok 145 - T8 scan：候选、立即复核、多 cid、指标截断后仍取完整来源
+  ---
+  duration_ms: 1.097958
+  type: 'test'
+  ...
+# Subtest: T8 kb：只取最近四份扫描，包含窗口内档案和公司变更
+ok 146 - T8 kb：只取最近四份扫描，包含窗口内档案和公司变更
+  ---
+  duration_ms: 8.175333
+  type: 'test'
+  ...
+# Subtest: T8 candidate / glossary：表头映射、链接与缺失字段容错
+ok 147 - T8 candidate / glossary：表头映射、链接与缺失字段容错
+  ---
+  duration_ms: 2.917959
+  type: 'test'
+  ...
+# Subtest: T8 evidence：五类标签且其余内容 HTML 转义，stripEvidence 不改
+ok 148 - T8 evidence：五类标签且其余内容 HTML 转义，stripEvidence 不改
+  ---
+  duration_ms: 0.303125
+  type: 'test'
+  ...
+# Subtest: T8 真实库：22 公司、17 map、至少 84 why、两扫描至少 50 条、19 候选
+ok 149 - T8 真实库：22 公司、17 map、至少 84 why、两扫描至少 50 条、19 候选
+  ---
+  duration_ms: 163.921417
+  type: 'test'
+  ...
+# Subtest: T8 快照：七格计数
+ok 150 - T8 快照：七格计数
+  ---
+  duration_ms: 155.712542
+  type: 'test'
+  ...
+# Subtest: T8 快照：各级代表与无美股回退
+ok 151 - T8 快照：各级代表与无美股回退
+  ---
+  duration_ms: 149.851041
+  type: 'test'
+  ...
+# Subtest: T8 快照：高亮集合
+ok 152 - T8 快照：高亮集合
+  ---
+  duration_ms: 0.245333
+  type: 'test'
+  ...
+# Subtest: T8 快照：五卡成员 ID 与顺序
+ok 153 - T8 快照：五卡成员 ID 与顺序
+  ---
+  duration_ms: 1.568625
+  type: 'test'
+  ...
+# Subtest: T8：五卡互斥且加待证实等于登记；评估条目不是新登记编号
+ok 154 - T8：五卡互斥且加待证实等于登记；评估条目不是新登记编号
+  ---
+  duration_ms: 2.245459
+  type: 'test'
+  ...
+# Subtest: T8：默认美股含 ADR 至少 90 卡、主卡点与去重载体完整、ETF 不建卡
+ok 155 - T8：默认美股含 ADR 至少 90 卡、主卡点与去重载体完整、ETF 不建卡
+  ---
+  duration_ms: 3.24825
+  type: 'test'
+  ...
+# Subtest: T8：台湾本地恒暂不交易，OTC 与港股无有效带日期确认恒待确认
+ok 156 - T8：台湾本地恒暂不交易，OTC 与港股无有效带日期确认恒待确认
+  ---
+  duration_ms: 0.655792
+  type: 'test'
+  ...
+# Subtest: T8：三处当前共用 currentBinding；代表不取登记及台湾本地
+ok 157 - T8：三处当前共用 currentBinding；代表不取登记及台湾本地
+  ---
+  duration_ms: 121.716583
+  type: 'test'
+  ...
+# Subtest: T8：映射复用、C63 唯一归人才、17 环节和账本由输入派生
+ok 158 - T8：映射复用、C63 唯一归人才、17 环节和账本由输入派生
+  ---
+  duration_ms: 169.59575
+  type: 'test'
+  ...
+# Subtest: T8：代表纯度、重要性、挂卡数、字母排序和无美股回退
+ok 159 - T8：代表纯度、重要性、挂卡数、字母排序和无美股回退
+  ---
+  duration_ms: 2.906542
+  type: 'test'
+  ...
+# Subtest: T8：高亮、位置、紧张起点与末段起点不借标注日
+ok 160 - T8：高亮、位置、紧张起点与末段起点不借标注日
+  ---
+  duration_ms: 0.53
+  type: 'test'
+  ...
+# Subtest: T8：共享代码传递合并、主卡点纯度排序、原始论点及主行准入优先
+ok 161 - T8：共享代码传递合并、主卡点纯度排序、原始论点及主行准入优先
+  ---
+  duration_ms: 2.855209
+  type: 'test'
+  ...
+# Subtest: T8：轮动互斥优先级、未知窗口只计数、长期停留不重复
+ok 162 - T8：轮动互斥优先级、未知窗口只计数、长期停留不重复
+  ---
+  duration_ms: 2.541833
+  type: 'test'
+  ...
+# Subtest: T8：扫描日期 10 天边界、变化流 28 天边界及保留展开数据
+ok 163 - T8：扫描日期 10 天边界、变化流 28 天边界及保留展开数据
+  ---
+  duration_ms: 3.104667
+  type: 'test'
+  ...
+# Subtest: T8：预测账本五类、日期与季度到期、有效阶段转移及季度偏差
+ok 164 - T8：预测账本五类、日期与季度到期、有效阶段转移及季度偏差
+  ---
+  duration_ms: 1.851458
+  type: 'test'
+  ...
+# Subtest: T8：合成空库、缺字段容错且冻结输入不被修改
+ok 165 - T8：合成空库、缺字段容错且冻结输入不被修改
+  ---
+  duration_ms: 4.942792
+  type: 'test'
+  ...
+# Subtest: P5：候选供需段不触发高亮，确认段与缺字段分别判断
+ok 166 - P5：候选供需段不触发高亮，确认段与缺字段分别判断
+  ---
+  duration_ms: 0.237875
+  type: 'test'
+  ...
+# Subtest: T5：asOfQuarter 仅取知识库最近日期，缺失或非法不猜当前季度
+ok 167 - T5：asOfQuarter 仅取知识库最近日期，缺失或非法不猜当前季度
+  ---
+  duration_ms: 6.898958
+  type: 'test'
+  ...
+# Subtest: T5：timelineRows 三种 kind、历史未知起点、当前段、观察窗、缓解与日期节点
+ok 168 - T5：timelineRows 三种 kind、历史未知起点、当前段、观察窗、缓解与日期节点
+  ---
+  duration_ms: 4.040583
+  type: 'test'
+  ...
+# Subtest: T5：缺标注日期不伪造当前段，超轴裁切且所有登记项恰好归组一次
+ok 169 - T5：缺标注日期不伪造当前段，超轴裁切且所有登记项恰好归组一次
+  ---
+  duration_ms: 7.956834
+  type: 'test'
+  ...
+# Subtest: T5：当前只取档案 S2/S3 且紧张；技术垄断长期停留分列而不重复计数
+ok 170 - T5：当前只取档案 S2/S3 且紧张；技术垄断长期停留分列而不重复计数
+  ---
+  duration_ms: 12.966125
+  type: 'test'
+  ...
+# Subtest: T5：接下来含 S0/S1 与未来六季度边界，C 级登记 S0/S1 只入附录
+ok 171 - T5：接下来含 S0/S1 与未来六季度边界，C 级登记 S0/S1 只入附录
+  ---
+  duration_ms: 8.735833
+  type: 'test'
+  ...
+# Subtest: T5：预计供给响应只取下一阶段 S4，按起点排序，未知稳定置后
+ok 172 - T5：预计供给响应只取下一阶段 S4，按起点排序，未知稳定置后
+  ---
+  duration_ms: 5.86825
+  type: 'test'
+  ...
+# Subtest: 缓解窗口由标注季度计算，跨年、单季度与边界精确
+ok 173 - 缓解窗口由标注季度计算，跨年、单季度与边界精确
+  ---
+  duration_ms: 0.152167
+  type: 'test'
+  ...
+# Subtest: 标注日期不能被较晚的变更日志日期替代
+ok 174 - 标注日期不能被较晚的变更日志日期替代
+  ---
+  duration_ms: 0.3215
+  type: 'test'
+  ...
+# Subtest: 迁移六层顺序、人才归属与不重复分配
+ok 175 - 迁移六层顺序、人才归属与不重复分配
+  ---
+  duration_ms: 0.228041
+  type: 'test'
+  ...
+# Subtest: Phase 第 4/8 节原文、任务倒序、可选公司目录与空字段
+ok 176 - Phase 第 4/8 节原文、任务倒序、可选公司目录与空字段
+  ---
+  duration_ms: 5.115417
+  type: 'test'
+  ...
+# Subtest: A/B/C/D 完成度与审核分母来自档案实际审核
+ok 177 - A/B/C/D 完成度与审核分母来自档案实际审核
+  ---
+  duration_ms: 1.364375
+  type: 'test'
+  ...
+# Subtest: F6：最近变更按字符截取前 100 字，直达变更日志且不修改原文
+ok 178 - F6：最近变更按字符截取前 100 字，直达变更日志且不修改原文
+  ---
+  duration_ms: 1.563625
+  type: 'test'
+  ...
+# Subtest: 加粗日期日志不丢失；最近 30 条按日期倒序并有卡点来源
+ok 179 - 加粗日期日志不丢失；最近 30 条按日期倒序并有卡点来源
+  ---
+  duration_ms: 4.470625
+  type: 'test'
+  ...
+# Subtest: check-dist 独立发现所有源页面，缺页 CLI 退出码为 1
+ok 180 - check-dist 独立发现所有源页面，缺页 CLI 退出码为 1
+  ---
+  duration_ms: 113.445291
+  type: 'test'
+  ...
+1..180
+# tests 180
+# suites 0
+# pass 180
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 5302.691042

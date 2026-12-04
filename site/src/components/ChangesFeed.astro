@@ -1,0 +1,73 @@
+---
+import EvidenceText from './EvidenceText.astro';
+import { loadKnowledgeBase } from '../lib/load';
+import type { KnowledgeBase } from '../lib/kb';
+import { changesFeed, staleness } from '../lib/views';
+interface Props { kb?: KnowledgeBase; today?: string }
+const kb = Astro.props.kb ?? loadKnowledgeBase();
+const today = Astro.props.today ?? new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' });
+const feed = changesFeed(kb, 28);
+const freshness = staleness(kb, today);
+const sourceHref = (source: string) => {
+  if (/^https?:\/\//.test(source)) return source;
+  const constraint = source.match(/^constraints\/(C\d+)[^/]*\.md$/);
+  if (constraint) return `/c/${constraint[1]}/`;
+  const document = source.match(/^(companies|signals|reviews)\/([^/]+)\.md$/);
+  return document ? `/${document[1]}/${document[2]}/` : null;
+};
+const subject = (item: typeof feed[number]) => {
+  const companySlug = item.source.match(/^companies\/([^/]+)\.md$/)?.[1];
+  const company = kb.companies.find((c) => c.slug === companySlug);
+  if (company) return { label: company.tickers.find((t) => t.primary)?.ticker ?? company.tickers[0]?.ticker ?? company.name, href: `/companies/${company.slug}/` };
+  const id = item.cid.match(/^C\d+$/)?.[0];
+  if (id) return { label: id, href: `/c/${id}/` };
+  return { label: item.cid || '全库', href: kb.latestScan ? `/signals/${kb.latestScan.slug}/` : '/panel/#panel-sources' };
+};
+---
+<section class="panel changes-feed" aria-labelledby="changes-heading" data-changes-feed data-scan-date={freshness.date ?? ''}>
+  <div class="changes-heading"><h2 id="changes-heading">本周变化</h2><span class="source-note">28 天窗口 · 共 {feed.length} 条</span></div>
+  <p class="source-note">最近扫描：<time>{freshness.date ?? '未知'}</time> · 窗口以最近扫描日回看，包含此后的档案变更。圆点表示上次访问后新。</p>
+  <p class="notice stale-notice" data-staleness hidden={!freshness.stale}>{freshness.stale ? `本周扫描未更新（${freshness.days} 天）` : ''}</p>
+  {!freshness.date && <p class="notice">扫描新鲜度：未知</p>}
+  {['preview', 'rest'].map((part) => {
+    const items = part === 'preview' ? feed.slice(0, 10) : feed.slice(10);
+    const rows = <ol class="feed-list" start={part === 'preview' ? 1 : 11}>{items.map((item) => {
+      const target = subject(item), href = sourceHref(item.source);
+      const scan = kb.signals.find((s) => s.date === item.date && s.slug.includes('scan'));
+      return <li data-feed-item data-change-date={item.date}>
+        <div class="feed-meta"><time datetime={item.date}>{item.date}</time><span aria-hidden="true">·</span><a class="ticker" href={target.href}>{target.label}</a><span class="new-dot" data-new-dot hidden role="img" aria-label="上次访问后新" title="上次访问后新">●</span><span class="feed-category">{item.category === '候选' ? '阶段变动候选' : item.category}</span></div>
+        {/* Scan wording refers to unverified product prices; keep that qualification and the source. */}
+        <p class="feed-body"><EvidenceText text={item.text.replace(/涨幅/g, '价格上升幅度')} /></p>
+        <div class="feed-source">{href ? <a href={href}>来源{item.sourceDate !== '未填' ? ` · ${item.sourceDate}` : ''}</a> : scan ? <a href={`/signals/${scan.slug}/`}>扫描原文 · 来源未填</a> : <span>来源未填</span>}<span>主张性质：{item.claim || '未填'}</span></div>
+      </li>;
+    })}</ol>;
+    return part === 'preview' ? rows : items.length > 0 && <details class="feed-rest"><summary>展开其余 {items.length} 条</summary>{rows}</details>;
+  })}
+  {!feed.length && <p class="empty-state">{freshness.date ? '窗口内暂无变化' : '未知'}</p>}
+</section>
+<script is:inline>
+  (() => {
+    const feed = document.querySelector('[data-changes-feed]');
+    if (!feed) return;
+    // Update stale static builds on each visit, using the same China calendar-day rule.
+    const scan = Date.parse(feed.dataset.scanDate + 'T00:00:00Z');
+    const today = new Date().toLocaleDateString('en-CA', { timeZone: 'Asia/Shanghai' });
+    const days = Math.max(0, Math.floor((Date.parse(today + 'T00:00:00Z') - scan) / 86400000));
+    const notice = feed.querySelector('[data-staleness]');
+    if (Number.isFinite(days)) {
+      notice.hidden = days <= 10;
+      notice.textContent = days > 10 ? `本周扫描未更新（${days} 天）` : '';
+    }
+    try {
+      const key = 'kb-panel-read-at';
+      const stored = localStorage.getItem(key);
+      const previous = stored ? Date.parse(stored) : NaN;
+      for (const item of feed.querySelectorAll('[data-change-date]')) {
+        // Source dates have day precision: never invent intra-day update times.
+        const changed = Date.parse(item.dataset.changeDate + 'T00:00:00+08:00');
+        item.querySelector('[data-new-dot]').hidden = !(Number.isFinite(previous) && changed > previous);
+      }
+      localStorage.setItem(key, new Date().toISOString());
+    } catch { /* Reading and expansion work when browser storage is unavailable. */ }
+  })();
+</script>

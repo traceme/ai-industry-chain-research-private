@@ -1,0 +1,101 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/SNPS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "十月资本事项",
+        "1,735,000",
+        "2027年1月5日"
+      ],
+      "sha256": "c800a4e4f14025cf44794ce47e994967856dcaf048db327f56fefc374fb540e3"
+    },
+    {
+      "route": "/companies/VST/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "十月资本事项",
+        "2027年9月29日",
+        "0.875"
+      ],
+      "sha256": "2614aa1773f374a425540c593ce619e24f7eda63b030bd3694abd39369161c43"
+    },
+    {
+      "route": "/companies/WULF/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "扩建融资尚待落实",
+        "信用证需求"
+      ],
+      "sha256": "98976e9389f9184104342e0669e16cac8f893363d6758f83c1d52df24b8084cf"
+    },
+    {
+      "route": "/reviews/2026-10-16-p13-acceptance-gaps/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第一百零一批",
+        "ASR付款"
+      ],
+      "sha256": "b45865e9f092238f0931189c7dfb5a2bc9caef22cadb9e2db2749e843c95c86e"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第一百零一批"
+      ],
+      "sha256": "affdb02c3bf38ed88ba3bb313b7479e4a1060de7f128b18d8c58f2e6de073936"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第一百零一批"
+      ],
+      "sha256": "af928dfe460739d0dd00f36d4ef63d2e0a8e0da6e3b8a37103eb65fbd94f064d"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第一百零一批"
+      ],
+      "sha256": "1952c87c8a93ae0094f7cb2ebd39ffab4cabc138214babcd48af25ad77ef13ca"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本周"
+      ],
+      "sha256": "19d3db62f13bc9f525189c0494f34af6b5e7ef222f15f16c8a03258b6763d9e9"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    }
+  ]
+}

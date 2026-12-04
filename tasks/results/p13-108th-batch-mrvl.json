@@ -1,0 +1,149 @@
+{
+  "date": "2026-10-16",
+  "sources": [
+    {
+      "name": "Polariton公告",
+      "url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+      "publicationDate": "2026-04-22",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch108-polariton-reader.txt",
+      "sha256": "d66b6ad2649c9c849149ba08817d32fbb8e9e4da1a7d2a4a1420b2f87e22d597",
+      "note": "发行人/申报人一手；同份申报的不同呈现不增独立来源"
+    },
+    {
+      "name": "卖方顾问项目记录",
+      "url": "https://kpmg.com/ch/en/services/deal-advisory/mergers-acquisitions.html",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch108-kpmg-reader.txt",
+      "sha256": "e5107b2f53add96edf58b321fa916b43a0a1c0ba9b306b47d352e16800a3ed7d",
+      "note": "官网滚动项目页，仅项目月份为2026-04，页面发布日期未知"
+    },
+    {
+      "name": "基金持仓申报",
+      "url": "https://www.sec.gov/Archives/edgar/data/720318/000003540226005591/xslFormNPORT-P_X01/primary_doc.xml",
+      "publicationDate": "2026-08-24",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch108-fund-escrow-reader.txt",
+      "sha256": "2eadaf77cff1f3ae9451846699549ddb7f11630d1681ace32236d191c35e4d73",
+      "note": "发行人/申报人一手；同份申报的不同呈现不增独立来源"
+    },
+    {
+      "name": "同份申报原XML读取",
+      "url": "https://www.sec.gov/Archives/edgar/data/720318/000003540226005591/primary_doc.xml",
+      "publicationDate": "2026-08-24",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch108-fund-raw-reader.txt",
+      "sha256": "d2377a2625150e78d572fc6c18f1cc1c1492a56bf7fd604f76d111691b021e30",
+      "note": "发行人/申报人一手；同份申报的不同呈现不增独立来源"
+    },
+    {
+      "name": "申报目录",
+      "url": "https://www.sec.gov/Archives/edgar/data/720318/000003540226005591/0000035402-26-005591-index.html",
+      "publicationDate": "2026-08-24",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch108-fund-index-reader.txt",
+      "sha256": "253fb6fe0d80909381a94ac9444d6036b3b44d6a83a373dd0ce8759eb5f1f963",
+      "note": "发行人/申报人一手；同份申报的不同呈现不增独立来源"
+    },
+    {
+      "name": "Marvell半年报既有原件",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf",
+      "publicationDate": "2026-08-28",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch52-q2.pdf",
+      "sha256": "f83d2076858ae2c3a9d265860c7903bf56eb12a807abcac291fe6e958ac32720",
+      "note": "发行人/申报人一手；同份申报的不同呈现不增独立来源"
+    }
+  ],
+  "polariton": {
+    "announcementDate": "2026-04-22",
+    "financialTermsExplicitlyUndisclosed": true,
+    "sellerAdvisor": "KPMG",
+    "advisorProjectMonth": "2026-04",
+    "identicalToUnnamedImmaterialAcquisitionVerified": false,
+    "cashConsiderationObtained": false
+  },
+  "fund": {
+    "registrant": "Variable Insurance Products Fund IV",
+    "series": "VIP Technology Portfolio",
+    "seriesId": "S000007755",
+    "periodEnd": "2026-06-30",
+    "filed": "2026-08-24",
+    "items": [
+      {
+        "description": "HOLDBACK ADJUSTMENT ESCROW LINE PP",
+        "internalIdentifier": "MDW588000",
+        "reportedBalance": "115728",
+        "reportedUnits": "Number of shares",
+        "valueUSD": "3471.84",
+        "restrictedSecurity": true,
+        "fairValueLevel": 3,
+        "cashReceipt": false
+      },
+      {
+        "description": "SHAREHOLDER REPRESENTATIVE ESCROW LINE PP",
+        "internalIdentifier": "MDW587000",
+        "reportedBalance": "115728",
+        "reportedUnits": "Number of shares",
+        "valueUSD": "1.16",
+        "restrictedSecurity": true,
+        "fairValueLevel": 3,
+        "cashReceipt": false
+      },
+      {
+        "description": "CVR (MILESTONE 1) 02/03/2029 PP",
+        "internalIdentifier": "MDW589000",
+        "reportedBalance": "115728",
+        "reportedUnits": "Number of shares",
+        "valueUSD": "601785.60",
+        "restrictedSecurity": true,
+        "fairValueLevel": 3,
+        "cashReceipt": false
+      },
+      {
+        "description": "CVR (MILESTONE 2) 02/03/2029 PP",
+        "internalIdentifier": "MDW590000",
+        "reportedBalance": "115728",
+        "reportedUnits": "Number of shares",
+        "valueUSD": "337925.76",
+        "restrictedSecurity": true,
+        "fairValueLevel": 3,
+        "cashReceipt": false
+      },
+      {
+        "description": "CVR (MILESTONE 3) 02/03/2029 PP",
+        "internalIdentifier": "MDW591000",
+        "reportedBalance": "115728",
+        "reportedUnits": "Number of shares",
+        "valueUSD": "71751.36",
+        "restrictedSecurity": true,
+        "fairValueLevel": 3,
+        "cashReceipt": false
+      }
+    ],
+    "escrowValueUSD": "3473.00",
+    "contingentRightsValueUSD": "1011462.72",
+    "holdbackReleaseCashObtained": false,
+    "independentOfMarvellFiling": true,
+    "notFiveIndependentSources": true
+  },
+  "cashBridge": {
+    "originalResidualUSDmillion": "22.5",
+    "measurementAdjustmentUSDmillion": "3.7",
+    "revisedResidualUSDmillion": "26.2",
+    "resolved": false
+  },
+  "nextAction": "转查该基金保留款结算/分配记录与相应交易明细；后续持仓估值下降或归零也不能单独证明收款。Polariton须实际对价或付款披露，不由剩余差额倒推。",
+  "limits": [
+    "基金账面估值不是买方已付款或卖方已收款",
+    "五项重复的115728记账余额不可加总成MRVL普通股或推算原股东持股比例",
+    "CVR名称内日期仅作原文标签，不证明现金到期日或与所有卖方条款一致",
+    "基金与Penguin的资产确认政策、报告日期不同，不用一方未确认推另一方价值为零",
+    "公开顾问交易记录证明参与及交易线索，不证明付款金额",
+    "产品实绩、正常化FCFF、完整EV仍未齐"
+  ],
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

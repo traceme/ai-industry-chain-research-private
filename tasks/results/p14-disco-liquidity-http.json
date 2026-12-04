@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T07:08:24.908198+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "179c2b1124de26707108ca71b3917d6f841f24b1d9cbba28063b15b540d85c6f"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "8959de948fa7f4fb61a78924dea799ad21f585b70f65b79a2c634565d9e90076"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9d4a0dbf3b23d1d00b60485abb070dcc889213d2aa611165f8adf345f90db3e5"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "862ca0f78caa605daebe400607c961c6421717b6c1dcbc60c11787e260b686bd"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "71608bb152c5fe76e5f2eb62de91d2f272c2f79a3dc8904b5ef35ec5b816ee5b"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "95d32879cdc455a651a9994803992a62d99c4d5ec09f390a6000e238c8687d47"
+    },
+    {
+      "route": "/companies/6146-T/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "5cecdb041545eae3a58205cddf7d10b4864e88486667a8b77a10d3ea507241fa"
+    },
+    {
+      "route": "/reviews/2026-10-19-disco-cash-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "18a527365fc092f63245f83363cc7b2ca3c6e8abb30b0455cfa65c81d9e9e633"
+    },
+    {
+      "route": "/reviews/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "0931713816529bf08714a36368586435376156fac9f1f0ed396b298507b13ad8"
+    },
+    {
+      "route": "/reviews/2026-10-19-disco-liquidity-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b96d695bec19d6bff6dab5cf0bcc9bddcdc3f6e1136f7e4bdf275235d99730ff"
+    }
+  ],
+  "tables": 4,
+  "numericCellsMatched": 30,
+  "modelMillionToReportBillionConversionVerified": true,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "actualCashMinimumOrCurrentFairValueClaimed": false,
+  "projectPlanUsedAsCurrentPayable": false,
+  "actualSolvencyOrValueChangeClaimed": false
+}

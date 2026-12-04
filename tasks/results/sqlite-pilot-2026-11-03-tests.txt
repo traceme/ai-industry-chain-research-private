@@ -1,0 +1,28 @@
+test_audit_verdict_and_current_hash_preserved (test_research_db.ResearchDbTest.test_audit_verdict_and_current_hash_preserved) ... ok
+test_cache_archive_status_not_retrieval_success (test_research_db.ResearchDbTest.test_cache_archive_status_not_retrieval_success) ... ok
+test_childress_null_lower_bound_and_windows (test_research_db.ResearchDbTest.test_childress_null_lower_bound_and_windows) ... ok
+test_childress_revision_time_and_registered_boundary (test_research_db.ResearchDbTest.test_childress_revision_time_and_registered_boundary) ... ok
+test_cli_smoke (test_research_db.ResearchDbTest.test_cli_smoke) ... ok
+test_complete_roundtrip_and_integrity (test_research_db.ResearchDbTest.test_complete_roundtrip_and_integrity) ... ok
+test_delete_and_rebuild_same_logical_content (test_research_db.ResearchDbTest.test_delete_and_rebuild_same_logical_content) ... ok
+test_duplicate_keys_and_path_escape_rejected (test_research_db.ResearchDbTest.test_duplicate_keys_and_path_escape_rejected) ... ok
+test_duplicate_scan_id_rejected (test_research_db.ResearchDbTest.test_duplicate_scan_id_rejected) ... ok
+test_foreign_keys_and_unique_keys (test_research_db.ResearchDbTest.test_foreign_keys_and_unique_keys) ... ok
+test_frozen_window_cannot_be_rewritten (test_research_db.ResearchDbTest.test_frozen_window_cannot_be_rewritten) ... ok
+test_latest_statuses_are_preserved (test_research_db.ResearchDbTest.test_latest_statuses_are_preserved) ... ok
+test_no_overwrite_of_unrelated_files_or_database (test_research_db.ResearchDbTest.test_no_overwrite_of_unrelated_files_or_database) ... ok
+test_output_symlink_rejected (test_research_db.ResearchDbTest.test_output_symlink_rejected) ... ok
+test_read_only_connection_rejects_write (test_research_db.ResearchDbTest.test_read_only_connection_rejects_write) ... ok
+test_review_date_does_not_overwrite_old_observation (test_research_db.ResearchDbTest.test_review_date_does_not_overwrite_old_observation) ... ok
+test_revision_parent_cannot_be_lost (test_research_db.ResearchDbTest.test_revision_parent_cannot_be_lost) ... ok
+test_scan_asof_no_future_backfill (test_research_db.ResearchDbTest.test_scan_asof_no_future_backfill) ... ok
+test_sources_do_not_invent_independent_confirmations (test_research_db.ResearchDbTest.test_sources_do_not_invent_independent_confirmations) ... ok
+test_stale_inputs_detected_and_failed_build_preserves_database (test_research_db.ResearchDbTest.test_stale_inputs_detected_and_failed_build_preserves_database) ... ok
+test_text_change_is_not_new_evidence_count (test_research_db.ResearchDbTest.test_text_change_is_not_new_evidence_count) ... ok
+test_unknown_cannot_be_zeroed (test_research_db.ResearchDbTest.test_unknown_cannot_be_zeroed) ... ok
+test_verify_detects_unknown_and_review_state_corruption (test_research_db.ResearchDbTest.test_verify_detects_unknown_and_review_state_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 23 tests in 1.934s
+
+OK

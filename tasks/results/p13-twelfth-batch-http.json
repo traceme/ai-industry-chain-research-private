@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "288ef0c7eb7ee2eecd5bd60c94c9fb9eda375ab8a33626ae67894bdca077f84a"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "a243a4c8f579e7f24ff30ba98a6ebd30b0cc547fa15fff969a01ff95bce66f2b"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十二批更新",
+      "termFound": true,
+      "sha256": "91fd800000ecf45c12b209332e74f9da1cdc58b540ee794e2591c8448b725e8b"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "11c40014b78ee1849cd534904777c94eadeb47dd8cec72b731053b7c85d69dbc"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "1548a0e967e7c45a39f70071120efb92eee49ab00bc14d7f4bdeaa7eb5702f08"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计63行",
+      "termFound": true,
+      "sha256": "e57801da2312548f69806e6d6eb5540432be84275a2fea0fdd50bc70381766f6"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十二批：光互联",
+      "termFound": true,
+      "sha256": "5073afd6ba38a7063f0025563a47e14fae1f02d2bebf87612117c081c203df6a"
+    },
+    {
+      "route": "/c/C33/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "CoreWeave客户自述及NVIDIA后续量产声明",
+      "termFound": true,
+      "sha256": "d92941dff7e399468d05d34eb905f07aadeb385cddf88a27d8dc4204af5bc516"
+    },
+    {
+      "route": "/c/C39/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "光互联部署补核",
+      "termFound": true,
+      "sha256": "99dee6a6d5423787d727c993342d669be8b8b1fe576f4c6c3101606a6a4012c9"
+    },
+    {
+      "route": "/c/C40/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "光互联部署补核",
+      "termFound": true,
+      "sha256": "1da757b9c7321d30b3257de141276bcec15145b58c61a50934b85d78fb4c0b84"
+    },
+    {
+      "route": "/signals/_monthly-revenue/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "台湾供应链月营收核验",
+      "termFound": true,
+      "sha256": "3c2bef10257d56de0a5ed4ccc7a65e6760b66bf70fae3a94099cce32f4ce01af"
+    }
+  ]
+}

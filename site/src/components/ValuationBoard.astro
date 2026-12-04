@@ -1,0 +1,15 @@
+---
+import { loadGuide } from '../lib/load-guide';
+import { familiesFor } from '../lib/guide';
+const guide = loadGuide();
+const pct = (n: number) => `${(n * 100).toFixed(1)}%`;
+---
+<section id="company-values" class="decision-section" aria-labelledby="company-values-title" data-latest-values>
+  <div class="decision-heading"><div><p class="kicker">公司与价格</p><h2 id="company-values-title">好生意，还需要合适的价格。</h2></div><a href="/compare/us/">全部美股筛查</a></div>
+  <p>最近定向复核的{guide.values.length}家公司 · 收盘日 {guide.priceDates.join('、') || '未知'}。财务证据与价格分别标注；情景依赖现金假设，折价不是预期收益。</p>
+  {guide.values.length ? <div class="value-table table-scroll" tabindex="0" role="region" aria-label="最新公司情景比较，可横向滚动"><table><thead><tr><th>公司／研究位置</th><th>收盘</th><th>基准价值</th><th>相对基准折价</th><th>为什么研究／什么会推翻</th></tr></thead><tbody>{guide.values.map(c => {
+    const note = guide.companies.find(row => row.ticker === c.ticker)!;
+    return <tr id={`value-${c.ticker}`} data-value={c.ticker}><th scope="row"><a href={`/compare/us/#company-${c.ticker}`}>{c.ticker}</a><small>{note.status}</small><small>{familiesFor(guide, c.ticker).map(f => f.title).join('／')}</small></th><td>${c.price.toFixed(2)}<small>{c.priceDate}</small></td><td>${c.scenarios['基准'].valuePerShare.toFixed(0)}<small>研究假设</small></td><td>{pct(c.scenarios['基准'].marginToValue)}<small>{c.scenarios['基准'].marginToValue >= 0 ? '仍须验证现金' : '高于基准价值'}</small></td><td><p>{note.thesis}</p><details><summary>假设、情景与反证</summary><p>{note.reversal}</p><p>保守／基准／积极：{['保守','基准','积极'].map(s => `$${c.scenarios[s].valuePerShare.toFixed(0)}`).join(' / ')}。基准年现金${c.scenarios['基准'].cash.toFixed(2)}十亿美元；十年增长{pct(c.scenarios['基准'].growth)}、折现率{pct(c.scenarios['基准'].discount)}、永续增长{pct(c.scenarios['基准'].terminal)}。</p><p>现价要求十年增长{pct(c.requiredGrowth)}。<a href={c.source}>财报来源</a> · <a href={c.priceSource}>行情来源</a></p></details></td></tr>;
+  })}</tbody></table></div> : <p class="decision-note">暂无可配对的公司情景。缺失不记为便宜或无价值。</p>}
+  <p class="source-note">折价＝1−收盘／基准价值；现金已付息，不再重复减债，不另加全部现金。正常化与增长都是假设。{guide.review && <a href={`/reviews/${guide.review}/`}>完整现金桥、条件价格与失效条件</a>}</p>
+</section>

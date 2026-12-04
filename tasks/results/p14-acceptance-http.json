@@ -1,0 +1,49 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T03:42:54.014842+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "3953909f4f6f2da9513786b981ae7f3af375078b136e660c7efc0e852f5f677e"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "4b4f3ed06ce05350bfed4dfdd5b7634a2c3a98930a39b6a7978c6127fc4da78e"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "41ea1ad61cdc9a98fd64a84c9f4ca2e875ff2c523c16be5c43b6e3b9a6d35f85"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a0d15fe9704123ad9278441c3cf27422014acbf594e27810abb6f7cf5aa683ee"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "676859ed411686b9042a873f8a56f7628277e0672d308efb1e307f5344e4ca0d"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2d6dac3d74d4d86c4e5aef210983974cc34afa7273773275dd21fb6fb822204d"
+    }
+  ],
+  "companyRowsMatched": 22,
+  "classificationAndNextInputCellsMatched": 66,
+  "conditionalRows": 19,
+  "missingValuationRows": 3,
+  "tableCount": 5,
+  "priorPublishedStatusPreservedExactly": true,
+  "modelValuesChanged": false
+}

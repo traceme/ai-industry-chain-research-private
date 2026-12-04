@@ -1,0 +1,97 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/CAMT/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "半年现金基线与年度股数勾稽",
+        "94.746",
+        "半年现金的历史比较基线"
+      ],
+      "sha256": "5ff5613d16b99b51938954010a4f2db6d52341b688779d0056fa8b938076708e"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Camtek半年现金基线"
+      ],
+      "sha256": "5da34e1f360699a8a25029b646bf1d00fec3629a12a19b910e53714579405d50"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十四批：Camtek半年现金基线与股数"
+      ],
+      "sha256": "a79f8db4b58a6f22b0408892b6681088a0f6ea5dda78a01ea1f1aebe4a16a063"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "3bb83358bfb0a658955cde06e4a82d4c92bbd03335d6bbca71f0cf6dcf34e558"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "55bb44a7bf0e8ce326cf1c90838186e4014b009ac79ee99bbadb837231fea316"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "2fe4e245cb85acfc81b9f07fa7ee7af628650481bec00afec4e1150ff3877f91"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十四批"
+      ],
+      "sha256": "0d9578d68562a83b6cc44e285461e94f8e9dca9daf1f32ce3ef3f2dc4e76c463"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十四批：Camtek半年现金基线与股数"
+      ],
+      "sha256": "8e94bd502f8b436201ac6bbfe61eabc351603fdb8f534a0d83e507940a8f863d"
+    }
+  ]
+}

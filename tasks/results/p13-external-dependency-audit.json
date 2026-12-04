@@ -1,0 +1,732 @@
+{
+  "asOf": "2026-10-16",
+  "checkedAtUTC": "2026-10-16T14:59:06.597829+00:00",
+  "objective": "开始下一阶段的四件事,直到全部完成",
+  "contract": "tasks/prompts/p13-next-phase.md",
+  "contractSha256": "e3ed1cc972ce22ee11c9e4e2066808ba9c25dd4b100e24a28b0778112c835a9d",
+  "previousGoalTurn": "no_progress: 七个官方入口未补齐三期产品/客户验收、现金或正式新季报",
+  "currentGoalTurn": "no_progress: 全范围审阅及六个入口重核仍未取得关闭缺口的实质证据；状态同步不计研究进展",
+  "consecutiveNoMaterialProgressTurns": 3,
+  "previousAudit": "tasks/results/p13-source-dependency-recheck-after114-2.json",
+  "previousAuditSha256": "5ee5a549539e1efe040f4a76335a50bf17479280da2f7540e78b4da353c3c7b1",
+  "blockingCondition": "核心产品/客户/项目三期实绩、实际结算与完整报表字段仍未取得；未来复评尚未到期",
+  "decision": "blocked_confirmed_by_goal_tool",
+  "goalComplete": false,
+  "requirements": [
+    {
+      "id": "S1",
+      "requirement": "307项执行范围逐条判断",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S2",
+      "requirement": "234项应取尝试、证据及口径判定",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S3",
+      "requirement": "两份扫描、十类合并面板及七条触发",
+      "status": "verified",
+      "evidence": "signals/2026-10-15-scan-a.md; signals/2026-10-15-scan-b.md"
+    },
+    {
+      "id": "S4",
+      "requirement": "未知不当未触发",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "E1",
+      "requirement": "九项指标定义和三期可比核心读数",
+      "status": "incomplete",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "E2",
+      "requirement": "验证、反证处置和复核日期",
+      "status": "partial",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "F1",
+      "requirement": "22家公司最新披露/原始现金逐项核验",
+      "status": "partial",
+      "evidence": "tasks/results/p13-company-audit.json"
+    },
+    {
+      "id": "F2",
+      "requirement": "完整现金流/估值配对及适用CAP",
+      "status": "incomplete",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "F3",
+      "requirement": "ADR/载体身份、比例、流动性与纯度缺口",
+      "status": "partial",
+      "evidence": "tasks/results/p13-adr-audit.json"
+    },
+    {
+      "id": "F4",
+      "requirement": "三项既定实际复评",
+      "status": "waiting_actual_disclosure",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "P1",
+      "requirement": "T2/T5/T6旧任务关闭",
+      "status": "verified",
+      "evidence": "handoff.md"
+    },
+    {
+      "id": "P2",
+      "requirement": "状态文档与当前数据一致",
+      "status": "verified_for_current_status_publication",
+      "evidence": "tasks/results/p13-dependency-status-publication.json",
+      "limit": "仅等待状态发布，不代表全部研究验收"
+    },
+    {
+      "id": "P3",
+      "requirement": "测试、构建、内网及搜索验收",
+      "status": "verified_for_current_status_publication",
+      "evidence": "tasks/results/p13-dependency-status-publication.json",
+      "limit": "仅等待状态发布，不代表全部研究验收"
+    }
+  ],
+  "scan": {
+    "scope": 307,
+    "dueReviewed": 234,
+    "extraReviewed": 11,
+    "panelCategories": 10,
+    "triggers": 7,
+    "accepted": true,
+    "readingsComplete": false,
+    "statusCounts": {
+      "有读数": 49,
+      "部分读数": 219,
+      "本周未取": 37,
+      "季度待发布": 2
+    }
+  },
+  "cores": [
+    {
+      "id": "C20",
+      "required": "同规格交付、客户验收、复购与现金转化",
+      "missing": "三期同规格交付/验收与回款；BESI 18/15客户口径冲突",
+      "resumeAction": "核NHanced同机型合格产出及验收付款；N50实际Beta/客户资格及10月22日18/15定义更正继续",
+      "complete": false,
+      "file": "constraints/C20-advanced-packaging-equipment.md",
+      "sha256": "d43c63aec9b6a72943d0bd92ca6ed2725bab62ab9dde3184d0bc574e8a115531",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C20-advanced-packaging-equipment.md",
+        "tasks/results/p13-eighty-second-batch-besi.json",
+        "tasks/results/p13-ninety-third-batch-besi.json"
+      ]
+    },
+    {
+      "id": "C02",
+      "required": "续代量产收入、分部毛利额与回款",
+      "missing": "custom独立净收费、利润及现金；集团AI/数据中心收入混合",
+      "resumeAction": "先核同一客户续代的实际量产及分部披露；不按集团利润率摊配",
+      "complete": false,
+      "file": "constraints/C02-custom-asic.md",
+      "sha256": "0a0677694a3b03117a97c1df4948d4bae308987e1b60af41597b8471b220892a",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C02-custom-asic.md"
+      ]
+    },
+    {
+      "id": "C11",
+      "required": "节点收入组合与现金兑现、节点净价/交期",
+      "missing": "节点独立成本、净价与经济租；Q3完整投入字段",
+      "resumeAction": "Q3法说已取；核逐厂设备安装转认证/合格出货、节点净价/成本及Q3完整无形和租赁附注",
+      "complete": false,
+      "file": "constraints/C11-leading-edge-foundry.md",
+      "sha256": "c04251e1dd64520c86c70287511c3e60c959f1d22c318912fabe1f042ad7b55c",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C11-leading-edge-foundry.md",
+        "tasks/results/p13-eighty-third-batch-tsmc.json"
+      ]
+    },
+    {
+      "id": "C68",
+      "required": "剔并购有机经常收入、净续约价与现金",
+      "missing": "核心有机续费、净价及独立现金；集团类别占比不等于续费",
+      "resumeAction": "核同口径并购桥、合同账单及客户实际采用；分开CDNS与SNPS",
+      "complete": false,
+      "file": "constraints/C68-eda.md",
+      "sha256": "666abd2ba531e6d1b67c6db6deb8bd71a12dd73b79bd311ab0f7e150276bffe6",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C68-eda.md"
+      ]
+    },
+    {
+      "id": "C16",
+      "required": "验收、服务升级、预收与产品现金",
+      "missing": "当期逐台验收/回款及EUV服务拆分",
+      "resumeAction": "按部分18A层双重资格对齐固定工况、量产独立产出和实付；现有6英寸掩膜使用与未来大掩膜分列，三期核心继续",
+      "complete": false,
+      "file": "constraints/C16-euv-lithography.md",
+      "sha256": "c66ce0850825f59ca159a639f88a143b14883788f69d7166d963824fd9ba7e89",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C16-euv-lithography.md",
+        "tasks/results/p13-eighty-third-batch-tsmc.json",
+        "tasks/results/p13-ninety-seventh-batch-highna.json"
+      ]
+    },
+    {
+      "id": "C17",
+      "required": "ACTIS验收/回款及订单收入匹配",
+      "missing": "逐台验收和现金；取消额/单价已有不披露边界",
+      "resumeAction": "按三星A150及台积电/Intel具名发言核原始测试条件和型号，再查商业验收/实收；10月30日实际季报继续，会议摘要不替代当前现场评价",
+      "complete": false,
+      "file": "constraints/C17-euv-mask-inspection.md",
+      "sha256": "e47deaa36f55cc464d8fddb272fa39426ab14fd65fb8ec92f9740bcd1435ae42",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C17-euv-mask-inspection.md",
+        "tasks/results/p13-ninety-fourth-batch-actis.json"
+      ]
+    },
+    {
+      "id": "C49",
+      "required": "同电压同区域净价、交期、可取消订单和收款",
+      "missing": "三期可比净价/交期、逐台现场验收及产品现金；已取得到港/出厂测试见证，不能当最终验收或扩产投产",
+      "resumeAction": "从已读32份附件转核后续发票/留款、已签变更及逐台验收；孝星终端证据和同规格序列继续",
+      "complete": false,
+      "file": "constraints/C49-power-transformers.md",
+      "sha256": "691b5917d82ed1570ebdeee456a925bddc1660d211c41178a51dbb9fef0d8277",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C49-power-transformers.md",
+        "tasks/results/p13-eightieth-batch-hyosung.json",
+        "tasks/results/p13-103rd-batch-hd-contracts.json",
+        "tasks/results/p13-104th-batch-hd-customer.json",
+        "tasks/results/p13-105th-batch-hd-delivery.json"
+      ]
+    },
+    {
+      "id": "C52",
+      "required": "具名地点可靠MW、PPA起供、每股现金",
+      "missing": "具名PPA起供/实收、同资产正常化每股现金",
+      "resumeAction": "查具名合同与监管许可/供电节点；PJM拍卖价与PPA电价分列；VST按机组核NRC正式许可与DOE实拨",
+      "complete": false,
+      "file": "constraints/C52-power-availability-ipp.md",
+      "sha256": "4920721d19510f0d5601f4db7e4c5af138ab45d2ff0aeaa8cd6c3b149bdeecac",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C52-power-availability-ipp.md"
+      ]
+    },
+    {
+      "id": "C65",
+      "required": "分批验收、租金实收、剩余建设资本、索取权",
+      "missing": "逐厅验收/租金实收、含装修未付的完整项目剩余现金与资本顺位",
+      "resumeAction": "优先核10月PPA及信用支持全文、金额/付款起点和2027-03-31融资条件；核37百万代付所形成贷款的后续回收。继续核永久CPCN/ESA及两类Rate45豁免、MISO51293/51404与FSA实付、Ellendale期限及各站址验收/租金",
+      "complete": false,
+      "file": "constraints/C65-power-ready-campuses.md",
+      "sha256": "4ef395305dcdf640a606c41419838da24573c55a6ec15b74e13757800178bd3a",
+      "evidence": [
+        "signals/_evidence-series.md",
+        "constraints/C65-power-ready-campuses.md",
+        "tasks/results/p13-eighty-first-batch-wulf.json",
+        "tasks/results/p13-eighty-sixth-batch-apld.json",
+        "tasks/results/p13-ninety-eighth-batch-apld.json",
+        "tasks/results/p13-110th-batch-apld.json",
+        "tasks/results/p13-111th-batch-apld.json",
+        "tasks/results/p13-112th-batch-apld.json",
+        "tasks/results/p13-113th-batch-apld.json"
+      ]
+    }
+  ],
+  "companies": [
+    {
+      "ticker": "2330-TW",
+      "currentStatus": "半年完整投入/租赁、Q3实付息税及法说厂区/成本边界已补；Q3完整投入、节点独立利润、正常化FCFF/当前EV仍缺",
+      "missing": "Q3完整投入、正常化现金及节点利润",
+      "resumeAction": "Q3法说厂区/成本已补，继续核完整无形/租赁投入、维护资本及节点独立现金",
+      "complete": false,
+      "file": "companies/2330-TW.md",
+      "sha256": "ccd4252a5d54db05b315484d07297db838a4fc605485aba0323d1ba1c1a92887",
+      "evidence": [
+        "companies/2330-TW.md",
+        "tasks/results/p13-fifty-fourth-batch-tsmc.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-eighty-third-batch-tsmc.json"
+      ]
+    },
+    {
+      "ticker": "267260-KS",
+      "currentStatus": "五年现金、外部合同/客户首付及客户到港/测试见证已核，付款附件32份已读（含476页OCR）；最终验收、后续实收、三期净价/交期及正常化FCFF/完整EV仍缺",
+      "missing": "产品纯度、正常化现金与完整EV",
+      "resumeAction": "核后续发票/留款、已签变更及逐台现场验收；付款期间差异和18,291美元方案差额待核，正常化现金/资本桥继续",
+      "complete": false,
+      "file": "companies/267260-KS.md",
+      "sha256": "5b1d00c97cebed6c4aec2053e4bf0ea4e0010118c62b02aa87d7eee51a43afeb",
+      "evidence": [
+        "companies/267260-KS.md",
+        "tasks/results/p13-forty-eighth-batch-hd-electric.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-102nd-batch-hd-history.json",
+        "tasks/results/p13-103rd-batch-hd-contracts.json",
+        "tasks/results/p13-104th-batch-hd-customer.json",
+        "tasks/results/p13-105th-batch-hd-delivery.json"
+      ]
+    },
+    {
+      "ticker": "298040-KS",
+      "currentStatus": "租赁负债变动已勾稽、付款/利息及资产质押已分列；简报现金流经济调节、全部租赁现金、金融资产可用性、分部差额与正常化估值仍缺",
+      "missing": "简报现金流经济调节、流动金融资产可用性、分部差额与正常化估值",
+      "resumeAction": "继续核62.5调节与金融资产品种/转列；按账面价值核质押对应及解除条件，核年度租赁现金总额范围与半年费用现金拆分，再统一EV/FCFF租赁处理；合同验收付款继续",
+      "complete": false,
+      "file": "companies/298040-KS.md",
+      "sha256": "35783dc05fb82fa3f68c526231fb8b1b6bb0b4306a65dae2c2526a8e7d4e6c9e",
+      "evidence": [
+        "companies/298040-KS.md",
+        "tasks/results/p13-forty-seventh-batch-hyosung.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-seventy-ninth-batch-hyosung.json",
+        "tasks/results/p13-eightieth-batch-hyosung.json",
+        "tasks/results/p13-ninety-fifth-batch-hyosung.json"
+      ]
+    },
+    {
+      "ticker": "3443-TW",
+      "currentStatus": "TTM现金税/租赁配对、许可证与产能保证金及八组条件估值已补；分部利润、正常化FCFF/完整EV及其他载体仍缺",
+      "missing": "分部利润、保证金退款/现金与完整EV",
+      "resumeAction": "核许可及产能保证金的经营用途；10月29日实际报告后更新",
+      "complete": false,
+      "file": "companies/3443-TW.md",
+      "sha256": "ad648d4f3dbac088a0962487667a5fde25e378cd18d0fb6dec413ad30e0f58c7",
+      "evidence": [
+        "companies/3443-TW.md",
+        "tasks/results/p13-fifty-sixth-batch-guc.json",
+        "tasks/results/p13-adr-audit.json"
+      ]
+    },
+    {
+      "ticker": "3661-TW",
+      "currentStatus": "GDR发行06-30与普通股交易07-07已由原公告区分；八期合计余额已勾稽，半月报字段口径、分系列/十月余额及正常化FCFF/完整EV待核；申报期限及表格字段差异已核，十月月中余额下一复核10月21日",
+      "missing": "半月报日期字段/余额确认规则、分系列/十月余额、正常化现金/EV",
+      "resumeAction": "十月月中余额于10月21日复核（若新披露提前出现则提前）；按字段含义匹配附表与MOPS，继续查07-07日期及六月/七月余额确认规则、分系列，不重复同日空查询",
+      "complete": false,
+      "file": "companies/3661-TW.md",
+      "sha256": "f28bc8cd6eb45267809fb8e5271d85b2e7d878289e807f54e8093ecb8417178e",
+      "evidence": [
+        "companies/3661-TW.md",
+        "tasks/results/p13-fifty-seventh-batch-alchip.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-seventy-eighth-batch-alchip.json",
+        "tasks/results/p13-ninety-sixth-batch-alchip.json",
+        "tasks/results/p13-ninety-ninth-batch-alchip.json"
+      ]
+    },
+    {
+      "ticker": "600089-SS",
+      "currentStatus": "电气设备半年序列、现金分类及债务/少数/永续桥已补；已识别融资租赁现金与两项EV敏感性已核，完整租赁、产品现金与正常化估值仍缺",
+      "missing": "完整租赁、产品现金、少数/永续与EV",
+      "resumeAction": "逐项对齐资本请求权、租赁付款及电气业务利润，避免集团摊配",
+      "complete": false,
+      "file": "companies/600089-SS.md",
+      "sha256": "6a11d4b50b9dece840eaa9761ff1a75675fb975384cf0cd97324cf3e73367ace",
+      "evidence": [
+        "companies/600089-SS.md",
+        "tasks/results/p13-fifty-eighth-batch-tbea.json",
+        "tasks/results/p13-adr-audit.json"
+      ]
+    },
+    {
+      "ticker": "6146-T",
+      "currentStatus": "三年现金投入、定存/租赁承诺、三期合并出货及六组条件估值已补；Q2尚未发布，TTM现金、产品核心与完整估值仍缺",
+      "missing": "TTM现金与产品核心；10月22日Q2待披露",
+      "resumeAction": "实际Q2后核资本投入与验收销售；出货不当同台验收",
+      "complete": false,
+      "file": "companies/6146-T.md",
+      "sha256": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336",
+      "evidence": [
+        "companies/6146-T.md",
+        "tasks/results/p13-fifty-fifth-batch-disco.json",
+        "tasks/results/p13-adr-audit.json"
+      ]
+    },
+    {
+      "ticker": "6920-T",
+      "currentStatus": "三季现金、三年ACTIS产品序列及PMJ客户评估摘要已补；原始测试条件、逐台验收回款、正常化FCFF及完整EV仍缺，取消额/单价披露边界保留",
+      "missing": "逐台验收/回款、正常化现金和EV",
+      "resumeAction": "按三星A150及台积电/Intel具名发言核原始测试条件和型号，再查商业验收/实收；10月30日实际季报继续，会议摘要不替代当前现场评价",
+      "complete": false,
+      "file": "companies/6920-T.md",
+      "sha256": "ce2cec331e086b7ce9dfcff8d85f780d71f295b0f14bb7f3d840d41faeaa954b",
+      "evidence": [
+        "companies/6920-T.md",
+        "tasks/results/p13-seventieth-batch-actis.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-ninety-fourth-batch-actis.json"
+      ]
+    },
+    {
+      "ticker": "APLD",
+      "currentStatus": "PF3供电前置条件、旧担保37百万代付终止及新PPA月付/融资条件已核；新信用支持金额、贷款回收、永久供电权限、实际租金与完整FCFF/EV仍缺",
+      "missing": "实际租金、剩余资本、优先索取权与EV",
+      "resumeAction": "优先核10月PPA及信用支持全文、金额/付款起点和2027-03-31融资条件；核37百万代付所形成贷款的后续回收。继续核永久CPCN/ESA及两类Rate45豁免、MISO51293/51404与FSA实付、Ellendale期限及各站址验收/租金",
+      "complete": false,
+      "file": "companies/APLD.md",
+      "sha256": "3bfa1b906527ca24b99b69b1a4e0a596aab945c5ce7a7b291edbac3c0afea0ca",
+      "evidence": [
+        "companies/APLD.md",
+        "tasks/results/p13-sixty-third-batch-apld.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-eighty-sixth-batch-apld.json",
+        "tasks/results/p13-ninety-eighth-batch-apld.json",
+        "tasks/results/p13-110th-batch-apld.json",
+        "tasks/results/p13-111th-batch-apld.json",
+        "tasks/results/p13-112th-batch-apld.json",
+        "tasks/results/p13-113th-batch-apld.json"
+      ]
+    },
+    {
+      "ticker": "ASML",
+      "currentStatus": "已补Intel部分18A层双重资格、产品出货与现有掩膜路径；四季现金及机型收入已核，TTM息税股利、完整EV/正常化FCFF及产品回款仍缺",
+      "missing": "TTM实付息税股利、完整EV及产品回款",
+      "resumeAction": "按同机型/固定工况核量产独立产出、客户实付；完整Q3附注/联营现金与研发资助、同日债务继续核，不把双重资格当High-NA独占收费权",
+      "complete": false,
+      "file": "companies/ASML.md",
+      "sha256": "5613559c75eb12d1b8571ed48bf54170324053a5e5061c71b4052101eca1e73c",
+      "evidence": [
+        "companies/ASML.md",
+        "tasks/results/p13-seventy-fifth-batch-asml.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-ninety-seventh-batch-highna.json"
+      ]
+    },
+    {
+      "ticker": "AVGO",
+      "currentStatus": "三季实付息税/保理、TTM现金、租赁税项及融资责任已核；18组条件估值已补，XPU独立现金及完整正常化估值待核",
+      "missing": "XPU独立利润/现金、完整正常化估值",
+      "resumeAction": "核客户融资担保/预付与核心产品收入、经营资金及资本成本",
+      "complete": false,
+      "file": "companies/AVGO.md",
+      "sha256": "d37c0d303fa9fdb3517d22371053b0b10ed012295e5fcf54d7df9817210f7810",
+      "evidence": [
+        "companies/AVGO.md",
+        "tasks/results/p13-fifty-first-batch-avgo.json",
+        "tasks/results/p13-adr-audit.json"
+      ]
+    },
+    {
+      "ticker": "BESI-AS",
+      "currentStatus": "三季现金、客户分类与载体样本已补；新增NHanced具名8800生产声明，验收/回款、18/15冲突、BESIY法律称谓、持续流动性及完整估值仍缺",
+      "missing": "18/15客户冲突、BESIY法律称谓、产品现金",
+      "resumeAction": "跟踪NHanced Morrisville同机型合格产出与设备实付，区分旧交付转载；继续核N50实际验收、18/15更正、有效存托协议及完整现金流/估值，10月22日实际报告后更新",
+      "complete": false,
+      "file": "companies/BESI-AS.md",
+      "sha256": "02835714d7b2b379cb8353c71187378e1c687a2da8e63877be52b0514dd739ae",
+      "evidence": [
+        "companies/BESI-AS.md",
+        "tasks/results/p13-seventy-first-batch-besi.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-eighty-second-batch-besi.json",
+        "tasks/results/p13-eighty-eighth-batch-besiy.json",
+        "tasks/results/p13-ninety-third-batch-besi.json"
+      ]
+    },
+    {
+      "ticker": "CAMT",
+      "currentStatus": "旧债剩余余额Q1转股及US GAAP/IFRS调节已核；2026完整半年现金、Q1股数/公告差异及正常化估值仍缺",
+      "missing": "2026半年完整现金、Q1股数及OCF/SBC版本差",
+      "resumeAction": "旧债Q1转股已核；转查Camtek完整现金附注、股数数量调节或正式更正，核投入/实付息税/租赁；不重复将Priortech调节附件当完整现金表",
+      "complete": false,
+      "file": "companies/CAMT.md",
+      "sha256": "fbe5a42dc756f0e82ce9b04b4f03612fafc4b454d4f35a69a0acbe8eadadffa7",
+      "evidence": [
+        "companies/CAMT.md",
+        "tasks/results/p13-seventy-fourth-batch-camt.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-eighty-ninth-batch-camt.json",
+        "tasks/results/p13-106th-batch-camt.json"
+      ]
+    },
+    {
+      "ticker": "CDNS",
+      "currentStatus": "投资资产用途/期限与半年股数桥已补；三期应收和现金桥保留，流动租赁、现金收息、正常化FCFF及有机续费仍缺",
+      "missing": "流动租赁、现金收息、正常化现金与有机续费",
+      "resumeAction": "核完整附注/合同及10月26日实际报告；非流动租赁不能从标题改类",
+      "complete": false,
+      "file": "companies/CDNS.md",
+      "sha256": "45814d2f7318d8ab5d7a2eb0259704c995766d5d22fbc4f3b2ccdffa9ccc7465",
+      "evidence": [
+        "companies/CDNS.md",
+        "tasks/results/p13-seventy-sixth-batch-cdns.json",
+        "tasks/results/p13-adr-audit.json"
+      ]
+    },
+    {
+      "ticker": "CEG",
+      "currentStatus": "已补Calpine收购前三年现金及设备预付款分类；并购差4/Q1分部差1、交割净款和完整FCFF/EV仍缺，原始税款/现金各差1保留",
+      "missing": "并购差4/Q1分部差1、交割净款与完整EV",
+      "resumeAction": "以Calpine收购前三年现金为独立历史基线，核并购后口径、设备预付款和项目现金；查实际交割结算解释4差额及新附注中的息税/租赁，保留税与现金列示差异。",
+      "complete": false,
+      "file": "companies/CEG.md",
+      "sha256": "4f5aa0f70de90a0613e8a2de30dc939b547dbde1cb7aae9edee75c0548c82fbb",
+      "evidence": [
+        "companies/CEG.md",
+        "tasks/results/p13-fifty-ninth-batch-ceg.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-ninety-second-batch-ceg.json"
+      ]
+    },
+    {
+      "ticker": "MRVL",
+      "currentStatus": "原始现金、客户权证和卖方收款已补；新增基金保留款/或有权利，Polariton未披露对价；原现金差22.5、实付息税及完整FCFF/EV仍缺",
+      "missing": "原收购现金差22.5、TTM息税、客户权证价值",
+      "resumeAction": "转查VIP Technology基金保留款分配/结算及买方分交易付款；不由持仓估值下降推收款，不将22.5差额指定为Polariton价格",
+      "complete": false,
+      "file": "companies/MRVL.md",
+      "sha256": "efac1bc0400c4b0d124bfbbb75fbbf8754cb5aabd1a07342cd675d8da5f063c6",
+      "evidence": [
+        "companies/MRVL.md",
+        "tasks/results/p13-seventy-third-batch-mrvl.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-seventy-ninth-batch-mrvl-probes.json",
+        "tasks/results/p13-eighty-seventh-batch-mrvl.json",
+        "tasks/results/p13-108th-batch-mrvl.json"
+      ]
+    },
+    {
+      "ticker": "NRG",
+      "currentStatus": "合同成本差5与营运等项反向抵销、OCF合计已勾稽；分类原因及年度税差3/2、完整FCFF/EV与PPA实收仍缺",
+      "missing": "合同成本/营运等项分类原因、年度税差3/2、完整EV/PPA现金",
+      "resumeAction": "分项抵销已核；继续查分类调节、税款定义及收购现金，不额外加减OCF",
+      "complete": false,
+      "file": "companies/NRG.md",
+      "sha256": "cc074dd3f5f0051a3fc664ae17f075aad780f3fd71343dd48b03e48583590ec1",
+      "evidence": [
+        "companies/NRG.md",
+        "tasks/results/p13-sixty-second-batch-nrg.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-eighty-fourth-batch-nrg.json"
+      ]
+    },
+    {
+      "ticker": "ONTO",
+      "currentStatus": "三季现金税/债券及Rigaku原始协议、间接持股与处置限制已核；投资后实际现金、公允价值、产品独立利润及完整估值仍缺",
+      "missing": "期后投资实际现金、公允价值、产品独立利润",
+      "resumeAction": "核Rigaku投资后实际现金/费用、公允价值与处置限制期限及豁免；10月30日选举结果发布后核董事安排，内部持有转移不当外部回款",
+      "complete": false,
+      "file": "companies/ONTO.md",
+      "sha256": "5f189e1a0692858d4333174b379516d813ebd98ee90527d896694a7936099709",
+      "evidence": [
+        "companies/ONTO.md",
+        "tasks/results/p13-fifty-third-batch-onto.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-107th-batch-onto.json"
+      ]
+    },
+    {
+      "ticker": "SNPS",
+      "currentStatus": "10月5日ASR合同已补；付款及交股、完整TTM息税、有机续费与正常化估值仍缺",
+      "missing": "完整TTM息税、有机续费及正常化估值",
+      "resumeAction": "后续实际披露核ASR付款、交股及同日股数/现金，结算期限2027-01-05；继续查FY26现金息税与Processor IP差额",
+      "complete": false,
+      "file": "companies/SNPS.md",
+      "sha256": "f4e493c083512a52cdc3c242c4431a7686e208fbb704ab1868a81ffa7382b86a",
+      "evidence": [
+        "companies/SNPS.md",
+        "tasks/results/p13-forty-fifth-batch-snps.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-ninetieth-batch-snps.json",
+        "tasks/results/p13-ninety-first-batch-snps.json",
+        "tasks/results/p13-101st-batch-capital-events.json"
+      ]
+    },
+    {
+      "ticker": "TLN",
+      "currentStatus": "三季实付息税、奖励结算及并购现金已核；期后容量收入转让/ASR改变未来现金归属，16项条件估值不含完整期后调整；PPA/租赁与当前EV待核",
+      "missing": "容量转让/ASR期后调整、PPA/租赁与EV",
+      "resumeAction": "对齐交易交割日、预收款、转让现金归属及股数",
+      "complete": false,
+      "file": "companies/TLN.md",
+      "sha256": "bc0e80b880ca40b2f44f4b134169aacd4b605165ee3fd505d7b71c96ac88cfd0",
+      "evidence": [
+        "companies/TLN.md",
+        "tasks/results/p13-sixty-first-batch-tln.json",
+        "tasks/results/p13-adr-audit.json"
+      ]
+    },
+    {
+      "ticker": "VST",
+      "currentStatus": "商品挂钩授信展期/承诺额已核；实际提款、费用、优先股结算及完整EV仍缺",
+      "missing": "完整租赁/PPA实收、融资赎回结算与EV；核电贷款实拨及实际增容许可",
+      "resumeAction": "核授信实际占用/借款基数/费用与现金；继续核A系列赎回结算、租赁/PPA实收及DOE实际拨付",
+      "complete": false,
+      "file": "companies/VST.md",
+      "sha256": "4eb4f87baaa14d92c5d744096ad939e97f8dfd98d484028bcbb9c0f4b2ac6838",
+      "evidence": [
+        "companies/VST.md",
+        "tasks/results/p13-sixtieth-batch-vst.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-eighty-fifth-batch-vst.json",
+        "tasks/results/p13-101st-batch-capital-events.json"
+      ]
+    },
+    {
+      "ticker": "WULF",
+      "currentStatus": "处置首款与项目预算已核；十月扩建融资仍为计划，尾款/装修/租金及完整资本仍缺",
+      "missing": "后两笔处置实收、装修未付/回款、完整剩余工程现金及当前资本请求权",
+      "resumeAction": "核新增授信及担保债实际签约/交割、信用证与现金抵押变化；继续核处置尾款及逐厅租金、装修和完工现金",
+      "complete": false,
+      "file": "companies/WULF.md",
+      "sha256": "4c8da923e5f3e826a64e8fd6f1e9adb82f6d9c02afe40671738eabeb0100fd5d",
+      "evidence": [
+        "companies/WULF.md",
+        "tasks/results/p13-sixty-fourth-batch-wulf.json",
+        "tasks/results/p13-adr-audit.json",
+        "tasks/results/p13-eighty-first-batch-wulf.json",
+        "tasks/results/p13-101st-batch-capital-events.json"
+      ]
+    }
+  ],
+  "externalPrerequisites": [
+    {
+      "id": "Aixtron",
+      "dates": [
+        "2026-10-29"
+      ],
+      "state": "preliminary_disclosed_full_review_incomplete",
+      "preliminaryDate": "2026-10-15",
+      "evidence": "reviews/2026-10-16-recheck-aixtron-preliminary.md"
+    },
+    {
+      "id": "WF6",
+      "dates": [
+        "2026-11-10",
+        "2026-11-12"
+      ],
+      "state": "waiting_actual_disclosure"
+    },
+    {
+      "id": "Soitec",
+      "dates": [
+        "2026-11-18"
+      ],
+      "state": "waiting_actual_disclosure",
+      "baselineEvidence": "tasks/results/p13-114th-batch-soitec.json",
+      "nextAction": "11月18日实际披露后对照FY26基线，核新CRA签约/修改、承诺量及净价、保证金应付/实收/退款与可罚没条件，并拆分光子SOI和集团范围；历史余额变化不代替现金流"
+    }
+  ],
+  "accountPrerequisite": {
+    "state": "unchanged_pending_where_applicable",
+    "source": "docs/MARKETS.md",
+    "note": "港股/OTC、英国/北欧及范围外市场按既有规则；公开来源不能证明委托人账户权限。本审计不要求扩大准入，也不阻止其他研究。"
+  },
+  "sources": [
+    {
+      "name": "guc",
+      "url": "https://www.guc-asic.com/en/investor/financial",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-3-guc.txt",
+      "sha256": "187135534d3059430887f549f19b6b31595efef378aa7ddc655fb99754c4d818",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "Reader只取得页面外壳，不能由该输出证明没有新报告；官方日历搜索显示10月29日Q3计划，既有日期未升级为实际披露。"
+    },
+    {
+      "name": "guc-calendar",
+      "url": "https://www.guc-asic.com/public/en/investor/financial?financial-tab=option2",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-3-guc-calendar.txt",
+      "sha256": "ee0f8e78a96474753803c70a1f087554540b53d405c6d3328097aead40078287",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "同样未完整返回动态日历；保留取数限制，不填现金或合同读数。"
+    },
+    {
+      "name": "tbea",
+      "url": "https://www.tbea.com/investor.html",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-3-tbea.txt",
+      "sha256": "04fdb39cea00ae15c2a13690f50b4b3390db672e425fdeefdde49fb9425c919c",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "目录列8月22日半年报及8月25日公告；未取得完整新租赁/产品现金拆分。"
+    },
+    {
+      "name": "hyosung",
+      "url": "https://www.hyosungheavyindustries.com/en/company/ir/financial/income-statement",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-3-hyosung.txt",
+      "sha256": "d989ef175b920d0ec33b0353ce9fdffb416a322c5ef877eece01de90fc1bf857",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "财务页仍为2023—2025年度损益；没有62.5差额经济解释、质押资产可用性或最新租赁现金调节。"
+    },
+    {
+      "name": "aixtron",
+      "url": "https://www.aixtron.com/en/investors",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-3-aixtron.txt",
+      "sha256": "78b414c039cfbe0b010e0db02adb544172aabfff116dee21d09146c4b5b4ff39",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "正式Q3仍列10月29日；10月15日初步披露已入库，不替代光电分项实际复评。"
+    },
+    {
+      "name": "soitec",
+      "url": "https://www.soitec.com/home/investors",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-3-soitec.txt",
+      "sha256": "f4b9bb18b293532fe200d164274dd642f5dfb745e6edea9ad3f1e0422a2570d4",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "H1FY27仍列11月18日；年度合同负债基线已入库，实际新CRA与保证金现金仍缺。"
+    }
+  ],
+  "scopeCoverage": {
+    "coreCount": 9,
+    "companyCount": 22,
+    "mainListingIdentities": 22,
+    "depositaryRatios": 5,
+    "ADRAndPurityRemaining": true,
+    "fullLiquidityRemaining": true,
+    "legacyTasksClosed": [
+      "T2",
+      "T5",
+      "T6"
+    ],
+    "previousPublication": {
+      "path": "tasks/results/p13-114th-batch-final-build.json",
+      "sha256": "ac12556099bb0b97cf07c86ee4f8e86c666e678d3e997e9aa2b7426cf9d0d00e",
+      "filesVerifiedBeforeStatusEdits": 18
+    }
+  },
+  "independentWorkAssessment": {
+    "existingInputsAlreadyCalculated": "逐公司既有现金桥、固定/当前条件CAP和边界见公司档案及审计；缺失现金/产品数据无法从既有集团总额唯一求解。",
+    "remainingEvidenceWork": "当前识别出的下一动作均需取得客户/交易对手原件、补充或更正披露、完整新报告，或到期实际观测；重复同日目录、旧报告和代理计算不能补足。",
+    "notClaimed": "不宣称互联网所有资料已穷尽，亦不宣称未来披露必定补齐；这是已尝试路径下暂无可识别的实质推进动作。",
+    "accountConfirmation": "账户准入不能由公开资料代替用户决定，但不是要求用户扩大市场的理由。"
+  },
+  "resumeConditions": "恢复条件：取得对应缺口的新一手资料即可提前继续；既定节点为10月21日世芯月中余额复核、10月22日DISCO/BESI、10月26日CDNS、10月29日Aixtron/GUC、10月30日Lasertec，及11月10/12日WF6供应商、11月18日Soitec实际披露。以上是复核安排，不保证届时披露全部缺失字段；不自动调整阶段、估值结论或账户准入。",
+  "allFetchHandlesTerminal": true,
+  "statusOnlyFiles": [
+    "docs/PHASE.md",
+    "docs/NEXT-PHASE.md",
+    "docs/BRIEF.md",
+    "handoff.md",
+    "tasks/results/p13-acceptance-gaps.json"
+  ],
+  "statusFilePreimageHashes": {
+    "docs/PHASE.md": "5b1cd583bb8a004a83ffd8842cc694d0a1db13cdfdd6e35ed4b3ae53af70264a",
+    "docs/NEXT-PHASE.md": "d61b4f823ae5e903a48e327f3e8b1ff390ee29c7364eeb084a5a024535b67992",
+    "docs/BRIEF.md": "4299700acb4d619104b54bc2fa4ab3909e10b53b9e31be0618f0be685dbee9c1",
+    "handoff.md": "0c43dccaaef1dc52d3856bea1fdefab01fbd27091f5201def2f41f1cea0646ac",
+    "tasks/results/p13-acceptance-gaps.json": "9503a62fe2e353a2973054b48a07639da41b2159d63d97122ff44515bd612a07"
+  },
+  "researchFilesUnchanged": true,
+  "publicationPending": false,
+  "goalStatus": "blocked",
+  "goalToolConfirmation": {
+    "status": "blocked",
+    "updatedAt": 1792162918,
+    "tokensUsed": 21788526
+  }
+}

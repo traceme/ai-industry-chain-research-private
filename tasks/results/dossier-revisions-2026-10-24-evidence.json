@@ -1,0 +1,129 @@
+{
+  "date": "2026-10-24",
+  "baseCommit": "5557db10337e373f511f21cbed4747268f0595a7",
+  "scope": "8份退回项的定向整改与复审；不是全档数字重验",
+  "sources": [
+    {
+      "id": "ever-ticker",
+      "url": "https://www.everpuredata.com/company/newsroom/press-releases/everpure-to-change-ticker-symbol.html",
+      "sourceDate": "2026-04-07",
+      "checked": "2026-10-24",
+      "claim": "发行人公告，计划自04-17由PSTG切换为P，CUSIP不变。",
+      "shortExcerpt": "expected to begin on Friday, April 17, 2026",
+      "independent": false,
+      "retrieval": "agent-reach / Exa",
+      "retrievedTextSha256": "9e1a5c97e728830b2efc1abdd199e168bbeed41638995eab1bcb16f0204955e0",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    },
+    {
+      "id": "ever-q2",
+      "url": "https://investor.everpuredata.com/news-and-events/press-releases/press-release-details/2026/Everpure-Announces-Second-Quarter-Fiscal-2027-Financial-Results/default.aspx",
+      "sourceDate": "2026-08-26",
+      "checked": "2026-10-24",
+      "claim": "后续财报使用NYSE: P；仅用于本次身份交叉核验。",
+      "shortExcerpt": "Everpure (NYSE: P)",
+      "independent": false,
+      "retrieval": "agent-reach / Exa",
+      "retrievedTextSha256": "9525264471ba5f7e281be55d3f32d2cba7b7b4f581d660e8d0f7d9a6aa2be03d",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    },
+    {
+      "id": "ever-price",
+      "url": "https://www.everpuredata.com/company/newsroom/letters/everpure-statement-pricing-increase.html",
+      "sourceDate": "2026-03-25，03-30更新",
+      "checked": "2026-10-24",
+      "claim": "调价原文发布／更新先于代码切换。",
+      "shortExcerpt": "March 30, 2026 Update",
+      "independent": false,
+      "retrieval": "agent-reach / Exa",
+      "retrievedTextSha256": "f5d4843ed5fb39a91a3e70a90bb38ceaffa752fd8ff2d0a23022d010372867fa",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    },
+    {
+      "id": "k2-jina",
+      "url": "https://www.kioxia.com/en-jp/about/news/2025/20250930-1.html",
+      "sourceDate": "正文2025-09-29；URL片段20250930",
+      "checked": "2026-10-24",
+      "claim": "同一英文联合公告；不将路径差异解释为已证实的修订时间。",
+      "shortExcerpt": "September 29, 2025",
+      "independent": false,
+      "retrieval": "Jina＋web原文交叉核对",
+      "retrievedTextSha256": "dcb861eb601cae4136b522dd0e23333af99879c08f1f3e6db6d8eab9f83e85d1",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    },
+    {
+      "id": "comet",
+      "url": "https://pct.comet.tech/en/products",
+      "sourceDate": "动态产品页",
+      "checked": "2026-10-24",
+      "claim": "真空电容、RF发生器及阻抗匹配网络，沉积／刻蚀等离子体范围。",
+      "shortExcerpt": "thin-film deposition and etching",
+      "independent": false,
+      "retrieval": "agent-reach / Exa",
+      "retrievedTextSha256": "7fb6966629daf34559922d6cc9e296d91bff07427cd480c3d775ce4888ef2553",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    },
+    {
+      "id": "asm",
+      "url": "https://www.asm.com/our-technology-products/ald",
+      "sourceDate": "动态产品页",
+      "checked": "2026-10-24",
+      "claim": "ALD沉积设备及工艺。",
+      "shortExcerpt": "Atomic Layer Deposition",
+      "independent": false,
+      "retrieval": "agent-reach / Exa",
+      "retrievedTextSha256": "07df3bc881caf5c889e0947df874ef361a821490ab7f51f038fb5a2ec965cf4e",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    },
+    {
+      "id": "wolf",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000049/ex991q4-26.htm",
+      "sourceDate": "2026-08-19",
+      "checked": "2026-10-24",
+      "claim": "Wolfspeed发行人业绩公告；SEC承载，不独立于发行人。",
+      "shortExcerpt": "Wolfspeed, Inc. (NYSE: WOLF)",
+      "independent": false,
+      "retrieval": "agent-reach / Exa",
+      "retrievedTextSha256": "af0a2ce7657ba39e7c3a02d2b8efb2b29434bfe0d3075f03d9449c7a07989d15",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    },
+    {
+      "id": "wolf-10k",
+      "url": "https://www.sec.gov/Archives/edgar/data/895419/000089541926000054/wolf-20260628.htm",
+      "sourceDate": "FY2026截至2026-06-28；原档列提交08-20",
+      "checked": "2026-10-24",
+      "claim": "抬头FORM 10-K，注册人WOLFSPEED, INC.；本次只核文件身份。",
+      "shortExcerpt": "FORM 10-K",
+      "independent": false,
+      "retrieval": "agent-reach / Exa",
+      "retrievedTextSha256": "0b3e80a7800196d81d89fbdb4f1dc539d8b4db32425f4a16d31d10a00b97044d",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    },
+    {
+      "id": "rr",
+      "url": "https://www.rolls-royce.com/media/press-releases/2025/03-06-2025-rr-powers-data-center-growth-with-increased-investment-in-us-manufacturing.aspx",
+      "sourceDate": "2025-06-03",
+      "checked": "2026-10-24",
+      "claim": "增产计划目标2026年、比较基期2024年；非实际产量。",
+      "shortExcerpt": "by 2026 as compared to last year",
+      "independent": false,
+      "retrieval": "agent-reach / Exa",
+      "retrievedTextSha256": "9bceda90d052658e5e81606d1d7b32d11fd771966afbcce23c2f5bc428054d1d",
+      "coverage": "身份／日期／产品范围定向核对，非全部数字核验"
+    }
+  ],
+  "localRules": [
+    {
+      "path": "RESEARCH-CHARTER.md",
+      "sha256": "c31bfb06bbba01f7cb18b6025bd906a07bb6af19cbb45bedf98ae27b4f4722e7"
+    },
+    {
+      "path": "docs/MARKETS.md",
+      "sha256": "b3f5a318f96ecf51d8f6480e90c454f5f1c2f0d892a5191a79e1701fc26eae31"
+    }
+  ],
+  "accessLimitations": [
+    "Kioxia经Exa首次未取得正文，随后Jina及web原页取得。",
+    "C32/C37仅复审既有推断和来源性质，未新增独立共识、客户或估值证据。"
+  ]
+}

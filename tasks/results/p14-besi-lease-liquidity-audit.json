@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T06:25:06.522998+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "Progress: BESI hedge cash/capital mapping and historical/current handoff separation published; no blocker streak.",
+  "thisGoalTurn": "Progress: audited lease disclosure scope; selected/paired forward net lease and liquidity budgets, full-growth funding selector and initial capital reserve; published.",
+  "validation": {
+    "sourceBudgetAndFingerprintChecks": 72,
+    "besiFinancialTests": 45,
+    "newFinancialTests": 9,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 193,
+    "indexedPages": 192,
+    "httpRoutes": 10,
+    "reportNumericCellsMatched": 31,
+    "classificationAndInputCellsMatched": 66,
+    "visuallyInspectedLayouts": 4,
+    "actualSearchClickVerified": true
+  },
+  "source": {
+    "officialHalfJinaFresh": true,
+    "annualAndQuarterlyArchivedHashesMatched": true,
+    "annualPagesVisuallyInspected": [
+      196,
+      219,
+      220
+    ],
+    "halfPagesVisuallyInspected": [
+      9,
+      13
+    ],
+    "half16PageAndQuarterly8PageKeywordCoverage": {
+      "half": [
+        {
+          "pdfPage": 9,
+          "lines": [
+            "Right of use assets  12,395  13,700",
+            "Lease liabilities  2,384  2,921",
+            "Lease liabilities  10,545  11,316"
+          ]
+        },
+        {
+          "pdfPage": 12,
+          "lines": [
+            "Payments of lease liabilities   (1,874) (2,225)"
+          ]
+        }
+      ],
+      "quarterly": [
+        {
+          "pdfPage": 6,
+          "lines": [
+            "Right of use assets 12,395 13,178 13,700",
+            "Lease liabilities 10,545 10,976 11,316"
+          ]
+        },
+        {
+          "pdfPage": 7,
+          "lines": [
+            "Payments of lease liabilities (934) (1,111) (1,874) (2,225)"
+          ]
+        }
+      ]
+    },
+    "searchReturnedNoResults": true,
+    "absenceOfSearchResultsIsNondisclosureEvidence": false,
+    "conclusionLimitedToInspectedDocuments": true,
+    "newQuote": false,
+    "newReportingPeriod": false,
+    "newCalendarCheck": false
+  },
+  "model": {
+    "selectedInitialCashReserve": "160",
+    "actualMinimumCashVerified": false,
+    "actualTTMNewROUKnown": false,
+    "forwardLeaseAndCashAllocatedInsideOriginalNetBudget": true,
+    "originalTotalNetInvestmentFcffAndOperatingValueUnchanged": true,
+    "samePathFundingBudgetIncludesTaxAndNetInvestment": true,
+    "SbcEconomicCostRetained": true,
+    "firstDraftCorrection": "TTM cash-use quarter107.851 excluded full growth/tax budget; replaced selector by full-path quarter158.374 and reserve160 before final publication.",
+    "currentCapitalOrFairValueClaimed": false
+  },
+  "publicationCorrection": "First HTTP verification caught stale110 heading; source corrected, completed build rerun, final HTTP/visual/search verification all show160.",
+  "completionAudit": [
+    {
+      "requirement": "1. Close recent high-value evidence gaps",
+      "state": "partial",
+      "evidence": [
+        "reviews/2026-10-18-disclosure-checkpoints.md",
+        "reviews/2026-10-19-besi-lease-liquidity-budget.md"
+      ],
+      "remaining": "Scheduled actual reports, cash/product evidence and capital remain incomplete."
+    },
+    {
+      "requirement": "2. Nine concise six-field cards",
+      "state": "structure complete",
+      "evidence": "signals/_focus-cards.md",
+      "cards": 9,
+      "fields": 54,
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": "3. Priority cash/valuation closure extended to22",
+      "state": "incomplete",
+      "evidence": "signals/_valuation-readiness.md",
+      "conditionalCompanies": 19,
+      "missingValuationFacts": 3,
+      "remaining": [
+        "Actual operating tax/hedge settlement and current capital",
+        "Half-year gross ROU additions if reconstructing actual TTM FCFF",
+        "Evidence that the selected cash/lease intensity and remaining investment can support the same business output"
+      ]
+    },
+    {
+      "requirement": "4. Shared current status",
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-besi-lease-liquidity-http.json"
+      ],
+      "currentAndHistoricalHandoffsSeparated": true
+    }
+  ],
+  "nextAction": "Review other priority-company capital/cash requirements, starting with Lasertec other awards; keep resolved old grant and BESI known scope/budget out of repeated fact-fetching.",
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_besi_lease_liquidity.py": "d6a961c3864ec773d2ffc553daeae45d5f4957409179541a25a886123e7aa240",
+    "tasks/test_p14_besi_lease_liquidity.py": "303903152952d0f53c2d54bde0682d79af8cbeb4197985218bbec85b7ea5c3b2",
+    "reviews/2026-10-19-besi-lease-liquidity-budget.md": "ae361b58f95dd3a555cd6254585d5dc68da8ea55b98a56f6ba4a260396e852f2",
+    "reviews/2026-10-19-besi-normalized-budget.md": "236d9631f041feadbb0dce4750d7d76ec4882dd38c23dd6702a376de12fc7d34",
+    "reviews/2026-10-19-besi-hedge-cash-capital.md": "02a502d235580a1621bcdb21350317d0e679e7f64c129c146fe2fda04169380f",
+    "companies/BESI-AS.md": "050af3586162cdaf854b28130d9618f8e2b619273d6ece512d10426d74ce6ae6",
+    "signals/_weekly-status.md": "de8aef9860d7c94adefae95c5a979c1cacc5bf0982a3abe6412baf9beae57b20",
+    "signals/_valuation-readiness.md": "597e3b3c50a2e5c4062c168707d3a7d9efe858ed5e7b08c96d2712e314f2089d",
+    "watchlist.md": "3f80d3d444317457e6fffaa5a4a3d5f146ff259482ba4480732c7f10f9445ec5",
+    "docs/BRIEF.md": "a241e1495b8a4901383faff4bd68a5f19d3e0cc089a08e0ea8704aa7723b9e6e",
+    "docs/PHASE.md": "a6b70744ce86bba86f410ede4ee61e12297235a13a4e64d284d64d00eda96f25",
+    "docs/NEXT-PHASE.md": "4a24c9515f474f3af05db2ea4e472c6bba84ec13506286e2dc631f21a5781729",
+    "handoff.md": "1b9fd8b59b755165307bcd9c7e79ccb41f2d970eec57fd7387fa5daf2bf61ed4"
+  },
+  "sourceVisualEvidenceHashes": {
+    "/tmp/ai-chain-p14-besi-lease-liquidity/annual-196.png": "b461a1853acff50f48a0162d85b46c112dc52a35d793f76e201d848e614bdb89",
+    "/tmp/ai-chain-p14-besi-lease-liquidity/annual-219.png": "c190202410796644f64290ebc9f84e0e489b8da0b0af1124379b0be4d6d884c6",
+    "/tmp/ai-chain-p14-besi-lease-liquidity/annual-220.png": "495db266fd756d2e059d1dac230ffda8ea9d8f965a46cdff5b545d92e2630363",
+    "/tmp/ai-chain-p14-besi-lease-liquidity/half-9.png": "10fc70fdb2e18222e78fc0d064790aad4457decb74b6b3aaa9d8c09976e13bb4",
+    "/tmp/ai-chain-p14-besi-lease-liquidity/half-13.png": "4c41c4015d8edaf5d4ae6f8a99c2cfb0e85accaf7284175acd591e901dff373d"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "browserSession": "p14-besi-lease-liquidity closed; same-session native CDP input and hit-tested pointer result click; no target direct navigation",
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "consecutiveExternalBlockerTurns": 0
+}

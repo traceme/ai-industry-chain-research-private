@@ -1,0 +1,770 @@
+{
+  "asOf": "2026-10-15",
+  "scope": "第十批需求/资金局部补核，不是完整周扫描或七条全库检查完成",
+  "unitDefault": "百万美元，明确标十亿美元/百万股/美元每股/基点者例外",
+  "sources": [
+    {
+      "name": "msft-fy26",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "body_candidate",
+      "bytes": 441054,
+      "sha256": "84b7657d4486a48916528bc2aa6a4ea656e2ed92fd833a2f39efb828e21d3ea4",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-msft-fy26.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-07-29",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+      "key": "3a0573943336a8eb",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "6b20efc799950519525c57dc043acf1e7ef3d7f2450ee6129005b1e4000a47eb",
+      "bytes": 199402,
+      "name": "amazon-h1",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-amazon-h1.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/3a0573943336a8eb-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-07-30",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30"
+    },
+    {
+      "name": "amazon-fy25",
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000004/amzn-20251231.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "body_candidate",
+      "bytes": 295165,
+      "sha256": "ec29f4c2353e7cea029cb9f1e85c1e7699a214f17eea3a21a973dfbe0e0f9a10",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-amazon-fy25.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-02-05",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2025-12-31"
+    },
+    {
+      "name": "oracle-q1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "body_candidate",
+      "bytes": 128573,
+      "sha256": "6a9a02062a8abc1eb3dc52c44fc9b1eed0901767992607ce0ae3cdbff50c7283",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-oracle-q1.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-09-11",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-08-31"
+    },
+    {
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+      "key": "913d22365c1ba0b6",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "da8ab979db9372ff741e66b3e354ec897a907ed493b77273e71edc5069c2328f",
+      "bytes": 30171,
+      "name": "oracle-release",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-oracle-release.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/913d22365c1ba0b6-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-09-10",
+      "documentDateBasis": "财报公告/股东信日期",
+      "reportPeriodEnd": "2026-08-31"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+      "key": "46bdf3f925a3e8e7",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "dd38115601744e9f32d4b56def506eb8823d823bd2b7649f6b1fbe1b0b5b7a90",
+      "bytes": 209429,
+      "name": "alphabet-h1",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-alphabet-h1.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/46bdf3f925a3e8e7-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-07-22",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1769628/000176962826000366/crwv-20260630.htm",
+      "key": "50de019fb5b725d0",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "a9318c10d4f385ba8a5170d315eccb87a136c8e2efdc95376a2013161b389d5b",
+      "bytes": 454509,
+      "name": "coreweave-h1",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-coreweave-h1.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/50de019fb5b725d0-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-08-11",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30"
+    },
+    {
+      "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx",
+      "key": "d8e929f4a7d29f2a",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "9c6182b9617ac24aab01d18cff0837045e95052aa4a035f09a160a7e42d0bbd8",
+      "bytes": 26617,
+      "name": "coreweave-release",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-coreweave-release.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/d8e929f4a7d29f2a-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-08-11",
+      "documentDateBasis": "财报公告/股东信日期",
+      "reportPeriodEnd": "2026-06-30"
+    },
+    {
+      "url": "https://assets.nebius.com/assets/a6ecfd85-a6cb-4967-8ef7-9a25bd261f9c/SHLQ226.pdf?cache-buster=2026-08-12T11%3A54%3A46.695Z",
+      "key": "683c6e15b296171c",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "f36baa2d3c9d631b1c4e043635f0232f07ff0523d09401acc396d2d7fae947c0",
+      "bytes": 41277,
+      "name": "nebius-h1",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-nebius-h1.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/683c6e15b296171c-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-08-12",
+      "documentDateBasis": "财报公告/股东信日期",
+      "reportPeriodEnd": "2026-06-30"
+    },
+    {
+      "name": "nebius-pdf",
+      "url": "https://assets.nebius.com/assets/a6ecfd85-a6cb-4967-8ef7-9a25bd261f9c/SHLQ226.pdf?cache-buster=2026-08-12T11%3A54%3A46.695Z",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-nebius.pdf",
+      "sha256": "aec30236b7903532684ddf43fd5006ef89a945118366d767315434fd65b4dc29",
+      "bytes": 1003545,
+      "accessDate": "2026-10-15",
+      "backend": "官方PDF直接下载，pdftotext及pdftoppm",
+      "contentReview": "第9、10页已目视核验季度/半年表头、费用列及年限说明",
+      "independence": "与nebius-h1同一发行人/同一文件",
+      "documentDate": "2026-08-12",
+      "documentDateBasis": "财报公告/股东信日期",
+      "reportPeriodEnd": "2026-06-30"
+    }
+  ],
+  "raw": {
+    "msft": {
+      "source": "msft-fy26",
+      "periods": [
+        "FY2026",
+        "FY2025",
+        "FY2024"
+      ],
+      "periodEnd": "2026-06-30",
+      "unit": "百万美元；shares为百万股",
+      "ocf": [
+        182935,
+        136162,
+        118548
+      ],
+      "cashPPE": [
+        115948,
+        64551,
+        44477
+      ],
+      "financeLeasePrincipal": [
+        3101,
+        2283,
+        1286
+      ],
+      "operatingLeaseCash": [
+        6443,
+        4931,
+        3550
+      ],
+      "financeLeaseOperatingCash": [
+        2547,
+        1372,
+        734
+      ],
+      "newOperatingLeaseROU": [
+        4555,
+        7826,
+        6703
+      ],
+      "newFinanceLeaseROU": [
+        24608,
+        20511,
+        11633
+      ],
+      "dilutedShares": [
+        7453,
+        7465,
+        7469
+      ],
+      "basicShares": [
+        7429,
+        7433,
+        7431
+      ],
+      "sbc": [
+        12405,
+        11974,
+        10734
+      ],
+      "stockRepurchaseCash": [
+        22271,
+        18420,
+        17254
+      ],
+      "repurchaseProgramAmount": [
+        16719,
+        13000,
+        11960
+      ],
+      "employeeTaxRepurchaseRounded": [
+        5600,
+        5400,
+        5300
+      ],
+      "employeeStockProceeds": [
+        2009,
+        2056,
+        2002
+      ],
+      "dividendCash": [
+        26445,
+        24082,
+        21771
+      ],
+      "otherInvestingSigned": [
+        -19861,
+        2317,
+        -1298
+      ],
+      "acquisitionIntangibleAndOtherCash": [
+        1743,
+        5978,
+        69132
+      ]
+    },
+    "amazon": {
+      "source": "amazon-h1",
+      "periods": [
+        "Q2 2025",
+        "Q2 2026",
+        "H1 2025",
+        "H1 2026",
+        "TTM 2025-06",
+        "TTM 2026-06"
+      ],
+      "unit": "百万美元",
+      "ocf": [
+        32515,
+        45387,
+        49530,
+        71419,
+        121137,
+        161403
+      ],
+      "cashPPEGross": [
+        32183,
+        54208,
+        57202,
+        98411,
+        107656,
+        173028
+      ],
+      "ppeProceedsIncentives": [
+        815,
+        1132,
+        1579,
+        2101,
+        4703,
+        4021
+      ],
+      "financeLeasePrincipal": [
+        411,
+        395,
+        821,
+        863,
+        1556,
+        1599
+      ],
+      "financingObligationPrincipal": [
+        78,
+        59,
+        194,
+        174,
+        694,
+        308
+      ],
+      "operatingLeaseCash": [
+        3758,
+        3489,
+        7320,
+        7804,
+        13485,
+        15522
+      ],
+      "financeLeaseInterestCash": [
+        72,
+        85,
+        143,
+        187,
+        284,
+        339
+      ],
+      "financingObligationInterestCash": [
+        52,
+        50,
+        107,
+        126,
+        212,
+        215
+      ],
+      "newOperatingLeaseAssets": [
+        4621,
+        7670,
+        8942,
+        13909,
+        16702,
+        24897
+      ],
+      "newFinanceLeasePPENet": [
+        937,
+        563,
+        991,
+        2128,
+        1622,
+        4048
+      ],
+      "ppeAcquiredUnpaidIncrease": [
+        -1600,
+        10700,
+        1508,
+        20620,
+        5376,
+        29267
+      ]
+    },
+    "oracle": {
+      "source": "oracle-release",
+      "periods": [
+        "FY26Q1",
+        "FY26Q2",
+        "FY26Q3",
+        "FY26Q4",
+        "FY27Q1"
+      ],
+      "periodEnd": "2026-08-31",
+      "unit": "百万美元",
+      "ocf": [
+        8140,
+        2066,
+        7151,
+        14620,
+        23103
+      ],
+      "cashPPE": [
+        8502,
+        12033,
+        18635,
+        16493,
+        28499
+      ],
+      "financingCustomerPrepay": [
+        0,
+        0,
+        0,
+        4592,
+        11363
+      ],
+      "supplierFinancingNetInflow": [
+        1958,
+        -760,
+        1469,
+        678,
+        -830
+      ],
+      "netCapexOutlay": [
+        6544,
+        12793,
+        17166,
+        11223,
+        17966
+      ],
+      "fy26OCF": 31977,
+      "fy26PPE": 55663,
+      "q1ATMNetProceeds": 19909,
+      "q1FinancingReceivableSales": 652,
+      "q1FinancingReceivableSalesPrior": 756,
+      "q1UnpaidCapitalExpenditures": 6247,
+      "note": "预收前三季0表示公告表中短横线；非所有预收都为0。FY26Q4融资现金678以16493-4592-11223复算并与表内678对应，年度3345。",
+      "fieldSources": {
+        "q1FinancingReceivableSales": "oracle-q1",
+        "q1FinancingReceivableSalesPrior": "oracle-q1",
+        "q1UnpaidCapitalExpenditures": "oracle-q1"
+      }
+    },
+    "coreweave": {
+      "source": "coreweave-h1",
+      "periods": [
+        "Q2 2026",
+        "Q2 2025",
+        "H1 2026",
+        "H1 2025"
+      ],
+      "unit": "百万美元",
+      "revenue": [
+        2575,
+        1212,
+        4653,
+        2194
+      ],
+      "costRevenue": [
+        879,
+        313,
+        1595,
+        575
+      ],
+      "technologyInfrastructure": [
+        1507,
+        670,
+        2780,
+        1231
+      ],
+      "salesMarketing": [
+        60,
+        36,
+        129,
+        47
+      ],
+      "generalAdministrative": [
+        178,
+        174,
+        342,
+        349
+      ],
+      "operatingIncome": [
+        -49,
+        19,
+        -193,
+        -8
+      ],
+      "h1OCF": 3663,
+      "h1PPEIncludingSoftware": 14117,
+      "h1FinanceLeasePrincipal": 33,
+      "h1OperatingLeaseCash": 707,
+      "h1FinanceLeaseInterest": 8,
+      "h1DeferredRevenueCFChange": 1365,
+      "h1DebtProceedsNet": 16747,
+      "h1DebtRepayment": 5219,
+      "h1EquityPrivateNet": 2982,
+      "cash": 5524,
+      "restrictedCashCurrent": 873,
+      "restrictedCashNoncurrent": 507,
+      "deferredCurrent": 2686,
+      "deferredNoncurrent": 7006,
+      "deferredPriorCurrent": 1709,
+      "deferredPriorNoncurrent": 6476,
+      "ar": 2541,
+      "arPrior": 3169,
+      "arCashFlowContribution": 607,
+      "currentRecourseDebt": 6235,
+      "currentNonrecourseDebt": 1278,
+      "rpoBillion": 103.7,
+      "rpoRecognitionPct": [
+        41,
+        39,
+        20
+      ],
+      "backlogBillionRounded": 104,
+      "q2RevenueCustomerPct": [
+        36,
+        26,
+        10
+      ],
+      "arCustomerPct": [
+        32,
+        32
+      ],
+      "ddtl4Commit": 8500,
+      "ddtl4FloatOutstandingRounded": 1400,
+      "ddtl4FixedOutstandingRounded": 1500,
+      "ddtl4CarryingBeforeIssuanceCosts": 2837,
+      "ddtl5Commit": 3100,
+      "ddtl4SofrSpreadBps": 225,
+      "ddtl5SofrSpreadBps": 450,
+      "fieldSources": {
+        "backlogBillionRounded": "coreweave-release"
+      }
+    },
+    "nebius": {
+      "source": "nebius-pdf",
+      "periods": [
+        "Q2 2025",
+        "Q2 2026",
+        "H1 2025",
+        "H1 2026"
+      ],
+      "unit": "百万美元",
+      "revenue": [
+        105.1,
+        582.3,
+        156.0,
+        981.3
+      ],
+      "costRevenue": [
+        30.1,
+        133.6,
+        54.8,
+        237.4
+      ],
+      "depreciationAmortization": [
+        75.2,
+        259.7,
+        124.3,
+        471.7
+      ],
+      "productDevelopment": [
+        42.8,
+        191.0,
+        79.3,
+        258.4
+      ],
+      "sga": [
+        68.2,
+        173.9,
+        129.1,
+        317.7
+      ],
+      "totalOperatingExpense": [
+        216.3,
+        758.2,
+        387.5,
+        1285.2
+      ],
+      "q2AIRevenue": 574.9,
+      "serverLifeYearsCurrent": 5,
+      "serverLifeYearsPrior": 4,
+      "q2CapexApprox": 5700,
+      "fullYearPrepayGuidanceGreaterThan": 9000,
+      "julySecuredDebt": 775,
+      "julySofrSpreadBps": 250
+    },
+    "alphabet": {
+      "source": "alphabet-h1",
+      "periodEnd": "2026-06-30",
+      "unit": "十亿美元，除另注",
+      "groupRPO": 519.5,
+      "cloudRPO": 513.9,
+      "next24MonthRecognition": "集团略高于50%；非Cloud单独比例",
+      "rpoScopeChange": "2026Q1纳入原始期限一年或以内合同",
+      "exclude": "可取消合同；对客户非独立商品/服务付款",
+      "deferredTotal": 10.1,
+      "deferredPrior": 8.6,
+      "openingDeferredRecognizedH1": 4.9,
+      "intersectCloseDate": "2026-03-10",
+      "intersectPriceMillion": 5868,
+      "intersectCashAcquiredMillion": 410,
+      "intersectPPEmillion": 5129,
+      "intersectDebtMillion": 1214
+    }
+  },
+  "calculations": {
+    "msft": {
+      "afterPPEFinanceLeaseCash": [
+        63886,
+        69328,
+        72785
+      ],
+      "cashPerDilutedShare": [
+        8.571850261639609,
+        9.287073007367717,
+        9.74494577587361
+      ],
+      "sbcPerDilutedShare": [
+        1.6644304306990474,
+        1.6040187541862023,
+        1.4371401794082206
+      ],
+      "repurchaseCashLessProgram": [
+        5552,
+        5420,
+        5294
+      ],
+      "note": "不是正常化所有者收益；未拆维护/增长资本，SBC不假定免费也不将全部回购再次扣入现金代理；其他投资及收购单列。"
+    },
+    "amazon": {
+      "cashPPENet": [
+        31368,
+        53076,
+        55623,
+        96310,
+        102953,
+        169007
+      ],
+      "afterNetPPEFinanceLeaseAndFinancingPrincipal": [
+        658,
+        -8143,
+        -7108,
+        -25928,
+        15934,
+        -9511
+      ],
+      "note": "净现金购建扣设备处置/激励；不混同合格资产取得；新增租赁非本期现金支付。"
+    },
+    "oracle": {
+      "ttmOCF": 46940,
+      "ttmCashPPE": 75660,
+      "ttmIdentifiedPrepay": 15955,
+      "ttmAdjustedOCF": 30985,
+      "ttmReportedCoverage": 0.6204070843246101,
+      "ttmAdjustedCoverage": 0.40952947396246364,
+      "ttmFCF": -28720,
+      "q1AdjustedOCF": 11740,
+      "q1AdjustedCoverage": 0.4119442787466227,
+      "q1FCF": -5396
+    },
+    "coreweave": {
+      "afterCostMargin": [
+        0.6586407766990291,
+        0.7417491749174917,
+        0.6572104018912529,
+        0.7379216043755698
+      ],
+      "afterTechnologyMargin": [
+        0.07339805825242718,
+        0.18894389438943895,
+        0.059746400171932085,
+        0.17684594348222424
+      ],
+      "h1AfterPPELeaseCash": -10487,
+      "restrictedCashTotal": 1380,
+      "deferredBalanceChange": 1507,
+      "arBalanceReduction": 628,
+      "note": "递延余额变动与现金流调整不是逐合同实收；不从差额擅自判漏收。"
+    },
+    "nebius": {
+      "afterCostMargin": [
+        0.7136060894386299,
+        0.7705650008586639,
+        0.6487179487179487,
+        0.7580760216039947
+      ],
+      "afterAllDAMargin": [
+        -0.0019029495718363735,
+        0.3245749613601236,
+        -0.14807692307692305,
+        0.27738713950881483
+      ],
+      "operatingIncome": [
+        -111.20000000000002,
+        -175.9000000000001,
+        -231.5,
+        -303.9000000000001
+      ],
+      "note": "D&A单列，全部扣除形成集团代理，非AI分部或产品推理毛利；不能将全部D&A乘5/4恢复旧年限。"
+    }
+  },
+  "triggerReview": [
+    {
+      "id": "T1",
+      "status": "不可判定",
+      "evidence": "新增集团现金资本开支和租赁读数；同一非关联付费样本连续两季增长与对应实支、利用率未取得。",
+      "sources": [
+        "msft-fy26",
+        "amazon-h1",
+        "nebius-h1"
+      ],
+      "action": "继续补同群实付/利用率，C01/C05/C66不变阶段。"
+    },
+    {
+      "id": "T2",
+      "status": "不可判定",
+      "evidence": "DDTL4 SOFR+225bp与DDTL5 +450bp相差225bp，但前者非追索（惯常例外），后者母公司无条件保证，借款主体/资产池/期限不同；Nebius +250bp也不是同组。",
+      "sources": [
+        "coreweave-h1",
+        "nebius-h1"
+      ],
+      "action": "不可据原始利差排序判两笔同条件融资恶化；继续补可比抵押/信用/期限。"
+    },
+    {
+      "id": "T3",
+      "status": "不可判定",
+      "evidence": "RPO服务扣减、预付款条款不等于本期具体违约；未覆盖全部具名项目修约/取消/担保后续公告。",
+      "sources": [
+        "coreweave-h1",
+        "oracle-q1"
+      ],
+      "action": "逐合同核日期与交付，D09-2项目事件仍待专项复核。"
+    },
+    {
+      "id": "T4",
+      "status": "不可判定；历史年限变更须复核",
+      "evidence": "Nebius确认2026起4年改5年，理由为使用模式及利用承诺，未给可恢复同年限利润的资产批次/金额；Amazon2025部分6年缩至5年，不是延长。尚不能证明本周再次延长或全库未触发。",
+      "sources": [
+        "nebius-h1",
+        "amazon-fy25"
+      ],
+      "action": "补服务器批次、残值及同年限折旧；不把Nebius全部集团D&A机械乘5/4。"
+    },
+    {
+      "id": "T5",
+      "status": "不可判定",
+      "evidence": "本批没有同GPU/区域/SLA连续四周实付租金和现金运行成本；公开报价不代填。",
+      "sources": [],
+      "action": "继续取得成交及成本；不把未取写为未触发。"
+    },
+    {
+      "id": "T6",
+      "status": "不可判定",
+      "evidence": "CoreWeave现金5524与受限1380百万美元已分开；DDTL4可提款须满足资产、覆盖及项目条件。未来十二月逐月义务及已满足条件可提额不齐。",
+      "sources": [
+        "coreweave-h1"
+      ],
+      "action": "承诺减提款不计可用授信，限制性储备不当自由现金，不能用简单余额差宣告触发。"
+    },
+    {
+      "id": "T7",
+      "status": "已确认历史合并范围变化；全库当周检查未完成",
+      "evidence": "Alphabet 2026-03-10完成Intersect收购并按VIE主受益人并表；属于规则要求的合并范围变化。Q1 RPO纳入短合同另属指标口径变化，不能直接沿用旧范围同比。Microsoft现金表重列不改变三类活动净额，Oracle预付列入OCF未证明分类迁移。",
+      "sources": [
+        "alphabet-h1",
+        "msft-fy26",
+        "oracle-q1"
+      ],
+      "action": "对C52/C65需求与资金代理启用并购范围核对，暂停旧范围同比解释阶段；未给同范围重述则保留缺口。这是历史事件本次补核，不标10月新发生。"
+    }
+  ],
+  "unresolved": [
+    "同客户收入/回款/账龄与退款",
+    "逐设施满足条件可提及已支出",
+    "Microsoft其他投资组件资金与完整资本桥",
+    "产品级推理成本及维护资本",
+    "全库当周事件与可比贷款/现货成交序列"
+  ]
+}

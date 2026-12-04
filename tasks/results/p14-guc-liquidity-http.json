@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T07:55:28.436197+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "53a1d943a44db33ebceaa456d9aea45b4b984fc6ac78ff71ff6e45ecbddc8890"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "42b35cddedf906003d77d14e15cba30f45475edba8ece4873154947100bd5996"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "8ca6856fd72087bf088950749fcd6501ab127f46d9fb9f022c46b7689fb21798"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "3d478f771149201b2e302440a52846273e9731c10d748e7d39b7572f93d24f65"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "3fc7df4080924d32132add3469efa0b55b25932ce915a41850431faf90e4b27f"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "63bc6b0eef0c88b02bc43420e25f898e7b03ffc606c7dc90afb02af4b058af35"
+    },
+    {
+      "route": "/companies/3443-TW/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "fcf10631af797d47b4ab970d1389fa7883f2868bc24f8b164df8bda21b9d3456"
+    },
+    {
+      "route": "/reviews/2026-10-19-guc-normalized-funding/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "3aa8b5e039fa25a08c9cf122596b88abc0193ddd582989a68ea1eb5273f3daf5"
+    },
+    {
+      "route": "/reviews/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b0078b2f93b24d423e723d327134c31e759116a4511ff37f2c4f4714a68e4e86"
+    },
+    {
+      "route": "/reviews/2026-10-19-guc-liquidity-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "0c4922133092f47e2eef8c4bdcc09ef755a1546ac383f82a16d40363a8e4b63b"
+    }
+  ],
+  "tables": 4,
+  "numericCellsMatched": 33,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "datedFxAndMillionUnitsVerified": true,
+  "actualRefundRightCashMinimumOrCurrentFairValueClaimed": false,
+  "licencePledgeOrCreditDoubleDeduction": false,
+  "actualPaymentOrOverlapClaimed": false
+}

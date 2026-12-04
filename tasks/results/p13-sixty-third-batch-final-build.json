@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "date": "2026-10-16",
+  "finalBuildExitCode": 0,
+  "unitTests": 129,
+  "pageChecks": 44,
+  "builtPages": 165,
+  "liveRoutes": 13,
+  "httpEvidence": "tasks/results/p13-sixty-third-batch-http.json",
+  "searchEvidence": "tasks/results/p13-sixty-third-batch-search.json",
+  "layoutEvidence": "tasks/results/p13-sixty-third-batch-layout.json",
+  "buildLog": "/tmp/ai-chain-p13-20261015/batch63-final-build.log",
+  "buildLogSha256": "9f00914cf67a650c3cadf94e9996e312f7ac08c282beb3b1351233a442ff3cf5",
+  "files": {
+    "companies/APLD.md": "8a0cc16c8db1520afaea14d2dc0e174e9a5610e3cec69b21ca0b2d1d29621ca2",
+    "constraints/C65-power-ready-campuses.md": "7d2ede70a2bea9ec333b6aba07607da9a9191f8de321450ca7ae7015bd2bb27b",
+    "signals/_evidence-series.md": "46a177ef8579c96989e733b4850bf7eb09d621c262ee238807dc55cac38ba970",
+    "signals/_scan-list.md": "65f209ac41b0ea6e7dae8ddc970100072bbc7e409a76e1dd4a3e000a9e857d7c",
+    "signals/_funding-quality.md": "bb681f5af8dc03fbe368d32f4508670ff87ec96faaee84ad3ac6ed6ba31f22b6",
+    "signals/2026-10-15-scan-a.md": "59f64cc7bb73b45e47f91977b988f87c94784eda0613ab71a6c342872a4511e9",
+    "signals/2026-10-15-scan-b.md": "06e9c46465f43442dca8bd0c1fa26ad638a83e9401d1e3120e51f4fad4bfc5b3",
+    "reviews/2026-10-15-next-phase-review.md": "768a32cbe52f54cd6b04b6cab21eb1301a43e10c28bdb6eff9f8a2a62ea780e0",
+    "tasks/results/p13-company-audit.json": "db8c5391749163d04e3713211afad40b932617933ce5e5d0fec02a5ca9c8798a",
+    "tasks/results/p13-company-audit.md": "f2bc2748c4fcb5050da9559bf4fb8fdb2bbee8871bb4854a28843d44ceb1da5a",
+    "docs/NEXT-PHASE.md": "1b8f44fae22aad3d98c6772d3c7c81072be7d3e6240364a2c8d155282d71fd70",
+    "docs/BRIEF.md": "7cde996887f57105878250656ced85f87800d3293c2e4c67e50ac196bbbbbf41",
+    "docs/PHASE.md": "dac910575f7790c6f1f01d1b5a2edea1f1882fe556bc9ec3c26bc052423399cf",
+    "handoff.md": "551d34992cb66cdd1cd755005a3869672fd7df09744951732be771e1df5d7591"
+  },
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

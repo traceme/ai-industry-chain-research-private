@@ -1,0 +1,282 @@
+{
+  "checkedAt": "2026-10-23",
+  "objective": "下一轮先完成财报补证＋市场口径修复，再推进三个具体研究对象",
+  "status": "five scoped deliverables completed; underlying research gaps remain explicit",
+  "acceptanceBasis": "reviews/2026-10-23-project-review-and-next-actions.md sections 4 and 5",
+  "requirements": [
+    {
+      "id": "P0-A",
+      "status": "delivered within original acceptance scope",
+      "evidence": [
+        "reviews/2026-10-23-disco-besi-disclosure-check.md",
+        "reviews/2026-10-23-besi-q3-formal-followup.md",
+        "signals/_focus-cards.md",
+        "signals/_evidence-series.md",
+        "signals/_scan-list.md",
+        "companies/6146-T.md",
+        "companies/BESI-AS.md",
+        "constraints/C20-advanced-packaging-equipment.md"
+      ],
+      "result": "DISCO季度/半年及BESI Q3正式原件均取得并回写；集团现金、产品采用与客户接受分列。九卡核心仍0/9，BESI历史18/15客户定义未解决。"
+    },
+    {
+      "id": "P0-B",
+      "status": "delivered within original acceptance scope",
+      "evidence": [
+        "reviews/2026-10-23-market-context-fix.md",
+        "site/tests/market-context.test.mjs",
+        "tasks/results/earnings-market-2026-10-23-acceptance.json"
+      ],
+      "result": "6实体7档案行的档案/演示/标的市场一致；未知不默认美国。按页面默认规则重算138，历史图片保留。"
+    },
+    {
+      "id": "P1-A",
+      "status": "delivered within original acceptance scope",
+      "evidence": [
+        "signals/2026-10-23-mh02-childress-followup.md",
+        "signals/2026-10-22-mh02-childress-baseline.md"
+      ],
+      "result": "H1—4增量查新矩阵完成、补11-05披露日程；无新接受原件，未知保留。E1事件窗2026-12-31得州当地日结束、资料截止2027-01-31北京时间日结束不变；M1/Q1不可评分。"
+    },
+    {
+      "id": "P1-B",
+      "status": "delivered within original acceptance scope",
+      "evidence": [
+        "reviews/2026-10-23-yieldstar1390-product-card.md"
+      ],
+      "result": "固定1390蚀刻后量测对象、支持/否定条件、来源和缺口。客户/节点资格、产出、净价/续费、替换认证与现金未知，不伪造基线。"
+    },
+    {
+      "id": "P1-C",
+      "status": "delivered within original acceptance scope",
+      "evidence": [
+        "reviews/2026-10-23-spm-filtration-product-card.md",
+        "tasks/results/spm-reference-2026-10-23-evidence.json"
+      ],
+      "result": "固定SPM使用点场景、7 nm参考SKU及配对温压边界。实际采购配置、现场资格、寿命/净价、合格第二来源与现金未知；APS不当纯过滤。"
+    }
+  ],
+  "tests": {
+    "unit": {
+      "passed": 154,
+      "failed": 0,
+      "logSha256": "f39a5c0fbd662575f428c518b9a7cadb924a66579568920ec521e3045b546026"
+    },
+    "build": {
+      "passed": 51,
+      "failed": 0,
+      "logSha256": "e56486248db2c649c480665cb17b34e0476d6b07935dc30ef82803e1e690940b"
+    },
+    "extraT3": "passed",
+    "checkDist": "221/221 pages passed"
+  },
+  "protectionAudit": {
+    "baselineCommit": "ee15c00",
+    "counts": {
+      "layers": 17,
+      "registeredConstraints": 84,
+      "filedConstraints": 60,
+      "companyDossiers": 22,
+      "targets": 292,
+      "defaultUSFilter": 138,
+      "currentIndicators": 307,
+      "candidateReviews": 19
+    },
+    "statuses": [
+      {
+        "status": "有读数",
+        "count": 24
+      },
+      {
+        "status": "部分",
+        "count": 245
+      },
+      {
+        "status": "未取",
+        "count": 37
+      },
+      {
+        "status": "需订阅",
+        "count": 0
+      },
+      {
+        "status": "季度待发布",
+        "count": 1
+      },
+      {
+        "status": "未填",
+        "count": 0
+      }
+    ],
+    "changedIndicators": [
+      "C20-1"
+    ],
+    "unchangedIndicators": 306,
+    "protectedFiles": [
+      {
+        "path": "AGENTS.md",
+        "sha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+        "unchanged": true
+      },
+      {
+        "path": "signals/2026-10-22-mh02-childress-baseline.md",
+        "sha256": "3106fec0cc916c44d293c5a1ee4793d08c8a3826ac0f5fd61103c06182d244a6",
+        "unchanged": true
+      },
+      {
+        "path": "tasks/results/research-2026-10-22-childress-protocol-v1.json",
+        "sha256": "658ec09376bbb940f37e9b978149ce0dea43fbf829fa4cca53c68b75bfe7b9c4",
+        "unchanged": true
+      },
+      {
+        "path": "tasks/results/research-2026-10-22-childress-protocol-v1-1.json",
+        "sha256": "46e4707eee20d46a4609b2be1d2b55f635d596699b5b72a0ca8e5870a026a290",
+        "unchanged": true
+      },
+      {
+        "path": "tasks/jobs.json",
+        "sha256": "47aa1dcc7d30756ad4df0c579a9f5e5283d77d822c641096816f34d56f17140d",
+        "unchanged": true
+      },
+      {
+        "path": "tasks/review-index.md",
+        "sha256": "ef42b49192f23955e9d333ba08fd4cf1b842b71c098d722e58daaaa0c9d9ab6e",
+        "unchanged": true
+      },
+      {
+        "path": "docs/BRIEF.md",
+        "sha256": "01e9269852975ac3dd1de8967aabb152e01f22d21209a47b2740547663d3e144",
+        "unchanged": true
+      },
+      {
+        "path": "tasks/results/earnings-market-2026-10-23-acceptance.json",
+        "sha256": "ddfab83a9e9091288f2e4ea47f731dad89709acbcfdef4bc30e16bb01261059b",
+        "unchanged": true
+      },
+      {
+        "path": "tasks/results/earnings-2026-10-23-evidence.json",
+        "sha256": "12942d6b06f255d6b822cbefb00740a43fcf8dbb69fa0f4cc0198f542c6ad6ba",
+        "unchanged": true
+      },
+      {
+        "path": "tasks/results/research-objects-2026-10-23-evidence.json",
+        "sha256": "6e9873f7834b061227678c982eda36559de5f95c34b6c7cdd68677abbe38ebf6",
+        "unchanged": true
+      }
+    ],
+    "all60ConstraintStateFieldsPreserved": true,
+    "historicalCompanyAndC20BodiesPreserved": true,
+    "siteAndFrozenArtifactsUnchanged": true,
+    "focusSourceLabels": 9,
+    "financialArithmeticAndSourceHashes": true
+  },
+  "http": [
+    {
+      "route": "/",
+      "status": 200,
+      "bytes": 214818,
+      "expected": null,
+      "found": true
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "bytes": 109926,
+      "expected": "BESI Q3正式资料",
+      "found": true
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "bytes": 3333478,
+      "expected": "138",
+      "found": true
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "bytes": 125776,
+      "expected": "107.114",
+      "found": true
+    },
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "bytes": 94889,
+      "expected": "正式Q3已取得",
+      "found": true
+    },
+    {
+      "route": "/reviews/2026-10-23-besi-q3-formal-followup/",
+      "status": 200,
+      "bytes": 9851,
+      "expected": "98.638",
+      "found": true
+    },
+    {
+      "route": "/reviews/2026-10-23-spm-filtration-product-card/",
+      "status": 200,
+      "bytes": 11693,
+      "expected": "TRSM04E00P6M31SP",
+      "found": true
+    },
+    {
+      "route": "/reviews/2026-10-23-yieldstar1390-product-card/",
+      "status": 200,
+      "bytes": 9443,
+      "expected": "1390",
+      "found": true
+    },
+    {
+      "route": "/signals/2026-10-23-mh02-childress-followup/",
+      "status": 200,
+      "bytes": 8835,
+      "expected": "11-05",
+      "found": true
+    }
+  ],
+  "browser": {
+    "session": "besi-q3-followup",
+    "queries": [
+      "TRSM04E00P6M31SP",
+      "BESI Q3正式补证"
+    ],
+    "nativeNavigation": [
+      "/reviews/2026-10-23-spm-filtration-product-card/",
+      "/reviews/2026-10-23-besi-q3-formal-followup/"
+    ],
+    "note": "BESI result below viewport: native scroll and visible-coordinate click reached page; expected cash and backlog distinction rendered.",
+    "viewport": [
+      1280,
+      577
+    ],
+    "documentWidth": 1280,
+    "visualReview": "BESI page screenshot inspected. No UI code changes; prior desktop/mobile market validation retained."
+  },
+  "priorSnapshot": "tasks/results/earnings-market-2026-10-23-acceptance.json",
+  "supersedesOnly": [
+    "BESI formal Q3 retrieval status",
+    "filtration reference SKU status"
+  ],
+  "cumulativeChangedIndicators": [
+    "C20-1",
+    "C20-3"
+  ],
+  "fullWeeklyScanStill": "2026-10-21",
+  "focusCoreComplete": "0/9",
+  "newConstraintIds": 0,
+  "notInThisWorkPackage": [
+    "26份整档补审",
+    "ERCOT逐站原因",
+    "下一轮307项全量扫描",
+    "未来客户接受与产品资格验证",
+    "P14估值刷新",
+    "V1/V2图片重导出"
+  ],
+  "publication": {
+    "repository": "traceme/ai-industry-chain-research",
+    "visibilityVerified": "PRIVATE",
+    "liveSite": "http://172.16.22.239:4322/",
+    "versionTrace": "Use Git history for final commit; HTTP content verified after build."
+  }
+}

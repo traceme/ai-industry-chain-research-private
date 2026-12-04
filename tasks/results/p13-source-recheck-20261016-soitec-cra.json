@@ -1,0 +1,70 @@
+{
+  "asOf": "2026-10-16",
+  "previousGoalTurnClassification": "progress: batch100 Aixtron preliminary disclosure published",
+  "currentGoalTurnClassification": "no_progress",
+  "consecutiveNoMaterialProgressTurns": 1,
+  "scope": "Soitec C32-1 CRA actual signing, cash deposits and scheduled H1 FY27 recheck",
+  "sources": [
+    {
+      "url": "https://www.soitec.com/home/investors/regulated-information/financial-reports--results-other-regulated-releases",
+      "publicationDate": "dynamic index, collected 2026-10-16",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-soitec-index.txt",
+      "sha256": "59630503059e58f2a2b8bd341e38d33fae10fbf3a36e671014e7aed2693be908"
+    },
+    {
+      "url": "https://www.soitec.com/docs/default-source/financial-reports/2026-2027/2026-09-18---soitec---project-signal-pricing---en.pdf?Status=Master&sfvrsn=3d7cf22c_3",
+      "publicationDate": "2026-09-18",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-soitec-bonds.pdf",
+      "sha256": "6722bac631720cff9ad32a0b5676950117af6e35fd761232438cbcbd74b893de"
+    },
+    {
+      "url": "https://www.soitec.com/docs/default-source/financial-reports/2026-2027/2026-09-17---soitec-project-signal---en.pdf?Status=Master&sfvrsn=2c30bfcf_3",
+      "publicationDate": "2026-09-17",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-soitec-launch.pdf",
+      "sha256": "03618055527b6576aec2f3d4ac9dee85ea2b297875f21f9347ec5f544171ec85"
+    }
+  ],
+  "findings": [
+    {
+      "source": "2026-09-18 pricing release pages 1–2",
+      "nature": "financing placement and expected settlement",
+      "detail": "Issuer announces successful EUR500m bond placement; September25 settlement remains expected in this document. It is not a CRA deposit receipt. Pages1–2 rendered and visually inspected."
+    },
+    {
+      "source": "2026-09-17 launch release",
+      "nature": "financing terms",
+      "detail": "No CRA customer-signing, deposit receipt or Photonics-SOI segment actuals identified in extracted text; mentions of customer relate to investor eligibility."
+    },
+    {
+      "source": "official regulated release index",
+      "detail": "Financial results section displays FY27Q1 July22; other releases include September2 trading update already covered in batch17 and September17/18 financing notices."
+    },
+    {
+      "source": "https://www.soitec.com/home/investors",
+      "detail": "Calendar displays H1FY27 November18. The AI X Connectivity link resolves to a March2026 presentation, not a post-September signing update."
+    }
+  ],
+  "searchLimits": [
+    "An initial malformed site query returned unrelated hits and was discarded.",
+    "Corrected official-domain searches returned no results; this does not prove no disclosure exists elsewhere.",
+    "Bond web-tool links failed; direct downloads succeeded and PDF magic verified.",
+    "No new issuer settlement statement or customer confirmation obtained; lack of evidence is not evidence of unpaid deposits."
+  ],
+  "requiredEvidenceStillMissing": [
+    "actual CRA signed customer count and committed volume",
+    "fixed-price and forfeiture/cancellation terms from primary source",
+    "deposit due versus actually received cash",
+    "H1FY27 product revenue and Singapore qualified delivery"
+  ],
+  "nextAction": "Audit other outstanding core/company dependencies against available new primary filings; revisit Soitec on a new CRA/customer statement or actual H1 report. Do not repeatedly reread these two financing notices for deposit receipts.",
+  "publishedStateChanged": false,
+  "publishedManifest": "tasks/results/p13-hundredth-batch-final-build.json",
+  "publishedHashesAllMatch": true,
+  "goalComplete": false,
+  "goalStatus": "active",
+  "wholeGoalBlockedProven": false,
+  "note": "New financing background does not satisfy a required product/cash evidence field and is not counted as a substantive research batch. No site rebuild needed for this execution-only audit."
+}

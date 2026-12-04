@@ -1,0 +1,422 @@
+{
+  "asOf": "2026-10-16",
+  "checkedAtUTC": "2026-10-16T14:53:00.381032+00:00",
+  "scope": "AVGO/ONTO/NRG/TLN财报目录及客户融资、投资结算、现金税和容量转让定向复核；原四项合同范围不变",
+  "previousGoalTurn": "progress: 第114批完成搜索、布局、完整性及内网发布验收",
+  "currentGoalTurn": "no_progress: 八个入口未提供关闭验收缺口的新财务或产品实绩",
+  "consecutiveNoMaterialProgressTurns": 1,
+  "goalStatus": "active",
+  "goalComplete": false,
+  "wholeGoalBlockedDeclared": false,
+  "blocker": "核心产品/客户/项目三期实绩、实际结算与完整报表字段仍未取得；未来复评尚未到期",
+  "sources": [
+    {
+      "name": "avgo SEC submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001730168.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-1-avgo.txt",
+      "sha256": "8c3078ef34739a317c5ee664d9416b4a1e4b0f372bc01596a653c3e44e3288bd",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "latestRelevantFilings": [
+        {
+          "filingDate": "2026-09-10",
+          "form": "10-Q",
+          "accessionNumber": "0001730168-26-000080",
+          "primaryDocument": "avgo-20260802.htm"
+        },
+        {
+          "filingDate": "2026-09-02",
+          "form": "8-K",
+          "accessionNumber": "0001730168-26-000076",
+          "primaryDocument": "avgo-20260902.htm"
+        },
+        {
+          "filingDate": "2026-07-06",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-295589",
+          "primaryDocument": "d84378d8k.htm"
+        },
+        {
+          "filingDate": "2026-06-18",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-275077",
+          "primaryDocument": "d149683d8k.htm"
+        },
+        {
+          "filingDate": "2026-06-11",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-266777",
+          "primaryDocument": "d152717d8k.htm"
+        },
+        {
+          "filingDate": "2026-06-09",
+          "form": "10-Q",
+          "accessionNumber": "0001730168-26-000054",
+          "primaryDocument": "avgo-20260503.htm"
+        },
+        {
+          "filingDate": "2026-06-03",
+          "form": "8-K",
+          "accessionNumber": "0001730168-26-000051",
+          "primaryDocument": "avgo-20260603.htm"
+        },
+        {
+          "filingDate": "2026-04-21",
+          "form": "8-K",
+          "accessionNumber": "0001730168-26-000039",
+          "primaryDocument": "avgo-20260420.htm"
+        }
+      ],
+      "newCompleteFinancialInputsFound": false
+    },
+    {
+      "name": "onto SEC submissions",
+      "url": "https://data.sec.gov/submissions/CIK0000704532.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-1-onto.txt",
+      "sha256": "a7250b2619360de379a33ced8ec66a53bbdf326c263ff8da54eda953fc96d898",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "latestRelevantFilings": [
+        {
+          "filingDate": "2026-08-10",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-341337",
+          "primaryDocument": "d125405d8k.htm"
+        },
+        {
+          "filingDate": "2026-08-06",
+          "form": "10-Q",
+          "accessionNumber": "0001193125-26-338401",
+          "primaryDocument": "onto-20260630.htm"
+        },
+        {
+          "filingDate": "2026-08-06",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-337990",
+          "primaryDocument": "onto-20260806.htm"
+        },
+        {
+          "filingDate": "2026-05-21",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-234610",
+          "primaryDocument": "d17904d8k.htm"
+        },
+        {
+          "filingDate": "2026-05-20",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-232522",
+          "primaryDocument": "onto-20260520.htm"
+        },
+        {
+          "filingDate": "2026-05-18",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-227915",
+          "primaryDocument": "d147805d8k.htm"
+        },
+        {
+          "filingDate": "2026-05-05",
+          "form": "10-Q",
+          "accessionNumber": "0001193125-26-206707",
+          "primaryDocument": "onto-20260331.htm"
+        },
+        {
+          "filingDate": "2026-05-05",
+          "form": "8-K",
+          "accessionNumber": "0001193125-26-206365",
+          "primaryDocument": "onto-20260505.htm"
+        }
+      ],
+      "newCompleteFinancialInputsFound": false
+    },
+    {
+      "name": "nrg SEC submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001013871.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-1-nrg.txt",
+      "sha256": "7f201777d133fe4d6a5d24396eebb77acab814f4df72dc52916bc70a37daf1ae",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "latestRelevantFilings": [
+        {
+          "filingDate": "2026-08-04",
+          "form": "10-Q",
+          "accessionNumber": "0001013871-26-000020",
+          "primaryDocument": "nrg-20260630.htm"
+        },
+        {
+          "filingDate": "2026-08-04",
+          "form": "8-K",
+          "accessionNumber": "0001013871-26-000018",
+          "primaryDocument": "nrg-20260804.htm"
+        },
+        {
+          "filingDate": "2026-07-15",
+          "form": "8-K",
+          "accessionNumber": "0001104659-26-083743",
+          "primaryDocument": "tm2620335d1_8k.htm"
+        },
+        {
+          "filingDate": "2026-05-21",
+          "form": "8-K",
+          "accessionNumber": "0001104659-26-064884",
+          "primaryDocument": "tm2615243d1_8k.htm"
+        },
+        {
+          "filingDate": "2026-05-06",
+          "form": "10-Q",
+          "accessionNumber": "0001013871-26-000012",
+          "primaryDocument": "nrg-20260331.htm"
+        },
+        {
+          "filingDate": "2026-05-06",
+          "form": "8-K",
+          "accessionNumber": "0001013871-26-000010",
+          "primaryDocument": "nrg-20260506.htm"
+        },
+        {
+          "filingDate": "2026-05-01",
+          "form": "8-K",
+          "accessionNumber": "0001104659-26-053755",
+          "primaryDocument": "tm2612875d1_8k.htm"
+        },
+        {
+          "filingDate": "2026-04-30",
+          "form": "8-K/A",
+          "accessionNumber": "0001104659-26-052882",
+          "primaryDocument": "tm2612875d2_8ka.htm"
+        }
+      ],
+      "newCompleteFinancialInputsFound": false
+    },
+    {
+      "name": "tln SEC submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001622536.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-1-tln.txt",
+      "sha256": "972165ba33644be8c2dec8fa5ed5a535e7b12cdf5c0f96553fb50b40814803da",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "latestRelevantFilings": [
+        {
+          "filingDate": "2026-09-29",
+          "form": "8-K",
+          "accessionNumber": "0001622536-26-000074",
+          "primaryDocument": "tln-20260925.htm"
+        },
+        {
+          "filingDate": "2026-08-12",
+          "form": "8-K/A",
+          "accessionNumber": "0001622536-26-000070",
+          "primaryDocument": "tln-20260615.htm"
+        },
+        {
+          "filingDate": "2026-08-05",
+          "form": "10-Q",
+          "accessionNumber": "0001622536-26-000066",
+          "primaryDocument": "tln-20260630.htm"
+        },
+        {
+          "filingDate": "2026-08-05",
+          "form": "8-K",
+          "accessionNumber": "0001622536-26-000065",
+          "primaryDocument": "tln-20260805.htm"
+        },
+        {
+          "filingDate": "2026-07-14",
+          "form": "8-K",
+          "accessionNumber": "0001622536-26-000058",
+          "primaryDocument": "tln-20260714.htm"
+        },
+        {
+          "filingDate": "2026-06-18",
+          "form": "8-K/A",
+          "accessionNumber": "0001622536-26-000053",
+          "primaryDocument": "tln-20251125.htm"
+        },
+        {
+          "filingDate": "2026-06-15",
+          "form": "8-K",
+          "accessionNumber": "0001622536-26-000048",
+          "primaryDocument": "tln-20260615.htm"
+        },
+        {
+          "filingDate": "2026-05-21",
+          "form": "8-K",
+          "accessionNumber": "0001622536-26-000042",
+          "primaryDocument": "tln-20260520.htm"
+        }
+      ],
+      "newCompleteFinancialInputsFound": false
+    },
+    {
+      "name": "avgo-news",
+      "url": "https://investors.broadcom.com/financial-information/financial-news-releases",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-1-avgo-news.txt",
+      "sha256": "cb2a184707caa4ec03693cd36d23ea3388cc29616d2d130f622c8a1873c8d7a6",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "公司新闻目录最新10月13日为HyperArmor产品，最新财报公告9月2日；目录未提供客户融资责任实际结算。目录不证明其他渠道无资料。"
+    },
+    {
+      "name": "onto-close",
+      "url": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Completes-Strategic-Investment-in-Rigaku-Holdings-Corporation/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-1-onto-close.txt",
+      "sha256": "d70223a601638580938792fca07f31266805e08155a4762f1affd51bfaded0fb",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "8月10日已读交割公告，日元billion原单位错误仍在；既有第五十三批用协议核正。此次未补投资后实际现金余额/费用及公允价值，不将约720百万美元当新的精确美元结算。"
+    },
+    {
+      "name": "nrg-cash",
+      "url": "https://investors.nrg.com/financials/annual-cash-flow",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-1-nrg-cash.txt",
+      "sha256": "8b73a270c33fc74285f19e17258e7decf1116ff0991e6dbfb14481bfa67d1d2b",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "IR页面明确Source: LSEG，百万美元；年度现金税67/182/48重现既有年报值，非新的公司解释，不能解决公告70/184与年报67/182差3/2。"
+    },
+    {
+      "name": "tln-transaction",
+      "url": "https://ir.talenenergy.com/node/9566/html",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-1-tln-transaction.txt",
+      "sha256": "da7e548a713d77263752451c73994f651ff670e7be295b85a63e5e43e82d712d",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina official source",
+      "result": "既有9月29日8-K。容量转让段使用was advanced，故不声称全部收款均未发生；精确折后净到账及ASR最终股数/结算仍未取得。初始约4百万股和未来最终结算条件不当当前精确股数。"
+    }
+  ],
+  "searchCrosscheck": {
+    "method": "web搜索官方发行人/监管资料，非官方搜索结果未作事实依据",
+    "selectedUrls": [
+      "https://investors.broadcom.com/financial-information/financial-news-releases",
+      "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Completes-Strategic-Investment-in-Rigaku-Holdings-Corporation/default.aspx",
+      "https://investors.nrg.com/financials/annual-cash-flow",
+      "https://ir.talenenergy.com/node/9566/html"
+    ],
+    "result": "返回既有财报/交易公告；未由搜索未命中推断不存在披露"
+  },
+  "requirements": [
+    {
+      "id": "S1",
+      "requirement": "307项执行范围逐条判断",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S2",
+      "requirement": "234项应取尝试、证据及口径判定",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S3",
+      "requirement": "两份扫描、十类合并面板及七条触发",
+      "status": "verified",
+      "evidence": "signals/2026-10-15-scan-a.md; signals/2026-10-15-scan-b.md"
+    },
+    {
+      "id": "S4",
+      "requirement": "未知不当未触发",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "E1",
+      "requirement": "九项指标定义和三期可比核心读数",
+      "status": "incomplete",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "E2",
+      "requirement": "验证、反证处置和复核日期",
+      "status": "partial",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "F1",
+      "requirement": "22家公司最新披露/原始现金逐项核验",
+      "status": "partial",
+      "evidence": "tasks/results/p13-company-audit.json"
+    },
+    {
+      "id": "F2",
+      "requirement": "完整现金流/估值配对及适用CAP",
+      "status": "incomplete",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "F3",
+      "requirement": "ADR/载体身份、比例、流动性与纯度缺口",
+      "status": "partial",
+      "evidence": "tasks/results/p13-adr-audit.json"
+    },
+    {
+      "id": "F4",
+      "requirement": "三项既定实际复评",
+      "status": "waiting_actual_disclosure",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "P1",
+      "requirement": "T2/T5/T6旧任务关闭",
+      "status": "verified",
+      "evidence": "handoff.md"
+    },
+    {
+      "id": "P2",
+      "requirement": "状态文档与当前数据一致",
+      "status": "verified_for_current_batch",
+      "evidence": "tasks/results/p13-114th-batch-final-build.json",
+      "limit": "仅本批发布验证，不代表全部研究最终验收"
+    },
+    {
+      "id": "P3",
+      "requirement": "测试、构建、内网及搜索验收",
+      "status": "verified_for_current_batch",
+      "evidence": "tasks/results/p13-114th-batch-final-build.json",
+      "limit": "仅本批发布验证，不代表全部研究最终验收"
+    }
+  ],
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "externalPrerequisites": [
+    {
+      "id": "Aixtron",
+      "dates": [
+        "2026-10-29"
+      ],
+      "state": "preliminary_disclosed_full_review_incomplete",
+      "preliminaryDate": "2026-10-15",
+      "evidence": "reviews/2026-10-16-recheck-aixtron-preliminary.md"
+    },
+    {
+      "id": "WF6",
+      "dates": [
+        "2026-11-10",
+        "2026-11-12"
+      ],
+      "state": "waiting_actual_disclosure"
+    },
+    {
+      "id": "Soitec",
+      "dates": [
+        "2026-11-18"
+      ],
+      "state": "waiting_actual_disclosure",
+      "baselineEvidence": "tasks/results/p13-114th-batch-soitec.json",
+      "nextAction": "11月18日实际披露后对照FY26基线，核新CRA签约/修改、承诺量及净价、保证金应付/实收/退款与可罚没条件，并拆分光子SOI和集团范围；历史余额变化不代替现金流"
+    }
+  ],
+  "publishedDataUnchanged": true,
+  "publicationManifestVerified": {
+    "path": "tasks/results/p13-114th-batch-final-build.json",
+    "sha256": "ac12556099bb0b97cf07c86ee4f8e86c666e678d3e997e9aa2b7426cf9d0d00e",
+    "files": 18
+  },
+  "allFetchHandlesTerminal": true,
+  "limits": [
+    "目录/缓存不证明所有公开渠道均无资料。",
+    "未把重复读取、标准化数据商镜像或交易计划充作新的观测期。",
+    "本轮未新增可核实研究输入，不运行无变化的网站构建。",
+    "仅第一次连续无实质进展；未宣告全目标阻塞。"
+  ],
+  "nextAction": "继续审阅其他核心及公司既有缺口，按原始来源判断是否仍可推进；只有同一阻塞连续三轮且确无可独立工作时才标记blocked。"
+}

@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "456eadfb8b1190c9abff854a594c2c40d5360f0f2bc047ed1331bec378d83e47"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "e75196e24b95a90ea575b10f22caad4aae213de9e9d78b3703256972375abc97"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十批更新",
+      "termFound": true,
+      "sha256": "a4241be4f5d42ebbcee61174b47cf84bc74ef7ad7ac6e17cb2f904ec7eee9236"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "ef694e3f1b5222aabe2168cb4711e60ba06d6f87b07fffff4533db417d819218"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "49077457edb38685ffb72d1a77feb7597fb29267a40c0b62d5792439e29febb9"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计120行",
+      "termFound": true,
+      "sha256": "e778e70ae4531ec996ebc009bad773d761d0a0cb370b46b64d6c783225583cb7"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "混合供电路径与故障验收边界",
+      "termFound": true,
+      "sha256": "f841fd6303679a691dd49850b47d3f60d67a0126bcffc444c0f16a928761f190"
+    },
+    {
+      "route": "/c/C43/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "磁性元件固定规格与报价缺口",
+      "termFound": true,
+      "sha256": "68c094c85aca7731dfd6ba55c900d45303cf3c03b18d5f500af22d33e454a3e8"
+    },
+    {
+      "route": "/c/C40/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "铜箔粗糙度、工艺与客户资格",
+      "termFound": true,
+      "sha256": "7489a0930e1111db1b9a442e8cf669df08b066f747c8876198163274921be9ee"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C23",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    },
+    {
+      "route": "/c/C39/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "沪电现金转换与营运资金核对",
+      "termFound": true,
+      "sha256": "81dc73b34ad6b40a56db0a915f69e921a4d3564d33fa803733002bca73a01ac4"
+    }
+  ]
+}

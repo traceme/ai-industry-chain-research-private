@@ -1,0 +1,372 @@
+{
+  "asOf": "2026-10-15",
+  "scope": [
+    "C25-1",
+    "C25-3",
+    "C25-5",
+    "C29-1",
+    "C23-1",
+    "C23-2"
+  ],
+  "sources": [
+    {
+      "key": "central-calendar",
+      "url": "https://www.cgco.co.jp/ir/schedule.html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-central-calendar.txt",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 4390,
+      "sha256": "a250494701772707171d8fc72cfd458ede6336192b9b90a0cf2e73c2cd99d558",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "skc-news",
+      "url": "https://www.skc.kr/m/eng/Conmmunication/news/system.do?gubun=004003",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-skc-news.txt",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 7205,
+      "sha256": "dbac83ef9b7f5046af98aa1e13c2d50b1a8b48a57304db798553fc2f72efd381",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "nittobo-ir",
+      "url": "https://www.nittobo.co.jp/eng/ir/library/financial_results.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-nittobo-ir.txt",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 11691,
+      "sha256": "5717bcd979e9527b02b6958ead9dc8165466026e75a34f90d4cce0a39f396a0a",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "mof-code",
+      "url": "https://gss.mof.gov.cn/gzdt/zhengcefabu/202604/P020260428407579725260.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-mof-code.pdf",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 1254229,
+      "sha256": "ceb0a9423a414897d3fd4d4380cfe9a76c42948062318289489a22fe8e3b4c67",
+      "reportPeriod": "2026 tariff code table",
+      "publicationDate": null,
+      "independence": "政府原始税目表，仅编码事实"
+    },
+    {
+      "key": "kanto-q1",
+      "url": "https://www2.jpx.co.jp/disc/40470/140120260807515811.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-kanto-q1.pdf",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 611473,
+      "sha256": "fe1be460d065de3a3b666accdb1d0c158f13f54e7c8dbfaa515bf1e95e479fc7",
+      "reportPeriod": "2026-04-01—2026-06-30",
+      "publicationDate": "2026-08-10",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "honghe-funds",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-14/1225471950.PDF",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-honghe-funds.pdf",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 138385,
+      "sha256": "4b887d663b4c9a705356f9efd6b898ddccc02ff2c7c15e035c66984f9eca492a",
+      "reportPeriod": "2026-01-01—2026-06-30",
+      "publicationDate": "2026-08-14",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "twglass",
+      "url": "https://wwwc.twse.com.tw/pdf/ch/1802_ch.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-twglass.pdf",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 379922,
+      "sha256": "d6a70d8c4d5b9402c439cf090f0eba12c69fa1e52a995a37f5c14e12f498e17f",
+      "reportPeriod": "dynamic issuer overview generated 2026-10-15",
+      "publicationDate": "2026-10-15",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "nittobo-qa",
+      "url": "https://ssl4.eir-parts.net/doc/3110/ir_material_for_fiscal_ym3/210047/00.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-nittobo-qa.pdf",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 235758,
+      "sha256": "1c4498389a575b89d8ccf4660d4e4aeda1d21f131f97b73e9e6d3542060de2ee",
+      "reportPeriod": "2026-04-01—2026-06-30; meeting 2026-08-05",
+      "publicationDate": null,
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "nittobo-q1",
+      "url": "https://ssl4.eir-parts.net/doc/3110/ir_material_for_fiscal_ym3/209582/00.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-nittobo-q1.pdf",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 1649356,
+      "sha256": "79fcf50bb22d7df55de5ec601f22ea8e991ff21fcaeec9449d19d3587a5d7c4c",
+      "reportPeriod": "2026-04-01—2026-06-30",
+      "publicationDate": "2026-08-05",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "entegris-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex991.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-entegris-q2.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 25025,
+      "sha256": "d8b10edc9343de1dc85705fa1eb3f62273212392d5217ac347c17376a86e5ef6",
+      "reportPeriod": "quarter ended 2026-06-27",
+      "publicationDate": "2026-08-04",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "entegris-patent",
+      "url": "https://investor.entegris.com/news/news-details/2026/Entegris-Achieves-Further-Success-in-Defending-Its-CMP-Slurry-Patent-Portfolio/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-entegris-patent.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 7317,
+      "sha256": "f05d037ee851f852b1bdb434450226dcec2823fd23585d9f6702d564fcded9a0",
+      "reportPeriod": "issuer patent announcement",
+      "publicationDate": "2026-08-18",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "fusion-feb",
+      "url": "https://info.fusionww.com/blog/the-greensheet-february-2026",
+      "path": "/tmp/ai-chain-p13-20261015/sources/c391d7ec842d1b7a-retry.txt",
+      "accessDate": "2026-10-15",
+      "reportPeriod": "2026-02 historical channel",
+      "publicationDate": null,
+      "backend": "same-day cached agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 15271,
+      "sha256": "9b6f52334dcb1b12cd1b3c78144d424b0f4bb0f233e06a7a43415b3b627ada48",
+      "independence": "渠道观察，客户转述未独立验证"
+    },
+    {
+      "key": "entegris-annual",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000055/ars2025final.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/sources/4b994e5acb7fa444-retry.txt",
+      "accessDate": "2026-10-15",
+      "reportPeriod": "FY2025",
+      "publicationDate": null,
+      "backend": "same-day cached agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 358648,
+      "sha256": "88721ebe7b1702354ac31cb4d3fbce2633e854088d30f1f38e37313599aa52d2",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "central-rendered",
+      "url": "https://www.cgco.co.jp/ir/schedule.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-central-visible.txt",
+      "accessDate": "2026-10-15",
+      "reportPeriod": null,
+      "publicationDate": null,
+      "backend": "agent-browser rendered official calendar",
+      "status": "retrieved",
+      "bytes": 3819,
+      "sha256": "7d0e95fdf6c7a5eecddf09d9f7fe32f5720ddd5c558a09a2b30631c4cccbf782",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "kanto-calendar",
+      "url": "https://www.kantodenka.co.jp/ir/calendar/",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-kanto-calendar.txt",
+      "accessDate": "2026-10-15",
+      "reportPeriod": null,
+      "publicationDate": null,
+      "backend": "agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 8729,
+      "sha256": "0c607c283e3bde916d53bc0d247e51ce6a9b415028979dc23090c976586236a2",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    },
+    {
+      "key": "skc-sept22",
+      "url": "https://www.skc.kr/m/eng/Conmmunication/news/newsDetail.do?menuCd=&pageIndex=1&gubun=004003&totPage=1&seq=1746&searchCondition=0&searchKeyword=",
+      "path": "/tmp/ai-chain-p13-20261015/batch16-skc-sept22-visible.txt",
+      "accessDate": "2026-10-15",
+      "reportPeriod": "status as disclosed 2026-09-22",
+      "publicationDate": "2026-09-22",
+      "backend": "agent-browser rendered official article",
+      "status": "retrieved",
+      "bytes": 3057,
+      "sha256": "5b3daa8e340fe20f011d92284ea8e2d0840c960c0caa52e8c3bd4457b001e40e",
+      "independence": "一手发布；同主体多文档不重复算独立证据"
+    }
+  ],
+  "updates": {
+    "C25-1": {
+      "status": "部分读数",
+      "reading": "【公司问答／计划】日东纺T-glass扩产未完全兑现、客户考虑其他低CTE来源；T调价与增量供给时点相关，NER本财年暂无调价计划（https://ssl4.eir-parts.net/doc/3110/ir_material_for_fiscal_ym3/210047/00.pdf，会议2026-08-05；发布日期未单列，核验2026-10-15）。FY2026纱炉、FY2027后处理/布量产分列（https://ssl4.eir-parts.net/doc/3110/ir_material_for_fiscal_ym3/209582/00.pdf，2026-08-05，核验2026-10-15）；Fusion二月4→20周仍混合布历史渠道。固定布种当前周数/配额取消未取。",
+      "date": "会议2026-08-05；历史渠道2026-02；核验2026-10-15",
+      "review": "原始问答和产能图核验；T/NER/纱布拆分，当前固定规格交期缺"
+    },
+    "C25-3": {
+      "status": "部分读数",
+      "reading": "【实绩／计划】宏和截至6月30日纱项目资金进度100.02%、研发84.56%，可使用日期均2027年6月，尚未建设完成（https://static.cninfo.com.cn/finalpage/2026-08-14/1225471950.PDF，2026-08-14，核验2026-10-15）。台玻交易所概况本次下载成功（https://wwwc.twse.com.tw/pdf/ch/1802_ch.pdf，2026-10-15，核验2026-10-15），无低CTE单列客户认证/合格出货/转固。资金使用不当产能兑现。",
+      "date": "宏和2026H1，公告2026-08-14；台玻概况2026-10-15；核验2026-10-15",
+      "review": "原募资表视觉与算术已核；台玻访问恢复，产品产出和认证仍缺"
+    },
+    "C25-5": {
+      "status": "部分读数",
+      "reading": "【公司披露／测试计划】SKC具体9月22日公告：Absolics嵌入式样品初评完成、可靠性测试中；非嵌入式参与供方选择，准备年底前PoC。来源：https://www.skc.kr/m/eng/Conmmunication/news/newsDetail.do?menuCd=&pageIndex=1&gubun=004003&totPage=1&seq=1746&searchCondition=0&searchKeyword=，2026-09-22，核验2026-10-15。已非只有入口；客户具名平台、可靠性通过、良率及合格出货未核实，不能确认商业导入。",
+      "date": "公告2026-09-22；核验2026-10-15",
+      "review": "具体公告与动态正文已核；样品/可靠性/PoC与商业验收分开"
+    },
+    "C29-1": {
+      "status": "本周未取",
+      "reading": "目标字段未取。Entegris FY2025年报已核CMP液/垫/后清洗分列、返利抵销售及大客户议价风险（https://www.sec.gov/Archives/edgar/data/1101302/000110130226000055/ars2025final.pdf，发布日期未核实，核验2026-10-15）；Q2仍为混合MS分部（https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex991.htm，2026-08-04，核验2026-10-15）。专利声明只涉及特定浆料；无同配方节点客户的续购、净价、切换耗时序列，不用分部增长替代。",
+      "date": "FY2025及2026Q2；Q2公告2026-08-04；核验2026-10-15",
+      "review": "年报机制与最新季度已审；目标产品字段未取得，状态不提升"
+    },
+    "C23-1": {
+      "status": "部分读数",
+      "reading": "【历史实绩方向】関東電化FY2027/3Q1（2026年4—6月）WF6销量同比下降、价格修正推动增收，公告8月10日（https://www2.jpx.co.jp/disc/40470/140120260807515811.pdf，2026-08-10，核验2026-10-15）；非固定纯度/非中国客户净价与配给。Q2计划関東電化11月10日、中央硝子11月12日，后者日期新核（https://www.cgco.co.jp/ir/schedule.html，发布日期未核实，核验2026-10-15）；实际Q2复评未完成。",
+      "date": "历史期2026-04—06；公告2026-08-10；未来复评11月；核验2026-10-15",
+      "review": "历史量价方向和两家日历已核；固定品级/客户配给及未来Q2待补"
+    },
+    "C23-2": {
+      "status": "本周未取",
+      "reading": "均价未取。官方2026税目表第29页确认28261930为六氟化钨，与28261990其他氟化物分开（https://gss.mof.gov.cn/gzdt/zhengcefabu/202604/P020260428407579725260.pdf，发布日期未核实，核验2026-10-15）。8位品名未分纯度；海关查询导航可读，但统计页浏览器ERR_BLOCKED_BY_CLIENT。未得当月美元金额/净重/目的地/贸易方式，不能算同规格出口均价。",
+      "date": "2026税目表；月度读数未取；核验2026-10-15",
+      "review": "官方8位专属税号已核；统计表访问失败且纯度未分，均价保持未取"
+    }
+  },
+  "preservedFields": {
+    "constraints/C25-t-glass.md": {
+      "阶段": "| 阶段 | 【推断】S3，标注日期 2026-10-09。将登记表“S2 到 S3”落定为 S3：扩产已跨龙头和追赶者，估值已支付增长溢价；不是对股价最高点的认定。 |",
+      "供需状态": "| 供需状态 | 局部紧张；规格：T-glass 低热膨胀合格纱布，不含全部 NE／NER 低介电布；地区：台湾竞品所服务市场（终端地区未披露）；客户：已将竞品列入指定材料名单的客户；日期：2026-10-09。【推断】「机制：为什么卡」记载供货不足，但证据截至原问答日，当前纯 T-glass 直接交期未核实，不外推全球。 |",
+      "优势状态": "| 优势状态 | 稳定；租金来源：认证、短缺；规格：低膨胀纱布；地区：日东纺所服务市场（未分地区）；客户：先进封装材料认证客户；日期：2026-10-09。【推断】「需求驱动」的量增与调价贡献及「谁拿租」的电子材料盈利支持优势，纯 T-glass 利润未单列，竞品入围构成反证。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "C23": null
+    },
+    "constraints/C29-cmp-consumables.md": {
+      "阶段": "| 阶段 | S2（假设，2026-10-10）：据工艺指定与重复消耗作收费权观察假设；登记表阶段按本次指令保留「待定」 |",
+      "供需状态": "| 供需状态 | 未证实；2026-10-10；范围：客户指定配方的 CMP 抛光液、抛光垫及清洗液，地区未拆分；合格供给、净价与交期未核实 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-10；租金来源：认证与切换成本候选；净价、复购强度及产品资本回报尚待核验 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "C23": null
+    },
+    "constraints/_register.md": {
+      "阶段": null,
+      "供需状态": null,
+      "优势状态": null,
+      "定价与证据状态": null,
+      "C23": "| C23 | 特种气体 | 寡头 | 待定 | Air Liquide (AI.PA, Euronext)、Linde (LIN, US)、Nippon Sanso (4091.T, 东京) | C | 技术-生态收费权【假设】 | 未证实 | 未评估 | [WF6 气种行：局部紧张（6N）](../reviews/2026-10-10-semiconstocks-candidates.md#19-wf6-六氟化钨)；[东亚非中国客户，2026Q2–Q3](../reviews/2026-10-10-semiconstocks-candidates.md#19-wf6-六氟化钨)；[后成 093370.KS、関東電化 4047.T](../reviews/2026-10-10-semiconstocks-candidates.md#19-wf6-六氟化钨)；[セントラル硝子 4044.T、中船特气 688146.SS](../reviews/2026-10-10-semiconstocks-candidates.md#19-wf6-六氟化钨) |"
+    }
+  },
+  "agentsSha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "summary": "第十六批补玻纤供给/调价、玻璃基板验证、CMP净价边界及WF6量价/税号；六行人工复核回写。累计91行（应取82、主动补核9），234项应取仍152项待审；当前54有读数/190部分/58未取/5待发布。",
+  "counts": {
+    "有读数": 54,
+    "部分读数": 190,
+    "本周未取": 58,
+    "季度待发布": 5
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-central-calendar.png",
+      "sha256": "551f4516b16b5728d48fe8e947f2cf7e927d1e60c552fcffa4f46b58b0ed1dd7"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-customs-dom.json",
+      "sha256": "c70e072078f0ec8912aa733129cc9580aac8bf9ea1b2483a4235d0fc8343285d"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-customs.png",
+      "sha256": "14bc1df3e7eacf108c767e9bee7a4ae58c76b3ccb2860b8acf0b006e2424fac2"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-nittobo-roadmap.png",
+      "sha256": "fa20d4f274250514806f6c8276b0c4f41e15e14e42032b4d72bc3c6c54e25803"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-nittobo-qa-visual.png",
+      "sha256": "3661e91e832b492369be3b9b818456b7140b58897d7bbcd634e01c59276a3628"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-nittobo-qa2-visual.png",
+      "sha256": "7088a4b16143c9f61eabd304f197bce0a1dd2ef56c8e2cfd7fea2da59c6f3461"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-mof-code-visual.png",
+      "sha256": "a96564488cd03fa7ea3f2f32fa61b86fa9ba8ec53dc180c962d7a92fa9af1c36"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-kanto-q1-visual.png",
+      "sha256": "8e135b5354520099b03d4f0cfbb83c33cf2f2022bd709f19c775ee472d88df37"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch16-honghe-funds-visual.png",
+      "sha256": "82afd46fbb23728cbfe98a661d53820ddffe51a57693f781369c7317d26c5d7a"
+    }
+  ],
+  "calculations": {
+    "hongheYarnFundingProgressPercent": 100.0177986992407,
+    "hongheResearchFundingProgressPercent": 84.55838850198656
+  },
+  "calendar": {
+    "kanto": "2026-11-10",
+    "centralGlass": "2026-11-12",
+    "actualRechecksComplete": false
+  },
+  "visualChecks": {
+    "mof-code": [
+      29
+    ],
+    "honghe-funds": [
+      6
+    ],
+    "kanto-q1": [
+      4
+    ],
+    "nittobo-q1": [
+      16
+    ],
+    "nittobo-qa": [
+      1,
+      2
+    ]
+  },
+  "limitations": [
+    "同布种交期/配额取消缺",
+    "资金进度不是验收/转固",
+    "玻璃基板具名商业平台/良率未核",
+    "CMP固定配方续购/净价/切换周期未取",
+    "WF6月度金额净重及纯度未取",
+    "11月实际复评未完成"
+  ],
+  "excludedAttempts": [
+    "SKC页尾SGS链接seq=1560为2023安全认证，未用作玻璃基板证据",
+    "Jina中央硝子/日东纺IR壳页不能证明无公告；用浏览器动态内容补核"
+  ]
+}

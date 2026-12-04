@@ -1,0 +1,75 @@
+{
+  "checkedAt": "2026-10-23",
+  "baselineCommit": "ee15c00",
+  "source": {
+    "landing": "https://live.euronext.com/products/equities/company-news/2026-10-22-be-semiconductor-industries-nv-announces-q3-2026-results",
+    "pdf": "https://live.euronext.com/sites/default/files/company_press_releases/attachments/2026/10/22/Connect_pr-q3-2026.pdf",
+    "publisher": "BESI; distributed by Euronext",
+    "published": "2026-10-22",
+    "periodEnd": "2026-09-30",
+    "audited": false,
+    "sha256": "9f054195a949c80c1fdbda74842cc5da4ead5095ef6d5f744696b7f5c966510a",
+    "visuallyCheckedPages": [
+      2,
+      8
+    ],
+    "detailsPages": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8
+    ]
+  },
+  "unit": "EUR thousand unless stated",
+  "q3": {
+    "revenue": 283400,
+    "ordersMillion": 342.6,
+    "operatingIncome": 129679,
+    "netIncome": 107193,
+    "grossMargin": 0.652,
+    "operatingCash": 107114,
+    "equipmentCash": 2825,
+    "capitalizedDevelopmentCash": 5651,
+    "leasePrincipal": 943,
+    "workingCapitalCash": -30333,
+    "netInterestCash": -4314,
+    "taxCash": -2739
+  },
+  "ytd": {
+    "revenue": 718145,
+    "operatingCash": 247853
+  },
+  "h1OperatingCashFromExistingQ2": 140739,
+  "calculations": {
+    "operatingCashQuarterFromYtd": 107114,
+    "cashAfterEquipmentDevelopment": 98638,
+    "cashAfterEquipmentDevelopmentLease": 97695,
+    "ordersToRevenue": 1.208892025405787
+  },
+  "adoption": {
+    "customerCount": 23,
+    "cumulativeUnitDemand": ">215",
+    "acceptedSystems": null,
+    "paidSystems": null,
+    "historical18vs15Definition": "unresolved",
+    "last12MonthOrdersEURBillionApprox": 1.2,
+    "last12MonthOrdersIsBacklog": false
+  },
+  "q4Guidance": {
+    "revenueRelativeToQ3": [
+      -0.05,
+      0.05
+    ],
+    "grossMargin": [
+      0.63,
+      0.65
+    ],
+    "claimType": "guidance"
+  },
+  "nextRelease": "2027-02-25",
+  "completionBoundary": "formal quarter obtained and written back; product-specific rent remains unproven",
+  "initialRetrievalEvidence": "tasks/results/earnings-2026-10-23-evidence.json",
+  "discovery": "Euronext list, public DOM data-node-nid 12917844, native click -> actual PDF href; guessed filename not used as evidence"
+}

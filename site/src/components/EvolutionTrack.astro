@@ -1,0 +1,21 @@
+---
+import { TIMELINE_AXIS, briefWording, type TimelineRow } from '../lib/views';
+import { quarterIndex, quarterLabelOf } from '../lib/kb';
+interface Props { row: TimelineRow; mini?: boolean; plainLanguage?: boolean }
+const { row, mini = false, plainLanguage = false } = Astro.props;
+const wording = (text: string) => plainLanguage ? briefWording(text) : text;
+const first = quarterIndex(TIMELINE_AXIS[0])!, last = quarterIndex(TIMELINE_AXIS[1])!;
+const asOf = row.asOf;
+const asOfVisible = asOf !== null && asOf >= first && asOf <= last;
+const position = (part: { column: number; span: number }) => `grid-column: ${part.column} / span ${part.span}`;
+const note = wording(row.kind === 'register-only' ? '登记假设，未核验' : row.kind === 'current-only' ? '历程未填' : '回溯推断');
+---
+<div class:list={['evolution-track', { 'evolution-mini': mini }]} role="img" aria-label={`${row.entry.id} ${row.entry.stage} · ${note} · 数据截至 ${asOf === null ? '未知' : quarterLabelOf(asOf)}`}>
+  {row.segments.filter((s) => s.visible).map((s) => <span class:list={['evolution-segment', { uncertain: s.uncertain }]} data-stage={s.stage} style={position(s)} title={wording(s.title)}><span class="sr-only">{wording(s.title)}</span></span>)}
+  {row.current?.visible && <span class:list={['evolution-segment', 'evolution-current', { uncertain: row.current.uncertain, 'evolution-register': row.kind === 'register-only' }]} data-stage={row.current.stage} style={position(row.current)} title={wording(row.current.title)}><span class="sr-only">{wording(row.current.title)}</span></span>}
+  {row.projection?.visible && <span class="evolution-projection" data-stage={row.projection.stage} style={position(row.projection)} title={wording(row.projection.title)}><span class="sr-only">{wording(row.projection.title)}</span></span>}
+  {row.relief?.visible && <span class="relief-bar evolution-relief" data-stage={row.entry.stage} style={position(row.relief)} title={wording(`缓解窗口 ${row.relief.label} · 推断 · 标注 ${row.entry.dossier?.annotated}`)}><span class="sr-only">{wording(`缓解窗口 ${row.relief.label} · 推断`)}</span></span>}
+  {row.nodes.filter((n) => n.visible).map((n) => <span class="evolution-node" style={position(n)} title={wording(n.title)}><span class="sr-only">{wording(n.title)}</span></span>)}
+  {asOfVisible && <span class="evolution-asof" style={`grid-column: ${asOf! - first + 1} / span 1`} title={`数据截至 ${quarterLabelOf(asOf!)}`} />}
+  {!row.current?.visible && !row.segments.some((s) => s.visible) && <span class="evolution-empty">{row.current ? '当前段在轴外' : '当前起点或截至季度未知'}</span>}
+</div>

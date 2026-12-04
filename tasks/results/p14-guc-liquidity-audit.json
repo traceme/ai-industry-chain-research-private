@@ -1,0 +1,166 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T08:01:29.045707+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "CDNS reserve, settlement and minimum repeat-acquisition funding excess published; substantive progress.",
+  "thisGoalTurn": "GUC reserve and forward retention matched with licence operating payments and dated USD/construction commitments; concentration and refund stress avoid double counting; published.",
+  "validation": {
+    "sourcePaymentFxBudgetCapitalFingerprintChecks": 84,
+    "gucFinancialTests": 14,
+    "newFinancialTests": 8,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 198,
+    "indexedPages": 197,
+    "httpRoutes": 10,
+    "reportNumericCellsMatched": 33,
+    "classificationAndInputCellsMatched": 66,
+    "visuallyInspectedLayouts": 4,
+    "actualSearchClickVerified": true
+  },
+  "source": {
+    "officialHalfJinaFresh": true,
+    "archivedOriginalPdfHashMatched": true,
+    "pdfPagesActuallyViewed": [
+      7,
+      14,
+      15,
+      29,
+      31,
+      36
+    ],
+    "sourceUrl": "https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+    "newReportingPeriod": false,
+    "newQuote": false,
+    "newCalendarCheck": false
+  },
+  "model": {
+    "unit": "million NTD unless explicitly USD or rate",
+    "selectedInitialReserve": "20000",
+    "requiredResearchEnvelope": "19538.69541527754267088643241",
+    "firstYearCashRetention": "4000.0",
+    "otherFirstYearGrossCashInvestment": "666.668021560802527033519754",
+    "actualMinimumCash": null,
+    "actualGrossCustomerReceipts": null,
+    "licenceIsOperatingPaymentPolicy": true,
+    "licenceDeductedAgainInCapital": false,
+    "historicalUsdNtdRate": "31.85",
+    "rateIsCurrentQuote": false,
+    "contractOverlapFullyVerified": false,
+    "minimumAgreementIncrementalStatus": null,
+    "depositAutomaticRefundAssumed": false,
+    "fullRefundReplacesSmallerGap": true,
+    "refundIsVerifiedLegalEntitlement": false,
+    "nominalCreditAddedToEquity": false,
+    "actualPaymentSchedule": null,
+    "originalFcffAndOperatingValueUnchanged": true,
+    "currentCash": null,
+    "currentShares": null,
+    "currentFairValue": null,
+    "currentCashDeficitSolvencyOrFairValueClaimed": false
+  },
+  "completionAudit": [
+    {
+      "requirement": "1. Close recent high-value evidence gaps",
+      "state": "partial",
+      "evidence": [
+        "reviews/2026-10-18-disclosure-checkpoints.md",
+        "reviews/2026-10-19-besi-lease-liquidity-budget.md",
+        "reviews/2026-10-19-lasertec-awards-bonus-capital.md",
+        "reviews/2026-10-19-lasertec-liquidity-budget.md",
+        "reviews/2026-10-19-disco-liquidity-budget.md",
+        "reviews/2026-10-19-cdns-liquidity-budget.md",
+        "reviews/2026-10-19-guc-liquidity-budget.md"
+      ],
+      "remaining": "Scheduled actual reports, cash/product evidence and capital remain incomplete."
+    },
+    {
+      "requirement": "2. Nine concise six-field cards",
+      "state": "structure complete",
+      "evidence": "signals/_focus-cards.md",
+      "cards": 9,
+      "fields": 54,
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": "3. Priority cash/valuation closure extended to22",
+      "state": "incomplete",
+      "evidence": "signals/_valuation-readiness.md",
+      "conditionalCompanies": 19,
+      "missingValuationFacts": 3,
+      "remaining": [
+        "Common five-company cash-to-equity evidence audit: distinguish necessary facts, research choices and risk monitoring; initial and incremental cash research budgets are already paired.",
+        "GUC actual customer receipts, agreement overlap/refund rights, payment timing and adequacy of remaining operating investment.",
+        "CDNS organic renewal evidence or actual new acquisition budget matched to growth; actual settlement and operating cash tax/receipts.",
+        "Matched current capital and material claims; validate investment/reserve adequacy without treating conditional tools as current fair values."
+      ]
+    },
+    {
+      "requirement": "4. Shared current status",
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-guc-liquidity-http.json"
+      ],
+      "currentAndHistoricalHandoffsSeparated": true
+    }
+  ],
+  "nextAction": "Common audit of five-company cash-to-equity closure; close decisive evidence from available originals. Do not add more reserve assumptions or growth grids.",
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "originalGucNormalizationJsonAndCodeUnchanged": true,
+  "reusedFinancialHelpersUnchanged": true,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_guc_liquidity.py": "0b0adb1a300f3186902485d9db59bc9d8d5e2e21fb37ca95fef6f87f71a93ca5",
+    "tasks/test_p14_guc_liquidity.py": "f94b89d6c49941544685400f2da451e5ad5d7594e0dd1d4a256adbac9cceb264",
+    "reviews/2026-10-19-guc-liquidity-budget.md": "9d8f8a6621a59eb982b1730e84ed69c6d22582d4ce7d0d65cf0718076f1332db",
+    "reviews/2026-10-19-guc-normalized-funding.md": "d3d1a785e6e9fd7b49ad20bda898a0bdf360589b91a8746231df21726274fac6",
+    "companies/3443-TW.md": "9df02595272b8828d2fdeb09a6bc42c1e0a2e8b8a0db71d89b479b05084b3211",
+    "signals/_weekly-status.md": "5be94435790c19ecb8f4773669c5e86dd687ae1adcaa10dbe974b36323b6e538",
+    "signals/_valuation-readiness.md": "f04802f7bbabee087a61b8e6a6f4f34403592999a7603d7b1191d9f15d4685df",
+    "docs/BRIEF.md": "bcd15ccf1a084834c9a27e1acde45320e5a0aa2b36611f16f4b30a635e046005",
+    "watchlist.md": "352597cd02c4a848cbbe6edaf842b0c7f68bc4d2ca87085057aae9154cb6c59c",
+    "docs/PHASE.md": "2bf9ee569661efd7fc2dbde733cc7e8faee11c510f5014a8bd487f6ba1a79ade",
+    "docs/NEXT-PHASE.md": "10de64e20cf58bcbb12e265d7ebc95b394495931713f79eb308816de28fb52cb",
+    "handoff.md": "28b73eaee5ca314c002ddcd31d04d8373e088c23560785a60e557c03358447a2",
+    "tasks/results/p14-guc-liquidity-checks.md": "4668043355b9844a3dfdc71efede317ae9ae83a3af9f91614ed084107f51fa77"
+  },
+  "evidenceHashes": {
+    "p14-guc-liquidity.json": "889cc249a86efa9121ab6e2353af0a4953ab7b1da5051557b0dc1b985eb0e8d3",
+    "p14-guc-liquidity-http.json": "582668c57e7069800009bfe701051187948a71435db950ec23c19333e768cc0f",
+    "p14-guc-liquidity-layout.json": "ead9d385854c0405857e72a2046f78ba62f092d403c35bf4fdf14f706da79474",
+    "p14-guc-liquidity-search.json": "8f45b0f728c6e329e01104b3b0e8389633ddccac472d3dcc84de0fbb3e310779"
+  },
+  "freshReaderHashes": {
+    "half": "fd865e3fa5607ae76c27bc58a28271c9ed08c010b41f0b7e8c0fb72a12285d9f"
+  },
+  "sourceImageHashes": {
+    "half-7.png": "40e7f6feab2fd4a0c5239c370e8d3389547ea9b24aa12bb3e0b6f80c242de98e",
+    "half-14.png": "9acfb841cdf13f9d47ab0f2da6ac4fd180b1e401a4e4e05930218ac25da07d29",
+    "half-15.png": "88e70bd5f4192598f809cd568efec9f298e2eee18d8bcd9b448d79a33a8c0ee6",
+    "half-29.png": "eb7cf29c010843379801ba5079aac517c1188d1c9a1d00c9a921cd0b4eda2a54",
+    "half-31.png": "23044c3639a9b10f464bc7547e82979312ccf16c8c93c4078eda92ed4366a852",
+    "half-36.png": "fc55df03ae389e482652db1249d71dcd4fe5f3bf3ece4ed82f76e704aff813ab"
+  },
+  "screenshotHashes": {
+    "/tmp/ai-chain-p14-guc-liquidity/report-1440-light.png": "b12641c7bc2f8c66075ad3d9a17a9934f670b64c7997bf0abb4a946044a7817e",
+    "/tmp/ai-chain-p14-guc-liquidity/report-1440-dark.png": "b8fc659913c9ea12d0c0006b7bd7c6f4da48ae9feef9f42bec0f92be6cf0d577",
+    "/tmp/ai-chain-p14-guc-liquidity/report-390-light.png": "b0ae127bd01c010509549eb00111bc28653d60946ab6ed1affd3c55866fab7b9",
+    "/tmp/ai-chain-p14-guc-liquidity/report-390-dark.png": "4c302ad2775bbe25793f57275f901cff77dce5069cf099f498049295cf245c5d"
+  },
+  "validationLogHashes": {
+    "/tmp/ai-chain-p14-guc-liquidity/site-test.log": "da8cb04ec54385244cf9b9329693a610b8087690fd34e751c60bcfad62f76aaa",
+    "/tmp/ai-chain-p14-guc-liquidity/site-build.log": "1fc572349cdda1a5c6158eee30ea45b8cf4adc8094e0a69f443e784eb1c986db"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "browserSession": "p14-guc-liquidity closed; native input and observed hit-tested pointer search result click",
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "consecutiveExternalBlockerTurns": 0
+}

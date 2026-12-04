@@ -1,0 +1,154 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T07:11:27.422331+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "Lasertec required cash/credit and original investment pairing published; substantive progress.",
+  "thisGoalTurn": "Corrected DISCO narrow expense selector to full-path funding reserve; allocated future retention and gross project payments without changing original FCFF; published.",
+  "validation": {
+    "sourceBudgetCapitalAndFingerprintChecks": 73,
+    "discoFinancialTests": 15,
+    "newFinancialTests": 8,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 196,
+    "indexedPages": 195,
+    "httpRoutes": 10,
+    "reportNumericCellsMatched": 30,
+    "millionToBillionConversionVerified": true,
+    "classificationAndInputCellsMatched": 66,
+    "visuallyInspectedLayouts": 4,
+    "actualSearchClickVerified": true
+  },
+  "source": {
+    "freshOfficialAnnualJina": true,
+    "usedFieldsMatchedArchivedOriginal": true,
+    "archivedOriginalHashesVerified": true,
+    "annualPagesVisuallyInspected": [
+      31,
+      35
+    ],
+    "financialReportPageVisuallyInspected": 8,
+    "currentBinaryDownloadComplete": false,
+    "partialFileNotUsed": {
+      "path": "/tmp/ai-chain-p14-disco-liquidity/annual-current.pdf.partial",
+      "bytes": 847420,
+      "sha256": "729e8db29a7d864504a1b2fb634201c089b9dd91939f63bb0550c427c964c798",
+      "parsedAsPdf": false
+    },
+    "fullCurrentBinaryIdentityClaimed": false,
+    "sourceFactsAlreadyKnownNotNewReportingPeriod": true,
+    "newQuote": false,
+    "newCalendarCheck": false
+  },
+  "model": {
+    "unit": "millionJPY;report billionJPY",
+    "oldReserve": 65000,
+    "newReserve": 110000,
+    "oldQuarterExpenseProxy": 62975,
+    "newQuarterFundingEnvelope": "101663.5824391100475",
+    "initialAndIncrementalCashOnce": true,
+    "firstYearCashRetention": 16500,
+    "firstYearNetBudget": 69645.44975644017,
+    "firstYearGrossFundingBudget": "85250.46613359775464964785106",
+    "datedProjectPlan31_312bnConcentrationIsDiagnosticOnly": true,
+    "actualProjectPayableOrScheduleKnown": false,
+    "projectChargedAgainInCapital": false,
+    "unchangedOriginalFcffAndOperatingValue": true,
+    "partialCapitalAfterReserve": 172343,
+    "modelAssumptionChangeClaimedAsActualValueChange": false,
+    "actualMinimumCashKnown": false,
+    "unknownNoncashCompensationFilledWithZero": false,
+    "positiveStressCashUsedAsSolvencyProof": false,
+    "currentFairValueClaimed": false
+  },
+  "publicationCorrection": "Shared summaries now state cash-budget currencies explicitly; final build, HTTP, visual and actual search checks use the final text.",
+  "completionAudit": [
+    {
+      "requirement": "1. Close recent high-value evidence gaps",
+      "state": "partial",
+      "evidence": [
+        "reviews/2026-10-18-disclosure-checkpoints.md",
+        "reviews/2026-10-19-besi-lease-liquidity-budget.md",
+        "reviews/2026-10-19-lasertec-awards-bonus-capital.md",
+        "reviews/2026-10-19-lasertec-liquidity-budget.md",
+        "reviews/2026-10-19-disco-liquidity-budget.md"
+      ],
+      "remaining": "Scheduled actual reports, cash/product evidence and capital remain incomplete."
+    },
+    {
+      "requirement": "2. Nine concise six-field cards",
+      "state": "structure complete",
+      "evidence": "signals/_focus-cards.md",
+      "cards": 9,
+      "fields": 54,
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": "3. Priority cash/valuation closure extended to22",
+      "state": "incomplete",
+      "evidence": "signals/_valuation-readiness.md",
+      "conditionalCompanies": 19,
+      "missingValuationFacts": 3,
+      "remaining": [
+        "CDNS1100mUSD buffer paired to full tax/acquisition/reinvestment and forward cash retention, followed by GUC customer funding and required cash",
+        "Actual interim cash, construction payment timing, operating tax and current term-deposit/capital/award scopes",
+        "Evidence of reserve and investment adequacy; research choices not substituted for actual facts"
+      ]
+    },
+    {
+      "requirement": "4. Shared current status",
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-disco-liquidity-http.json"
+      ],
+      "currentAndHistoricalHandoffsSeparated": true
+    }
+  ],
+  "nextAction": "CDNS1100mUSD buffer currently based on Q2 expense less acquisition amortization; match full EBITA tax/reinvestment/acquisition budget and future retention, then GUC cash/customer funding.",
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "originalDiscoNormalizationJsonAndCodeUnchanged": true,
+  "reusedLasertecFinancialHelperUnchanged": true,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_disco_liquidity.py": "1b4767c7b6f678b0860000ece550c44ad85178137628e61067e6ea6c174535ea",
+    "tasks/test_p14_disco_liquidity.py": "2ae92c78484b7f8048497e540a5e545ce5cb84e4bb13824c196b86ad6e1aca19",
+    "reviews/2026-10-19-disco-liquidity-budget.md": "c975b954e86599ba68954248393b4c370fc7bc90f077f7524e0761a959b96b5b",
+    "reviews/2026-10-19-disco-cash-budget.md": "c31182e3fe2817bfa7006e4309ffe6d934803c11ce1dba2c3b616e404a7623d6",
+    "companies/6146-T.md": "d026d34b576fa0a4ff5f71575dd1d19d7930056c9d4c0d0dc2fb388a742c8e52",
+    "signals/_weekly-status.md": "c79fa5119cdc1628435d8fc82386bcbc3c8a4fab45d161668346e8deafdfef5a",
+    "signals/_valuation-readiness.md": "c48328baeab20b95c79d01ae1facbc6ba2e085da2197fe5f2bfaf26806e10474",
+    "watchlist.md": "625ffcac9820e11f07a5c1c4b613efe51b49cec36c9949c335669d580828a75d",
+    "docs/BRIEF.md": "2fa61df43c143fec68c34908e4699d7cbda83c0c77e8c99b35569293cf159499",
+    "docs/PHASE.md": "c201c8e1c692fb2c4d4efd7ff8dd45535ead5c619188372b9e872850b977884c",
+    "docs/NEXT-PHASE.md": "159d696ed212386c279d254fe8987b8ccb615fbfab000eae5129d2c983c41548",
+    "handoff.md": "54c4f8083b8f3cfc4276ef0d43e4121fdb77b1910298bd107e801ca00343370e",
+    "tasks/results/p14-disco-liquidity-checks.md": "19783d098e6ee30a45803b80370f05893225450517020c1bc019f8966f7416d6"
+  },
+  "evidenceHashes": {
+    "tasks/results/p14-disco-liquidity.json": "af55219b0bf015a3cbc9b3a1aafb708620e4fde2b9d8128402691febeaef9b4e",
+    "tasks/results/p14-disco-liquidity-http.json": "c92c75e0d6f7f9fd06e88410b71b8b322f3185803af9ed69e5908652d5873864",
+    "tasks/results/p14-disco-liquidity-layout.json": "e2a800a09d2a21e3708c19cf508861dbbdd3e52191ee8c19439c5cfe64d327cc",
+    "tasks/results/p14-disco-liquidity-search.json": "c3a31a3621342c38dec3f5786e036f43ea27404ae579ce612f2ce7e704e8402d"
+  },
+  "sourceVisualEvidenceHashes": {
+    "/tmp/ai-chain-p14-disco-liquidity/fs87-31.png": "5d8b95c40b7aac2c0cbe97f048717608900585e687c92578ffbda32ce4b7b636",
+    "/tmp/ai-chain-p14-disco-liquidity/fs87-35.png": "3b4dca0453073d464887e8c82dc856919b7320d4b453ab1cfd822e3d67562114",
+    "/tmp/ai-chain-p14-disco-liquidity/fy25-8.png": "fd13e501f04123badd5de96a6d284164f2de487715f52f29f5f00f03a45b037c"
+  },
+  "validationLogHashes": {
+    "/tmp/ai-chain-p14-disco-liquidity/site-test.log": "eb037ab537abc558d318f0258df05d0d342bbcc743e84681aeb9d80cdd454b97",
+    "/tmp/ai-chain-p14-disco-liquidity/site-build.log": "198661d03066c0c0760838525122e349a1c4e615bdda05f8c4fb10b83b8f032c"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "browserSession": "p14-disco-liquidity closed; native input and observed hit-tested pointer result click",
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "consecutiveExternalBlockerTurns": 0
+}

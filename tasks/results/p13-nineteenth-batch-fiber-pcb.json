@@ -1,0 +1,508 @@
+{
+  "asOf": "2026-10-15",
+  "scope": [
+    "C38-1",
+    "C38-2",
+    "C36-1",
+    "C39-1",
+    "C39-2",
+    "C39-4"
+  ],
+  "sources": [
+    {
+      "key": "wus-h1",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-wus-h1.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2ce08d3cf4621f4370eb9940d98892eae2f775572f5a4c9fd0ac8748c9b55920",
+      "bytes": 7082286,
+      "publicationDate": "2026-08-26",
+      "reportPeriod": "2026H1及2025H1比较；资产负债比较2025年末",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "victory-h1",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-28/1225522515.PDF",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-victory-h1.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1f1a47ec94dd2d6b18db72e59e2920511cf15213ff5dde41ff302bfcd1c723d7",
+      "bytes": 1534968,
+      "publicationDate": "2026-08-28",
+      "reportPeriod": "2026H1；建设项目未来目标2028-12-31",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "fujikura-policy",
+      "url": "https://fs2.magicalir.net/tdnet/2026/5803/20260313581114.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-fujikura-policy.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f8825ac99ee3fa43c32992186208b0f6d84e6bf010e2dfd66ac144922cc2ad00",
+      "bytes": 125051,
+      "publicationDate": "2026-03-13",
+      "reportPeriod": "日美扩产政策，非已投产",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "prysmian-july",
+      "url": "https://www.prysmian.com/en/media/press-releases/digital-solutions-20-07-2026",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-prysmian-july.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "8ca798982bddc03192fac2495bf22191dd218b310ec9245a4d16b8b7a63a9f43",
+      "bytes": 7087,
+      "publicationDate": "2026-07-20",
+      "reportPeriod": "Molex合同及至2031/2035计划",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "credo-products",
+      "url": "https://credosemi.com/products/zeroflapaec/",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-credo-products.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b1f420a37b206c2feffb5fdf2d8d8c78bf4711cbff1315cc4e661a6fe21129cc",
+      "bytes": 26398,
+      "publicationDate": null,
+      "reportPeriod": "当前型号规格目录",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "credo-800g",
+      "url": "https://investors.credosemi.com/news-events/news/news-details/2024/Credo-Introduces-800G-HiWire-ZeroFlap-AECs-to-Support-AI-Backend-Networks-10-10-2024/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-credo-800g.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "7a91ae1d244f6def6326d2392072c18176a0be3d25b951d59ea05fa96d0ff834",
+      "bytes": 6962,
+      "publicationDate": "2024-10-10",
+      "reportPeriod": "800G新品公告与当时HiWire全家族累计部署",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "credo-clos",
+      "url": "https://credosemi.com/products/zeroflapaec/800g-clos-osfp-to-osfp/",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-credo-clos.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "3c520dec794ca618b2b601e97af7e57cad5c799be75e23755ea017f77afddd02",
+      "bytes": 14426,
+      "publicationDate": null,
+      "reportPeriod": "当前800G CLOS产品规格，非批次交付",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "prysmian-claremont",
+      "url": "https://na.prysmian.com/resources/press-releases/prysmian-breaks-ground-on-more-than-1-billion-dollar-expansion-project-in-claremont-north-carolina",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-prysmian-claremont.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "d3b6225ebe82feee666fc156f96b1459eda5d4e7333291f7f6ae7d4a78b905a6",
+      "bytes": 36892,
+      "publicationDate": "2026-09-10",
+      "reportPeriod": "开工实绩；约20个月施工与2030全面投运计划",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "prysmian-us",
+      "url": "https://na.prysmian.com/resources/press-releases/prysmian-boosts-fiber-and-optical-cable-capacity-with-one-billion-plus-dollar-investment-creating-600-new-us-manufacturing-jobs",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-prysmian-us.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2ba5ef98f5b6753d3fa796f97a7c15010d43050a5690acc702bb03fe0837201f",
+      "bytes": 5740,
+      "publicationDate": "2026-08-12",
+      "reportPeriod": "美国三地扩产计划",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "iteq-monthly",
+      "url": "https://www.iteqcorp.com/investor-relations/monthly-revenues/",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-iteq-monthly.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f64767fee8b57b4621daf3234eb5e535225313790750fabdb0780aaeb2472fd9",
+      "bytes": 21596,
+      "publicationDate": null,
+      "reportPeriod": "公司动态月表仅填至2026年8月，模板2016日期非发布日期",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "fujikura-update",
+      "url": "https://ssl4.eir-parts.net/doc/5803/tdnet/2809683/00.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-fujikura-update.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2041e5107d9c5a745afb0925749a397a93830f535863d063a6b56ce6790ec06e",
+      "bytes": 480540,
+      "publicationDate": "2026-05-14",
+      "reportPeriod": "新增佐仓工厂计划2030-12投运",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "gce-aug",
+      "url": "https://www.gce.com.tw/file/%E6%B3%95%E8%AA%AA%E6%9C%8320260828%E8%8B%B1%E6%96%87%E7%89%88.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-gce-aug.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5cf45269fd71405896244573487fff93966ca6b68514d611993bfb7e8cfe315d",
+      "bytes": 1502811,
+      "publicationDate": "2026-08-28",
+      "reportPeriod": "2026投资者材料，厂址与技术能力",
+      "independence": "公司一手披露；同公司多入口与公告转载不算独立验证；客户引述仅限原文范围，不等于独立验收清单"
+    },
+    {
+      "key": "dc-blox-interview",
+      "url": "https://www.datacenterfrontier.com/edge-computing/podcast/55403337/ai-puts-fiber-on-the-critical-path",
+      "path": "/tmp/ai-chain-p13-20261015/sources/28b4087a2992f445-retry.txt",
+      "publicationDate": "2026-09-08",
+      "reportPeriod": "采访时点的采购方局部观察，不是10月现时报价",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached official / agent-reach Jina Reader",
+      "status": "retrieved",
+      "sha256": "362873537dedd02e07be265aa15c42b1d70051a0b2cee41ab7aef4c9b297deae",
+      "bytes": 14733,
+      "independence": "媒体对DC Blox高管的原始采访，供应商匿名；是受访方经验，不是独立市场统计"
+    },
+    {
+      "key": "furukawa-mie",
+      "url": "https://www.furukawaelectric.com/en/release/2026/comm_20260312.html",
+      "path": "/tmp/ai-chain-p13-20261015/sources/fd8624109c377816-retry.txt",
+      "publicationDate": "2026-03-12",
+      "reportPeriod": "2026年2月工厂投运，能力基数FY2023",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached official / agent-reach Jina Reader",
+      "status": "retrieved",
+      "sha256": "1ee672f4f4de63bd24a9070537222cca64232e266d1e35f3c228b0a9d8767d97",
+      "bytes": 21157,
+      "independence": "公司一手；同公司不同入口或监管发布同一申报不算独立证据"
+    },
+    {
+      "key": "credo-q1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1807794/000162828026059795/credoq12027ex-991.htm",
+      "path": "/tmp/ai-chain-p13-20261015/sources/456e3dc4bfdb5834-retry.txt",
+      "publicationDate": "2026-09-01",
+      "reportPeriod": "FY27Q1截至2026-08-01",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached official / agent-reach Jina Reader",
+      "status": "retrieved",
+      "sha256": "9eca79280e8ea4d256fe37a5ddaed345c9e5179678badcf84f68b7dbb5279ab1",
+      "bytes": 15517,
+      "independence": "公司一手；同公司不同入口或监管发布同一申报不算独立证据"
+    },
+    {
+      "key": "compeq-monthly",
+      "url": "https://www.compeq.com.tw/accomplishments01_1.php",
+      "path": "/tmp/ai-chain-p13-20261015/sources/dc669367af80447a-retry.txt",
+      "publicationDate": null,
+      "reportPeriod": "2026年1—9月未审计集团月营收",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached official / agent-reach Jina Reader",
+      "status": "retrieved",
+      "sha256": "b4c3dea286479e70fdcc635911a231b58a419db80a4a45b61e0480d2d4169455",
+      "bytes": 3935,
+      "independence": "公司一手；同公司不同入口或监管发布同一申报不算独立证据"
+    },
+    {
+      "key": "twse-monthly",
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap05_L",
+      "path": "/tmp/ai-chain-p13-20261015/batch11-twse-monthly.json",
+      "publicationDate": "2026-10-14",
+      "reportPeriod": "2026年9月，日期为出表日；选取2313/6213，未核全市场",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached official / agent-reach Jina Reader",
+      "status": "retrieved",
+      "sha256": "e41be80c81f02b371b85e5c3dce25d2760d66ce202e5933ba7e1ce00255250d9",
+      "bytes": 598498,
+      "independence": "公司一手；同公司不同入口或监管发布同一申报不算独立证据"
+    },
+    {
+      "key": "petasys-index",
+      "url": "https://www.petasys.com/eng/ir/notice.jsp",
+      "path": "/tmp/ai-chain-p13-20261015/sources/c52da82e2b719993-retry.txt",
+      "publicationDate": null,
+      "reportPeriod": "Q2演示稿目录；无对应正文和客户合格产出",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached official / agent-reach Jina Reader",
+      "status": "retrieved",
+      "sha256": "838c55fa629234a2bc42388e9ce16bad87cc6357de061f6c26fa0cb2e1f42c1d",
+      "bytes": 10169,
+      "independence": "公司一手；同公司不同入口或监管发布同一申报不算独立证据"
+    }
+  ],
+  "excludedAttempts": [
+    {
+      "key": "fujikura-update",
+      "url": "https://ssl4.eir-parts.net/doc/5803/tdnet/2809683/00.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch19-fujikura-update.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "official original PDF",
+      "status": "failed",
+      "error": "[Errno 54] Connection reset by peer"
+    }
+  ],
+  "updates": {
+    "C38-1": {
+      "reading": "【局部采购观察】9月访谈864/1728芯正常价交期70—80周；864芯约10—11mm微缆正常预期$7—7.5/英尺。急单$10/12/14未锁相同规格，不计算溢价；许可耗时不并入交货。没有10月同规格新报价，旧期不刷新。来源：https://www.datacenterfrontier.com/edge-computing/podcast/55403337/ai-puts-fiber-on-the-critical-path，2026-09-08，核验2026-10-15。",
+      "date": "采访2026-09-08；新报价未取；核验2026-10-15",
+      "review": "原访谈规格/正常价/急单/许可边界补核；当前同规格新序列缺",
+      "status": "部分读数"
+    },
+    "C38-2": {
+      "reading": "【实际／计划】古河三重二厂2月全面运营为公司披露；藤仓日美最多¥300bn政策，本次新增佐仓¥40bn、2030-12计划投运。普睿司曼Claremont9月开工，约20个月施工、2030全面投运；全球€1.25bn与美国约$1.25bn不重复相加。客户合格交付量缺。来源：https://www.furukawaelectric.com/en/release/2026/comm_20260312.html，2026-03-12，核验2026-10-15；https://ssl4.eir-parts.net/doc/5803/tdnet/2809683/00.pdf，2026-05-14，核验2026-10-15；https://na.prysmian.com/resources/press-releases/prysmian-breaks-ground-on-more-than-1-billion-dollar-expansion-project-in-claremont-north-carolina，2026-09-10，核验2026-10-15；https://www.prysmian.com/en/media/press-releases/digital-solutions-20-07-2026，2026-07-20，核验2026-10-15。",
+      "date": "公告2026-03-12／05-14／07-20／09-10；核验2026-10-15",
+      "review": "逐厂政策/开工/投运及币种/投资范围已核；客户资格与合格数量缺",
+      "status": "部分读数"
+    },
+    "C36-1": {
+      "reading": "目标客户/型号验收及复购未取。当前800G CLOS OSFP规格1—3米、112G/通道；2024年800G公告的数百万部署是HiWire全家族，不是800G或推理专属。xAI相关工程师引述非验收台账；FY27Q1收入$479m/GAAP毛利64.5%为混合集团。来源：https://credosemi.com/products/zeroflapaec/800g-clos-osfp-to-osfp/，发布日期未单列核实，核验2026-10-15；https://investors.credosemi.com/news-events/news/news-details/2024/Credo-Introduces-800G-HiWire-ZeroFlap-AECs-to-Support-AI-Backend-Networks-10-10-2024/default.aspx，2024-10-10，核验2026-10-15；https://www.sec.gov/Archives/edgar/data/1807794/000162828026059795/credoq12027ex-991.htm，2026-09-01，核验2026-10-15。",
+      "date": "产品页核验2026-10-15；部署披露2024-10-10；FY27Q1至2026-08-01",
+      "review": "规格/历史部署/集团实绩分列；目标验收复购缺",
+      "status": "本周未取"
+    },
+    "C39-1": {
+      "reading": "【公司披露】沪电泰国>90%海外客户认证、既有30层内/400G相关板量产；800G打样、新设备Q2进厂调试分别记录。胜宏越南/泰国32.52%/87.53%为投资进度，目标2028-12-31；集团制程不套项目。金像电厂址/能力不当合格面积，Petasys目录未给目标正文。来源：https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF，2026-08-26，核验2026-10-15，PDF13—14页；https://static.cninfo.com.cn/finalpage/2026-08-28/1225522515.PDF，2026-08-28，核验2026-10-15，PDF30页；https://www.gce.com.tw/file/%E6%B3%95%E8%AA%AA%E6%9C%8320260828%E8%8B%B1%E6%96%87%E7%89%88.pdf，2026-08-28，核验2026-10-15。",
+      "date": "2026H1；公告2026-08-26／08-28；核验2026-10-15",
+      "review": "原PDF核认证/既有量产/新增调试和资金进度，合格面积序列缺",
+      "status": "部分读数"
+    },
+    "C39-2": {
+      "reading": "【集团代理】华通7/8/9月同比16.01%/6.87%/15.02%；联茂96.88%/97.93%/110.74%，均未连续两降。联茂IR仍空9月，交易所已报5,824,212千新台币、累计36,290,498；备注调价及AI需求非净ASP。固定板层/批量接单至交货周数缺。来源：https://www.compeq.com.tw/accomplishments01_1.php，发布日期未单列核实，核验2026-10-15；https://www.iteqcorp.com/investor-relations/monthly-revenues/，发布日期未单列核实，核验2026-10-15；https://openapi.twse.com.tw/v1/opendata/t187ap05_L，2026-10-14，核验2026-10-15。",
+      "date": "2026年7—9月；交易所出表2026-10-14；核验2026-10-15",
+      "review": "月报与交易所差异补齐，不将营收/利用率代替交期",
+      "status": "部分读数"
+    },
+    "C39-4": {
+      "reading": "【实绩／计算】沪电H1数据通讯GM43.26%（同比+4.60pp），非PCB总体40.52%；OCF11.5069亿/归母29.2336亿=39.36%，长期资产现金购置36.0201亿、扣后−24.5132亿。三项营运资金净占用24.1815亿。181天简化应收/存货周转89.08/110.97天，无可比季度趋势；不能据单项低现金率认定复合触发。来源：https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF，2026-08-26，核验2026-10-15，PDF16/17/46/48/124页。",
+      "date": "2026H1及2025H1比较，公告2026-08-26；核验2026-10-15",
+      "review": "原PDF分部毛利、净利现金及营运资金桥已核；连续季度周转/毛利仍缺",
+      "status": "部分读数"
+    }
+  },
+  "preservedFields": {
+    "constraints/C38-datacenter-fiber.md": {
+      "阶段": "| 阶段 | 【推断】S3；标注日期 2026-10-09。推翻登记表 S2：多家扩产已由意向进入建设，估值已预支增长；价格及交期尚未共同转弱，不判 S4。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：美国数据中心园区高芯数光缆、DC Blox 采购样本；日期：2026-10-09；依据：「供给响应与距缓解时间」原始访谈记录正常报价长交期与急单溢价，全球及 MPO 同规格交期未核实。 |",
+      "优势状态": "| 优势状态 | 【推断】稳定；租金来源：短缺、认证；范围：面向美国数据中心客户的高密度光缆及无源连接，认证证据限 US Conec 生态；日期：2026-10-09；依据：「机制：为什么卡」的端接认证要求及康宁光通信分部盈利支持在位者优势，窄口径超额回报未单列。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【推断】3/5【假设】；认证与工艺维持溢价，扩产和多来源连接标准削弱稀缺性；美国本地产能约束比通用光纤更持久。 |",
+      "对象属性": "| 对象属性 | 【推断】主：物理短缺——「供给响应与距缓解时间」记录 DC Blox 高芯数园区光缆正常报价下的长交期及加价库存，证据限该采购范围，不外推全部 MPO。 |"
+    },
+    "constraints/C36-aec-retimer.md": {
+      "阶段": "| 阶段 | S2（假设；2026-10-09）；产品已进入 AI 互联平台并形成供应商布局，但持续缺货、涨价与市场重估仍待核验。 |",
+      "供需状态": "| 供需状态 | 未证实；2026-10-09；范围：以太网 AEC 与 PCIe/CXL Retimer 分别判断，地区及客户分布未核实；依据「机制：为什么卡」，当前产能与交期均未核实，传输规格不代表供需。 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-09；租金来源：认证、生态（候选）；依据「持久性评分」及「投资结论」，设计导入能否转为持续定价权、利润来自性能差异还是短缺仍待核验。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 未核实；需验证设计导入能否转化为持续定价权 |",
+      "对象属性": "| 对象属性 | 主：技术-生态收费权。【推断】依据「机制：为什么卡」及「投资结论」，互操作验证与客户认证可能使芯片和系统验证能力获得租金，持续定价权仍待验证。 |"
+    },
+    "constraints/C39-high-end-pcb.md": {
+      "阶段": "| 阶段 | 【推断】S3，标注日期 2026-10-09；将登记表“S2 到 S3”收敛为扩产共识阶段，依据见供给、估值两节。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：沪电泰国数据通讯板、海外已认证客户；其余地区高层板、HDI 和背板同规格紧张程度未证实；日期：2026-10-09；依据：「供给响应与距缓解时间」的满载与部分认证实绩，不将通用服务器关键件交期外推全部 AI 板。 |",
+      "优势状态": "| 优势状态 | 【推断】增强；租金来源：认证、短缺；范围：沪电数据通讯及高阶 PCB、泰国海外客户，其他供应商未据此外推；日期：2026-10-09；依据：「机制：为什么卡」PCB 毛利率同比扩大及「供给响应与距缓解时间」客户认证推进支持优势改善，仍需剔除产品组合影响。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【推断】【假设】3/5；制程升级延长局部短缺，但设备投入、客户双供及线缆替代压缩长期租金。 |",
+      "对象属性": "| 对象属性 | 【推断】主：物理短缺——「供给响应与距缓解时间」披露沪电泰国数据通讯原有产能基本满载且扩容设备进厂，约束限获认证的合格产出，不能以普通板面积替代。 |"
+    }
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5"
+  },
+  "summary": "第十九批补光纤逐厂扩产与报价边界、AEC型号/历史部署、PCB认证/月营收及沪电现金桥；六行人工复核回写。累计114行（应取103、主动补核11），234项应取仍131项待审；当前53有读数/196部分/52未取/6待发布。",
+  "counts": {
+    "有读数": 53,
+    "部分读数": 196,
+    "本周未取": 52,
+    "季度待发布": 6
+  },
+  "calculations": {
+    "unit": "CNY yuan",
+    "period": "2026H1; prior=2025H1; opening balances=2025-12-31",
+    "inputs": {
+      "revenue": 13689427504,
+      "cost": 8389487706,
+      "ocf": 1150686191,
+      "parentNI": 2923361746,
+      "groupNI": 2923159728,
+      "capex": 3602007575,
+      "priorOCF": 2097416668,
+      "priorParentNI": 1682780947,
+      "priorCapex": 1388250614,
+      "ARbegin": 5507160245,
+      "ARend": 7967258462,
+      "invBegin": 4245940570,
+      "invEnd": 6041283966,
+      "dataRevenue": 11330137462,
+      "dataCost": 6428962624
+    },
+    "calculations": {
+      "ocfToParentPercent": 39.36174483279292,
+      "priorOcfToParentPercent": 124.63991060388445,
+      "FCFProxy": -2451321384,
+      "priorFCFProxy": 709166054,
+      "ARdays181": 89.07858949011458,
+      "inventoryDays181": 110.97147443724975,
+      "dataGMpercent": 43.2578585603042,
+      "ARgrowthVsYearEnd": 44.670903107160264,
+      "inventoryGrowthVsYearEnd": 42.28376178143256,
+      "WCbridge": -2418149094,
+      "OCFbeforeThreeWCItems": 3568835285,
+      "cashChange": 1974694491,
+      "endingCash": 4553797796
+    }
+  },
+  "monthlyRows": [
+    {
+      "出表日期": "1151014",
+      "資料年月": "11509",
+      "公司代號": "2313",
+      "公司名稱": "華通",
+      "產業別": "電子零組件業",
+      "營業收入-當月營收": "8617380",
+      "營業收入-上月營收": "7012064",
+      "營業收入-去年當月營收": "7492143",
+      "營業收入-上月比較增減(%)": "22.893630177933346",
+      "營業收入-去年同月增減(%)": "15.018893793137691",
+      "累計營業收入-當月累計營收": "62124650",
+      "累計營業收入-去年累計營收": "54979500",
+      "累計營業收入-前期比較增減(%)": "12.996025791431352",
+      "備註": "-"
+    },
+    {
+      "出表日期": "1151014",
+      "資料年月": "11509",
+      "公司代號": "6213",
+      "公司名稱": "聯茂",
+      "產業別": "電子零組件業",
+      "營業收入-當月營收": "5824212",
+      "營業收入-上月營收": "5044034",
+      "營業收入-去年當月營收": "2763756",
+      "營業收入-上月比較增減(%)": "15.467342210619517",
+      "營業收入-去年同月增減(%)": "110.7353905337519",
+      "累計營業收入-當月累計營收": "36290498",
+      "累計營業收入-去年累計營收": "24181597",
+      "累計營業收入-前期比較增減(%)": "50.07486064712765",
+      "備註": "受惠於漲價效應和AI相關需求成長"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-wus-h1-p13.png",
+      "sha256": "073d80b967cd6bec9e03d1cfc77e8fc3030d274ae635fd9fa182967a9d764a1f"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-wus-h1-p14.png",
+      "sha256": "547bca025881e47a2d443d679f6a92f0e65acc8264d5adef32099ca9cc863d91"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-wus-h1-p16.png",
+      "sha256": "948a8924817fe3f3c66abe1731d26f1d914e085eeadbbe3b89a12da64f126554"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-wus-h1-p17.png",
+      "sha256": "99d94ab9c4609b72a9c5805aafae44c532bb8c021dd9ecb1c3bfa8c35915b38f"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-wus-h1-p46.png",
+      "sha256": "14c9f8489298b2b92d915f41f1582f484f2d07ccd8bee9b55b0d8ec9978a474b"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-wus-h1-p48.png",
+      "sha256": "1f82f3d37f92c8bcfec8440207c384ff236f70566886763618dd457ef88bfc88"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-wus-h1-p124.png",
+      "sha256": "c5b4159713ad31987f11ac011c6ab4a489566f6eea7897431142a5ba0abd4958"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-victory-h1-p19.png",
+      "sha256": "1d3ac5de560bc1d59a0e531ae0ceb2b9beb1ede45c3770bab16d2a956fb5cba5"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-victory-h1-p30.png",
+      "sha256": "8f243cd6fc035e91ece23f261919eba8a4bba362a42ee9529181e453aa58b954"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-fujikura-policy-p1.png",
+      "sha256": "64317796529aabcfb13f35bec0dca94ca745ae035c134db87e27195b6944e3ce"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-fujikura-update-p1.png",
+      "sha256": "da34c4ee27f83bad0ab2470b6baed663e99f25a0eaad7d6e0a95cbe5226f356b"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-gce-aug-p3.png",
+      "sha256": "83de551f78ea5aaf3ef6be113a9e9732169ca78db76722d24847f81b9fa9645f"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch19-gce-aug-p9.png",
+      "sha256": "eda1252f7011df2c52597315a855aef7962052597cace25ad92908ad7a0bc777"
+    }
+  ],
+  "visualChecks": {
+    "wus-h1": [
+      13,
+      14,
+      16,
+      17,
+      46,
+      48,
+      124
+    ],
+    "victory-h1": [
+      19,
+      30
+    ],
+    "fujikura-policy": [
+      1
+    ],
+    "fujikura-update": [
+      1
+    ],
+    "gce-aug": [
+      3,
+      9
+    ]
+  },
+  "manualReview": {
+    "total": 114,
+    "due": 103,
+    "extra": 11,
+    "pending": 131
+  },
+  "limitations": [
+    "光纤同规格新交期/客户合格数量缺",
+    "AEC客户/型号复购及推理独立出货缺",
+    "PCB跨厂合格面积和固定规格交期缺",
+    "沪电连续季度毛利/周转趋势缺；半年代理不能造季度序列"
+  ],
+  "futureRechecksActualComplete": false
+}

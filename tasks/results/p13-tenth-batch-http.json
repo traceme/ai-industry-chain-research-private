@@ -1,0 +1,86 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "734aa2855128ea43c2bff2e55b35a9306ce3a9d320c33db6712bb42824912b4a"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "a682508adb333fd3bd0ab180703d3344d52333870aaf104e15d870ff867b7e7a"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十批更新",
+      "termFound": true,
+      "sha256": "a1f49e4f74d2f67de07ae6f05e642524259bfa11b60c1c77aeb0d20568a8928a"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "d71e96f2b6a3cce5120b0da750a065c5134d2fec2b0780fd8525b9a9cfc0e92c"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "1ae8286681fc35c73caddb60c5d0ac80585c0efca4aa328a370be950684ee89b"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计50行",
+      "termFound": true,
+      "sha256": "a29ba644aa5e72f5caedb7c32872399ef0708b3e3ebaa6f600a378f83f1a50b1"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十批：需求资金三期代理",
+      "termFound": true,
+      "sha256": "52444f896fb5b3103deef4cadebd69081b3d9b6e32d4c475ec5bc0fc38a43b44"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十批需求与资金补核",
+      "termFound": true,
+      "sha256": "c590be35c8dcfb52af68a450ea3f0c4eb4d3097423657cc0465bf99518325b55"
+    }
+  ]
+}

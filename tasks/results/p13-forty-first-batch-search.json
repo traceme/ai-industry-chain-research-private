@@ -1,0 +1,26 @@
+{
+  "asOf": "2026-10-16",
+  "passed": true,
+  "query": "2026-10-15 周扫描",
+  "resultMessage": "找到 48 条结果",
+  "bothNewScansVisibleInResults": true,
+  "nativeInputAndClick": true,
+  "target": {
+    "url": "http://172.16.22.239:4322/signals/2026-10-15-scan-a/#%E6%9C%AC%E8%BD%AE%E4%B8%8D%E9%87%8D%E5%A4%8D%E5%8F%96%E6%95%B0%E7%9A%84%E8%8C%83%E5%9B%B4",
+    "heading": "本轮不重复取数的范围",
+    "top": 90.421875,
+    "retained": true,
+    "width": 1280,
+    "viewport": 1280
+  },
+  "screenshot": "/tmp/ai-chain-p13-20261015/scan41-search-anchor-final.png",
+  "screenshotVisuallyInspected": true,
+  "notes": [
+    "首个宽泛关键词结果未在首屏展示新扫描，改用日期加周扫描定位。",
+    "初次点击在视口外没有导航；滚动使实际链接可见后，原生点击并验证目的地址和锚点位置。"
+  ],
+  "rawEvidence": [
+    "/tmp/ai-chain-p13-20261015/scan41-search-before-final.json",
+    "/tmp/ai-chain-p13-20261015/scan41-search-after-final.json"
+  ]
+}

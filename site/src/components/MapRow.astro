@@ -1,0 +1,20 @@
+---
+import { STAGE_NAMES, attributeSymbol } from '../lib/kb';
+import type { mapRows } from '../lib/views';
+interface Props { row: ReturnType<typeof mapRows>[number]['rows'][number]; grade: string }
+const { row, grade } = Astro.props;
+const purityLetter = (purity: string) => ({ 高: 'H', 中: 'M', 低: 'L' }[purity] ?? '—');
+---
+<article class:list={['map-row', { 'map-row-highlight': row.highlight }]} data-map-row={row.id} data-default-open={String(row.isCurrent || row.isUpcoming)} data-grade={grade} data-us={String(row.holders.some((h) => h.market === '美国'))}>
+  <div class="map-row-name"><span class="map-ordinal">{String(row.index).padStart(2, '0')}</span><h4><a href={`/c/${row.id}/`}><code>{row.id}</code> {row.name}</a></h4><span class="grade">{grade}</span></div>
+  <div class="map-attribute"><span class="map-field">对象属性</span>{attributeSymbol(row.attribute)} {row.attribute}</div>
+  <div class="map-stage"><span class="pill" data-stage={row.stage}>{row.stage} {row.stage === '待定' ? '' : STAGE_NAMES[row.stage]}</span><small>标注 {row.annotated}</small>{row.registerOnly && <small class="map-register">登记，未核验</small>}</div>
+  <div class="map-supply"><span class="map-field">供需</span>{row.supply}
+    {row.supplySegments.length > 1 && <ul class="map-supply-segments">{row.supplySegments.map((s) => <li>{s.label !== '未填' && <span>{s.label}：</span>}{s.state}{s.note !== '未填' && <>（{s.note}）</>}</li>)}</ul>}
+  </div>
+  <div class="map-holders"><span class="map-field">相关公司与代码</span>{row.holders.length ? row.holders.map((h) => <div class:list={{ 'map-muted': h.market !== '美国' }} data-holder-market={h.market}>
+    {h.company}（<a href={`/targets/#${h.ticker}`} class:list={{ 'map-muted': h.market !== '美国', 'map-taiwan': h.market === '台湾' }}><code>{h.ticker}</code></a>{h.market !== '美国' && <>，{h.market}</>}）<abbr class="map-purity" title={`暴露纯度：${h.purity}`}>{purityLetter(h.purity)}</abbr>{h.registerOnly && <small class="map-register">登记，未核验</small>}
+  </div>) : <span class="map-muted">未填</span>}</div>
+  <div class="map-why"><span class="map-field">一句话为什么卡 · 推断</span><p data-claim="推断" data-why={row.id}>{row.why}</p></div>
+  <div class="map-relief"><span class="map-field">距缓解</span><span data-claim={row.relief !== '未知' ? '推断' : undefined}>{row.relief}{row.relief !== '未知' && <small>（推断）</small>}</span></div>
+</article>

@@ -1,0 +1,382 @@
+{
+  "asOf": "2026-10-16",
+  "ticker": "SNPS",
+  "units": "百万美元；productRows占比为百分数",
+  "sources": {
+    "q1": {
+      "path": "/tmp/ai-chain-p13-20261015/snps-q1-sec.txt",
+      "sha256": "18663380c66352834acde65581902f0fcefc5c1eef501beca145db17684e2b35",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000014/snps-20260131.htm",
+      "filingDate": "2026-02-25",
+      "accepted": "2026-02-25 16:33:52",
+      "accessDate": "2026-10-16",
+      "nature": "一手实绩；复读既有完整原文，索引本批补取",
+      "indexPath": "/tmp/ai-chain-p13-20261015/batch45-q1-index.txt",
+      "indexSha256": "8366f3bb17e0afb3093db3a6fe76fdc9fd713ee73153a589e7e5f492fd193bc4",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000014/0000883241-26-000014-index.html"
+    },
+    "q2": {
+      "path": "/tmp/ai-chain-p13-20261015/snps-q2-sec.txt",
+      "sha256": "fa987fdcb0c7d270e0c72ea0dd5e4000025d4f010cfc5f9202a729f329254f36",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000018/snps-20260430.htm",
+      "filingDate": "2026-05-27",
+      "accepted": "2026-05-27 16:31:21",
+      "accessDate": "2026-10-16",
+      "nature": "一手实绩；复读既有完整原文，索引本批补取",
+      "indexPath": "/tmp/ai-chain-p13-20261015/batch45-q2-index.txt",
+      "indexSha256": "9a728808b4b5f2a31cacae5b8038e7327e37ba592cf1694ac3def4cfb5e470b3",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000018/0000883241-26-000018-index.html"
+    },
+    "q3": {
+      "path": "/tmp/ai-chain-p13-20261015/batch42-snps-q3.txt",
+      "sha256": "4c8c29b2e1ea2045338da11ad9db9436ee7efd82f6108ed980015409c4f25f3b",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm",
+      "filingDate": "2026-08-26",
+      "accepted": "2026-08-26 17:02:25",
+      "accessDate": "2026-10-16",
+      "nature": "一手实绩；复读既有完整原文，索引本批补取",
+      "indexPath": "/tmp/ai-chain-p13-20261015/batch45-q3-index.txt",
+      "indexSha256": "a92ab5ccb30433138eee42a88bd2ebc8355bfefeaa60194c5c168496d78f1436",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/0000883241-26-000025-index.html"
+    },
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/snps-fy25.txt",
+      "sha256": "fb5df3a277b9b7e67fa129a2993a26c7cdf09a493fe5bf4f97adcd771e7afde2",
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/snps-20251031.htm",
+      "filingDate": "2025-12-22",
+      "accepted": "2025-12-19 21:37:00",
+      "accessDate": "2026-10-16",
+      "nature": "一手实绩；复读既有完整原文，索引本批补取",
+      "indexPath": "/tmp/ai-chain-p13-20261015/batch45-annual-index.txt",
+      "indexSha256": "58c64b6e1affbbfd4962875c0ec7ca449538ed9a712d3a991b3a30318afbf106",
+      "indexUrl": "https://www.sec.gov/Archives/edgar/data/883241/000088324125000028/0000883241-25-000028-index.html"
+    },
+    "ir": {
+      "path": "/tmp/ai-chain-p13-20261015/batch45-snps-ir.txt",
+      "sha256": "f4b47ee6b3817ba9775ca8f7a7f6be7d30c4cf8f72a85cd9432ad82f8c646bbe",
+      "url": "https://investor.synopsys.com/financials/quarterly-results/default.aspx",
+      "publicationDate": "2026-08-26",
+      "accessDate": "2026-10-16",
+      "nature": "最新可见正式季度Q3；指引与实绩分开"
+    },
+    "market": {
+      "path": "/tmp/ai-chain-p13-20261015/batch45-market-web.txt",
+      "sha256": "dd0cbf506a01b20b66a2b3b8f10c8bad05a2d1f1d4183b10abfac9754dbf9d89",
+      "url": "https://stockanalysis.com/stocks/snps/statistics/",
+      "publicationDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "nature": "二手行情与EV代理"
+    },
+    "forecast": {
+      "path": "/tmp/ai-chain-p13-20261015/batch45-market-web.txt",
+      "sha256": "dd0cbf506a01b20b66a2b3b8f10c8bad05a2d1f1d4183b10abfac9754dbf9d89",
+      "url": "https://stockanalysis.com/stocks/snps/forecast/",
+      "publicationDate": "2026-10-12",
+      "accessDate": "2026-10-16",
+      "nature": "共识预测"
+    }
+  },
+  "raw": {
+    "productRows": [
+      {
+        "period": "FY26Q1",
+        "end": "2026-01-31",
+        "eda": 45.6,
+        "ip": 16.9,
+        "ansys": 36.8,
+        "other": 0.7,
+        "source": "q1"
+      },
+      {
+        "period": "FY26Q2",
+        "end": "2026-04-30",
+        "eda": 51.0,
+        "ip": 20.0,
+        "ansys": 28.7,
+        "other": 0.3,
+        "source": "q2"
+      },
+      {
+        "period": "FY26Q3",
+        "end": "2026-07-31",
+        "eda": 51.8,
+        "ip": 19.1,
+        "ansys": 28.7,
+        "other": 0.4,
+        "source": "q3"
+      }
+    ],
+    "nineMonthProductPct": {
+      "eda": 49.5,
+      "ip": 18.6,
+      "ansys": 31.4,
+      "other": 0.5
+    },
+    "debt": {
+      "seniorPrincipal": 10000,
+      "unamortized": 73.089,
+      "seniorCarrying": 9926.911,
+      "deferredRateLock": 99.526,
+      "other": 10.923,
+      "total": 10037.36,
+      "current": 1020.247,
+      "noncurrent": 9017.113,
+      "allFuturePayments": 10110.449,
+      "maturities": [
+        11.057,
+        1024.848,
+        1024.848,
+        24.848,
+        2024.848,
+        6000
+      ],
+      "revolverCommitted": 850,
+      "revolverUncommitted": 150,
+      "revolverDrawn": 0,
+      "termLoanRemaining": 0
+    },
+    "balance": {
+      "cash": 3606.286,
+      "shortInvestments": 1.383,
+      "currentLease": 137.837,
+      "noncurrentLease": 666.592,
+      "leaseTotal": 804.429
+    },
+    "cash": {
+      "leaseCashFY25": 115.481,
+      "leaseCash9M25": 79.819,
+      "leaseCash9M26": 106.028,
+      "annualCashInterest": 353.773,
+      "annualCashTax": 512.705,
+      "nineMonthCashInterest": null,
+      "nineMonthCashTax": null
+    },
+    "segment": {
+      "adjustedProfit": 2943.788,
+      "amortization": 1210.292,
+      "sbc": 712.631,
+      "restructuring": 236.34,
+      "acquisitionDivestiture": 62.091,
+      "deferredCompensation": 41.471,
+      "gaap": 680.963
+    },
+    "restructure": {
+      "oldPlanLow": 300,
+      "oldPlanHigh": 350,
+      "newPlanLow": 425,
+      "newPlanHigh": 500,
+      "cashPaid9M": 171.4,
+      "liability": 64.9,
+      "expectedFinish": "FY2027"
+    },
+    "quote": {
+      "price": 468.11,
+      "date": "2026-10-15 16:00 EDT",
+      "marketCap": 89710,
+      "vendorEV": 96940
+    },
+    "forecast": {
+      "g": 0.1366,
+      "date": "2026-10-12"
+    },
+    "proforma": {
+      "priorQ3": 2290.354,
+      "prior9M": 6666.029,
+      "currentQ3": 2476.822,
+      "current9M": 7161.605
+    }
+  },
+  "calculations": {
+    "leaseCashTTM": 141.69,
+    "netDebtExLease": 6429.691,
+    "netDebtWithLease": 7234.12,
+    "adjustedToGaap": 680.963,
+    "evExLease": 96139.691,
+    "evWithLease": 96944.12
+  },
+  "cap": [
+    {
+      "version": "10月8日冻结TTM代理",
+      "EV": 102624,
+      "F0": 2748,
+      "g": 0.1345,
+      "r": 0.08,
+      "h": 0.03,
+      "N": 6.89695334733452,
+      "residual": 1.4551915228366852e-11
+    },
+    {
+      "version": "10月8日冻结TTM代理",
+      "EV": 102624,
+      "F0": 2748,
+      "g": 0.1345,
+      "r": 0.1,
+      "h": 0.03,
+      "N": 12.595227912554364,
+      "residual": -2.9103830456733704e-11
+    },
+    {
+      "version": "10月15日固定参数行情更新",
+      "EV": 96940,
+      "F0": 2748,
+      "g": 0.1345,
+      "r": 0.08,
+      "h": 0.03,
+      "N": 6.161419455022143,
+      "residual": 0.0
+    },
+    {
+      "version": "10月15日固定参数行情更新",
+      "EV": 96940,
+      "F0": 2748,
+      "g": 0.1345,
+      "r": 0.1,
+      "h": 0.03,
+      "N": 11.627189044497506,
+      "residual": -1.4551915228366852e-11
+    },
+    {
+      "version": "10月15日更新共识g",
+      "EV": 96940,
+      "F0": 2748,
+      "g": 0.1366,
+      "r": 0.08,
+      "h": 0.03,
+      "N": 6.030707386621344,
+      "residual": 0.0
+    },
+    {
+      "version": "10月15日更新共识g",
+      "EV": 96940,
+      "F0": 2748,
+      "g": 0.1366,
+      "r": 0.1,
+      "h": 0.03,
+      "N": 11.336442610502683,
+      "residual": 0.0
+    },
+    {
+      "version": "原始现金/费用法租赁桥敏感性",
+      "EV": 96139.691,
+      "F0": 2747.706,
+      "g": 0.1366,
+      "r": 0.08,
+      "h": 0.03,
+      "N": 5.9287731424030365,
+      "residual": 1.4551915228366852e-11
+    },
+    {
+      "version": "原始现金/费用法租赁桥敏感性",
+      "EV": 96139.691,
+      "F0": 2747.706,
+      "g": 0.1366,
+      "r": 0.1,
+      "h": 0.03,
+      "N": 11.203738009626226,
+      "residual": 1.4551915228366852e-11
+    }
+  ],
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "constraints/C11-leading-edge-foundry.md": "8a79d595f622d1be2a735aa67b35d3251cf4afbb6a0622fbd4e851eedb9fcbe6",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "a541ca3655a31fc7743cd0dc68af771ab00daf21d65a684b2739b6e7311c0f46",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "9d63536ac27a317a6780c727d4995a7172333e5eb4cf4faad9011b32ff9144d2",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "f05295a46b3c6c25bb7a20cebd1608fe2dab369400fd4b0553455df48472f73a",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "24af873be2283c2f65e4163bb090f7933ac18eaf2987b5e74841b8e1f9ed15cf",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "companies/TLN.md": "55b233e44b2a156025dcdebdfeef2841d877dc612527fc8fb78a94e9fcd845fd",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "3deaadd431d4510fc6e0ee8d3d94fd08aa8d8c9925cbdf9a84c96ad0fbc4d2db",
+    "companies/6146-T.md": "79018f266227fe2ae6d44966cde02259cd7271f6c4c1678837334202f0282d40",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "015e83f12aacd56666b6a6bf91788cf0ef065c9ef30bc6df43582102751271fa",
+    "companies/APLD.md": "6318327c61feb50013c299a9aa9435558544a1950cb0309708ec2093db1930e4",
+    "companies/ONTO.md": "1e1bdeeaa2d2aa572072029d969d9e8b3d67247896b254c88b062bad8fe8f907",
+    "companies/600089-SS.md": "098216759bd55a38eee8a3a14fe46984c497078d20fb60de0f3f35c3a2928fbe",
+    "companies/CAMT.md": "46b26099af3247acc7ccac97b63559555ca69437b328d6997161f9fd9a30f3b2",
+    "companies/298040-KS.md": "f5eec7119cb89293a95b83dbd2ac0c78767483d41fb86653610150100eb2f560",
+    "companies/267260-KS.md": "7a34f1a152df2f86dd104a08e9b83e9d0569796e5170146e725e0b0142671872",
+    "companies/NRG.md": "c855553fa2bcae35721ac97dfb82cec2d86f40348be5876855cbabd18798ceea",
+    "companies/AVGO.md": "f3c59a4104c29600f67a23c35a01af185f81aa9d278e5afb7fa34c552c370ae4",
+    "companies/CEG.md": "fc63282996e2f5410c6a346f9910fae34d946d3a74a35c00cd4ab483765bf262",
+    "companies/3661-TW.md": "81d2f1c76145912144e3b5b0ba60bf6b8d5c9af1f0e47c519e6a5c3c22b20d42",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "57c67396d072c4809febdcd2a15c5d879ed57539e962225c3625b90e1d2b2d77",
+    "companies/3443-TW.md": "d3be11af79db16322ee3ef0dc1bd553a36ab8856131f222039209d6ccef2aa9f",
+    "companies/BESI-AS.md": "6cfc8a35f9b25a9366b0d149ea81d1f325c1456b7ead2524a26b086ee4be905e",
+    "companies/2330-TW.md": "a939b8f07fec67dedb44d3047fcc20cee84ecdc69818711b25fd6aa2420ab16a"
+  },
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "closedSubfields": [
+    "三期公司EDA产品类别占比",
+    "借款/利率锁定延期结算及短长债桥",
+    "分部调整利润至集团GAAP桥",
+    "年报现金付息与实付税"
+  ],
+  "gaps": [
+    "有机EDA续约/净价与独立利润现金未齐",
+    "完整TTM现金付息与实付税缺九个月原始额",
+    "经营税盾/必要现金/持续投入正常化未齐",
+    "最新股数、完整企业价值与流动性仍需核验"
+  ],
+  "acceptance": "tasks/results/p13-forty-fifth-batch-checks.md"
+}

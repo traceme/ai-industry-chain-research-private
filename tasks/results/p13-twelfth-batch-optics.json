@@ -1,0 +1,249 @@
+{
+  "asOf": "2026-10-15",
+  "sources": [
+    {
+      "name": "nv-production",
+      "url": "https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-nv-production.txt",
+      "bytes": 34261,
+      "sha256": "9dec51f4573f36296ea492c5f23b1294d506ae66feb293473a75862fe015a69c",
+      "documentDate": "2026-05-31",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "厂商/客户原始披露；规格、计划、生产和送样分别标"
+    },
+    {
+      "name": "nv-pluggable",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-cisco-introduce-new-pluggable-optics-form-factor-to-scale-ai-factories",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-nv-pluggable.txt",
+      "bytes": 29605,
+      "sha256": "17a2a2933bcf41d487845956524c42fdd6076fc98478f75adbc0723d20aad9ec",
+      "documentDate": "2026-10-12",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "厂商/客户原始披露；规格、计划、生产和送样分别标"
+    },
+    {
+      "name": "bcom-ocp",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-bcom-ocp.txt",
+      "bytes": 9878,
+      "sha256": "25c730791bf6194726f0c028a07459db4c9d003eb321f15f7946e81abd587f23",
+      "documentDate": "2026-10-08",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "厂商/客户原始披露；规格、计划、生产和送样分别标"
+    },
+    {
+      "name": "tf-cpo",
+      "url": "https://www.trendforce.com/presscenter/news/20260615-13098.html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-tf-cpo.txt",
+      "bytes": 5899,
+      "sha256": "68eb98f673ef4d338796e1045731638511c571205d553dafb97d915196a7bd9b",
+      "documentDate": "2026-06-15",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "研究机构预测/观点"
+    },
+    {
+      "name": "tf-npo",
+      "url": "https://www.trendforce.com/presscenter/news/20261008-13260.html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-tf-npo.txt",
+      "bytes": 4574,
+      "sha256": "ffbefce24e06f43f768f1ca75d37cfa90dfa0671621151e0d8a19c0a4545c7fc",
+      "documentDate": "2026-10-08",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "研究机构预测/观点"
+    },
+    {
+      "name": "tf-test",
+      "url": "https://www.trendforce.com/presscenter/news/20261013-13267.html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-tf-test.txt",
+      "bytes": 6924,
+      "sha256": "577495b2a4617fd00ef6816899142d1154d12cd6f530c6561de30ecabc9e3139",
+      "documentDate": "2026-10-13",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "研究机构预测/观点"
+    },
+    {
+      "name": "nv-august",
+      "url": "https://blogs.nvidia.com/blog/vera-rubin-lpx-spectrum-x-nvlink-fusion/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-nv-august.txt",
+      "bytes": 16588,
+      "sha256": "1a055d94a62972c04b630451a3423e857e0db3d2e93ac7eff044b618c73f13bd",
+      "documentDate": "2026-08-24",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "厂商/客户原始披露；规格、计划、生产和送样分别标"
+    },
+    {
+      "name": "lambda-sample",
+      "url": "https://lambda.ai/blog/unbox-one-of-nvidias-first-co-packaged-optics-samples-with-lambda",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-lambda-sample.txt",
+      "bytes": 9648,
+      "sha256": "5ad2897a3c62f8810bb093c26cf99771272ac40db04c23dee65ec68cb80b8468",
+      "documentDate": "2026-06-01",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "厂商/客户原始披露；规格、计划、生产和送样分别标"
+    },
+    {
+      "name": "bcom-davisson-html",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-tomahawkr-6-davisson-industrys-first-1024",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-bcom-davisson-html.txt",
+      "bytes": 10992,
+      "sha256": "826338ac99b02f28397d2d09caa6bcc777a843286aedbdc1150202989412a6fe",
+      "documentDate": "2025-10-08",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "厂商/客户原始披露；规格、计划、生产和送样分别标"
+    },
+    {
+      "name": "bcom-ofc-reader",
+      "url": "https://investors.broadcom.com/node/64036/pdf",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-bcom-ofc-reader.txt",
+      "bytes": 7414,
+      "sha256": "f9089828294ed5348e5fc6f31810deed5f2fecbca9aba0996c63c9c583e1c8bc",
+      "documentDate": "2026-03-12",
+      "documentDateBasis": "页面正文或发布时间元数据；不采用Reader缓存更新时间",
+      "claimNature": "厂商/客户原始披露；规格、计划、生产和送样分别标"
+    },
+    {
+      "name": "samtec",
+      "url": "https://www.samtec.com/high-speed-cable/flyover/",
+      "accessDate": "2026-10-15",
+      "documentDate": null,
+      "documentDateBasis": "动态产品页无本次发布日期",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/70ae94b3916cbbe1-retry.txt",
+      "sha256": "a2b17921421e2aa0c1e75643721e9445096c79547b6874c4229a5f48d9d26e47",
+      "status": "selected_fields_verified",
+      "backend": "agent-reach/Jina Reader 同日缓存复核",
+      "claimNature": "厂商规格及供货说明"
+    },
+    {
+      "name": "nv-product",
+      "url": "https://www.nvidia.com/en-au/networking/products/silicon-photonics/",
+      "accessDate": "2026-10-15",
+      "documentDate": null,
+      "documentDateBasis": "动态产品页无本次发布日期",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/418d1b636b8b2c2e-retry.txt",
+      "sha256": "7a0b192ca959cbcd7cf96683f6aa752c871aaf2bc93c6ee92d8d9fdae41dc3d1",
+      "status": "selected_fields_verified",
+      "backend": "agent-reach/Jina Reader 同日缓存复核",
+      "claimNature": "厂商规格及供货说明"
+    },
+    {
+      "name": "coreweave-photonics",
+      "url": "https://coreweave.com/blog/why-ai-factories-need-proof-before-production",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-coreweave-photonics.txt",
+      "bytes": 14071,
+      "sha256": "ebaa0e6ea24bec3625e683c8d2b28495b28e41b473178a3f0b2b3225ac5ca113",
+      "documentDate": "2026-10-02",
+      "documentDateBasis": "取得页面的Published Time元数据；不当首次部署日期",
+      "claimNature": "客户自行声明采用；未给验收数量"
+    },
+    {
+      "name": "nv-july",
+      "url": "https://blogs.nvidia.com/blog/vera-rubin/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch12-nv-july.txt",
+      "bytes": 16542,
+      "sha256": "ed69257a374b77dcb494f2234f12581f1dc64b9d3ea6aa9a6a26fec378629cdd",
+      "documentDate": "2026-07-21",
+      "documentDateBasis": "取得页面的Published Time元数据；不当首次部署日期",
+      "claimNature": "厂商量产声明"
+    }
+  ],
+  "accessFailuresOrLimits": [
+    {
+      "name": "bcom-davisson-pdf",
+      "url": "https://investors.broadcom.com/node/63626/pdf",
+      "accessDate": "2026-10-15",
+      "backend": "官方PDF直读",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    },
+    {
+      "name": "bcom-ofc-pdf",
+      "url": "https://investors.broadcom.com/node/64036/pdf",
+      "accessDate": "2026-10-15",
+      "backend": "官方PDF直读",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "updates": {
+    "C33-1": {
+      "status": "部分读数",
+      "reading": "【事实／生产及样机·一手】NVIDIA 2026-05-31称Spectrum-X Ethernet Photonics已生产；Lambda 06-01披露Quantum-X Q3450-LD工程样机安装。Broadcom 2025-10-08同篇既称出货又限定早期客户送样，补回原清单遗漏的限定；2026-10-08 OCP为展示，非验收。来源：[nv-production](https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory)（2026-05-31，核验2026-10-15）；[lambda-sample](https://lambda.ai/blog/unbox-one-of-nvidias-first-co-packaged-optics-samples-with-lambda)（2026-06-01，核验2026-10-15）；[bcom-davisson-html](https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-tomahawkr-6-davisson-industrys-first-1024)（2025-10-08，核验2026-10-15）；[bcom-ocp](https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking)（2026-10-08，核验2026-10-15）。另核CoreWeave自身采用声明（https://coreweave.com/blog/why-ai-factories-need-proof-before-production，取得页元数据2026-10-02）与NVIDIA规模制造声明（https://blogs.nvidia.com/blog/vera-rubin/，页元数据2026-07-21），核验2026-10-15；均未给具名CPO商业验收数量/日期。具名商业验收台数/端口数仍缺，规格不作数量。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "厂商生产、客户工程样机及客户自述采用已核；商业验收数量仍缺",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    },
+    "C33-4": {
+      "status": "部分读数",
+      "reading": "【预测／研究机构公开摘要】TrendForce 06-15预测CPO/NPO 2030年市场超过390亿美元；10-08预计VCSEL NPO方案2027—2028年推出、2031年VCSEL达6.5亿颗。来源：[tf-cpo](https://www.trendforce.com/presscenter/news/20260615-13098.html)（2026-06-15，核验2026-10-15）；[tf-npo](https://www.trendforce.com/presscenter/news/20261008-13260.html)（2026-10-08，核验2026-10-15）。对象与单位不同，不算预测修订；客户认证供应商、实际订单及量产排期未闭环，不认定NPO订单领先或CPO延期。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "两份预测对象及时间已区分；同口径修订与逐客户订单/认证仍缺",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    },
+    "C33-5": {
+      "status": "本周未取",
+      "reading": "【核验边界】在Broadcom/NVIDIA产品公告、Lambda样机安装与TrendForce测试公开摘要中，未取得指定型号每Tb/s总成本、一次通过率、现场返修率或外置光源采购交期。来源：[bcom-davisson-html](https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-tomahawkr-6-davisson-industrys-first-1024)（2025-10-08，核验2026-10-15）；[lambda-sample](https://lambda.ai/blog/unbox-one-of-nvidias-first-co-packaged-optics-samples-with-lambda)（2026-06-01，核验2026-10-15）；[tf-test](https://www.trendforce.com/presscenter/news/20261013-13267.html)（2026-10-13，核验2026-10-15）。测试耗时、节能宣传及规划交换机数不是所需实绩，保留未取。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "已核原文范围，所需四项型号级量化字段仍未取；非全网不存在",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    },
+    "C39-6": {
+      "status": "本周未取",
+      "reading": "【核验边界】NVIDIA CPO生产声明与Samtec Flyover绕过高速PCB路径已核；后者低速/供电连接仍到PCB。来源：[nv-production](https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory)（2026-05-31，核验2026-10-15）；[samtec](https://www.samtec.com/high-speed-cable/flyover/)（动态页未列发布日期，核验2026-10-15）。所查材料没有可比平台层数/面积/工时、实际设计定点数量；不能由接口设计推PCB净替代，保留未取。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "路径原理已核，所需平台层数/面积/工时与定点数仍未取",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    },
+    "C40-5": {
+      "status": "部分读数",
+      "reading": "【事实／厂商生产与计划·一手】【预测】NVIDIA 05-31称CPO已生产，10-12与Cisco发布USFP可插拔路线计划；TrendForce 06-15预测多路线共存，非实际客户采用量。来源：[nv-production](https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory)（2026-05-31，核验2026-10-15）；[nv-pluggable](https://nvidianews.nvidia.com/news/nvidia-and-cisco-introduce-new-pluggable-optics-form-factor-to-scale-ai-factories)（2026-10-12，核验2026-10-15）；[tf-cpo](https://www.trendforce.com/presscenter/news/20260615-13098.html)（2026-06-15，核验2026-10-15）。未取同口径需求修订、逐客户量产验收、CCL净替代面积/价值量；不以发布数代出货。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "生产声明、可插拔设计计划和机构预测已核，实际CCL替代量仍缺",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    }
+  },
+  "scope": "五条指标局部核验；非全库触发检查",
+  "reviewCorrection": "完整正文复查发现带链接的Photonics段被初步摘录过滤器遗漏；已撤回正文未出现说法，纳入CoreWeave客户自述及NVIDIA规模制造声明，保留验收数量缺口。"
+}

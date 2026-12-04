@@ -1,0 +1,69 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T03:57:29.863993+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "cfd240f23a204fbfab7ef5af4ad0194af137a7434a8e8ad1306de268a45e6b9b"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a9ad7633bb2dab0f51a9d7405686773b069cc7d9108836cadb37d15c615112da"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "ceb458ee3b0bf1f414020cd77e50740601c2ca395ba9d2a99b66f6f8ef962dac"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "0c12e39d40f22d4b2aa37e5dbbbdcd8be1349f67d0834ac18cd89e6e1ffe613b"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "60a2c0818fe7784b6f0eeecef04a5c2a6ca3655e12130ea49ef4b601014095a4"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b05248992b1edeaa479f12bd58f8f9cc72a0b941c5fa39cb522e576f7f714258"
+    },
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "4643b5f1a476c53c79a95d9e9038de974b46707b3cd5a6970da3562d8950f6a8"
+    },
+    {
+      "route": "/reviews/2026-10-18-besi-reinvestment-valuation/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "841cb9201131469730a079e2729bc78362c9bd7fae086177fd186318e45a6649"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-tax-duration/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "10df6bb9c8a857bcdcb87e7247ca894fed908d7076f6ac266278033840e11c2a"
+    }
+  ],
+  "reportTableCount": 3,
+  "sensitivityRowsMatched": 5,
+  "sensitivityNumericCellsMatched": 15,
+  "taxAssetCellsMatched": 6,
+  "classificationRowsMatched": 22,
+  "classificationAndNextInputCellsMatched": 66,
+  "conditionalRows": 19,
+  "missingValuationRows": 3,
+  "modelValuesChanged": false
+}

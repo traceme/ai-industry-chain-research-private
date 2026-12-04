@@ -1,0 +1,165 @@
+{
+  "date": "2026-10-19",
+  "unit": "million EUR unless stated",
+  "scope": "Hedge earnings/cash/capital mapping, no new quote or reporting period",
+  "sourcePages": {
+    "annual": [
+      198,
+      233,
+      239,
+      240
+    ],
+    "half": [
+      12,
+      15
+    ]
+  },
+  "sourceFingerprints": {
+    "annual": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+    "half": "78dc23e51c10a9223c7b56217025907841161fa3cb990ddba2a97383c69da735"
+  },
+  "sourceJinaSHA256": "25ac10b83c16e4d6cf7f44592f28f997bb74cb192810aaf6069bd82325cad1e9",
+  "sourceChecks": [
+    "annual official PDF fingerprint",
+    "half official PDF fingerprint",
+    "financial hedge cost, not interest",
+    "net finance added back in annual cash flow",
+    "annual other WC not a hedge-only line",
+    "annual operating cash total",
+    "hedge recycling already in revenue",
+    "reserve opening",
+    "reserve OCI movement",
+    "reserve recycling amount",
+    "ineffectiveness gain",
+    "derivative assets and liabilities both retained",
+    "derivatives in other receivable/payable captions",
+    "expected settlement is forward-looking",
+    "expected gross proceeds",
+    "expected gross payments",
+    "June forward asset",
+    "June forward liability",
+    "half-year net finance added back",
+    "half-year other WC",
+    "half-year operating cash totals",
+    "fresh Jina official half-year body binds June balances",
+    "June balances were already recorded in P13, not new balance facts",
+    "reported-line cash base preserved",
+    "reserve roll is not derivative fair value",
+    "expected net settlement matches dated December value",
+    "June net derivative and change are balance measures",
+    "recycling not deducted again from EBIT",
+    "financing-only bridge remains unchanged",
+    "unchanged: tasks/results/p14-besi-conditional-dcf.json",
+    "unchanged: tasks/results/p14-cdns-conditional-dcf.json",
+    "unchanged: tasks/results/p14-priority-conditional-dcf.json",
+    "unchanged: tasks/results/p14-expanded-conditional-dcf.json",
+    "unchanged: tasks/results/p14-supplier-conditional-dcf.json",
+    "unchanged: tasks/results/p14-manufacturing-cash.json",
+    "unchanged: tasks/results/p14-power-cash.json",
+    "unchanged: tasks/results/p14-project-cash.json",
+    "unchanged: tasks/results/p14-besi-tax-bridge.json",
+    "unchanged: tasks/results/p13-fiftieth-batch-besi.json",
+    "unchanged: tasks/results/p14-cdns-capital-cash.json",
+    "unchanged: tasks/results/p13-forty-fourth-batch-cdns.json",
+    "unchanged: tasks/results/p13-sixty-eighth-batch-cdns.json",
+    "unchanged: tasks/results/p14-cdns-lease-tax.json",
+    "unchanged: tasks/p14_cdns_conditional_dcf.py",
+    "unchanged: tasks/p14_besi_conditional_dcf.py",
+    "unchanged: tasks/results/p13-fifty-fifth-batch-disco.json",
+    "unchanged: tasks/results/p13-fifty-sixth-batch-guc.json",
+    "unchanged: tasks/results/p13-forty-ninth-batch-lasertec.json",
+    "unchanged: tasks/p14_priority_conditional_dcf.py",
+    "unchanged: tasks/results/p13-seventy-fifth-batch-asml.json",
+    "unchanged: tasks/results/p13-fifty-fourth-batch-tsmc.json",
+    "unchanged: tasks/results/p13-fifty-first-batch-avgo.json",
+    "unchanged: tasks/results/p13-forty-fifth-batch-snps.json",
+    "unchanged: tasks/p14_expanded_conditional_dcf.py",
+    "unchanged: tasks/p14_supplier_conditional_dcf.py",
+    "unchanged: tasks/p14_manufacturing_cash.py"
+  ],
+  "checksPassed": 56,
+  "annual": {
+    "revenueRecycling": "7.535",
+    "financialHedgeCost": "8.551",
+    "reserveOpen": "-2.838",
+    "reserveOCIChange": "-2.258",
+    "reserveRecycling": "7.535",
+    "reserveIneffectivenessReclassification": "-.338",
+    "reserveClose": "2.101",
+    "derivativeAsset": ".779",
+    "derivativeLiability": ".727",
+    "derivativeNet": "0.052",
+    "expectedFutureGrossReceipt": "420.945",
+    "expectedFutureGrossPayment": "420.893",
+    "expectedFutureNet": "0.052",
+    "reportedEBIT": "173.056",
+    "operatingReclassifiedProfit": "164.505"
+  },
+  "june": {
+    "derivativeAsset": ".793",
+    "derivativeLiability": "9.969",
+    "derivativeNet": "-9.176",
+    "netBalanceChange": "-9.228",
+    "alreadyKnownInP13": true
+  },
+  "cashFlowRows": {
+    "periodOrder": [
+      "FY2025",
+      "H12025",
+      "H12026"
+    ],
+    "netFinanceAddback": [
+      "19.108",
+      "8.653",
+      "11.517"
+    ],
+    "otherWorkingCapital": [
+      "3.684",
+      "-.075",
+      "21.038"
+    ],
+    "operatingCash": [
+      "178.141",
+      "70.433",
+      "140.739"
+    ]
+  },
+  "historical": {
+    "reportedLineCashBase": "226.169",
+    "qualification": "Net finance addback includes hedge cost; neither actual hedge cash nor its retained amount is separately identified.",
+    "actualHedgeSettlement": null,
+    "hedgeCashAlreadyRetainedInBase": null,
+    "incrementalPretaxHedgeCash": null,
+    "matchedOperatingCashTax": null,
+    "actualFCFF": null,
+    "formula": "226.169 - T_op - L - W_ex_hedge - H_hist"
+  },
+  "forward": {
+    "workingOperatingValue": 1714.8577700508515,
+    "workingBaseHedgeBudget": "9.750",
+    "knownFinancingBridge": "134.877",
+    "policy": "Operating treatment; match existing-contract incremental cash to the forecast budget; exclude the same adjustment from other capital U.",
+    "residualAfterTaxHedgePV": null,
+    "otherCapitalU": null,
+    "currentEquityValue": null,
+    "formula": "1714.858 + 134.877 - PV(H_forward_after_tax) - U_cap"
+  },
+  "requiredNextInputs": [
+    "Actual net hedge settlement and its cash-flow classification/amount retained in the base",
+    "Same-contract/date/FX scope and matched operating cash tax",
+    "TTM new ROU, additional WC excluding duplicate hedges, and current other capital"
+  ],
+  "originalModelValuesChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limits": [
+    "Reserve recycling and net financial hedge expense are different disclosures; neither is cash.",
+    "Gross expected currency exchanges are not extra operating expense or debt.",
+    "June fair value movement is not H1 cash settlement; December maturity statement is not a June tenor disclosure.",
+    "Market derivative FV is not automatically an after-tax WACC-discounted incremental operating cash PV.",
+    "Historical pre-tax residual and forward after-tax residual have different scopes; never substitute one for the other.",
+    "No automatic hedge tax shield; T_op and forward after-tax cash must use the same operating scope.",
+    "Known cash bridge excludes derivatives; operating treatment does not erase the obligation.",
+    "Unknown residuals and U do not default to zero; original model JSONs remain historical/conditional."
+  ]
+}

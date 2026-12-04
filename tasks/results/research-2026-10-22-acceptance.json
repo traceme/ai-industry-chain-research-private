@@ -1,0 +1,475 @@
+{
+  "date": "2026-10-22",
+  "checkedAtUtc": "2026-10-22T02:20:57.135990+00:00",
+  "status": "pass",
+  "scope": "首组客户/站址约定及两项专项深研的交付验收，非产业预测命中或经济租验证",
+  "baselineCommit": "9c6b38c0d3ac53bfb0c468e0afc500b50c54a13b",
+  "originalProtocolCommit": "14c0d0d",
+  "research": {
+    "cohort": "IREN—Microsoft Childress H1—4",
+    "acceptedMetric": "发行人明确报告客户接受的IT MW，下界不是真实当前总量",
+    "reportedLowerBoundItMw": 50,
+    "exactCurrentAcceptedTotal": null,
+    "actualSuccessfulTasks": null,
+    "paidGpuHours": null,
+    "trancheCashReceipts": null,
+    "deliveryTargetItMw": 200,
+    "eventDeadline": "2026-12-31 America/Chicago",
+    "dataDeadline": "2027-01-31 Asia/Shanghai",
+    "deliveryState": "观察中，尚未到期；不是独立迁移模型能力证明",
+    "fullMigrationScoreable": false,
+    "candidateAssessmentsCompleted": 2,
+    "newConstraintIds": 0,
+    "candidateState": "两项仍未编号观察，物理短缺/产品持续租金未确认",
+    "snapshot": {
+      "entries": 84,
+      "dossiers": 60,
+      "companies": 22,
+      "maps": 17,
+      "candidates": 19,
+      "targets": 292,
+      "indicators": 307,
+      "indicatorStatuses": {
+        "有读数": 24,
+        "部分读数": 245,
+        "本周未取": 37,
+        "季度待发布": 1
+      },
+      "current": 22,
+      "qualityReview": "2026-10-21-weekly-evidence-review",
+      "rejectedReview": "2026-10-21-weekly-evidence-review",
+      "predictionGroups": [
+        {
+          "label": "到期待核对",
+          "count": 1
+        },
+        {
+          "label": "阶段变更记录",
+          "count": 33
+        },
+        {
+          "label": "观察窗到期未变",
+          "count": 0
+        },
+        {
+          "label": "被否定假说",
+          "count": 4
+        },
+        {
+          "label": "退出复核条件",
+          "count": 9
+        }
+      ],
+      "newSignal": true,
+      "newReviews": [
+        "2026-10-22-front-end-process-control",
+        "2026-10-22-ultrapure-filtration"
+      ]
+    }
+  },
+  "checks": {
+    "commands": [
+      "npm test（site）",
+      "npm run build（site）",
+      "git diff --check"
+    ],
+    "unit": 151,
+    "pages": 51,
+    "builtPages": 214,
+    "indexedPages": 213,
+    "http": {
+      "routes": [
+        {
+          "route": "/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "735542ad8632af2088c6572159b5a0b4a7159e122b5a0efefae52c7b7311dd70"
+        },
+        {
+          "route": "/rotation/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "d36f582a60ea060b223450a1e42dcb2b3f0ff551b1ff17982e05e08d73b64072"
+        },
+        {
+          "route": "/framework/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "857d5b599f9fd3744b00cb86835557602daaf6a7886a8dce218be432cea78bfa"
+        },
+        {
+          "route": "/progress/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "4f9cab5d5480b19ea9972e49dc770160fcc7f3b87f0d21e1163e40628cd15b73"
+        },
+        {
+          "route": "/targets/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "c4cca4192c869830772f2105ec0cbaf9ffb034372a42f5b4b186b6d7e92c30fa"
+        },
+        {
+          "route": "/panel/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "e83dbc297a7b6ee2baa03398cd14d7dba98c918c7d9d8ee41c64df819f3ae90e"
+        },
+        {
+          "route": "/brief/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "4259d8958b84216bbd827c783cfc321f7110c4272f4e7c0d9e8a3c4f1e67e4bc"
+        },
+        {
+          "route": "/brief/slides/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "ac892dadcdc2531f2b3b262df6a5c8718590d958eec649cc4ac7f4f41e1272df"
+        },
+        {
+          "route": "/signals/_migration-hypotheses/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "fcd4d3138b2ba97038672c0f533bac4d9401ce13078913068a74d01463fe86bf"
+        },
+        {
+          "route": "/signals/_delivery-ledger/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "14b991cba98702bb6b04b5b999aa6a21fce81463dc04622531ad200d8a0a0041"
+        },
+        {
+          "route": "/signals/2026-10-22-mh02-childress-baseline/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "b65264b3a1a64c1de010dda9f1e0c8e4655fcfc05658327004ecb153b32e15f0"
+        },
+        {
+          "route": "/reviews/2026-10-22-front-end-process-control/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "4dcf4f0b85bb384a8ca8acb1ebefae4107c8f198c0560f867b47e2b27434f830"
+        },
+        {
+          "route": "/reviews/2026-10-22-ultrapure-filtration/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "e651ccb013eb6f379e516878830c538820706abf0ffbe3e9ecf0d62f4fd22208"
+        },
+        {
+          "route": "/map/04-半导体设备与材料/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "5cd4b7d83921188f6628437f607095779bca3d85ef5b07adf9b3e6633993893f"
+        },
+        {
+          "route": "/search/",
+          "status": 200,
+          "matchesDist": true,
+          "sha256": "debfe7ee279b495dabb5cbe4eb89b33a881c8781da5423777340ed98909eadb9"
+        }
+      ],
+      "internalLinksAndAnchorsChecked": 169,
+      "brokenLinks": [],
+      "builtPages": 214,
+      "protection": {
+        "baselineCommit": "9c6b38c0d3ac53bfb0c468e0afc500b50c54a13b",
+        "comparedFiles": 1845,
+        "changed": [],
+        "originalProtocolCommit": "14c0d0d",
+        "originalProtocolSha256": "658ec09376bbb940f37e9b978149ce0dea43fbf829fa4cca53c68b75bfe7b9c4",
+        "originalProtocolBytesUnchanged": true,
+        "v11BaselineAndE1Unchanged": true
+      }
+    },
+    "browser": {
+      "checks": [
+        {
+          "width": 1280,
+          "height": 900,
+          "theme": "light",
+          "rotation": {
+            "width": 1280,
+            "documentWidth": 1280,
+            "banner": "阶段分组不代表已检验的迁移顺序。 已固定Childress—微软样本的接受基线与交付目标窗；完整迁移因果、实际任务产出仍待取证。查看覆盖与方法复核及五路径账本。",
+            "links": [
+              {
+                "text": "Childress—微软样本",
+                "path": "/signals/2026-10-22-mh02-childress-baseline/"
+              },
+              {
+                "text": "覆盖与方法复核",
+                "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+              },
+              {
+                "text": "五路径账本",
+                "path": "/signals/_migration-hypotheses/"
+              }
+            ]
+          },
+          "nativeBaselineLink": {
+            "path": "/signals/2026-10-22-mh02-childress-baseline/",
+            "width": 1280,
+            "documentWidth": 1280,
+            "title": "MH02-CH01：Childress—微软批次基线与原始检验约定"
+          },
+          "reports": [
+            {
+              "path": "/reviews/2026-10-22-front-end-process-control/",
+              "width": 1280,
+              "documentWidth": 1280,
+              "title": "前道过程控制深研：检测、量测与收费权边界",
+              "tables": 3
+            },
+            {
+              "path": "/reviews/2026-10-22-ultrapure-filtration/",
+              "width": 1280,
+              "documentWidth": 1280,
+              "title": "超纯过滤深研：从污染控制到产品级复购与现金",
+              "tables": 3
+            }
+          ],
+          "screenshots": [
+            "tasks/results/research-2026-10-22/rotation-1280-light.png",
+            "tasks/results/research-2026-10-22/baseline-1280-light.png"
+          ]
+        },
+        {
+          "width": 1280,
+          "height": 900,
+          "theme": "dark",
+          "rotation": {
+            "width": 1280,
+            "documentWidth": 1280,
+            "banner": "阶段分组不代表已检验的迁移顺序。 已固定Childress—微软样本的接受基线与交付目标窗；完整迁移因果、实际任务产出仍待取证。查看覆盖与方法复核及五路径账本。",
+            "links": [
+              {
+                "text": "Childress—微软样本",
+                "path": "/signals/2026-10-22-mh02-childress-baseline/"
+              },
+              {
+                "text": "覆盖与方法复核",
+                "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+              },
+              {
+                "text": "五路径账本",
+                "path": "/signals/_migration-hypotheses/"
+              }
+            ]
+          },
+          "nativeBaselineLink": {
+            "path": "/signals/2026-10-22-mh02-childress-baseline/",
+            "width": 1280,
+            "documentWidth": 1280,
+            "title": "MH02-CH01：Childress—微软批次基线与原始检验约定"
+          },
+          "reports": [
+            {
+              "path": "/reviews/2026-10-22-front-end-process-control/",
+              "width": 1280,
+              "documentWidth": 1280,
+              "title": "前道过程控制深研：检测、量测与收费权边界",
+              "tables": 3
+            },
+            {
+              "path": "/reviews/2026-10-22-ultrapure-filtration/",
+              "width": 1280,
+              "documentWidth": 1280,
+              "title": "超纯过滤深研：从污染控制到产品级复购与现金",
+              "tables": 3
+            }
+          ],
+          "screenshots": [
+            "tasks/results/research-2026-10-22/rotation-1280-dark.png",
+            "tasks/results/research-2026-10-22/baseline-1280-dark.png"
+          ]
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "theme": "light",
+          "rotation": {
+            "width": 390,
+            "documentWidth": 390,
+            "banner": "阶段分组不代表已检验的迁移顺序。 已固定Childress—微软样本的接受基线与交付目标窗；完整迁移因果、实际任务产出仍待取证。查看覆盖与方法复核及五路径账本。",
+            "links": [
+              {
+                "text": "Childress—微软样本",
+                "path": "/signals/2026-10-22-mh02-childress-baseline/"
+              },
+              {
+                "text": "覆盖与方法复核",
+                "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+              },
+              {
+                "text": "五路径账本",
+                "path": "/signals/_migration-hypotheses/"
+              }
+            ]
+          },
+          "nativeBaselineLink": {
+            "path": "/signals/2026-10-22-mh02-childress-baseline/",
+            "width": 390,
+            "documentWidth": 390,
+            "title": "MH02-CH01：Childress—微软批次基线与原始检验约定"
+          },
+          "reports": [
+            {
+              "path": "/reviews/2026-10-22-front-end-process-control/",
+              "width": 390,
+              "documentWidth": 390,
+              "title": "前道过程控制深研：检测、量测与收费权边界",
+              "tables": 3
+            },
+            {
+              "path": "/reviews/2026-10-22-ultrapure-filtration/",
+              "width": 390,
+              "documentWidth": 390,
+              "title": "超纯过滤深研：从污染控制到产品级复购与现金",
+              "tables": 3
+            }
+          ],
+          "screenshots": [
+            "tasks/results/research-2026-10-22/rotation-390-light.png",
+            "tasks/results/research-2026-10-22/baseline-390-light.png"
+          ]
+        },
+        {
+          "width": 390,
+          "height": 844,
+          "theme": "dark",
+          "rotation": {
+            "width": 390,
+            "documentWidth": 390,
+            "banner": "阶段分组不代表已检验的迁移顺序。 已固定Childress—微软样本的接受基线与交付目标窗；完整迁移因果、实际任务产出仍待取证。查看覆盖与方法复核及五路径账本。",
+            "links": [
+              {
+                "text": "Childress—微软样本",
+                "path": "/signals/2026-10-22-mh02-childress-baseline/"
+              },
+              {
+                "text": "覆盖与方法复核",
+                "path": "/reviews/2026-10-21-coverage-rotation-science-review/"
+              },
+              {
+                "text": "五路径账本",
+                "path": "/signals/_migration-hypotheses/"
+              }
+            ]
+          },
+          "nativeBaselineLink": {
+            "path": "/signals/2026-10-22-mh02-childress-baseline/",
+            "width": 390,
+            "documentWidth": 390,
+            "title": "MH02-CH01：Childress—微软批次基线与原始检验约定"
+          },
+          "reports": [
+            {
+              "path": "/reviews/2026-10-22-front-end-process-control/",
+              "width": 390,
+              "documentWidth": 390,
+              "title": "前道过程控制深研：检测、量测与收费权边界",
+              "tables": 3
+            },
+            {
+              "path": "/reviews/2026-10-22-ultrapure-filtration/",
+              "width": 390,
+              "documentWidth": 390,
+              "title": "超纯过滤深研：从污染控制到产品级复购与现金",
+              "tables": 3
+            }
+          ],
+          "screenshots": [
+            "tasks/results/research-2026-10-22/rotation-390-dark.png",
+            "tasks/results/research-2026-10-22/baseline-390-dark.png"
+          ]
+        }
+      ],
+      "search": [
+        {
+          "query": "MH02-CH01",
+          "matches": [
+            {
+              "title": "MH02-CH01：Childress—微软批次基线与原始检验约定",
+              "path": "/signals/2026-10-22-mh02-childress-baseline/"
+            },
+            {
+              "title": "修订链",
+              "path": "/signals/2026-10-22-mh02-childress-baseline/"
+            },
+            {
+              "title": "卡点迁移假设账本",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "五条路径与不可评分原因",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "首组具名实施：MH02-CH01",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "修订日志",
+              "path": "/signals/_migration-hypotheses/"
+            },
+            {
+              "title": "需求付费与交付兑现固定样本账本（试点）",
+              "path": "/signals/_delivery-ledger/"
+            },
+            {
+              "title": "变更日志",
+              "path": "/signals/_delivery-ledger/"
+            },
+            {
+              "title": "2026-10-22：Childress—微软首组固定样本",
+              "path": "/signals/_delivery-ledger/"
+            }
+          ],
+          "clicked": "/signals/2026-10-22-mh02-childress-baseline/"
+        },
+        {
+          "query": "SEMVision",
+          "matches": [
+            {
+              "title": "前道过程控制深研：检测、量测与收费权边界",
+              "path": "/reviews/2026-10-22-front-end-process-control/"
+            },
+            {
+              "title": "2. 先拆产品，不能用一个集中度包办",
+              "path": "/reviews/2026-10-22-front-end-process-control/"
+            }
+          ],
+          "clicked": "/reviews/2026-10-22-front-end-process-control/"
+        },
+        {
+          "query": "Torrento",
+          "matches": [
+            {
+              "title": "超纯过滤深研：从污染控制到产品级复购与现金",
+              "path": "/reviews/2026-10-22-ultrapure-filtration/"
+            },
+            {
+              "title": "2. 四个子对象先分开",
+              "path": "/reviews/2026-10-22-ultrapure-filtration/"
+            }
+          ],
+          "clicked": "/reviews/2026-10-22-ultrapure-filtration/"
+        }
+      ]
+    },
+    "deliveryHistoricalTableRowsUnchanged": 267,
+    "financialCalculations": "pass",
+    "AGENTS": "byte-identical to baseline"
+  },
+  "limitations": [
+    "IREN三份资料同源；目录读取受限，定向检索未见H2—4新接受不证明其未接受",
+    "接受MW仅为交付代理，完整迁移因果与成功任务/付费/实收未有可评分基线",
+    "v1.1只明确共同绑定时单项放松无产出不直接作否定；v1 JSON字节、基线和E1窗口/阈值不变",
+    "产品净价/复购/资格及主题资本和现金仍缺；分部/集团代理不能认定产品经济租",
+    "未做全量周扫、原26份补审、P16打印或P14估值；原阶段和准入不变"
+  ],
+  "evidence": "tasks/results/research-2026-10-22-evidence.json",
+  "financialBridge": "tasks/results/research-2026-10-22-financial-bridge.json"
+}

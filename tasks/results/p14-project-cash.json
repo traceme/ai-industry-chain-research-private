@@ -1,0 +1,1581 @@
+{
+  "date": "2026-10-19",
+  "scope": "Project cash timing; conditional research tools, not verified equity values",
+  "unit": "百万美元；normalized budgets and preferred index are research units",
+  "sources": {
+    "WULF": {
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm",
+      "periodEnd": "2026-06-30",
+      "publicationDate": "2026-08-05",
+      "reviewDate": "2026-10-19",
+      "path": "/tmp/ai-chain-p14-projects/WULF-jina.txt",
+      "sha256": "3b3e96bbf659207342a2064d6c15de2b388158c59242b83adeb240a401a0787a",
+      "method": "Fresh agent-reach/Jina body; official web page crosscheck",
+      "independence": "发行人一手；同源跨期/镜像不作独立客户证明"
+    },
+    "APLD": {
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm",
+      "periodEnd": "2026-08-31",
+      "publicationDate": "2026-10-07",
+      "reviewDate": "2026-10-19",
+      "path": "/tmp/ai-chain-p14-projects/APLD-jina.txt",
+      "sha256": "aa231429bae706716ca97046809c4320ec5aed8be27e2b9858de77df9720f277",
+      "method": "Fresh agent-reach/Jina body; official web page crosscheck",
+      "independence": "发行人一手；同源跨期/镜像不作独立客户证明"
+    },
+    "WULF-budget": {
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000162/terawulfq22026investorpr.htm",
+      "publicationDate": "2026-08-05",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch81-wulf-q2-presentation.txt",
+      "sha256": "928505f14f2338004fa7eb0fafa5f3f7016387cf0aab0fc3529298adf9aa01c6",
+      "slide": 20,
+      "imageURL": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000162/terawulfq22026investorpr020.jpg",
+      "imagePath": "/tmp/ai-chain-p13-20261015/batch81-wulf-q2-slide20.jpg",
+      "imageSha256": "042ce6668fb96fc9a0f8447caab74f544afd50e987e856d6ad852ada148aefdc",
+      "independence": "同一发行人跨期简报，不计独立客户证明",
+      "reviewDate": "2026-10-19",
+      "archivedBody": true,
+      "currentAccess": "Archived original rechecked; not a fresh download"
+    },
+    "APLD-annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch63-apld-fy26.txt",
+      "sha256": "ece6b696c47191bdb0f73ec9b21e413ec11938747e27a85f88d1df998ba3a015",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000048/apld-20260531.htm",
+      "publicationDate": "2026-07-29",
+      "reviewDate": "2026-10-19",
+      "channel": "agent-reach/Jina",
+      "independence": "发行人一手；IR与监管镜像及跨期不当独立验证",
+      "archivedBody": true,
+      "currentAccess": "Annual official page opened; archived body retained"
+    },
+    "APLD-PF2-contract": {
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-009538/0001493152-26-009538.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch86-apld-indent.pdf",
+      "sha256": "d1d4c8354c256a6cf69d3e5205f52ac2b3270d363b135d9ff9f13c930f8e46f4",
+      "publicationDate": "2026-03-10",
+      "accessDate": "2026-10-16",
+      "method": "官方原PDF直取，PyMuPDF取文及关键页目视",
+      "independence": "发行人一手；契约和季报同源，不算客户独立验证",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch86-apld-indent-direct.txt",
+      "textSha256": "046e48469a86df24661eb4e252dbcd51119f642e45c5fce6a1e9655fd05c6167",
+      "pages": 138,
+      "visualPages": [
+        2,
+        68,
+        82,
+        83
+      ],
+      "sections": [
+        "8-K Item 1.01",
+        "1.01 definitions",
+        "4.05",
+        "4.22",
+        "4.23",
+        "14.01"
+      ],
+      "reviewDate": "2026-10-19",
+      "archivedBody": true,
+      "currentAccess": "Archived original rechecked; not a fresh download"
+    }
+  },
+  "sourceBindings": {
+    "WULF:rent": {
+      "section": "Lessor accounting",
+      "labels": [
+        "Remainder of 2026",
+        "2027",
+        "2028",
+        "2029",
+        "2030",
+        "Thereafter"
+      ],
+      "rawThousands": [
+        40233,
+        92464,
+        129972,
+        141925,
+        146183,
+        906481
+      ]
+    },
+    "APLD:rent": {
+      "section": "Lessor accounting",
+      "labels": [
+        "FY27",
+        "FY28",
+        "FY29",
+        "FY30",
+        "FY31",
+        "Thereafter",
+        "Total"
+      ],
+      "rawThousands": [
+        467961,
+        1579517,
+        2360558,
+        2371420,
+        2371420,
+        26580159,
+        35731035
+      ]
+    },
+    "WULF:scopedBudget": {
+      "section": "Q2 slide 20",
+      "visualReviewDate": "2026-10-19",
+      "imageSha256": "042ce6668fb96fc9a0f8447caab74f544afd50e987e856d6ad852ada148aefdc",
+      "amountPrecision": "One decimal billion USD",
+      "adjustedCashMillion": 1500,
+      "remainingBudgetMillion": 1700,
+      "scope": "WULF Compute only; excludes parent tenant fit-out; not group free cash"
+    }
+  },
+  "companies": {
+    "WULF": {
+      "asOf": "2026-06-30",
+      "selectedNominal": 550.777,
+      "thereafterUndiscounted": 906.481,
+      "totalContractPayments": 1457.258,
+      "tailShare": 0.6220456501182358,
+      "windows": [
+        {
+          "discountRate": 0.08,
+          "delayMonths": 0,
+          "asOf": "2026-06-30",
+          "rows": [
+            {
+              "bucketEnd": "2026-12-31",
+              "assumedReceiptDate": "2026-12-31",
+              "amount": 40.233,
+              "years": 0.5041095890410959,
+              "discountCoefficient": 0.9619461578830306,
+              "discountedContractPayment": 38.70197977010797
+            },
+            {
+              "bucketEnd": "2027-12-31",
+              "assumedReceiptDate": "2027-12-31",
+              "amount": 92.464,
+              "years": 1.5041095890410958,
+              "discountCoefficient": 0.890690886928732,
+              "discountedContractPayment": 82.35684216897828
+            },
+            {
+              "bucketEnd": "2028-12-31",
+              "assumedReceiptDate": "2028-12-31",
+              "amount": 129.972,
+              "years": 2.506849315068493,
+              "discountCoefficient": 0.8245399098358459,
+              "discountedContractPayment": 107.16710116118458
+            },
+            {
+              "bucketEnd": "2029-12-31",
+              "assumedReceiptDate": "2029-12-31",
+              "amount": 141.925,
+              "years": 3.506849315068493,
+              "discountCoefficient": 0.763462879477635,
+              "discountedContractPayment": 108.35446916986336
+            },
+            {
+              "bucketEnd": "2030-12-31",
+              "assumedReceiptDate": "2030-12-31",
+              "amount": 146.183,
+              "years": 4.506849315068493,
+              "discountCoefficient": 0.7069100735904028,
+              "discountedContractPayment": 103.33823528766585
+            }
+          ],
+          "nominalSelectedBuckets": 550.777,
+          "selectedContractPaymentPV": 439.91862755780005,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": 0.0,
+          "name": "WULF 8% / 延后0月"
+        },
+        {
+          "discountRate": 0.08,
+          "delayMonths": 6,
+          "asOf": "2026-06-30",
+          "rows": [
+            {
+              "bucketEnd": "2026-12-31",
+              "assumedReceiptDate": "2027-06-30",
+              "amount": 40.233,
+              "years": 1.0,
+              "discountCoefficient": 0.9259259259259258,
+              "discountedContractPayment": 37.25277777777777
+            },
+            {
+              "bucketEnd": "2027-12-31",
+              "assumedReceiptDate": "2028-06-30",
+              "amount": 92.464,
+              "years": 2.0027397260273974,
+              "discountCoefficient": 0.8571580676099619,
+              "discountedContractPayment": 79.25626356348752
+            },
+            {
+              "bucketEnd": "2028-12-31",
+              "assumedReceiptDate": "2029-06-30",
+              "amount": 129.972,
+              "years": 3.0027397260273974,
+              "discountCoefficient": 0.7936648774166314,
+              "discountedContractPayment": 103.15421144759442
+            },
+            {
+              "bucketEnd": "2029-12-31",
+              "assumedReceiptDate": "2030-06-30",
+              "amount": 141.925,
+              "years": 4.002739726027397,
+              "discountCoefficient": 0.7348748864968808,
+              "discountedContractPayment": 104.29711826606982
+            },
+            {
+              "bucketEnd": "2030-12-31",
+              "assumedReceiptDate": "2031-06-30",
+              "amount": 146.183,
+              "years": 5.002739726027397,
+              "discountCoefficient": 0.6804397097193341,
+              "discountedContractPayment": 99.46871808590141
+            }
+          ],
+          "nominalSelectedBuckets": 550.777,
+          "selectedContractPaymentPV": 423.42908914083097,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": -16.489538416969083,
+          "name": "WULF 8% / 延后6月"
+        },
+        {
+          "discountRate": 0.08,
+          "delayMonths": 12,
+          "asOf": "2026-06-30",
+          "rows": [
+            {
+              "bucketEnd": "2026-12-31",
+              "assumedReceiptDate": "2027-12-31",
+              "amount": 40.233,
+              "years": 1.5041095890410958,
+              "discountCoefficient": 0.890690886928732,
+              "discountedContractPayment": 35.83516645380367
+            },
+            {
+              "bucketEnd": "2027-12-31",
+              "assumedReceiptDate": "2028-12-31",
+              "amount": 92.464,
+              "years": 2.506849315068493,
+              "discountCoefficient": 0.8245399098358459,
+              "discountedContractPayment": 76.24025822306166
+            },
+            {
+              "bucketEnd": "2028-12-31",
+              "assumedReceiptDate": "2029-12-31",
+              "amount": 129.972,
+              "years": 3.506849315068493,
+              "discountCoefficient": 0.763462879477635,
+              "discountedContractPayment": 99.22879737146718
+            },
+            {
+              "bucketEnd": "2029-12-31",
+              "assumedReceiptDate": "2030-12-31",
+              "amount": 141.925,
+              "years": 4.506849315068493,
+              "discountCoefficient": 0.7069100735904028,
+              "discountedContractPayment": 100.32821219431793
+            },
+            {
+              "bucketEnd": "2030-12-31",
+              "assumedReceiptDate": "2031-12-31",
+              "amount": 146.183,
+              "years": 5.506849315068493,
+              "discountCoefficient": 0.654546364435558,
+              "discountedContractPayment": 95.68355119228318
+            }
+          ],
+          "nominalSelectedBuckets": 550.777,
+          "selectedContractPaymentPV": 407.3159854349336,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": -32.60264212286643,
+          "name": "WULF 8% / 延后12月"
+        },
+        {
+          "discountRate": 0.1,
+          "delayMonths": 0,
+          "asOf": "2026-06-30",
+          "rows": [
+            {
+              "bucketEnd": "2026-12-31",
+              "assumedReceiptDate": "2026-12-31",
+              "amount": 40.233,
+              "years": 0.5041095890410959,
+              "discountCoefficient": 0.9530892047415485,
+              "discountedContractPayment": 38.34563797436672
+            },
+            {
+              "bucketEnd": "2027-12-31",
+              "assumedReceiptDate": "2027-12-31",
+              "amount": 92.464,
+              "years": 1.5041095890410958,
+              "discountCoefficient": 0.8664447315832258,
+              "discountedContractPayment": 80.11494566111139
+            },
+            {
+              "bucketEnd": "2028-12-31",
+              "assumedReceiptDate": "2028-12-31",
+              "amount": 129.972,
+              "years": 2.506849315068493,
+              "discountCoefficient": 0.7874713743604312,
+              "discountedContractPayment": 102.34922946837398
+            },
+            {
+              "bucketEnd": "2029-12-31",
+              "assumedReceiptDate": "2029-12-31",
+              "amount": 141.925,
+              "years": 3.506849315068493,
+              "discountCoefficient": 0.715883067600392,
+              "discountedContractPayment": 101.60170436918564
+            },
+            {
+              "bucketEnd": "2030-12-31",
+              "assumedReceiptDate": "2030-12-31",
+              "amount": 146.183,
+              "years": 4.506849315068493,
+              "discountCoefficient": 0.650802788727629,
+              "discountedContractPayment": 95.13630406457098
+            }
+          ],
+          "nominalSelectedBuckets": 550.777,
+          "selectedContractPaymentPV": 417.5478215376087,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": 0.0,
+          "name": "WULF 10% / 延后0月"
+        },
+        {
+          "discountRate": 0.1,
+          "delayMonths": 6,
+          "asOf": "2026-06-30",
+          "rows": [
+            {
+              "bucketEnd": "2026-12-31",
+              "assumedReceiptDate": "2027-06-30",
+              "amount": 40.233,
+              "years": 1.0,
+              "discountCoefficient": 0.9090909090909091,
+              "discountedContractPayment": 36.57545454545454
+            },
+            {
+              "bucketEnd": "2027-12-31",
+              "assumedReceiptDate": "2028-06-30",
+              "amount": 92.464,
+              "years": 2.0027397260273974,
+              "discountCoefficient": 0.826230504388067,
+              "discountedContractPayment": 76.39657735773822
+            },
+            {
+              "bucketEnd": "2028-12-31",
+              "assumedReceiptDate": "2029-06-30",
+              "amount": 129.972,
+              "years": 3.0027397260273974,
+              "discountCoefficient": 0.7511186403527881,
+              "discountedContractPayment": 97.62439192393258
+            },
+            {
+              "bucketEnd": "2029-12-31",
+              "assumedReceiptDate": "2030-06-30",
+              "amount": 141.925,
+              "years": 4.002739726027397,
+              "discountCoefficient": 0.6828351275934437,
+              "discountedContractPayment": 96.9113754836995
+            },
+            {
+              "bucketEnd": "2030-12-31",
+              "assumedReceiptDate": "2031-06-30",
+              "amount": 146.183,
+              "years": 5.002739726027397,
+              "discountCoefficient": 0.6207592069031306,
+              "discountedContractPayment": 90.74444314272033
+            }
+          ],
+          "nominalSelectedBuckets": 550.777,
+          "selectedContractPaymentPV": 398.2522424535452,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": -19.29557908406349,
+          "name": "WULF 10% / 延后6月"
+        },
+        {
+          "discountRate": 0.1,
+          "delayMonths": 12,
+          "asOf": "2026-06-30",
+          "rows": [
+            {
+              "bucketEnd": "2026-12-31",
+              "assumedReceiptDate": "2027-12-31",
+              "amount": 40.233,
+              "years": 1.5041095890410958,
+              "discountCoefficient": 0.8664447315832258,
+              "discountedContractPayment": 34.85967088578792
+            },
+            {
+              "bucketEnd": "2027-12-31",
+              "assumedReceiptDate": "2028-12-31",
+              "amount": 92.464,
+              "years": 2.506849315068493,
+              "discountCoefficient": 0.7874713743604312,
+              "discountedContractPayment": 72.81275315886292
+            },
+            {
+              "bucketEnd": "2028-12-31",
+              "assumedReceiptDate": "2029-12-31",
+              "amount": 129.972,
+              "years": 3.506849315068493,
+              "discountCoefficient": 0.715883067600392,
+              "discountedContractPayment": 93.04475406215815
+            },
+            {
+              "bucketEnd": "2029-12-31",
+              "assumedReceiptDate": "2030-12-31",
+              "amount": 141.925,
+              "years": 4.506849315068493,
+              "discountCoefficient": 0.650802788727629,
+              "discountedContractPayment": 92.36518579016875
+            },
+            {
+              "bucketEnd": "2030-12-31",
+              "assumedReceiptDate": "2031-12-31",
+              "amount": 146.183,
+              "years": 5.506849315068493,
+              "discountCoefficient": 0.591638898843299,
+              "discountedContractPayment": 86.48754914960998
+            }
+          ],
+          "nominalSelectedBuckets": 550.777,
+          "selectedContractPaymentPV": 379.5699130465877,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": -37.97790849102097,
+          "name": "WULF 10% / 延后12月"
+        }
+      ],
+      "actualRentReceipts": null,
+      "completeRemainingConstruction": null,
+      "actualDistributableSponsorCash": null,
+      "currentEquityValue": null,
+      "completeContractNetCoverage": null
+    },
+    "APLD": {
+      "asOf": "2026-08-31",
+      "selectedNominal": 9150.876,
+      "thereafterUndiscounted": 26580.159,
+      "totalContractPayments": 35731.035,
+      "tailShare": 0.7438955798509614,
+      "windows": [
+        {
+          "discountRate": 0.08,
+          "delayMonths": 0,
+          "asOf": "2026-08-31",
+          "rows": [
+            {
+              "bucketEnd": "2027-05-31",
+              "assumedReceiptDate": "2027-05-31",
+              "amount": 467.961,
+              "years": 0.7479452054794521,
+              "discountCoefficient": 0.9440627508135282,
+              "discountedContractPayment": 441.78454893344946
+            },
+            {
+              "bucketEnd": "2028-05-31",
+              "assumedReceiptDate": "2028-05-31",
+              "amount": 1579.517,
+              "years": 1.7506849315068493,
+              "discountCoefficient": 0.8739478834450584,
+              "discountedContractPayment": 1380.4155390154883
+            },
+            {
+              "bucketEnd": "2029-05-31",
+              "assumedReceiptDate": "2029-05-31",
+              "amount": 2360.558,
+              "years": 2.750684931506849,
+              "discountCoefficient": 0.8092110031898688,
+              "discountedContractPayment": 1910.1895072678703
+            },
+            {
+              "bucketEnd": "2030-05-31",
+              "assumedReceiptDate": "2030-05-31",
+              "amount": 2371.42,
+              "years": 3.750684931506849,
+              "discountCoefficient": 0.7492694473980267,
+              "discountedContractPayment": 1776.8325529486285
+            },
+            {
+              "bucketEnd": "2031-05-31",
+              "assumedReceiptDate": "2031-05-31",
+              "amount": 2371.42,
+              "years": 4.750684931506849,
+              "discountCoefficient": 0.6937680068500246,
+              "discountedContractPayment": 1645.2153268042855
+            }
+          ],
+          "nominalSelectedBuckets": 9150.876,
+          "selectedContractPaymentPV": 7154.437474969722,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": 0.0,
+          "name": "APLD 8% / 延后0月"
+        },
+        {
+          "discountRate": 0.08,
+          "delayMonths": 6,
+          "asOf": "2026-08-31",
+          "rows": [
+            {
+              "bucketEnd": "2027-05-31",
+              "assumedReceiptDate": "2027-11-30",
+              "amount": 467.961,
+              "years": 1.2493150684931507,
+              "discountCoefficient": 0.9083290389020944,
+              "discountedContractPayment": 425.062565373663
+            },
+            {
+              "bucketEnd": "2028-05-31",
+              "assumedReceiptDate": "2028-11-30",
+              "amount": 1579.517,
+              "years": 2.252054794520548,
+              "discountCoefficient": 0.84086808883848,
+              "discountedContractPayment": 1328.1654410778895
+            },
+            {
+              "bucketEnd": "2029-05-31",
+              "assumedReceiptDate": "2029-11-30",
+              "amount": 2360.558,
+              "years": 3.252054794520548,
+              "discountCoefficient": 0.7785815637393332,
+              "discountedContractPayment": 1837.8869389373929
+            },
+            {
+              "bucketEnd": "2030-05-31",
+              "assumedReceiptDate": "2030-11-30",
+              "amount": 2371.42,
+              "years": 4.252054794520548,
+              "discountCoefficient": 0.7209088553141973,
+              "discountedContractPayment": 1709.577677669194
+            },
+            {
+              "bucketEnd": "2031-05-31",
+              "assumedReceiptDate": "2031-11-30",
+              "amount": 2371.42,
+              "years": 5.252054794520548,
+              "discountCoefficient": 0.6675081993649975,
+              "discountedContractPayment": 1582.9422941381424
+            }
+          ],
+          "nominalSelectedBuckets": 9150.876,
+          "selectedContractPaymentPV": 6883.634917196282,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": -270.80255777343973,
+          "name": "APLD 8% / 延后6月"
+        },
+        {
+          "discountRate": 0.08,
+          "delayMonths": 12,
+          "asOf": "2026-08-31",
+          "rows": [
+            {
+              "bucketEnd": "2027-05-31",
+              "assumedReceiptDate": "2028-05-31",
+              "amount": 467.961,
+              "years": 1.7506849315068493,
+              "discountCoefficient": 0.8739478834450584,
+              "discountedContractPayment": 408.973525484833
+            },
+            {
+              "bucketEnd": "2028-05-31",
+              "assumedReceiptDate": "2029-05-31",
+              "amount": 1579.517,
+              "years": 2.750684931506849,
+              "discountCoefficient": 0.8092110031898688,
+              "discountedContractPayment": 1278.162536125452
+            },
+            {
+              "bucketEnd": "2029-05-31",
+              "assumedReceiptDate": "2030-05-31",
+              "amount": 2360.558,
+              "years": 3.750684931506849,
+              "discountCoefficient": 0.7492694473980267,
+              "discountedContractPayment": 1768.6939882109912
+            },
+            {
+              "bucketEnd": "2030-05-31",
+              "assumedReceiptDate": "2031-05-31",
+              "amount": 2371.42,
+              "years": 4.750684931506849,
+              "discountCoefficient": 0.6937680068500246,
+              "discountedContractPayment": 1645.2153268042855
+            },
+            {
+              "bucketEnd": "2031-05-31",
+              "assumedReceiptDate": "2032-05-31",
+              "amount": 2371.42,
+              "years": 5.7534246575342465,
+              "discountCoefficient": 0.6422423516508765,
+              "discountedContractPayment": 1523.0263575519216
+            }
+          ],
+          "nominalSelectedBuckets": 9150.876,
+          "selectedContractPaymentPV": 6624.071734177483,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": -530.3657407922383,
+          "name": "APLD 8% / 延后12月"
+        },
+        {
+          "discountRate": 0.1,
+          "delayMonths": 0,
+          "asOf": "2026-08-31",
+          "rows": [
+            {
+              "bucketEnd": "2027-05-31",
+              "assumedReceiptDate": "2027-05-31",
+              "amount": 467.961,
+              "years": 0.7479452054794521,
+              "discountCoefficient": 0.9311947945943824,
+              "discountedContractPayment": 435.76284727318176
+            },
+            {
+              "bucketEnd": "2028-05-31",
+              "assumedReceiptDate": "2028-05-31",
+              "amount": 1579.517,
+              "years": 1.7506849315068493,
+              "discountCoefficient": 0.846319699303385,
+              "discountedContractPayment": 1336.7763524845848
+            },
+            {
+              "bucketEnd": "2029-05-31",
+              "assumedReceiptDate": "2029-05-31",
+              "amount": 2360.558,
+              "years": 2.750684931506849,
+              "discountCoefficient": 0.769381544821259,
+              "discountedContractPayment": 1816.1697606801815
+            },
+            {
+              "bucketEnd": "2030-05-31",
+              "assumedReceiptDate": "2030-05-31",
+              "amount": 2371.42,
+              "years": 3.750684931506849,
+              "discountCoefficient": 0.6994377680193263,
+              "discountedContractPayment": 1658.6607118363909
+            },
+            {
+              "bucketEnd": "2031-05-31",
+              "assumedReceiptDate": "2031-05-31",
+              "amount": 2371.42,
+              "years": 4.750684931506849,
+              "discountCoefficient": 0.6358525163812057,
+              "discountedContractPayment": 1507.8733743967189
+            }
+          ],
+          "nominalSelectedBuckets": 9150.876,
+          "selectedContractPaymentPV": 6755.2430466710575,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": 0.0,
+          "name": "APLD 10% / 延后0月"
+        },
+        {
+          "discountRate": 0.1,
+          "delayMonths": 6,
+          "asOf": "2026-08-31",
+          "rows": [
+            {
+              "bucketEnd": "2027-05-31",
+              "assumedReceiptDate": "2027-11-30",
+              "amount": 467.961,
+              "years": 1.2493150684931507,
+              "discountCoefficient": 0.8877434869116163,
+              "discountedContractPayment": 415.4293298786469
+            },
+            {
+              "bucketEnd": "2028-05-31",
+              "assumedReceiptDate": "2028-11-30",
+              "amount": 1579.517,
+              "years": 2.252054794520548,
+              "discountCoefficient": 0.8068288238540268,
+              "discountedContractPayment": 1274.3998433674408
+            },
+            {
+              "bucketEnd": "2029-05-31",
+              "assumedReceiptDate": "2029-11-30",
+              "amount": 2360.558,
+              "years": 3.252054794520548,
+              "discountCoefficient": 0.733480748958206,
+              "discountedContractPayment": 1731.4238497992849
+            },
+            {
+              "bucketEnd": "2030-05-31",
+              "assumedReceiptDate": "2030-11-30",
+              "amount": 2371.42,
+              "years": 4.252054794520548,
+              "discountCoefficient": 0.6668006808710963,
+              "discountedContractPayment": 1581.2644706313354
+            },
+            {
+              "bucketEnd": "2031-05-31",
+              "assumedReceiptDate": "2031-11-30",
+              "amount": 2371.42,
+              "years": 5.252054794520548,
+              "discountCoefficient": 0.6061824371555421,
+              "discountedContractPayment": 1437.5131551193956
+            }
+          ],
+          "nominalSelectedBuckets": 9150.876,
+          "selectedContractPaymentPV": 6440.030648796103,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": -315.21239787495415,
+          "name": "APLD 10% / 延后6月"
+        },
+        {
+          "discountRate": 0.1,
+          "delayMonths": 12,
+          "asOf": "2026-08-31",
+          "rows": [
+            {
+              "bucketEnd": "2027-05-31",
+              "assumedReceiptDate": "2028-05-31",
+              "amount": 467.961,
+              "years": 1.7506849315068493,
+              "discountCoefficient": 0.846319699303385,
+              "discountedContractPayment": 396.0446128057114
+            },
+            {
+              "bucketEnd": "2028-05-31",
+              "assumedReceiptDate": "2029-05-31",
+              "amount": 1579.517,
+              "years": 2.750684931506849,
+              "discountCoefficient": 0.769381544821259,
+              "discountedContractPayment": 1215.2512295314405
+            },
+            {
+              "bucketEnd": "2029-05-31",
+              "assumedReceiptDate": "2030-05-31",
+              "amount": 2360.558,
+              "years": 3.750684931506849,
+              "discountCoefficient": 0.6994377680193263,
+              "discountedContractPayment": 1651.063418800165
+            },
+            {
+              "bucketEnd": "2030-05-31",
+              "assumedReceiptDate": "2031-05-31",
+              "amount": 2371.42,
+              "years": 4.750684931506849,
+              "discountCoefficient": 0.6358525163812057,
+              "discountedContractPayment": 1507.8733743967189
+            },
+            {
+              "bucketEnd": "2031-05-31",
+              "assumedReceiptDate": "2032-05-31",
+              "amount": 2371.42,
+              "years": 5.7534246575342465,
+              "discountCoefficient": 0.5778968198586718,
+              "discountedContractPayment": 1370.4360765492515
+            }
+          ],
+          "nominalSelectedBuckets": 9150.876,
+          "selectedContractPaymentPV": 6140.668712083288,
+          "tailPaymentPV": null,
+          "actualNetProjectValue": null,
+          "changeFromNoDelay": -614.57433458777,
+          "name": "APLD 10% / 延后12月"
+        }
+      ],
+      "actualRentReceipts": null,
+      "completeRemainingConstruction": null,
+      "actualDistributableSponsorCash": null,
+      "currentEquityValue": null,
+      "completeContractNetCoverage": null
+    }
+  },
+  "WULFScopedBudget": [
+    {
+      "overrun": 0,
+      "adjustedCash": 1500,
+      "scopedRemainingBudget": 1700,
+      "simpleBudgetMinusCash": 200,
+      "actualGroupFinancingGap": null
+    },
+    {
+      "overrun": 0.1,
+      "adjustedCash": 1500,
+      "scopedRemainingBudget": 1870.0000000000002,
+      "simpleBudgetMinusCash": 370.0000000000002,
+      "actualGroupFinancingGap": null
+    },
+    {
+      "overrun": 0.2,
+      "adjustedCash": 1500,
+      "scopedRemainingBudget": 2040.0,
+      "simpleBudgetMinusCash": 540.0,
+      "actualGroupFinancingGap": null
+    }
+  ],
+  "APLDPreferredComponent": [
+    {
+      "months": 6,
+      "baseIndex": 100,
+      "component": 106.375,
+      "actualRedemptionClaim": null
+    },
+    {
+      "months": 12,
+      "baseIndex": 100,
+      "component": 113.15640624999999,
+      "actualRedemptionClaim": null
+    },
+    {
+      "months": 24,
+      "baseIndex": 100,
+      "component": 128.04372275415037,
+      "actualRedemptionClaim": null
+    }
+  ],
+  "normalizedCashBudgets": [
+    {
+      "rows": [
+        {
+          "period": 1,
+          "openingCash": 20,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 60,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 40.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 40.0
+        },
+        {
+          "period": 2,
+          "openingCash": 40.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 0.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 3,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 2,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 12.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 12.0,
+          "sponsorNetCash": 12.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 4,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 14.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 14.0,
+          "sponsorNetCash": 14.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 5,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 14.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 14.0,
+          "sponsorNetCash": 14.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 6,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 14.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 14.0,
+          "sponsorNetCash": 14.0,
+          "closingCash": 0.0
+        }
+      ],
+      "assumedAdditionalSponsorEquity": 0.0,
+      "peakPreInjectionDeficit": 0.0,
+      "fundingSatisfied": true,
+      "sponsorNetCashOverBudget": 54.0,
+      "closingCash": 0.0,
+      "terminalAssetsAndLiabilities": null,
+      "equityValue": null,
+      "delayQuarters": 0,
+      "assumesGapEquity": true,
+      "name": "延期0季 / 假设缺口注资"
+    },
+    {
+      "rows": [
+        {
+          "period": 1,
+          "openingCash": 20,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 60,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 40.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 40.0
+        },
+        {
+          "period": 2,
+          "openingCash": 40.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 0.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 3,
+          "openingCash": 0.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 2,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": -13.0,
+          "unfundedNeed": 13.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": -13.0
+        },
+        {
+          "period": 4,
+          "openingCash": -13.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 1.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 1.0
+        },
+        {
+          "period": 5,
+          "openingCash": 1.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 15.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 15.0
+        },
+        {
+          "period": 6,
+          "openingCash": 15.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 29.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 29.0
+        }
+      ],
+      "assumedAdditionalSponsorEquity": 0.0,
+      "peakPreInjectionDeficit": 13.0,
+      "fundingSatisfied": false,
+      "sponsorNetCashOverBudget": null,
+      "closingCash": 29.0,
+      "terminalAssetsAndLiabilities": null,
+      "equityValue": null,
+      "delayQuarters": 1,
+      "assumesGapEquity": false,
+      "name": "延期1季 / 无追加融资"
+    },
+    {
+      "rows": [
+        {
+          "period": 1,
+          "openingCash": 20,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 60,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 40.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 40.0
+        },
+        {
+          "period": 2,
+          "openingCash": 40.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 0.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 3,
+          "openingCash": 0.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 2,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": -13.0,
+          "unfundedNeed": 13.0,
+          "assumedAdditionalSponsorEquity": 13.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": -13.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 4,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 14.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 14.0,
+          "sponsorNetCash": 14.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 5,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 14.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 14.0,
+          "sponsorNetCash": 14.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 6,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 14.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 14.0,
+          "sponsorNetCash": 14.0,
+          "closingCash": 0.0
+        }
+      ],
+      "assumedAdditionalSponsorEquity": 13.0,
+      "peakPreInjectionDeficit": 13.0,
+      "fundingSatisfied": true,
+      "sponsorNetCashOverBudget": 29.0,
+      "closingCash": 0.0,
+      "terminalAssetsAndLiabilities": null,
+      "equityValue": null,
+      "delayQuarters": 1,
+      "assumesGapEquity": true,
+      "name": "延期1季 / 假设缺口注资"
+    },
+    {
+      "rows": [
+        {
+          "period": 1,
+          "openingCash": 20,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 60,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 40.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 40.0
+        },
+        {
+          "period": 2,
+          "openingCash": 40.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 0.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 3,
+          "openingCash": 0.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 2,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": -13.0,
+          "unfundedNeed": 13.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": -13.0
+        },
+        {
+          "period": 4,
+          "openingCash": -13.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": -24.0,
+          "unfundedNeed": 24.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": -24.0
+        },
+        {
+          "period": 5,
+          "openingCash": -24.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": -10.0,
+          "unfundedNeed": 10.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": -10.0
+        },
+        {
+          "period": 6,
+          "openingCash": -10.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 4.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 4.0
+        }
+      ],
+      "assumedAdditionalSponsorEquity": 0.0,
+      "peakPreInjectionDeficit": 24.0,
+      "fundingSatisfied": false,
+      "sponsorNetCashOverBudget": null,
+      "closingCash": 4.0,
+      "terminalAssetsAndLiabilities": null,
+      "equityValue": null,
+      "delayQuarters": 2,
+      "assumesGapEquity": false,
+      "name": "延期2季 / 无追加融资"
+    },
+    {
+      "rows": [
+        {
+          "period": 1,
+          "openingCash": 20,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 60,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 40.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 40.0
+        },
+        {
+          "period": 2,
+          "openingCash": 40.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 0,
+          "construction": 40,
+          "tax": 0,
+          "debtService": 0,
+          "reserveAddition": 0,
+          "preferredCash": 0,
+          "sponsorDistributionCap": 0,
+          "preFundingCash": 0.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": 0.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 3,
+          "openingCash": 0.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 2,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": -13.0,
+          "unfundedNeed": 13.0,
+          "assumedAdditionalSponsorEquity": 13.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": -13.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 4,
+          "openingCash": 0.0,
+          "rent": 0,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": -11.0,
+          "unfundedNeed": 11.0,
+          "assumedAdditionalSponsorEquity": 11.0,
+          "sponsorDistribution": 0.0,
+          "sponsorNetCash": -11.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 5,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 14.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 14.0,
+          "sponsorNetCash": 14.0,
+          "closingCash": 0.0
+        },
+        {
+          "period": 6,
+          "openingCash": 0.0,
+          "rent": 25,
+          "otherReceipts": 0,
+          "debtDraw": 0,
+          "sponsorContribution": 0,
+          "operatingCosts": 5,
+          "construction": 0,
+          "tax": 0,
+          "debtService": 4,
+          "reserveAddition": 0,
+          "preferredCash": 2,
+          "sponsorDistributionCap": 100,
+          "preFundingCash": 14.0,
+          "unfundedNeed": 0.0,
+          "assumedAdditionalSponsorEquity": 0.0,
+          "sponsorDistribution": 14.0,
+          "sponsorNetCash": 14.0,
+          "closingCash": 0.0
+        }
+      ],
+      "assumedAdditionalSponsorEquity": 24.0,
+      "peakPreInjectionDeficit": 13.0,
+      "fundingSatisfied": true,
+      "sponsorNetCashOverBudget": 4.0,
+      "closingCash": 0.0,
+      "terminalAssetsAndLiabilities": null,
+      "equityValue": null,
+      "delayQuarters": 2,
+      "assumesGapEquity": true,
+      "name": "延期2季 / 假设缺口注资"
+    }
+  ],
+  "checks": [
+    "WULF source rent buckets",
+    "WULF source total",
+    "APLD source rent buckets",
+    "APLD rent total",
+    "WULF commencement scope",
+    "APLD includes future building",
+    "WULF prepaid rent credit rule",
+    "APLD fixed preferred rate",
+    "APLD preferred compounds semiannually",
+    "APLD minimum capital multiple",
+    "APLD common units included in minimum",
+    "WULF delayed contract cash PV decreases",
+    "WULF tail not valued as zero",
+    "APLD delayed contract cash PV decreases",
+    "APLD tail not valued as zero",
+    "WULF baseline scoped budget difference",
+    "WULF 20 percent budget stress",
+    "Unit budget baseline sponsor cash",
+    "Unit budget unfunded not equity cash",
+    "Unit budget one-quarter equity",
+    "Unit budget one-quarter net sponsor cash",
+    "Unit budget two-quarter equity",
+    "Unit budget two-quarter net sponsor cash"
+  ],
+  "currentCoverage": {
+    "operatingDCF": 15,
+    "assetCash": 4,
+    "groupBudget": 1,
+    "projectCashFramework": 2,
+    "completeCurrentValuations": 0,
+    "totalCompanies": 22
+  },
+  "previousGoalTurn": "Project review: no authoritative research change; not a blocker streak",
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false
+}

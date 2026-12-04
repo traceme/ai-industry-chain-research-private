@@ -1,0 +1,90 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Cadence收款与营运资金复核",
+        "393.071",
+        "2,247.939"
+      ],
+      "sha256": "cb1fde206026c8af758359856cda059b49b40e3347a0d7ad00f716175289a295"
+    },
+    {
+      "route": "/c/C68/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Cadence收款与现金时点",
+        "332.456"
+      ],
+      "sha256": "506a4a8f2da4548d6e2531e51f79fc4b16833f690f7c1ce047a02c2657d63fa0"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十八批",
+        "Cadence收款"
+      ],
+      "sha256": "98d4d31f1eb7de37c0f6de8db9ad9acae0a993e5bb4f1c1e815c2dd10ce0364a"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "edc6b227ad42a056130d312eda69e8396255b5fdc2e219aaaa7052c150c188d1"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "6efa2699c3e8c80cc57b10b0912896effc9dec9b32260b40fb54ec13e153e325"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "6cd437048f320f11a43fdffa660b75e31bf52db4d9e5bba6d23940e4680c0c76"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十八批"
+      ],
+      "sha256": "91dcfe45f45dc308c497a8a533afb7284f408f0dd7f560bcef5c41394fa4360c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十八批：Cadence收付与正常化边界"
+      ],
+      "sha256": "1d329be12598eaaa2967c717f4bef800f7abb8367de32d57d6b3bfa40c0a9d27"
+    }
+  ]
+}

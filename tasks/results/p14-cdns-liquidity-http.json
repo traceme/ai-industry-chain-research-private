@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T07:29:43.553503+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9788993edc3a3b32c58ff6c903c4e77ab9893a73ef39a7e71922ac1d4b0c58eb"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "7b6fad4ae0268d06ab465322fad6e7ef8e64f9a54fd904b220f2c3c0cd2f5b03"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9f577e12ee4ef55a8d20e13c7a2d5aa74a60533fa3594bf7833b47c23a0195f5"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "3f5e407d48e61fa2ab235e88cae2742bbdd032f00dd5351e7d28e3b2781c7ef4"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "8748b1780b88a70d555b268057f5fcf56690856999f924977890233a23e18f61"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "c3aeb139403978eeb27d9113fa6cab3787ef28d22062b9bf4d901113556cad91"
+    },
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "1342a0ecdbd54c1f9d1fb53581d1e5712ad02ad2b2edf83290c5c5d09fcfe7ea"
+    },
+    {
+      "route": "/reviews/2026-10-19-cdns-normalized-maintenance/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9b4d6395e4e5b0855fa601e6f2abf490313ccbf036e65cf202c61a072384150a"
+    },
+    {
+      "route": "/reviews/2026-10-19-cdns-lease-tax-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "43ad4d6b8b28725e3e98118bb93ce84712be77a00949054e3417f865bdb353af"
+    },
+    {
+      "route": "/reviews/2026-10-19-cdns-liquidity-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2731eebb20cb17534049419b000625b71beb185a7b4da5b56e87c46336a18fa8"
+    }
+  ],
+  "tables": 4,
+  "numericCellsMatched": 34,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "actualSameGrantCohortOrCashMinimumClaimed": false,
+  "historicalAcquisitionChargedAgain": false,
+  "foreignCashAssumedAllRestricted": false,
+  "currentCreditCovenantOrSolvencyClaimed": false,
+  "actualCurrentFairValueClaimed": false
+}

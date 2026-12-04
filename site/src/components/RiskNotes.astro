@@ -1,0 +1,10 @@
+---
+// Five verbatim boundaries from the benchmark §1 “风险提示块”.
+const notes = ['无非公开信息', '不输出买卖指令，准入不等于推荐', '情景不写概率', '阶段起点为倒推', '台湾本地暂不交易、港股与 OTC 待确认'];
+---
+<aside class="risk-notes" aria-label="风险提示" data-risk-notes><strong>研究边界</strong><ul>{notes.map((note) => <li>{note}</li>)}</ul></aside>
+<style>
+  .risk-notes { border: 1px solid var(--rule); border-left: 3px solid var(--accent); border-radius: 7px; padding: 12px 18px; background: var(--bg-soft); font-size: .83rem; }
+  strong { color: var(--accent); }
+  ul { display: flex; flex-wrap: wrap; gap: 2px 24px; padding-left: 18px; margin: 4px 0 0; }
+</style>

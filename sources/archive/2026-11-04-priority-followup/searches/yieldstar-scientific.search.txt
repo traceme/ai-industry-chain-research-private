@@ -1,0 +1,133 @@
+Title: Proceedings
+URL: https://journals.spiedigitallibrary.org/conference-proceedings-of-spie/1390/Architecture-of-an-integrated-computer-aided-design-system-for-optoelectronics/10.1117/12.25586.short
+Published: N/A
+Author: N/A
+Highlights:
+#### Overview of stitching for high NA: Imaging and overlay experimental and simulation results
+
+Natalia Davydova et al. (2023)
+...
+---
+
+#### Soft x-ray: novel metrology for 3D profilometry and device pitch overlay
+
+Christina Porter et al. (2023)
+
+---
+
+Title: Laparoscopic system for simultaneous high-resolution ...
+URL: https://www.spiedigitallibrary.org/journals/journal-of-biomedical-optics/volume-25/issue-8/086004/Laparoscopic-system-for-simultaneous-high-resolution-video-and-rapid-hyperspectral/10.1117/1.JBO.25.8.086004.full
+Published: N/A
+Author: N/A
+Highlights:
+Request unsuccessful. Incapsula incident ID: 679000030045593213-101042863779283153
+
+Request unsuccessful. Incapsula incident ID: 679000030045593213-101042863779283153
+
+---
+
+Title: Analysing the effect of changes in overlay weld geometry on test SEP 1390
+URL: https://doi.org/10.17729/ebis.2016.4/8
+Published: 2016-01-01T00:00:00.000Z
+Author: Ryszard Krawczyk, Jakub Kozłowski
+Highlights:
+# Analysing the effect of changes in overlay weld geometry on test SEP 1390
+
+Biuletyn Instytutu Spawalnictwa. Published: 2016-01-01. 0 citations.
+
+## Authors
+
+- Ryszard Krawczyk: h-index 5; 88 citations
+- Jakub Kozłowski: h-index 1; 4 citations
+
+## Topics
+
+- Welding Techniques and Residual Stresses
+- Metallurgy and Material Forming
+- Microstructure and Mechanical Properties of Steels
+
+---
+
+Title: Hybrid Bondingの位置合わせ・検査を分類する | 半導体製造ラボ
+URL: https://handoutai-seizou.com/back-end/hybrid-bonding-alignment-and-inspection/
+Published: N/A
+Author: SemiMap編集部
+Highlights:
+## 2. metrology は何を測るのか
+
+### 2.1 Bonded 後の overlay をどう突き合わせるか
+
+EVG40 D2 W 3 は、die-to-wafer bonding 後の overlay を 100% non-destructive で測る metrology として位置づけられています。 この読みどころは、Hybrid Bonding の量産では接合前の位置合わせに加えて、 bonded 後に実際どうずれていたか を接合条件や前段の温度時間条件・装置設定へ返す必要があるという点です。
+
+### 2.2 Overlay は defect inspection とは別物
+
+in-device overlay を nm レベルで測る量産 metrology の一例として、ASML は YieldStar 139 0 4 を公開しています。 overlay metrology が比べるのは位置ずれの連続量で、欠陥の有無は defect inspection 側の測定結果で分けます。
+
+metrology の役割は、
+
+- どれだけずれたか
+- どの工程でズレが立ち上がったか
+- その情報をどこへ返すか
+
+を明確にすることです。 bonded wafer が良品かの採否条件は、overlay の測定値と inspection の測定結果を合わせて確定します。
+
+...
+
+| 比較軸 | 突き合わせたいこと | 代表ソース |
+| --- | --- | --- |
+| Alignment precision | どの精度を量産スループット付きで維持できるか | EVG 2018 発表 1 、 Besi 2024 受注発表 2 |
+| Bonding platform | 前工程、活性化、アライメント、接合、de-bond をどこまで分類するか | EVG GEMINI F B 7 |
+| D2W placement | die-to-wafer 実装でどこまで placement を詰められるか | Besi Hybrid Bonding product grou p 8 |
+| Bonded-wafer metrology | bonded 後の overlay や void をどう測るか | EVG40 D2 W 3 、 EVG2 0 5 |
+| In-line process control | overlay や pattern defect を前工程の補正条件へ返せるか | YieldStar 139 0 4 、 eScan 43 0 6 |
+
+ここで読み取れるのは、Hybrid Bonding の量産が bonding + metrology + inspection + 前工程 の連携で管理するテーマだという点で、表の最下行に並ぶ in-line process control 側の装置は、検査・計測・オーバーレイ装置の役割分担で分けた前工程側の担当範囲と同じ軸で比べられます。
+
+...
+
+1. 1
+
+EV Group, EVG accelerates 3D IC packaging roadmap with breakthrough wafer bonding technology evgroup.com ↩ a b
+2. 2
+
+Besi, Announces order for 26 hybrid bonding systems besi.com ↩ a b
+3. 3
+
+EV Group, EVG40 D2W evgroup.com ↩ a b
+4. 4
+
+ASML, YieldStar 1390 asml.com ↩ a b
+5. 5
+
+---
+
+Title: Atom Scattering from Overlayers
+URL: https://doi.org/10.1007/978-3-642-86455-1_12
+Published: 1982-01-01T00:00:00.000Z
+Author: A.C. Levi
+Highlights:
+# Atom Scattering from Overlayers
+
+Springer series in chemical physics. Published: 1982-01-01. Book chapter. 2 citations.
+
+## Authors
+
+- A.C. Levi (Instituto di Fisica Teorica dell’Universitá and Gruppo Nazionale Struttura della Materia, I-Napoli, Italy): h-index 29; 2,913 citations; corresponding author
+
+...
+
+- H. Ibach. Electron Spectroscopy for Surface Analysis. Topics in current physics. 1977. doi:10.1007/978-3-642-81099-2.
+- A.C. Levi. Quantum theory of atom-surface scattering: Inelastic scattering. Il Nuovo cimento della Società italiana di fisica. B/Il Nuovo cimento B. 1979;54(2):357-393. doi:10.1007/bf02904021.
+- Petr Beckmann, André Spizzichino. The scattering of electromagnetic waves from rough surfaces. Virtual Defense Library (Ministerio de Defensa). 1963.
+- B.F. Mason, B. R. Williams. Inelastic Atom Scattering from a Cu(001) Surface and an Ordered Adsorbed Layer of Xe Atoms at 16°K. Physical Review Letters. 1981;46(17):1138-1142. doi:10.1103/physrevlett.46.1138.
+- Thomas Engel. A molecular beam investigation of He, CO, and O2 scattering from Pd(111). The Journal of Chemical Physics. 1978;69(1):373-385. doi:10.1063/1.436363.
+- Donald Lawrence Smith, Robert P. Merrill. Ethylene Adsorption on Pt(111). The Journal of Chemical Physics. 1970;52(11):5861-5872. doi:10.1063/1.1672870.
+- J. Lapujoulade, Y. Le Cruër, M. Lefort, Y. Lejay, E. Maurel. Diffraction of helium from an ordered adsorbed layer: Oxygen on copper (110). Physical review. B, Condensed matter. 1980;22(12):5740-5743. doi:10.1103/physrevb.22.5740.
+- Karl Heinz Rieder, Thomas Engel. Structural Investigation of an Adsorbate-Covered Surface with He Diffraction: Ni(110)+(1×2)H. Physical Review Letters. 1979;43(5):373-376. doi:10.1103/physrevlett.43.373.
+- Thomas H. Ellis, Salvatore Iannotta, G. Scoles, U. Valbusa. Diffractive scattering of H atoms from an ordered xenon overlayer adsorbed on the (0001) surface of graphite. Physical review. B, Condensed matter. 1981;24(4):2307-2310. doi:10.1103/physrevb.24.2307.
+- F. Boccuzzi, Salvatore Coluccia, Giovanna Ghiotti, Adriano Zecchina. Influence of surface relaxation on the IR spectrum of microcrystalline MgO. Chemical Physics Letters. 1981;78(2):388-391. doi:10.1016/0009-2614(81)80039-5.
+- N. Garcı́a, Vittorio Celli, Manuel Nieto‐Vesperinas. Exact multiple scattering of waves from random rough surfaces. Optics Communications. 1979;30(3):279-281. doi:10.1016/0030-4018(79)90353-5.
+- Martin Katzin. The scattering of electromagnetic waves from rough surfaces. Proceedings of the IEEE. 1964;52(11):1389-1390. doi:10.1109/proc.1964.3413.
+- B.F. Mason, Brian R. Williams. Establishment of an Ordered Array of Physisorbed Ethanol Molecules on Lithium Fluoride as Evidenced by the Diffraction of Helium Atoms. The Journal of Chemical Physics. 1972;56(5):1895-1904. doi:10.1063/1.1677472.
+- F. Boccuzzi, ENZO BORELLO, Anna Chiorino, Adriano Zecchina. IR detection of surface microscopic modes of microcrystalline ZnO. Chemical Physics Letters. 1979;61(3):617-619. doi:10.1016/0009-2614(79)87186-9.
+- Lothar Dünkel. Topics in Current Physics. Zeitschrift für Physikalische Chemie. 1991;173(1):125. doi:10.1524/zpch.1991.173.part_1.125.

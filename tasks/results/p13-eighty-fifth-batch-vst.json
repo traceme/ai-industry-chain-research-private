@@ -1,0 +1,220 @@
+{
+  "asOf": "2026-10-16",
+  "sources": {
+    "loan": {
+      "url": "https://www.energy.gov/articles/energy-department-announces-42-billion-investment-boost-nuclear-power-and-help-lower",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-doe-web-open.txt",
+      "sha256": "473b88c66b96fefcb3432e0a45b1047cf0df7e40e4f6b4a006d6f7fd1885847e",
+      "publicationOrReviewDate": "2026-10-05",
+      "accessDate": "2026-10-16",
+      "method": "web读取DOE原网页",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明"
+    },
+    "beaver": {
+      "url": "https://www.energy.gov/documents/vistra-corp-beaver-valley-power-station-project-nhpa-section-106-finding-no-effect-0",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-beaver.pdf",
+      "sha256": "a19b404636c6287681d74adf71216e2bec954ad01890730a895943ecfe9ebd1b",
+      "publicationOrReviewDate": "2026-10-05",
+      "accessDate": "2026-10-16",
+      "method": "官方PDF直接下载，pdftotext及第1/2页目视",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch85-beaver-direct.txt",
+      "textSha256": "24d0631a0021135ab60d70a25687890a752cf9442d324fc5e55f8e3574a267d0",
+      "pages": 5,
+      "visualPages": [
+        1,
+        2
+      ],
+      "signatureDate": "2026-10-06"
+    },
+    "perry": {
+      "url": "https://www.energy.gov/documents/vistra-corp-perry-nuclear-power-plant-pnpp-uprate-project-nhpa-section-106-finding-no",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-perry.pdf",
+      "sha256": "5893655f9a54e78c64f059ce256245f5244955c862aff7b61c598b62bd695a73",
+      "publicationOrReviewDate": "2026-09-15",
+      "accessDate": "2026-10-16",
+      "method": "官方PDF直接下载，pdftotext及第1/2页目视",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch85-perry-direct.txt",
+      "textSha256": "8cbb885b2e0b21d8380e9529734ebbf0175ed8605809fa2e815aa63ff7e10bcf",
+      "pages": 4,
+      "visualPages": [
+        1,
+        2
+      ]
+    },
+    "notices": {
+      "url": "https://www.energy.gov/edf/edf-environmental-notices",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-nrc-meta-web-open.txt",
+      "sha256": "2e795e440d7d8b0ed872d7ab1df743bdb6f9d8cfc4ee64cc2a24c4d2c9d6893f",
+      "publicationOrReviewDate": null,
+      "accessDate": "2026-10-16",
+      "method": "web读取DOE原索引",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明"
+    },
+    "nrc": {
+      "url": "https://www.nrc.gov/facilities-safety/operating-reactors/operating-reactor-licensing/power-uprates/status-of-power-uprate-applications/expected-applications-for-power-uprates",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-nrc-expected.html",
+      "sha256": "38e83e424649162aee6cae4f459a531e634258ad8c30c61dd0c8be4ab9c9384a",
+      "publicationOrReviewDate": "2026-09-08",
+      "accessDate": "2026-10-16",
+      "method": "官方HTML直取，并与agent-reach/Jina文本核对",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明",
+      "readerPath": "/tmp/ai-chain-p13-20261015/batch85-nrc-expected.txt",
+      "readerSha256": "42730631fa26ebb02ee2e282a4875bf9b5b1f9d048e38bc7eb62296480d18554",
+      "dateMeaning": "Page Last Reviewed/Updated；表内日期为planned submittal"
+    },
+    "meta": {
+      "url": "https://investor.vistracorp.com/2026-01-09-Vistra-and-Meta-Announce-Agreements-to-Support-Nuclear-Plants-in-PJM-and-Add-New-Nuclear-Generation-to-the-Grid",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-nrc-meta-web-open.txt",
+      "sha256": "2e795e440d7d8b0ed872d7ab1df743bdb6f9d8cfc4ee64cc2a24c4d2c9d6893f",
+      "publicationOrReviewDate": "2026-01-09",
+      "accessDate": "2026-10-16",
+      "method": "web读取公司原公告",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明"
+    },
+    "dividend": {
+      "url": "https://investor.vistracorp.com/2026-07-29-Vistra-Declares-Dividend-on-Common-Stock-and-Series-A-Preferred-Stock",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-vst-dividend.txt",
+      "sha256": "9315ad41296d73502b3f7287fe0ed302fc9f094259deed8ec4fc7febb13a608a",
+      "publicationOrReviewDate": "2026-07-29",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明"
+    },
+    "redemption": {
+      "url": "https://investor.vistracorp.com/2026-10-15-Vistra-Announces-Redemption-of-All-Outstanding-Series-A-Preferred-Stock",
+      "path": "/tmp/ai-chain-p13-20261015/batch85-vst-redemption.txt",
+      "sha256": "673f05b60cd22655c75ee96624de45b1882fefc237572308fdb256838b891679",
+      "publicationOrReviewDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina",
+      "independence": "本机构事项一手；DOE各文件同源、Vistra各公告同源；NRC与DOE不互相替代许可/放款证明"
+    }
+  },
+  "sourceImages": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch85-beaver-page-1.png",
+      "sha256": "fe6e3ce9b3ff8540ea552ca7086feef56bdda2f581decbf0dd9fbdb0dbc77a1a",
+      "document": "beaver",
+      "page": 1,
+      "visuallyInspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch85-beaver-page-2.png",
+      "sha256": "9734d1d1b29d5cd7ca13879346d1532a5d0d2cf6f30b26fa8de72fb1b9e35c82",
+      "document": "beaver",
+      "page": 2,
+      "visuallyInspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch85-perry-page-1.png",
+      "sha256": "5fbe9ea48c266f4e15d3f04ea07f4932eba9841dcd6eaacdf139742592177d15",
+      "document": "perry",
+      "page": 1,
+      "visuallyInspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch85-perry-page-2.png",
+      "sha256": "049b71dd21902f0b38c2e1da608099eea9227828f5e59f057bfecc2820ce6b5a",
+      "document": "perry",
+      "page": 2,
+      "visuallyInspected": true
+    }
+  ],
+  "loan": {
+    "conditionalCapUSDm": 4200,
+    "actuallyFundedUSDm": null,
+    "definitiveFinancingVerified": false,
+    "incrementalCapacityPlanMW": 433,
+    "preservedExistingGW": "nearly 4",
+    "potentialTexasOption": "Comanche Peak；非本期已投运",
+    "conditions": [
+      "technical",
+      "legal",
+      "environmental",
+      "financial"
+    ]
+  },
+  "plans": [
+    {
+      "plant": "Perry 1",
+      "plannedApplication": "2029Q3",
+      "DOEConstructionPlan": "预计2026年10月启动",
+      "type": "Extended Power Uprate",
+      "approvalVerified": false
+    },
+    {
+      "plant": "Beaver Valley 2",
+      "plannedApplication": "2030Q3",
+      "DOEConstructionPlan": "站址整体：2026秋—2033夏",
+      "type": "Extended Power Uprate",
+      "approvalVerified": false
+    },
+    {
+      "plant": "Beaver Valley 1",
+      "plannedApplication": "2031Q3",
+      "DOEConstructionPlan": "同一站址整体计划",
+      "type": "Extended Power Uprate",
+      "approvalVerified": false
+    },
+    {
+      "plant": "Davis Besse",
+      "plannedApplication": "2032Q3",
+      "DOEConstructionPlan": "本次未取得施工细表",
+      "type": "Extended Power Uprate",
+      "approvalVerified": false
+    }
+  ],
+  "consultation": {
+    "perry": [
+      "2026-09-15",
+      "2026-10-15"
+    ],
+    "beaver": [
+      "2026-10-06",
+      "2026-11-06"
+    ],
+    "deadlineDoesNotProveConcurrence": true
+  },
+  "meta": {
+    "existingContractMW": 2176,
+    "incrementalContractMW": 433,
+    "fullContractMW": 2609,
+    "plannedPurchasesStart": "late 2026",
+    "plannedFullCapacity": "2034",
+    "actualPPAReceiptsVerified": false,
+    "doubleCountIncrementMW": false
+  },
+  "preferred": {
+    "shares": 1000000,
+    "declaredDividendUSDPerShare": 40,
+    "declaredDividendUSDm": 40,
+    "payableDate": "2026-10-15",
+    "recordDate": "2026-10-01",
+    "redemptionUSDPerShare": 1000,
+    "redemptionFaceUSDm": 1000,
+    "facePlusDeclaredDividendUSDm": 1040,
+    "totalActualSettlementVerified": false
+  },
+  "valuationChanged": false,
+  "coreComplete": false,
+  "companyComplete": false,
+  "failedProbes": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch85-vst-doe.txt",
+      "sha256": "c765e0fbed3f66fbef89f27ed0273e19fb3f0b453cc67f817e86a79f51764762",
+      "result": "Jina域名403限制，已换官方web正文；不当作无披露"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch85-nrc-meta-web-open.txt",
+      "result": "NRC web直读403，但Jina及官方HTML均成功"
+    }
+  ],
+  "remaining": [
+    "最终融资文件及分期实拨",
+    "逐机组实际提交/许可/验收",
+    "Meta实际供电和净现金",
+    "完整租赁、正常化现金及当前EV"
+  ]
+}

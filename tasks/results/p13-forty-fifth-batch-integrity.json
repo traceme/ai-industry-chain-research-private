@@ -1,0 +1,1916 @@
+{
+  "passed": true,
+  "checkCount": 476,
+  "scanStates": {
+    "有读数": 49,
+    "部分读数": 218,
+    "本周未取": 37,
+    "季度待发布": 3
+  },
+  "checks": [
+    {
+      "name": "preserved AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C34-optical-dsp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C31-laser-chips-inp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C60-chillers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C03-server-cpu.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C22-photoresist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C46-bmc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C49-power-transformers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C33-cpo.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C08-memory-interface-chips.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C28-euv-supply-chain-parts.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C12-cowos-soic.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C65-power-ready-campuses.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C13-abf-substrate.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C36-aec-retimer.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C45-mlcc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C77-planetary-roller-screw.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C07-nand-essd.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C37-connectors-copper-cable.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C09-hbm-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C32-silicon-photonics-tfln.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C57-liquid-cooling.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C10-hbm-materials.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C50-goes-steel.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C69-processor-interface-ip.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C56-china-power-equipment-export.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C83-nearline-hdd.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C63-electrical-contractors.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C24-abf-resin.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/_status.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C05-hbm.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C21-silicon-wafers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C02-custom-asic.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C25-t-glass.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C19-semiconductor-test.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C61-diesel-generators.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C29-cmp-consumables.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C30-optical-transceivers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C18-deposition-etch.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C26-ccl-resin-fillers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C06-dram-cycle.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C55-hvdc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C54-power-cable-copper.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C82-mass-flow-controller.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C52-power-availability-ipp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C01-gpu-cuda.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C39-high-end-pcb.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C44-power-semis.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C64-dc-reit.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C58-ups-bbu.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C53-nuclear-fuel.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/TLN.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/ASML.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/6920-T.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/6146-T.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/CDNS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/MRVL.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/APLD.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/ONTO.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/600089-SS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/CAMT.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/298040-KS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/267260-KS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/NRG.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/AVGO.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/CEG.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/3661-TW.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/WULF.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/VST.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/3443-TW.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/BESI-AS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/2330-TW.md",
+      "passed": true
+    },
+    {
+      "name": "source q1",
+      "passed": true
+    },
+    {
+      "name": "source index q1",
+      "passed": true
+    },
+    {
+      "name": "filing date q1",
+      "passed": true
+    },
+    {
+      "name": "source q2",
+      "passed": true
+    },
+    {
+      "name": "source index q2",
+      "passed": true
+    },
+    {
+      "name": "filing date q2",
+      "passed": true
+    },
+    {
+      "name": "source q3",
+      "passed": true
+    },
+    {
+      "name": "source index q3",
+      "passed": true
+    },
+    {
+      "name": "filing date q3",
+      "passed": true
+    },
+    {
+      "name": "source annual",
+      "passed": true
+    },
+    {
+      "name": "source index annual",
+      "passed": true
+    },
+    {
+      "name": "filing date annual",
+      "passed": true
+    },
+    {
+      "name": "source ir",
+      "passed": true
+    },
+    {
+      "name": "source market",
+      "passed": true
+    },
+    {
+      "name": "source forecast",
+      "passed": true
+    },
+    {
+      "name": "q1 field EDA 45.6%67.3%",
+      "passed": true
+    },
+    {
+      "name": "q1 field Design IP 16.9%29.9%",
+      "passed": true
+    },
+    {
+      "name": "q1 field Ansys 36.8%—%",
+      "passed": true
+    },
+    {
+      "name": "q1 field Other 0.7%2.8%",
+      "passed": true
+    },
+    {
+      "name": "q1 field Ansys semiconductor products",
+      "passed": true
+    },
+    {
+      "name": "q2 field EDA 51.0%66.9%48.3%67.1%",
+      "passed": true
+    },
+    {
+      "name": "q2 field Design IP 20.0%30.0%18.4%30.0%",
+      "passed": true
+    },
+    {
+      "name": "q2 field Ansys 28.7%—%32.8%—%",
+      "passed": true
+    },
+    {
+      "name": "q2 field Other 0.3%3.1%0.5%2.9%",
+      "passed": true
+    },
+    {
+      "name": "q2 field Ansys semiconductor products",
+      "passed": true
+    },
+    {
+      "name": "q3 field EDA 51.8 % 68.0 % 49.5 % 67.4 %",
+      "passed": true
+    },
+    {
+      "name": "q3 field Design IP 19.1 % 24.6 % 18.6 % 28.0 %",
+      "passed": true
+    },
+    {
+      "name": "q3 field Ansys 28.7 % 5.1 % 31.4 % 1.9 %",
+      "passed": true
+    },
+    {
+      "name": "q3 field Other 0.4 % 2.3 % 0.5 % 2.7 %",
+      "passed": true
+    },
+    {
+      "name": "q3 field Ansys semiconductor products",
+      "passed": true
+    },
+    {
+      "name": "q3 field Unamortized discount and issuance costs (73,089)",
+      "passed": true
+    },
+    {
+      "name": "q3 field Total Senior Notes 9,926,911",
+      "passed": true
+    },
+    {
+      "name": "q3 field Deferred payment on settlement of interest rate treasury lock 99,526",
+      "passed": true
+    },
+    {
+      "name": "q3 field Other borrowings 10,923",
+      "passed": true
+    },
+    {
+      "name": "q3 field Short-term debt $ 1,020,247",
+      "passed": true
+    },
+    {
+      "name": "q3 field Long-term debt 9,017,113",
+      "passed": true
+    },
+    {
+      "name": "q3 field Cash and cash equivalents $ 3,606,286",
+      "passed": true
+    },
+    {
+      "name": "q3 field Short-term investments 1,383",
+      "passed": true
+    },
+    {
+      "name": "q3 field Operating lease liabilities 137,837",
+      "passed": true
+    },
+    {
+      "name": "q3 field Long-term operating lease liabilities 666,592",
+      "passed": true
+    },
+    {
+      "name": "q3 field Remainder of fiscal 2026 $ 11,057",
+      "passed": true
+    },
+    {
+      "name": "q3 field 2027 1,024,848",
+      "passed": true
+    },
+    {
+      "name": "q3 field 2028 1,024,848",
+      "passed": true
+    },
+    {
+      "name": "q3 field 2029 24,848",
+      "passed": true
+    },
+    {
+      "name": "q3 field 2030 2,024,848",
+      "passed": true
+    },
+    {
+      "name": "q3 field 2031 and thereafter 6,000,000",
+      "passed": true
+    },
+    {
+      "name": "q3 field Total $ 10,110,449",
+      "passed": true
+    },
+    {
+      "name": "q3 field Cash paid for amounts included in the measurement of operating lease liabilities $ 106,028 $ 79,819",
+      "passed": true
+    },
+    {
+      "name": "q3 field Total segment adjusted operating income $ 1,030,420 $ 669,778 $ 2,943,788 $ 1,810,265",
+      "passed": true
+    },
+    {
+      "name": "q3 field (1,210,292)",
+      "passed": true
+    },
+    {
+      "name": "q3 field (712,631)",
+      "passed": true
+    },
+    {
+      "name": "q3 field (236,340)",
+      "passed": true
+    },
+    {
+      "name": "q3 field (62,091)",
+      "passed": true
+    },
+    {
+      "name": "q3 field (41,471)",
+      "passed": true
+    },
+    {
+      "name": "q3 field Total operating income $ 357,491 $ 165,269 $ 680,963 $ 793,534",
+      "passed": true
+    },
+    {
+      "name": "q3 field $425.0 million to $500.0 million",
+      "passed": true
+    },
+    {
+      "name": "q3 field $41.3 million and $171.4 million",
+      "passed": true
+    },
+    {
+      "name": "q3 field $64.9 million",
+      "passed": true
+    },
+    {
+      "name": "q3 field $850.0 million committed",
+      "passed": true
+    },
+    {
+      "name": "q3 field $150.0 million",
+      "passed": true
+    },
+    {
+      "name": "q3 field term loans were fully paid and terminated",
+      "passed": true
+    },
+    {
+      "name": "q3 field There was no outstanding balance under the Revolving Credit Agreement",
+      "passed": true
+    },
+    {
+      "name": "q3 field Pro forma total revenue $ 2,290,354 $ 6,666,029",
+      "passed": true
+    },
+    {
+      "name": "annual field Cash paid for income taxes during the year: $ 512,705",
+      "passed": true
+    },
+    {
+      "name": "annual field Interest payments during the year: $ 353,773",
+      "passed": true
+    },
+    {
+      "name": "annual field Cash paid for amounts included in the measurement of operating lease liabilities(1) $ 115,481",
+      "passed": true
+    },
+    {
+      "name": "market field 468.11",
+      "passed": true
+    },
+    {
+      "name": "market field 89.71B",
+      "passed": true
+    },
+    {
+      "name": "market field 96.94B",
+      "passed": true
+    },
+    {
+      "name": "market field Oct 15, 2026, 4:00 PM EDT",
+      "passed": true
+    },
+    {
+      "name": "forecast field 13.66%",
+      "passed": true
+    },
+    {
+      "name": "forecast field Oct 12, 2026",
+      "passed": true
+    },
+    {
+      "name": "ir field Q3 2026 Report",
+      "passed": true
+    },
+    {
+      "name": "ir field Aug. 26, 2026",
+      "passed": true
+    },
+    {
+      "name": "debt components",
+      "passed": true
+    },
+    {
+      "name": "maturity bridge",
+      "passed": true
+    },
+    {
+      "name": "current and noncurrent debt",
+      "passed": true
+    },
+    {
+      "name": "lease cash TTM",
+      "passed": true
+    },
+    {
+      "name": "segment GAAP bridge",
+      "passed": true
+    },
+    {
+      "name": "FY26Q1 categories total",
+      "passed": true
+    },
+    {
+      "name": "FY26Q2 categories total",
+      "passed": true
+    },
+    {
+      "name": "FY26Q3 categories total",
+      "passed": true
+    },
+    {
+      "name": "CAP 10月8日冻结TTM代理0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP 10月8日冻结TTM代理0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP 10月15日固定参数行情更新0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP 10月15日固定参数行情更新0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP 10月15日更新共识g0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP 10月15日更新共识g0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP 原始现金/费用法租赁桥敏感性0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP 原始现金/费用法租赁桥敏感性0.1",
+      "passed": true
+    },
+    {
+      "name": "company historical body preserved",
+      "passed": true
+    },
+    {
+      "name": "constraint historical body and stage preserved",
+      "passed": true
+    },
+    {
+      "name": "all other scan content unchanged",
+      "passed": true
+    },
+    {
+      "name": "only reading/date changed",
+      "passed": true
+    },
+    {
+      "name": "scan status partial",
+      "passed": true
+    },
+    {
+      "name": "scan states unchanged",
+      "passed": true
+    },
+    {
+      "name": "scan scope307",
+      "passed": true
+    },
+    {
+      "name": "target scope and no access conflicts",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 058470.KQ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3443.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3661.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6871.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AEHR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ANET",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ASML",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ATEYY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CAMT",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CDNS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification FJIKY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification FORM",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification IBIDY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification LSRCY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NVDA",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TER",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification THNBY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TLN",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TSM",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 095340.KQ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3037.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3110.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3189.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 601869.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6967.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 8046.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AJNMY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AMD",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ATS.VI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AVGO",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification BESIY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CEG",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CLS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification DSCSY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification GEV",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification GLW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MRVL",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NRG",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ONTO",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SKHY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SMERY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SNPS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification VST",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 005930.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 1802.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2454.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 603256.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ASMVY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification BE",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification FUWAY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification JEN",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification KLAC",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MHVIY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification OKLO",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification PEG",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification PRYMY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SKSUY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SMHN.DE",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SMR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SMTOY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002463.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 007660.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 02476.HK",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 042700.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2368.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2383.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 267260.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300308.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300502.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688498.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AAOI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AXTI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ECL",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ETN",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification FIX",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MU",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification WULF",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002837.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002916.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 009150.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2301.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2308.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 298040.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3017.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3044.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 600089.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6274.TWO",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6315.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AEIS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification APLD",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification COHR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification EME",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification IESC",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification INTC",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification LITE",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MRAAY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TTMI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TYOYY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification VRT",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 000150.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002851.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 010120.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2327.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300394.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300499.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 301018.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 489790.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 4958.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 600183.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6213.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AMKR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AMZN",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ARM",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CIFR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification DOV",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification DOW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification FN",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification HTHIY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification IREN",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification JXAMY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MIELY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification PCRHY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification PH",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification POET",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification PWR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TTDKY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification VICR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AAON",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MTSI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300442.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 9698.HK",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AJBU",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ASX",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification DLR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification EQIX",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification VNET",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 000400.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002028.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002270.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002922.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 600406.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 601179.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6367.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688521.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688676.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ABBNY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AMAT",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CARR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CAT",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CMI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification HRBAY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification HUBB",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification IRM",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification JCI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MTRS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NVT",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification RMBS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification RR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SHECY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SIEGY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TELWY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TSEM",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TT",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002371.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688409.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688835.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification LGRDY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MKSI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NGCOY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SHWDY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification XFAB",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 000988.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002281.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002335.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002475.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002518.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 002979.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 006400.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 011790.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 0981.HK",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2010.SR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2317.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2337.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2344.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2382.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2408.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2421.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 2498.HK",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300014.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300346.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3006.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300748.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300750.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 300913.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 301200.SZ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3231.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 3324.TWO",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 373220.KS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 4091.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 5201.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 5274.TWO",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 600019.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 600111.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 601100.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 601138.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 603009.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 603650.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 603662.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 603667.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 603728.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 603986.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6082.HK",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6324.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6471.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6481.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6488.TWO",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6594.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 6669.TW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688008.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688012.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688017.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688019.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688041.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688072.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688120.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688123.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688126.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688256.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688300.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688322.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688630.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688795.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688802.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 688825.SS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 7220.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 7741.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 7911.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification 7912.T",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AHKSY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification AI.PA",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ALAB",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification APH",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ASM.AS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CBRS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CCJ",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CLF",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification COTN.SW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CRDO",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification CRWV",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification DELL",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification DNKAY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ENTG",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification FCX",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification FUJIY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification GFS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification GNRC",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification HSAI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification IFNNY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ITW",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification KKSIY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification KXIAY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification LEU",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification LIN",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification LRCX",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MCHP",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MP",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification MPWR",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NBIS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NEXNY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NOVT",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NPSCY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification NVTS",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ON",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification ORCL",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification PKX",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification POWL",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification QCOM",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification RNECY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SHA0.DE",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SMCI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SNDK",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SOI",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification STM",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification STX",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification SUOPY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TEL",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification TKCYY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification VACNY",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification VPG",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification WAF",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification WDC",
+      "passed": true
+    },
+    {
+      "name": "target identity/classification WOLF",
+      "passed": true
+    },
+    {
+      "name": "company and core remain incomplete",
+      "passed": true
+    }
+  ]
+}

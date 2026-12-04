@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESIY身份与存托机构",
+        "NL0012866412",
+        "269,362"
+      ],
+      "sha256": "c62fe13f26800c849e12aed89aa158ea3d0b69f99be6c7b2fea00c39383ad13c"
+    },
+    {
+      "route": "/companies/3661-TW/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "世芯GDR双系列发行",
+        "1,992,000",
+        "4,005,600"
+      ],
+      "sha256": "284668303513179bd2f29611a1c581a15ea0dffc016c562589475dfe3cf8584c"
+    },
+    {
+      "route": "/signals/_liquidity/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESIY月度成交样本",
+        "13,314"
+      ],
+      "sha256": "bfed91f5e48e19c1b56316e3f76d04355f9b903f383c13e5537e16938efc40d2"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "2789a2b7d4402345c74a4ec21bf2420d418f48a2653f4a5615527f0655462a0b"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "f7a87c72f8163547c974afceb07d7fc1ecf6af9363d7233c97cc2609072ca1fc"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "1f8d5991bd4a05c13fd35bbdac6f06ab426fcb27580038ccebea5e67e87f6481"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十二批"
+      ],
+      "sha256": "ebdf260b3dcff1b90c30ff273570e364e0f4178546d1affedcf1dce2488b22ec"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十二批：证券身份与分系列发行"
+      ],
+      "sha256": "7c807f361b1c996ddc190cba59f62c50548ce6def6660812d55a676c08287eb1"
+    }
+  ]
+}

@@ -1,0 +1,94 @@
+{
+  "date": "2026-10-23",
+  "baselineCommit": "884f3ed",
+  "scope": "Repository review and next actions; no external research refresh",
+  "status": "passed",
+  "tests": {
+    "unit": {
+      "passed": 151,
+      "failed": 0
+    },
+    "build": {
+      "exitCode": 0,
+      "pageTestsPassed": 51,
+      "failed": 0
+    }
+  },
+  "http": [
+    {
+      "route": "/",
+      "status": 200,
+      "bytes": 215198
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "bytes": 109084
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "bytes": 3329481
+    },
+    {
+      "route": "/brief/slides/",
+      "status": 200,
+      "bytes": 717735
+    },
+    {
+      "route": "/reviews/2026-10-23-project-review-and-next-actions/",
+      "status": 200,
+      "bytes": 16512
+    }
+  ],
+  "counts": {
+    "layers": 17,
+    "themes": 7,
+    "registeredConstraints": 84,
+    "filedConstraints": 60,
+    "companyDossiers": 22,
+    "targets": 292,
+    "defaultUSFilter": 138,
+    "currentIndicators": 307,
+    "candidateReviews": 19
+  },
+  "currentIndicatorStatus": {
+    "有读数": 24,
+    "部分": 245,
+    "未取": 37,
+    "季度待发布": 1
+  },
+  "reproducedFinding": {
+    "slideDeck": {
+      "C32/XFAB": "美国",
+      "C32/SOI": "美国",
+      "C51/ABBN": "美国",
+      "C51/SIE": "美国",
+      "C54/PRY": "美国",
+      "C55/ENR": "美国",
+      "C58/ABBN": "美国"
+    },
+    "targetAggregation": {
+      "XFAB": "欧洲",
+      "SOI": "欧洲",
+      "SIE": "欧洲",
+      "PRY": "欧洲",
+      "ENR": "欧洲"
+    },
+    "resolution": "pending; review only; not a claim of fresh listing verification"
+  },
+  "protected": {
+    "AGENTS": "unchanged SHA256 verified",
+    "constraintsCompaniesSignals": "unchanged",
+    "P14": "unchanged",
+    "siteSource": "unchanged",
+    "V1V2Artifacts": "unchanged",
+    "jobs": "not invoked or changed"
+  },
+  "limitations": [
+    "No fresh external disclosure or schedule verification",
+    "No full weekly scan or 26-dossier audits",
+    "No new browser visual or interactive search QA",
+    "Unit pass does not resolve the reproduced cross-page market inconsistency"
+  ]
+}

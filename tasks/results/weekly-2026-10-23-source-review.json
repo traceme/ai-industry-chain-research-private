@@ -1,0 +1,1263 @@
+{
+  "date": "2026-10-23",
+  "groupSearches": [
+    {
+      "cid": "C01",
+      "name": "GPU 与 CUDA 生态",
+      "query": "(site:investor.nvidia.com OR site:nvidianews.nvidia.com OR site:ir.amd.com) GPU 与 CUDA 生态 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:08.602767+00:00",
+      "exitCode": 0,
+      "characters": 12989,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C01.txt",
+      "urls": [
+        "https://nvidianews.nvidia.com/news",
+        "https://nvidianews.nvidia.com/news/openshell-reference-architecture",
+        "https://nvidianews.nvidia.com/news/nvidia-introduces-dsx-pod-ai-factories-to-accelerate-europes-infrastructure-deployment",
+        "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout"
+      ],
+      "resultSha256": "d798eda3312aa2170313aedd81abc2ef09826d1ad9dd70cad4492af40984fe71",
+      "finding": "NVIDIA10-21供应链扩产/预留协议已读，属于客户计划与合同，不补新季GAAP财务或已验收GPU；按C12/C13/C33分挂，避免重复计算。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C02",
+      "name": "定制 ASIC 设计服务与 IP 整合",
+      "query": "(site:investor.marvell.com OR site:www.alchip.com OR site:investors.broadcom.com) 定制 ASIC 设计服务与 IP 整合 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:08.603434+00:00",
+      "exitCode": 0,
+      "characters": 9651,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C02.txt",
+      "urls": [
+        "https://www.alchip.com/en/Newsroom/Alchip_Synopsys_TSMC_OIP",
+        "https://www.alchip.com/tw/Newsroom",
+        "https://www.alchip.com/public/en/Newsroom?cate=Press_Releases",
+        "https://www.alchip.com/public/index.php/en/Newsroom/Alchip_AdvancedAIASIC_TSMC2026_Symposium"
+      ],
+      "resultSha256": "4ff186e0da67898a391316a18b74c2c63af97c6829de31b10cba1d15bf1a4ab9",
+      "finding": "世芯9-23设计合作与4月展示不是10月新量产/现金；现有GUC月报、AVGO/MRVL财季继续保留，10-29日程不作结果。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C03",
+      "name": "服务器 CPU",
+      "query": "(site:info.fusionww.com OR site:uk.marketscreener.com OR site:www.intc.com) 服务器 CPU latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:08.603196+00:00",
+      "exitCode": 0,
+      "characters": 12559,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C03.txt",
+      "urls": [
+        "https://www.intc.com/news-events/press-releases/detail/1783/intel-accelerates-open-infrastructure-for-the-agentic-ai-era",
+        "https://www.intc.com/news-events/press-releases/detail/1766/intel-and-google-deepen-collaboration-to-advance-ai",
+        "https://www.intc.com/news-events/press-releases/detail/1771/intel-announces-new-ai-innovations-at-computex-chip-to",
+        "https://uk.marketscreener.com/news/super-micro-climbs-after-upbeat-forecast-shows-robust-ai-demand-ce785cd8d180fe23"
+      ],
+      "resultSha256": "0a4bce14f0f7a0b812dc3ddb4fed2b0f5de2b158c3a341dea45462164e31b9f4",
+      "finding": "Intel10-12开放架构不是指定CPU净价、数量或新财报；正式Q3计划10-29，原Q2数据不提前刷新。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C05",
+      "name": "HBM",
+      "query": "(site:investors.micron.com OR site:news.skhynix.com OR site:s25.q4cdn.com) HBM latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:11.929709+00:00",
+      "exitCode": 0,
+      "characters": 10706,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C05.txt",
+      "urls": [
+        "https://news.skhynix.com/en/ai-infrastructure-insight-ep4/",
+        "https://news.skhynix.com/en/ai-ecosystem-series-ep4/",
+        "https://news.skhynix.com/en/fact-12/",
+        "https://news.skhynix.com/en/tag/hbm/"
+      ],
+      "resultSha256": "58a6a342264eaa9991576da3db5e264fd13fc3af511f614a1b9c78f82beb6eae",
+      "finding": "SK hynix10-21内存生态文章及Solidigm IPO决定不提供HBM固定规格净价/合格产出；Q3计划10-28，原HBM合同与参数分列。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C06",
+      "name": "通用 DRAM 周期",
+      "query": "(site:insights.trendforce.com OR site:substack-post-media.s3.amazonaws.com OR site:www.trendforce.cn) 通用 DRAM 周期 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:13.010270+00:00",
+      "exitCode": 0,
+      "characters": 3954,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C06.txt",
+      "urls": [
+        "https://www.trendforce.cn/research/download/RP261021SR",
+        "https://www.trendforce.cn/industry-news/semiconductors/20261023-8807.html",
+        "https://www.trendforce.cn/research/download/RP261022YE",
+        "https://www.trendforce.cn/industry-news/semiconductors/20261021-8719.html"
+      ],
+      "resultSha256": "796db2250945fc074ec1913647b0e9049fe1c7e01693a6319f1b51070cb84987",
+      "finding": "TrendForce10-21/22研究目录不等订阅报告全文，4F²路线新闻不补当周DRAM成交；九月月营收与原位元/ASP保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C07",
+      "name": "NAND 与企业级 SSD",
+      "query": "(site:www.trendforce.com OR site:insights.trendforce.com OR site:investors.micron.com) NAND 与企业级 SSD latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:13.324512+00:00",
+      "exitCode": 0,
+      "characters": 6308,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C07.txt",
+      "urls": [
+        "https://www.trendforce.com/news/2026/10/21/news-samsung-sk-hynix-reportedly-push-china-nand-upgrades-beyond-200-layers-as-ymtc-competition-heats-up/",
+        "https://www.trendforce.com/research-tags/nand-flash",
+        "https://www.trendforce.com/research-tags/enterprise-ssd",
+        "https://insights.trendforce.com/p/weekly-radar-006"
+      ],
+      "resultSha256": "f0ba675820630db8cc600f535118e210dc6cb88acd71f2f0fbfd576cfc7a655d",
+      "finding": "中国NAND升级报道与Radar006为路线/机构摘要，不能取代同容量耐久度SSD净价、客户验收或平台续费；新来源不足以更新目标实绩。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C08",
+      "name": "存储接口与配套芯片",
+      "query": "(site:www.rambus.com) 存储接口与配套芯片 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:15.211269+00:00",
+      "exitCode": 0,
+      "characters": 12433,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C08.txt",
+      "urls": [
+        "https://investor.rambus.com/press-releases/press-release-details/2026/Rambus-Advances-Power-Efficient-AI-Infrastructure-with-Industry-Leading-PMIC-Designed-for-LPDDR6-SOCAMM2/default.aspx",
+        "https://investor.rambus.com/press-releases/press-release-details/2026/Rambus-and-ChipAgents-Collaborate-to-Accelerate-Chip-Design-with-Agentic-AI/default.aspx",
+        "https://www.rambus.com/rambus-enables-next-generation-ai-and-data-center-platforms-with-ddr5-9600-server-rdimm-chipset/",
+        "https://investor.rambus.com/press-releases/press-release-details/2026/Rambus-Enables-Power-Efficient-AI-Platforms-with-SOCAMM2-Server-Module-Chipset/default.aspx"
+      ],
+      "resultSha256": "f063121ad5226b0ceae314ea2edc4d0f372ca9f28cec330d5dd249e8c7e49be1",
+      "finding": "Rambus10-22 ChipAgents合作是设计流程，不是MRDIMM/SOCAMM客户认证产量；LPDDR6 PMIC新品亦不补同拓扑实绩。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C09",
+      "name": "HBM 制造设备：TC bonder、混合键合、压缩成型",
+      "query": "(site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:www.asmpt.com) HBM 制造设备：TC bonder、混合键合、压缩成型 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:16.112378+00:00",
+      "exitCode": 0,
+      "characters": 8974,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C09.txt",
+      "urls": [
+        "https://smt.asmpt.com/cn/news-center/press/mastering-new-dimensions-in-bga-size-and-weight/",
+        "https://semi.asmpt.com/zh-tw/news-center/press-releases/driving-next-generation-bonding-technologies-through-four-fundamental-pillars/",
+        "https://semi.asmpt.com/en/news-center/press-releases/asmpt-showcases-ap-innovations-for-ai-and-hpc-at-ectc-2026/",
+        "https://www.asmpt.com/en/investor-relations/news-events/asmpt-secures-significant-wins/"
+      ],
+      "resultSha256": "903bfc6198673b9887e0aa985f5a685696fa15f17a8f04041f169ebd87773915",
+      "finding": "BESI正式Q3已补到对应指标；ASMPT SOLO贴装头新品不是HBM TCB，旧50台C2S逻辑订单仍不能充HBM订单。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C11",
+      "name": "先进制程 N3 与 N2 代工",
+      "query": "(site:investor.tsmc.com OR site:investor.cld.tsmc.com OR site:www.fool.com) 先进制程 N3 与 N2 代工 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:16.765555+00:00",
+      "exitCode": 0,
+      "characters": 9178,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C11.txt",
+      "urls": [
+        "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
+        "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+        "https://investor.cld.tsmc.com/chinese/quarterly-results/2026/q3",
+        "https://investor.tsmc.com/english/quarterly-results/teleconference"
+      ],
+      "resultSha256": "205d343f382a79e979eb9a752e6ba5a253d404f9e24ea9515aab9a3f0c7f2bb4",
+      "finding": "TSMC10-15Q3原季已在库，补读官方托管文字问答没有节点独立净价/现金；先进封装回答另挂C12，不以同份材料算独立佐证。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C12",
+      "name": "CoWoS 与 SoIC 先进封装产能",
+      "query": "(site:investor.tsmc.com OR site:www.trendforce.com OR site:epoch.ai) CoWoS 与 SoIC 先进封装产能 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:18.736800+00:00",
+      "exitCode": 0,
+      "characters": 10354,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C12.txt",
+      "urls": [
+        "https://www.trendforce.com/news/2026/10/12/news-tsmcs-2b-silicon-interposer-deal-with-gf-could-fast-track-u-s-packaging-to-1h28-free-up-fab-capacity/",
+        "https://www.trendforce.com/news/2026/10/15/news-tsmc-touts-unmatched-5x-reticle-size-packaging-prowess-and-high-yields-ready-to-step-in-if-rivals-fall-short/",
+        "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-10/ebdeeadcd144a9d189bb193817493830c0c950d7/3Q26%20Presentation%20%28C%29.pdf",
+        "https://www.trendforce.com/news/2026/10/20/news-unimicron-warns-of-ic-substrate-crunch-up-to-30-month-equipment-lead-times-20-material-gap-in-2027/"
+      ],
+      "resultSha256": "bb9f7319d3f7c0dff007cdd48f79baa152e86d68873a328671a3c75829c8799b",
+      "finding": "补得TSMC Q3文字问答及NVIDIA—Amkor韩国扩产计划，明确当前5x产品主张与未来产能分开；不能把韩国计划等同Arizona认证。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C13",
+      "name": "ABF 封装基板",
+      "query": "(site:insights.trendforce.com OR site:substack-post-media.s3.amazonaws.com OR site:www.nanyapcb.com.tw) ABF 封装基板 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:19.040876+00:00",
+      "exitCode": 0,
+      "characters": 7106,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C13.txt",
+      "urls": [
+        "https://www.nanyapcb.com.tw/nypcb/english/Technology/ABFSRoadmap",
+        "https://www.nanyapcb.com.tw/nypcb/chinese/News/NypcbNews",
+        "https://www.nanyapcb.com.tw/nypcb/images/InvestorRelations/FinancialReport/NYPCBENG20260506.pdf",
+        "https://www.nanyapcb.com.tw/nypcb/images/InvestorRelations/FinancialReport/NYPCBCH20260506.pdf"
+      ],
+      "resultSha256": "d0d4f2dc2752d09288901e21ea00adafdb1b32398114a75d877ef7167f3adb08",
+      "finding": "NVIDIA10-21对Ibiden/Unimicron/Samsung substrate协议提供未来供给节点，仍缺固定规格净价、合格量和供应商实收；月报不改属月。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C14",
+      "name": "玻璃基板与面板级封装",
+      "query": "(site:www.lpkf.com) 玻璃基板与面板级封装 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:20.304718+00:00",
+      "exitCode": 0,
+      "characters": 12848,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C14.txt",
+      "urls": [
+        "https://www.lpkf.com/en/news-press/press-releases",
+        "https://www.lpkf.com/fileadmin/mediafiles/LPKF_Investor_Presentation_6_October_2026.pdf",
+        "https://www.lpkf.com/fileadmin/mediafiles/Corp_News_LPKF_LOI_AP_with_glass_ENG.pdf",
+        "https://www.lpkf.com/fileadmin/mediafiles/user_upload/company/investor-relations/aktienempfehlungen/Warburg_LPKF_Comment_20260924_en.pdf"
+      ],
+      "resultSha256": "bbf7b06c6c1c6b9faeea328d48fcced7b07200a8f54b7e00b10fae7be5782959",
+      "finding": "10-06 LPKF演示与9-23 LOI是既有线索，未补到具名约束性PO、取消条件、客户验收或现金；保留原读数。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C16",
+      "name": "EUV 与 High-NA 光刻",
+      "query": "(site:www.investor.asml.com OR site:ourbrand.asml.com OR site:investor.asml.com) EUV 与 High-NA 光刻 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:21.274388+00:00",
+      "exitCode": 0,
+      "characters": 11828,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C16.txt",
+      "urls": [
+        "https://investor.asml.com/news/press-releases",
+        "https://www.investor.asml.com/static-files/44d4bee1-b2f9-41b7-b3f8-1bf28f993fe6",
+        "https://investor.asml.com/news",
+        "https://investor.asml.com/news/press-releases-and-announcements"
+      ],
+      "resultSha256": "76a0a310765e11eb99fa67582f2d20b61cb61a887caffb07c164823b87751fe3",
+      "finding": "ASML原Q3财务与YieldStar专项资料不等EUV/High-NA同机型客户合格产出；不借不同产品混补C16。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C17",
+      "name": "EUV 掩膜检测与计量",
+      "query": "(site:www.lasertec.co.jp OR site:www.marketscreener.com OR site:ssl4.eir-parts.net) EUV 掩膜检测与计量 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:22.155945+00:00",
+      "exitCode": 0,
+      "characters": 5053,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C17.txt",
+      "urls": [
+        "https://www.lasertec.co.jp/en/news/2025/20251031_3912.html",
+        "https://www.lasertec.co.jp/news/2025/20251208_3918.html",
+        "https://www.lasertec.co.jp/news/2025/20251031_3913.html",
+        "https://www.lasertec.co.jp/en/products/semiconductor/actis_a200hit.html"
+      ],
+      "resultSha256": "a5cb7280f81cbc677137aec5d8008db44a8850994af0f3c8f77d64d1f087a9b8",
+      "finding": "检索返回ACTIS 2025-10-31产品页，不误当2026新品或新季；保留10-30待核窗口与客户原始测试缺口。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C19",
+      "name": "测试：测试机、探针卡、测试座、老化",
+      "query": "(site:www.advantest.com OR site:investors.formfactor.com OR site:www.formfactor.com) 测试：测试机、探针卡、测试座、老化 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:22.720585+00:00",
+      "exitCode": 0,
+      "characters": 12246,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C19.txt",
+      "urls": [
+        "https://www.formfactor.com/press-release/formfactor-opens-farmers-branch-manufacturing-facility-to-support-growing-demand-for-advanced-probe-card-technologies/",
+        "https://www.advantest.com/cn/news/2026/20261013_02.html",
+        "https://www.formfactor.com/press-release/formfactor-and-teradyne-announce-strategic-collaboration-to-accelerate-next-generation-semiconductor-testing/",
+        "https://www.advantest.com/cn/news/"
+      ],
+      "resultSha256": "ed19b9d26ff8e5ae35a407840f135b4b835d0d8b567aea6efc50009b9149df76",
+      "finding": "FormFactor10-22新厂开业已补节点；Advantest/Teradyne新品和合作不补客户资格/产出，Aehr原会计期与下一披露仍需按官方原窗。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C20",
+      "name": "先进封装设备：切割研磨、键合、检测",
+      "query": "(site:www.besi.com OR site:earningscall.biz OR site:live.euronext.com) 先进封装设备：切割研磨、键合、检测 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:24.263862+00:00",
+      "exitCode": 0,
+      "characters": 7761,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C20.txt",
+      "urls": [
+        "https://live.euronext.com/en/financial-news/besi-beats-order-forecasts-says-asml-not-hybrid-bonding-rival",
+        "https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-2026-third-quarter-conference-call-and-audio-webcast-details/",
+        "https://live.euronext.com/en/financial-news/besi-says-asml-not-hybrid-bonding-rival-ai-demand-drives-orders",
+        "https://www.besi.com/products-technology/productgroup/singulation/"
+      ],
+      "resultSha256": "bed9c0b7ddeb22374eeb6719f16784c10252b906bfa0c16ab192134dacbf9bcd",
+      "finding": "已核BESI/DISCO正式资料并纠正Camtek指标混入DISCO的错行；其他机型资格和同批现金仍缺，不由订单增长改阶段。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C23",
+      "name": "特种气体",
+      "query": "(site:www2.jpx.co.jp OR site:www.kantodenka.co.jp OR site:www.cgco.co.jp) 特种气体 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:24.766736+00:00",
+      "exitCode": 0,
+      "characters": 5293,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C23.txt",
+      "urls": [
+        "https://www.cgco.co.jp/news/20260625150000.html",
+        "https://www2.jpx.co.jp/disc/61370/140120261021553794.pdf",
+        "https://www2.jpx.co.jp/disc/48930/140120261021554170.pdf",
+        "https://www.kantodenka.co.jp/english/product_new/ksg14/"
+      ],
+      "resultSha256": "316622efc80fca8be2bf91bbae9af591cf10b257eafe88d834d25c2aa8cdf04b",
+      "finding": "搜索返回的JPX6137/4893公告并非関東電化4047/中央硝子4044，排除；保留WF6东亚非中国客户及11月窗口，海关同码金额/净重缺。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C24",
+      "name": "ABF 树脂",
+      "query": "(site:www.ajinomoto.co.jp OR site:insights.trendforce.com OR site:www.ibiden.com) ABF 树脂 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:25.242110+00:00",
+      "exitCode": 0,
+      "characters": 8976,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C24.txt",
+      "urls": [
+        "https://www.ajinomoto.co.jp/company/en/ir/event/business_briefing/main/011117/teaserItems1/01/linkList/03/link/20260630_presentation_E.pdf",
+        "https://www.ajinomoto.co.jp/company/jp/ir/event/business_briefing/main/0111114/teaserItems1/01/linkList/02/link/20260630_presentation_J.pdf",
+        "https://www.ajinomoto.co.jp/company/en/ir/news/news-20260507_2/main/00/link/20260507_2_E.pdf",
+        "https://insights.trendforce.com/p/weekly-radar-005"
+      ],
+      "resultSha256": "ecbba1e56088935846f15d0f6b4dcde3242b4650d5533f450e9767c334ae329e",
+      "finding": "味之素6-30材料战略与5-07旧业绩未新增本周ABF膜材认证/净价；载板交期仍不可替代膜材交期。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C25",
+      "name": "T-glass 低介电玻纤布",
+      "query": "(site:info.fusionww.com OR site:www.nittobo.co.jp OR site:ssl4.eir-parts.net) T-glass 低介电玻纤布 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:26.742321+00:00",
+      "exitCode": 0,
+      "characters": 5118,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C25.txt",
+      "urls": [
+        "https://www.nittobo.co.jp/eng/news/pdf/20261021_newsrelease.pdf",
+        "https://www.nittobo.co.jp/eng/news/index.htm",
+        "https://www.nittobo.co.jp/news/pdf/20261006_newsrelease.pdf",
+        "https://www.nittobo.co.jp/eng/news/pdf/20261022_newsrelease.pdf"
+      ],
+      "resultSha256": "bf33ddf46c526700ee42d7703e03ac1c4f6adea1b8b0779a3f4eda6d6b8a65ea",
+      "finding": "原件确认10-21为加入HDP联盟、10-22为网站维护通知；两者均不补T/NER玻纤产出、客户资格或当周交期，原值保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C29",
+      "name": "CMP 耗材",
+      "query": "(site:www.toyota-tsusho.com) CMP 耗材 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:27.446193+00:00",
+      "exitCode": 0,
+      "characters": 9172,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C29.txt",
+      "urls": [
+        "https://www.toyota-tsusho.com/english/press/detail/261021_006948.html",
+        "https://www.toyota-tsusho.com/press/detail/261021_006947.html",
+        "https://www.toyota-tsusho.com/english/press/detail/261019_006935.html",
+        "https://www.toyota-tsusho.com/press/2026/"
+      ],
+      "resultSha256": "0ccfd8116b57a5a56fd06d6d3dcba9506dbd2b8e065237662208a27685fe7e20",
+      "finding": "丰田通商10-21投资ChEmpower是股权/技术路线，不是同配方CMP复购净价、资格或替换周期；继续未取。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C30",
+      "name": "高速光模块 800G 与 1.6T",
+      "query": "(site:www.cninfo.com.cn OR site:lightcounting.com OR site:mopsov.twse.com.tw) 高速光模块 800G 与 1.6T latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:27.747626+00:00",
+      "exitCode": 0,
+      "characters": 8965,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C30.txt",
+      "urls": [
+        "http://static.cninfo.com.cn/finalpage/2026-10-22/1225617545.PDF",
+        "https://www.lightcounting.com/newsletter/en/october-2026-ocp-global-summit-advances-data-center-optics",
+        "https://www.lightcounting.com/research-note/october-2026-ecoc-progress-across-the-board-in-photonics-for-ai-scaling",
+        "http://static.cninfo.com.cn/finalpage/2026-07-10/1225420153.PDF"
+      ],
+      "resultSha256": "9246fddf81a62d1ea89e843dc08ab01c26dcfe4916f0baa1bebf2e9d60405cea",
+      "finding": "天孚10-22调研为供应与爬坡表述，LightCounting10-22 OCP摘要不能补完整预测表或同型号净价；具体CPO边界写C33。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C31",
+      "name": "光芯片：EML、CW 激光器、InP 衬底",
+      "query": "(site:investor.lumentum.com OR site:investors.axt.com OR site:www.sivers-semiconductors.com) 光芯片：EML、CW 激光器、InP 衬底 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:29.621646+00:00",
+      "exitCode": 0,
+      "characters": 11355,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C31.txt",
+      "urls": [
+        "https://www.sivers-semiconductors.com/press/bulletin-from-sivers-semiconductors-abs-extraordinary-general-meeting-on-22-october-2026/",
+        "https://www.sivers-semiconductors.com/press/strategic-lidar-customer-initiates-production-orders-with-sivers-semiconductors/",
+        "https://www.sivers-semiconductors.com/press/sivers-semiconductors-tillkannager-program-vart-34-musd-med-seminex-for-nasta-generations-inp-ljuskallor-for-ai-datacenter/",
+        "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Astera-Labs-and-Corning-to-Demonstrate-1060-nm-VCSEL-Based-PCIe-over-Optics-for-AI-Rack-Scale-Connectivity-at-the-2026-OCP-Global-Summit/default.aspx"
+      ],
+      "resultSha256": "4790208edbf70f72718c2d5fdc36f6e4eaf00ff4e5c2dea643df31ca95bcc238",
+      "finding": "AXTI本日原件专项补Q2实际预付现金；Sivers股东会与LiDAR订单不能替Jabil AI项目资格；Aixtron10-29完整报告仍待。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C32",
+      "name": "硅光与薄膜铌酸锂",
+      "query": "(site:www.soitec.com OR site:www.globenewswire.com) 硅光与薄膜铌酸锂 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:29.862997+00:00",
+      "exitCode": 0,
+      "characters": 10197,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C32.txt",
+      "urls": [
+        "https://www.globenewswire.com/news-release/2026/10/21/3385531/0/en/navitas-unveils-next-generation-ultra-high-voltage-sic-power-module-to-advance-energy-and-grid-infrastructure-efficiency.html",
+        "https://www.globenewswire.com/news-release/2026/10/21/3385535/0/en/critical-metals-corp-announces-share-scheme-transaction-ratio-for-acquisition-of-european-lithium.html",
+        "https://www.soitec.com/home/group/corporate/newsroom",
+        "https://www.soitec.com/home/group/corporate/newsroom/in-the-media/1"
+      ],
+      "resultSha256": "ec522178579e4daf0b8702bfc1ab26c544edb210f3b19a82d9f31c10ad4a2b30",
+      "finding": "排除检索误返的Navitas/Critical Metals；Soitec旧CRA计划不作新签约或到账，11-18原窗口保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C33",
+      "name": "CPO 共封装光学",
+      "query": "(site:nvidianews.nvidia.com OR site:investors.broadcom.com OR site:lambda.ai) CPO 共封装光学 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:30.123448+00:00",
+      "exitCode": 0,
+      "characters": 13112,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C33.txt",
+      "urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+        "https://nvidianews.nvidia.com/news/nvidia-and-cisco-introduce-new-pluggable-optics-form-factor-to-scale-ai-factories",
+        "https://nvidianews.nvidia.com/helper-search-news?ct=",
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking"
+      ],
+      "resultSha256": "b8e4c1c1ac85a0c77744ceae8fa16d8f08ffa36e8e22872aca3933f1ba008aac",
+      "finding": "NVIDIA—SPIL是未来产能倍率计划，天孚NPO为样品，均未给同客户合格交付/返修率；厂商自述不作两份独立验证。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C35",
+      "name": "以太网交换芯片与 Scale-up 互联",
+      "query": "(site:investors.arista.com OR site:www.fool.com OR site:investors.broadcom.com) 以太网交换芯片与 Scale-up 互联 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:31.948514+00:00",
+      "exitCode": 0,
+      "characters": 13269,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C35.txt",
+      "urls": [
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking",
+        "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Announces-Rack-Scale-Architectures-for-Scale-Up-and-Scale-Out-AI-Fabrics/default.aspx",
+        "https://www.fool.com/earnings/call-transcripts/2026/10/22/maxlinear-mxl-q3-2026-earnings-call-transcript/",
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-continued-infrastructure-agreement-fedex"
+      ],
+      "resultSha256": "080abe5ccc13a1b3e242caf6363cae394cebfd456f037d9a9428c6e5ac4b8686",
+      "finding": "Broadcom10-20 FedEx基础设施续约不提供AI网络芯片净价/交付；MaxLinear转录不是本组指定公司的原财报，未据此改Arista/Broadcom序列。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C36",
+      "name": "AEC 有源铜缆与 Retimer",
+      "query": "(site:credosemi.com OR site:investors.credosemi.com OR site:ir.asteralabs.com) AEC 有源铜缆与 Retimer latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:32.895110+00:00",
+      "exitCode": 0,
+      "characters": 13285,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C36.txt",
+      "urls": [
+        "https://credosemi.com/blogs/ocp-global-summit-2026-recap-ai-industrys-hunger-for-a-mid-range-interconnect-and-the-solution-from-credo/",
+        "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Unveils-1-6T-ZeroFlap-Active-Light-Cable-Industrys-First-Row-Scale-Wide-Parallel-Optical-Interconnect-for-AI-Data-Centers/default.aspx",
+        "https://credosemi.com/newsroom/",
+        "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-to-Showcase-Broad-Portfolio-of-Connectivity-Solutions-for-AI-Scale-Out-and-Scale-Up-Fabrics-at-2026-OCP-Global-Summit/default.aspx"
+      ],
+      "resultSha256": "f82a59f2efc7d3e0375cf2f2d4f9ae26f9fed3b442d5709c10eb998c7455d4c7",
+      "finding": "Credo10-21展会回顾与10-12 ALC新品不能回填原AEC型号客户验收、净价和复购；铜/光与PCIe/以太网保持拆分。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C38",
+      "name": "数据中心光纤、光缆、MPO 连接",
+      "query": "(site:www.datacenterfrontier.com OR site:www.fujikura.co.jp OR site:www.furukawaelectric.com) 数据中心光纤、光缆、MPO 连接 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:33.471088+00:00",
+      "exitCode": 0,
+      "characters": 11575,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C38.txt",
+      "urls": [
+        "https://www.furukawaelectric.com/release/2026/comp_20261020.html",
+        "https://www.furukawaelectric.com/en/release/2026/comp_20261020.html",
+        "https://www.datacenterfrontier.com/latest-newsletter/6340a0f4c9f9f1001e27ac05",
+        "https://www.furukawaelectric.com/en/news/2026/update_20260218.html"
+      ],
+      "resultSha256": "9dc03518eaa2d3581231ad1617e8a82b280998979d0b1886dc82956d78f7337e",
+      "finding": "古河10-20研发项目已在上轮记录；天孚FAU主张未给同插损/芯数的认证批次良率与交期，不能关闭MT/FAU缺口。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C39",
+      "name": "高端 PCB（高层数、HDI、背板）",
+      "query": "(site:www.cninfo.com.cn OR site:www.petasys.com OR site:www.gce.com.tw) 高端 PCB（高层数、HDI、背板） latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:34.733301+00:00",
+      "exitCode": 0,
+      "characters": 7261,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C39.txt",
+      "urls": [
+        "https://static.cninfo.com.cn/finalpage/2026-10-23/1225615882.PDF",
+        "http://static.cninfo.com.cn/finalpage/2026-10-20/1225612453.PDF",
+        "http://static.cninfo.com.cn/finalpage/2026-10-21/1225612425.PDF",
+        "https://static.cninfo.com.cn/finalpage/2026-10-21/1225612809.PDF"
+      ],
+      "resultSha256": "d4e72af61d8bf6bd689cbe6df6b537535f1532a9184a3394e38ed87b24b72802",
+      "finding": "株硬PCB钻针棒提质项目不是PCB板合格面积或已验收产能；其他检索公告不是沪电/健鼎/金像电对应财报，旧期保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C40",
+      "name": "高端 CCL（M8、M9 级）",
+      "query": "(site:industrial.panasonic.com OR site:mops.twse.com.tw OR site:wwwc.twse.com.tw) 高端 CCL（M8、M9 级） latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:36.131486+00:00",
+      "exitCode": 0,
+      "characters": 7415,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C40.txt",
+      "urls": [
+        "https://industrial.panasonic.com/jp/electronic-materials/news",
+        "https://industrial.panasonic.com/tw/electronic-materials/news/2026-04-09-em-ccl",
+        "https://industrial.panasonic.com/ww/news",
+        "https://industrial.panasonic.com/jp/products/pt/megtron/megtron8"
+      ],
+      "resultSha256": "271547dc5ee828095d7245165b2a385385ea48afe1c81d6df6c230e1fc4bc159",
+      "finding": "Panasonic原出厂调价与Megtron目录无新净成交；台光电10-28拟审Q3仍为计划，十月集团月报尚不具备完整月份。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C43",
+      "name": "机架电源与 48V 到 800V 直流架构",
+      "query": "(site:www.mouser.com OR site:www.deltaww.com OR site:www.liteon.com) 机架电源与 48V 到 800V 直流架构 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:36.441808+00:00",
+      "exitCode": 0,
+      "characters": 6768,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C43.txt",
+      "urls": [
+        "https://www.deltaww.com/zh-TW/press/41176",
+        "https://psu.deltaww.com/cn/news/guardian-of-ai-computing-force-gt-3ph-din-rail-power-supplies-drive-hvdc-rack-power-testing-equipment",
+        "https://www.deltaww.com/en-US/press/delta-unveils-ai-modular-data-center-with-800-vdc-in-row-power-for-nvidia-vera-rubin-at-dcw-asia",
+        "https://preprod-www.deltaww.com/zh-TW/press/41112"
+      ],
+      "resultSha256": "066b32a9444aa53f370b82daee05f51bbe1aa1054aaa20fa2733942bb7c058e9",
+      "finding": "Vicor10-20新季补读，授权与账面产品收入拆开且NRE未拆；Delta参考架构/测试电源不是同客户批量800V验收。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C45",
+      "name": "MLCC 高容值",
+      "query": "(site:www.digikey.com OR site:corporate.murata.com OR site:www.yuden.co.jp) MLCC 高容值 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:37.932256+00:00",
+      "exitCode": 0,
+      "characters": 247,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C45.txt",
+      "urls": [],
+      "resultSha256": "a6534fa3ec3521939bacb5813772f9d92b72a99d14b3190383ec70dffe759b23",
+      "finding": "初搜无结果后改英文指定厂商重查，返回三星Q2、村田Q1及太诱AI-PC电感新品；新品样品价不当服务器高容MLCC篮子或新季实绩。",
+      "scope": "分组查新，不是每条URL全文验真",
+      "retry": {
+        "method": "agent-reach/Exa web_search_exa",
+        "query": "site:murata.com OR site:yuden.co.jp OR site:samsungsem.com MLCC inductor October 2026 AI data center financial results",
+        "sha256": "c9773b9bd12fb8bc27a36349bc96c41bee45756bc9246e4351916b2c7ad6f047",
+        "urls": [
+          "https://m.samsungsem.com/global/newsroom/news/view.do?id=10462",
+          "https://www.yuden.co.jp/en/news/category/inductor_LSEL.html",
+          "https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/0731d/26q1-e-speach.ashx?cvid=20260731031642000000&la=en",
+          "https://corporate.murata.com/-/media/corporate/about/newsroom/news/irnews/irnews/2026/0731/26q1-e-fls.ashx"
+        ]
+      }
+    },
+    {
+      "cid": "C48",
+      "name": "重型燃气轮机",
+      "query": "(site:www.gevernova.com OR site:www.siemensenergy.com OR site:assets.siemens-energy.com) 重型燃气轮机 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:39.061711+00:00",
+      "exitCode": 0,
+      "characters": 12966,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C48.txt",
+      "urls": [
+        "https://www.gevernova.com/news/press-releases/ge-vernova-secures-order-aimed-strengthen-regional-energy-capacity-cote-divoire",
+        "https://www.gevernova.com/news/media-hub",
+        "https://www.gevernova.com/news/press-releases/ge-vernova-foundation-marks-milestone-first-staffordshire-students-begin-engineers",
+        "https://www.gevernova.com/news/taxonomy/term/9477"
+      ],
+      "resultSha256": "c88e6b777d71adeb13e1350ff1b81dd10993d9b12a816264a0e8923035238e03",
+      "finding": "GEV10-20 Songon已在库，10-22教育项目不是燃机订单；Q3计划10-28。10-23读取EIA目录仍只列8月，不能预填9月机组。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C49",
+      "name": "大型电力变压器",
+      "query": "(site:fred.stlouisfed.org OR site:www.census.gov OR site:www.siemens-energy.com) 大型电力变压器 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:39.388151+00:00",
+      "exitCode": 0,
+      "characters": 11477,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C49.txt",
+      "urls": [
+        "https://www.siemens-energy.com/cn/zh/home/press-releases.html",
+        "https://www.siemens-energy.com/global/en/home/products-services/product/power-transformers.html",
+        "https://www.siemens-energy.com/us/en/home/references/tennet-transformer-stability.html",
+        "https://www.siemens-energy.com/global/en/home/press-releases/siemens-energy-is-investing--1-billion-and-creating-highly-skill.html"
+      ],
+      "resultSha256": "23851d6641b1c6a20e08834ca1aad3e32d3ecf9b5e1e0481f3f69e13908a2bd6",
+      "finding": "Siemens2月扩厂和产品目录未提供本周固定规格验收/净报价，集团订单与主变租金仍分列；原PPI/M3属月不刷新。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C51",
+      "name": "中压开关与配电设备",
+      "query": "(site:www.eaton.com) 中压开关与配电设备 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:39.607991+00:00",
+      "exitCode": 0,
+      "characters": 8543,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C51.txt",
+      "urls": [
+        "https://www.eaton.com/us/en-us/products/utility-grid-solutions/energy-automation-workshop.html",
+        "https://www.eaton.com/us/en-us/support/business-resources/consultants-engineers/consultant---engineer-resources-for-medium-voltage-power---eaton/education/consultant-specifying-engineers-webinars-hub.html",
+        "https://www.eaton.com/content/dam/eaton/products/medium-voltage-power-distribution-control-systems/mv-secondary-rmu/ulusoy-uring/eaton-ulusoy-uring-catalog-ca022026-en-us.pdf",
+        "https://www.eaton.com/us/en-us/company/news-insights.html"
+      ],
+      "resultSha256": "3b0dd997689533de1cd26eaa5aadec575e6e15c15de4209a9048f7e986738c10",
+      "finding": "Eaton研讨会/培训目录不能补成套开关柜同规格净成交、取消或到站交期；旧FAQ仅保留口径基线。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C52",
+      "name": "现成电力与并网容量：独立发电商、核电 PPA",
+      "query": "(site:www.pjm.com OR site:www.eia.gov OR site:www.constellationenergy.com) 现成电力与并网容量：独立发电商、核电 PPA latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:41.669694+00:00",
+      "exitCode": 0,
+      "characters": 13194,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C52.txt",
+      "urls": [
+        "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html",
+        "https://www.constellationenergy.com/about/locations/calvert-cliffs-clean-energy-center/amazon-and-constellation-agreement-to-add-clean-energy-at-calvert-cliffs.html",
+        "https://www.pjm.com/-/media/DotCom/committees-groups/committees/mc/2026/20261028/20261028-item-10a---ips-report.pdf",
+        "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9256/20261021-er26-3638-000%20.pdf"
+      ],
+      "resultSha256": "389c8ae433e9cb70e92f29bd7356200754822b4f4142bfe1935ec00c9f611923",
+      "finding": "Constellation10-06/9-30协议仍为原合同，ERCOT原件新增工程边界而非新的站址通电；PJM一份FERC原件DNS未取，不代造结论。EIA当前目录仍8月。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C53",
+      "name": "核燃料与浓缩",
+      "query": "(site:www.urenco.com) 核燃料与浓缩 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:42.051070+00:00",
+      "exitCode": 0,
+      "characters": 13189,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C53.txt",
+      "urls": [
+        "https://www.urenco.com/cdn/uploads/supporting-files/Urenco_Moodys_Rating_2026.pdf",
+        "https://www.urenco.com/news/uusa/2026/urenco-usa-completes-75-percent-of-current-us-uranium-enrichment-capacity-project",
+        "https://www.urenco.com/news/global/2026/iync-2026-urenco-engages-the-next-generation-of-nuclear-professionals",
+        "https://www.urenco.com/news/global/2026/uranium-oxide-storage-facility-in-germany-officially-commissioned"
+      ],
+      "resultSha256": "fcc9b97dcaccdc340fe10d702fec0827507b1f2b87e9b363d71dd781c4346aa4",
+      "finding": "Urenco10-08扩建进度/评级与行业会议不能补同客户浓缩服务实现净价和回款；Centrus合同原期保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C57",
+      "name": "液冷：CDU、冷板、快接头、冷却液",
+      "query": "(site:nautilusdt.com OR site:www.coolitsystems.com OR site:investors.vertiv.com) 液冷：CDU、冷板、快接头、冷却液 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:42.056907+00:00",
+      "exitCode": 0,
+      "characters": 9751,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C57.txt",
+      "urls": [
+        "https://www.coolitsystems.com/resources/news/coolit-and-staubli/",
+        "https://www.coolitsystems.com/resources/news/the-next-gen-ai-cdu/",
+        "https://nautilusdt.com/in-the-news/all-news/blog/yotta-recap-2026/",
+        "https://www.coolitsystems.com/resources/news/"
+      ],
+      "resultSha256": "d8134f67930ae6fe3c6fa233a2d50acf589ee1dbecb36a2aff4c323635feb580",
+      "finding": "CoolIT10-12光模块液冷合作不是CDU已验收台数；Vertiv10-28日程仍待，集团毛利不当液冷独立利润。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C58",
+      "name": "UPS、配电与机架备电 BBU",
+      "query": "(site:www.deltaww.com) UPS、配电与机架备电 BBU latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:44.243040+00:00",
+      "exitCode": 0,
+      "characters": 2670,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C58.txt",
+      "urls": [
+        "https://www.deltaww.com/en-US/press/41175",
+        "https://psu.deltaww.com/en/news",
+        "https://www.deltaww.com/en-US/press/delta-unveils-ai-modular-data-center-with-800-vdc-in-row-power-for-nvidia-vera-rubin-at-dcw-asia",
+        "https://www.deltaww.com/en-US/company/insights-stories/insights/41133"
+      ],
+      "resultSha256": "843591c2cdfaad1e263da2335eeac80eb1ef0e01cd208681c89ce2c8f75e46c1",
+      "finding": "Delta展示/800V方案不提供UPS/BBU/电容缓冲固定寿命、时长及净价；保持三类产品与原数据时间。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C61",
+      "name": "数据中心柴油发电机",
+      "query": "(site:www.cummins.com) 数据中心柴油发电机 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:44.307876+00:00",
+      "exitCode": 0,
+      "characters": 12978,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C61.txt",
+      "urls": [
+        "https://www.cummins.com/en-in/news/2026/10/15/strategy-standby",
+        "https://www.cummins.com/it-eu/news/2026/10/16/rising-power-challenge",
+        "https://cumminsindia-bauma2026.cummins.com/product/psbu/2250-kva-standby-generator-set/",
+        "https://www.cummins.com/it-eu/news/2026/10/14/cummins-introduces-qsk78-centum-series-generator-set"
+      ],
+      "resultSha256": "b3cd036c2be748c29ba2d9abb91a023cd6b90d88c90e13a3da87642c29dd16cd",
+      "finding": "Cummins访谈/展会为备用产品与需求叙述，不能当印度子公司同燃料等级净价或本周交期。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C62",
+      "name": "负载平滑储能与超级电容",
+      "query": "(site:www.musashi.co.jp OR site:x.ai OR site:ir.tesla.com) 负载平滑储能与超级电容 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:44.344023+00:00",
+      "exitCode": 0,
+      "characters": 4964,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C62.txt",
+      "urls": [
+        "https://www.musashi.co.jp/newsrelease/",
+        "https://www.musashi.co.jp/newsrelease/post_84.html",
+        "https://www.musashi.co.jp/media/dchsc.html",
+        "https://www.musashi.co.jp/newsrelease/_data_center_world_asia.html"
+      ],
+      "resultSha256": "dbc7f6ee79f3328611f1160bdc67886156ab31e6e6659cefe80b2ce71e40ed00",
+      "finding": "ERCOT模型穿越更新不证明武藏产品现场整改或复购；EMS试验/历史储能投运不补指定波形验收和经济性。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C63",
+      "name": "电气与机械承包商、电工劳动力",
+      "query": "(site:investors.comfortsystemsusa.com OR site:emcorgroup.com OR site:investors.ies-corporate.com) 电气与机械承包商、电工劳动力 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:46.544684+00:00",
+      "exitCode": 0,
+      "characters": 13103,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C63.txt",
+      "urls": [
+        "https://investors.comfortsystemsusa.com/node/18736/pdf",
+        "https://investors.comfortsystemsusa.com/node/18741/pdf",
+        "https://investors.comfortsystemsusa.com/news-releases/news-release-details/comfort-systems-usa-announces-third-quarter-2026-conference-call",
+        "https://investors.comfortsystemsusa.com/sec-filings/sec-filing/8-k/0001104659-26-118156"
+      ],
+      "resultSha256": "c96049c04b6f8884119664426b98575506067b8be1f810904a105fe3502ed64e",
+      "finding": "FIX10-22正式Q3收入/同店积压/集团现金已更新；取消桥、机械电气分部新季利润及模块合格产出仍缺，未取会后原稿。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C65",
+      "name": "持有现成电力与土地的园区（含矿工转型）",
+      "query": "(site:ir.applieddigital.com OR site:investors.terawulf.com OR site:investors.cipherdigital.com) 持有现成电力与土地的园区（含矿工转型） latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:46.689183+00:00",
+      "exitCode": 0,
+      "characters": 13519,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C65.txt",
+      "urls": [
+        "https://investors.terawulf.com/news-events/press-releases/detail/146/terawulf-expands-contracted-power-capacity-at-its-muskie-data-campus-to-1-gw",
+        "https://ir.applieddigital.com/_assets/_2ca3a6fc58e47f662a7c51ed55b80806/appliedblockchaininc/news/2026-10-06_Applied_Digital_Secures_Up_to_1_GW_of_Potential_162.pdf",
+        "https://ir.applieddigital.com/_assets/_24468ca358d41940c79de4638f404931/appliedblockchaininc/news/2026-10-02_Applied_Digital_Brings_an_Additional_75_MW_of_AI_161.pdf",
+        "https://ir.applieddigital.com/_assets/_24468ca358d41940c79de4638f404931/appliedblockchaininc/news/2026-10-07_Applied_Digital_Reports_Fiscal_First_Quarter_2027__163.pdf"
+      ],
+      "resultSha256": "c28c2a794dbcc706f1da6cc7b86e9012659faed2c32414b11b179036350f98d6",
+      "finding": "APLD/WULF10月供电预留与既有RFS不同于客户接受实收；Childress原窗口与50ITMW接受下界保留，融资承诺不能代同站现金。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C68",
+      "name": "EDA",
+      "query": "(site:investor.synopsys.com OR site:investor.cadence.com OR site:news.synopsys.com) EDA latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:46.865264+00:00",
+      "exitCode": 0,
+      "characters": 10116,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C68.txt",
+      "urls": [
+        "https://news.synopsys.com/2026-10-21-Synopsys-at-NVIDIA-GTC-Berlin-Delivering-Engineering-Precision-with-Speed",
+        "https://investor.cadence.com/news/news-details/2026/Cadence-Unveils-Europes-First-Sovereign-AI-Platform-for-Semiconductor-System-and-AI-Factory-Design-in-Collaboration-with-NVIDIA/default.aspx",
+        "https://news.synopsys.com/",
+        "https://cn.news.synopsys.com/releases?l=100"
+      ],
+      "resultSha256": "00f50a30569b87c95606f34b5bef69a6f3084d3f1ee40cad7a6fc2aa51cd851b",
+      "finding": "Cadence10-21 Munich OnCloud可用已写硬件/云指标；Synopsys GTC展示不补有机续约或产品现金，CDNS10-27北京时间电话会仍计划。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "C83",
+      "name": "近线 HDD 合格容量与长约交付",
+      "query": "(site:investor.wdc.com OR site:insights.trendforce.com OR site:investors.seagate.com) 近线 HDD 合格容量与长约交付 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:48.873918+00:00",
+      "exitCode": 0,
+      "characters": 12804,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/C83.txt",
+      "urls": [
+        "https://investor.wdc.com/static-files/d4c70967-9cf8-45ff-ba15-93de77163154",
+        "https://insights.trendforce.com/p/weekly-radar-006",
+        "https://investor.wdc.com/news-releases/news-release-details/western-digital-accelerates-storage-innovation-ai-era",
+        "https://insights.trendforce.com/p/weekly-radar-005"
+      ],
+      "resultSha256": "2626277ba90aabafb25f971bd76ecedd3636741d4900e70287fa61183aed8d66",
+      "finding": "WDC10-22 FY27Q1正式财报及演示补近线223EB、GAAP毛利与集团现金；STX不随之刷新。净报价/长约条款仍缺。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D01",
+      "name": "超大规模云与模型公司 Capex 指引",
+      "query": "(site:www.microsoft.com OR site:abc.xyz OR site:ir.aboutamazon.com) 超大规模云与模型公司 Capex 指引 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:48.975947+00:00",
+      "exitCode": 0,
+      "characters": 13009,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D01.txt",
+      "urls": [
+        "https://learn.microsoft.com/zh-cn/partner-center/announcements/2026-october",
+        "https://blogs.microsoft.com/blog/2026/10/12/microsoft-to-expand-azure-maia-system-to-multi-gigawatt-deployments/",
+        "https://news.microsoft.com/source/asia/2026/10/13/maia300-2026/?lang=zh-hant",
+        "https://azure.microsoft.com/en-us/blog/infrastructure-for-the-frontier-era-scaling-intelligence-through-open-industry-collaboration/"
+      ],
+      "resultSha256": "ee30d9b67f6b934d1439e3df188dd5b3035ea6b78359c9ca7b55f8d611c48879",
+      "finding": "Microsoft10-12 Maia多GW计划与Partner Center通知不能代当期现金Capex或具名项目验收，原财年/自然年窗口保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D02",
+      "name": "Token 消耗量与推理单价",
+      "query": "(site:openrouter.ai OR site:docs.vllm.ai OR site:docs.sglang.io) Token 消耗量与推理单价 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:49.653347+00:00",
+      "exitCode": 0,
+      "characters": 12650,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D02.txt",
+      "urls": [
+        "https://openrouter.ai/blog/announcements/",
+        "https://openrouter.ai/blog/insights/cost-vs-quality-tradeoff-framework-for-agent-models/",
+        "https://openrouter.ai/rankings",
+        "https://openrouter.ai/blog/announcements/model-router-benchmarks/"
+      ],
+      "resultSha256": "634ec93e791ca5facaf5b03e75611dd36485f0a094267b42f4b61ebe660bb1cf",
+      "finding": "本轮查新为OpenRouter公告/排行入口及方法文章，未新取固定篮子/相同窗口生产值或逐模型实付；保留10-20截止样本及各价格原时点，不称本周用量不变。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D03",
+      "name": "GPU 租金现货价",
+      "query": "(site:vast.ai OR site:www.trendforce.com OR site:nebius.com) GPU 租金现货价 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:51.400942+00:00",
+      "exitCode": 0,
+      "characters": 12706,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D03.txt",
+      "urls": [
+        "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud",
+        "https://docs.nebius.com/compute/resources/pricing",
+        "https://docs.nebius.com/applications/standalone/pricing",
+        "https://vast.ai/article/compute-futures-mark-the-next-step-in-gpu-markets"
+      ],
+      "resultSha256": "c87b4e05c8a6d768eabd2f24c0cff8ebb75e58c94c002c574a1ae4700fc0d17a",
+      "finding": "Nebius10-21公开spot机制已补，实际成交和同SLA现金运行成本仍缺；Vast期货文章不等现货GPU篮子。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D04",
+      "name": "主权 AI 订单",
+      "query": "(site:nvidianews.nvidia.com OR site:ir.amd.com OR site:www.g42.ai) 主权 AI 订单 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:51.605070+00:00",
+      "exitCode": 0,
+      "characters": 13002,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D04.txt",
+      "urls": [
+        "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+        "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=1&q=AI%E8%84%AB",
+        "https://nvidianews.nvidia.com/news/nvidia-introduces-dsx-pod-ai-factories-to-accelerate-europes-infrastructure-deployment",
+        "https://nvidianews.nvidia.com/news/openshell-reference-architecture"
+      ],
+      "resultSha256": "13a319f6a21a5ff20fe62f980fc06a1ecc4a2b57eadd2a80fb62e5339431ff7b",
+      "finding": "NVIDIA供应链/DSX POD计划不是HUMAIN/G42/EuroHPC已付款验收，未将全球投资额换成主权项目GPU或MW。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D05",
+      "name": "台湾供应链月度营收",
+      "query": "(site:investor.tsmc.com OR site:mops.twse.com.tw OR site:wwwc.twse.com.tw) 台湾供应链月度营收 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:52.702610+00:00",
+      "exitCode": 0,
+      "characters": 4848,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D05.txt",
+      "urls": [
+        "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-10/526b65af7305df2dde6b9ece6812b1fdf1e49f9b/3Q26%20EarningsRelease.pdf",
+        "https://investor.tsmc.com/chinese/financial-calendar",
+        "https://investor.tsmc.com/chinese/monthly-revenue/2026",
+        "https://mops.twse.com.tw/mops/"
+      ],
+      "resultSha256": "8bf98a26a6386b851b03ed0b88ca730d306f27bcb301a48b05a39814277e42ab",
+      "finding": "TSMC10-15季报为已有原季，十月月报尚未形成；MOPS入口不当新增月实绩，按九月原读数保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D06",
+      "name": "韩国半导体出口",
+      "query": "(site:www.tradedata.go.kr OR site:english.motir.go.kr) 韩国半导体出口 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:53.779419+00:00",
+      "exitCode": 0,
+      "characters": 13220,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D06.txt",
+      "urls": [
+        "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2764/view",
+        "https://english.motir.go.kr/attach/down/778bdbf5db9ced7c8fd52756c00bf0cd/3065ab0ea6c754c27a71c93800a7647b/9a9db098b587ee18b321c826f3707a49",
+        "https://english.motir.go.kr/eng/article/EATCLdfa319ada",
+        "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2761/view"
+      ],
+      "resultSha256": "96bcbbfa4ae633b313a1c4d6066adcfca752e0d69161a21f8e1c330b3eb1c046",
+      "finding": "韩国贸易会议与Axcelis扩厂新闻不是固定HS的月金额/净重/工作日表；沿旧15期基线，不称本轮复核动态修订。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D07",
+      "name": "合同电力与投运电力",
+      "query": "(site:investors.coreweave.com OR site:www.mlgw.com OR site:www.ercot.com) 合同电力与投运电力 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:54.428187+00:00",
+      "exitCode": 0,
+      "characters": 8981,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D07.txt",
+      "urls": [
+        "https://www.ercot.com/services/comm/mkt_notices/archives",
+        "https://www.ercot.com/services/comm/mkt_notices/M-A102126-01",
+        "https://www.ercot.com/files/docs/2021/11/22/forecast_variability_2026-10-23.pdf",
+        "https://www.ercot.com/services/comm/mkt_notices/M-B102126-01"
+      ],
+      "resultSha256": "7b4b3c51fed2498a676d3f47171fbb569275e7228b8785592a50e9ab2775d823",
+      "finding": "补读ERCOT IROL/NOGRR与Dominion工程材料，逐站身份/控制版本/整改复测仍缺；10-21两份通知只涉结算定价/数据发布，排除为电气故障证据。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D08",
+      "name": "资本投入与租赁桥",
+      "query": "(site:www.microsoft.com OR site:ir.aboutamazon.com OR site:investor.oracle.com) 资本投入与租赁桥 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:55.354240+00:00",
+      "exitCode": 0,
+      "characters": 10311,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D08.txt",
+      "urls": [
+        "https://local.microsoft.com/fr/blog/an-update-on-microsofts-plans-in-the-village-of-sturtevant/",
+        "https://learn.microsoft.com/zh-cn/partner-center/announcements/2026-october",
+        "https://news.microsoft.com/source/emea/2026/10/boehringer-ingelheim-and-microsoft-partner-to-drive-patient-centric-and-ai-backed-clinical-development/",
+        "https://news.microsoft.com/source/emea/2026/10/unternehmertum-accelerator-microsoft-infineon-technologies-and-nvidia-launch-physical-ai-growth-lab-for-europes-most-promising-startups/"
+      ],
+      "resultSha256": "95a4a94052672995afa156252169a4aeb06996f135d659762ee013d54416b52e",
+      "finding": "微软园区进度和新合作不补当季现金资产桥；Nebius新融资另挂D12，不改集团实支Capex或完整估值。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D09",
+      "name": "云 RPO/backlog 与履约条件",
+      "query": "(site:investors.coreweave.com OR site:investor.oracle.com OR site:ciphermining.gcs-web.com) 云 RPO/backlog 与履约条件 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:56.788714+00:00",
+      "exitCode": 0,
+      "characters": 13410,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D09.txt",
+      "urls": [
+        "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Launches-the-CoreWeave-Zero-Trust-AI-Framework-Keeping-Customers-in-Control-of-Access-to-Their-Models-Data-and-Runtime-Environments/default.aspx",
+        "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Unveils-CoreWeave-Physical-AI-Launchables-Taking-the-Setup-Work-Out-of-Robotics-and-AV-Development/default.aspx",
+        "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx",
+        "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Enters-India-Expanding-AI-Cloud-Platform-With-AdaniConneX/default.aspx"
+      ],
+      "resultSha256": "55759a6b55d6015f7880ad29b4c738a524f44127753397d17d5cc5045564e0c2",
+      "finding": "CoreWeave10-21安全/开发工具发布与9-17旧合同涨价声明均不提供逐合同取消赔偿/实收，RPO与信用支持原期保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D10",
+      "name": "非关联客户付费",
+      "query": "(site:www.anthropic.com OR site:www.microsoft.com) 非关联客户付费 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:56.834510+00:00",
+      "exitCode": 0,
+      "characters": 13186,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D10.txt",
+      "urls": [
+        "https://learn.microsoft.com/en-us/partner-center/announcements/2026-october",
+        "https://learn.microsoft.com/zh-cn/partner-center/announcements/2026-october",
+        "https://techcommunity.microsoft.com/blog/microsoftdefendercloudblog/cloud-security-billing-simplified-introducing-the-defender-workload-unit/4559743",
+        "https://about.ads.microsoft.com/en/blog/post/october-2026/work-smarter-this-holiday-season-what-new-in-microsoft-monetize"
+      ],
+      "resultSha256": "ffd8468bb14466f932a2ba54c447b1e3fda9fb747da3e2e2e613b01bd459ea27",
+      "finding": "微软账单/促销公告不是同群外部付费客户净留存，Anthropic技能捐赠非财报；未将新机构支持作为终端净收入。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D11",
+      "name": "推理后毛利",
+      "query": "(site:nebius.com OR site:www.anthropic.com OR site:assets.nebius.com) 推理后毛利 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:55:57.900346+00:00",
+      "exitCode": 0,
+      "characters": 8461,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D11.txt",
+      "urls": [
+        "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud",
+        "https://www.anthropic.com/news/donating-agent-skills-to-the-agentic-ai-foundation",
+        "https://assets.nebius.com/assets/3ca794eb-4d10-4456-9bbb-9883f0ec319a/22102026%20Nebius%20secures%20%243.5%20billion%20financing%20facility%20with%20Citi.pdf?cache-buster=2026-10-22T10%3A15%3A39.970Z",
+        "https://nebius.com/newsroom"
+      ],
+      "resultSha256": "a1e1f78a137b1c2a5bbaa8139ca84a62c1bbd269f9a6a26f0bc6fcef84c8c058",
+      "finding": "Nebius新spot与融资公告不提供同产品推理成本或本周再次改变折旧年限；原4→5年历史政策保留，非再次触发。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D12",
+      "name": "资金承诺到实际支出",
+      "query": "(site:investors.coreweave.com OR site:www.crusoe.ai OR site:ir.applieddigital.com) 资金承诺到实际支出 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:56:00.397787+00:00",
+      "exitCode": 0,
+      "characters": 11864,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D12.txt",
+      "urls": [
+        "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-araico-hydroelectric-ai-infrastructure-partnership",
+        "https://www.crusoe.ai/resources/newsroom/polar-crusoe-partnership-expansion",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-introduces-crusoe-spark-liquid"
+      ],
+      "resultSha256": "e4861dee5aa54b729ac8d49fd5bd87241d816e0f7f436a07351c633402ab290d",
+      "finding": "Nebius35亿美元364天额度与Crusoe7亿美元发电设备担保新增合同分列；可提/到账/实支与可比利差仍缺，不认定资金无缺口。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D13",
+      "name": "验收到可计费利用率",
+      "query": "(site:www.crusoe.ai OR site:nebius.com OR site:irisenergy.gcs-web.com) 验收到可计费利用率 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:56:01.178876+00:00",
+      "exitCode": 0,
+      "characters": 8209,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D13.txt",
+      "urls": [
+        "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud",
+        "https://assets.nebius.com/assets/3ca794eb-4d10-4456-9bbb-9883f0ec319a/22102026%20Nebius%20secures%20%243.5%20billion%20financing%20facility%20with%20Citi.pdf?cache-buster=2026-10-22T10%3A15%3A39.970Z",
+        "https://www.crusoe.ai/resources/newsroom/crusoe-araico-hydroelectric-ai-infrastructure-partnership",
+        "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility"
+      ],
+      "resultSha256": "75acb0255359b7aed34a86ff484a03174fd3c2dd0c2af6498b7b472870e44fa4",
+      "finding": "Nebius客户案例与Crusoe合同容量不是同批付费GPU小时，Childress接受下界不作利用率；未知保留。",
+      "scope": "分组查新，不是每条URL全文验真"
+    },
+    {
+      "cid": "D14",
+      "name": "收入与回款兑现",
+      "query": "(site:investor.oracle.com OR site:investors.coreweave.com) 收入与回款兑现 latest official announcement October 21 to October 23 2026",
+      "checkedAtUtc": "2026-10-23T12:56:01.181435+00:00",
+      "exitCode": 0,
+      "characters": 6534,
+      "file": "/tmp/ai-chain-20261023-followup/group-search/D14.txt",
+      "urls": [
+        "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Launches-the-CoreWeave-Zero-Trust-AI-Framework-Keeping-Customers-in-Control-of-Access-to-Their-Models-Data-and-Runtime-Environments/default.aspx",
+        "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Unveils-CoreWeave-Physical-AI-Launchables-Taking-the-Setup-Work-Out-of-Robotics-and-AV-Development/default.aspx",
+        "https://investors.coreweave.com/financials/sec-filings/sec-filings-details/default.aspx?FilingId=19847607",
+        "https://investor.oracle.com/sec-filings/sec-filings-details/default.aspx?FilingId=19825592"
+      ],
+      "resultSha256": "96160185df1e2cb9a0963cba60d6f01cfdd9adf8c39ce83eea777cebfc1898b6",
+      "finding": "CoreWeave/Oracle检索返回工具公告和申报目录，未取得同合同收入—应收—实收—退款新闭环；融资性预付不当已赚收入。",
+      "scope": "分组查新，不是每条URL全文验真"
+    }
+  ],
+  "targetedOriginals": [
+    {
+      "key": "fix",
+      "url": "https://investors.comfortsystemsusa.com/node/18736/pdf",
+      "retrievedAtUtc": "2026-10-23T13:00:50.829586+00:00",
+      "httpStatus": 403,
+      "sha256": "386aa2dd3337a75b3d854d57b3b45ebf5f9a857fd5602e93ea9ab83fded07ae0",
+      "error": "403 Client Error: Forbidden for url: https://investors.comfortsystemsusa.com/node/18736/pdf",
+      "fallback": {
+        "method": "web.run original issuer page/PDF",
+        "outcome": "body_read",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "key": "fix2",
+      "url": "https://investors.comfortsystemsusa.com/node/18741/pdf",
+      "retrievedAtUtc": "2026-10-23T13:00:50.829980+00:00",
+      "httpStatus": 403,
+      "sha256": "d993ba719e763218ce7a061569ccb7f1c4369caf23556f8673088a60211c5deb",
+      "error": "403 Client Error: Forbidden for url: https://investors.comfortsystemsusa.com/node/18741/pdf"
+    },
+    {
+      "key": "wdc",
+      "url": "https://investor.wdc.com/static-files/d4c70967-9cf8-45ff-ba15-93de77163154",
+      "retrievedAtUtc": "2026-10-23T13:00:50.830061+00:00",
+      "httpStatus": 403,
+      "sha256": "21b5588b6c0c0b8f8216b64c6fd90a2d6e99aeb053a2ab8b184ad14f65225e12",
+      "error": "403 Client Error: Forbidden for url: https://investor.wdc.com/static-files/d4c70967-9cf8-45ff-ba15-93de77163154",
+      "fallback": {
+        "method": "web.run original issuer page/PDF",
+        "outcome": "body_read",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "key": "form",
+      "url": "https://www.formfactor.com/press-release/formfactor-opens-farmers-branch-manufacturing-facility-to-support-growing-demand-for-advanced-probe-card-technologies/",
+      "retrievedAtUtc": "2026-10-23T13:00:50.830140+00:00",
+      "httpStatus": 403,
+      "sha256": "32f2fa940d4b4fe19aca1e53a24e5aac29c57b7c5ee78588325b87f1b649c864",
+      "error": "403 Client Error: Forbidden for url: https://www.formfactor.com/press-release/formfactor-opens-farmers-branch-manufacturing-facility-to-support-growing-demand-for-advanced-probe-card-technologies/",
+      "fallback": {
+        "method": "web.run original issuer page/PDF",
+        "outcome": "body_read",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "key": "nittobo21",
+      "url": "https://www.nittobo.co.jp/eng/news/pdf/20261021_newsrelease.pdf",
+      "retrievedAtUtc": "2026-10-23T13:00:50.830273+00:00",
+      "httpStatus": 200,
+      "sha256": "df16215052569cd3829382f21016ffd0e9d35c497742d90ad9a854838ba9e1b6",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/nittobo21.txt",
+      "characters": 2339
+    },
+    {
+      "key": "nittobo22",
+      "url": "https://www.nittobo.co.jp/eng/news/pdf/20261022_newsrelease.pdf",
+      "retrievedAtUtc": "2026-10-23T13:00:51.824336+00:00",
+      "httpStatus": 200,
+      "sha256": "5b13fd1908f61cc95321194681275515fd4a3aab15531469f1abb01269fe2f2d",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/nittobo22.txt",
+      "characters": 1069
+    },
+    {
+      "key": "vicor",
+      "url": "https://vicorcorporation.gcs-web.com/node/17956",
+      "retrievedAtUtc": "2026-10-23T13:00:51.982401+00:00",
+      "httpStatus": 403,
+      "sha256": "021651afcadd916193b45569d92ab756eca01038a9a8b8ed2cba5d57eaef6ec5",
+      "error": "403 Client Error: Forbidden for url: https://vicorcorporation.gcs-web.com/node/17956",
+      "fallback": {
+        "method": "web.run original issuer page/PDF",
+        "outcome": "body_read",
+        "date": "2026-10-23"
+      }
+    },
+    {
+      "key": "nebius",
+      "url": "https://assets.nebius.com/assets/3ca794eb-4d10-4456-9bbb-9883f0ec319a/22102026%20Nebius%20secures%20%243.5%20billion%20financing%20facility%20with%20Citi.pdf?cache-buster=2026-10-22T10%3A15%3A39.970Z",
+      "retrievedAtUtc": "2026-10-23T13:00:52.194820+00:00",
+      "httpStatus": 200,
+      "sha256": "e8dafef942749d2a1a5e2756778c4920c34de294add2ae572dafeaf5a0e3a368",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/nebius.txt",
+      "characters": 6145
+    },
+    {
+      "key": "crusoe",
+      "url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility",
+      "retrievedAtUtc": "2026-10-23T13:00:52.269028+00:00",
+      "httpStatus": 200,
+      "sha256": "11a92a3dbc89e35db627976cc704cf4ec14cbbb40a0e57d9247816078459d555",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/crusoe.txt",
+      "characters": 4585
+    },
+    {
+      "key": "nebiusprice",
+      "url": "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud",
+      "retrievedAtUtc": "2026-10-23T13:00:53.007985+00:00",
+      "httpStatus": 200,
+      "sha256": "4d6d90119875f0b33e92a2903cfc3beaf9307b8e5daedad1bd4e2f64c0c7ba18",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/nebiusprice.txt",
+      "characters": 13669
+    },
+    {
+      "key": "nv",
+      "url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout",
+      "retrievedAtUtc": "2026-10-23T13:00:53.284594+00:00",
+      "httpStatus": 200,
+      "sha256": "47079720b319003596ef2de8ad967b244e5de1d20d9fbe3a28899e1e29b262ea",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/nv.txt",
+      "characters": 12321
+    },
+    {
+      "key": "cdns",
+      "url": "https://investor.cadence.com/news/news-details/2026/Cadence-Unveils-Europes-First-Sovereign-AI-Platform-for-Semiconductor-System-and-AI-Factory-Design-in-Collaboration-with-NVIDIA/default.aspx",
+      "retrievedAtUtc": "2026-10-23T13:00:53.887304+00:00",
+      "httpStatus": 200,
+      "sha256": "0cfd8d4bf0624dd7cfdc2f3394574c4be581bee8a925f540842c74995bd790e4",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/cdns.txt",
+      "characters": 9901
+    },
+    {
+      "key": "tianfu",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-22/1225617545.PDF",
+      "retrievedAtUtc": "2026-10-23T13:00:55.050968+00:00",
+      "httpStatus": 200,
+      "sha256": "3cbf5216ac7148aba4b13cbb996caeae1513cb668e60fe5713b13e79ef8df852",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/tianfu.txt",
+      "characters": 1759
+    },
+    {
+      "key": "ercotma",
+      "url": "https://www.ercot.com/services/comm/mkt_notices/M-A102126-01",
+      "retrievedAtUtc": "2026-10-23T13:00:55.344839+00:00",
+      "httpStatus": 200,
+      "sha256": "dd925464bffb665261cc82ba9ef2d10e858c3113cf6089830c467e76205a0512",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/ercotma.txt",
+      "characters": 1759
+    },
+    {
+      "key": "ercotmb",
+      "url": "https://www.ercot.com/services/comm/mkt_notices/M-B102126-01",
+      "retrievedAtUtc": "2026-10-23T13:00:55.528228+00:00",
+      "httpStatus": 200,
+      "sha256": "d966e563c4648801f571b3df9f7ee0ecff958e2a96a5a210b33822a3ade973c8",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/ercotmb.txt",
+      "characters": 2378
+    },
+    {
+      "key": "pjm",
+      "url": "https://www.pjm.com/pjmfiles/directory/etariff/FercOrders/9256/20261021-er26-3638-000%20.pdf",
+      "retrievedAtUtc": "2026-10-23T13:00:55.552471+00:00",
+      "error": "HTTPSConnectionPool(host='www.pjm.com', port=443): Max retries exceeded with url: /pjmfiles/directory/etariff/FercOrders/9256/20261021-er26-3638-000%20.pdf (Caused by NameResolutionError(\"HTTPSConnection(host='www.pjm.com', port=443): Failed to resolve 'www.pjm.com' ([Errno 8] nodename nor servname provided, or not known)\"))"
+    },
+    {
+      "key": "ceg",
+      "url": "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html",
+      "retrievedAtUtc": "2026-10-23T13:00:55.559523+00:00",
+      "httpStatus": 200,
+      "sha256": "ed1cc3ae7a6e36d99f1acd84b7ad13b527668756e9baca050d18b15505ee6d5a",
+      "textFile": "/tmp/ai-chain-20261023-followup/scan-originals/ceg.txt",
+      "characters": 10207
+    }
+  ],
+  "additionalReads": [
+    {
+      "key": "wdcdeck",
+      "url": "https://investor.wdc.com/static-files/0c54ec27-0e0d-46b1-a56b-2c72b02815ff",
+      "method": "web.run original PDF linked by issuer",
+      "date": "2026-10-22",
+      "readAt": "2026-10-23",
+      "evidence": "第5页近线223/非近线25/合计248EB；第6/10页OCF1604、净PP&E227、FCF1377百万USD；正文GAAP毛利57.8%，非58.1% non-GAAP"
+    },
+    {
+      "key": "tsmc-transcript",
+      "url": "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+      "method": "web.run official-hosted LSEG transcript",
+      "eventDate": "2026-10-15",
+      "readAt": "2026-10-23",
+      "evidence": "第12—13页管理层5x生产主张及9x/14x/CoPoS计划，未给同工况数值良率/实际月产能"
+    },
+    {
+      "key": "eia860m",
+      "url": "https://www.eia.gov/electricity/data/eia860m/",
+      "method": "web.run official directory",
+      "readAt": "2026-10-23",
+      "evidence": "读取时目录仍最新August2026，Release09-24/Next10-23；未取September，不编造机组新月"
+    },
+    {
+      "key": "alphabet-t7",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+      "method": "web.run original SEC find",
+      "readAt": "2026-10-23",
+      "evidence": "Intersect03-10收购/VIE主受益人并表原文重核；历史触发，不是新季"
+    },
+    {
+      "key": "oracle-prepay",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+      "method": "web.run original SEC find",
+      "readAt": "2026-10-23",
+      "evidence": "附注客户预付融资成分11.4bn含于OCF、递延履约确认；原FY27Q1非新期，不等收入总净额法改变"
+    }
+  ],
+  "previousSourceRetrieval": "10-21的519URL/402可用/117未取为旧轮通道统计，本轮未重复全量抓取",
+  "caution": "搜索摘要用于发现/排除线索，采用数字以正文/原表为准；没有结果或受限不表示没有新披露。"
+}

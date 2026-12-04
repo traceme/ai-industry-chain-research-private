@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/CEG/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "CEG现金分类、Calpine并购与交割核验",
+        "121,778",
+        "24,003",
+        "Brazos Valley"
+      ],
+      "sha256": "bd5aaee8d9086fd8fea1e0138de35e5941b013f330b355bf9e5bf02bff81959d"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "CEG现金、并购与Brazos交割"
+      ],
+      "sha256": "d220224bc3a237e5cf8fc32606630fd60d1f4c703f566ad34db092c2004ebfc8"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十九批：CEG现金、并购与Brazos交割"
+      ],
+      "sha256": "12a4210132bd2f9f3e4240c7b978f0ebb1b810210f769d6545323ecb87ce9c9b"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "a6b7a53e044c7f955a6bc38f8381297ec09d1f36cd6724f461866d1e4d1e1bd3"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "33030a866fa8e07242d09797d1786b6bf9bf0f2d7066c5b54ee626ba8666fc26"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "b02d1a317e8370a540b2af761687c20471ec0113becc37223ede013fb31ae20a"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十九批"
+      ],
+      "sha256": "77310e8ed6b81c777c70c47efef3b332448737745286c88a1a284933bf4cf61b"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    }
+  ]
+}

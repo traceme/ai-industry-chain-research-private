@@ -1,0 +1,1844 @@
+{
+  "asOf": "2026-10-16",
+  "units": "百万美元；实际股数另标；CAP年",
+  "sources": {
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch51-annual-jina.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/avgo-20251102.htm",
+      "publicationDate": "2025-12-18",
+      "accessDate": "2026-10-16",
+      "sha256": "1dc1c5b32e95eb750db471707851b22607bacac42ccfea011697d87d3ba41f14",
+      "nature": "发行人/监管一手；同源镜像不计独立客户证据"
+    },
+    "annualIndex": {
+      "path": "/tmp/ai-chain-p13-20261015/batch51-annual-index.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000121/0001730168-25-000121-index.htm",
+      "publicationDate": "2025-12-18",
+      "accessDate": "2026-10-16",
+      "sha256": "9bb1f631f224ac4167f4961035664dfa064eddee128fe87d8e40e3b1b4ca97b8",
+      "nature": "发行人/监管一手；同源镜像不计独立客户证据"
+    },
+    "q3": {
+      "path": "/tmp/ai-chain-p13-20261015/batch51-q3-jina.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+      "publicationDate": "2026-09-10",
+      "accessDate": "2026-10-16",
+      "sha256": "11ce075dbe2fc9410766f0bbb88bfa7c84a93b81f4757a6275a59dcbbd529819",
+      "nature": "发行人/监管一手；同源镜像不计独立客户证据"
+    },
+    "q3PriorCapture": {
+      "path": "/tmp/ai-chain-p13-20261015/batch42-avgo-q3.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+      "publicationDate": "2026-09-10",
+      "accessDate": "2026-10-16",
+      "sha256": "76f2b82ee61b7225dbe27a34f8f7b553eef69b188c6ecbe4286d7dd77f3e5d61",
+      "nature": "发行人/监管一手；同源镜像不计独立客户证据"
+    },
+    "q3Index": {
+      "path": "/tmp/ai-chain-p13-20261015/batch51-q3-index.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/0001730168-26-000080-index.htm",
+      "publicationDate": "2026-09-10",
+      "accessDate": "2026-10-16",
+      "sha256": "0408e2bcaf177c8e5fafb557ed61687baffa5331792296b5c2ba1f1098d61733",
+      "nature": "发行人/监管一手；同源镜像不计独立客户证据"
+    },
+    "q2": {
+      "path": "/tmp/ai-chain-p13-20261015/batch51-q2-jina.txt",
+      "url": "https://investors.broadcom.com/static-files/f6369ec9-58c2-4697-9ad9-be2ae658352b",
+      "publicationDate": "2026-06-09",
+      "accessDate": "2026-10-16",
+      "sha256": "a28ff80abbf94d529395e074a075921b38f1c3a30891649580b29473cacce995",
+      "nature": "发行人/监管一手；同源镜像不计独立客户证据"
+    },
+    "market": {
+      "path": "/tmp/ai-chain-p13-20261015/batch51-market-index-web.json",
+      "url": "https://stockanalysis.com/stocks/avgo/statistics/",
+      "publicationDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "sha256": "faa51d3be295daf326d638fe4e9feffc2f1bb866c9f02984bca80207f64ceafc",
+      "nature": "报价/共识"
+    },
+    "forecast": {
+      "path": "/tmp/ai-chain-p13-20261015/batch51-market-index-web.json",
+      "url": "https://stockanalysis.com/stocks/avgo/forecast/",
+      "publicationDate": "2026-10-02",
+      "accessDate": "2026-10-16",
+      "sha256": "faa51d3be295daf326d638fe4e9feffc2f1bb866c9f02984bca80207f64ceafc",
+      "nature": "报价/共识"
+    },
+    "q1Release": {
+      "path": "/tmp/ai-chain-p13-20261015/avgo-first.txt",
+      "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-first-quarter-fiscal-year-2026-financial",
+      "publicationDate": "2026-03-04",
+      "accessDate": "2026-10-15",
+      "recheckedDate": "2026-10-16",
+      "sha256": "de9b3588a2f2697143a6664dd96c896e94c09476e538187e3ab3bcca8c1d09ef",
+      "nature": "发行人一手；此前保存正文，本批复用核对"
+    }
+  },
+  "rawCash": {
+    "annual": {
+      "netIncome": {
+        "text": "Net income\t\t$\t23,126 \t\t\t$\t5,895 \t\t\t$\t14,082 \t",
+        "raw": [
+          "23,126",
+          "5,895",
+          "14,082"
+        ],
+        "values": [
+          23126,
+          5895,
+          14082
+        ]
+      },
+      "amort": {
+        "text": "Amortization of intangible and right-of-use assets\t\t8,201 \t\t\t9,417 \t\t\t3,333 \t",
+        "raw": [
+          "8,201",
+          "9,417",
+          "3,333"
+        ],
+        "values": [
+          8201,
+          9417,
+          3333
+        ]
+      },
+      "depreciation": {
+        "text": "Depreciation\t\t574 \t\t\t593 \t\t\t502 \t",
+        "raw": [
+          "574",
+          "593",
+          "502"
+        ],
+        "values": [
+          574,
+          593,
+          502
+        ]
+      },
+      "sbc": {
+        "text": "Stock-based compensation\t\t7,568 \t\t\t5,741 \t\t\t2,171 \t",
+        "raw": [
+          "7,568",
+          "5,741",
+          "2,171"
+        ],
+        "values": [
+          7568,
+          5741,
+          2171
+        ]
+      },
+      "deferredTax": {
+        "text": "Deferred taxes and other non-cash taxes\t\t(4,008)\t\t\t1,965 \t\t\t(501)\t",
+        "raw": [
+          "(4,008)",
+          "1,965",
+          "(501)"
+        ],
+        "values": [
+          -4008,
+          1965,
+          -501
+        ]
+      },
+      "debtLoss": {
+        "text": "Loss on debt extinguishment\t\t138 \t\t\t157 \t\t\t— \t",
+        "raw": [
+          "138",
+          "157",
+          "—"
+        ],
+        "values": [
+          138,
+          157,
+          null
+        ]
+      },
+      "noncashInterest": {
+        "text": "Non-cash interest expense\t\t344 \t\t\t427 \t\t\t132 \t",
+        "raw": [
+          "344",
+          "427",
+          "132"
+        ],
+        "values": [
+          344,
+          427,
+          132
+        ]
+      },
+      "receivables": {
+        "text": "Trade accounts receivable, net\t\t(2,717)\t\t\t2,327 \t\t\t(187)\t",
+        "raw": [
+          "(2,717)",
+          "2,327",
+          "(187)"
+        ],
+        "values": [
+          -2717,
+          2327,
+          -187
+        ]
+      },
+      "inventory": {
+        "text": "Inventory\t\t(510)\t\t\t150 \t\t\t27 \t",
+        "raw": [
+          "(510)",
+          "150",
+          "27"
+        ],
+        "values": [
+          -510,
+          150,
+          27
+        ]
+      },
+      "payables": {
+        "text": "Accounts payable\t\t(118)\t\t\t121 \t\t\t209 \t",
+        "raw": [
+          "(118)",
+          "121",
+          "209"
+        ],
+        "values": [
+          -118,
+          121,
+          209
+        ]
+      },
+      "employee": {
+        "text": "Employee compensation and benefits\t\t300 \t\t\t78 \t\t\t(279)\t",
+        "raw": [
+          "300",
+          "78",
+          "(279)"
+        ],
+        "values": [
+          300,
+          78,
+          -279
+        ]
+      },
+      "otherCurrent": {
+        "text": "Other current assets and current liabilities\t\t(1,837)\t\t\t(5,323)\t\t\t(628)\t",
+        "raw": [
+          "(1,837)",
+          "(5,323)",
+          "(628)"
+        ],
+        "values": [
+          -1837,
+          -5323,
+          -628
+        ]
+      },
+      "otherLong": {
+        "text": "Other long-term assets and long-term liabilities\t\t(3,618)\t\t\t(1,990)\t\t\t(785)\t",
+        "raw": [
+          "(3,618)",
+          "(1,990)",
+          "(785)"
+        ],
+        "values": [
+          -3618,
+          -1990,
+          -785
+        ]
+      },
+      "ocf": {
+        "text": "Net cash provided by operating activities\t\t27,537 \t\t\t19,962 \t\t\t18,085 \t",
+        "raw": [
+          "27,537",
+          "19,962",
+          "18,085"
+        ],
+        "values": [
+          27537,
+          19962,
+          18085
+        ]
+      },
+      "capex": {
+        "text": "Purchases of property, plant and equipment\t\t(623)\t\t\t(548)\t\t\t(452)\t",
+        "raw": [
+          "(623)",
+          "(548)",
+          "(452)"
+        ],
+        "values": [
+          -623,
+          -548,
+          -452
+        ]
+      },
+      "investmentPurchases": {
+        "text": "Purchases of investments\t\t(597)\t\t\t(175)\t\t\t(346)\t",
+        "raw": [
+          "(597)",
+          "(175)",
+          "(346)"
+        ],
+        "values": [
+          -597,
+          -175,
+          -346
+        ]
+      },
+      "investmentSales": {
+        "text": "Sales of investments\t\t248 \t\t\t156 \t\t\t228 \t",
+        "raw": [
+          "248",
+          "156",
+          "228"
+        ],
+        "values": [
+          248,
+          156,
+          228
+        ]
+      },
+      "invest": {
+        "text": "Net cash used in investing activities\t\t(580)\t\t\t(23,070)\t\t\t(689)\t",
+        "raw": [
+          "(580)",
+          "(23,070)",
+          "(689)"
+        ],
+        "values": [
+          -580,
+          -23070,
+          -689
+        ]
+      },
+      "borrowings": {
+        "text": "Proceeds from long-term borrowings\t\t15,666 \t\t\t39,954 \t\t\t— \t",
+        "raw": [
+          "15,666",
+          "39,954",
+          "—"
+        ],
+        "values": [
+          15666,
+          39954,
+          null
+        ]
+      },
+      "debtPayments": {
+        "text": "Payments on debt obligations\t\t(18,478)\t\t\t(19,608)\t\t\t(403)\t",
+        "raw": [
+          "(18,478)",
+          "(19,608)",
+          "(403)"
+        ],
+        "values": [
+          -18478,
+          -19608,
+          -403
+        ]
+      },
+      "dividends": {
+        "text": "Payments of dividends\t\t(11,142)\t\t\t(9,814)\t\t\t(7,645)\t",
+        "raw": [
+          "(11,142)",
+          "(9,814)",
+          "(7,645)"
+        ],
+        "values": [
+          -11142,
+          -9814,
+          -7645
+        ]
+      },
+      "buybacks": {
+        "text": "Repurchases of common stock - repurchase program\t\t(2,450)\t\t\t(7,176)\t\t\t(5,824)\t",
+        "raw": [
+          "(2,450)",
+          "(7,176)",
+          "(5,824)"
+        ],
+        "values": [
+          -2450,
+          -7176,
+          -5824
+        ]
+      },
+      "withholding": {
+        "text": "Shares repurchased for tax withholdings on vesting of equity awards\t\t(3,860)\t\t\t(5,216)\t\t\t(1,861)\t",
+        "raw": [
+          "(3,860)",
+          "(5,216)",
+          "(1,861)"
+        ],
+        "values": [
+          -3860,
+          -5216,
+          -1861
+        ]
+      },
+      "issuance": {
+        "text": "Issuance of common stock\t\t221 \t\t\t190 \t\t\t122 \t",
+        "raw": [
+          "221",
+          "190",
+          "122"
+        ],
+        "values": [
+          221,
+          190,
+          122
+        ]
+      },
+      "finance": {
+        "text": "Net cash used in financing activities\t\t(20,127)\t\t\t(1,733)\t\t\t(15,623)\t",
+        "raw": [
+          "(20,127)",
+          "(1,733)",
+          "(15,623)"
+        ],
+        "values": [
+          -20127,
+          -1733,
+          -15623
+        ]
+      },
+      "cashChange": {
+        "text": "Net change in cash and cash equivalents\t\t6,830 \t\t\t(4,841)\t\t\t1,773 \t",
+        "raw": [
+          "6,830",
+          "(4,841)",
+          "1,773"
+        ],
+        "values": [
+          6830,
+          -4841,
+          1773
+        ]
+      },
+      "begin": {
+        "text": "Cash and cash equivalents at beginning of period\t\t9,348 \t\t\t14,189 \t\t\t12,416 \t",
+        "raw": [
+          "9,348",
+          "14,189",
+          "12,416"
+        ],
+        "values": [
+          9348,
+          14189,
+          12416
+        ]
+      },
+      "end": {
+        "text": "Cash and cash equivalents at end of period\t\t$\t16,178 \t\t\t$\t9,348 \t\t\t$\t14,189 \t",
+        "raw": [
+          "16,178",
+          "9,348",
+          "14,189"
+        ],
+        "values": [
+          16178,
+          9348,
+          14189
+        ]
+      },
+      "interestPaid": {
+        "text": "Cash paid for interest\t\t$\t2,672 \t\t\t$\t3,250 \t\t\t$\t1,503 \t",
+        "raw": [
+          "2,672",
+          "3,250",
+          "1,503"
+        ],
+        "values": [
+          2672,
+          3250,
+          1503
+        ]
+      },
+      "taxPaid": {
+        "text": "Cash paid for income taxes\t\t$\t2,589 \t\t\t$\t3,155 \t\t\t$\t1,782 \t",
+        "raw": [
+          "2,589",
+          "3,155",
+          "1,782"
+        ],
+        "values": [
+          2589,
+          3155,
+          1782
+        ]
+      }
+    },
+    "q3": {
+      "netIncome": {
+        "text": "Net income\t\t$\t29,747 \t\t\t$\t14,608 \t",
+        "raw": [
+          "29,747",
+          "14,608"
+        ],
+        "values": [
+          29747,
+          14608
+        ]
+      },
+      "amort": {
+        "text": "Amortization of intangible and right-of-use assets\t\t6,047 \t\t\t6,116 \t",
+        "raw": [
+          "6,047",
+          "6,116"
+        ],
+        "values": [
+          6047,
+          6116
+        ]
+      },
+      "depreciation": {
+        "text": "Depreciation\t\t484 \t\t\t426 \t",
+        "raw": [
+          "484",
+          "426"
+        ],
+        "values": [
+          484,
+          426
+        ]
+      },
+      "sbc": {
+        "text": "Stock-based compensation\t\t6,287 \t\t\t5,373 \t",
+        "raw": [
+          "6,287",
+          "5,373"
+        ],
+        "values": [
+          6287,
+          5373
+        ]
+      },
+      "deferredTax": {
+        "text": "Deferred taxes and other non-cash taxes\t\t(1,051)\t\t\t(983)\t",
+        "raw": [
+          "(1,051)",
+          "(983)"
+        ],
+        "values": [
+          -1051,
+          -983
+        ]
+      },
+      "debtLoss": {
+        "text": "Loss on debt extinguishment\t\t161 \t\t\t118 \t",
+        "raw": [
+          "161",
+          "118"
+        ],
+        "values": [
+          161,
+          118
+        ]
+      },
+      "noncashInterest": {
+        "text": "Non-cash interest expense\t\t204 \t\t\t273 \t",
+        "raw": [
+          "204",
+          "273"
+        ],
+        "values": [
+          204,
+          273
+        ]
+      },
+      "receivables": {
+        "text": "Trade accounts receivable, net\t\t(6,544)\t\t\t(2,066)\t",
+        "raw": [
+          "(6,544)",
+          "(2,066)"
+        ],
+        "values": [
+          -6544,
+          -2066
+        ]
+      },
+      "inventory": {
+        "text": "Inventory\t\t(2,253)\t\t\t(420)\t",
+        "raw": [
+          "(2,253)",
+          "(420)"
+        ],
+        "values": [
+          -2253,
+          -420
+        ]
+      },
+      "payables": {
+        "text": "Accounts payable\t\t2,313 \t\t\t(236)\t",
+        "raw": [
+          "2,313",
+          "(236)"
+        ],
+        "values": [
+          2313,
+          -236
+        ]
+      },
+      "employee": {
+        "text": "Employee compensation and benefits\t\t(619)\t\t\t(110)\t",
+        "raw": [
+          "(619)",
+          "(110)"
+        ],
+        "values": [
+          -619,
+          -110
+        ]
+      },
+      "otherCurrent": {
+        "text": "Other current assets and current liabilities\t\t(2,893)\t\t\t(1,028)\t",
+        "raw": [
+          "(2,893)",
+          "(1,028)"
+        ],
+        "values": [
+          -2893,
+          -1028
+        ]
+      },
+      "otherLong": {
+        "text": "Other long-term assets and long-term liabilities\t\t1,036 \t\t\t(2,295)\t",
+        "raw": [
+          "1,036",
+          "(2,295)"
+        ],
+        "values": [
+          1036,
+          -2295
+        ]
+      },
+      "ocf": {
+        "text": "Net cash provided by operating activities\t\t32,950 \t\t\t19,834 \t",
+        "raw": [
+          "32,950",
+          "19,834"
+        ],
+        "values": [
+          32950,
+          19834
+        ]
+      },
+      "capex": {
+        "text": "Purchases of property, plant and equipment\t\t(1,013)\t\t\t(386)\t",
+        "raw": [
+          "(1,013)",
+          "(386)"
+        ],
+        "values": [
+          -1013,
+          -386
+        ]
+      },
+      "investmentPurchases": {
+        "text": "Purchases of investments\t\t(756)\t\t\t(261)\t",
+        "raw": [
+          "(756)",
+          "(261)"
+        ],
+        "values": [
+          -756,
+          -261
+        ]
+      },
+      "investmentSales": {
+        "text": "Sales of investments\t\t320 \t\t\t147 \t",
+        "raw": [
+          "320",
+          "147"
+        ],
+        "values": [
+          320,
+          147
+        ]
+      },
+      "invest": {
+        "text": "Net cash used in investing activities\t\t(1,436)\t\t\t(213)\t",
+        "raw": [
+          "(1,436)",
+          "(213)"
+        ],
+        "values": [
+          -1436,
+          -213
+        ]
+      },
+      "borrowings": {
+        "text": "Proceeds from long-term borrowings\t\t4,474 \t\t\t10,695 \t",
+        "raw": [
+          "4,474",
+          "10,695"
+        ],
+        "values": [
+          4474,
+          10695
+        ]
+      },
+      "debtPayments": {
+        "text": "Payments on debt obligations\t\t(10,528)\t\t\t(14,840)\t",
+        "raw": [
+          "(10,528)",
+          "(14,840)"
+        ],
+        "values": [
+          -10528,
+          -14840
+        ]
+      },
+      "dividends": {
+        "text": "Payments of dividends\t\t(9,281)\t\t\t(8,345)\t",
+        "raw": [
+          "(9,281)",
+          "(8,345)"
+        ],
+        "values": [
+          -9281,
+          -8345
+        ]
+      },
+      "buybacks": {
+        "text": "Repurchases of common stock - repurchase program\t\t(8,450)\t\t\t(2,450)\t",
+        "raw": [
+          "(8,450)",
+          "(2,450)"
+        ],
+        "values": [
+          -8450,
+          -2450
+        ]
+      },
+      "withholding": {
+        "text": "Shares repurchased for tax withholdings on vesting of equity awards\t\t— \t\t\t(3,860)\t",
+        "raw": [
+          "—",
+          "(3,860)"
+        ],
+        "values": [
+          null,
+          -3860
+        ]
+      },
+      "issuance": {
+        "text": "Issuance of common stock\t\t113 \t\t\t118 \t",
+        "raw": [
+          "113",
+          "118"
+        ],
+        "values": [
+          113,
+          118
+        ]
+      },
+      "finance": {
+        "text": "Net cash used in financing activities\t\t(23,717)\t\t\t(18,251)\t",
+        "raw": [
+          "(23,717)",
+          "(18,251)"
+        ],
+        "values": [
+          -23717,
+          -18251
+        ]
+      },
+      "cashChange": {
+        "text": "Net change in cash and cash equivalents\t\t7,797 \t\t\t1,370 \t",
+        "raw": [
+          "7,797",
+          "1,370"
+        ],
+        "values": [
+          7797,
+          1370
+        ]
+      },
+      "begin": {
+        "text": "Cash and cash equivalents at beginning of period\t\t16,178 \t\t\t9,348 \t",
+        "raw": [
+          "16,178",
+          "9,348"
+        ],
+        "values": [
+          16178,
+          9348
+        ]
+      },
+      "end": {
+        "text": "Cash and cash equivalents at end of period\t\t$\t23,975 \t\t\t$\t10,718 \t",
+        "raw": [
+          "23,975",
+          "10,718"
+        ],
+        "values": [
+          23975,
+          10718
+        ]
+      },
+      "interestPaid": {
+        "text": "Cash paid for interest\t\t$\t674 \t\t\t$\t602 \t\t\t$\t1,988 \t\t\t$\t1,973 \t",
+        "raw": [
+          "674",
+          "602",
+          "1,988",
+          "1,973"
+        ],
+        "values": [
+          674,
+          602,
+          1988,
+          1973
+        ]
+      },
+      "taxPaid": {
+        "text": "Cash paid for income taxes\t\t$\t347 \t\t\t$\t822 \t\t\t$\t2,228 \t\t\t$\t1,834 \t",
+        "raw": [
+          "347",
+          "822",
+          "2,228",
+          "1,834"
+        ],
+        "values": [
+          347,
+          822,
+          2228,
+          1834
+        ]
+      }
+    },
+    "q2": {
+      "netIncome": {
+        "text": "Net income  $ 16,659  $ 10,468 ",
+        "raw": [
+          "16,659",
+          "10,468"
+        ],
+        "values": [
+          16659,
+          10468
+        ]
+      },
+      "amort": {
+        "text": "Amortization of intangible and right-of-use assets  4,005  4,056 ",
+        "raw": [
+          "4,005",
+          "4,056"
+        ],
+        "values": [
+          4005,
+          4056
+        ]
+      },
+      "depreciation": {
+        "text": "Depreciation  313  284 ",
+        "raw": [
+          "313",
+          "284"
+        ],
+        "values": [
+          313,
+          284
+        ]
+      },
+      "sbc": {
+        "text": "Stock-based compensation  4,268  3,051 ",
+        "raw": [
+          "4,268",
+          "3,051"
+        ],
+        "values": [
+          4268,
+          3051
+        ]
+      },
+      "deferredTax": {
+        "text": "Deferred taxes and other non-cash taxes  (1,058)  (1,267) ",
+        "raw": [
+          "(1,058)",
+          "(1,267)"
+        ],
+        "values": [
+          -1058,
+          -1267
+        ]
+      },
+      "debtLoss": {
+        "text": "Loss on debt extinguishment  86  65 ",
+        "raw": [
+          "86",
+          "65"
+        ],
+        "values": [
+          86,
+          65
+        ]
+      },
+      "noncashInterest": {
+        "text": "Non-cash interest expense  139  191 ",
+        "raw": [
+          "139",
+          "191"
+        ],
+        "values": [
+          139,
+          191
+        ]
+      },
+      "receivables": {
+        "text": "Trade accounts receivable, net  (3,685)  (1,129) ",
+        "raw": [
+          "(3,685)",
+          "(1,129)"
+        ],
+        "values": [
+          -3685,
+          -1129
+        ]
+      },
+      "inventory": {
+        "text": "Inventory  (2,058)  (257) ",
+        "raw": [
+          "(2,058)",
+          "(257)"
+        ],
+        "values": [
+          -2058,
+          -257
+        ]
+      },
+      "payables": {
+        "text": "Accounts payable  683  (372) ",
+        "raw": [
+          "683",
+          "(372)"
+        ],
+        "values": [
+          683,
+          -372
+        ]
+      },
+      "employee": {
+        "text": "Employee compensation and benefits  (991)  (621) ",
+        "raw": [
+          "(991)",
+          "(621)"
+        ],
+        "values": [
+          -991,
+          -621
+        ]
+      },
+      "otherCurrent": {
+        "text": "Other current assets and current liabilities  (218)  (29) ",
+        "raw": [
+          "(218)",
+          "(29)"
+        ],
+        "values": [
+          -218,
+          -29
+        ]
+      },
+      "otherLong": {
+        "text": "Other long-term assets and long-term liabilities  592  (1,853) ",
+        "raw": [
+          "592",
+          "(1,853)"
+        ],
+        "values": [
+          592,
+          -1853
+        ]
+      },
+      "ocf": {
+        "text": "Net cash provided by operating activities  18,753  12,668 ",
+        "raw": [
+          "18,753",
+          "12,668"
+        ],
+        "values": [
+          18753,
+          12668
+        ]
+      },
+      "capex": {
+        "text": "Purchases of property, plant and equipment  (481)  (244) ",
+        "raw": [
+          "(481)",
+          "(244)"
+        ],
+        "values": [
+          -481,
+          -244
+        ]
+      },
+      "investmentPurchases": {
+        "text": "Purchases of investments  (137)  (162) ",
+        "raw": [
+          "(137)",
+          "(162)"
+        ],
+        "values": [
+          -137,
+          -162
+        ]
+      },
+      "investmentSales": {
+        "text": "Sales of investments  283  96 ",
+        "raw": [
+          "283",
+          "96"
+        ],
+        "values": [
+          283,
+          96
+        ]
+      },
+      "invest": {
+        "text": "Net cash used in investing activities  (323)  (307) ",
+        "raw": [
+          "(323)",
+          "(307)"
+        ],
+        "values": [
+          -323,
+          -307
+        ]
+      },
+      "borrowings": {
+        "text": "Proceeds from long-term borrowings  4,474  3,735 ",
+        "raw": [
+          "4,474",
+          "3,735"
+        ],
+        "values": [
+          4474,
+          3735
+        ]
+      },
+      "debtPayments": {
+        "text": "Payments on debt obligations  (4,900)  (8,090) ",
+        "raw": [
+          "(4,900)",
+          "(8,090)"
+        ],
+        "values": [
+          -4900,
+          -8090
+        ]
+      },
+      "dividends": {
+        "text": "Payments of dividends  (6,178)  (5,559) ",
+        "raw": [
+          "(6,178)",
+          "(5,559)"
+        ],
+        "values": [
+          -6178,
+          -5559
+        ]
+      },
+      "buybacks": {
+        "text": "Repurchases of common stock - repurchase program  (8,450)  (2,450) ",
+        "raw": [
+          "(8,450)",
+          "(2,450)"
+        ],
+        "values": [
+          -8450,
+          -2450
+        ]
+      },
+      "withholding": {
+        "text": "Shares repurchased for tax withholdings on vesting of equity awards  — (3,802) ",
+        "raw": [
+          "—",
+          "(3,802)"
+        ],
+        "values": [
+          null,
+          -3802
+        ]
+      },
+      "issuance": {
+        "text": "Issuance of common stock  113  118 ",
+        "raw": [
+          "113",
+          "118"
+        ],
+        "values": [
+          113,
+          118
+        ]
+      },
+      "finance": {
+        "text": "Net cash used in financing activities  (14,980)  (12,237) ",
+        "raw": [
+          "(14,980)",
+          "(12,237)"
+        ],
+        "values": [
+          -14980,
+          -12237
+        ]
+      },
+      "cashChange": {
+        "text": "Net change in cash and cash equivalents  3,450  124 ",
+        "raw": [
+          "3,450",
+          "124"
+        ],
+        "values": [
+          3450,
+          124
+        ]
+      },
+      "begin": {
+        "text": "Cash and cash equivalents at beginning of period  16,178  9,348 ",
+        "raw": [
+          "16,178",
+          "9,348"
+        ],
+        "values": [
+          16178,
+          9348
+        ]
+      },
+      "end": {
+        "text": "Cash and cash equivalents at end of period  $ 19,628  $ 9,472 ",
+        "raw": [
+          "19,628",
+          "9,472"
+        ],
+        "values": [
+          19628,
+          9472
+        ]
+      },
+      "interestPaid": {
+        "text": "Cash paid for interest  $ 695  $ 700  $ 1,314  $ 1,371 ",
+        "raw": [
+          "695",
+          "700",
+          "1,314",
+          "1,371"
+        ],
+        "values": [
+          695,
+          700,
+          1314,
+          1371
+        ]
+      },
+      "taxPaid": {
+        "text": "Cash paid for income taxes  $ 1,099  $ 608  $ 1,881  $ 1,012 ",
+        "raw": [
+          "1,099",
+          "608",
+          "1,881",
+          "1,012"
+        ],
+        "values": [
+          1099,
+          608,
+          1881,
+          1012
+        ]
+      }
+    }
+  },
+  "periods": {
+    "FY2025": {
+      "netIncome": 23126,
+      "amort": 8201,
+      "depreciation": 574,
+      "sbc": 7568,
+      "deferredTax": -4008,
+      "debtLoss": 138,
+      "noncashInterest": 344,
+      "receivables": -2717,
+      "inventory": -510,
+      "payables": -118,
+      "employee": 300,
+      "otherCurrent": -1837,
+      "otherLong": -3618,
+      "ocf": 27537,
+      "capex": -623,
+      "investmentPurchases": -597,
+      "investmentSales": 248,
+      "invest": -580,
+      "borrowings": 15666,
+      "debtPayments": -18478,
+      "dividends": -11142,
+      "buybacks": -2450,
+      "withholding": -3860,
+      "issuance": 221,
+      "finance": -20127,
+      "cashChange": 6830,
+      "begin": 9348,
+      "end": 16178,
+      "interestPaid": 2672,
+      "taxPaid": 2589,
+      "fcf": 26914,
+      "workingCapital": -8500
+    },
+    "FY2024": {
+      "netIncome": 5895,
+      "amort": 9417,
+      "depreciation": 593,
+      "sbc": 5741,
+      "deferredTax": 1965,
+      "debtLoss": 157,
+      "noncashInterest": 427,
+      "receivables": 2327,
+      "inventory": 150,
+      "payables": 121,
+      "employee": 78,
+      "otherCurrent": -5323,
+      "otherLong": -1990,
+      "ocf": 19962,
+      "capex": -548,
+      "investmentPurchases": -175,
+      "investmentSales": 156,
+      "invest": -23070,
+      "borrowings": 39954,
+      "debtPayments": -19608,
+      "dividends": -9814,
+      "buybacks": -7176,
+      "withholding": -5216,
+      "issuance": 190,
+      "finance": -1733,
+      "cashChange": -4841,
+      "begin": 14189,
+      "end": 9348,
+      "interestPaid": 3250,
+      "taxPaid": 3155,
+      "fcf": 19414,
+      "workingCapital": -4637
+    },
+    "FY2023": {
+      "netIncome": 14082,
+      "amort": 3333,
+      "depreciation": 502,
+      "sbc": 2171,
+      "deferredTax": -501,
+      "debtLoss": null,
+      "noncashInterest": 132,
+      "receivables": -187,
+      "inventory": 27,
+      "payables": 209,
+      "employee": -279,
+      "otherCurrent": -628,
+      "otherLong": -785,
+      "ocf": 18085,
+      "capex": -452,
+      "investmentPurchases": -346,
+      "investmentSales": 228,
+      "invest": -689,
+      "borrowings": null,
+      "debtPayments": -403,
+      "dividends": -7645,
+      "buybacks": -5824,
+      "withholding": -1861,
+      "issuance": 122,
+      "finance": -15623,
+      "cashChange": 1773,
+      "begin": 12416,
+      "end": 14189,
+      "interestPaid": 1503,
+      "taxPaid": 1782,
+      "fcf": 17633,
+      "workingCapital": -1643
+    },
+    "YTD2026Q3": {
+      "netIncome": 29747,
+      "amort": 6047,
+      "depreciation": 484,
+      "sbc": 6287,
+      "deferredTax": -1051,
+      "debtLoss": 161,
+      "noncashInterest": 204,
+      "receivables": -6544,
+      "inventory": -2253,
+      "payables": 2313,
+      "employee": -619,
+      "otherCurrent": -2893,
+      "otherLong": 1036,
+      "ocf": 32950,
+      "capex": -1013,
+      "investmentPurchases": -756,
+      "investmentSales": 320,
+      "invest": -1436,
+      "borrowings": 4474,
+      "debtPayments": -10528,
+      "dividends": -9281,
+      "buybacks": -8450,
+      "withholding": null,
+      "issuance": 113,
+      "finance": -23717,
+      "cashChange": 7797,
+      "begin": 16178,
+      "end": 23975,
+      "interestPaid": 1988,
+      "taxPaid": 2228,
+      "fcf": 31937,
+      "workingCapital": -8960
+    },
+    "YTD2025Q3": {
+      "netIncome": 14608,
+      "amort": 6116,
+      "depreciation": 426,
+      "sbc": 5373,
+      "deferredTax": -983,
+      "debtLoss": 118,
+      "noncashInterest": 273,
+      "receivables": -2066,
+      "inventory": -420,
+      "payables": -236,
+      "employee": -110,
+      "otherCurrent": -1028,
+      "otherLong": -2295,
+      "ocf": 19834,
+      "capex": -386,
+      "investmentPurchases": -261,
+      "investmentSales": 147,
+      "invest": -213,
+      "borrowings": 10695,
+      "debtPayments": -14840,
+      "dividends": -8345,
+      "buybacks": -2450,
+      "withholding": -3860,
+      "issuance": 118,
+      "finance": -18251,
+      "cashChange": 1370,
+      "begin": 9348,
+      "end": 10718,
+      "interestPaid": 1973,
+      "taxPaid": 1834,
+      "fcf": 19448,
+      "workingCapital": -6155
+    },
+    "H12026": {
+      "netIncome": 16659,
+      "amort": 4005,
+      "depreciation": 313,
+      "sbc": 4268,
+      "deferredTax": -1058,
+      "debtLoss": 86,
+      "noncashInterest": 139,
+      "receivables": -3685,
+      "inventory": -2058,
+      "payables": 683,
+      "employee": -991,
+      "otherCurrent": -218,
+      "otherLong": 592,
+      "ocf": 18753,
+      "capex": -481,
+      "investmentPurchases": -137,
+      "investmentSales": 283,
+      "invest": -323,
+      "borrowings": 4474,
+      "debtPayments": -4900,
+      "dividends": -6178,
+      "buybacks": -8450,
+      "withholding": null,
+      "issuance": 113,
+      "finance": -14980,
+      "cashChange": 3450,
+      "begin": 16178,
+      "end": 19628,
+      "interestPaid": 1314,
+      "taxPaid": 1881,
+      "fcf": 18272,
+      "workingCapital": -5677
+    },
+    "H12025": {
+      "netIncome": 10468,
+      "amort": 4056,
+      "depreciation": 284,
+      "sbc": 3051,
+      "deferredTax": -1267,
+      "debtLoss": 65,
+      "noncashInterest": 191,
+      "receivables": -1129,
+      "inventory": -257,
+      "payables": -372,
+      "employee": -621,
+      "otherCurrent": -29,
+      "otherLong": -1853,
+      "ocf": 12668,
+      "capex": -244,
+      "investmentPurchases": -162,
+      "investmentSales": 96,
+      "invest": -307,
+      "borrowings": 3735,
+      "debtPayments": -8090,
+      "dividends": -5559,
+      "buybacks": -2450,
+      "withholding": -3802,
+      "issuance": 118,
+      "finance": -12237,
+      "cashChange": 124,
+      "begin": 9348,
+      "end": 9472,
+      "interestPaid": 1371,
+      "taxPaid": 1012,
+      "fcf": 12424,
+      "workingCapital": -4261
+    },
+    "Q22026": {
+      "interestPaid": 695,
+      "taxPaid": 1099,
+      "ocf": 10493,
+      "capex": -231,
+      "factoredReceivables": 600,
+      "fcf": 10262,
+      "workingCapital": null
+    },
+    "Q32026": {
+      "interestPaid": 674,
+      "taxPaid": 347,
+      "ocf": 14197,
+      "capex": -532,
+      "factoredReceivables": 1600,
+      "fcf": 13665,
+      "workingCapital": null
+    },
+    "Q12026": {
+      "interestPaid": 619,
+      "taxPaid": 782,
+      "ocf": 8260,
+      "capex": -250,
+      "factoredReceivables": 1750,
+      "fcf": 8010,
+      "workingCapital": null
+    },
+    "TTM202608": {
+      "netIncome": 38265,
+      "amort": 8132,
+      "depreciation": 632,
+      "sbc": 8482,
+      "deferredTax": -4076,
+      "debtLoss": 181,
+      "noncashInterest": 275,
+      "receivables": -7195,
+      "inventory": -2343,
+      "payables": 2431,
+      "employee": -209,
+      "otherCurrent": -3702,
+      "otherLong": -287,
+      "ocf": 40653,
+      "capex": -1250,
+      "investmentPurchases": -1092,
+      "investmentSales": 421,
+      "invest": -1803,
+      "borrowings": 9445,
+      "debtPayments": -14166,
+      "dividends": -12078,
+      "buybacks": -8450,
+      "withholding": null,
+      "issuance": 216,
+      "finance": -25593,
+      "cashChange": 13257,
+      "interestPaid": 2687,
+      "taxPaid": 2983,
+      "fcf": 39403,
+      "workingCapital": -11305
+    }
+  },
+  "balance": {
+    "cash": 23975,
+    "timeDeposits": 5050,
+    "moneyMarket": 5251,
+    "treasuryBills": 2987,
+    "debtCurrent": 2252,
+    "debtLong": 57167,
+    "debtBook": 59419,
+    "debtDiscountFees": 1660,
+    "debtPrincipal": 61079,
+    "debtFair": 55990,
+    "leaseCurrentFY25": 144,
+    "leaseLongFY25": 1181,
+    "leaseCashFY25": 277,
+    "newLeaseFY25": 220,
+    "leaseExpenseFY25": 182,
+    "sharesAugust28": 4773629865,
+    "weightedDilutedQ3": 4887,
+    "contractAssets": 11901,
+    "contractAssetsPrior": 8922,
+    "contractLiabilities": 13124,
+    "contractLiabilitiesPrior": 13016,
+    "globalMinimumTaxPayable": 2186,
+    "unrecognizedTax": 1755,
+    "unrecognizedSBC": 18221,
+    "remainingSBCYears": 2.9,
+    "backstopMax": 29000,
+    "conditionalCustomerNotesMax": 42000,
+    "customerNotesIssued": false,
+    "backstopPaid": false
+  },
+  "commitments": {
+    "Q2": {
+      "purchase": [
+        22,
+        55214,
+        72870,
+        4,
+        null,
+        null
+      ],
+      "other": [
+        516,
+        744,
+        763,
+        894,
+        303,
+        885
+      ],
+      "purchaseTotal": 128110,
+      "otherTotal": 4105
+    },
+    "Q3": {
+      "purchase": [
+        1110,
+        52674,
+        72952,
+        85,
+        null,
+        null
+      ],
+      "other": [
+        313,
+        758,
+        778,
+        904,
+        303,
+        885
+      ],
+      "purchaseTotal": 126821,
+      "otherTotal": 3941
+    }
+  },
+  "calculations": {
+    "ttmFactoring": 5700,
+    "ttmFCF": 39403,
+    "ttmInterestPaid": 2687,
+    "ttmTaxPaid": 2983,
+    "ttmSBC": 8482,
+    "ttmOtherIncome": 771,
+    "ttmInterestExpense": 3116,
+    "ttmOperatingIncome": 42814,
+    "ttmPretax": 40469,
+    "ttmTaxExpense": 2204,
+    "ttmNetIncome": 38265,
+    "ttmFCFFProxy": 41275.0,
+    "ttmSBCPressure": 32793.0,
+    "marketCapAugustShares": 1643703.9714154499,
+    "evPrincipal": 1677104,
+    "evBook": 1675444,
+    "evFair": 1672015,
+    "cashOther": 10687,
+    "contractAssetIncrease": 2979,
+    "contractLiabilityIncrease": 108,
+    "fy27And28Purchase": 125626
+  },
+  "cap": [
+    {
+      "scenario": "原模型冻结",
+      "EV": 1757104,
+      "F0": 41275,
+      "g": 0.6413,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.5759335386114577,
+      "repriced": 1757103.9999999995
+    },
+    {
+      "scenario": "原模型冻结",
+      "EV": 1757104,
+      "F0": 41275,
+      "g": 0.6413,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.3584100385028908,
+      "repriced": 1757104.0
+    },
+    {
+      "scenario": "仅更新行情",
+      "EV": 1677104,
+      "F0": 41275,
+      "g": 0.6413,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.4719086867472027,
+      "repriced": 1677103.9999999995
+    },
+    {
+      "scenario": "仅更新行情",
+      "EV": 1677104,
+      "F0": 41275,
+      "g": 0.6413,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.249878828868255,
+      "repriced": 1677103.9999999998
+    },
+    {
+      "scenario": "更新增长共识",
+      "EV": 1677104,
+      "F0": 41275,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.471314199475498,
+      "repriced": 1677104.0000000005
+    },
+    {
+      "scenario": "更新增长共识",
+      "EV": 1677104,
+      "F0": 41275,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.2489458006142686,
+      "repriced": 1677104.0000000002
+    },
+    {
+      "scenario": "账面债务敏感性",
+      "EV": 1675444,
+      "F0": 41275,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.4691078986414883,
+      "repriced": 1675444.0000000005
+    },
+    {
+      "scenario": "账面债务敏感性",
+      "EV": 1675444,
+      "F0": 41275,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.2466440886853554,
+      "repriced": 1675444.0000000005
+    },
+    {
+      "scenario": "期末债务公允价值",
+      "EV": 1672015,
+      "F0": 41275,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.4645439616738807,
+      "repriced": 1672015.0
+    },
+    {
+      "scenario": "期末债务公允价值",
+      "EV": 1672015,
+      "F0": 41275,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.2418828017636185,
+      "repriced": 1672015.0000000005
+    },
+    {
+      "scenario": "未调融资的现金代理",
+      "EV": 1677104,
+      "F0": 39403,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.5748860268239568,
+      "repriced": 1677104.0000000007
+    },
+    {
+      "scenario": "未调融资的现金代理",
+      "EV": 1677104,
+      "F0": 39403,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.357002406553901,
+      "repriced": 1677103.9999999995
+    },
+    {
+      "scenario": "股份支付成本压力",
+      "EV": 1677104,
+      "F0": 32793,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.9875530222521678,
+      "repriced": 1677104.0000000005
+    },
+    {
+      "scenario": "股份支付成本压力",
+      "EV": 1677104,
+      "F0": 32793,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.7876440040639046,
+      "repriced": 1677104.0
+    },
+    {
+      "scenario": "旧中位率冻结",
+      "EV": 1757104,
+      "F0": 45790.585153131025,
+      "g": 0.6413,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.3446119718288285,
+      "repriced": 1757103.9999999998
+    },
+    {
+      "scenario": "旧中位率冻结",
+      "EV": 1757104,
+      "F0": 45790.585153131025,
+      "g": 0.6413,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.1170835799613195,
+      "repriced": 1757104.0000000002
+    },
+    {
+      "scenario": "旧中位率更新",
+      "EV": 1677104,
+      "F0": 45790.585153131025,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 1.2408298589754299,
+      "repriced": 1677104.0
+    },
+    {
+      "scenario": "旧中位率更新",
+      "EV": 1677104,
+      "F0": 45790.585153131025,
+      "g": 0.6416,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 2.0085235539737147,
+      "repriced": 1677103.9999999995
+    }
+  ],
+  "sourceSections": {
+    "annualCF": "Cash flows from operating activities:\t\t \t\t \t\t\nNet income\t\t$\t23,126 \t\t\t$\t5,895 \t\t\t$\t14,082 \t\nAdjustments to reconcile net income to net cash provided by operating activities:\t\t \t\t \t\t\nAmortization of intangible and right-of-use assets\t\t8,201 \t\t\t9,417 \t\t\t3,333 \t\nDepreciation\t\t574 \t\t\t593 \t\t\t502 \t\nStock-based compensation\t\t7,568 \t\t\t5,741 \t\t\t2,171 \t\nDeferred taxes and other non-cash taxes\t\t(4,008)\t\t\t1,965 \t\t\t(501)\t\nLoss on debt extinguishment\t\t138 \t\t\t157 \t\t\t— \t\n\n\nNon-cash interest expense\t\t344 \t\t\t427 \t\t\t132 \t\nOther\t\t94 \t\t\t404 \t\t\t9 \t\nChanges in assets and liabilities, net of acquisitions and disposals:\t\t\t\t\t\t\nTrade accounts receivable, net\t\t(2,717)\t\t\t2,327 \t\t\t(187)\t\nInventory\t\t(510)\t\t\t150 \t\t\t27 \t\nAccounts payable\t\t(118)\t\t\t121 \t\t\t209 \t\nEmployee compensation and benefits\t\t300 \t\t\t78 \t\t\t(279)\t\n\nOther current assets and current liabilities\t\t(1,837)\t\t\t(5,323)\t\t\t(628)\t\nOther long-term assets and long-term liabilities\t\t(3,618)\t\t\t(1,990)\t\t\t(785)\t\nNet cash provided by operating activities\t\t27,537 \t\t\t19,962 \t\t\t18,085 \t\nCash flows from investing activities:\t\t\t\t\t\t\nAcquisitions of businesses, net of cash acquired\t\t— \t\t\t(25,978)\t\t\t(53)\t\n\nProceeds from sales of businesses\n\t\t300 \t\t\t3,485 \t\t\t— \t\nPurchases of property, plant and equipment\t\t(623)\t\t\t(548)\t\t\t(452)\t\n\nPurchases of investments\t\t(597)\t\t\t(175)\t\t\t(346)\t\nSales of investments\t\t248 \t\t\t156 \t\t\t228 \t\nOther\t\t92 \t\t\t(10)\t\t\t(66)\t\nNet cash used in investing activities\t\t(580)\t\t\t(23,070)\t\t\t(689)\t\nCash flows from financing activities:\t\t\t\t\t\t\nProceeds from long-term borrowings\t\t15,666 \t\t\t39,954 \t\t\t— \t\nPayments on debt obligations\t\t(18,478)\t\t\t(19,608)\t\t\t(403)\t\n\nPayments of dividends\t\t(11,142)\t\t\t(9,814)\t\t\t(7,645)\t\nRepurchases of common stock - repurchase program\t\t(2,450)\t\t\t(7,176)\t\t\t(5,824)\t\nShares repurchased for tax withholdings on vesting of equity awards\t\t(3,860)\t\t\t(5,216)\t\t\t(1,861)\t\n\nIssuance of common stock\t\t221 \t\t\t190 \t\t\t122 \t\n\nOther\t\t(84)\t\t\t(63)\t\t\t(12)\t\nNet cash used in financing activities\t\t(20,127)\t\t\t(1,733)\t\t\t(15,623)\t\nNet change in cash and cash equivalents\t\t6,830 \t\t\t(4,841)\t\t\t1,773 \t\nCash and cash equivalents at beginning of period\t\t9,348 \t\t\t14,189 \t\t\t12,416 \t\nCash and cash equivalents at end of period\t\t$\t16,178 \t\t\t$\t9,348 \t\t\t$\t14,189 \t\nSupplemental disclosure of cash flow information:\t\t\t\t\t\t\nCash paid for interest\t\t$\t2,672 \t\t\t$\t3,250 \t\t\t$\t1,503 \t\nCash paid for income taxes\t\t$\t2,589 \t\t\t$\t3,155 \t\t\t$\t1,782 \t\n",
+    "q3CF": "Cash flows from operating activities:\t\t\t\t\nNet income\t\t$\t29,747 \t\t\t$\t14,608 \t\n\n\nAdjustments to reconcile net income to net cash provided by operating activities:\n\t\t\t\t\nAmortization of intangible and right-of-use assets\t\t6,047 \t\t\t6,116 \t\nDepreciation\t\t484 \t\t\t426 \t\nStock-based compensation\t\t6,287 \t\t\t5,373 \t\nDeferred taxes and other non-cash taxes\t\t(1,051)\t\t\t(983)\t\nLoss on debt extinguishment\t\t161 \t\t\t118 \t\n\n\nNon-cash interest expense\t\t204 \t\t\t273 \t\nOther\t\t31 \t\t\t58 \t\nChanges in assets and liabilities, net of acquisitions and disposals:\t\t\t\t\nTrade accounts receivable, net\t\t(6,544)\t\t\t(2,066)\t\nInventory\t\t(2,253)\t\t\t(420)\t\nAccounts payable\t\t2,313 \t\t\t(236)\t\nEmployee compensation and benefits\t\t(619)\t\t\t(110)\t\n\nOther current assets and current liabilities\t\t(2,893)\t\t\t(1,028)\t\nOther long-term assets and long-term liabilities\t\t1,036 \t\t\t(2,295)\t\nNet cash provided by operating activities\t\t32,950 \t\t\t19,834 \t\nCash flows from investing activities:\t\t\t\t\n\nProceeds from sale of business\t\t— \t\t\t300 \t\nPurchases of property, plant and equipment\t\t(1,013)\t\t\t(386)\t\n\nPurchases of investments\t\t(756)\t\t\t(261)\t\nSales of investments\t\t320 \t\t\t147 \t\nOther\t\t13 \t\t\t(13)\t\nNet cash used in investing activities\t\t(1,436)\t\t\t(213)\t\nCash flows from financing activities:\t\t\t\t\nProceeds from long-term borrowings\t\t4,474 \t\t\t10,695 \t\nPayments on debt obligations\t\t(10,528)\t\t\t(14,840)\t\n\nProceeds from commercial paper, net\n\t\t— \t\t\t488 \t\nPayments of dividends\t\t(9,281)\t\t\t(8,345)\t\nRepurchases of common stock - repurchase program\t\t(8,450)\t\t\t(2,450)\t\nShares repurchased for tax withholdings on vesting of equity awards\t\t— \t\t\t(3,860)\t\nIssuance of common stock\t\t113 \t\t\t118 \t\n\nOther\t\t(45)\t\t\t(57)\t\nNet cash used in financing activities\t\t(23,717)\t\t\t(18,251)\t\nNet change in cash and cash equivalents\t\t7,797 \t\t\t1,370 \t\nCash and cash equivalents at beginning of period\t\t16,178 \t\t\t9,348 \t\nCash and cash equivalents at end of period\t\t$\t23,975 \t\t\t$\t10,718 \t\n\n\n",
+    "q2CF": "Cash flows from operating activities: \n\nNet income  $ 16,659  $ 10,468 \n\nAdjustments to reconcile net income to net cash provided by operating activities: \n\nAmortization of intangible and right-of-use assets  4,005  4,056 \n\nDepreciation  313  284 \n\nStock-based compensation  4,268  3,051 \n\nDeferred taxes and other non-cash taxes  (1,058)  (1,267) \n\nLoss on debt extinguishment  86  65 \n\nNon-cash interest expense  139  191 \n\nOther  18  81 \n\nChanges in assets and liabilities, net of acquisitions and disposals: \n\nTrade accounts receivable, net  (3,685)  (1,129) \n\nInventory  (2,058)  (257) \n\nAccounts payable  683  (372) \n\nEmployee compensation and benefits  (991)  (621) \n\nOther current assets and current liabilities  (218)  (29) \n\nOther long-term assets and long-term liabilities  592  (1,853) \n\nNet cash provided by operating activities  18,753  12,668 \n\nCash flows from investing activities: \n\nPurchases of property, plant and equipment  (481)  (244) \n\nPurchases of investments  (137)  (162) \n\nSales of investments  283  96 \n\nOther  12  3\n\nNet cash used in investing activities  (323)  (307) \n\nCash flows from financing activities: \n\nProceeds from long-term borrowings  4,474  3,735 \n\nPayments on debt obligations  (4,900)  (8,090) \n\nProceeds from commercial paper, net  — 3,861 \n\nPayments of dividends  (6,178)  (5,559) \n\nRepurchases of common stock - repurchase program  (8,450)  (2,450) \n\nShares repurchased for tax withholdings on vesting of equity awards  — (3,802) \n\nIssuance of common stock  113  118 \n\nOther  (39)  (50) \n\nNet cash used in financing activities  (14,980)  (12,237) \n\nNet change in cash and cash equivalents  3,450  124 \n\nCash and cash equivalents at beginning of period  16,178  9,348 \n\nCash and cash equivalents at end of period  $ 19,628  $ 9,472 \n\n"
+  },
+  "limitations": [
+    "直接下载SEC/IR PDF遭403；Jina原文及web官方PDF文本已读取，web截图未返回可见图像，不声称PDF目视验收",
+    "当前季度未拆现金利息收入；347是FY25收入代理，未冒充TTM现金收息",
+    "正常化营运资金、股份稀释、维护资本及客户独立现金仍缺",
+    "转让应收额不是未偿余额；未直接从OCF扣全部保理额",
+    "29,000最大潜在担保不是公允负债；42,000客户可能出票不是博通已融资或已付现金",
+    "采购承诺排除一年以内及无罚金可取消合同；不能作为全部未来成本",
+    "未来财报日期未取得官方精确公告，不采用平台估计"
+  ],
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "constraints/C11-leading-edge-foundry.md": "8a79d595f622d1be2a735aa67b35d3251cf4afbb6a0622fbd4e851eedb9fcbe6",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "5941cd77c12fe8907852fde61b87c2cb4a1f2f1270466d6e527f4d55aa1d54ac",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "bc5c6233e2506caec096f5a7fdc12e59391684282028d97c74f4462abd3140ab",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "companies/TLN.md": "55b233e44b2a156025dcdebdfeef2841d877dc612527fc8fb78a94e9fcd845fd",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "79018f266227fe2ae6d44966cde02259cd7271f6c4c1678837334202f0282d40",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "015e83f12aacd56666b6a6bf91788cf0ef065c9ef30bc6df43582102751271fa",
+    "companies/APLD.md": "6318327c61feb50013c299a9aa9435558544a1950cb0309708ec2093db1930e4",
+    "companies/ONTO.md": "1e1bdeeaa2d2aa572072029d969d9e8b3d67247896b254c88b062bad8fe8f907",
+    "companies/600089-SS.md": "098216759bd55a38eee8a3a14fe46984c497078d20fb60de0f3f35c3a2928fbe",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "c855553fa2bcae35721ac97dfb82cec2d86f40348be5876855cbabd18798ceea",
+    "companies/CEG.md": "fc63282996e2f5410c6a346f9910fae34d946d3a74a35c00cd4ab483765bf262",
+    "companies/3661-TW.md": "81d2f1c76145912144e3b5b0ba60bf6b8d5c9af1f0e47c519e6a5c3c22b20d42",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "57c67396d072c4809febdcd2a15c5d879ed57539e962225c3625b90e1d2b2d77",
+    "companies/3443-TW.md": "d3be11af79db16322ee3ef0dc1bd553a36ab8856131f222039209d6ccef2aa9f",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "a939b8f07fec67dedb44d3047fcc20cee84ecdc69818711b25fd6aa2420ab16a"
+  },
+  "scanUpdates": {
+    "C02-2": {
+      "reading": "【第五十一批补核，2026-10-16】Q3报告正式申报9月10日（9月9日为接收时间）。三季实付税782/1,099/347、应收保理转让1,750/600/1,600百万美元；集团OCF不全等同客户最终付款改善，AI收入仍未拆XPU与网络。29,000最大潜在担保和42,000有条件客户票据不当现有债务或已取得现金。来源：https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm附注3/10及https://investors.broadcom.com/static-files/f6369ec9-58c2-4697-9ad9-be2ae658352b；下一实际披露继续核回款/融资。",
+      "date": "FY26Q1—Q3；Q3正式申报2026-09-10；补核2026-10-16",
+      "status": "有读数",
+      "previousReading": "【事实／实绩·一手】FY26Q1/Q2/Q3 AI半导体合计84/108/167亿美元，均含定制与网络；Q3同比+221%，高于前次Q3指引160亿美元；Q4指引217亿美元。【判读】未出现本行“低于前次指引且下季下修”的组合，不外推独立ASIC份额或现金。来源：https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-first-quarter-fiscal-year-2026-financial、https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-second-quarter-fiscal-year-2026-financial、https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial；发布2026-03-04/06-03/09-02，本次补核2026-10-15；同一发行人。",
+      "previousDate": "FY26Q1—Q3；最新发布2026-09-02；复核2026-10-15"
+    }
+  },
+  "acceptance": "tasks/results/p13-fifty-first-batch-checks.md"
+}

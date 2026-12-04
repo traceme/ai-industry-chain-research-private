@@ -1,0 +1,694 @@
+{
+  "reviewDate": "2026-10-18",
+  "unit": "million EUR, except rates, shares and quoted EUR/share",
+  "status": "conditional_forward_model_only",
+  "baseEbit": 263.014,
+  "basePeriod": "TTM ended 2026-06-30",
+  "scope": "BESI consolidated operating business; no attribution to hybrid bonding",
+  "sourceHashes": {
+    "tasks/results/p14-besi-tax-bridge.json": "e833cb280e1a4e621218c403610d028f891c42dd724966c9d0dcf82c33d98376",
+    "tasks/results/p13-fiftieth-batch-besi.json": "bece39b48985273bfab411c87d2ed3598de6510626d9f0a015ba6d7eeb37729d"
+  },
+  "sources": {
+    "annual": {
+      "url": "https://view.publitas.com/60602/2853139/pdfs/31ed4b55-0aa2-4bf7-ac62-a9d6983b4d99.pdf",
+      "sha256": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+      "publicationDate": null,
+      "verifiedAt": "2026-10-18",
+      "pdfPages": [
+        196,
+        198,
+        235,
+        236
+      ],
+      "nature": "实绩/发行人一手；未新增独立来源，半年未经审计"
+    },
+    "half": {
+      "url": "https://www.besi.com/fileadmin/data/Investor_Relations/_Semi__Annual_Reports/Half_Year_2026_Report.pdf",
+      "sha256": "78dc23e51c10a9223c7b56217025907841161fa3cb990ddba2a97383c69da735",
+      "publicationDate": "2026-07-23",
+      "verifiedAt": "2026-10-18",
+      "pdfPages": [
+        10,
+        12,
+        16
+      ],
+      "nature": "实绩/发行人一手；未新增独立来源，半年未经审计"
+    }
+  },
+  "methodSource": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/valquestions/termvalueexreturns.htm",
+  "historicalNetReinvestmentBeforeUnknownLease": 36.844,
+  "formula": "FCFF_t = NOPAT_t * (1 - max(g_t,0)/RONIC_t); year-end flows; years 6-10 fade to terminal.",
+  "assumptions": [
+    "Growth is NOPAT growth at constant scenario tax; not a sales forecast.",
+    "RONIC is an assumed return on incremental capital, not a measured historical ROIC.",
+    "Net reinvestment replaces, rather than supplements, capex/development/ROU less D&A plus working capital.",
+    "Maintenance replacement is assumed covered by depreciation within net reinvestment; no costless gross capex claim.",
+    "Reported EBIT retains SBC as an economic cost; no second SBC deduction or automatic share count addition.",
+    "Lease debt convention: investment budget includes new ROU; financing interest/principal are excluded from FCFF.",
+    "No growth from unmodeled margin expansion or acquisitions; large new acquisition costs would invalidate the paths.",
+    "No probabilities; 34.18% is an archived one-year revenue consensus, extended to profit for five years solely as a strong assumption."
+  ],
+  "equityBridge": {
+    "balanceDate": "2026-06-30",
+    "quoteDate": "2026-10-15",
+    "quoteSource": "https://stockanalysis.com/quote/ams/BESI/statistics/",
+    "archivedPrice": 163.4,
+    "outstandingSharesMillion": 80.822198,
+    "cashAndDeposits": 509.094,
+    "debtFairValue": 361.288,
+    "leaseLiabilities": 12.929,
+    "knownNetAssetBridge": 134.87699999999998,
+    "formula": "conditional equity = operating value + 134.877 - U",
+    "unknownU": "required/unavailable cash + other claims - additional nonoperating assets; also all post-balance changes",
+    "U": null,
+    "actualCurrentEquityValue": null,
+    "referenceMarketCap": 13206.3471532,
+    "operatingReferenceIntercept": 13071.4701532,
+    "caveat": "Cross-date historical comparison only; U is not silently zero; no new market quote."
+  },
+  "cases": [
+    {
+      "name": "收缩压力",
+      "assumptions": {
+        "name": "收缩压力",
+        "growth": 0,
+        "tax": 0.258,
+        "wacc": 0.1,
+        "incremental_return": 0.2,
+        "terminal_return": 0.1,
+        "terminal_growth": 0.03,
+        "first_growth": -0.3
+      },
+      "years": [
+        {
+          "year": 1,
+          "growth": -0.3,
+          "incrementalReturn": 0.2,
+          "nopat": 136.60947159999998,
+          "reinvestmentRate": 0.0,
+          "netReinvestment": 0.0,
+          "fcff": 136.60947159999998,
+          "presentValue": 124.1904287272727
+        },
+        {
+          "year": 2,
+          "growth": 0.0,
+          "incrementalReturn": 0.2,
+          "nopat": 136.60947159999998,
+          "reinvestmentRate": 0.0,
+          "netReinvestment": 0.0,
+          "fcff": 136.60947159999998,
+          "presentValue": 112.90038975206608
+        },
+        {
+          "year": 3,
+          "growth": 0.0,
+          "incrementalReturn": 0.2,
+          "nopat": 136.60947159999998,
+          "reinvestmentRate": 0.0,
+          "netReinvestment": 0.0,
+          "fcff": 136.60947159999998,
+          "presentValue": 102.6367179564237
+        },
+        {
+          "year": 4,
+          "growth": 0.0,
+          "incrementalReturn": 0.2,
+          "nopat": 136.60947159999998,
+          "reinvestmentRate": 0.0,
+          "netReinvestment": 0.0,
+          "fcff": 136.60947159999998,
+          "presentValue": 93.30610723311246
+        },
+        {
+          "year": 5,
+          "growth": 0.0,
+          "incrementalReturn": 0.2,
+          "nopat": 136.60947159999998,
+          "reinvestmentRate": 0.0,
+          "netReinvestment": 0.0,
+          "fcff": 136.60947159999998,
+          "presentValue": 84.82373384828404
+        },
+        {
+          "year": 6,
+          "growth": 0.006,
+          "incrementalReturn": 0.18,
+          "nopat": 137.42912842959998,
+          "reinvestmentRate": 0.03333333333333333,
+          "netReinvestment": 4.5809709476533325,
+          "fcff": 132.84815748194666,
+          "presentValue": 74.98932155423753
+        },
+        {
+          "year": 7,
+          "growth": 0.012,
+          "incrementalReturn": 0.16,
+          "nopat": 139.07827797075518,
+          "reinvestmentRate": 0.075,
+          "netReinvestment": 10.430870847806638,
+          "fcff": 128.64740712294855,
+          "presentValue": 66.01646135447186
+        },
+        {
+          "year": 8,
+          "growth": 0.018,
+          "incrementalReturn": 0.14,
+          "nopat": 141.58168697422877,
+          "reinvestmentRate": 0.12857142857142856,
+          "netReinvestment": 18.20335975382941,
+          "fcff": 123.37832722039937,
+          "presentValue": 57.55690020624771
+        },
+        {
+          "year": 9,
+          "growth": 0.024,
+          "incrementalReturn": 0.12,
+          "nopat": 144.97964746161026,
+          "reinvestmentRate": 0.2,
+          "netReinvestment": 28.995929492322052,
+          "fcff": 115.98371796928821,
+          "presentValue": 49.18841856076107
+        },
+        {
+          "year": 10,
+          "growth": 0.03,
+          "incrementalReturn": 0.1,
+          "nopat": 149.32903688545858,
+          "reinvestmentRate": 0.3,
+          "netReinvestment": 44.79871106563757,
+          "fcff": 104.530325819821,
+          "presentValue": 40.30096566171447
+        }
+      ],
+      "terminalNextNopat": 153.80890799202234,
+      "terminalNetReinvestment": 46.142672397606695,
+      "terminalValue": 1538.0890799202232,
+      "terminalPresentValue": 592.9999233080842,
+      "conditionalOperatingValue": 1398.909368162676,
+      "terminalShare": 0.4239016027799777,
+      "actualCurrentFairValue": null,
+      "conditionalEquityValueBeforeUnknownU": 1533.786368162676,
+      "breakEvenUAgainstArchivedQuote": -11672.560785037324
+    },
+    {
+      "name": "温和增长",
+      "assumptions": {
+        "name": "温和增长",
+        "growth": 0.1,
+        "tax": 0.258,
+        "wacc": 0.1,
+        "incremental_return": 0.2,
+        "terminal_return": 0.1,
+        "terminal_growth": 0.03,
+        "first_growth": null
+      },
+      "years": [
+        {
+          "year": 1,
+          "growth": 0.1,
+          "incrementalReturn": 0.2,
+          "nopat": 214.6720268,
+          "reinvestmentRate": 0.5,
+          "netReinvestment": 107.3360134,
+          "fcff": 107.3360134,
+          "presentValue": 97.578194
+        },
+        {
+          "year": 2,
+          "growth": 0.1,
+          "incrementalReturn": 0.2,
+          "nopat": 236.13922948,
+          "reinvestmentRate": 0.5,
+          "netReinvestment": 118.06961474,
+          "fcff": 118.06961474,
+          "presentValue": 97.578194
+        },
+        {
+          "year": 3,
+          "growth": 0.1,
+          "incrementalReturn": 0.2,
+          "nopat": 259.753152428,
+          "reinvestmentRate": 0.5,
+          "netReinvestment": 129.876576214,
+          "fcff": 129.876576214,
+          "presentValue": 97.57819399999998
+        },
+        {
+          "year": 4,
+          "growth": 0.1,
+          "incrementalReturn": 0.2,
+          "nopat": 285.72846767080006,
+          "reinvestmentRate": 0.5,
+          "netReinvestment": 142.86423383540003,
+          "fcff": 142.86423383540003,
+          "presentValue": 97.578194
+        },
+        {
+          "year": 5,
+          "growth": 0.1,
+          "incrementalReturn": 0.2,
+          "nopat": 314.3013144378801,
+          "reinvestmentRate": 0.5,
+          "netReinvestment": 157.15065721894004,
+          "fcff": 157.15065721894004,
+          "presentValue": 97.578194
+        },
+        {
+          "year": 6,
+          "growth": 0.08600000000000001,
+          "incrementalReturn": 0.18,
+          "nopat": 341.3312274795378,
+          "reinvestmentRate": 0.47777777777777786,
+          "netReinvestment": 163.08047535133474,
+          "fcff": 178.25075212820306,
+          "presentValue": 100.61790258884847
+        },
+        {
+          "year": 7,
+          "growth": 0.07200000000000001,
+          "incrementalReturn": 0.16,
+          "nopat": 365.90707585806456,
+          "reinvestmentRate": 0.45000000000000007,
+          "netReinvestment": 164.65818413612908,
+          "fcff": 201.24889172193548,
+          "presentValue": 103.2725025720436
+        },
+        {
+          "year": 8,
+          "growth": 0.058,
+          "incrementalReturn": 0.14,
+          "nopat": 387.1296862578323,
+          "reinvestmentRate": 0.41428571428571426,
+          "netReinvestment": 160.3822985925305,
+          "fcff": 226.7473876653018,
+          "presentValue": 105.77932978914069
+        },
+        {
+          "year": 9,
+          "growth": 0.044,
+          "incrementalReturn": 0.12,
+          "nopat": 404.1633924531769,
+          "reinvestmentRate": 0.36666666666666664,
+          "netReinvestment": 148.19324389949819,
+          "fcff": 255.97014855367874,
+          "presentValue": 108.55633037606623
+        },
+        {
+          "year": 10,
+          "growth": 0.03,
+          "incrementalReturn": 0.1,
+          "nopat": 416.2882942267722,
+          "reinvestmentRate": 0.3,
+          "netReinvestment": 124.88648826803166,
+          "fcff": 291.40180595874057,
+          "presentValue": 112.34801081503886
+        }
+      ],
+      "terminalNextNopat": 428.7769430535754,
+      "terminalNetReinvestment": 128.6330829160726,
+      "terminalValue": 4287.769430535754,
+      "terminalPresentValue": 1653.120730564143,
+      "conditionalOperatingValue": 2671.5857767052808,
+      "terminalShare": 0.6187788335221808,
+      "actualCurrentFairValue": null,
+      "conditionalEquityValueBeforeUnknownU": 2806.4627767052807,
+      "breakEvenUAgainstArchivedQuote": -10399.88437649472
+    },
+    {
+      "name": "持续增长",
+      "assumptions": {
+        "name": "持续增长",
+        "growth": 0.2,
+        "tax": 0.2,
+        "wacc": 0.1,
+        "incremental_return": 0.3,
+        "terminal_return": 0.15,
+        "terminal_growth": 0.03,
+        "first_growth": null
+      },
+      "years": [
+        {
+          "year": 1,
+          "growth": 0.2,
+          "incrementalReturn": 0.3,
+          "nopat": 252.49344,
+          "reinvestmentRate": 0.6666666666666667,
+          "netReinvestment": 168.32896000000002,
+          "fcff": 84.16447999999997,
+          "presentValue": 76.5131636363636
+        },
+        {
+          "year": 2,
+          "growth": 0.2,
+          "incrementalReturn": 0.3,
+          "nopat": 302.992128,
+          "reinvestmentRate": 0.6666666666666667,
+          "netReinvestment": 201.994752,
+          "fcff": 100.99737599999997,
+          "presentValue": 83.46890578512394
+        },
+        {
+          "year": 3,
+          "growth": 0.2,
+          "incrementalReturn": 0.3,
+          "nopat": 363.59055359999996,
+          "reinvestmentRate": 0.6666666666666667,
+          "netReinvestment": 242.3937024,
+          "fcff": 121.19685119999997,
+          "presentValue": 91.0569881292261
+        },
+        {
+          "year": 4,
+          "growth": 0.2,
+          "incrementalReturn": 0.3,
+          "nopat": 436.30866431999993,
+          "reinvestmentRate": 0.6666666666666667,
+          "netReinvestment": 290.87244288,
+          "fcff": 145.43622143999994,
+          "presentValue": 99.33489614097391
+        },
+        {
+          "year": 5,
+          "growth": 0.2,
+          "incrementalReturn": 0.3,
+          "nopat": 523.570397184,
+          "reinvestmentRate": 0.6666666666666667,
+          "netReinvestment": 349.046931456,
+          "fcff": 174.52346572799996,
+          "presentValue": 108.36534124469883
+        },
+        {
+          "year": 6,
+          "growth": 0.166,
+          "incrementalReturn": 0.27,
+          "nopat": 610.4830831165439,
+          "reinvestmentRate": 0.6148148148148148,
+          "netReinvestment": 375.3340436938751,
+          "fcff": 235.14903942266875,
+          "presentValue": 132.7355024312844
+        },
+        {
+          "year": 7,
+          "growth": 0.132,
+          "incrementalReturn": 0.24,
+          "nopat": 691.0668500879277,
+          "reinvestmentRate": 0.55,
+          "netReinvestment": 380.0867675483603,
+          "fcff": 310.98008253956743,
+          "presentValue": 159.58195396323418
+        },
+        {
+          "year": 8,
+          "growth": 0.098,
+          "incrementalReturn": 0.21,
+          "nopat": 758.7914013965446,
+          "reinvestmentRate": 0.46666666666666673,
+          "netReinvestment": 354.1026539850542,
+          "fcff": 404.68874741149045,
+          "presentValue": 188.7902873552928
+        },
+        {
+          "year": 9,
+          "growth": 0.064,
+          "incrementalReturn": 0.18,
+          "nopat": 807.3540510859235,
+          "reinvestmentRate": 0.35555555555555557,
+          "netReinvestment": 287.05921816388394,
+          "fcff": 520.2948329220396,
+          "presentValue": 220.6557994937468
+        },
+        {
+          "year": 10,
+          "growth": 0.03,
+          "incrementalReturn": 0.15,
+          "nopat": 831.5746726185013,
+          "reinvestmentRate": 0.2,
+          "netReinvestment": 166.31493452370026,
+          "fcff": 665.259738094801,
+          "presentValue": 256.48642775009813
+        }
+      ],
+      "terminalNextNopat": 856.5219127970563,
+      "terminalNetReinvestment": 171.30438255941127,
+      "terminalValue": 9788.821860537786,
+      "terminalPresentValue": 3774.0145797514438,
+      "conditionalOperatingValue": 5191.003845681486,
+      "terminalShare": 0.7270298177280551,
+      "actualCurrentFairValue": null,
+      "conditionalEquityValueBeforeUnknownU": 5325.880845681487,
+      "breakEvenUAgainstArchivedQuote": -7880.4663075185135
+    },
+    {
+      "name": "强增长与高回报",
+      "assumptions": {
+        "name": "强增长与高回报",
+        "growth": 0.3418,
+        "tax": 0.145,
+        "wacc": 0.08,
+        "incremental_return": 0.5,
+        "terminal_return": 0.2,
+        "terminal_growth": 0.03,
+        "first_growth": null
+      },
+      "years": [
+        {
+          "year": 1,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 301.739918346,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 206.26940818132562,
+          "fcff": 95.47051016467441,
+          "presentValue": 88.39862052284667
+        },
+        {
+          "year": 2,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 404.8746224366629,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 276.77229189770276,
+          "fcff": 128.10233053896013,
+          "presentValue": 109.82710094218118
+        },
+        {
+          "year": 3,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 543.2607683855143,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 371.3730612683376,
+          "fcff": 171.88770711717672,
+          "presentValue": 136.45000374464695
+        },
+        {
+          "year": 4,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 728.9472990196832,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 498.30837360985544,
+          "fcff": 230.63892540982778,
+          "presentValue": 169.52649539311787
+        },
+        {
+          "year": 5,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 978.101485824611,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 668.6301757097041,
+          "fcff": 309.47131011490694,
+          "presentValue": 210.62097362822735
+        },
+        {
+          "year": 6,
+          "growth": 0.27944,
+          "incrementalReturn": 0.44,
+          "nopat": 1251.4221650234404,
+          "reinvestmentRate": 0.6350909090909092,
+          "netReinvestment": 794.7668404412505,
+          "fcff": 456.6553245821899,
+          "presentValue": 287.7703155061416
+        },
+        {
+          "year": 7,
+          "growth": 0.21708,
+          "incrementalReturn": 0.38,
+          "nopat": 1523.0808886067286,
+          "reinvestmentRate": 0.5712631578947368,
+          "netReinvestment": 870.0799981546016,
+          "fcff": 653.000890452127,
+          "presentValue": 381.0197476764369
+        },
+        {
+          "year": 8,
+          "growth": 0.15472000000000002,
+          "incrementalReturn": 0.32,
+          "nopat": 1758.7319636919617,
+          "reinvestmentRate": 0.48350000000000004,
+          "netReinvestment": 850.3469044450636,
+          "fcff": 908.3850592468981,
+          "presentValue": 490.77218265758273
+        },
+        {
+          "year": 9,
+          "growth": 0.09236,
+          "incrementalReturn": 0.26,
+          "nopat": 1921.1684478585512,
+          "reinvestmentRate": 0.3552307692307692,
+          "netReinvestment": 682.458145554676,
+          "fcff": 1238.7103023038753,
+          "presentValue": 619.6635493026109
+        },
+        {
+          "year": 10,
+          "growth": 0.030000000000000027,
+          "incrementalReturn": 0.2,
+          "nopat": 1978.8035012943078,
+          "reinvestmentRate": 0.15000000000000013,
+          "netReinvestment": 296.82052519414646,
+          "fcff": 1681.9829761001613,
+          "presentValue": 779.0835615988916
+        }
+      ],
+      "terminalNextNopat": 2038.1676063331372,
+      "terminalNetReinvestment": 305.7251409499706,
+      "terminalValue": 34648.84930766333,
+      "terminalPresentValue": 16049.121368937173,
+      "conditionalOperatingValue": 19322.253919909857,
+      "terminalShare": 0.8306029635807646,
+      "actualCurrentFairValue": null,
+      "conditionalEquityValueBeforeUnknownU": 19457.130919909858,
+      "breakEvenUAgainstArchivedQuote": 6250.783766709857
+    },
+    {
+      "name": "强增长但折现率提高",
+      "assumptions": {
+        "name": "强增长但折现率提高",
+        "growth": 0.3418,
+        "tax": 0.145,
+        "wacc": 0.1,
+        "incremental_return": 0.5,
+        "terminal_return": 0.2,
+        "terminal_growth": 0.03,
+        "first_growth": null
+      },
+      "years": [
+        {
+          "year": 1,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 301.739918346,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 206.26940818132562,
+          "fcff": 95.47051016467441,
+          "presentValue": 86.79137287697672
+        },
+        {
+          "year": 2,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 404.8746224366629,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 276.77229189770276,
+          "fcff": 128.10233053896013,
+          "presentValue": 105.86969466029761
+        },
+        {
+          "year": 3,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 543.2607683855143,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 371.3730612683376,
+          "fcff": 171.88770711717672,
+          "presentValue": 129.1417784501703
+        },
+        {
+          "year": 4,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 728.9472990196832,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 498.30837360985544,
+          "fcff": 230.63892540982778,
+          "presentValue": 157.52948938585322
+        },
+        {
+          "year": 5,
+          "growth": 0.3418,
+          "incrementalReturn": 0.5,
+          "nopat": 978.101485824611,
+          "reinvestmentRate": 0.6836,
+          "netReinvestment": 668.6301757097041,
+          "fcff": 309.47131011490694,
+          "presentValue": 192.15733532539807
+        },
+        {
+          "year": 6,
+          "growth": 0.27944,
+          "incrementalReturn": 0.44,
+          "nopat": 1251.4221650234404,
+          "reinvestmentRate": 0.6350909090909092,
+          "netReinvestment": 794.7668404412505,
+          "fcff": 456.6553245821899,
+          "presentValue": 257.770025746892
+        },
+        {
+          "year": 7,
+          "growth": 0.21708,
+          "incrementalReturn": 0.38,
+          "nopat": 1523.0808886067286,
+          "reinvestmentRate": 0.5712631578947368,
+          "netReinvestment": 870.0799981546016,
+          "fcff": 653.000890452127,
+          "presentValue": 335.0927081473892
+        },
+        {
+          "year": 8,
+          "growth": 0.15472000000000002,
+          "incrementalReturn": 0.32,
+          "nopat": 1758.7319636919617,
+          "reinvestmentRate": 0.48350000000000004,
+          "netReinvestment": 850.3469044450636,
+          "fcff": 908.3850592468981,
+          "presentValue": 423.7683342109336
+        },
+        {
+          "year": 9,
+          "growth": 0.09236,
+          "incrementalReturn": 0.26,
+          "nopat": 1921.1684478585512,
+          "reinvestmentRate": 0.3552307692307692,
+          "netReinvestment": 682.458145554676,
+          "fcff": 1238.7103023038753,
+          "presentValue": 525.3340890605339
+        },
+        {
+          "year": 10,
+          "growth": 0.030000000000000027,
+          "incrementalReturn": 0.2,
+          "nopat": 1978.8035012943078,
+          "reinvestmentRate": 0.15000000000000013,
+          "netReinvestment": 296.82052519414646,
+          "fcff": 1681.9829761001613,
+          "presentValue": 648.4772493701291
+        }
+      ],
+      "terminalNextNopat": 2038.1676063331372,
+      "terminalNetReinvestment": 305.7251409499706,
+      "terminalValue": 24749.178076902375,
+      "terminalPresentValue": 9541.879526446186,
+      "conditionalOperatingValue": 12403.811603680759,
+      "terminalShare": 0.7692699495383087,
+      "actualCurrentFairValue": null,
+      "conditionalEquityValueBeforeUnknownU": 12538.68860368076,
+      "breakEvenUAgainstArchivedQuote": -667.6585495192412
+    }
+  ],
+  "companyComplete": false,
+  "goalComplete": false
+}

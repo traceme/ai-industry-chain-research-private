@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T09:32:31.958338+00:00",
+  "status": "limited factual correction published; goal active",
+  "previousGoalTurn": "User-requested status summary; no research-state change, not an audited impasse.",
+  "thisGoalTurn": "DISCO completed issuance and prospective options verified from primary PDFs; dated share reference and noncash handling corrected; five scoped disclosure indexes audited.",
+  "validation": {
+    "sourceFinancialAndFingerprintChecks": 44,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 201,
+    "indexedPages": 200,
+    "httpRoutes": 14,
+    "tables": 2,
+    "numericValues": 20,
+    "classifications": 22,
+    "classificationAndInputCells": 66,
+    "actuallyViewedScreenshots": 4,
+    "actualSearchClickVerified": true,
+    "nineCards": 9,
+    "cardFields": 54
+  },
+  "completionAudit": [
+    {
+      "requirement": 1,
+      "state": "limited requested evidence batch delivered; future checkpoints tracked",
+      "evidence": "reviews/2026-10-18-disclosure-checkpoints.md; earlier priority audit; this turn corrects a known subsequent equity event"
+    },
+    {
+      "requirement": 2,
+      "state": "complete as requested",
+      "evidence": "signals/_focus-cards.md;9x6 fields checked now",
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": 3,
+      "state": "incomplete",
+      "evidence": "five priority conditional cash and dated capital/price expressions; DISCO reference corrected;19 conditional tools/3 missing facts",
+      "remaining": "Evidence-supported normalised cash, tax/settlement and material residual capital/claim net effects; this correction does not prove full valuation."
+    },
+    {
+      "requirement": 4,
+      "state": "implemented and publication verified",
+      "evidence": "Shared weekly status in14 HTTP routes; watchlist/source summaries synced; actual native search click and four inspected screenshots"
+    }
+  ],
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "workingModelsUnchanged": {
+    "p14-besi-lease-liquidity.json": "5f9acf3e6cd6d1c3d4d14f17a528dd59c54c3efd53b564ba1a43dd026d74b9c1",
+    "p14-disco-liquidity.json": "af55219b0bf015a3cbc9b3a1aafb708620e4fde2b9d8128402691febeaef9b4e",
+    "p14-cdns-liquidity.json": "5d608ed4f88c3acf9837a91e49e3540077876b8c7b816dbf3ad4b11781f73659",
+    "p14-lasertec-liquidity.json": "2ca085f98ef53c812a3bfa9460587c9232f156e9e3587377adcedd190c81e352"
+  },
+  "archivesUnchanged": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff",
+    "docs/archive/BRIEF-through-2026-10-19-before-priority-closure.md": "bcd15ccf1a084834c9a27e1acde45320e5a0aa2b36611f16f4b30a635e046005"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "sourceAndStatusHashes": {
+    "tasks/p14_disco_equity_followup.py": "0545b62294a3922ced80b049c828608e6d0c1d8405a4083a9238294a13bc8a04",
+    "companies/6146-T.md": "a6809688f8371211093fdadc5bef32effcd1c64a12ce82a109cadd8fa95f6f45",
+    "reviews/2026-10-19-four-capital-market.md": "d2968e9d6434884c5b03f616f22b7b36462b1815b7498d6228c1145710f55ec4",
+    "signals/_weekly-status.md": "7d5e6168af1faa9ed4828341934d902cd3876eb197dc9d73d6e0b2cfc0cc2e22",
+    "signals/_valuation-readiness.md": "b83efb3eb2d26840a29b8f962abc02c6e165a473afe39ad981c24e1f3d8dced8",
+    "signals/_focus-cards.md": "69d38c64999105c13ddd3707147722c250bb17564bb172bcc47433cad5e1b3aa",
+    "watchlist.md": "fa1d14dfa452d798ae39c36dfc136efd908b0a51f088e54ee385cdfb0004930e",
+    "docs/BRIEF.md": "51bb46974afdc190d3f7e5e0b041b9685750769352562bb0d59f5188ca5681de",
+    "docs/PHASE.md": "128550158a716c21a6711da11afe61166a7ee79e938e2f3d7599b396f281325d",
+    "docs/NEXT-PHASE.md": "b414b93711d3ac3b7b29cd44630ad850870d4a97c6342f23e94e5d6ce65f3585",
+    "handoff.md": "2b03d24c639d479c701c03b893284bea0f5d3902e0b779a9b921466fb3224af8"
+  },
+  "evidenceHashes": {
+    "p14-disco-equity-followup.json": "eb5a2e3b319b4e0401087efea9a426e8d471f3ef5e57661ca320ae2db6dada6a",
+    "p14-remaining-source-audit.json": "fa0478ff7226ada4e295297273ac73fc51fbda1072c94e10486408b3d61eae6c",
+    "p14-disco-equity-followup-http.json": "02b959d51256eeb5ea6b8f8ef6d7c765f4b00229d353e16177cc25ea4dd9a0f4",
+    "p14-disco-equity-followup-layout.json": "8c21a85fea41dca4b6217db62d1167c1445fe9d62359db50998ccddad2440cbc",
+    "p14-disco-equity-followup-search.json": "7a2c44af92c4c08a34bd554ed55ece5136b0b9ba5eda977a5bf4b568e0af8ccd",
+    "p14-disco-equity-followup-checks.md": "c0c32ea090e30decaf81608f344ff79104ac7f16cbc2600b747f591ccede9a9f"
+  },
+  "screenshotHashes": {
+    "/tmp/ai-chain-p14-remaining-source-1/report-1440-light.png": "637aca8c1b6d624d1f185f4eaab72e6c330080f36be20006242229cc86eaf121",
+    "/tmp/ai-chain-p14-remaining-source-1/report-1440-dark.png": "345184cf4d820559a682a00bfe39fa027e69f3728d6d5e7b626356dfbe20d972",
+    "/tmp/ai-chain-p14-remaining-source-1/report-390-light.png": "5a2926e823680da21e0df822e1913008ec177c1c43fa8e5f01661c50c1a607c8",
+    "/tmp/ai-chain-p14-remaining-source-1/report-390-dark.png": "3d60bb1b88deed29b1d67dcf02fac9fedf808593bf3c499c31e00c7a1921f657"
+  },
+  "logs": {
+    "site-test.log": "fe9dab318f5399ba4b9fd1caaad0d7fd26e32e0c151f00b3a8632bb2cad00335",
+    "site-build.log": "41bb137e8fcca1132e812afce46a376f2a706e6a8912ef8e73af98cfce3e5854"
+  },
+  "baselineFourCompanyResultUnchanged": true,
+  "browserSession": "p14-disco-equity-followup closed",
+  "liveJobs": [],
+  "verifiedWait": false,
+  "consecutiveExternalBlockerTurns": 0,
+  "decisiveNewOperatingCashEvidenceObtained": false,
+  "companyValuationComplete": false,
+  "goalComplete": false,
+  "stagesRatingsAccessChanged": false,
+  "nextAction": "Seek independently obtainable decisive cash/tax/settlement and residual claim evidence; if unavailable, revisit the named actual issuer disclosures. No further price/growth/reserve grids or re-fetching resolved old grants."
+}

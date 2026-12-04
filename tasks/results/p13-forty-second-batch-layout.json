@@ -1,0 +1,39 @@
+{
+  "passed": true,
+  "desktop": {
+    "table": "载体\t类型\t普通股:凭证\t每份对应普通股\t来源\nTSM\tADS／ADR\t5:1\t5股\t一手资料\nALCHP LX\tGDR - Reg S\t1:1\t1股\t一手资料\nDSCSY\tADR\t1:10\t0.1股\t一手资料\nLSRCY\tADR - Unsponsored\t1:5\t0.2股\t一手资料\nBESIY\tCiti NYRS／公司称ADR\t1:1\t1股\t一手资料",
+    "target": [
+      {
+        "text": "证券身份与凭证换算：股数分母不能混用",
+        "top": 90.421875
+      }
+    ],
+    "url": "http://172.16.22.239:4322/signals/_evidence-series/#%E8%AF%81%E5%88%B8%E8%BA%AB%E4%BB%BD%E4%B8%8E%E5%87%AD%E8%AF%81%E6%8D%A2%E7%AE%97%E8%82%A1%E6%95%B0%E5%88%86%E6%AF%8D%E4%B8%8D%E8%83%BD%E6%B7%B7%E7%94%A8",
+    "viewport": 1280,
+    "width": 1280
+  },
+  "mobileLight": {
+    "table": "载体\t类型\t普通股:凭证\t每份对应普通股\t来源\nTSM\tADS／ADR\t5:1\t5股\t一手资料\nALCHP LX\tGDR - Reg S\t1:1\t1股\t一手资料\nDSCSY\tADR\t1:10\t0.1股\t一手资料\nLSRCY\tADR - Unsponsored\t1:5\t0.2股\t一手资料\nBESIY\tCiti NYRS／公司称ADR\t1:1\t1股\t一手资料",
+    "tableClient": 322,
+    "tableScroll": 450,
+    "url": "http://172.16.22.239:4322/signals/_evidence-series/#%E8%AF%81%E5%88%B8%E8%BA%AB%E4%BB%BD%E4%B8%8E%E5%87%AD%E8%AF%81%E6%8D%A2%E7%AE%97%E8%82%A1%E6%95%B0%E5%88%86%E6%AF%8D%E4%B8%8D%E8%83%BD%E6%B7%B7%E7%94%A8",
+    "viewport": 390,
+    "width": 390
+  },
+  "mobileDark": {
+    "background": "rgb(23, 28, 27)",
+    "sourceLinks": 5,
+    "tableScrollLeft": 128,
+    "theme": "dark",
+    "url": "http://172.16.22.239:4322/signals/_evidence-series/#%E8%AF%81%E5%88%B8%E8%BA%AB%E4%BB%BD%E4%B8%8E%E5%87%AD%E8%AF%81%E6%8D%A2%E7%AE%97%E8%82%A1%E6%95%B0%E5%88%86%E6%AF%8D%E4%B8%8D%E8%83%BD%E6%B7%B7%E7%94%A8",
+    "viewport": 390,
+    "width": 390
+  },
+  "visualInspection": "四张截图已视检；移动表格局部横向滚动可到五条来源，全页无横向溢出",
+  "screenshots": [
+    "/tmp/ai-chain-p13-20261015/batch42-desktop.png",
+    "/tmp/ai-chain-p13-20261015/batch42-mobile-light.png",
+    "/tmp/ai-chain-p13-20261015/batch42-mobile-dark.png",
+    "/tmp/ai-chain-p13-20261015/batch42-mobile-sources.png"
+  ]
+}

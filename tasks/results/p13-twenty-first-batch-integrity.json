@@ -1,0 +1,1429 @@
+{
+  "asOf": "2026-10-16",
+  "checkCount": 355,
+  "passed": true,
+  "sourceRecords": 19,
+  "checks": [
+    {
+      "name": "source hash tsmc-q1-reader",
+      "passed": true
+    },
+    {
+      "name": "source size tsmc-q1-reader",
+      "passed": true
+    },
+    {
+      "name": "metadata tsmc-q1-reader",
+      "passed": true
+    },
+    {
+      "name": "source hash tsmc-q2-reader",
+      "passed": true
+    },
+    {
+      "name": "source size tsmc-q2-reader",
+      "passed": true
+    },
+    {
+      "name": "metadata tsmc-q2-reader",
+      "passed": true
+    },
+    {
+      "name": "source hash tsmc-q3-management-reader",
+      "passed": true
+    },
+    {
+      "name": "source size tsmc-q3-management-reader",
+      "passed": true
+    },
+    {
+      "name": "metadata tsmc-q3-management-reader",
+      "passed": true
+    },
+    {
+      "name": "source hash tsmc-q3-index",
+      "passed": true
+    },
+    {
+      "name": "source size tsmc-q3-index",
+      "passed": true
+    },
+    {
+      "name": "metadata tsmc-q3-index",
+      "passed": true
+    },
+    {
+      "name": "source hash intel-quarter-index",
+      "passed": true
+    },
+    {
+      "name": "source size intel-quarter-index",
+      "passed": true
+    },
+    {
+      "name": "metadata intel-quarter-index",
+      "passed": true
+    },
+    {
+      "name": "source hash samsung-q2",
+      "passed": true
+    },
+    {
+      "name": "source size samsung-q2",
+      "passed": true
+    },
+    {
+      "name": "metadata samsung-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash samsung-broadcom",
+      "passed": true
+    },
+    {
+      "name": "source size samsung-broadcom",
+      "passed": true
+    },
+    {
+      "name": "metadata samsung-broadcom",
+      "passed": true
+    },
+    {
+      "name": "source hash asml-q1-call-reader",
+      "passed": true
+    },
+    {
+      "name": "source size asml-q1-call-reader",
+      "passed": true
+    },
+    {
+      "name": "metadata asml-q1-call-reader",
+      "passed": true
+    },
+    {
+      "name": "source hash asml-q2-call-reader",
+      "passed": true
+    },
+    {
+      "name": "source size asml-q2-call-reader",
+      "passed": true
+    },
+    {
+      "name": "metadata asml-q2-call-reader",
+      "passed": true
+    },
+    {
+      "name": "source hash asml-q3-call-reader",
+      "passed": true
+    },
+    {
+      "name": "source size asml-q3-call-reader",
+      "passed": true
+    },
+    {
+      "name": "metadata asml-q3-call-reader",
+      "passed": true
+    },
+    {
+      "name": "source hash zeiss-2026",
+      "passed": true
+    },
+    {
+      "name": "source size zeiss-2026",
+      "passed": true
+    },
+    {
+      "name": "metadata zeiss-2026",
+      "passed": true
+    },
+    {
+      "name": "source hash trumpf-speech-reader",
+      "passed": true
+    },
+    {
+      "name": "source size trumpf-speech-reader",
+      "passed": true
+    },
+    {
+      "name": "metadata trumpf-speech-reader",
+      "passed": true
+    },
+    {
+      "name": "source hash trumpf-laser",
+      "passed": true
+    },
+    {
+      "name": "source size trumpf-laser",
+      "passed": true
+    },
+    {
+      "name": "metadata trumpf-laser",
+      "passed": true
+    },
+    {
+      "name": "source hash zeiss-aims",
+      "passed": true
+    },
+    {
+      "name": "source size zeiss-aims",
+      "passed": true
+    },
+    {
+      "name": "metadata zeiss-aims",
+      "passed": true
+    },
+    {
+      "name": "source hash lasertec-actis",
+      "passed": true
+    },
+    {
+      "name": "source size lasertec-actis",
+      "passed": true
+    },
+    {
+      "name": "metadata lasertec-actis",
+      "passed": true
+    },
+    {
+      "name": "source hash kla-reticle",
+      "passed": true
+    },
+    {
+      "name": "source size kla-reticle",
+      "passed": true
+    },
+    {
+      "name": "metadata kla-reticle",
+      "passed": true
+    },
+    {
+      "name": "source hash evg-west",
+      "passed": true
+    },
+    {
+      "name": "source size evg-west",
+      "passed": true
+    },
+    {
+      "name": "metadata evg-west",
+      "passed": true
+    },
+    {
+      "name": "source hash evg-v",
+      "passed": true
+    },
+    {
+      "name": "source size evg-v",
+      "passed": true
+    },
+    {
+      "name": "metadata evg-v",
+      "passed": true
+    },
+    {
+      "name": "source hash intel-q2-10q",
+      "passed": true
+    },
+    {
+      "name": "source size intel-q2-10q",
+      "passed": true
+    },
+    {
+      "name": "metadata intel-q2-10q",
+      "passed": true
+    },
+    {
+      "name": "distinct source docs",
+      "passed": true
+    },
+    {
+      "name": "preserved AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "preserved docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C11-leading-edge-foundry.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C11-leading-edge-foundry.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C11-leading-edge-foundry.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C11-leading-edge-foundry.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C11-leading-edge-foundry.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C11-leading-edge-foundry.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C11-leading-edge-foundry.md 代码与市场",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C11-leading-edge-foundry.md 暴露纯度",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "name": "dated change constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C16-euv-lithography.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C16-euv-lithography.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C16-euv-lithography.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C16-euv-lithography.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C16-euv-lithography.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C16-euv-lithography.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C16-euv-lithography.md 代码与市场",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C16-euv-lithography.md 暴露纯度",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "name": "dated change constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C17-euv-mask-inspection.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C17-euv-mask-inspection.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C17-euv-mask-inspection.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C17-euv-mask-inspection.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C17-euv-mask-inspection.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C17-euv-mask-inspection.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C17-euv-mask-inspection.md 代码与市场",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C17-euv-mask-inspection.md 暴露纯度",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "name": "dated change constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C20-advanced-packaging-equipment.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C20-advanced-packaging-equipment.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C20-advanced-packaging-equipment.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C20-advanced-packaging-equipment.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C20-advanced-packaging-equipment.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C20-advanced-packaging-equipment.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C20-advanced-packaging-equipment.md 代码与市场",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C20-advanced-packaging-equipment.md 暴露纯度",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "dated change constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/ASML.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/ASML.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/ASML.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/ASML.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/ASML.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/ASML.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/ASML.md 代码与市场",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/ASML.md 暴露纯度",
+      "passed": true
+    },
+    {
+      "name": "single appendix companies/ASML.md",
+      "passed": true
+    },
+    {
+      "name": "dated change companies/ASML.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/2330-TW.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/2330-TW.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/2330-TW.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/2330-TW.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/2330-TW.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/2330-TW.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/2330-TW.md 代码与市场",
+      "passed": true
+    },
+    {
+      "name": "preserved field companies/2330-TW.md 暴露纯度",
+      "passed": true
+    },
+    {
+      "name": "single appendix companies/2330-TW.md",
+      "passed": true
+    },
+    {
+      "name": "dated change companies/2330-TW.md",
+      "passed": true
+    },
+    {
+      "name": "scope",
+      "passed": true
+    },
+    {
+      "name": "seven due",
+      "passed": true
+    },
+    {
+      "name": "review counters",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedItems",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedDueItems",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedNonDueItems",
+      "passed": true
+    },
+    {
+      "name": "progress dueItemsAwaitingManualReview",
+      "passed": true
+    },
+    {
+      "name": "307 scan rows",
+      "passed": true
+    },
+    {
+      "name": "status counts",
+      "passed": true
+    },
+    {
+      "name": "inventory status counts",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C01-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C01-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C02-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C02-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C02-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C02-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C03-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C05-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C05-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C05-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C09-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C09-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C12-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C12-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C12-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C12-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C13-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C13-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C13-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C16-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C16-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C16-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C16-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C19-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C19-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C24-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C24-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C24-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C24-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C25-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C25-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C25-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C25-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C33-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C33-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C33-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C38-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C38-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C38-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C40-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C40-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C40-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C52-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C52-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D05-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D05-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D08-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D09-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D14-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C07-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C08-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C36-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C52-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C65-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C65-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D08-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D08-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D08-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D09-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D11-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D12-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D14-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C83-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C83-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C07-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C40-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C38-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C29-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C23-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C23-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C32-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C14-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C33-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-9",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-10",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-11",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-12",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-13",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-14",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C11-3",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C11-4",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C11-5",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C16-6",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C17-3",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C17-4",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C20-6",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q1-reader April 16, 2026",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q1-reader Construction is already complete",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q1-reader first half of 2027",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q1-reader second half of 2027",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q1-reader volume production is scheduled in 2028",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q2-reader JULY 16, 2026",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q2-reader slightly higher overall capacity utilization rate",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q2-reader 3 to 4 percentage points",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q2-reader convert 5-nanometer tools",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q2-reader we earn our value",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q3-management-reader 66.4%",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q3-management-reader 67.7%",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q3-management-reader 1.3 percentage points",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q3-management-reader initial ramp-up of N2 technology",
+      "passed": true
+    },
+    {
+      "name": "original tsmc-q3-management-reader 2nm 8% 3% 0%",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q $293 million",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q $467 million",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q Altera's transition to an external customer",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q deconsolidation of Altera in Q3 2025",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q risk production of products on such node in June 2026",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q $5,765",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q $11,186",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q $(2,089)",
+      "passed": true
+    },
+    {
+      "name": "original intel-q2-10q $(4,526)",
+      "passed": true
+    },
+    {
+      "name": "original samsung-q2 prior to incentive-related provisions",
+      "passed": true
+    },
+    {
+      "name": "original samsung-q2 second-generation 2nm process",
+      "passed": true
+    },
+    {
+      "name": "original samsung-q2 plans to ramp up production",
+      "passed": true
+    },
+    {
+      "name": "original samsung-q2 4nm process",
+      "passed": true
+    },
+    {
+      "name": "original samsung-broadcom memorandum of understanding (MOU)",
+      "passed": true
+    },
+    {
+      "name": "original samsung-broadcom Wireless Broadband Communications (WBC)",
+      "passed": true
+    },
+    {
+      "name": "original samsung-broadcom 2.3D and 2.5D",
+      "passed": true
+    },
+    {
+      "name": "original asml-q1-call-reader April 15, 2026",
+      "passed": true
+    },
+    {
+      "name": "original asml-q1-call-reader over 4.1 billion euros from EUV system sales",
+      "passed": true
+    },
+    {
+      "name": "original asml-q1-call-reader sales of 2 High NA systems",
+      "passed": true
+    },
+    {
+      "name": "original asml-q2-call-reader July 15, 2026",
+      "passed": true
+    },
+    {
+      "name": "original asml-q2-call-reader 3.8 billion euros from EUV system sales",
+      "passed": true
+    },
+    {
+      "name": "original asml-q2-call-reader sales of 1 High NA system",
+      "passed": true
+    },
+    {
+      "name": "original asml-q2-call-reader subset of its Intel® Core ™ Ultra Series 3",
+      "passed": true
+    },
+    {
+      "name": "original asml-q3-call-reader October 14, 2026",
+      "passed": true
+    },
+    {
+      "name": "original asml-q3-call-reader 4.1 billion euros from EUV system sales",
+      "passed": true
+    },
+    {
+      "name": "original asml-q3-call-reader sale of 1 High NA EUV system",
+      "passed": true
+    },
+    {
+      "name": "original asml-q3-call-reader roughly 65 systems",
+      "passed": true
+    },
+    {
+      "name": "original asml-q3-call-reader 44 systems we shipped last year",
+      "passed": true
+    },
+    {
+      "name": "original asml-q3-call-reader more than 1 million wafers",
+      "passed": true
+    },
+    {
+      "name": "original asml-q3-call-reader approaching 90 percent",
+      "passed": true
+    },
+    {
+      "name": "original asml-q3-call-reader 2028 and 2030",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-2026 24 July 2026",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-2026 25,000 square meters",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-2026 move-in to the new office building in July 2026",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-2026 300 square meters of cleanroom space in fall 2025",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-2026 currently building a new multifunctional factory",
+      "passed": true
+    },
+    {
+      "name": "original trumpf-speech-reader June 30",
+      "passed": true
+    },
+    {
+      "name": "original trumpf-speech-reader 9.2 percent to 791 million euros",
+      "passed": true
+    },
+    {
+      "name": "original trumpf-speech-reader high-power lasers for our customer ASML",
+      "passed": true
+    },
+    {
+      "name": "original trumpf-laser October 24, 2025",
+      "passed": true
+    },
+    {
+      "name": "original trumpf-laser series production is scheduled to begin in 2026",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-aims 4 February 2026",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-aims triples mask throughput",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-aims Digital FlexIllu",
+      "passed": true
+    },
+    {
+      "name": "original zeiss-aims pilot customers in 2026",
+      "passed": true
+    },
+    {
+      "name": "original lasertec-actis through-pellicle inspection",
+      "passed": true
+    },
+    {
+      "name": "original lasertec-actis high-NA",
+      "passed": true
+    },
+    {
+      "name": "original lasertec-actis 2023.11.24",
+      "passed": true
+    },
+    {
+      "name": "original lasertec-actis Incoming EUV mask inspection",
+      "passed": true
+    },
+    {
+      "name": "original kla-reticle Teron™ 647eS2",
+      "passed": true
+    },
+    {
+      "name": "original kla-reticle Feature availability depends on specific product model",
+      "passed": true
+    },
+    {
+      "name": "original kla-reticle TeraScan™ 597XRS",
+      "passed": true
+    },
+    {
+      "name": "original kla-reticle 248nm and 193nm",
+      "passed": true
+    },
+    {
+      "name": "original kla-reticle Deep ultraviolet (DUV)",
+      "passed": true
+    },
+    {
+      "name": "original evg-west September 29, 2026",
+      "passed": true
+    },
+    {
+      "name": "original evg-west 200-nm",
+      "passed": true
+    },
+    {
+      "name": "original evg-west sub-40-nm",
+      "passed": true
+    },
+    {
+      "name": "original evg-west 100 percent of dies",
+      "passed": true
+    },
+    {
+      "name": "original evg-west EVG®320 D2W",
+      "passed": true
+    },
+    {
+      "name": "original evg-west EVG®40 D2W",
+      "passed": true
+    },
+    {
+      "name": "original evg-west October 13-15",
+      "passed": true
+    },
+    {
+      "name": "original evg-v November 28, 2023",
+      "passed": true
+    },
+    {
+      "name": "original evg-v more than 60 percent",
+      "passed": true
+    },
+    {
+      "name": "original evg-v 1,400",
+      "passed": true
+    },
+    {
+      "name": "original evg-v completion scheduled for the second half of 2024",
+      "passed": true
+    },
+    {
+      "name": "Intel Q1 external derivation",
+      "passed": true
+    },
+    {
+      "name": "Intel Q125 external derivation",
+      "passed": true
+    },
+    {
+      "name": "TSMC margin subtraction",
+      "passed": true
+    },
+    {
+      "name": "ASML qualifier retained",
+      "passed": true
+    },
+    {
+      "name": "current docs docs/NEXT-PHASE.md",
+      "passed": true
+    },
+    {
+      "name": "current docs handoff.md",
+      "passed": true
+    },
+    {
+      "name": "current docs docs/BRIEF.md",
+      "passed": true
+    },
+    {
+      "name": "phase current",
+      "passed": true
+    },
+    {
+      "name": "future incomplete",
+      "passed": true
+    }
+  ],
+  "limitations": "检查来源锚点、算术、状态及保留字段；不证明客户验收/完整估值齐备，不替代总体验收"
+}

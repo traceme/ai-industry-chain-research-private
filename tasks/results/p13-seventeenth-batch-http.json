@@ -1,0 +1,102 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "a3175e5a16f6c73987052f4a6bf1effd7f821c48f450d815edc182cb0f90ee76"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "9f7a4577a75654d5d919a161a22e33d1a043ffe3be1be146c976a71a3389e125"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十七批更新",
+      "termFound": true,
+      "sha256": "ec1d0e29807bf1179b5d8b77c53df5271bbd348a5f332981f0cc263b53bbcb63"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "820a4da260465ff6a376871875fa9e479d1bd7ae65a8bd9be1e3aa740cc39232"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "64f43bfebe794f1d29b03d4847fe1b62a0364c04c79425b5a8e3264e88e01b98"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计99行",
+      "termFound": true,
+      "sha256": "c2fd4a69664191f2bbb5de5f30a75860e5d31e1cc94c21006d2862a803945cbf"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "IQE融资、销售与采购现金分开核对",
+      "termFound": true,
+      "sha256": "e6efef8af45451520173f1974a69fbe8f9e8b4bba9f1bd6957e344cfe80e73aa"
+    },
+    {
+      "route": "/c/C31/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "IQE融资、销售与采购现金分开核对",
+      "termFound": true,
+      "sha256": "a6dc2d0ab84de34f69e8157e3554a7f1a247de2d2011333c73dfc5c3e11ee164"
+    },
+    {
+      "route": "/c/C32/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Soitec客户资格与CRA资金口径",
+      "termFound": true,
+      "sha256": "7e5ff04c5ba8990625f85b5a8057198904885d6cb1313be96224045890bf44c2"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C23",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

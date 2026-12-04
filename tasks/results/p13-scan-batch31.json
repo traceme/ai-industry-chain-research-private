@@ -1,0 +1,53 @@
+{
+  "asOf": "2026-10-16",
+  "updates": {
+    "D02-1": {
+      "reading": "【平台用量】截至10-14滚动7天固定三模型37.4/7.07/5.65T，合计50.12T，篮子份额74.62/14.11/11.27%。距旧截止日6天，不称周环比；输入输出/缓存/付费拆分仍缺。 来源：https://openrouter.ai/rankings；详见资金质量账本第三十一批。",
+      "date": "数据截至2026-10-14；访问10-16",
+      "status": "部分读数",
+      "review": "补第二快照、UTC滚动窗口和私有请求排除边界；付费需求未证实"
+    },
+    "D02-2": {
+      "reading": "【报价】固定relace=0.0064/0.80/0.01、openai=0.10/0.50/0.01、anthropic=4/20/0.20美元/百万输入/输出/缓存读；Relace缓存高于输入未解释，Luna272000阈值另档0.20/0.75/0.02；生效日/实付未核。 来源：https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints；详见资金质量账本第三十一批。",
+      "date": "2026-10-16快照；生效日未知",
+      "status": "部分读数",
+      "review": "按API精确tag及浏览器Standard核对，避免最低价/档位错配；价差不是同质量成本结论"
+    },
+    "D02-10": {
+      "reading": "【报价】Sonnet4.6 Claude API/global标准输入3美元/百万Token；us地域各Token类别乘1.1，Batch输入1.50；平台/服务档分开。生效日、实付折扣及可比连续序列缺。 来源：https://platform.claude.com/docs/en/about-claude/pricing；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "补固定地域与等级，不能套第三方地域定价"
+    },
+    "D02-11": {
+      "reading": "【报价】Google Cloud原Vertex入口标准表Gemini2.5Flash文本输出2.50美元/百万Token，含回答和推理；≤200K/>200K输入两列相同，Priority/Flex分表。实际输出拆分和账单未取。 来源：https://cloud.google.com/vertex-ai/generative-ai/pricing；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "原表及浏览器确认思考计费，不混独立Gemini API/批量报价"
+    },
+    "D02-12": {
+      "reading": "【报价】Sonnet4.6 global缓存读0.30、5分钟写3.75、1小时写6美元/百万Token；命中刷新无额外刷新费但读仍计费，最低前缀1024。文档允许与Batch/地域叠加；实际命中/账单缺。 来源：https://platform.claude.com/docs/en/build-with-claude/prompt-caching；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "补TTL、前缀门槛及折扣条件，不把规则当实际节省"
+    },
+    "D02-13": {
+      "reading": "【规则】Fireworks批量较Serverless优惠50%，缓存命中额外优惠默认50%但随模型；条件满足才为基础价0.25倍。同页过期窗口12/24/48/72h与24h描述冲突；完成行仍计费，固定模型实付缺。 来源：https://docs.fireworks.ai/guides/batch-inference；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "补缓存叠加并保留窗口冲突，不当在线同规格降价"
+    },
+    "D02-14": {
+      "reading": "【规则】Bedrock MU按小时/模型/单元/承诺期计费，1或6月内不能删除，收费至删除；by Tokens取消续期仍付全期费，无论是否推理。当前同模型/地区保留容量单价与空闲实绩缺。 来源：https://docs.aws.amazon.com/bedrock/latest/userguide/prov-throughput.html；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "补容量产品与空闲计费边界，历史示例不当当前报价"
+    },
+    "D02-15": {
+      "reading": "【平台样本】同D02-1固定三模型合计50.12T（截至10-14滚动7天），仅prompt+completion总量；free变体单列、私有请求排除。输入/输出/缓存/批量/付费拆分仍未取，由未取改部分；不外推全市场。 来源：https://openrouter.ai/rankings；详见资金质量账本第三十一批。",
+      "date": "数据截至2026-10-14；访问10-16",
+      "status": "部分读数",
+      "review": "取得固定篮子合计与统计边界；核心付费拆分仍缺，不重复计独立证据"
+    }
+  }
+}

@@ -1,0 +1,570 @@
+{
+  "passed": true,
+  "checkCount": 141,
+  "checks": [
+    {
+      "name": "preserved AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "preserved signals/_scan-list.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C34-optical-dsp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C31-laser-chips-inp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C60-chillers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C68-eda.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C03-server-cpu.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C22-photoresist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C46-bmc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C49-power-transformers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C33-cpo.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C08-memory-interface-chips.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C28-euv-supply-chain-parts.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C12-cowos-soic.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C65-power-ready-campuses.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C13-abf-substrate.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C36-aec-retimer.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C45-mlcc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C77-planetary-roller-screw.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C07-nand-essd.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C37-connectors-copper-cable.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C09-hbm-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C32-silicon-photonics-tfln.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C57-liquid-cooling.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C10-hbm-materials.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C50-goes-steel.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C69-processor-interface-ip.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C56-china-power-equipment-export.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C83-nearline-hdd.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C63-electrical-contractors.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C24-abf-resin.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C05-hbm.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C21-silicon-wafers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C02-custom-asic.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C25-t-glass.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C19-semiconductor-test.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C61-diesel-generators.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C29-cmp-consumables.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C30-optical-transceivers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C18-deposition-etch.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C26-ccl-resin-fillers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C06-dram-cycle.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C55-hvdc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C54-power-cable-copper.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C82-mass-flow-controller.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C52-power-availability-ipp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C01-gpu-cuda.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C39-high-end-pcb.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C44-power-semis.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C64-dc-reit.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C58-ups-bbu.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C53-nuclear-fuel.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/TLN.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/6920-T.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/6146-T.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/SNPS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/CDNS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/MRVL.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/APLD.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/ONTO.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/600089-SS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/CAMT.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/298040-KS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/267260-KS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/NRG.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/AVGO.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/CEG.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/3661-TW.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/WULF.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/VST.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/3443-TW.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/BESI-AS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved companies/2330-TW.md",
+      "passed": true
+    },
+    {
+      "name": "source annual",
+      "passed": true
+    },
+    {
+      "name": "source text annual",
+      "passed": true
+    },
+    {
+      "name": "source h1",
+      "passed": true
+    },
+    {
+      "name": "source q3",
+      "passed": true
+    },
+    {
+      "name": "source asml-lease-note",
+      "passed": true
+    },
+    {
+      "name": "source asml-debt-note",
+      "passed": true
+    },
+    {
+      "name": "source asml-lease-tables",
+      "passed": true
+    },
+    {
+      "name": "source asml-debt-tables",
+      "passed": true
+    },
+    {
+      "name": "annual proof 12,916.0",
+      "passed": true
+    },
+    {
+      "name": "annual proof 1,681.9",
+      "passed": true
+    },
+    {
+      "name": "annual proof 2,709.0",
+      "passed": true
+    },
+    {
+      "name": "annual proof 12,658.5",
+      "passed": true
+    },
+    {
+      "name": "annual proof 1,573.6",
+      "passed": true
+    },
+    {
+      "name": "annual proof 57.6",
+      "passed": true
+    },
+    {
+      "name": "annual proof 201.3",
+      "passed": true
+    },
+    {
+      "name": "annual proof 114.5",
+      "passed": true
+    },
+    {
+      "name": "annual proof 1,621.4",
+      "passed": true
+    },
+    {
+      "name": "annual proof 320.5",
+      "passed": true
+    },
+    {
+      "name": "annual proof 703.7",
+      "passed": true
+    },
+    {
+      "name": "annual proof 260.2",
+      "passed": true
+    },
+    {
+      "name": "annual proof 251.4",
+      "passed": true
+    },
+    {
+      "name": "annual proof 88.7",
+      "passed": true
+    },
+    {
+      "name": "h1 proof Short-term borrowings and current portion of long-term debt 1,681.9 1,735.3",
+      "passed": true
+    },
+    {
+      "name": "h1 proof Long-term debt 2,709.0 1,984.4",
+      "passed": true
+    },
+    {
+      "name": "h1 proof Interest received 129.4 91.9",
+      "passed": true
+    },
+    {
+      "name": "h1 proof Interest paid (65.6) (43.2)",
+      "passed": true
+    },
+    {
+      "name": "h1 proof Income taxes paid, net of refunds (613.7) (1,232.0)",
+      "passed": true
+    },
+    {
+      "name": "h1 proof Accounts receivable, net (527.9) (4,227.7)",
+      "passed": true
+    },
+    {
+      "name": "h1 proof Contract assets and liabilities (2,866.4) (1,995.2)",
+      "passed": true
+    },
+    {
+      "name": "h1 proof no receivables were sold through factoring arrangements",
+      "passed": true
+    },
+    {
+      "name": "h1 proof (1,403.1) (1,399.7)",
+      "passed": true
+    },
+    {
+      "name": "h1 proof (5,354.1) (4,369.8)",
+      "passed": true
+    },
+    {
+      "name": "asml-lease-note proof 60.8",
+      "passed": true
+    },
+    {
+      "name": "asml-lease-note proof 190.6",
+      "passed": true
+    },
+    {
+      "name": "asml-lease-note proof 251.4",
+      "passed": true
+    },
+    {
+      "name": "asml-lease-note proof 16.5",
+      "passed": true
+    },
+    {
+      "name": "asml-debt-note proof 990.2",
+      "passed": true
+    },
+    {
+      "name": "asml-debt-note proof 691.7",
+      "passed": true
+    },
+    {
+      "name": "asml-debt-note proof 693.0",
+      "passed": true
+    },
+    {
+      "name": "asml-debt-note proof 3,699.2",
+      "passed": true
+    },
+    {
+      "name": "q3 proof (2,185.6) 1,703.0",
+      "passed": true
+    },
+    {
+      "name": "q3 proof (487.6) (926.3)",
+      "passed": true
+    },
+    {
+      "name": "q3 proof (2,274.9) (2,079.6)",
+      "passed": true
+    },
+    {
+      "name": "q3 proof (19.9) (86.6)",
+      "passed": true
+    },
+    {
+      "name": "debt components",
+      "passed": true
+    },
+    {
+      "name": "long debt decomposition",
+      "passed": true
+    },
+    {
+      "name": "all leases net cash",
+      "passed": true
+    },
+    {
+      "name": "H1 netcash omission",
+      "passed": true
+    },
+    {
+      "name": "ocf cash classification",
+      "passed": true
+    },
+    {
+      "name": "investingCash cash classification",
+      "passed": true
+    },
+    {
+      "name": "financingCash cash classification",
+      "passed": true
+    },
+    {
+      "name": "classification total",
+      "passed": true
+    },
+    {
+      "name": "FCF delta",
+      "passed": true
+    },
+    {
+      "name": "ASML prior research preserved",
+      "passed": true
+    },
+    {
+      "name": "full acceptance remains incomplete",
+      "passed": true
+    }
+  ]
+}

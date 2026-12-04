@@ -1,0 +1,93 @@
+{
+  "asOf": "2026-10-15",
+  "status": "部分完成：两家公司季度桥；其余公司、严格FCFF与完整EV待核验",
+  "companies": {
+    "ASML": {
+      "unit": "EUR million",
+      "standard": "US GAAP",
+      "source": "https://ml-eu.globenewswire.com/Resource/Download/5bcb0f5c-1729-4046-baad-849ca7feb9a3",
+      "publicationDate": "2026-10-14",
+      "independence": "发行人，非独立交叉验证",
+      "quarters": [
+        {
+          "period": "2026Q1",
+          "revenue": 8766.9,
+          "operatingIncome": 3157.8,
+          "ocf": -2185.6,
+          "ppePurchases": 402.4,
+          "intangiblePurchases": 19.9,
+          "serviceRevenue": 2487.5,
+          "fcf": -2607.9
+        },
+        {
+          "period": "2026Q2",
+          "revenue": 9326.5,
+          "operatingIncome": 3456.1,
+          "ocf": 1703,
+          "ppePurchases": 299.4,
+          "intangiblePurchases": 86.6,
+          "serviceRevenue": 2761.7,
+          "fcf": 1317.0
+        },
+        {
+          "period": "2026Q3",
+          "revenue": 11662,
+          "operatingIncome": 5172.8,
+          "ocf": 11797.6,
+          "ppePurchases": 413.3,
+          "intangiblePurchases": 33.9,
+          "serviceRevenue": 3288.8,
+          "fcf": 11350.4
+        }
+      ],
+      "ttm": {
+        "periodEnd": "2026-09-27",
+        "revenue": 39473.5,
+        "operatingIncome": 15217.8,
+        "ocf": 22725.3,
+        "ppePurchases": 1563,
+        "intangiblePurchases": 162.9,
+        "fcf": 20999.4,
+        "netIncome": 13474.3
+      }
+    },
+    "2330-TW": {
+      "unit": "NTD million",
+      "standard": "TIFRS",
+      "source": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/3a94d1034b9e6b22446b674f7aaf3d088a12a193/FS.pdf",
+      "publicationDate": "2026-10-15",
+      "independence": "发行人，非独立交叉验证",
+      "q1Method": "九个月累计减Q2、Q3；毛利率取Q2简报Q1比较列",
+      "q1MarginSource": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-07/0e4d9625c9ef46521afd54002f835e45a9035043/2Q26%20Presentation%20(E).pdf",
+      "quarters": [
+        {
+          "period": "2026Q1",
+          "revenue": 1134103,
+          "operatingIncome": 658966,
+          "ocf": 698976,
+          "ppePurchases": 350763,
+          "grossMargin": 66.2,
+          "fcf": 348213
+        },
+        {
+          "period": "2026Q2",
+          "revenue": 1270381,
+          "operatingIncome": 766603,
+          "ocf": 783365,
+          "ppePurchases": 496002,
+          "grossMargin": 67.7,
+          "fcf": 287363
+        },
+        {
+          "period": "2026Q3",
+          "revenue": 1494243,
+          "operatingIncome": 876445,
+          "ocf": 919776,
+          "ppePurchases": 443206,
+          "grossMargin": 66.4,
+          "fcf": 476570
+        }
+      ]
+    }
+  }
+}

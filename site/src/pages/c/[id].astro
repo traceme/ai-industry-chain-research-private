@@ -1,0 +1,123 @@
+---
+import Base from '../../layouts/Base.astro';
+import Chip from '../../components/Chip.astro';
+import EvolutionTrack from '../../components/EvolutionTrack.astro';
+import SupplyRelations from '../../components/SupplyRelations.astro';
+import { timelineRows, targets } from '../../lib/views';
+import { loadKnowledgeBase } from '../../lib/load';
+import { STAGE_NAMES, attributeSymbol, typeSymbol, extractTickers } from '../../lib/kb';
+export function getStaticPaths() {
+  const kb = loadKnowledgeBase();
+  const evolution = new Map(timelineRows(kb).map((row) => [row.entry.id, row]));
+  const companyLinks = Object.fromEntries(targets(kb).filter((t) => t.companySlug).flatMap((t) => t.tickers.map((code) => [code.ticker, `/companies/${t.companySlug}/`])));
+  return kb.entries.map((entry) => ({ params: { id: entry.id }, props: { entry, companyLinks, relations: kb.supplyRelations.filter(relation => relation.ids.includes(entry.id)), evolution: evolution.get(entry.id), siblings: kb.entries.filter((e) => e.segmentId === entry.segmentId && e.id !== entry.id) } }));
+}
+const { entry, siblings, evolution, companyLinks, relations } = Astro.props;
+const companyHref = (ticker: string) => extractTickers(ticker).map((code) => companyLinks[code]).find(Boolean);
+const c = entry.dossier;
+// Enrich the full Markdown table as well as the overview; only company cells gain links.
+const linkedHtml = c?.html.replace(/(<tr\b[^>]*data-purity[^>]*>\s*<td>)([\s\S]*?)(<\/td>\s*<td>)([\s\S]*?)(<\/td>)/g,
+  (row, start, name, middle, code, end) => {
+    const href = companyHref(code.replace(/<[^>]+>/g, ''));
+    return href && !name.includes('<a ') ? `${start}<a href="${href}">${name}</a>${middle}${code}${end}` : row;
+  });
+const summary = Array.from({ length: 5 }, (_, i) => c?.summary[i] ?? `${['阶段与依据', '距缓解时间', '拿租者与纯度', '关键分歧', '下一个数据'][i]}：未填`);
+---
+<Base title={`${entry.id} ${c?.title.replace(/^C\d+\s*/, '') ?? entry.name}`} active="/ledger/">
+  <nav class="breadcrumbs" aria-label="面包屑"><a href="/">全景</a><span>/</span><a href="/ledger/">台账</a><span>/</span>{entry.map && <><a href={`/map/${entry.map.slug}/`}>{entry.segment.replace(/（.*$/, '')}</a><span>/</span></>}{entry.id}</nav>
+  <header class="dossier-heading">
+    <p class="kicker">卡点档案 / {entry.id} <span class="grade">{entry.grade}</span></p>
+    <h1 data-pagefind-meta="title">{c?.title.replace(/^C\d+\s*/, '') ?? entry.name}</h1>
+    <div class="dossier-meta">
+      <span class="pill stage-large" data-stage={c?.stage ?? '待定'}>{c ? `${c.stage} · ${STAGE_NAMES[c.stage]}` : '档案阶段：未填'}</span>
+      <span title={c?.type || entry.type}>{typeSymbol(c?.type || entry.type)} {c?.type ? c.type.replace(/【[^】]*】/g, '').split(/[；;]/)[0] : '类型：未填'}</span>
+      <span>持久性 <b>{c?.durability == null ? '未填' : `${c.durability}/5`}</b></span>
+      <span>最近变更 <time>{c?.updated ?? '未填'}</time></span>
+      <span title={c?.attributeText}>{attributeSymbol(entry.attribute, c?.type || entry.type)} 对象属性：{entry.attribute}</span>
+    </div>
+    <div class="status-badges" aria-label="供需、优势与定价状态">
+      <span class="pill" data-status="supply" title={c?.fields['供需状态']}>供需：{c?.supply ?? '未填'}</span>
+      <span class="pill" data-status="advantage" title={c?.fields['优势状态']}>优势：{c?.advantage ?? '未填'}</span>
+      <span class="pill" data-status="pricing" title={c?.fields['定价与证据状态']}>定价与证据：{c?.pricing === null ? '未评估' : !c || c.pricing === '未填' ? '未填' : '已记录（见正文）'}</span>
+    </div>
+    <p class="source-note">登记假设：{entry.hypothesis} · {entry.grade} 级{c ? '' : ' · 尚未建档'}</p>
+  </header>
+  <section class="summary-panel" aria-labelledby="summary-heading">
+    <h2 id="summary-heading">每周摘要 <small>先读这五行</small></h2>
+    <ol>{summary.map((line) => <li>{line}</li>)}</ol>
+  </section>
+  <SupplyRelations relations={relations} compact />
+  <div class="reading-layout">
+    <article class="prose dossier-body">
+      {c ? <>
+        <section class="rent-overview" aria-label="拿租者速览">
+          <h3>拿租者速览</h3>
+          {c.rent.length ? <div class="table-scroll" tabindex="0" role="region" aria-label="拿租者与暴露纯度">
+            <table><thead><tr><th>公司 / ticker</th><th>市场</th><th>暴露纯度</th><th>载体与准入</th></tr></thead><tbody>
+              {c.rent.map((r) => <tr data-purity={r.purity}><td>{companyHref(r.ticker) ? <a href={companyHref(r.ticker)}>{r.company}</a> : r.company}<small class="mono">{r.ticker}</small></td><td>{r.markets.join(' / ') || '未填'}</td><td title={r.purityText}><span class="purity-label">{r.purity}</span><small>{r.purityText}</small></td><td>{r.accessPending && <span class="pill access-pending">准入待确认</span>}{r.access}</td></tr>)}
+            </tbody></table>
+          </div> : <p class="notice">拿租者：未填</p>}
+          <p class="source-note">保留原文的集团与业务口径；完整收入暴露、限定条件和来源见下文。</p>
+        </section>
+        <div data-research-body set:html={linkedHtml} />
+      </> : <section class="empty-dossier">
+        <h2>档案尚未建立</h2><p>此项目前仅在登记表中跟踪。</p>
+        <dl class="field-list"><dt>登记类型</dt><dd>{entry.type}</dd><dt>登记拿租者</dt><dd>{entry.holders}</dd>
+          {['档案阶段','持久性评分','共识程度','距缓解时间','拿租者核验','档案全文','变更日志','审核结论'].map((field) => <><dt>{field}</dt><dd>未填</dd></>)}
+        </dl>
+      </section>}
+    </article>
+    <aside class="dossier-sidebar" aria-label="档案导航与研究记录" data-pagefind-ignore>
+      <div class="sidebar-stack">
+      <nav class="toc" aria-label="本页目录"><h2>本页目录</h2>{c?.sections.length ? <ol>{c.sections.map((s) => <li><a href={`#${s.id}`}>{s.title.replace(/（.*$/, '')}</a></li>)}</ol> : <p>未填</p>}</nav>
+      <section class="sidebar-panel evolution-panel" aria-label="阶段历程">
+        <h2>阶段历程</h2>
+        <div class="evolution-mini-axis"><span>2022Q1</span><span>2032Q4</span></div>
+        {evolution && <EvolutionTrack row={evolution} mini />}
+        {!c?.history.length && <p class="history-missing">{c ? '历程未填' : '登记假设，未核验'}</p>}
+        <p class="source-note">实心为回溯推断，斜纹为研究观察窗，属于待检验假设。<a href="/timeline/">查看演化图与图例 →</a></p>
+        <dl class="evolution-next">
+          <dt>预计下一阶段</dt><dd>{c?.next.stage ?? '未知'}</dd>
+          <dt>观察窗</dt><dd>{c?.next.windowText || '未知'} · 推断</dd>
+          <dt>触发条件</dt><dd>{c?.next.trigger || '未知'}</dd>
+          <dt>主张性质</dt><dd>{c?.next.claim || '未填'}</dd>
+        </dl>
+      </section>
+      {Boolean(c?.nodes.length) && <section class="sidebar-panel" aria-label="缓解节点时间线"><h2>缓解节点</h2><ol class="node-timeline">{c!.nodes.map((node) => <li data-node-status={['已发生', '排期'].includes(node.status) ? node.status : '未知'}><h3>{node.node}</h3><span class="pill">{node.status}</span><p>{node.date}</p><p>主张性质：{node.claim}</p><details><summary>来源与依据</summary><p>{node.source}</p></details></li>)}</ol></section>}
+      <section class="sidebar-panel"><h2>变更日志</h2>{c?.changelog.length ? <ol class="timeline">{[...c.changelog].reverse().map((change) => <li><time datetime={change.date}>{change.date}</time><p>{change.text}</p></li>)}</ol> : <p>未填</p>}</section>
+      <details class="sidebar-panel review-panel" id="review"><summary>审核结论与来源</summary>
+        {c?.audit.current && <p data-current-audit={c.audit.current.matches ? 'matched' : 'stale'}>本次补审（{c.audit.current.date}）：{c.audit.current.verdict}。{c.audit.current.matches ? '适用当前文件版本。' : '文件已变更，原意见须重新核对。'}</p>}
+        <p data-audit-status={c?.audit.status ?? '未整理'}>历史原审：{c?.review?.verdict ?? (c?.audit.status === '待补原审' ? '待补原审；执行摘要不作为审核通过' : '未填')}</p>
+        {c && <p class="source-note">{c.audit.scope}。整理日期不改变原审核日期，也不表示其后研究已重新审核。</p>}
+        {c?.audit.sources.map((source) => <details class="audit-source"><summary>{source.kind} · {source.date}</summary>
+          <p class="source-note" style="overflow-wrap:anywhere"><code>{source.path}</code><br />{source.scope}</p>
+          <div class="prose review-body" data-research-body set:html={source.html} />
+        </details>)}
+      </details>
+      <section class="sidebar-panel"><h2>同环节其他卡点</h2><div class="chips">{siblings.map((sibling) => <Chip entry={sibling} />)}</div></section>
+      </div>
+    </aside>
+  </div>
+</Base>
+
+<style>
+  .sidebar-stack {
+    position: sticky;
+    top: 85px;
+    max-height: calc(100vh - 110px);
+    overflow-y: auto;
+    scroll-padding-block: 16px;
+  }
+  .sidebar-stack .toc {
+    position: static;
+    max-height: none;
+    overflow: visible;
+  }
+  @media (max-width: 760px) {
+    .sidebar-stack {
+      position: static;
+      max-height: none;
+      overflow: visible;
+    }
+  }
+</style>

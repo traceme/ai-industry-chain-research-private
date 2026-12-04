@@ -1,0 +1,32 @@
+{
+  "passed": true,
+  "date": "2026-10-16",
+  "finalBuildExitCode": 0,
+  "unitTests": 130,
+  "pageChecks": 44,
+  "builtPages": 166,
+  "liveRoutes": 10,
+  "httpEvidence": "tasks/results/p13-seventy-first-batch-http.json",
+  "searchEvidence": "tasks/results/p13-seventy-first-batch-search.json",
+  "layoutEvidence": "tasks/results/p13-seventy-first-batch-layout.json",
+  "buildLog": "/tmp/ai-chain-p13-20261015/batch71-final-build.log",
+  "buildLogSha256": "9b92875d00492cddd082ceeac8df9dc256a46a8aa866c7f991ca0e64319374e1",
+  "testLog": "/tmp/ai-chain-p13-20261015/batch71-final-test.log",
+  "testLogSha256": "392693a2f3212c835a40961157a97ee638030a3fa62ab205a1afa67ab96c02d1",
+  "files": {
+    "companies/BESI-AS.md": "e3b70e7fd799e1c6b73164719f3f2ba7713575039b05e4deb076a254597c6f2f",
+    "constraints/C20-advanced-packaging-equipment.md": "abb777ca92916528afec62ae9101476d78902cb6b1644e60ca05b3a97f0a6237",
+    "signals/_evidence-series.md": "6242c20be82dd3ee8e6108ab2da05afd55e55804aa9d65c9da7559cebfd58c56",
+    "signals/_scan-list.md": "05e73e37db63083d2fa89d9aff3b26c34783e13d44e5802ba45905be3a1b48a2",
+    "reviews/2026-10-15-next-phase-review.md": "91f055ce29f78fa132f7b51d40a56010f0d87e4c9f729a809a9076a744fdd062",
+    "tasks/results/p13-company-audit.json": "a3dd244d5bbbeed2c1d9bbd729413e90ef98e22ad3ac33b25b8d5fad0ba51fd1",
+    "tasks/results/p13-company-audit.md": "eae53645e81464518e65546ecd56bb945ef89e7447a7bb66708d6038a06d3ef1",
+    "docs/NEXT-PHASE.md": "3e460a02d7186666ad788b7c3a67b0dd7d5f1033fdeb35cc1852837bc0c394c7",
+    "docs/BRIEF.md": "670d69bb1c9a75e641953063dfba55814a489f806dc5f80e1fdbdacf0384e884",
+    "docs/PHASE.md": "09baeb6ea761c0d8683ab7c084ebb66a0a78506ea203da43fd78288454c2c855",
+    "handoff.md": "56e767953353adf12e47ddbb4a0bdcab3247510221dc6a5912d3966f3f83a4de"
+  },
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

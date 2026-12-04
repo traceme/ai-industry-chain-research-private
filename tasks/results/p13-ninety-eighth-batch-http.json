@@ -1,0 +1,125 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Ellendale供电负载与机房交付"
+      ],
+      "sha256": "e73317504d4e45c54d7b1755e0e02b8e74c642fac29418b4f5e1f7ccc1aa4a98"
+    },
+    {
+      "route": "/companies/APLD/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Ellendale供电负载与机房交付",
+        "供电方的上线读数与原计划"
+      ],
+      "sha256": "f37500616cc90e964d21ce47c193ab55fdff7bee2042edc44e15336b8f6534d8"
+    },
+    {
+      "route": "/c/C65/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Ellendale供电负载与机房交付",
+        "2026-08-06"
+      ],
+      "sha256": "1a470eeb705cb60889b88793107e497ef9f5fb91c6f363c4560dded03b3cbf44"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Ellendale供电负载与机房交付"
+      ],
+      "sha256": "69f4af08eea3cbb4b3d2d2716b32276155b876b2b567f2efad1e667ee106c13a"
+    },
+    {
+      "route": "/reviews/2026-10-16-p13-acceptance-gaps/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Ellendale供电负载与机房交付"
+      ],
+      "sha256": "c622ccae072c5be6e446b30eca54ed0d8439ac53115e20a5c11db7d00dc1238d"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第九十八批"
+      ],
+      "sha256": "cfe98f3d09942a74914bb4be9f67e3b4ec716685c2524a89513bf1ea48f5bd54"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第九十八批"
+      ],
+      "sha256": "b9fa77380ed34bddae9d19d41839f6f8b185ef4aa892aa4d7f6b49c6f2c86e3f"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第九十八批",
+        "0／22"
+      ],
+      "sha256": "a749aae73a12c9710265c08e409f1796def2929f9c3d97ad0729d48a727f49e2"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "098b8d29c32dee4bbd6a53f2d660448e86e1f6e5de78bb2630d44fb7eb165154"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "全部美股标的"
+      ],
+      "sha256": "a492e6864821d08db26cee5b55645c2ee09cd62739f8568dbc93492eaff75918"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "卡点"
+      ],
+      "sha256": "07a9751ffb819607dd2bbdfe6ed1d3f91d84bcc818f9bb8a51548ee7d242b7ec"
+    }
+  ]
+}

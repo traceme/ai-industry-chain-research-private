@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "c6cf189fbf1123125e1b2c17618e3bf9ad3c97f73b0e90761bf3a81dbdd7f2f0"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "97b232f58006076d5fc935f533e98c88d76329ab1ebaadadf49ddfc4fb569d15"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十三批更新",
+      "termFound": true,
+      "sha256": "a2cac9be6b26e3566d73e2c2512a7ed94f25499351ee22714901d19bdb06d8ec"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "20dd1b80802759bd859d03c74ccc0a9f601cc5ba9b2d545dacdc3a853a9e2672"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "256e8029a3e2ac0627f725890423320f5f19cbee797054d50d21c4a862407095"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计72行",
+      "termFound": true,
+      "sha256": "f3e4f8e6e4e5c43e2726ba87a9f4154e12f395e345a260549ee05088f4baa9cf"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十三批：存储扩产",
+      "termFound": true,
+      "sha256": "bcc8ee8b6b0ee5b53678dc0a8d1d2aed6475cabcbdc1e7b1ee1571937fc04c15"
+    },
+    {
+      "route": "/c/C05/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "HBF标准",
+      "termFound": true,
+      "sha256": "ad2194b5a754fb627df599d6ae1767b5acfbb8ef354e9df624ae3d41c1af26e9"
+    },
+    {
+      "route": "/c/C06/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "DRAM交期与合约价格口径",
+      "termFound": true,
+      "sha256": "722573d8894cc670f4009030d11f819555801071366cf517c4765520737e3889"
+    },
+    {
+      "route": "/c/C09/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "TOWA的订单兑现",
+      "termFound": true,
+      "sha256": "d83d4705074e9e9c7c4c9e2ac8a0f5b38274cbe14c19fbe41209cb747627fc56"
+    },
+    {
+      "route": "/c/C13/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "ABF交期补核",
+      "termFound": true,
+      "sha256": "af3ce0208c258d39b84eb32037fbc7d105dde35de31cb52e68b28bc0dd62d896"
+    }
+  ]
+}

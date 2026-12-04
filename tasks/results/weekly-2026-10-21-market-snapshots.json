@@ -1,0 +1,466 @@
+{
+  "date": "2026-10-21",
+  "scope": "11 market quote rows; full 307-row weekly review remains active",
+  "rows": [
+    {
+      "id": "C01-6",
+      "before": {
+        "reading": "【数据商快照/预测】NVDA 5.26TUSD，TTM/forward 27.53/18.00；AMD 918.32BUSD，TTM/forward 145.70/51.32；AVGO 1.64TUSD，TTM/forward 44.20/19.97。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/nvda/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】NVDA市值5.23T USD、TTM/forward PE 27.37/17.90（https://stockanalysis.com/stocks/nvda/statistics/）；AMD市值872.95B USD、TTM/forward PE 136.49/48.10（https://stockanalysis.com/stocks/amd/statistics/）；AVGO市值1.60T USD、TTM/forward PE 42.68/19.28（https://stockanalysis.com/stocks/avgo/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/stocks/nvda/statistics/",
+          "clock": "216.47 -0.62 (-0.29%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "5.23T",
+            "Enterprise Value": "5.20T",
+            "PE Ratio": "27.37",
+            "Forward PE": "17.90",
+            "Shares Outstanding": "24.15B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/amd/statistics/",
+          "clock": "534.74 -3.31 (-0.62%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "872.95B",
+            "Enterprise Value": "864.11B",
+            "PE Ratio": "136.49",
+            "Forward PE": "48.10",
+            "Shares Outstanding": "1.63B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/avgo/statistics/",
+          "clock": "334.37 -0.22 (-0.07%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "1.60T",
+            "Enterprise Value": "1.63T",
+            "PE Ratio": "42.68",
+            "Forward PE": "19.28",
+            "Shares Outstanding": "4.77B"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C02-7",
+      "before": {
+        "reading": "【事实／报价·数据商】2026-10-14美东收盘：AVGO346.25美元、市值1.65万亿美元/TTM PE44.20；MRVL245.28美元、市值2150.9亿美元/82.41。来源：https://stockanalysis.com/stocks/avgo/statistics/、https://stockanalysis.com/stocks/mrvl/statistics/；核验2026-10-15。世芯同日行情尚未补核，旧10月8日值不混列；盈利分母及跨交易所时区须分别核对，单次报价不能判定连续上升或阶段。 【第五十七批估值分母补核2026-10-16】世芯半年质押定存11,178.011百万新台币，旧净现金桥不等于可用现金；本批固定10月15日行情，不增加新报价期次，TTM租赁后现金−2,502.515，来源：https://www.alchip.com/upload/2026_10_14/3_20261014163104otro1wfvN0.pdf附注8/28及现金表。",
+        "date": "美国收盘2026-10-14；核验2026-10-15；世芯待核",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】AVGO市值1.60T USD、TTM/forward PE 42.68/19.28（https://stockanalysis.com/stocks/avgo/statistics/）；MRVL市值210.83B USD、TTM/forward PE 80.78/42.55（https://stockanalysis.com/stocks/mrvl/statistics/）；3661市值313.79B TWD、TTM/forward PE 52.84/17.87（https://stockanalysis.com/quote/tpe/3661/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/stocks/avgo/statistics/",
+          "clock": "334.37 -0.22 (-0.07%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "1.60T",
+            "Enterprise Value": "1.63T",
+            "PE Ratio": "42.68",
+            "Forward PE": "19.28",
+            "Shares Outstanding": "4.77B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/mrvl/statistics/",
+          "clock": "240.42 +3.33 (1.40%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "210.83B",
+            "Enterprise Value": "212.18B",
+            "PE Ratio": "80.78",
+            "Forward PE": "42.55",
+            "Shares Outstanding": "876.93M"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/quote/tpe/3661/",
+          "clock": "3,640.00 -75.00 (-2.02%) Oct 20, 2026, 1:30 PM CST",
+          "values": {
+            "Market Cap": "313.79B +25.7%",
+            "PE Ratio": "52.84",
+            "Forward PE": "17.87"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C03-6",
+      "before": {
+        "reading": "【数据商快照/预测】INTC 501.23BUSD，TTM/forward n/a/57.89；AMD 918.32BUSD，TTM/forward 145.70/51.32。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/intc/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】INTC市值481.79B USD、TTM/forward PE n/a/53.40（https://stockanalysis.com/stocks/intc/statistics/）；AMD市值872.95B USD、TTM/forward PE 136.49/48.10（https://stockanalysis.com/stocks/amd/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/stocks/intc/statistics/",
+          "clock": "91.69 -0.34 (-0.37%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "481.79B",
+            "Enterprise Value": "502.35B",
+            "PE Ratio": "n/a",
+            "Forward PE": "53.40",
+            "Shares Outstanding": "5.25B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/amd/statistics/",
+          "clock": "534.74 -3.31 (-0.62%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "872.95B",
+            "Enterprise Value": "864.11B",
+            "PE Ratio": "136.49",
+            "Forward PE": "48.10",
+            "Shares Outstanding": "1.63B"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C05-8",
+      "before": {
+        "reading": "【数据商快照/预测】000660 919.83TKRW，TTM/forward 5.55/3.08；005930 1,338.37TKRW，TTM/forward 10.31/3.39；MU 1.05TUSD，TTM/forward 12.30/5.18。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/quote/krx/000660/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】005930市值1,413.22T KRW、TTM/forward PE 10.38/3.35（https://stockanalysis.com/quote/krx/005930/statistics/）；MU市值1.01T USD、TTM/forward PE 12.06/5.08（https://stockanalysis.com/stocks/mu/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/quote/krx/005930/statistics/",
+          "clock": "221,000 +9,500 (4.49%) Oct 21, 2026, 2:54 PM KST",
+          "values": {
+            "Market Cap": "1,413.22T",
+            "Enterprise Value": "1,259.87T",
+            "PE Ratio": "10.38",
+            "Forward PE": "3.35",
+            "Shares Outstanding": "6.57B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/mu/statistics/",
+          "clock": "896.07 -8.83 (-0.98%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "1.01T",
+            "Enterprise Value": "945.56B",
+            "PE Ratio": "12.06",
+            "Forward PE": "5.08",
+            "Shares Outstanding": "1.13B"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C11-6",
+      "before": {
+        "reading": "【数据商快照/预测】TSM 1.92TUSD，TTM/forward 27.60/19.39；2330 63.27TTWD，TTM/forward 25.03/17.30；INTC 501.23BUSD，TTM/forward n/a/57.89；005930 1,338.37TKRW，TTM/forward 10.31/3.39。TSMC官方TTM归母2547850mTWD/EPS桥98.25；数据商利润差20279m未解释。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/tsm/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】TSM市值1.91T USD、TTM/forward PE 27.80/19.52（https://stockanalysis.com/stocks/tsm/statistics/）；INTC市值481.79B USD、TTM/forward PE n/a/53.40（https://stockanalysis.com/stocks/intc/statistics/）；005930市值1,413.22T KRW、TTM/forward PE 10.38/3.35（https://stockanalysis.com/quote/krx/005930/statistics/）；2330市值62.76T TWD、TTM/forward PE 24.67/16.95（https://stockanalysis.com/quote/tpe/2330/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/stocks/tsm/statistics/",
+          "clock": "425.08 +4.86 (1.16%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "1.91T",
+            "Enterprise Value": "1.81T",
+            "PE Ratio": "27.80",
+            "Forward PE": "19.52",
+            "Shares Outstanding": "25.93B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/intc/statistics/",
+          "clock": "91.69 -0.34 (-0.37%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "481.79B",
+            "Enterprise Value": "502.35B",
+            "PE Ratio": "n/a",
+            "Forward PE": "53.40",
+            "Shares Outstanding": "5.25B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/quote/krx/005930/statistics/",
+          "clock": "221,000 +9,500 (4.49%) Oct 21, 2026, 2:54 PM KST",
+          "values": {
+            "Market Cap": "1,413.22T",
+            "Enterprise Value": "1,259.87T",
+            "PE Ratio": "10.38",
+            "Forward PE": "3.35",
+            "Shares Outstanding": "6.57B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/quote/tpe/2330/statistics/",
+          "clock": "2,420.00 +15.00 (0.62%) Oct 21, 2026, 1:30 PM CST",
+          "values": {
+            "Market Cap": "62.76T",
+            "Enterprise Value": "59.56T",
+            "PE Ratio": "24.67",
+            "Forward PE": "16.95",
+            "Shares Outstanding": "25.93B"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C12-7",
+      "before": {
+        "reading": "【数据商快照/预测】TSM 1.92TUSD，TTM/forward 27.60/19.39；ASX 86.36BUSD，TTM/forward 47.83/28.41；AMKR 10.94BUSD，TTM/forward 19.78/16.17。TSM/ASX一ADS分别5/2普通股；展示市值与股数示算不合，ASX预测页404。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/tsm/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】ASX市值88.86B USD、TTM/forward PE 46.51/27.64（https://stockanalysis.com/stocks/asx/statistics/）；AMKR市值10.36B USD、TTM/forward PE 18.72/15.06（https://stockanalysis.com/stocks/amkr/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/stocks/asx/statistics/",
+          "clock": "40.77 -0.03 (-0.07%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "88.86B",
+            "Enterprise Value": "95.60B",
+            "PE Ratio": "46.51",
+            "Forward PE": "27.64",
+            "Shares Outstanding": "4.40B"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/amkr/statistics/",
+          "clock": "41.70 -0.19 (-0.45%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "10.36B",
+            "Enterprise Value": "10.52B",
+            "PE Ratio": "18.72",
+            "Forward PE": "15.06",
+            "Shares Outstanding": "248.45M"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C16-5",
+      "before": {
+        "reading": "【数据商快照/预测】ASML 562.33BEUR，TTM/forward 53.17/25.47；JEN 2.12BEUR，TTM/forward 25.66/18.00。ASML展示TTM至6月，按新Q3四季EPS35计算PE41.83，非正常化。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/quote/ams/ASML/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】ASML市值558.95B EUR、TTM/forward PE 41.62/25.32（https://stockanalysis.com/quote/ams/ASML/statistics/）；JEN市值2.06B EUR、TTM/forward PE 23.70/16.63（https://stockanalysis.com/quote/etr/JEN/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/quote/ams/ASML/statistics/",
+          "clock": "1,455.40 -40.60 (-2.71%) Oct 20, 2026, 5:38 PM CET",
+          "values": {
+            "Market Cap": "558.95B",
+            "Enterprise Value": "548.18B",
+            "PE Ratio": "41.62",
+            "Forward PE": "25.32",
+            "Shares Outstanding": "384.05M"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/quote/etr/JEN/statistics/",
+          "clock": "35.94 -0.36 (-0.99%) Oct 20, 2026, 5:35 PM CET",
+          "values": {
+            "Market Cap": "2.06B",
+            "Enterprise Value": "2.37B",
+            "PE Ratio": "23.70",
+            "Forward PE": "16.63",
+            "Shares Outstanding": "57.24M"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C17-5",
+      "before": {
+        "reading": "【事实／报价·数据商】2026-10-15东京15:30本地收盘39,220日元、市值3.52万亿，来源：https://stockanalysis.com/quote/tyo/6920/statistics/。FY26稀释EPS862.26、FY27公司指引EPS1,004.12，来源：https://ssl4.eir-parts.net/doc/6920/tdnet/2865490/00.pdf（2026-08-06）；【计算】同价重算45.49倍、39.06倍。页面前瞻34.77倍的预测期间/调整定义尚未齐，本地股本与ADR本轮未完整重核，保持部分。PE较旧快照下降，不满足本行PE上升条件；不能据单次报价决定阶段。 【第四十九批补核，2026-10-16】此前ADR待核为历史状态，第四十二批已核LSRCY每份0.2股。正式年报6月/8月底在外股89,630,666/89,706,615；不是10月15日实时股本，数据商市值取整及预测EPS分母仍有边界。来源：https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf第29/73页（2026-09-24）。",
+        "date": "本地收盘2026-10-15；股本截至2026-08-31；补核2026-10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】6920市值3.64T JPY、TTM/forward PE 45.45/35.05（https://stockanalysis.com/quote/tyo/6920/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/quote/tyo/6920/statistics/",
+          "clock": "40,590 +1,400 (3.57%) Oct 21, 2026, 10:25 AM JST",
+          "values": {
+            "Market Cap": "3.64T",
+            "Enterprise Value": "3.55T",
+            "PE Ratio": "45.45",
+            "Forward PE": "35.05",
+            "Shares Outstanding": "89.71M"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C19-9",
+      "before": {
+        "reading": "【数据商快照/预测】6857 24.86TJPY，TTM/forward 54.49/37.42；TER 53.67BUSD，TTM/forward 47.12/35.20；FORM 8.85BUSD，TTM/forward 78.18/32.41。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/quote/tyo/6857/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】6857市值24.80T JPY、TTM/forward PE 53.74/37.07（https://stockanalysis.com/quote/tyo/6857/statistics/）；TER市值52.62B USD、TTM/forward PE 46.20/34.73（https://stockanalysis.com/stocks/ter/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/quote/tyo/6857/statistics/",
+          "clock": "34,260 +390 (1.15%) Oct 21, 2026, 11:21 AM JST",
+          "values": {
+            "Market Cap": "24.80T",
+            "Enterprise Value": "24.50T",
+            "PE Ratio": "53.74",
+            "Forward PE": "37.07",
+            "Shares Outstanding": "723.97M"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/stocks/ter/statistics/",
+          "clock": "336.59 +1.06 (0.32%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "52.62B",
+            "Enterprise Value": "52.21B",
+            "PE Ratio": "46.20",
+            "Forward PE": "34.73",
+            "Shares Outstanding": "156.34M"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C30-7",
+      "before": {
+        "reading": "【数据商快照/预测】COHR 49.25BUSD，TTM/forward 60.74/26.57；FN 13.74BUSD，TTM/forward 29.39/21.07；300308 769.10BCNY，TTM/forward 35.82/12.80；300502 426.66BCNY，TTM/forward 32.57/14.67。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/cohr/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】COHR市值45.65B USD、TTM/forward PE 56.26/24.61（https://stockanalysis.com/stocks/cohr/statistics/）；300502市值408.66B CNY、TTM/forward PE 31.74/14.30（https://stockanalysis.com/quote/she/300502/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/stocks/cohr/statistics/",
+          "clock": "231.80 -0.22 (-0.09%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "45.65B",
+            "Enterprise Value": "47.21B",
+            "PE Ratio": "56.26",
+            "Forward PE": "24.61",
+            "Shares Outstanding": "196.93M"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/quote/she/300502/statistics/",
+          "clock": "293.10 -5.07 (-1.70%) Oct 21, 2026, 11:15 AM CST",
+          "values": {
+            "Market Cap": "408.66B",
+            "Enterprise Value": "401.61B",
+            "PE Ratio": "31.74",
+            "Forward PE": "14.30",
+            "Shares Outstanding": "1.39B"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    },
+    {
+      "id": "C48-9",
+      "before": {
+        "reading": "【数据商快照/预测】GEV 246.86BUSD，TTM/forward 26.95/44.82；ENR 113.21BEUR，TTM/forward 44.00/23.25；7011 12.10TJPY，TTM/forward 29.59/29.27。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/gev/statistics/",
+        "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【数据商快照／预测】GEV市值237.12B USD、TTM/forward PE 25.48/42.37（https://stockanalysis.com/stocks/gev/statistics/）；7011市值12.48T JPY、TTM/forward PE 30.28/29.95（https://stockanalysis.com/quote/tyo/7011/statistics/）。页面价格时钟为2026-10-20收盘或10-21当地盘中，各市场分列；市值/倍数未逐项锁定同一收盘时点，TTM截止与预测财年未在本轮逐项重核，其余未覆盖公司保持缺口。不作跨市场同时点比较或完整估值。（核验2026-10-21；T=万亿，B=十亿）",
+        "date": "价格2026-10-20/21各本地时钟；财务/预测期未重核；查新2026-10-21",
+        "status": "部分读数"
+      },
+      "sourceSnapshots": [
+        {
+          "url": "https://stockanalysis.com/stocks/gev/statistics/",
+          "clock": "890.33 -18.11 (-1.99%) At close: Oct 20, 2026, 4:00 PM EDT",
+          "values": {
+            "Market Cap": "237.12B",
+            "Enterprise Value": "228.12B",
+            "PE Ratio": "25.48",
+            "Forward PE": "42.37",
+            "Shares Outstanding": "266.33M"
+          }
+        },
+        {
+          "url": "https://stockanalysis.com/quote/tyo/7011/statistics/",
+          "clock": "3,713.00 +28.00 (0.76%) Oct 21, 2026, 9:07 AM JST",
+          "values": {
+            "Market Cap": "12.48T",
+            "Enterprise Value": "11.72T",
+            "PE Ratio": "30.28",
+            "Forward PE": "29.95",
+            "Shares Outstanding": "3.36B"
+          }
+        }
+      ],
+      "completed": false,
+      "remaining": "同一收盘时点、市值时钟、财务截止期与预测财年尚未完整配对"
+    }
+  ]
+}

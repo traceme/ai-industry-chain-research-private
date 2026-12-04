@@ -1,0 +1,134 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "d5236fae62c82181a83d87d8755dc2732d427258ebe824c14ad5a085589d3e89"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "ccdbd1bc0daf227e7ffa133b2ea658f10b0da6182e5dbf3d1f47eba648765f4a"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十一批更新",
+      "termFound": true,
+      "sha256": "f6707f5a11574eedd453f7076ef56e37e3cb855895c6ec997ac41a6adc2481bb"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "8fd112c3e00563bfd9b6c4a91a11befa62cf10ca678dcd89f2ceef276c8a8457"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "229a8c77d6c35d2212c9ea191f521229e185d569e8b701c26613deb019df6be7"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计58行",
+      "termFound": true,
+      "sha256": "2de9dd39558e54bba3bbb5308faeba8950bb7c00e2657c75da5c163bb0a356d0"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十一批：台湾供应链月度代理",
+      "termFound": true,
+      "sha256": "9be6b0fa0d5941cfcbe9bff8feae174a6b1a6669ca6c60f9ccbfff8158061c46"
+    },
+    {
+      "route": "/signals/_monthly-revenue/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "台湾供应链月营收核验",
+      "termFound": true,
+      "sha256": "3c2bef10257d56de0a5ed4ccc7a65e6760b66bf70fae3a94099cce32f4ce01af"
+    },
+    {
+      "route": "/c/C06/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "月营收补核",
+      "termFound": true,
+      "sha256": "723ffb0ed95f9027409e64d0cf3f594265ded382924fee18efcf932463463112"
+    },
+    {
+      "route": "/c/C13/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "月营收补核",
+      "termFound": true,
+      "sha256": "ea6d6dec84925a35ec8aa933a03bb65e93dab904c518feaebf09e1a9407d69a9"
+    },
+    {
+      "route": "/c/C25/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "月营收补核",
+      "termFound": true,
+      "sha256": "81be93a35af2c3ecde4833b4d413f80c805ca9b3b348abf0b8b3d17f8e981456"
+    },
+    {
+      "route": "/c/C33/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "月营收补核",
+      "termFound": true,
+      "sha256": "0e0c3e125c2866f06b8ff9524afe47b98bea800b057499fe40147740fdacbb37"
+    },
+    {
+      "route": "/c/C39/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "月营收补核",
+      "termFound": true,
+      "sha256": "4c10b7febde44a200362bde6eb636909645837c978ab40f22ff51cd79fa85ead"
+    },
+    {
+      "route": "/c/C40/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "月营收补核",
+      "termFound": true,
+      "sha256": "6d39aba01f29505955a204c0e50b38f9ccee0468ef60afe0bb9d785669f4fa61"
+    }
+  ]
+}

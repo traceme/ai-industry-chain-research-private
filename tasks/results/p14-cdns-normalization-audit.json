@@ -1,0 +1,127 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:49:48.276354+00:00",
+  "status": "progress;published;goal active",
+  "validation": {
+    "sourceAccountingChecks": 28,
+    "newFinancialTests": 7,
+    "sharedFinancialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 188,
+    "HTTPRoutes": 9,
+    "reportNumericCells": 33,
+    "classificationAndInputCells": 66,
+    "layoutCombinations": 8,
+    "screenshotsViewed": 8,
+    "twoColumnMobileAmountsVisible": true,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "conditionalCompanies": 19,
+    "missingValuationFactsCompanies": 3,
+    "operatingDCF": 15,
+    "assetCashExpressions": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "selectedWorkingBases": [
+      "BESI",
+      "DISCO",
+      "CDNS"
+    ],
+    "newGrowthGrid": 0
+  },
+  "researchDecision": {
+    "revenue": "6000",
+    "grossMarginBeforeAcquiredAmort": "0.88",
+    "annualizedQuarterExpenses": {
+      "marketing": "964.136",
+      "rd": "2125.092",
+      "ga": "354.192"
+    },
+    "restructuringAllowance": "28.899",
+    "ebita": "1807.681",
+    "gaapEbitReference": "1512.876"
+  },
+  "capital": {
+    "balanceDate": "2026-06-30",
+    "knownNetAssetBridge": "-1027.557",
+    "quarterExpenseProxy": "1054.214",
+    "assumedCashBuffer": "1100",
+    "interceptAfterBuffer": "-2127.557",
+    "remainingU": null,
+    "currentFairValue": null,
+    "identity": "Old U=1100+remainingU; buffer is a research assumption, not reported legal restriction or minimum cash"
+  },
+  "sources": {
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      "sha256": "3060736330276bdaacf379e11359ea811870502978f187b5e24d4fd462b21172",
+      "period": "FY2025",
+      "freshDownload": false
+    },
+    "half": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "sha256": "8fcc83e9255b33188a08b84aae9933117d5fbf4a61012545935a1392c8de9fda",
+      "period": "H12026/H12025",
+      "freshJinaDownload": true,
+      "publicationDate": "2026-07-29"
+    }
+  },
+  "originalModelsUnchanged": {
+    "tasks/results/p14-besi-conditional-dcf.json": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+    "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+    "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+    "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+    "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+    "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+    "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+    "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431"
+  },
+  "originalInputAndCodeFingerprintsUnchanged": 19,
+  "hashes": {
+    "tasks/p14_cdns_normalization.py": "66e9ab72f69ed83aa036e567ffc7dd17aaa087b4c2ebd380200ab4cc614da2c1",
+    "tasks/test_p14_cdns_normalization.py": "451f5d238dff23a9873dbb2305502537e7978de5898d2e366f3f73235915c5cb",
+    "site/src/styles/global.css": "b8015e69bca44f55bae36c2a0ad767814a0ad1e78650c16f0f89d6a4f3bdc710",
+    "reviews/2026-10-19-cdns-normalized-maintenance.md": "a2a7f2e84afaeb4f1e54d78291ca8e45f77a698eacc95a3087eed3d5254f330e",
+    "reviews/2026-10-18-cdns-reinvestment-valuation.md": "39f3318a8a06693c483600ef1be43eb901a119ea3e656d83222d812e268658af",
+    "companies/CDNS.md": "3db453ad2f953e351758d47a7c7a2faf90ae291a261bdc1cdb94005443cfba88",
+    "signals/_weekly-status.md": "8b17961951e6820fbce493c2e011232c2245249d2c21a219d5147d64ab5eda1a",
+    "signals/_valuation-readiness.md": "81ad507dcb859678a170290a889774e6f04b450ac965f21701804ef299c71da3",
+    "watchlist.md": "e400bce27246abd8526572163d948489106cbd42cadf1c27b5beb7e018734c53",
+    "docs/BRIEF.md": "d6d91937ad2ca6f49fc4d8549bedb7cacc662e7fe67de74c7aab314d50eb99d5",
+    "docs/PHASE.md": "0f6dc4cf3683fdeeabed050c7363610522a77ff5abdec0d4be0681fedb14a298",
+    "docs/NEXT-PHASE.md": "058597db227b4039ba6cd9f275c09e20f01ce147e18418b9a535ca220a108ccf",
+    "handoff.md": "209e9a892eb01dae3626892fb753668220bc76d5e9e43b6b8bbf9f53c619aa3c"
+  },
+  "evidenceHashes": {
+    "p14-cdns-normalization-search.json": "d79b67500aa96af69bbc85f066211083d019eb0ffe5c7cc9773b1a26d65f6b42",
+    "p14-cdns-normalization-http.json": "a6dd32ed1e92123deffbdc61eab60942e9087a9129b605ecc556d7ce7505aa54",
+    "p14-cdns-normalization-layout.json": "440b2d1378e38f3169344fd5ca992a6c29ae4bcdc82a7f94edc0ed63798ebb10",
+    "p14-cdns-normalization-layout-before-width-fix.json": "121848e238f3508f3d3d30baf1b5b0fa10ff5e8fc02cb1c6087dfb987f58e83b",
+    "p14-cdns-normalization.json": "8214e18884835c6f3097f0816ab46dc7aba9d5ff66ef3249a5aed24b4a928481",
+    "p14-cdns-normalization-source-check.json": "97a7af9748e0635d19cfe914fcb3a4536c57e284e027da037157364cc829d416"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": "Recent six-node evidence retained; acquired amort,finite schedule and settlement timing closed;no fresh calendar or new reporting period claimed.",
+    "2_cards": "9 cards x6 fields verified;underlying product gaps retained.",
+    "3_cashValuation": "CDNS work earnings/tax/total-budget pairing selected;BESI/DISCO/CDNS work bases established;GUC/Lasertec normalization and actual tax/cash/capital calibration remain.",
+    "4_status": "Single current-status source and9HTTP routes verified;watchlist summary synchronized;8layouts and actual search click passed."
+  },
+  "previousGoalTurn": "Project review found stale handoff and pending CDNS publication closure; current fresh134tests/188page output check passed.",
+  "thisGoalTurn": "Closed CDNS publication evidence, corrected mobile two-column tables and synchronized handoff; next priority GUC/Lasertec financial review.",
+  "scopeGuard": "P13 0/9 and0/22 retained as historical quality indicators, not sole completion gates.",
+  "remaining": {
+    "GUC_LasertecNormalization": true,
+    "actualCashTax": null,
+    "actualCashInterest": null,
+    "economicMaintenance": null,
+    "completeCurrentCapital": null
+  },
+  "browserSession": "p14-cdns-normalization closed;terminalexit0",
+  "stagesRatingsAccessChanged": false,
+  "originalModelValuesChanged": false,
+  "goalComplete": false
+}

@@ -1,0 +1,461 @@
+{
+  "date": "2026-10-19",
+  "unit": "million USD",
+  "sources": {
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      "publicationDate": "2026-02-19",
+      "accessDate": "2026-10-18",
+      "path": "/tmp/ai-chain-p14-cdns-annual-recheck.txt",
+      "sha256": "3060736330276bdaacf379e11359ea811870502978f187b5e24d4fd462b21172",
+      "freshJina": {
+        "path": "/tmp/ai-chain-p14-cdns-liquidity/annual-jina.txt",
+        "sha256": "3f146c543d85cdc6ac1e7d7df7ae822e47042e8fbcddd8992e563048f2d5f1f8"
+      }
+    },
+    "half": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "publicationDate": "2026-07-29",
+      "accessDate": "2026-10-18",
+      "path": "/tmp/ai-chain-p14-cdns-q2-recheck.txt",
+      "sha256": "8fcc83e9255b33188a08b84aae9933117d5fbf4a61012545935a1392c8de9fda",
+      "freshJina": {
+        "path": "/tmp/ai-chain-p14-cdns-liquidity/half-jina.txt",
+        "sha256": "8e9109fa170b4a3c90deee6d14206125fbe36bf71a7f57e6e71227d1b942a4bc"
+      }
+    }
+  },
+  "bindings": {
+    "annual CF depreciation": {
+      "source": "annual",
+      "pattern": "Depreciationandamortization227,828196,935145,292",
+      "matchedText": "Depreciationandamortization227,828196,935145,292"
+    },
+    "half CF depreciation": {
+      "source": "half",
+      "pattern": "Depreciationandamortization201,611106,592",
+      "matchedText": "Depreciationandamortization201,611106,592"
+    },
+    "annual CF compensation": {
+      "source": "annual",
+      "pattern": "Stock-basedcompensation455,175391,219325,611",
+      "matchedText": "Stock-basedcompensation455,175391,219325,611"
+    },
+    "half CF compensation": {
+      "source": "half",
+      "pattern": "Stock-basedcompensation285,073225,938",
+      "matchedText": "Stock-basedcompensation285,073225,938"
+    },
+    "annual employee remittance cash": {
+      "source": "annual",
+      "pattern": "Stockreceivedforpaymentofemployeetaxesonvestingofrestrictedstock\\(169,842\\)\\(237,737\\)\\(136,396\\)",
+      "matchedText": "Stockreceivedforpaymentofemployeetaxesonvestingofrestrictedstock(169,842)(237,737)(136,396)"
+    },
+    "half employee remittance cash": {
+      "source": "half",
+      "pattern": "Stockreceivedforpaymentofemployeetaxesonvestingofrestrictedstock\\(140,722\\)\\(94,334\\)",
+      "matchedText": "Stockreceivedforpaymentofemployeetaxesonvestingofrestrictedstock(140,722)(94,334)"
+    },
+    "annual cash acquisitions": {
+      "source": "annual",
+      "pattern": "Cashpaidinbusinesscombinations,netofcashacquired\\(429,538\\)\\(737,574\\)\\(198,351\\)",
+      "matchedText": "Cashpaidinbusinesscombinations,netofcashacquired(429,538)(737,574)(198,351)"
+    },
+    "half cash acquisitions": {
+      "source": "half",
+      "pattern": "Cashpaidinbusinesscombinations,netofcashacquired\\(2,100,292\\)\\(122,146\\)",
+      "matchedText": "Cashpaidinbusinesscombinations,netofcashacquired(2,100,292)(122,146)"
+    },
+    "annual cash interest": {
+      "source": "annual",
+      "pattern": "Cashpaidforinterest111,95143,21934,934",
+      "matchedText": "Cashpaidforinterest111,95143,21934,934"
+    },
+    "half cash interest": {
+      "source": "half",
+      "pattern": "Cashpaidforinterest63,62955,971",
+      "matchedText": "Cashpaidforinterest63,62955,971"
+    },
+    "dated credit1250 and conditional500": {
+      "source": "half",
+      "pattern": "borrowingsupto1\\.25billion.*?additional500\\.0millionupon.*?lendercommitments",
+      "matchedText": "borrowingsupto1.25billion,withtherighttorequestincreasedcapacityuptoanadditional500.0millionuponthereceiptoflendercommitments"
+    },
+    "credit2029 expiration": {
+      "source": "half",
+      "pattern": "expiresonAugust14,2029",
+      "matchedText": "expiresonAugust14,2029"
+    },
+    "June no credit draw": {
+      "source": "half",
+      "pattern": "AsofJune30,2026,Cadencehadnooutstandingborrowings",
+      "matchedText": "AsofJune30,2026,Cadencehadnooutstandingborrowings"
+    },
+    "June credit covenant compliance": {
+      "source": "half",
+      "pattern": "AsofJune30,2026,Cadencewasincompliancewithallcovenants",
+      "matchedText": "AsofJune30,2026,Cadencewasincompliancewithallcovenants"
+    },
+    "funded-debt EBITDA covenant": {
+      "source": "half",
+      "pattern": "fundeddebttoEBITDArationotgreaterthan3\\.5to1",
+      "matchedText": "fundeddebttoEBITDArationotgreaterthan3.5to1"
+    },
+    "foreign cash84pct is ownership location": {
+      "source": "half",
+      "pattern": "Approximately84%ofourcashandcashequivalentswasheldbyourforeignsubsidiariesasofJune30,2026",
+      "matchedText": "Approximately84%ofourcashandcashequivalentswasheldbyourforeignsubsidiariesasofJune30,2026"
+    }
+  },
+  "checks": [
+    "prior normalization JSON preserved",
+    "prior normalization code preserved",
+    "annual archived official body hash",
+    "annual fresh official Jina body",
+    "half archived official body hash",
+    "half fresh official Jina body",
+    "annual CF depreciation",
+    "half CF depreciation",
+    "annual CF compensation",
+    "half CF compensation",
+    "annual employee remittance cash",
+    "half employee remittance cash",
+    "annual cash acquisitions",
+    "half cash acquisitions",
+    "annual cash interest",
+    "half cash interest",
+    "dated credit1250 and conditional500",
+    "credit2029 expiration",
+    "June no credit draw",
+    "June credit covenant compliance",
+    "funded-debt EBITDA covenant",
+    "foreign cash84pct is ownership location",
+    "dated2027 bond maturity September10 positively matched",
+    "TTM D&A322.847",
+    "TTM SBC514.310 and cash remittance216.230",
+    "TTM interest119.609 and cash acquisition2407.684",
+    "employeeTax independent TTM roll",
+    "acquisitions independent TTM roll",
+    "selected1700 covers both compensation cash budgets",
+    "compensation suballocation fits chosen operating cost pool",
+    "year1 cash inside original net budget",
+    "year1 EBITA FCFF unchanged",
+    "year2 cash inside original net budget",
+    "year2 EBITA FCFF unchanged",
+    "year3 cash inside original net budget",
+    "year3 EBITA FCFF unchanged",
+    "year4 cash inside original net budget",
+    "year4 EBITA FCFF unchanged",
+    "year5 cash inside original net budget",
+    "year5 EBITA FCFF unchanged",
+    "year6 cash inside original net budget",
+    "year6 EBITA FCFF unchanged",
+    "year7 cash inside original net budget",
+    "year7 EBITA FCFF unchanged",
+    "year8 cash inside original net budget",
+    "year8 EBITA FCFF unchanged",
+    "year9 cash inside original net budget",
+    "year9 EBITA FCFF unchanged",
+    "year10 cash inside original net budget",
+    "year10 EBITA FCFF unchanged",
+    "terminal total and FCFF retained",
+    "non-acquired D&A135.763 separated",
+    "gross budget reconciles unchanged FCFF",
+    "repeat-sized deal cannot fit even zero other investment bound",
+    "negative partial capital retained not clipped",
+    "30pct decline fixed-cost EBITA8.7187031",
+    "debt-service stress cash positive but repeat deal negative",
+    "preserved tasks/results/p14-besi-conditional-dcf.json",
+    "preserved tasks/results/p14-cdns-conditional-dcf.json",
+    "preserved tasks/results/p14-priority-conditional-dcf.json",
+    "preserved tasks/results/p14-expanded-conditional-dcf.json",
+    "preserved tasks/results/p14-supplier-conditional-dcf.json",
+    "preserved tasks/results/p14-manufacturing-cash.json",
+    "preserved tasks/results/p14-power-cash.json",
+    "preserved tasks/results/p14-project-cash.json",
+    "preserved tasks/results/p14-besi-tax-bridge.json",
+    "preserved tasks/results/p13-fiftieth-batch-besi.json",
+    "preserved tasks/results/p14-cdns-capital-cash.json",
+    "preserved tasks/results/p13-forty-fourth-batch-cdns.json",
+    "preserved tasks/results/p13-sixty-eighth-batch-cdns.json",
+    "preserved tasks/results/p14-cdns-lease-tax.json",
+    "preserved tasks/p14_cdns_conditional_dcf.py",
+    "preserved tasks/p14_besi_conditional_dcf.py",
+    "preserved tasks/results/p13-fifty-fifth-batch-disco.json",
+    "preserved tasks/results/p13-fifty-sixth-batch-guc.json",
+    "preserved tasks/results/p13-forty-ninth-batch-lasertec.json",
+    "preserved tasks/p14_priority_conditional_dcf.py",
+    "preserved tasks/results/p13-seventy-fifth-batch-asml.json",
+    "preserved tasks/results/p13-fifty-fourth-batch-tsmc.json",
+    "preserved tasks/results/p13-fifty-first-batch-avgo.json",
+    "preserved tasks/results/p13-forty-fifth-batch-snps.json",
+    "preserved tasks/p14_expanded_conditional_dcf.py",
+    "preserved tasks/p14_supplier_conditional_dcf.py",
+    "preserved tasks/p14_manufacturing_cash.py",
+    "AGENTS preserved"
+  ],
+  "checksPassed": 85,
+  "ttmInputs": {
+    "da": "322.847",
+    "sbc": "514.310",
+    "employeeTaxRemittance": "216.230",
+    "cashInterest": "119.609",
+    "cashAcquisitions": "2407.684"
+  },
+  "reserve": {
+    "oldResearchBuffer": "1100",
+    "firstYearRevenue": "6810.6000",
+    "originalEconomicFcff": 520.9635476326713,
+    "firstYearCompensationBudget": "600.0318427551762078503527889",
+    "firstYearEmployeeRemittanceBudget": "252.2698087903244180036977378",
+    "financingInterestBudget": "120",
+    "cases": {
+      "cashSettledAnnualUse": "6409.6364523673287",
+      "equitySettledAnnualUse": "6061.874418402476910153344949",
+      "cashSettledQuarter": "1602.409113091832175",
+      "equitySettledQuarter": "1515.468604600619227538336237",
+      "economicFcffUnchanged": "520.9635476326713",
+      "actualGrantCohortMatched": false
+    },
+    "selectedInitialReserve": "1700",
+    "actualMinimumCash": null,
+    "compensationAllocationIsResearchChoice": true,
+    "actualSameGrantCohortMatched": false,
+    "economicCompensationCostRetained": true
+  },
+  "allocation": {
+    "years": [
+      {
+        "revenueBefore": "6000",
+        "revenue": "6810.6000",
+        "totalNetInvestment": "881.7704845719638",
+        "retainedCashIncrease": "229.6700",
+        "otherNetInvestment": "652.1004845719638",
+        "year": 1,
+        "ebita": 2051.8987031,
+        "taxBudget": 430.898727651,
+        "amortBudgetBridge": 218.26594324436505,
+        "fcff": 520.9635476326713
+      },
+      {
+        "revenueBefore": "6810.6000",
+        "revenue": "7730.71206000",
+        "totalNetInvestment": "1000.8976770376361",
+        "retainedCashIncrease": "260.69841700",
+        "otherNetInvestment": "740.1992600376361",
+        "year": 2,
+        "ebita": 2329.1102178888104,
+        "taxBudget": 489.11314575665017,
+        "amortBudgetBridge": 247.75367217667878,
+        "fcff": 591.3457229178453
+      },
+      {
+        "revenueBefore": "7730.71206000",
+        "revenue": "8775.131259306000",
+        "totalNetInvestment": "1136.118953205421",
+        "retainedCashIncrease": "295.918773136700",
+        "otherNetInvestment": "840.200180068721",
+        "year": 3,
+        "ebita": 2643.7730083255883,
+        "taxBudget": 555.1923317483735,
+        "amortBudgetBridge": 281.2251932877481,
+        "fcff": 671.236530084046
+      },
+      {
+        "revenueBefore": "8775.131259306000",
+        "revenue": "9960.65149243824000",
+        "totalNetInvestment": "1289.6086237834731",
+        "retainedCashIncrease": "335.89739938746800",
+        "otherNetInvestment": "953.71122439600510",
+        "year": 4,
+        "ebita": 3000.9467417503747,
+        "taxBudget": 630.1988157675787,
+        "amortBudgetBridge": 319.2187169009228,
+        "fcff": 761.9205852984
+      },
+      {
+        "revenueBefore": "9960.65149243824000",
+        "revenue": "11306.3355090666456000",
+        "totalNetInvestment": "1463.8347488566203",
+        "retainedCashIncrease": "381.2771380447149200",
+        "otherNetInvestment": "1082.5576108119053800",
+        "year": 5,
+        "ebita": 3406.3746465608506,
+        "taxBudget": 715.3386757777786,
+        "amortBudgetBridge": 362.34516555423744,
+        "fcff": 864.8560563722144
+      },
+      {
+        "revenueBefore": "11306.3355090666456000",
+        "revenue": "12596.162263940970000",
+        "totalNetInvestment": "1536.9317557436407",
+        "retainedCashIncrease": "365.4509138810585800",
+        "otherNetInvestment": "1171.4808418625821200",
+        "year": 6,
+        "ebita": 3794.973866240513,
+        "taxBudget": 796.9445119105077,
+        "amortBudgetBridge": 403.6815020406649,
+        "fcff": 1057.4160965457
+      },
+      {
+        "revenueBefore": "12596.162263940970000",
+        "revenue": "13768.361124223314000",
+        "totalNetInvestment": "1550.368548676029",
+        "retainedCashIncrease": "332.123010413330800",
+        "otherNetInvestment": "1218.245538262698200",
+        "year": 7,
+        "ebita": 4148.134134232854,
+        "taxBudget": 871.1081681888993,
+        "amortBudgetBridge": 441.2481026205691,
+        "fcff": 1285.409314747357
+      },
+      {
+        "revenueBefore": "13768.361124223314000",
+        "revenue": "14760.2338596123630000",
+        "totalNetInvestment": "1481.1305468380472",
+        "retainedCashIncrease": "281.0306083602305500",
+        "otherNetInvestment": "1200.0999384778166500",
+        "year": 8,
+        "ebita": 4446.9657172629895,
+        "taxBudget": 933.8628006252278,
+        "amortBudgetBridge": 473.03561593335496,
+        "fcff": 1558.9367538663596
+      },
+      {
+        "revenueBefore": "14760.2338596123630000",
+        "revenue": "15513.3009911297862000",
+        "totalNetInvestment": "1298.8131005921898",
+        "retainedCashIncrease": "213.3690205966032400",
+        "otherNetInvestment": "1085.4440799955865600",
+        "year": 9,
+        "ebita": 4673.849908157747,
+        "taxBudget": 981.5084807131269,
+        "amortBudgetBridge": 497.16989305827474,
+        "fcff": 1896.358433794156
+      },
+      {
+        "revenueBefore": "15513.3009911297862000",
+        "revenue": "15978.7000208636796000",
+        "totalNetInvestment": "957.0536753579651",
+        "retainedCashIncrease": "131.8630584246031300",
+        "otherNetInvestment": "825.1906169333619700",
+        "year": 10,
+        "ebita": 4814.06540540248,
+        "taxBudget": 1010.9537351345207,
+        "amortBudgetBridge": 512.0849898500229,
+        "fcff": 2333.9730050599715
+      }
+    ],
+    "terminal": {
+      "revenueBefore": "15978.7000208636796000",
+      "revenue": "16458.06102148959025403265289",
+      "totalNetInvestment": "985.7652856187041",
+      "retainedCashIncrease": "135.8189501773413519759183188",
+      "otherNetInvestment": "849.9463354413627480240816812"
+    },
+    "originalFcffAndOperatingValueUnchanged": true,
+    "combinedEbitaNetInvestment": "1100.03642781632885",
+    "nonAcquiredDaBudget": "158.3910930527716503789299171",
+    "grossFundingBudget": "1258.427520869100500378929917",
+    "acquisitionBound": {
+      "hypotheticalRepeatCash": "2407.684",
+      "maximumGrossBudgetForAcquisitions": "1028.757520869100500378929917",
+      "minimumExtraInvestment": "1378.926479130899499621070083",
+      "otherInvestmentAssumedZeroForBound": true,
+      "historicalCashChargedAgain": false,
+      "actualFutureAcquisition": null,
+      "firstYearFcffIfOnlyMinimumExcessAdded": "-857.962931498228199621070083",
+      "oneTimeMinimumPresentValueCost": "1253.569526482635908746427348"
+    },
+    "actualFutureDealBudget": null
+  },
+  "datedFunding": {
+    "date": "2026-06-30",
+    "cash": "1440.443",
+    "foreignCashApproxPercent": 84,
+    "foreignCashTreatedAsRestricted": false,
+    "foreignCashCurrentlyAvailable": null,
+    "baseCredit": 1250,
+    "conditionalExpansion": 500,
+    "possibleMaximum": 1750,
+    "expansionCountedAsCommitted": false,
+    "actualCurrentExpansionCommitment": null,
+    "creditExpiry": "2029-08-14",
+    "drawnAtJune": 0,
+    "covenantCompliantAtJune": true,
+    "currentCreditAvailability": null,
+    "actualCurrentCovenantCompliance": null,
+    "fundedDebtEbitdaBaseLimit": "3.5",
+    "contractEbitdaAndAcquisitionAdjustmentsVerified": false,
+    "principalForStress": 500,
+    "disclosedMaturity": "2027-09-10",
+    "actualCurrentPrincipal": null
+  },
+  "capital": {
+    "previousKnownBridge": "-1027.557",
+    "selectedReserve": "1700",
+    "afterReserve": "-2727.557",
+    "unchangedOperatingValue": "19452.499612329753",
+    "numeratorBeforeOtherU": "16724.942612329753",
+    "grossJuneCashLessReserve": "-259.557",
+    "reserveAssumptionIncrease": "600",
+    "oldUIdentity": "U_original = 1700 + U_new_other",
+    "actualCurrentCash": null,
+    "actualCurrentShares": null,
+    "residualAdjustment": null,
+    "actualCurrentValue": null,
+    "grossJuneDifferenceIsCurrentBankShortfall": false,
+    "foreignCashOrCreditAddedAsSecondAdjustment": false
+  },
+  "stressOperating": {
+    "revenue": "4767.420000",
+    "fixedCOGS": "817.272000",
+    "fixedSGA": "3941.4292969",
+    "ebit": "8.7187031",
+    "taxBudget": "1.830927651",
+    "nopat": "6.887775449",
+    "originalTotalNetInvestment": "1100.03642781632885",
+    "baselineRetainedCashIncreaseRemoved": "229.6700",
+    "investmentExcludingCashRetention": "870.36642781632885",
+    "fcffWithOriginalRetention": "-1093.14865236732885",
+    "extraAdvanceGap": "0",
+    "financingPrincipal": "0",
+    "fundingCashChange": "-863.47865236732885",
+    "startingCashReserve": "1700",
+    "endingCashReserve": "836.52134763267115",
+    "shortfallToUnchangedReserveTarget": "863.47865236732885",
+    "negativeCash": false,
+    "actualSolvencyVerified": false
+  },
+  "stressLiquidity": {
+    "cashSettledFundingChange": "-1483.47865236732885",
+    "equitySettledFundingChange": "-1135.716618402477060153344949",
+    "cashSettledEndingReserve": "216.52134763267115",
+    "equitySettledEndingReserve": "564.283381597522939846655051",
+    "cashSettledEndingWithRepeat": "-1162.405131498228349621070083",
+    "equitySettledEndingWithRepeat": "-814.643097533376559774415032",
+    "financingInterest": "120",
+    "datedPrincipalAssumedPaid": "500",
+    "actualCurrentSolvencyVerified": false,
+    "financingFlowsAddedToOperatingValuation": false
+  },
+  "stressOperatingScope": "EBITA basis: COGS excludes acquired amortization; operating financing rows are excluded by classification, not verified actual zeros.",
+  "originalInputHashes": {
+    "normal": "8214e18884835c6f3097f0816ab46dc7aba9d5ff66ef3249a5aed24b4a928481",
+    "cash": "4566e40ee58714bd551f8baab73b33be8208164096642e2687065f6591d122b8",
+    "lease": "8ac5c826eec4635a43a08e3d1c142e86adf661ae6ea73d2ce60eac7721e12aec"
+  },
+  "companyComplete": false,
+  "goalComplete": false,
+  "currentFairValue": null,
+  "limits": [
+    "Both settlement classifications are forward budget assumptions, not verified matching of historical grant cohorts.",
+    "Do not add employee remittance on top of the full cash-compensation case; the equity case removes the same budgeted cost first.",
+    "Financing interest/principal are liquidity uses; no second operating valuation deduction after debt is already in capital.",
+    "Cash acquisitions2407.684 are historical; the repeat is hypothetical and only excess over existing gross budget is tested.",
+    "Maximum acquisition allocation assumes no other gross investment; actual equipment/WC/maintenance would enlarge the gap.",
+    "Growth might be organic; repeat-sized acquisitions are not a required forecast or a scenario probability.",
+    "Foreign cash location is not legal restriction; base credit and contingent expansion are distinct and dated.",
+    "Stress covenant compliance cannot be inferred from model EBITA; contract EBITDA and qualifying acquisition adjustments differ."
+  ]
+}

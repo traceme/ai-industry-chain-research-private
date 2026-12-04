@@ -1,0 +1,371 @@
+{
+  "asOf": "2026-10-15",
+  "scope": [
+    "C05-2",
+    "C05-5",
+    "C05-7",
+    "C06-1",
+    "C06-2",
+    "C06-5",
+    "C09-3",
+    "C09-4",
+    "C13-1"
+  ],
+  "sources": [
+    {
+      "name": "radar005",
+      "url": "https://insights.trendforce.com/p/weekly-radar-005",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-radar005.txt",
+      "bytes": 7267,
+      "sha256": "81714c3103d13a28db64c95671015a2130a4c5ee73c6d4c922e504ed921a5ceb",
+      "documentDate": "2026-10-12"
+    },
+    {
+      "name": "radar-archive",
+      "url": "https://insights.trendforce.com/archive",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-radar-archive.txt",
+      "bytes": 15804,
+      "sha256": "679e34a878382a543ab02f416ff479c4589f791bce1268e009c3489d66417483",
+      "documentDate": null
+    },
+    {
+      "name": "towa-index",
+      "url": "https://www.towajapan.co.jp/en/ir/library/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-towa-index.txt",
+      "bytes": 31816,
+      "sha256": "e055919c3ed76ed269580eeff79ea4a9f36949c048a9bb8a9cf1b2106ea2504e",
+      "documentDate": null
+    },
+    {
+      "name": "sk-yongin",
+      "url": "https://news.skhynix.com/en/new-facility-investment-for-yongin-semiconductor-cluster/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-sk-yongin.txt",
+      "bytes": 4656,
+      "sha256": "c9a8da1cc924c459fb641135dc31af4e07b9066eab62611ef3d60ae3d7c7bfc6",
+      "documentDate": "2026-02-25"
+    },
+    {
+      "name": "micron-q4-pdf",
+      "url": "https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "官方PDF直读",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-micron-q4-pdf.pdf",
+      "bytes": 116740,
+      "sha256": "2821d4ccaae50b40dcd28cd4e766c69c509e73d666e4109d5907c7205a03b700",
+      "documentDate": "2026-09-30"
+    },
+    {
+      "name": "towa-q1",
+      "url": "https://www.towajapan.co.jp/en/wp-content/uploads/sites/3/2026/08/2026first_quarter_eng.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "官方PDF直读",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-towa-q1.pdf",
+      "bytes": 352246,
+      "sha256": "5ffc14729debe57985d3132cd667e5b38a8f70eaa712e145586519370b58fda0",
+      "documentDate": "2026-08-06"
+    },
+    {
+      "name": "towa-q1-slides",
+      "url": "https://www.towajapan.co.jp/en/wp-content/uploads/sites/3/2026/08/2026first_quarter_presentation_eng.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "官方PDF直读",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-towa-q1-slides.pdf",
+      "bytes": 625494,
+      "sha256": "ef8e5b687e06dff2d0bd2b740953d8f6f3e84792c06aae678d955fdba97148df",
+      "documentDate": "2026-08-06"
+    },
+    {
+      "name": "radar005-image",
+      "url": "https://substack-post-media.s3.amazonaws.com/public/images/e566c593-5538-4cc1-847d-3b5c0cccabc7_2048x1838.png",
+      "accessDate": "2026-10-15",
+      "backend": "官方公开图直读",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-radar005-image.png",
+      "bytes": 316170,
+      "sha256": "88b46fb02a530f18619c8cd587d090aacace902e8bd85b34f451af383c25d87e",
+      "documentDate": "2026-10-12"
+    },
+    {
+      "name": "tf-hbm-model",
+      "url": "https://www.trendforce.com/presscenter/news/20260602-13074.html",
+      "documentDate": "2026-06-02",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/cafe5647be501250-supplement.txt",
+      "sha256": "68979a5deedca30cb1533dd1ec3975e0587f6848ec830470b8d062c39c6c20e6",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "机构模型与预测"
+    },
+    {
+      "name": "tf-hbm-price",
+      "url": "https://www.trendforce.com/presscenter/news/20260929-13255.html",
+      "documentDate": "2026-09-29",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/f6be93deb07dbda3-supplement.txt",
+      "sha256": "b3ca599967cace8fe6119416ce337c9ac5b8415711624308993cb947cd32bd8e",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "机构价格预测，非同规格成交"
+    },
+    {
+      "name": "tf-prices",
+      "url": "https://www.trendforce.cn/presscenter/news/20260930-13257.html",
+      "documentDate": "2026-09-30",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/a088d43014e8f291-retry.txt",
+      "sha256": "9c11a818e6e6afd06477ac81af7515484ee91d081fd287459c42725881719c82",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "机构合约价预测，非结算"
+    },
+    {
+      "name": "radar004",
+      "url": "https://insights.trendforce.com/p/weekly-radar-004",
+      "documentDate": "2026-10-05",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/15d5b33c37aa6ba4-retry.txt",
+      "sha256": "c4820f9ff1cbe83cf1b1983156d68ed00cc341cd5f709efe6fba9dadf52e74b6",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "机构综合交期观察"
+    },
+    {
+      "name": "sk-q2",
+      "url": "https://news.skhynix.com/en/q2-2026-business-results/",
+      "documentDate": "2026-07-29",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/fabf6ddf5c5fb1d7-retry.txt",
+      "sha256": "073304ea791e6320ebcbf053d53bd1e842011e0db153f2acb56a4390d3bb453f",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "厂商出货自述与扩产计划"
+    },
+    {
+      "name": "samsung-q2",
+      "url": "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results",
+      "documentDate": "2026-07-30",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/539510a5b969765a-retry.txt",
+      "sha256": "6c8473a785dccb1fff8d976bee66326d3152e7b95f050649f54b716d86fc31de",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "厂商销售及送样自述"
+    },
+    {
+      "name": "sk-hbf",
+      "url": "https://news.skhynix.com/en/hbf-at-fms-2026/",
+      "documentDate": "2026-08-04",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/b258a2363dd26946-retry.txt",
+      "sha256": "74a25ced8cd45b4085505451e62ebe82e054f59c5acb93b397b5d4e5fb13c883",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "标准规格与量产计划"
+    },
+    {
+      "name": "besi-index",
+      "url": "https://www.besi.com/investor-relations/press-releases/2026/",
+      "documentDate": null,
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/5a24046022fefe70-supplement.txt",
+      "sha256": "f37659caf6026e86d70ae75b1284a6820c4a5d2146faf69413e1720aa403ef96",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "查新目录，非实际订单"
+    },
+    {
+      "name": "nv-rubin",
+      "url": "https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai/",
+      "documentDate": "2026-07-21",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/0ba76ef22f287366.txt",
+      "sha256": "17c5a2010547cd5a97c8aac6d1f3d61f6310e4192e92c291db559d7e9ede98a9",
+      "backend": "agent-reach/Jina Reader 同日缓存正文复核",
+      "status": "selected_fields_verified",
+      "claimNature": "产品规格，非实际出货"
+    },
+    {
+      "name": "besi-q2",
+      "url": "https://www.besi.com/fileadmin/user_upload/PR_Q2-2026.pdf",
+      "documentDate": "2026-07-23",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/besi-q2.pdf",
+      "sha256": "c7c177c4ee9bc7d9a49ee582ba0a55fb718e87b1a4ff0799494e463e52f44a44",
+      "backend": "第三批官方PDF本轮第2页目视复核",
+      "status": "selected_fields_verified"
+    },
+    {
+      "name": "tf-prices-image",
+      "url": "https://img.trendforce.cn/EDM/2026/09/20260930_132650_2.jpg",
+      "accessDate": "2026-10-15",
+      "backend": "官方公开图直读",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch13-tf-prices.jpg",
+      "sha256": "1b2bc71fef0715ada7033af2c8aa6922a380b620bd6d6ac949385410a1b0726d",
+      "httpStatus": 200,
+      "documentDate": "2026-09-30",
+      "status": "selected_fields_verified"
+    }
+  ],
+  "updates": {
+    "C05-2": {
+      "status": "部分读数",
+      "reading": "【事实／厂商自述与计划·一手】SK海力士Q2称HBM4规模出货、HBM4E上半年送样；龙仁洁净室原定2027年5月改2月仍为计划。美光ID1首片2027年中、铜锣显著出货2027年中、新加坡HBM封装初始产出2027年初均为计划。来源：[sk-q2](https://news.skhynix.com/en/q2-2026-business-results/)（2026-07-29；核验2026-10-15）；[sk-yongin](https://news.skhynix.com/en/new-facility-investment-for-yongin-semiconductor-cluster/)（2026-02-25；核验2026-10-15）；[micron-q4-pdf](https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf)（2026-09-30；核验2026-10-15）。逐厂设备搬入、认证及合格交付量仍缺，不把首片当有效供给。",
+      "date": "资料2026-02-25至09-30；查新核验2026-10-15",
+      "review": "逐厂节点和计划/实绩分列；合格交付量缺"
+    },
+    "C05-5": {
+      "status": "部分读数",
+      "reading": "【预测／机构模型】2027年HBM混合ASP+121%、8-Hi相对12-Hi每Gb溢价10%—20%为预测；2026Q1 HBM晶圆收益低于DDR5 64GB RDIMM为模型。来源：[tf-hbm-price](https://www.trendforce.com/presscenter/news/20260929-13255.html)（2026-09-29；核验2026-10-15）；[tf-hbm-model](https://www.trendforce.com/presscenter/news/20260602-13074.html)（2026-06-02；核验2026-10-15）。美光称2027多数HBM位元已签协议、同比价升，但未给同规格净价，来源：[micron-q4-pdf](https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf)（2026-09-30；核验2026-10-15）。同代/层数/容量实际成交序列仍缺。",
+      "date": "资料2026-06-02至09-30；核验2026-10-15",
+      "review": "机构预测、模型和厂商协议分列；同规格实价仍缺"
+    },
+    "C05-7": {
+      "status": "部分读数",
+      "reading": "【事实／规格·一手】Rubin最高288GB HBM4、12-Hi、22TB/s为配置规格；HBF标准8/16层NAND、最高512GB、约0.4—3.0TB/s为标准能力。来源：[nv-rubin](https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai/)（2026-07-21；核验2026-10-15）；[sk-hbf](https://news.skhynix.com/en/hbf-at-fms-2026/)（2026-08-04；核验2026-10-15）。联盟成员不当客户验收，V10 eSSD计划2027年初量产不等于HBF交付。实际GPU/ASIC出货和HBF客户合格交付仍缺，不认定HBM位元需求下修。",
+      "date": "资料2026-07-21及08-04；核验2026-10-15",
+      "review": "GPU规格与HBF标准/量产计划已核；实际出货及替代量缺"
+    },
+    "C06-1": {
+      "status": "有读数",
+      "reading": "【事实／机构综合观察】Radar005于10月12日列DRAM交期20周、平衡8周，与10月5日Radar004相同。来源：[radar005](https://insights.trendforce.com/p/weekly-radar-005)（2026-10-12；核验2026-10-15）；[radar005-image](https://substack-post-media.s3.amazonaws.com/public/images/e566c593-5538-4cc1-847d-3b5c0cccabc7_2048x1838.png)（2026-10-12；核验2026-10-15）；[radar004](https://insights.trendforce.com/p/weekly-radar-004)（2026-10-05；核验2026-10-15）。本次两期相邻比较未见缩短；非固定SKU/区域客户合同，不能判连续两次缩短与服务器结算停涨。",
+      "date": "2026-10-12（机构发布；非访问日）",
+      "review": "本指标综合交期与基准均核；规则联合条件未满足证据"
+    },
+    "C06-2": {
+      "status": "部分读数",
+      "reading": "【预测／机构公开摘要与原图】4Q26一般型DRAM合约价预计环比+10%—15%；PC、服务器、移动仅给方向，公开原图无三项实际结算。3Q26E为估计、4Q26F为预测，不能写实绩。来源：[tf-prices](https://www.trendforce.cn/presscenter/news/20260930-13257.html)（2026-09-30；核验2026-10-15）；[tf-prices-image](https://img.trendforce.cn/EDM/2026/09/20260930_132650_2.jpg)（2026-09-30；核验2026-10-15）。分项环比及实际结算价仍缺。",
+      "date": "2026-09-30（预测发布）；核验2026-10-15",
+      "review": "公开原图已目视，三应用分项结算缺口确认"
+    },
+    "C06-5": {
+      "status": "部分读数",
+      "reading": "【事实／工程节点及计划·一手】美光纽约首厂FY26Q4混凝土浇筑、日本扩建奠基已发生；ID1首片2027年中、ID2/日本初始产出2028年末、纽约2030年，铜锣显著出货2027年中、新加坡HBM封装初始产出2027年初及NAND2028下半年均为计划。来源：[micron-q4-pdf](https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf)（2026-09-30；核验2026-10-15）。HBM洁净室准备快于计划未给提前量；非HBM合格位元及分配、逐厂原排期完整对照仍缺。",
+      "date": "2026-09-30（公司披露）；核验2026-10-15",
+      "review": "首片/显著出货/土建分列；非HBM有效新增供给未核"
+    },
+    "C09-3": {
+      "status": "部分读数",
+      "reading": "【事实／实绩·一手】BESI Q2订单292.9/收入249.9百万欧元、毛利率65.7%，订单/收入1.1721（计算）。混合键合采用客户15→21家跨多个应用，Q2两家复购及一家新hyperscaler订单非HBM独立台数。来源：[besi-q2](https://www.besi.com/fileadmin/user_upload/PR_Q2-2026.pdf)（2026-07-23；核验2026-10-15）。记忆体量产/验证订单拆分缺，不能认定HBM路线已迁移。",
+      "date": "2026Q2；发布2026-07-23；核验2026-10-15",
+      "review": "原PDF订单/收入/客户采用目视核对；HBM专属台数仍缺"
+    },
+    "C09-4": {
+      "status": "部分读数",
+      "reading": "【事实／实绩·一手】TOWA FY2026Q1（4—6月）已于8月6日发布，纠正季度待发布。订单21,811/收入16,183百万日元，6月底积压362.8亿日元；积压/季度收入约2.2419（计算，分子取整），非交期。来源：[towa-q1](https://www.towajapan.co.jp/en/wp-content/uploads/sites/3/2026/08/2026first_quarter_eng.pdf)（2026-08-06；核验2026-10-15）；[towa-q1-slides](https://www.towajapan.co.jp/en/wp-content/uploads/sites/3/2026/08/2026first_quarter_presentation_eng.pdf)（2026-08-06；核验2026-10-15）。HBM台数、专属成型订单、新机验收和安装延误变化仍缺；停止订单预测不等于订单消失。",
+      "date": "2026-06-30（期末）；发布2026-08-06；核验2026-10-15",
+      "review": "纠正已披露季报待发布状态；集团积压已核，HBM及客户验收缺"
+    },
+    "C13-1": {
+      "status": "部分读数",
+      "reading": "【事实／机构综合观察】10月12日Radar005 ABF交期48—56周、平衡12周，原图已核；非固定厂商/层数/面积的报价至交付。图中3Q26至4Q27每季+10%—15%是价格预测，非已成交。来源：[radar005](https://insights.trendforce.com/p/weekly-radar-005)（2026-10-12；核验2026-10-15）；[radar005-image](https://substack-post-media.s3.amazonaws.com/public/images/e566c593-5538-4cc1-847d-3b5c0cccabc7_2048x1838.png)（2026-10-12；核验2026-10-15）。具体调查截止日、固定产品规格及实际价格贡献仍缺。",
+      "date": "2026-10-12（机构发布）；核验2026-10-15",
+      "review": "新一期原图交期已核，规格/调查日期/成交贡献仍缺"
+    }
+  },
+  "plantMilestones": [
+    [
+      "Micron ID1",
+      "首片／晶圆产出",
+      "2027年中",
+      "计划，未当合格客户出货"
+    ],
+    [
+      "Micron ID2",
+      "首片／晶圆产出",
+      "2028年末",
+      "计划"
+    ],
+    [
+      "Micron 纽约首厂",
+      "初始晶圆产出",
+      "2030年",
+      "FY26Q4已完成混凝土浇筑节点；产出仍为计划"
+    ],
+    [
+      "Micron 日本DRAM扩建",
+      "初始产出",
+      "2028年末",
+      "FY26Q4已举行奠基；产出仍为计划"
+    ],
+    [
+      "Micron 铜锣",
+      "显著产品出货",
+      "2027年中",
+      "计划；原文不是首片时点"
+    ],
+    [
+      "Micron 新加坡HBM先进封装",
+      "初始产出",
+      "2027年初",
+      "洁净室准备快于计划；未披露提前量或合格产出"
+    ],
+    [
+      "Micron 新加坡NAND新厂",
+      "开始产出",
+      "2028年下半年",
+      "计划；非HBM前段/封装产能不能混算"
+    ]
+  ],
+  "calculations": {
+    "besiOrderRevenue": 1.1720688275310123,
+    "towaOrderRevenue": 1.3477723537045048,
+    "towaBacklogMillionJPY": 36280.0,
+    "towaBacklogQuarterRevenue": 2.2418587406537727
+  },
+  "visualChecks": {
+    "towa-q1": [
+      1,
+      4
+    ],
+    "towa-q1-slides": [
+      3,
+      9
+    ],
+    "micron-q4-pdf": [
+      2,
+      3,
+      4
+    ],
+    "besi-q2": [
+      2
+    ],
+    "publicCharts": [
+      "radar005-image",
+      "tf-prices-image"
+    ]
+  },
+  "limitations": [
+    "TOWA积压分子为亿日元一位小数，换算值为约数",
+    "Sandisk HBF PDF直读403；不采纳仿真倍数",
+    "Exa免费搜索限流；本批使用官方文件、同日缓存正文及web官方页",
+    "逐厂合格交付、同规格成交价、HBM专属设备数量和客户验收仍缺"
+  ],
+  "webVerification": {
+    "localPath": "/tmp/ai-chain-p13-20261015/batch13-web-open.txt",
+    "sha256": "efe47478752df69452554f0a83a64f568d7cec2bcd35350b380d2eb95c827f5d",
+    "purpose": "龙仁官方发布日期2026-02-25与BESI目录查新"
+  }
+}

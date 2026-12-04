@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "437a5dc3bf1e085caa16aa0cfbe8ac302a9105c511d621705723b6e6ded3bcea"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "ed533ba69c9cfc897cf071f06213dca0b8cbef136fa4e54d31bf6c27609f06a2"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十三批更新",
+      "termFound": true,
+      "sha256": "7d3451435c9958fa2332e9bfca836cc06697ff301e31db46688ca5f2fe6f61ff"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "d1d631898d2efc62a0231dbb0ecac5643024147827fd95758761bf139b657af1"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "40b825247e6614084aefe585d935f6f6ae342612d67ce4981eeb120576c61277"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计139行",
+      "termFound": true,
+      "sha256": "8a0a91c0871ee5dd344a187b99e721e032934ec273455601f0ab6e82a33ddc88"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Bloom服务利润与预收款现金分开",
+      "termFound": true,
+      "sha256": "addf5440fd76b1ecad580bba437d7fce88e72131c126df4873900b6ed7204973"
+    },
+    {
+      "route": "/c/C48/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "现场电源合同与实际可用容量",
+      "termFound": true,
+      "sha256": "5313f6ae6bbcb97a76212cc5dca5360de6fa9a353acf63eb8b30057af4c8eecc"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Oracle股权对价与客户集中度更正",
+      "termFound": true,
+      "sha256": "8dd9c8c0117d614bd213215c26b5caf827cbe4dddbdd50c763e63b807a722f50"
+    },
+    {
+      "route": "/c/C61/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "柴油及往复式机组的逐单定价与兑现滞后",
+      "termFound": true,
+      "sha256": "1799c096baa4b30052ffe096c7e6ef9113d55e7c3e488c77864e7067dbe90e08"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C48",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

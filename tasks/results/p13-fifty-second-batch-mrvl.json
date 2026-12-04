@@ -1,0 +1,938 @@
+{
+  "asOf": "2026-10-16",
+  "units": "百万美元；等效股份百万股；CAP年",
+  "sources": {
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-annual.pdf",
+      "sha256": "f85505510d8bf15e877f08298013d088c16c7a40e0810a6dea8c87ca8a376ed8",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000011/0001835632-26-000011.pdf",
+      "publicationDate": "2026-03-11",
+      "period": "2026-01-31",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管披露；同源不算独立客户证据",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch52-annual.txt",
+      "textSha256": "2754bf727a3149beba5212db0b8df179ac6ec389c92cae1f78f06d257b62b96d"
+    },
+    "q2": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-q2.pdf",
+      "sha256": "f83d2076858ae2c3a9d265860c7903bf56eb12a807abcac291fe6e958ac32720",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf",
+      "publicationDate": "2026-08-28",
+      "period": "2026-08-01",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管披露；同源不算独立客户证据",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch52-q2.txt",
+      "textSha256": "c498c3232ec22c852279b3280412d999d4522dd6092eeb615577a6925a3ec25e"
+    },
+    "market": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-market-web.json",
+      "sha256": "b5b16f9d5f9d2db642f07d71953f71347e8dd46bf5be7232b8a37bc8aafeada4",
+      "url": "https://stockanalysis.com/stocks/mrvl/statistics/",
+      "publicationDate": "2026-10-15",
+      "period": "close 16:00 EDT",
+      "accessDate": "2026-10-16",
+      "nature": "数据商报价/共识"
+    },
+    "forecast": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-market-web.json",
+      "sha256": "b5b16f9d5f9d2db642f07d71953f71347e8dd46bf5be7232b8a37bc8aafeada4",
+      "url": "https://stockanalysis.com/stocks/mrvl/forecast/",
+      "publicationDate": "2026-10-07",
+      "period": "FY2028/FY2027",
+      "accessDate": "2026-10-16",
+      "nature": "数据商报价/共识"
+    },
+    "annualIndex": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-annual-sec-index.txt",
+      "sha256": "8dd1e32fb567e4b9a35ed688fd2369d5fd4fe629594e4cb080db9580384274a0",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000011/0001835632-26-000011-index.htm",
+      "accessDate": "2026-10-16",
+      "nature": "发行人申报索引；同源"
+    },
+    "q2Index": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-q2-sec-index.txt",
+      "sha256": "f03cd94316b419a500d3fa2801ecbf92d0755a5896f83aefb243e21967c6e99b",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/0001835632-26-000025-index.htm",
+      "accessDate": "2026-10-16",
+      "nature": "发行人申报索引；同源"
+    }
+  },
+  "rawCash": {
+    "annual": {
+      "ocf": {
+        "pdfPage": 71,
+        "text": "                      Net cash provided by operating activities                                                            1,750.5                   1,681.2                 1,370.5",
+        "raw": [
+          "1,750.5",
+          "1,681.2",
+          "1,370.5"
+        ],
+        "values": [
+          1750.5,
+          1681.2,
+          1370.5
+        ]
+      },
+      "capex": {
+        "pdfPage": 71,
+        "text": "     Purchases of property and equipment                                                                                      (354.1)                 (284.6)                 (336.3)",
+        "raw": [
+          "(354.1)",
+          "(284.6)",
+          "(336.3)"
+        ],
+        "values": [
+          -354.1,
+          -284.6,
+          -336.3
+        ]
+      },
+      "licenseInvest": {
+        "pdfPage": 71,
+        "text": "     Purchases of technology licenses                                                                                           (4.5)                   (7.0)                  (13.9)",
+        "raw": [
+          "(4.5)",
+          "(7.0)",
+          "(13.9)"
+        ],
+        "values": [
+          -4.5,
+          -7.0,
+          -13.9
+        ]
+      },
+      "licenseFinance": {
+        "pdfPage": 71,
+        "text": "     Payments on technology license obligations                                                                             (128.3)                   (153.6)                 (150.3)",
+        "raw": [
+          "(128.3)",
+          "(153.6)",
+          "(150.3)"
+        ],
+        "values": [
+          -128.3,
+          -153.6,
+          -150.3
+        ]
+      },
+      "sbc": {
+        "pdfPage": 71,
+        "text": "          Stock-based compensation                                                                                           590.8                     597.4                   609.8",
+        "raw": [
+          "590.8",
+          "597.4",
+          "609.8"
+        ],
+        "values": [
+          590.8,
+          597.4,
+          609.8
+        ]
+      },
+      "receivables": {
+        "pdfPage": 71,
+        "text": "                 Accounts receivable                                                                                      (1,158.2)                     93.2                    70.6",
+        "raw": [
+          "(1,158.2)",
+          "93.2",
+          "70.6"
+        ],
+        "values": [
+          -1158.2,
+          93.2,
+          70.6
+        ]
+      },
+      "prepaid": {
+        "pdfPage": 71,
+        "text": "                 Prepaid expenses and other assets                                                                          (242.4)                      3.4                   (93.1)",
+        "raw": [
+          "(242.4)",
+          "3.4",
+          "(93.1)"
+        ],
+        "values": [
+          -242.4,
+          3.4,
+          -93.1
+        ]
+      },
+      "inventory": {
+        "pdfPage": 71,
+        "text": "                 Inventories                                                                                                (389.8)                   (230.0)                  201.9",
+        "raw": [
+          "(389.8)",
+          "(230.0)",
+          "201.9"
+        ],
+        "values": [
+          -389.8,
+          -230.0,
+          201.9
+        ]
+      },
+      "payables": {
+        "pdfPage": 71,
+        "text": "                 Accounts payable                                                                                            299.3                     181.5                  (149.1)",
+        "raw": [
+          "299.3",
+          "181.5",
+          "(149.1)"
+        ],
+        "values": [
+          299.3,
+          181.5,
+          -149.1
+        ]
+      },
+      "employee": {
+        "pdfPage": 71,
+        "text": "                 Accrued employee compensation                                                                               (10.5)                     43.5                    18.3",
+        "raw": [
+          "(10.5)",
+          "43.5",
+          "18.3"
+        ],
+        "values": [
+          -10.5,
+          43.5,
+          18.3
+        ]
+      },
+      "otherLiabilities": {
+        "pdfPage": 71,
+        "text": "                 Accrued liabilities and other non-current liabilities                                                       393.3                      37.5                     9.2",
+        "raw": [
+          "393.3",
+          "37.5",
+          "9.2"
+        ],
+        "values": [
+          393.3,
+          37.5,
+          9.2
+        ]
+      },
+      "buybacks": {
+        "pdfPage": 71,
+        "text": "     Repurchases of common stock                                                                                          (2,040.1)                   (725.0)                 (150.0)",
+        "raw": [
+          "(2,040.1)",
+          "(725.0)",
+          "(150.0)"
+        ],
+        "values": [
+          -2040.1,
+          -725.0,
+          -150.0
+        ]
+      },
+      "withholding": {
+        "pdfPage": 71,
+        "text": "     Tax withholding paid on behalf of employees for net share settlement                                                   (240.7)                   (274.9)                 (223.7)",
+        "raw": [
+          "(240.7)",
+          "(274.9)",
+          "(223.7)"
+        ],
+        "values": [
+          -240.7,
+          -274.9,
+          -223.7
+        ]
+      },
+      "dividends": {
+        "pdfPage": 71,
+        "text": "     Dividend payments to stockholders                                                                                      (205.1)                   (207.5)                 (206.8)",
+        "raw": [
+          "(205.1)",
+          "(207.5)",
+          "(206.8)"
+        ],
+        "values": [
+          -205.1,
+          -207.5,
+          -206.8
+        ]
+      }
+    },
+    "q2": {
+      "ocf": {
+        "pdfPage": 8,
+        "text": "               Net cash provided by operating activities                                                                                       1,244.3                          794.5",
+        "raw": [
+          "1,244.3",
+          "794.5"
+        ],
+        "values": [
+          1244.3,
+          794.5
+        ]
+      },
+      "capex": {
+        "pdfPage": 8,
+        "text": "   Purchases of property and equipment                                                                                                          (282.4)                        (166.3)",
+        "raw": [
+          "(282.4)",
+          "(166.3)"
+        ],
+        "values": [
+          -282.4,
+          -166.3
+        ]
+      },
+      "licenseInvest": {
+        "pdfPage": 8,
+        "text": "   Purchases of technology licenses                                                                                                               (5.0)                          (2.2)",
+        "raw": [
+          "(5.0)",
+          "(2.2)"
+        ],
+        "values": [
+          -5.0,
+          -2.2
+        ]
+      },
+      "licenseFinance": {
+        "pdfPage": 8,
+        "text": "   Payments on technology license obligations                                                                                                    (56.6)                         (54.3)",
+        "raw": [
+          "(56.6)",
+          "(54.3)"
+        ],
+        "values": [
+          -56.6,
+          -54.3
+        ]
+      },
+      "sbc": {
+        "pdfPage": 8,
+        "text": "        Stock-based compensation                                                                                                                 533.8                             295.7",
+        "raw": [
+          "533.8",
+          "295.7"
+        ],
+        "values": [
+          533.8,
+          295.7
+        ]
+      },
+      "receivables": {
+        "pdfPage": 8,
+        "text": "        Accounts receivable                                                                                                                      (31.7)                        (423.3)",
+        "raw": [
+          "(31.7)",
+          "(423.3)"
+        ],
+        "values": [
+          -31.7,
+          -423.3
+        ]
+      },
+      "prepaid": {
+        "pdfPage": 8,
+        "text": "        Prepaid expenses and other assets                                                                                                       (333.7)                         (93.4)",
+        "raw": [
+          "(333.7)",
+          "(93.4)"
+        ],
+        "values": [
+          -333.7,
+          -93.4
+        ]
+      },
+      "inventory": {
+        "pdfPage": 8,
+        "text": "        Inventories                                                                                                                               36.9                          (54.5)",
+        "raw": [
+          "36.9",
+          "(54.5)"
+        ],
+        "values": [
+          36.9,
+          -54.5
+        ]
+      },
+      "payables": {
+        "pdfPage": 8,
+        "text": "        Accounts payable                                                                                                                        (333.6)                         (68.1)",
+        "raw": [
+          "(333.6)",
+          "(68.1)"
+        ],
+        "values": [
+          -333.6,
+          -68.1
+        ]
+      },
+      "employee": {
+        "pdfPage": 8,
+        "text": "        Accrued employee compensation                                                                                                            (40.1)                         (90.8)",
+        "raw": [
+          "(40.1)",
+          "(90.8)"
+        ],
+        "values": [
+          -40.1,
+          -90.8
+        ]
+      },
+      "otherLiabilities": {
+        "pdfPage": 8,
+        "text": "        Accrued liabilities and other non-current liabilities                                                                                     41.9                          140.9",
+        "raw": [
+          "41.9",
+          "140.9"
+        ],
+        "values": [
+          41.9,
+          140.9
+        ]
+      },
+      "buybacks": {
+        "pdfPage": 8,
+        "text": "   Repurchases of common stock                                                                                                                  (400.0)                        (540.0)",
+        "raw": [
+          "(400.0)",
+          "(540.0)"
+        ],
+        "values": [
+          -400.0,
+          -540.0
+        ]
+      },
+      "withholding": {
+        "pdfPage": 8,
+        "text": "   Tax withholding paid on behalf of employees for net share settlement                                                                         (365.2)                        (100.9)",
+        "raw": [
+          "(365.2)",
+          "(100.9)"
+        ],
+        "values": [
+          -365.2,
+          -100.9
+        ]
+      },
+      "dividends": {
+        "pdfPage": 8,
+        "text": "   Dividend payments to stockholders                                                                                                            (107.7)                        (103.5)",
+        "raw": [
+          "(107.7)",
+          "(103.5)"
+        ],
+        "values": [
+          -107.7,
+          -103.5
+        ]
+      }
+    }
+  },
+  "periods": {
+    "FY26": {
+      "ocf": 1750.5,
+      "capex": -354.1,
+      "licenseInvest": -4.5,
+      "licenseFinance": -128.3,
+      "sbc": 590.8,
+      "receivables": -1158.2,
+      "prepaid": -242.4,
+      "inventory": -389.8,
+      "payables": 299.3,
+      "employee": -10.5,
+      "otherLiabilities": 393.3,
+      "buybacks": -2040.1,
+      "withholding": -240.7,
+      "dividends": -205.1,
+      "fcf": 1396.4,
+      "afterLicense": 1263.6,
+      "workingCapital": -1108.3
+    },
+    "FY25": {
+      "ocf": 1681.2,
+      "capex": -284.6,
+      "licenseInvest": -7.0,
+      "licenseFinance": -153.6,
+      "sbc": 597.4,
+      "receivables": 93.2,
+      "prepaid": 3.4,
+      "inventory": -230.0,
+      "payables": 181.5,
+      "employee": 43.5,
+      "otherLiabilities": 37.5,
+      "buybacks": -725.0,
+      "withholding": -274.9,
+      "dividends": -207.5,
+      "fcf": 1396.6,
+      "afterLicense": 1236.0,
+      "workingCapital": 129.1
+    },
+    "FY24": {
+      "ocf": 1370.5,
+      "capex": -336.3,
+      "licenseInvest": -13.9,
+      "licenseFinance": -150.3,
+      "sbc": 609.8,
+      "receivables": 70.6,
+      "prepaid": -93.1,
+      "inventory": 201.9,
+      "payables": -149.1,
+      "employee": 18.3,
+      "otherLiabilities": 9.2,
+      "buybacks": -150.0,
+      "withholding": -223.7,
+      "dividends": -206.8,
+      "fcf": 1034.2,
+      "afterLicense": 870.0,
+      "workingCapital": 57.8
+    },
+    "H1FY27": {
+      "ocf": 1244.3,
+      "capex": -282.4,
+      "licenseInvest": -5.0,
+      "licenseFinance": -56.6,
+      "sbc": 533.8,
+      "receivables": -31.7,
+      "prepaid": -333.7,
+      "inventory": 36.9,
+      "payables": -333.6,
+      "employee": -40.1,
+      "otherLiabilities": 41.9,
+      "buybacks": -400.0,
+      "withholding": -365.2,
+      "dividends": -107.7,
+      "fcf": 961.9,
+      "afterLicense": 900.3,
+      "workingCapital": -660.3
+    },
+    "H1FY26": {
+      "ocf": 794.5,
+      "capex": -166.3,
+      "licenseInvest": -2.2,
+      "licenseFinance": -54.3,
+      "sbc": 295.7,
+      "receivables": -423.3,
+      "prepaid": -93.4,
+      "inventory": -54.5,
+      "payables": -68.1,
+      "employee": -90.8,
+      "otherLiabilities": 140.9,
+      "buybacks": -540.0,
+      "withholding": -100.9,
+      "dividends": -103.5,
+      "fcf": 628.2,
+      "afterLicense": 571.7,
+      "workingCapital": -589.2
+    },
+    "TTM": {
+      "ocf": 2200.3,
+      "capex": -470.2,
+      "licenseInvest": -7.3,
+      "licenseFinance": -130.6,
+      "sbc": 828.9,
+      "receivables": -766.6,
+      "prepaid": -482.7,
+      "inventory": -298.4,
+      "payables": 33.8,
+      "employee": 40.2,
+      "otherLiabilities": 294.3,
+      "buybacks": -1900.1,
+      "withholding": -505.0,
+      "dividends": -209.3,
+      "fcf": 1730.1,
+      "afterLicense": 1592.2,
+      "workingCapital": -1179.4
+    }
+  },
+  "balance": {
+    "cash": 3932.8,
+    "cashPrior": 2638.8,
+    "debtBook": 4962.9,
+    "debtPrincipal": 4999.9,
+    "debtFees": 37.0,
+    "leaseCurrent": 59.3,
+    "leaseLong": 263.9,
+    "licenseCurrent": 96.2,
+    "licenseLong": 123.8,
+    "capacityPrepaid": 487.0,
+    "capacityPrepaidPrior": 278.8,
+    "contingentInitial": 315.8,
+    "contingentFVChange": 433.7,
+    "contingent": 749.5,
+    "forwardAsset": 131.0,
+    "forwardNotional": 300.0,
+    "preferredCash": 2000.0,
+    "equivalentPreferredSharesApprox": 21.778,
+    "sharesAug21Million": 876.9,
+    "cashAcquisitionsH1": 1270.9,
+    "interestPaidFY26": 177.7,
+    "taxPaidFY26": 92.1,
+    "leaseCashFY26": 58.8,
+    "leaseExpenseFY26": 72.2,
+    "newROUFY26": 83.8,
+    "interestPaidTTM": null,
+    "taxPaidTTM": null,
+    "leaseCashTTM": null
+  },
+  "calculations": {
+    "marketCap": 211550,
+    "close": 241.24,
+    "growth": 0.6321,
+    "leaseTotal": 323.2,
+    "licenseTotal": 220.0,
+    "cashDelta": 1294.0,
+    "cashOperatingInvesting": -307.4,
+    "cashFinancing": 1601.4,
+    "h1AfterAcquisitionsDistributions": -878.3,
+    "fcffProxy": 1734.36,
+    "contingentMaxShares": 22.4,
+    "contingentMaxCash": 233.0,
+    "purchaseFoundry": 8518.9,
+    "purchaseTechnology": 666.3,
+    "capexCommitment": 351.6,
+    "cashConsiderationNetPPA": 1244.7,
+    "bookPlusLease": 5286.1,
+    "evCurrent": 218489.32472,
+    "evBook": 218452.32472,
+    "fcffSbcPressure": 905.46,
+    "cashPpaGap": 26.2
+  },
+  "cap": [
+    {
+      "scenario": "原模型冻结",
+      "EV": 248527.14548,
+      "F0": 1734.26,
+      "g": 0.6303,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.433611271168086,
+      "repriced": 248527.14548000004
+    },
+    {
+      "scenario": "原模型冻结",
+      "EV": 248527.14548,
+      "F0": 1734.26,
+      "g": 0.6303,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.356766368522116,
+      "repriced": 248527.14548000004
+    },
+    {
+      "scenario": "仅更新行情",
+      "EV": 218489.32472,
+      "F0": 1734.26,
+      "g": 0.6303,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.127556658627035,
+      "repriced": 218489.3247199999
+    },
+    {
+      "scenario": "仅更新行情",
+      "EV": 218489.32472,
+      "F0": 1734.26,
+      "g": 0.6303,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.036699145353358,
+      "repriced": 218489.32472000003
+    },
+    {
+      "scenario": "更新增长与现金精度",
+      "EV": 218489.32472,
+      "F0": 1734.36,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.1169270006174825,
+      "repriced": 218489.32471999998
+    },
+    {
+      "scenario": "更新增长与现金精度",
+      "EV": 218489.32472,
+      "F0": 1734.36,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.023332201277858,
+      "repriced": 218489.32472
+    },
+    {
+      "scenario": "债务账面敏感性",
+      "EV": 218452.32472,
+      "F0": 1734.36,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.116526242497721,
+      "repriced": 218452.32472
+    },
+    {
+      "scenario": "债务账面敏感性",
+      "EV": 218452.32472,
+      "F0": 1734.36,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.022913166798235,
+      "repriced": 218452.32472000003
+    },
+    {
+      "scenario": "不扣远期资产敏感性",
+      "EV": 218620.32472,
+      "F0": 1734.36,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.118345368180391,
+      "repriced": 218620.32472000003
+    },
+    {
+      "scenario": "不扣远期资产敏感性",
+      "EV": 218620.32472,
+      "F0": 1734.36,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.0248152532149275,
+      "repriced": 218620.32471999998
+    },
+    {
+      "scenario": "未调融资的现金代理",
+      "EV": 218489.32472,
+      "F0": 1592.2,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.3194926344121205,
+      "repriced": 218489.32472000006
+    },
+    {
+      "scenario": "未调融资的现金代理",
+      "EV": 218489.32472,
+      "F0": 1592.2,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.235143166604056,
+      "repriced": 218489.32471999998
+    },
+    {
+      "scenario": "股份支付成本压力",
+      "EV": 218489.32472,
+      "F0": 905.46,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 5.66432884495042,
+      "repriced": 218489.32471999995
+    },
+    {
+      "scenario": "股份支付成本压力",
+      "EV": 218489.32472,
+      "F0": 905.46,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 6.641666369161355,
+      "repriced": 218489.32471999995
+    },
+    {
+      "scenario": "旧中位率冻结",
+      "EV": 248527.14548,
+      "F0": 1672.4584459459459,
+      "g": 0.6303,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.51997319119722,
+      "repriced": 248527.14547999998
+    },
+    {
+      "scenario": "旧中位率冻结",
+      "EV": 248527.14548,
+      "F0": 1672.4584459459459,
+      "g": 0.6303,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.447088085092192,
+      "repriced": 248527.14548000004
+    },
+    {
+      "scenario": "旧中位率更新",
+      "EV": 218489.32472,
+      "F0": 1672.5115398648647,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.2028885871988875,
+      "repriced": 218489.32472000006
+    },
+    {
+      "scenario": "旧中位率更新",
+      "EV": 218489.32472,
+      "F0": 1672.5115398648647,
+      "g": 0.6321,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.113215383885184,
+      "repriced": 218489.32472000006
+    }
+  ],
+  "sourceVisuals": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-q2-8.png",
+      "pdfPage": 8,
+      "source": "q2",
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-q2-17.png",
+      "pdfPage": 17,
+      "source": "q2",
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-q2-23.png",
+      "pdfPage": 23,
+      "source": "q2",
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-q2-27.png",
+      "pdfPage": 27,
+      "source": "q2",
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-annual-71.png",
+      "pdfPage": 71,
+      "source": "annual",
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-annual-90.png",
+      "pdfPage": 90,
+      "source": "annual",
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-annual-101.png",
+      "pdfPage": 101,
+      "source": "annual",
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-annual-106.png",
+      "pdfPage": 106,
+      "source": "annual",
+      "inspected": true
+    }
+  ],
+  "limitations": [
+    "现金利息/所得税/租赁仅年度附注明确，TTM缺失，不能用损益费用补现金",
+    "PPA净现金对价1244.7与现金流收购净额1270.9差26.2，尚未逐项解释，不强归Celestial或XConn",
+    "21.778为原模型近似；报价日优先转换状态和全部稀释未核",
+    "租赁按经营费用、许可按经营再投资处理，不同时把相同负债加入EV",
+    "独立定制业务利润现金、正常化营运资本/维护投入、完整当前EV及逐载体流动性仍缺"
+  ],
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "constraints/C11-leading-edge-foundry.md": "8a79d595f622d1be2a735aa67b35d3251cf4afbb6a0622fbd4e851eedb9fcbe6",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "5941cd77c12fe8907852fde61b87c2cb4a1f2f1270466d6e527f4d55aa1d54ac",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "bc5c6233e2506caec096f5a7fdc12e59391684282028d97c74f4462abd3140ab",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "companies/TLN.md": "55b233e44b2a156025dcdebdfeef2841d877dc612527fc8fb78a94e9fcd845fd",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "79018f266227fe2ae6d44966cde02259cd7271f6c4c1678837334202f0282d40",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/APLD.md": "6318327c61feb50013c299a9aa9435558544a1950cb0309708ec2093db1930e4",
+    "companies/ONTO.md": "1e1bdeeaa2d2aa572072029d969d9e8b3d67247896b254c88b062bad8fe8f907",
+    "companies/600089-SS.md": "098216759bd55a38eee8a3a14fe46984c497078d20fb60de0f3f35c3a2928fbe",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "c855553fa2bcae35721ac97dfb82cec2d86f40348be5876855cbabd18798ceea",
+    "companies/AVGO.md": "e067c44f9198390badff1ddd94ae5e0666beda3c1fc324aae7376e85b34a0d49",
+    "companies/CEG.md": "fc63282996e2f5410c6a346f9910fae34d946d3a74a35c00cd4ab483765bf262",
+    "companies/3661-TW.md": "81d2f1c76145912144e3b5b0ba60bf6b8d5c9af1f0e47c519e6a5c3c22b20d42",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "57c67396d072c4809febdcd2a15c5d879ed57539e962225c3625b90e1d2b2d77",
+    "companies/3443-TW.md": "d3be11af79db16322ee3ef0dc1bd553a36ab8856131f222039209d6ccef2aa9f",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "a939b8f07fec67dedb44d3047fcc20cee84ecdc69818711b25fd6aa2420ab16a"
+  },
+  "scanUpdates": {
+    "C02-3": {
+      "reading": "【第五十二批补核，2026-10-16】集团TTM扣设备/两类许可后现金1,592.2百万美元；半年经营加投资现金−307.4，优先融资不当客户付款。租赁负债323.2、许可220.0，收购现金与两家PPA净现金差26.2尚未解释。custom独立利润/回款及TTM息税仍缺，目标不当实绩。来源：https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf附注4/6/10/14及https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000011/0001835632-26-000011.pdf。",
+      "date": "FY2024—FY2026及TTM至2026-08-01；补核2026-10-16",
+      "status": "部分读数",
+      "previousReading": "【事实／公司目标·一手】10月6日投资者日第28页把FY2029 custom收入目标由100亿美元上调为120亿美元以上、相对FY2028超过3倍；均为目标。Q2财报仅披露数据中心收入21.715亿美元，占79%，不是custom实际收入。原5月13日约25%占比仍是旧期，不与79%相乘；同项目量产时间及custom三期实际收入未取得。来源：https://d1io3yog0oux5.cloudfront.net/_ae5866d878a09f08b5b89a421aa4d890/marvell/files/654831/marvell-investor-day-2026-presentaion-deck.pdf；Q2来源：https://investor.marvell.com/news-events/press-releases/detail/1031/marvell-technology-inc-reports-second-quarter-of-fiscal-year-2027-financial-results；PDF文本及第28页图像复核2026-10-15。",
+      "previousDate": "季度2026-08-01；目标发布2026-10-06；补核2026-10-15"
+    }
+  },
+  "acceptance": "tasks/results/p13-fifty-second-batch-checks.md"
+}

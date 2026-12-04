@@ -1,0 +1,118 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "5ac6d6b5f0cb238faf6e87223d3a95b7a5e7e05d555945c21d6c3f77756b1f8a"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "91eb1893a9819d98a8de3a201548d7eebde3819e8ea4c4bb9037be5684173268"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十五批更新",
+      "termFound": true,
+      "sha256": "1c3735a37574c85d2c4dc3a4d5d7e7d4c0ec29d4c09accd4b9331eb0083e03dc"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "5e7ba8ba1a4d069d167ac0e3173f5a078b1945791504d210ae7fa60e91465c8e"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "08f1731e711c5e3bdf78acab9566a1419c74f6aeafe0337d16c43ce8397d200f"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计213行",
+      "termFound": true,
+      "sha256": "399c3d9942e1ebd80da4f836ed773f1b808c209ba748ecbed0be209fc0451b1a"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十五批：CPU量价、Arm商用与KV遥测",
+      "termFound": true,
+      "sha256": "221e6f84714ffa14a75cf3c9bf90cf15fd7f7883c42555167c5306717007e4c3"
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "通电、RFS、客户接受与GPU利用率逐层区分",
+      "termFound": true,
+      "sha256": "34a6ddb9d34423bb1e52c8e7d1efffbe87f61ed70cd7e6637ada4bbf7773605f"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十三批：付费采用、成本代理与融资交割",
+      "termFound": true,
+      "sha256": "d3aaf3fdb69d5df3e2aecf3f4364131e0a455c923780a9129ef1a47c79d2aa0d"
+    },
+    {
+      "route": "/c/C03/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "设备投入40%：全年计划不能记成已实现",
+      "termFound": true,
+      "sha256": "3989bc0f18f29e2181409e8df6c6f25940ea5f0d8caac6e66affa41e15f23cdb"
+    },
+    {
+      "route": "/c/C05/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "predicted与observed：KV命中率不能跨口径拼接",
+      "termFound": true,
+      "sha256": "a02bf4dc1ea728a9f9aae73fe7fdbe6bb03f8b14b6f3c513044116d0e6973e75"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

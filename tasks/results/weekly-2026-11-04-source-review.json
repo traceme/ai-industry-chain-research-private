@@ -1,0 +1,761 @@
+{
+  "date": "2026-11-04",
+  "groupSearches": [
+    {
+      "cid": "C01",
+      "finding": "NVIDIA结果仍为既有季报，AMD新Q3与Amazon新财务已取得；客户合作/供货计划不代已上线容量。未重取同收盘估值篮子。",
+      "trace": {
+        "cid": "C01",
+        "query": "NVIDIA AMD AI GPU supply revenue gross margin financial results official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:16.347491+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C01.txt",
+        "sha256": "0661ee3e6a3082bbcfd1027bb4d28f12ae31be0904368016867cf0a6031f4679",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C02",
+      "finding": "GUC正式Q3补收入、库存和现金；Alchip/Marvell返回旧材料或目录，MediaTek日程入口不证明首款已量产，逐项目现金继续缺。",
+      "trace": {
+        "cid": "C02",
+        "query": "GUC Alchip MediaTek Marvell ASIC quarterly financial production official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:16.348406+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C02.txt",
+        "sha256": "f4483baaeb6e3304ae70a4a548fb86e5d5b8ce3b6b19f5afe2feb918c21d9993",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C03",
+      "finding": "Intel和AMD同自然季财务更新，ASP组合与数量分列；固定SKU净价、客户核秒及Mercury原表未补。",
+      "trace": {
+        "cid": "C03",
+        "query": "AMD Intel third quarter 2026 data center EPYC server CPU financial results official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:16.348720+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C03.txt",
+        "sha256": "fdae9e5b8cca64fbb989728965d59926c7115d6f47830197f3673486795fe4d8",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C05",
+      "finding": "Exa组查询失败，改取SK hynix10-28官方Q3。HBM4放量声明与M15X年底目标分开；LTA超过50%指总产能，不能替代HBM分代已签量。",
+      "trace": {
+        "cid": "C05",
+        "query": "SK hynix Samsung HBM4 third quarter 2026 earnings qualified shipments official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:16.349544+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C05.txt",
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+        "returncode": 1,
+        "error": "[mcporter] Streamable HTTP error: Error POSTing to endpoint: {\"jsonrpc\":\"2.0\",\"error\":{\"code\":-32000,\"message\":\"You've hit Exa's free MCP rate limit. Create a free Exa account to get your own usage allowance and rate limits. No payment method required.\\n\\nFix: Create API key at https://dashboard.exa"
+      }
+    },
+    {
+      "cid": "C06",
+      "finding": "TrendForce10-28库存报告入口存在，付费正文未取；不绕付费墙，不用目录替代同品类合约价或库存周数；月报与季度旧值保留。",
+      "trace": {
+        "cid": "C06",
+        "query": "DRAM DDR5 contract price October November 2026 TrendForce official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:18.307688+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C06.txt",
+        "sha256": "e7dbfd79ecae27551fc2a5772c0da8aa4ddd24288c69b0164c1abfef9da9b5d5",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C07",
+      "finding": "Sandisk新季报检索命中，但本组四行要求固定SSD/控制器/客户净价与资格，集团财务摘要不满足；保留产品字段未知。",
+      "trace": {
+        "cid": "C07",
+        "query": "SanDisk Kioxia Micron enterprise SSD NAND third quarter earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:18.687595+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C07.txt",
+        "sha256": "3b228d2b60c879f0e0180e5cafa5e6cd9467c557c97629dc4185deeaa6c34fe2",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C08",
+      "finding": "Rambus新Q3、产品概况已检出；集团收入不证明固定内存拓扑BOM和缺货，本轮未取得该产品级原件。",
+      "trace": {
+        "cid": "C08",
+        "query": "Rambus Montage MRDIMM memory interface DDR5 quarterly earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:19.528846+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C08.txt",
+        "sha256": "bab31f8d2d7f76992e6829d4232cd77c34e294707d79a33156207ec190afbbef",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C09",
+      "finding": "ASMPT正式Q3补逻辑C2S/C2W重复订单，集团bookings非HBM；Hanmi二手利润报道不替KRX具名合约，BESI旧季度不重计。",
+      "trace": {
+        "cid": "C09",
+        "query": "ASMPT Hanmi TOWA hybrid bonding HBM orders earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:19.669505+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C09.txt",
+        "sha256": "2f3f16932d5f8970a4201a6605796d2cc979c23280233650bf7d569f5818536b",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C11",
+      "finding": "TSMC10-15同季资料属于旧事实；Intel10-Q补外部收入的非经常性与Altera范围影响，不能当外部量产客户全面放量。",
+      "trace": {
+        "cid": "C11",
+        "query": "TSMC N2 N3 capacity yield wafer October 2026 earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:21.384961+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C11.txt",
+        "sha256": "10bba10ae4c5ce27cac35dec674d3123824a8a66c371436c13a7146672292326",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C12",
+      "finding": "Amkor新季实绩取得，Computing/Advanced products分母更宽；ASE同范围财务及CoWoS固定规格报价、EMIB客户验收未齐。",
+      "trace": {
+        "cid": "C12",
+        "query": "Amkor ASE CoWoS advanced packaging third quarter 2026 results official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:21.705749+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C12.txt",
+        "sha256": "07d27488c2a50533d05f06f1f5c7ed64d2a3bd5b57e77275408b75a05e7c9087",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C13",
+      "finding": "IbidenH1预收和现金更新；简报图表数字未做完整原图核验，SAP指数保留未知而非从文字抽取推数。台厂十月月报不能提前填。",
+      "trace": {
+        "cid": "C13",
+        "query": "Ibiden AT&S Unimicron ABF substrate quarterly earnings capacity official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:23.172238+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C13.txt",
+        "sha256": "8839fe896e199c79780a5c7aa0278eaf68cd71c56f7cad3baf8a3c04ea3fa86a",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C14",
+      "finding": "LPKF订单线索与SKC目录有命中，但新结果没有完成LOI→PO→验收的同客户闭环；不将转载/演示估算当实收。",
+      "trace": {
+        "cid": "C14",
+        "query": "LPKF Absolics glass substrate panel packaging customer qualification official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:23.714235+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C14.txt",
+        "sha256": "96eb220e1c3ec2f8a06d6c046814bd4b46a4e8e5fb288ab3e1d6a641760a015f",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C16",
+      "finding": "ASML原Q3与High-NA合作资料返回，未取得新的同机型合格产出。YieldStar1390具名现场资格仍缺，样机或合作不代产出。",
+      "trace": {
+        "cid": "C16",
+        "query": "ASML High NA EUV YieldStar 1390 qualified production official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:24.193055+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C16.txt",
+        "sha256": "b08eb4f070ac15495d9853f1ca25d73f2db3d7c1db1f150f6fb518bfb1983cdd",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C17",
+      "finding": "LasertecQ1财务、FAQ及11-02更正已核；全年订单展望不作季度实际订单，A200HiT客户接受月数仍缺。",
+      "trace": {
+        "cid": "C17",
+        "query": "Lasertec A200HiT FY2027 first quarter results acceptance official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:25.032909+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C17.txt",
+        "sha256": "575019a4be52f941a1801390ed01af6449663d80dc3b1ffdacd3874f23fd6cd0",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C19",
+      "finding": "Aehr正式11-02结果消除待发布；Advantest产能声明和测试收入更新；FORM原报已读但缺探针卡DRAM/F&L完整附表，暂不替原分项。",
+      "trace": {
+        "cid": "C19",
+        "query": "Advantest FormFactor Aehr third quarter 2026 results probe test official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:25.783973+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C19.txt",
+        "sha256": "d7324f216363fa7b190c63d2b380e4862b11b040dd844e8532175b0f61a86040",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C20",
+      "finding": "ASMPT逻辑TCB新增重复订单；BESI/DISCO旧值不重计。Camtek/SUSS命中旧演示/目录，不能补新客户认证或后道订单分项。",
+      "trace": {
+        "cid": "C20",
+        "query": "Camtek Onto SUSS EVG semiconductor packaging equipment orders results official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:26.562076+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C20.txt",
+        "sha256": "93baee74b95e8782cd75e8fee911e0a2804e2fb7dd5e1fd3df95fe257f974d1b",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C23",
+      "finding": "Linde集团新季报不适用日厂WF6固定纯度配给；日厂11月原窗和专属HS净重仍待核，集团气体营收不能代填。",
+      "trace": {
+        "cid": "C23",
+        "query": "Kanto Denka Linde WF6 semiconductor gas capacity qualified official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:26.812324+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C23.txt",
+        "sha256": "e7ad248dd14cb30f800a6ab8c2dc4c273bab77847e77394b36777d0eadd8666f",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C24",
+      "finding": "积水10-30新合并报表/问答检出，但ABF同规格客户资格与复购净价未取得；味之素功能材料旧期资料保留。",
+      "trace": {
+        "cid": "C24",
+        "query": "Ajinomoto ABF resin capacity pricing Sekisui earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:27.595071+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C24.txt",
+        "sha256": "acd30854a51923417c04fcfa24b81aec117bcc335f4ce6f65ca0476cdd8dc327",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C25",
+      "finding": "日东纺返回10-21/10-06公告与旧研究，未补T布同规格交期/配额；不把访问时间写成披露更新。",
+      "trace": {
+        "cid": "C25",
+        "query": "Nittobo T glass glass fiber low dielectric capacity orders official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:28.593618+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C25.txt",
+        "sha256": "47c62241843ba0cecd2fcefddc05b9b8899927b46a9d3c4dc5b57aef14f63fae",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C29",
+      "finding": "Entegris10-29集团Q3已读，仍无同配方客户复购净价；亦不能补Torrento X 7nm/SPM具名现场资格、净价及现金。",
+      "trace": {
+        "cid": "C29",
+        "query": "Entegris Fujimi DuPont CMP slurry qualified customer cash earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:29.296504+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C29.txt",
+        "sha256": "85f635cddd6da41734aa0bf49fd48fcfbcbe738deb227dbeaff64c02cd621acf",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C30",
+      "finding": "Fabrinet11-02 8-K已读集团新财务，但没有匹配新楼楼层/客户认证、Datacom到Data Center分项桥；原指标分项不被集团增长覆盖。中际10-23旧声明保留。",
+      "trace": {
+        "cid": "C30",
+        "query": "Coherent Fabrinet Zhongji Innolight 1.6T 800G shipments financial results official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:29.712345+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C30.txt",
+        "sha256": "250258b7f81835186487df5d15f754b1d5400dd38b2dac9896fd674282b35aad",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C31",
+      "finding": "AXT/AIXTRON正式Q3已回写，产品收入机会不当片数。Sivers、IQE/OE逐约资格和实收未新增；11-27政策期限与InP一般许可分开。",
+      "trace": {
+        "cid": "C31",
+        "query": "Lumentum AXT AIXTRON InP lasers Q3 2026 revenue orders official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:30.243966+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C31.txt",
+        "sha256": "7e181ef7cd9397bb124c7308b8904d4d77683313ad576f32e8fc0cd0522e5077",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C32",
+      "finding": "Soitec旧Q1与10月研讨会为观点/计划；未有H1 CRA签约和到账新原件，11-18日程保留，历史阶段未确认。",
+      "trace": {
+        "cid": "C32",
+        "query": "Soitec silicon photonics thin film lithium niobate customer qualification official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:31.429452+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C32.txt",
+        "sha256": "d576caf8938ab9f7a499cbbb95868f93dcbb12603c93da2c2df2e7723a412e10",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C33",
+      "finding": "NVIDIA CPO量产新闻和平台规格不提供逐客户接受/净价；10-23天孚声明沿用，CPO/NPO路线不可合并。",
+      "trace": {
+        "cid": "C33",
+        "query": "NVIDIA CPO TFC FAU ELS qualified shipments customer official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:31.927359+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C33.txt",
+        "sha256": "36f7429b90fddabb7aea8adfd954e144c023ba3919585684fd232480ff835325",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C35",
+      "finding": "Broadcom OCP与Ethernet资料是架构/发布；未补固定任务KV遥测、Arista供应周数和同季承诺，旧值保留。",
+      "trace": {
+        "cid": "C35",
+        "query": "Broadcom Ethernet Tomahawk Ultra UALink scale up switch deployment official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:32.401130+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C35.txt",
+        "sha256": "9d2e35480713c030f251a6a8f607f5c9b100c2465b9e2b1d4432a90e4430d9e5",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C36",
+      "finding": "Astera新季报检出及Aries7产品公告不等于固定型号同客户净价/复购/迁移工时；不以集团营收替换产品读数。",
+      "trace": {
+        "cid": "C36",
+        "query": "Credo Astera Labs AEC retimer quarterly qualified shipments official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:33.653755+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C36.txt",
+        "sha256": "c15f61affe532a28b5180643f1a0f8a7624b26615ce13aace1b64d37155ac6cc",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C38",
+      "finding": "Corning光通信及企业网增长更新；藤仓/古河产能公告和平台生态不构成固定FAU良率、插芯交期与客户批次验收。",
+      "trace": {
+        "cid": "C38",
+        "query": "Corning Furukawa Fujikura optical fiber data center quarterly orders official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:34.136812+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C38.txt",
+        "sha256": "bbdb66834212b067bfb911cbfe3dae42e236108902bc1142663cd512a532bb6f",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C39",
+      "finding": "TTM10-22财报补核为旧披露的新吸收，终端分类重述需沿同口径；同层数PCB交期及客户合格面积未补。",
+      "trace": {
+        "cid": "C39",
+        "query": "TTM Wus Unimicron high layer PCB earnings capacity official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:34.289406+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C39.txt",
+        "sha256": "ff2c55b8cf9e57c99fd89ea6534a2ddc11e5c71fe1251a4d0bcbe17bcd3afd03",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C40",
+      "finding": "台光电新法说目录、联茂行业报道检出，未取得可采纳固定CCL牌号/铜箔净价和现金桥；保留原属月与资料期。",
+      "trace": {
+        "cid": "C40",
+        "query": "Elite Material ITEQ Panasonic M8 M9 CCL laminate qualified capacity official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:34.535805+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C40.txt",
+        "sha256": "42186ffb302cdb76a769f8b2eb5cbd4bc4fc25465aa30db3fd91bc56ad48bd48",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C43",
+      "finding": "Vicor本季已在基线，重复命中不重计；台达/光宝平台声明不代同客户量产收入、固定磁件报价，Mouser篮子未重抓。",
+      "trace": {
+        "cid": "C43",
+        "query": "Vicor Delta Liteon 800V 48V AI power supply quarterly earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:36.753422+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C43.txt",
+        "sha256": "e78ce68e67ee9936effbb35d84763abce17bac59c1d5bb386ab471c75f1d851b",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C45",
+      "finding": "村田10-30讲稿已读，电容需求及产能计划不补完整订单/出货/积压三项；固定高容值料号成交和太诱分项仍缺。",
+      "trace": {
+        "cid": "C45",
+        "query": "Murata Taiyo Yuden MLCC high capacitance lead time earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:37.251814+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C45.txt",
+        "sha256": "503fd43a431eea890cae27bcf031dcae62bbd9f2ac85eaba73031a15d66739a5",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C48",
+      "finding": "GEV正式Q3燃机SRA/订单/出货勾稽完成；新厂计划与机组投运分开。EIA本轮仅查新未下载更晚全表，沿用九月逐机组基线。",
+      "trace": {
+        "cid": "C48",
+        "query": "GE Vernova Siemens Energy gas turbines third quarter 2026 orders deliveries official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:37.632735+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C48.txt",
+        "sha256": "e13d89a2c0a85a7be8358d8fe34f9b824f9e34264c7b455fb4e04fce0291bbf8",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C49",
+      "finding": "HPS Q3 Power Magnetics积压环比下降与出货增加同看；AEG并表剥离。不能从配电级厂商推大型主变已解除，PPI及同规格FAT/SAT未补。",
+      "trace": {
+        "cid": "C49",
+        "query": "Hammond Power Solutions Eaton transformer third quarter 2026 backlog official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:38.449478+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C49.txt",
+        "sha256": "3e42bc534a0594a1baba2a77f5826ed9c9170c1319490e9eb322b0be12f1db1e",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C51",
+      "finding": "Eaton新Q3与ABB/Schneider财务命中，均不直接给固定电压/短路等级成套净价和取消记录，产品字段仍未取。",
+      "trace": {
+        "cid": "C51",
+        "query": "Eaton Schneider ABB switchgear 2026 third quarter orders price lead time official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:39.510502+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C51.txt",
+        "sha256": "5a4b38b07d51213502ec659b01e65c7db82b2f53284fe033c7793a2f4ee9e82e",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C52",
+      "finding": "Constellation/Google原文实际10-06，890MW增容2028起为计划，不记11月新增投运。PJM/FERC同项目生效条款未取得新原件。",
+      "trace": {
+        "cid": "C52",
+        "query": "Constellation Vistra Talen nuclear PPA data center power November 2026 official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:40.238494+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C52.txt",
+        "sha256": "73880b02a11cabe388281dbcbffac2ddb85cc6b5d90c3307093acb80234c5806",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C53",
+      "finding": "Cameco新Q3命中，但本行是Urenco/Centrus固定等级实现价、续约和实收，不能用另一主体填充。",
+      "trace": {
+        "cid": "C53",
+        "query": "Cameco Centrus uranium enrichment third quarter 2026 results official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:41.166582+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C53.txt",
+        "sha256": "0536cfc383eb2b79211a3007feba86bbc4487955c82b793c10eed5116cb112ff",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C57",
+      "finding": "VertivQ3更新集团订单和现金代理；CDU同型号交期、客户验收和液冷独立利润仍缺。",
+      "trace": {
+        "cid": "C57",
+        "query": "Vertiv Modine Boyd CDU liquid cooling orders third quarter 2026 official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:41.178615+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C57.txt",
+        "sha256": "3350afc9da5e0e221fcc556b5ad08f56778c3ea43c3e6315b6ce51a28450c2f2",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C58",
+      "finding": "Eaton新Q3/Schneider整体收入不能替UPS/BBU同功率时长净价与资格；产品范围继续分开。",
+      "trace": {
+        "cid": "C58",
+        "query": "Eaton Schneider UPS BBU battery backup data center third quarter official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:42.401987+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C58.txt",
+        "sha256": "9bf59a573012d2bd29e018dcc93783202c2933d91b84da698dca75bd5a0deaa2",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C61",
+      "finding": "Caterpillar新Q3和扩产新闻检出；发动机业务覆盖更宽，不补同燃料/排放/连续等级净价交期。",
+      "trace": {
+        "cid": "C61",
+        "query": "Caterpillar Cummins Rolls Royce data center generator third quarter earnings official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:43.190344+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C61.txt",
+        "sha256": "456b75a953a3d582976be8c20e7c06c5cfc2aa5d501e7c66d26d18cc20fa5718",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C62",
+      "finding": "Fluence数据中心方案与Tesla旧季报不构成具名站点同波形测试/循环寿命/现金；负载平滑和能源搬移分列。",
+      "trace": {
+        "cid": "C62",
+        "query": "Fluence Tesla Maxwell data center load smoothing storage supercapacitor official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:43.816344+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C62.txt",
+        "sha256": "d1de7515014929189fc7d3d61f2ec0543f41afcfad673e8d94645982b411b357",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C63",
+      "finding": "FIX10-22结果重读，不重计旧季度；Quanta10-29 RPO与含框架估计的backlog更新。岗位去重/同标准模块净价和合格出厂数仍缺。",
+      "trace": {
+        "cid": "C63",
+        "query": "EMCOR Quanta Comfort Systems third quarter 2026 backlog skilled labor official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:44.726600+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C63.txt",
+        "sha256": "b2d94a01623084d87d5bd67e231b17c6a7f58912c7293b279755492cc10de636",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C65",
+      "finding": "IREN官方尚为11-05日程；独立航拍风险不改H1下界或H2—4未知，园区合同分母与租金实收仍未闭环。",
+      "trace": {
+        "cid": "C65",
+        "query": "IREN Childress Applied Digital TeraWulf Core Scientific customer acceptance cash official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:45.020586+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C65.txt",
+        "sha256": "b1dc5d3ccdafcdcf1e8059eece862068273be2345fdf688fd6b7970bcb77a72c",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C68",
+      "finding": "CDNS正式Q3更新总/经常性增长、backlog、12月RPO及库存；SNPS旧季度和核心EDA有机、AI净续约不由此填齐。",
+      "trace": {
+        "cid": "C68",
+        "query": "Cadence Synopsys third quarter 2026 EDA organic revenue RPO official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:45.795176+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C68.txt",
+        "sha256": "43b656fe9673ac77b83383752f385a6eaf7f3a824efdc883a88cfbd4279f6fa8",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "C83",
+      "finding": "Seagate集团毛利与现金更新，近线EB仍未从本次原文取得；WDC同季10-Q已在10-24基线，不重复计新季度。",
+      "trace": {
+        "cid": "C83",
+        "query": "Seagate Western Digital HAMR HDD fiscal 2027 first quarter cash results official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:46.538964+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/C83.txt",
+        "sha256": "b649007170099f5654d748dcc15aee469133f9ba42bcf96352ee6db51fe7b9f9",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D01",
+      "finding": "微软、Alphabet、Amazon新季度和Meta10-21补核分别登记；现金PP&E、还本、新增租赁及指引不同，不加总出统一Capex。",
+      "trace": {
+        "cid": "D01",
+        "query": "Microsoft Alphabet Meta Amazon third quarter 2026 capital expenditure guidance official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:47.303396+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D01.txt",
+        "sha256": "ccda566a603d274651e804a53b80cce76af5f98b2cceda3054386409c67ef41b",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D02",
+      "finding": "搜索命中平台比较/二手榜单，未重取固定模型同窗API和实付账单；保留10月原快照，不能称11月用量下降或涨价。",
+      "trace": {
+        "cid": "D02",
+        "query": "OpenRouter DeepSeek V4.1 GPT-6 Luna Claude Opus5.5 token rankings pricing official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:47.853618+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D02.txt",
+        "sha256": "37e72ecb1e13ce454c16d312d57b7d0e1bbfef862c8734fa18adf2dc919a5658",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D03",
+      "finding": "Lambda/CoreWeave公开价目存在，但固定Vast篮子和连续四周同SLA实付成本未重建；挂牌不代成交。",
+      "trace": {
+        "cid": "D03",
+        "query": "Lambda CoreWeave GPU rental H100 B200 spot price November 2026 official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:48.373747+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D03.txt",
+        "sha256": "00bc00c5c6363a56e6c579220a412e2c81d08b6e798340a34fa57c1381fcab32",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D04",
+      "finding": "2CRSi、印度、日本AI订单线索不适用原HUMAIN/G42/EuroHPC项目验收；不以私人采购新闻推主权项目已付款。",
+      "trace": {
+        "cid": "D04",
+        "query": "sovereign AI NVIDIA order funded delivery November 2026 official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:49.150273+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D04.txt",
+        "sha256": "ea26170ffe9f6096b196142de53cc331cd8205dc4d6fab7fb0ed9ce3664b2f52",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D05",
+      "finding": "TSMC官方月报及日历命中；未取得本行各台厂完整十月新值，不凭十一月访问时间把九月值改属月。",
+      "trace": {
+        "cid": "D05",
+        "query": "Taiwan semiconductor October 2026 monthly revenue TSMC GUC official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:50.236935+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D05.txt",
+        "sha256": "ed51a076b1d7c35a038ee5798d4d8b135859d68340e137066e2e334c35d23745",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D06",
+      "finding": "韩国官方十月出口金额更新；金额、数量和全出口日均分开，固定半导体HS净重与bit未齐。",
+      "trace": {
+        "cid": "D06",
+        "query": "Korea October 2026 semiconductor exports MOTIE official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:50.444615+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D06.txt",
+        "sha256": "45b009fa9b4d5b60f616218268fccbad16cf123aeb45f0e1000dab420c6d16c7",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D07",
+      "finding": "ERCOT命中10-01/15既有目录与Batch Zero；无逐站控制版本、整改复测新证据。微软匿名交付延迟与Childress风险都不证明本站已延期。",
+      "trace": {
+        "cid": "D07",
+        "query": "ERCOT data center September 2026 events NOGRR289 load commissioning official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:50.631355+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D07.txt",
+        "sha256": "2c17c36420a804ee549f069cb3f6f5681bb0106ec756f3fb7247852b00818e46",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D08",
+      "finding": "四家新季现金资料择项更新；微软现金/租赁ROU与电话会Capex定义未闭环，不能机械相加，P14未恢复。",
+      "trace": {
+        "cid": "D08",
+        "query": "Microsoft Alphabet Amazon Meta Q3 2026 cash capital expenditures finance leases official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:52.528244+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D08.txt",
+        "sha256": "df03e07d70c836e38cfb97fef2350acf07f8e6623b8f24ddaea44aadb5dfd2a0",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D09",
+      "finding": "微软RPO和Quanta的RPO/backlog分开；订单存量不等收入/实收，合同取消和抵押信用要逐约验证。",
+      "trace": {
+        "cid": "D09",
+        "query": "Microsoft Google Amazon Oracle Q3 2026 RPO backlog customer contract cancellation official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:52.557947+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D09.txt",
+        "sha256": "1b206d394c58daa5a7498d1d985b27885c8a4385fba198f8a4d3a88636bae8b8",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D10",
+      "finding": "微软10-Q明确OpenAI会计关联方收入及应收，不列非关联客户；Copilot使用/席位增长不能填同群实际回款和净留存。",
+      "trace": {
+        "cid": "D10",
+        "query": "Microsoft Copilot paid seats OpenAI Anthropic third quarter 2026 paid customers revenue official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:53.245745+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D10.txt",
+        "sha256": "e7ea67b9b8b70dddf380ce2c83ec73506373105af64bee1a9dd0312382fed7c7",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D11",
+      "finding": "Nebius正式日程为11-12，CoreWeave本组仍旧H1；集团现金不能补产品推理后毛利或同寿命经济折旧。",
+      "trace": {
+        "cid": "D11",
+        "query": "Nebius CoreWeave inference gross margin useful life depreciation third quarter 2026 official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:53.675957+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D11.txt",
+        "sha256": "25c2724ea5c3e4edc42342968eb19aa0722cbe3b03ecd59700cb1cf612c7250f",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D12",
+      "finding": "融资研究和SEC目录返回不等取得新的同抵押贷款合同；AXT融资范围不同，Childress项目可提款/实际支出仍未知。",
+      "trace": {
+        "cid": "D12",
+        "query": "CoreWeave Nebius IREN project financing loan spread collateral cash commitments official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:55.277515+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D12.txt",
+        "sha256": "0797696e1ba193bc617826f12a8fc328039fff7ccfe9f7d959fe4b9ee0de8013",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D13",
+      "finding": "IREN H1原公告与Aterio新风险线索分源；既有50ITMW下界不变，客户付费小时/可服务小时分子分母未齐。",
+      "trace": {
+        "cid": "D13",
+        "query": "IREN Childress Microsoft Horizon accepted November 2026 commissioned utilization official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:55.994668+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D13.txt",
+        "sha256": "41ac317ba2da88b7c62a05099b5d3709e16a2b2a2ee0db1615a054cf8ffe0521",
+        "returncode": 0,
+        "error": ""
+      }
+    },
+    {
+      "cid": "D14",
+      "finding": "DOCN/Pega及其他主体季报不适用原具名合同回款；微软OpenAI应收新披露不是实收，不能用集团OCF替代。",
+      "trace": {
+        "cid": "D14",
+        "query": "AI cloud customer prepayments accounts receivable cash collections Q3 2026 official disclosure October 24 to November 4 2026",
+        "retrievedAt": "2026-11-04T02:17:56.562481+00:00",
+        "path": "sources/archive/2026-11-04-weekly/searches/D14.txt",
+        "sha256": "335cc0dd0ea98eef9edecdef631ff4d7139a747040016f23ce88872d9136048f",
+        "returncode": 0,
+        "error": ""
+      }
+    }
+  ],
+  "archives": "sources/archive/2026-11-04-weekly/manifest.json",
+  "caution": "58组查新（57成功、1失败后以官方原件补核）及重点正文；307项逐行处置，43行更新不等于43独立新实绩；旧期/未知保留。"
+}

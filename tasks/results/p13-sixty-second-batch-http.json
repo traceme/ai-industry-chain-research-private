@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/NRG/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "NRG租赁优先股与现金口径核验",
+        "45,364",
+        "管理层税款",
+        "205＋387−587＝5"
+      ],
+      "sha256": "8e01c00a6cbefa84f2a324480be94c3c94f5f2c726883c2baa2fbaf3900ebce9"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "NRG租赁优先股与现金口径"
+      ],
+      "sha256": "e9966226f5adf99598c0244b18654d71263912c94a80936b7cc6c1555675968e"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十二批：NRG租赁优先股与现金口径"
+      ],
+      "sha256": "f3bbfffab16b3ac31a295451ce71cf35228ec7001fb12ac35f306e10821ed815"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "84265853f28c6f51d82b5969a0131213badc5cc78786c1f643376abc0e544c6c"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "TLN已转让约1,500"
+      ],
+      "sha256": "52683a5a0dbca3e1b018117f04ad71962a4306a382dc3cc62ef8a4161bea9813"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "2aea663255dae0013ba1eb3424a4b49e3c4f2400de1b3b21e19565eee6125bad"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十二批"
+      ],
+      "sha256": "a0f3c0d04927b4c0cdbf58482b9c0443aec1430edccaa042713d4ee0bf43e78a"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    }
+  ]
+}

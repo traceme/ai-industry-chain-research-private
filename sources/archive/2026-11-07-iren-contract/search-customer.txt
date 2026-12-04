@@ -1,0 +1,148 @@
+Title: We have an urgent billing issue where Pay now shows an error preventing us from paying our invoice - Microsoft Q&A
+URL: https://learn.microsoft.com/en-au/answers/questions/6060071/we-have-an-urgent-billing-issue-where-pay-now-show
+Published: 2026-11-03T00:00:00.000Z
+Author: N/A
+Highlights:
+We have an urgent billing issue where Pay now shows an error preventing us from paying our invoice - Microsoft Q&A
+
+# We have an urgent billing issue where Pay now shows an error preventing us from paying our invoice
+
+ Marijke Varrall-Jones 0 Reputation points 
+
+ 2026-11-03T19:16:19.5766667+00:00 
+
+Our Microsoft Azure production SaaS subscription warns of suspension due to a failed card payment. The card has been updated but Pay Now shows an error “couldn't find billing details” we've logged a support case but are stuck and unable to settle our invoice so critical to avoid disruption to services. Can anyone help?
+
+---
+
+Title: Earnings - Payments report page in Partner Center - Partner Center | Microsoft Learn
+URL: https://learn.microsoft.com/en-us/partner-center/earnings/earnings-payments
+Published: N/A
+Author: jischulz
+Highlights:
+The Payments report shows payment order details for all incentive, Microsoft Marketplace, and store programs.
+
+To get this report:
+
+1. Sign in to Partner Center and select Earnings.
+2. Select Download report > Earnings | Payments, and follow the instructions to get the report. To learn more, see Get detailed earnings reports. The report contains the following attributes:
+
+## Schema
+
+| Attribute name | Description |
+| --- | --- |
+| CIReferenceNumber | Invoice reference number; generated only for countries/regions that require the tax Proof of Execution (POE) process for incentives. |
+| earned | Amount earned in the Pay To currency for that program/participantID. |
+| earnedCurrencyCode | Currency code corresponding to the earned value. Usually depicts the chosen payment currency. |
+| earnedUSD | Amount earned for the program/participant ID, in USD. |
+| participantID | The primary identity of the partner earning under the program. |
+| participantIDType | Usually program ID for Incentives programs and Seller ID for Store programs. |
+| participantName | Name of the earning partner. |
+| paymentCurrencyCode | Currency code corresponding to the totalPayment value. Usually depicts the chosen payment currency. |
+| paymentDate | Date Microsoft sent payment. |
+| paymentID | Unique identifier for the payment. This number is usually visible in your bank statement (applicable for SAP payments only). |
+| paymentMethod | The method used to pay the partner, for example, electronic bank transfer, credit note |
+| paymentStatus | Payment status. |
+| paymentStatusDescription | Friendly description of payment status. |
+| programName | Incentives/store program name. |
+| salesTax | Total amount of sales tax in the Pay To currency for the program/participantID (applicable for incentives programs only). |
+| serviceFeeTax | Total amount of serviceFeeTax in Pay To currency for the program/participantID (applicable for store programs and Microsoft Marketplace only). |
+| totalPayment | Total payment in local currency excluding the withholding tax and including the sales tax (if applicable) for the program/participantID. |
+| withheldTax | Amount of tax withheld in the Pay To currency for the program/participantID. |
+
+---
+
+Title: Manage donor commitments in Fundraising and Engagement - Microsoft for Nonprofits | Microsoft Learn
+URL: https://learn.microsoft.com/en-us/industry/nonprofit/fundraising-engagement-gifts-donor-commitments
+Published: N/A
+Author: tina-ferguson-25
+Highlights:
+Donor commitments (often called pledges) are agreements by donors to make gifts to your organization. Each pledge has a donor commitment record to store the details, such as donor information, pledge amount, and transactions that fulfill the pledge.
+
+...
+
+| Field | Description |
+| --- | --- |
+| Donor | The related contact or organization giving the gift. |
+| Amount | The total amount committed. |
+| Channel | The channel the gift was received in: Phone: Gift received by phone. Mail: Gift received by mail. In Person: Gift received in person. Online: Gift received online (for example, third-party website or e-transfer). Social: Gift received via social media campaigns. |
+| Book Date | The date defaults to today’s date, however, it can be changed to either a post-dated donation (a donation yet to occur) or a previous date. |
+| Originating Campaign | The campaign or event that the gift is related to. |
+| Primary Designation | The designation contains the information needed to track both expected and received revenue. |
+
+...
+
+### Process
+
+Select Process to begin accepting payments from the donor. The Linked Transactions section appears.
+
+Note
+
+If you save the new record, Linked Transactions also appears.
+
+To accept a partial payment, select New Transaction in the Linked Transactions section.
+
+Note
+
+Before you can process a transaction, a configuration record must be completed to activate various processes necessary to complete credit card transactions, donations and integrations. The details of the configuration record might make some of these features unavailable. For more information, go to Configurations: Primary Configuration Record.
+
+## Accept a payment for an existing donor commitment
+
+You can accept a partial payment or full payment for an active donor commitment.
+
+1. In the navigation pane, select Gifts from the Change area menu.
+2. Under Gift Processing, select Donor Commitments.
+3. The default view opens and displays existing records. If needed, switch to a different view.
+4. In the view, find the donor commitment record, and then select the link in the Identifier column.
+5. When the record opens, in the Linked Transactions section, do one of the following: To accept a partial payment, select New Transaction. To accept payment for the full Remaining Balance, select Convert to Donation.
+6. In the transaction record that opens, under Gift Entry, select the correct Gift Type. If you're accepting a partial payment, adjust the value of Amount accordingly.
+7. Change any other fields as needed, then select Process.
+8. When the transaction completes, you can save and close the transaction record. Or, to return to the donor commitment record, select the link just above Linked Pledge at the top right.
+
+---
+
+Title: Payout details by region - Microsoft Marketplace - Marketplace publisher | Microsoft Learn
+URL: https://learn.microsoft.com/en-us/partner-center/marketplace-offers/payment-thresholds-methods-timeframes
+Published: N/A
+Author: N/A
+Highlights:
+The estimated time to transfer payments, and Microsoft Marketplace storefronts you can receive payments from, can vary depending on your country/region and payout account type. This article outlines the payment methods supported in each country/region.
+
+For any given country and region, we pay using ACH/SEPA or wire transfer. Some countries and regions also support PayPal as a payment method.
+
+...
+
+If the Marketplace purchase was made with an Enterprise agreement (SalesChannel is Enterprise in Revenue report), Microsoft issues any payout payments due for a given month by the 15th of that month.
+
+For Microsoft Cloud Agreement (MCA) transactions, refer to the Payout Schedules and Processes page for specific guidance on when payments are expected to be sent, based on the type of MCA transaction. In both EA and MCA scenarios, note that payments might not reach your account immediately. The timing of receipt depends on the payment method associated with your account, as follows.
+
+| Payment method | Approximate days to reach account |
+| --- | --- |
+| PayPal | One business day |
+| ACH/SEPA | Two to three business days |
+| Wire transfer | Seven to 10 business days |
+
+...
+
+Due to changes in foreign exchange rates, the exact sales amount might vary slightly from one currency to another. Exchange rates are calculated monthly. Based on when your transaction took place, the appropriate exchange rate is applied. The exchange rate and the date rate for which it was in force are indicated on your payout report in the columns exchangeRate and exchangeRateDate, respectively.
+
+---
+
+Title: Microsoft Monetize - Payments | Microsoft Learn
+URL: https://learn.microsoft.com/en-us/xandr/monetize/payment-to-xandr
+Published: N/A
+Author: shsrinivasan
+Highlights:
+## Microsoft Advertising invoice information
+
+Microsoft Advertising invoices are sent within 5 business days of the end of the previous month of service; for example, for March purchase of media the invoice date would be no later than April 7 (at the latest).
+
+Payment terms are typically net 30 from the date of invoice. Refer to your contract for further information on your payment terms.
+
+For general information on your invoice, see Understanding your Invoice.
+
+If you have signed a new Microsoft Advertising contract, the invoices will maintain the same cadence. For more information on payment terms, please refer to the Understanding your invoice section.
+
+...
+
+Refer to the specific payment instructions on your invoice for the most up-to-date information

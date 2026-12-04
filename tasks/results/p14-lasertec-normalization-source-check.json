@@ -1,0 +1,106 @@
+{
+  "date": "2026-10-19",
+  "passed": 36,
+  "checks": [
+    "lt-fy verified original PDF",
+    "annual verified original PDF",
+    "agm verified original PDF",
+    "financial fresh official Reader body",
+    "agm fresh official Reader body",
+    "fresh financial current period matches",
+    "fresh financial capital and funding captions",
+    "revenue original amount columns",
+    "cost original amount columns",
+    "grossProfit original amount columns",
+    "sga original amount columns",
+    "ebit original amount columns",
+    "reported gross profit less SG&A agrees EBIT",
+    "published sales-cost precision difference retained",
+    "interest dash remains unknown",
+    "OCF known-cell precision residual1 not interest inferred",
+    "annual cash balance movement",
+    "annual total cash bridge with FX1940",
+    "cash after fixed and intangible46749",
+    "before operating tax and other adjustments89952",
+    "advance drain21120 remains in historical cash",
+    "inventory167791 and selected funding stock130142",
+    "R&D16292 already in SG&A",
+    "reported equipment investment2361",
+    "no significant new facility plan at fiscal close",
+    "inventory write-down5019 not added back",
+    "distribution amount and effective date",
+    "AGM original proposal approved197",
+    "directors RSU cash/share method approved",
+    "rights21 and awards2551 separately tracked",
+    "consolidated original EBIT105259",
+    "working EBIT106280",
+    "funding stress discounted once19200",
+    "gross and net budget cash identity",
+    "paid and unpaid same partial capital73678",
+    "capital reclassification from U17678"
+  ],
+  "sources": {
+    "lt-fy": {
+      "key": "lt-fy",
+      "url": "https://ssl4.eir-parts.net/doc/6920/tdnet/2865490/00.pdf",
+      "status": "retrieved",
+      "bytes": 497299,
+      "sha256": "078555c31752a828a285ee4c477a5bdf6f2ea4db0db36ba7c82e9acb1836495e",
+      "path": "/tmp/ai-chain-p13-20261015/lt-fy.pdf",
+      "accessDate": "2026-10-15下载，本批沿用",
+      "independence": "与年度报告为同发行人；不另计独立经营证据"
+    },
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch49-lt-annual-edinet.pdf",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf",
+      "publicationDate": "2026-09-24",
+      "accessDate": "2026-10-16",
+      "sha256": "268c272e297aea328cab7fe708fa27ae2afd353cc195566d83ba149673af662e",
+      "nature": "发行人/监管原始披露，同发行人不计独立经营证据"
+    },
+    "agm": {
+      "path": "/tmp/ai-chain-p13-20261015/batch49-lt-agm.pdf",
+      "url": "https://ssl4.eir-parts.net/doc/6920/ir_material/286369/00.pdf",
+      "publicationDate": "2026-09-28",
+      "accessDate": "2026-10-16",
+      "sha256": "659ca6fc553461f35ef94b2eefa53128fec13bd18ce706aec7dea59068492ae3",
+      "nature": "发行人/监管原始披露，同发行人不计独立经营证据"
+    },
+    "financialReader": {
+      "url": "https://r.jina.ai/https://ssl4.eir-parts.net/doc/6920/tdnet/2865490/00.pdf",
+      "sha256": "d0dc21b6246320da09d1ca9c907d10c21f636e21b23a0a3ffb3247025b89f288",
+      "path": "/tmp/ai-chain-p14-lasertec-normalization/financial-jina.txt",
+      "accessDate": "2026-10-19"
+    },
+    "agmReader": {
+      "url": "https://r.jina.ai/https://ssl4.eir-parts.net/doc/6920/ir_material/286369/00.pdf",
+      "sha256": "a8361dd3b73794bb198b70fb44401fef45acd62fac99c6ec5b88f87aca6ffd47",
+      "path": "/tmp/ai-chain-p14-lasertec-normalization/agm-jina.txt",
+      "accessDate": "2026-10-19"
+    }
+  },
+  "sourcePdfPagesViewed": {
+    "financial": [
+      9,
+      10,
+      11,
+      15
+    ],
+    "annual": [
+      22,
+      70,
+      73,
+      90
+    ],
+    "agm": [
+      1
+    ]
+  },
+  "freshJinaFinancialAndAGM": true,
+  "currentOfficialAnnualOpened": true,
+  "freshBinaryDownload": false,
+  "newReportingPeriod": false,
+  "newMarketQuote": false,
+  "newCalendarCheck": false,
+  "primaryWebFinancialAndAGM": "tool inaccessible;official Jina bodies retrieved and matched original amounts/approved terms"
+}

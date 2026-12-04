@@ -1,0 +1,41 @@
+{
+  "asOf": "2026-10-16",
+  "updates": {
+    "D04-1": {
+      "reading": "【公司实绩/计划】AMD8-31确认HUMAIN MI355X系统服务客户；GPU验收数、当前MW、站址/付款未披露。MI400最高250MW于2027部署/H2上线、2030年1GW为计划，与C01-3同源不重复。HUMAIN正文受限。来源：https://ir.amd.com/news-events/press-releases/detail/1298/amd-cisco-and-humain-expand-saudi-arabias-ai-infrastructure-as-amd-instinct-systems-go-live；详见第三十七批。",
+      "date": "公告2026-08-31；核验10-16；无新增验收数量期",
+      "status": "部分读数",
+      "review": "复核原文并记录HUMAIN正文受限；同项目去重，数量和付款缺口保留"
+    },
+    "D04-2": {
+      "reading": "【公司许可陈述/计划】7-17授权接收方公告非交付；2025-05-22首期200MW包含在Stargate UAE 1GW内，后者属于5GW园区，不能相加6.2GW。2026上线仍原计划，已验收MW/GPU与付款未取。来源：https://www.g42.ai/resources/news/global-tech-alliance-launches-stargate-uae；https://www.g42.ai/resources/news/g42-welcomes-new-milestone-us-uae-ai-partnership。",
+      "date": "计划2025-05-22；公司许可陈述2026-07-17；核验10-16",
+      "status": "本周未取",
+      "review": "取得原始项目包含关系，许可自述非监管独立核验；目录和受限报道不能证明投运/取消"
+    },
+    "D04-3": {
+      "reading": "【采购分列】LISA升级EuroHPC/2024/OP/0007与新IT4LIA EUROHPC/2025/OP/0008不同合同。LISA6-11仪式列1328GPU/50mEUR含运维，仍预计夏季开放；新IT4LIA4-22签E4/Dell，290mEUR为总预算。当前验收/付款及其他工厂全量缺。来源：https://www.eurohpc-ju.europa.eu/inauguration-sol-new-quantum-computer-together-lisa-upgrade-leonardo-supercomputer-2026-06-11_en；https://www.eurohpc-ju.europa.eu/eurohpc-ju-signs-contract-boost-ai-capabilities-it4lia-ai-factory-2026-04-22_en。",
+      "date": "LISA公告2026-06-11；新IT4LIA2026-04-22；核验10-16",
+      "status": "部分读数",
+      "review": "更正LISA/IT4LIA连写，取得两个采购编号并分开预算范围；全量验收仍缺"
+    },
+    "D04-4": {
+      "reading": "【预算→授标】LISA采购0007：2024估28.167942mEUR，2025-05-13已签；2026所列50m含运维非同口径超支。新IT4LIA采购0008：2025招标290m、2026-04-22已签。付款/验收未知，预算不换GPU/MW，SOL单列。来源：https://www.eurohpc-ju.europa.eu/acquisition-delivery-installation-and-hardware-and-software-maintenance-upgrade-leonardo_en；https://www.eurohpc-ju.europa.eu/acquisition-delivery-installation-and-hardware-and-software-maintenance-it4lia-ai-optimised_en。",
+      "date": "招标2024/2025；授标2025-05-13/2026-04-22；核验10-16",
+      "status": "部分读数",
+      "review": "预算/授标两项目链取得；尚无实际付款和正式用户验收，未取改部分"
+    },
+    "C52-1": {
+      "reading": "【动态首屏】PJM本次返回100/1792行，按ID留存非全量；AF1-124/125的MW In Service为14/5，但MW Capacity为254.1/249.3，不能当已投运资格容量；空白非0。无COD日期/前期快照，未算净新增；直接DNS/脚本读取受限。来源：https://www.pjm.com/planning/m/cycle-service-request-status；详见第三十七批。",
+      "date": "页面访问2026-10-16；项目生效/COD日期未取得",
+      "status": "部分读数",
+      "review": "空表障碍改善为首100项目；保留字段、缺失与总体边界，不将申请量当COD"
+    },
+    "C52-10": {
+      "reading": "【财务实绩】AEP H1 CFO3421mUSD、施工5606m、建设出资425m，CFO减施工-2185m；基本均股543127062，现金/股6.2987为集团代理。远期24m股预期2932m尚未交割；TTM监管ROE9.2%非GAAP、未天气正常化，资本成本/维护资本仍缺。来源：https://www.sec.gov/Archives/edgar/data/4904/000000490426000059/aep-20260630.htm；详见C52补记。",
+      "date": "2026H1及TTM06-30；简报07-30；核验10-16",
+      "status": "部分读数",
+      "review": "补现金/客户出资/远期/每股桥，核准和实现ROE分列；未取改部分"
+    }
+  }
+}

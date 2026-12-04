@@ -1,0 +1,102 @@
+{
+  "date": "2026-10-16",
+  "sources": [
+    {
+      "title": "Soitec FY26 URD",
+      "url": "https://www.soitec.com/docs/default-source/agm-documents/2026/en/soitec---2025-2026-urd---va.pdf?Status=Master&sfvrsn=6bd9e43b_1",
+      "path": "/tmp/ai-chain-p13-20261015/batch114-soitec-urd.pdf",
+      "sha256": "1ff8e72ad3a65592c51279f1b87080ea270b7f8373c79b30ca9f289aa266d84e",
+      "publishedOrFiledDate": "2026-06-10",
+      "period": "2026-03-31；比较2025-03-31",
+      "accessDate": "2026-10-16",
+      "visuallyReviewedPdfPages": [
+        277,
+        279,
+        281
+      ],
+      "independence": "同一发行人，不计多个独立来源"
+    },
+    {
+      "title": "URD可用性公告",
+      "url": "https://www.soitec.com/docs/default-source/financial-reports/2025-2026/en/2026-10-06---availability-of-the-2025-2026-urd.pdf?Status=Master&sfvrsn=627bb42_1",
+      "path": "/tmp/ai-chain-p13-20261015/batch114-soitec-availability.pdf",
+      "sha256": "ebab4c27cf2f87d8d14b2263f13e21bd71198e4f3ad989c2abf88dd42be9dc5d",
+      "publishedOrFiledDate": "2026-06-10",
+      "period": "公告正文日期，不取文件名",
+      "accessDate": "2026-10-16",
+      "visuallyReviewedPdfPages": [
+        1
+      ],
+      "independence": "同一发行人，不计多个独立来源"
+    },
+    {
+      "title": "Soitec官方IR及日历",
+      "url": "https://www.soitec.com/home/investors",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-3-soitec.txt",
+      "sha256": "57ead8f555a245517460f4a771daef3b848e85ce71db2cf848d2486393467c00",
+      "publishedOrFiledDate": null,
+      "period": "下一H1FY27计划2026-11-18",
+      "accessDate": "2026-10-16",
+      "visuallyReviewedPdfPages": [],
+      "independence": "同一发行人，不计多个独立来源"
+    }
+  ],
+  "statementScope": "Soitec consolidated group; euro; balances as of March31",
+  "dateCheck": {
+    "filenameIncludes": "2026-10-06",
+    "noticeBodyDate": "2026-06-10",
+    "dateUsed": "2026-06-10",
+    "reasonForFilenameDifferenceVerified": false,
+    "treatedAsOctoberNewFinancialPeriod": false
+  },
+  "balancesEURmillion": {
+    "2026-03-31": {
+      "noncurrentContractLiabilities": "50.288",
+      "currentContractLiabilities": "15.251",
+      "totalContractLiabilities": "65.539",
+      "customerAdvancesWithinNoncurrent": "9.958",
+      "deferredIncomeWithinNoncurrent": "40.330"
+    },
+    "2025-03-31": {
+      "noncurrentContractLiabilities": "11.200",
+      "currentContractLiabilities": "20.146",
+      "totalContractLiabilities": "31.346",
+      "customerAdvancesWithinNoncurrent": "11.200"
+    },
+    "balanceChange": "34.193",
+    "noncurrentComponentsReconcile": true,
+    "balanceChangeTreatedAsCashInflow": false,
+    "all40330AssumedNonmonetary": false,
+    "photonicsSpecificDepositsVerified": false
+  },
+  "commitments": {
+    "asOf": "2026-03-31",
+    "futureRawMaterialPurchasesUpToEURbillion": "1.1",
+    "futureSalesCapacityReservationAndVolumeAgreementsUpToEURbillion": "1.1",
+    "nettedOrAddedToProfit": false,
+    "sameSpecificContractsOrDeliveryYearsProven": false,
+    "actualPaymentsProven": false,
+    "scope": "集团，非光子SOI单独口径"
+  },
+  "accountingScope": [
+    "客户预付",
+    "待开贷项通知",
+    "已送货但控制权未转移",
+    "交易价格调整递延金额（含给予客户的非货币对价）"
+  ],
+  "limitations": [
+    "年报提供的是历史余额和合同上限，不证明九月预计八家CRA已签或取得新保证金",
+    "40.330递延收入项目没有进一步非现金/现金分拆，不能全部认作非货币对价",
+    "客户预付款9.958为非流动部分原文拆分，不是集团全部客户预付款总额",
+    "比较期2025和2026只有两个资产负债时点，不充三期核心序列",
+    "公告正文June10日期优先，未推测文件命名差异原因"
+  ],
+  "nextAction": "11月18日实际披露后对照FY26基线，核新CRA签约/修改、承诺量及净价、保证金应付/实收/退款与可罚没条件，并拆分光子SOI和集团范围；历史余额变化不代替现金流",
+  "SoitecH1ActualReviewComplete": false,
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false,
+  "previousGoalTurnClassification": "no_progress: after113连续第二轮未补齐目标字段",
+  "currentGoalTurnClassification": "progress: 新原件补Soitec合同负债拆分与历史承诺基线，改变半年复评核验口径",
+  "consecutiveNoProgressTurns": 0
+}

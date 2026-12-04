@@ -1,0 +1,5 @@
+---
+import ImageBriefGallery from '../../../components/ImageBriefGallery.astro';
+import { loadImageBrief, KB_ROOT } from '../../../lib/load';
+---
+<ImageBriefGallery brief={loadImageBrief(KB_ROOT, 4)} />

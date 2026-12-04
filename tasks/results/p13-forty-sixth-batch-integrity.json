@@ -1,0 +1,986 @@
+{
+  "passed": true,
+  "checkCount": 245,
+  "checks": [
+    {
+      "name": "unchanged AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged signals/_scan-list.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C34-optical-dsp.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C31-laser-chips-inp.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C60-chillers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C68-eda.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C03-server-cpu.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C22-photoresist.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C46-bmc.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C49-power-transformers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C33-cpo.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C08-memory-interface-chips.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C28-euv-supply-chain-parts.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C12-cowos-soic.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C65-power-ready-campuses.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C13-abf-substrate.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C36-aec-retimer.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C45-mlcc.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C77-planetary-roller-screw.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C07-nand-essd.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C37-connectors-copper-cable.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C09-hbm-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C32-silicon-photonics-tfln.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C57-liquid-cooling.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C10-hbm-materials.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C50-goes-steel.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C69-processor-interface-ip.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C56-china-power-equipment-export.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C83-nearline-hdd.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C63-electrical-contractors.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C24-abf-resin.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/_status.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C05-hbm.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C21-silicon-wafers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C02-custom-asic.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C25-t-glass.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C19-semiconductor-test.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C61-diesel-generators.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C29-cmp-consumables.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C30-optical-transceivers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C18-deposition-etch.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C26-ccl-resin-fillers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C06-dram-cycle.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C55-hvdc.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C54-power-cable-copper.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C82-mass-flow-controller.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C52-power-availability-ipp.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C01-gpu-cuda.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C39-high-end-pcb.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C44-power-semis.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C64-dc-reit.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C58-ups-bbu.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C53-nuclear-fuel.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/TLN.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/ASML.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/6920-T.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/6146-T.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/SNPS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/CDNS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/MRVL.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/APLD.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/ONTO.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/600089-SS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/298040-KS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/267260-KS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/NRG.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/AVGO.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/CEG.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/3661-TW.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/WULF.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/VST.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/3443-TW.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/BESI-AS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/2330-TW.md",
+      "passed": true
+    },
+    {
+      "name": "source hash q2",
+      "passed": true
+    },
+    {
+      "name": "source text q2",
+      "passed": true
+    },
+    {
+      "name": "source hash q1",
+      "passed": true
+    },
+    {
+      "name": "source text q1",
+      "passed": true
+    },
+    {
+      "name": "source hash q4",
+      "passed": true
+    },
+    {
+      "name": "source text q4",
+      "passed": true
+    },
+    {
+      "name": "source hash q325",
+      "passed": true
+    },
+    {
+      "name": "source text q325",
+      "passed": true
+    },
+    {
+      "name": "source hash settlement",
+      "passed": true
+    },
+    {
+      "name": "source text settlement",
+      "passed": true
+    },
+    {
+      "name": "source hash deck",
+      "passed": true
+    },
+    {
+      "name": "source text deck",
+      "passed": true
+    },
+    {
+      "name": "source hash annual",
+      "passed": true
+    },
+    {
+      "name": "source text annual",
+      "passed": true
+    },
+    {
+      "name": "source hash ir",
+      "passed": true
+    },
+    {
+      "name": "source text ir",
+      "passed": true
+    },
+    {
+      "name": "source hash annual-financial",
+      "passed": true
+    },
+    {
+      "name": "source hash annual-notes",
+      "passed": true
+    },
+    {
+      "name": "source hash q2-sec",
+      "passed": true
+    },
+    {
+      "name": "source hash q1-sec",
+      "passed": true
+    },
+    {
+      "name": "source hash annual-partial",
+      "passed": true
+    },
+    {
+      "name": "source hash market",
+      "passed": true
+    },
+    {
+      "name": "source hash forecast",
+      "passed": true
+    },
+    {
+      "name": "q4 128,124",
+      "passed": true
+    },
+    {
+      "name": "q4 31,684",
+      "passed": true
+    },
+    {
+      "name": "q4 35,897",
+      "passed": true
+    },
+    {
+      "name": "q4 operating cash flow of $61.2 million",
+      "passed": true
+    },
+    {
+      "name": "q4 Operating cash flow for 2025 was $142.6 million",
+      "passed": true
+    },
+    {
+      "name": "q1 121,659",
+      "passed": true
+    },
+    {
+      "name": "q1 27,266",
+      "passed": true
+    },
+    {
+      "name": "q1 31,645",
+      "passed": true
+    },
+    {
+      "name": "q1 $3.1 million",
+      "passed": true
+    },
+    {
+      "name": "q1 48,696,853",
+      "passed": true
+    },
+    {
+      "name": "q1 46,044,477",
+      "passed": true
+    },
+    {
+      "name": "q1 2,092,376",
+      "passed": true
+    },
+    {
+      "name": "q1-sec 48,696,853",
+      "passed": true
+    },
+    {
+      "name": "q1-sec 46,044,477",
+      "passed": true
+    },
+    {
+      "name": "q1-sec 2,092,376",
+      "passed": true
+    },
+    {
+      "name": "q2 133,243",
+      "passed": true
+    },
+    {
+      "name": "q2 27,227",
+      "passed": true
+    },
+    {
+      "name": "q2 23,305",
+      "passed": true
+    },
+    {
+      "name": "q2 $12.2 million",
+      "passed": true
+    },
+    {
+      "name": "q2 215,229",
+      "passed": true
+    },
+    {
+      "name": "q2 327,440",
+      "passed": true
+    },
+    {
+      "name": "q2 87,695",
+      "passed": true
+    },
+    {
+      "name": "q2 185,473",
+      "passed": true
+    },
+    {
+      "name": "q2 488,497",
+      "passed": true
+    },
+    {
+      "name": "q2 153,921",
+      "passed": true
+    },
+    {
+      "name": "q2 90,829",
+      "passed": true
+    },
+    {
+      "name": "q2 48,760,553",
+      "passed": true
+    },
+    {
+      "name": "q2 46,668,177",
+      "passed": true
+    },
+    {
+      "name": "q2 45,828,133",
+      "passed": true
+    },
+    {
+      "name": "q2 54,950",
+      "passed": true
+    },
+    {
+      "name": "q2 4,059",
+      "passed": true
+    },
+    {
+      "name": "q2 7,700",
+      "passed": true
+    },
+    {
+      "name": "q2 7,995",
+      "passed": true
+    },
+    {
+      "name": "q2 74,704",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 141,871",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 14,396",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 403",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 16,892",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 218,989",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 13,729",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 266,951",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 1,779",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 3,857",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 341",
+      "passed": true
+    },
+    {
+      "name": "annual-financial 4,983",
+      "passed": true
+    },
+    {
+      "name": "annual-notes 167,067",
+      "passed": true
+    },
+    {
+      "name": "annual-notes 32,933",
+      "passed": true
+    },
+    {
+      "name": "annual-notes 32,771",
+      "passed": true
+    },
+    {
+      "name": "annual-notes 9.1455",
+      "passed": true
+    },
+    {
+      "name": "annual-notes 27,428",
+      "passed": true
+    },
+    {
+      "name": "annual-notes 14,495",
+      "passed": true
+    },
+    {
+      "name": "annual-notes 2,623",
+      "passed": true
+    },
+    {
+      "name": "annual-notes 331",
+      "passed": true
+    },
+    {
+      "name": "annual-partial $63,000",
+      "passed": true
+    },
+    {
+      "name": "annual-partial March 4, 2026",
+      "passed": true
+    },
+    {
+      "name": "settlement January 30, 2026",
+      "passed": true
+    },
+    {
+      "name": "settlement irrevocably elects Physical Settlement",
+      "passed": true
+    },
+    {
+      "name": "market 131.38",
+      "passed": true
+    },
+    {
+      "name": "market 6.13B",
+      "passed": true
+    },
+    {
+      "name": "market 5.80B",
+      "passed": true
+    },
+    {
+      "name": "market Oct 15, 2026, 4:00 PM EDT",
+      "passed": true
+    },
+    {
+      "name": "market 127.48M",
+      "passed": true
+    },
+    {
+      "name": "forecast FY 2026",
+      "passed": true
+    },
+    {
+      "name": "forecast FY 2027",
+      "passed": true
+    },
+    {
+      "name": "forecast 34.53%",
+      "passed": true
+    },
+    {
+      "name": "forecast 595.43M",
+      "passed": true
+    },
+    {
+      "name": "forecast 801.04M",
+      "passed": true
+    },
+    {
+      "name": "arithmetic cashInvestments",
+      "passed": true
+    },
+    {
+      "name": "arithmetic netCashExLease",
+      "passed": true
+    },
+    {
+      "name": "arithmetic annualFCFPPEOnly",
+      "passed": true
+    },
+    {
+      "name": "arithmetic annualFCFWithIntangibles",
+      "passed": true
+    },
+    {
+      "name": "arithmetic annualFCFMinusSBCProxy",
+      "passed": true
+    },
+    {
+      "name": "arithmetic annualLeaseTotal",
+      "passed": true
+    },
+    {
+      "name": "arithmetic annualNetCashAfterLeases",
+      "passed": true
+    },
+    {
+      "name": "arithmetic annualFinancingCashBridge",
+      "passed": true
+    },
+    {
+      "name": "arithmetic q1SharesConflict",
+      "passed": true
+    },
+    {
+      "name": "arithmetic h1SharesIncrease",
+      "passed": true
+    },
+    {
+      "name": "arithmetic ttmRevenue",
+      "passed": true
+    },
+    {
+      "name": "arithmetic ttmOperatingIncome",
+      "passed": true
+    },
+    {
+      "name": "arithmetic ttmNetIncome",
+      "passed": true
+    },
+    {
+      "name": "arithmetic marketCapUsingJuneShares",
+      "passed": true
+    },
+    {
+      "name": "arithmetic evBookUsingJuneShares",
+      "passed": true
+    },
+    {
+      "name": "arithmetic evRoundedMarketCap",
+      "passed": true
+    },
+    {
+      "name": "H1 earnings adjustment",
+      "passed": true
+    },
+    {
+      "name": "Q2 shares match",
+      "passed": true
+    },
+    {
+      "name": "CAP N 旧快照固定参数0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP g 旧快照固定参数0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP N 旧快照固定参数0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP g 旧快照固定参数0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP N 10月15日仅行情更新0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP g 10月15日仅行情更新0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP N 10月15日仅行情更新0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP g 10月15日仅行情更新0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP N 10月15日更新共识增速0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP g 10月15日更新共识增速0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP N 10月15日更新共识增速0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP g 10月15日更新共识增速0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP N 6月股数与10月价格交叉核对0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP g 6月股数与10月价格交叉核对0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP N 6月股数与10月价格交叉核对0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP g 6月股数与10月价格交叉核对0.1",
+      "passed": true
+    },
+    {
+      "name": "all prior company research and classifications preserved",
+      "passed": true
+    },
+    {
+      "name": "prose market arithmetic",
+      "passed": true
+    },
+    {
+      "name": "published CAP 旧快照固定参数0.08",
+      "passed": true
+    },
+    {
+      "name": "published CAP 旧快照固定参数0.1",
+      "passed": true
+    },
+    {
+      "name": "published CAP 10月15日仅行情更新0.08",
+      "passed": true
+    },
+    {
+      "name": "published CAP 10月15日仅行情更新0.1",
+      "passed": true
+    },
+    {
+      "name": "published CAP 10月15日更新共识增速0.08",
+      "passed": true
+    },
+    {
+      "name": "published CAP 10月15日更新共识增速0.1",
+      "passed": true
+    },
+    {
+      "name": "published CAP 6月股数与10月价格交叉核对0.08",
+      "passed": true
+    },
+    {
+      "name": "published CAP 6月股数与10月价格交叉核对0.1",
+      "passed": true
+    },
+    {
+      "name": "BRIEF seven top-level sections",
+      "passed": true
+    },
+    {
+      "name": "22 companies retained",
+      "passed": true
+    },
+    {
+      "name": "other company audit 2330-TW",
+      "passed": true
+    },
+    {
+      "name": "other company audit 267260-KS",
+      "passed": true
+    },
+    {
+      "name": "other company audit 298040-KS",
+      "passed": true
+    },
+    {
+      "name": "other company audit 3443-TW",
+      "passed": true
+    },
+    {
+      "name": "other company audit 3661-TW",
+      "passed": true
+    },
+    {
+      "name": "other company audit 600089-SS",
+      "passed": true
+    },
+    {
+      "name": "other company audit 6146-T",
+      "passed": true
+    },
+    {
+      "name": "other company audit 6920-T",
+      "passed": true
+    },
+    {
+      "name": "other company audit APLD",
+      "passed": true
+    },
+    {
+      "name": "other company audit ASML",
+      "passed": true
+    },
+    {
+      "name": "other company audit AVGO",
+      "passed": true
+    },
+    {
+      "name": "other company audit BESI-AS",
+      "passed": true
+    },
+    {
+      "name": "other company audit CDNS",
+      "passed": true
+    },
+    {
+      "name": "other company audit CEG",
+      "passed": true
+    },
+    {
+      "name": "other company audit MRVL",
+      "passed": true
+    },
+    {
+      "name": "other company audit NRG",
+      "passed": true
+    },
+    {
+      "name": "other company audit ONTO",
+      "passed": true
+    },
+    {
+      "name": "other company audit SNPS",
+      "passed": true
+    },
+    {
+      "name": "other company audit TLN",
+      "passed": true
+    },
+    {
+      "name": "other company audit VST",
+      "passed": true
+    },
+    {
+      "name": "other company audit WULF",
+      "passed": true
+    },
+    {
+      "name": "full completion not claimed",
+      "passed": true
+    }
+  ]
+}

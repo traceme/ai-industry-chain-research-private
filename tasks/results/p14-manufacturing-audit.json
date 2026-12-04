@@ -1,0 +1,90 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T02:17:19.853085+00:00",
+  "status": "published; progress; full objective incomplete",
+  "validation": {
+    "sourceModelChecks": 19,
+    "financialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 180,
+    "HTTPRoutes": 11,
+    "numericCellsMatched": 111,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "actualPagefindClick": true
+  },
+  "coverage": {
+    "operatingDCFCompanies": [
+      "2330-TW",
+      "267260-KS",
+      "298040-KS",
+      "3443-TW",
+      "3661-TW",
+      "6146-T",
+      "6920-T",
+      "ASML",
+      "AVGO",
+      "BESI-AS",
+      "CAMT",
+      "CDNS",
+      "MRVL",
+      "ONTO",
+      "SNPS"
+    ],
+    "cashBudgetOnlyCompanies": [
+      "600089-SS"
+    ],
+    "remainingCompanies": [
+      "APLD",
+      "CEG",
+      "NRG",
+      "TLN",
+      "VST",
+      "WULF"
+    ],
+    "newBaseDCFPaths": 15,
+    "newInventoryPaths": 2,
+    "newThreeYearCashBudgets": 3,
+    "budgetCountedAsDCF": false
+  },
+  "evidence": [
+    "p14-manufacturing-source-recheck.json",
+    "p14-manufacturing-http.json",
+    "p14-manufacturing-forward-layout.json",
+    "p14-manufacturing-search.json"
+  ],
+  "logs": [
+    "/tmp/ai-chain-p14-manufacturing-model.log",
+    "/tmp/ai-chain-p14-manufacturing-tests.log",
+    "/tmp/ai-chain-p14-manufacturing-build.log"
+  ],
+  "hashes": {
+    "tasks/p14_manufacturing_cash.py": "389a717d49c27a64989c095ca5f936cfe18985c34de9362fbab5571b5e53941e",
+    "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+    "reviews/2026-10-19-manufacturing-working-capital.md": "c9b6aa8103c3a2bbb694dd54134111d6f4351bee875357f3bd25f73964c50b99",
+    "companies/267260-KS.md": "17a7c7d7d88d2ceea2efb9c5a296746843e729cd278a100fbae3bb96c0db17e5",
+    "companies/298040-KS.md": "9815ea0358c150d57eb1418cd3643f81fbc7c10d632ee92f278409d6bcf3f5ee",
+    "companies/3661-TW.md": "e049e3fbb99a8364d36f50e910e4e3c348f34bce2145bec498e927f798b3eb0f",
+    "companies/600089-SS.md": "e20dea4d3a1a942ddb76f654ef5b23cd989423a410b28438a80a7f054f4c5b2a",
+    "signals/_weekly-status.md": "b4f9999d29905f6c536abdc5e5b1d53bbd64b77f7420e36b900c4f3cbe1eb117",
+    "signals/_valuation-readiness.md": "1191bd642c2f962ab94aa000a902bf1430b227c1bed17f352e2ec28aef597a89",
+    "watchlist.md": "f56c75a885b31b082192d9ba68f7d304dc3dffa7df9a71a96d8c90b6af337b15",
+    "docs/BRIEF.md": "5bec0677641371a160aab6b61949eb282e6b17ea4942aede1670a24e8305911c",
+    "docs/PHASE.md": "e0c9e0226a42ab7e0e83b4b3c4406f66479beb1fe62a38d4f7367f1669f9c630",
+    "docs/NEXT-PHASE.md": "4db32e73018fa82e7964e85639c3cd24a44f22d1670e9292e32ac4810baaa186"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": "Existing official checkpoint verification retained; current period June 30 and future actual releases remain distinguished. No calendar repoll represented as progress.",
+    "2_cards": "Nine six-field cards retained; no invented new product evidence.",
+    "3_cashValuation": "Three more source-bound operating DCFs and Alchip inventory funding constraints; separate TBEA group cash budget due unresolved financial/industrial scope. Fifteen operating DCFs plus one budget, six companies pending; normalized/current complete valuation not achieved.",
+    "4_status": "Shared Markdown status rendered consistently on homepage/targets/progress/brief; watchlist aligned, model types explicitly separate; latest checks and remaining scope in handoff."
+  },
+  "previousGoalTurn": "progress: MRVL/ONTO/CAMT delivery; this turn adds manufacturing/ASIC cash research; no external blocker streak",
+  "legacyFullAcceptance": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "goalComplete": false
+}

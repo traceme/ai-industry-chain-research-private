@@ -1,0 +1,96 @@
+{
+  "checkedAt": "2026-10-23",
+  "disco": {
+    "published": "2026-10-22",
+    "quarterEnd": "2026-09-30",
+    "pdf": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20261022.pdf",
+    "xlsx": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20261022.xlsx",
+    "unit": "JPY million except ratios",
+    "cells": {
+      "DB3": 114308,
+      "DC3": 142750,
+      "DB6": 49033,
+      "DC6": 67606,
+      "DB29": 135906,
+      "DC29": 148677,
+      "DB56": 0.24,
+      "DC56": 0.24,
+      "DC28": "-",
+      "DC31": "-"
+    },
+    "h1": {
+      "revenue": 257058,
+      "operatingIncome": 116639,
+      "netIncomeOwners": 80366,
+      "operatingCash": 111708,
+      "purchasePPE": 12896,
+      "purchaseIntangibles": 59,
+      "contractLiabilityCashChange": 29872,
+      "inventoryCashChange": -19496
+    },
+    "calculations": {
+      "q2OperatingMargin": 0.4735971978984238,
+      "q2RevenueQoQ": 0.24881898029884164,
+      "q2ShipmentQoQ": 0.09396936117610699,
+      "h1CashAfterPPEAndIntangibles": 98753
+    },
+    "visualCheckedPages": [
+      1,
+      5
+    ],
+    "fileHashes": {
+      "disco.pdf": "9842f16ed3e6410a0207125bcb0c05a0414d683ca07a8574d8a0dc23096188cf",
+      "disco.xlsx": "6e073f1b133dfe4d3089291d077c9296e8dd5be9ef29b464f429c2ad6a4308f6"
+    }
+  },
+  "besi": {
+    "q3ActualResult": "not obtained",
+    "publicationStatus": "unknown; absence in retrieved lists is not proof of no release",
+    "lastRetainedPeriod": "2026Q2",
+    "queries": [
+      "site:besi.com Q3-26 results",
+      "site:besi.com Q3-2026.pdf",
+      "site:besi.com Announces Q3-26 Results"
+    ],
+    "endpoints": [
+      {
+        "cache": "besi-index",
+        "url": "https://www.besi.com/investor-relations/press-releases/",
+        "sha256": "a31757f218fb60a420a1d34f76a45b03ee06a0b69712473827341543e00a455d",
+        "outcome": "retrieved, no Q3 results in returned content"
+      },
+      {
+        "cache": "besi-financial-reports",
+        "url": "https://www.besi.com/investor-relations/financial-reports-and-publications/financial-reports/",
+        "sha256": "9e8510a8c694243bd60d282959e7cca12a318a407f12316fbcac04463ba6d5bb",
+        "outcome": "retrieved, no Q3 results in returned content"
+      },
+      {
+        "cache": "besi-presentations",
+        "url": "https://www.besi.com/investor-relations/financial-reports-and-publications/presentations/",
+        "sha256": "2cc46537e73d935a2e2c6eca65cc22689cf7165a887061eec6a3eed5c4713ffd",
+        "outcome": "retrieved, no Q3 results in returned content"
+      },
+      {
+        "cache": "besi-webcasts",
+        "url": "https://www.besi.com/investor-relations/financial-reports-and-publications/webcast-presentations/",
+        "sha256": "e906181017e2e544b65f786ff65b137ab9eb17d29834b5216f773f7ae1b551b2",
+        "outcome": "retrieved, no Q3 results in returned content"
+      },
+      {
+        "cache": "besi-q3-attempt",
+        "url": null,
+        "sha256": "d06b07406c12be5cecbbcfb44a11fc19036a09fc11e9ffd57df350b6e3d2fe63",
+        "outcome": "request failed"
+      }
+    ]
+  },
+  "routing": {
+    "exa": "free MCP rate limited",
+    "fallbacks": [
+      "official pages via Jina Reader",
+      "web search/open",
+      "official PDF/XLSX download"
+    ]
+  }
+}

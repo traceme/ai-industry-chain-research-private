@@ -1,0 +1,37 @@
+{
+  "inputDrift": [],
+  "result": {
+    "integrity": "ok",
+    "foreignKeys": "ok",
+    "logicalSha256": "7232f8062be61091e5a6d80607d78524631c61b1e68771dfdcf5116ad13150c1",
+    "counts": {
+      "indicators": 307,
+      "scan_runs": 3,
+      "scan_reviews": 921,
+      "reading_versions": 389,
+      "sources": 852,
+      "fetch_attempts": 734,
+      "protocols": 2,
+      "tranches": 8,
+      "audits": 26,
+      "source_assets": 81,
+      "observations": 75
+    },
+    "latestScan": "2026-11-04",
+    "latestStatuses": [
+      {
+        "status_raw": "有读数",
+        "count": 21
+      },
+      {
+        "status_raw": "本周未取",
+        "count": 37
+      },
+      {
+        "status_raw": "部分读数",
+        "count": 249
+      }
+    ],
+    "boundary": "数据库为派生查询层；扫描日不是观测日，来源链接数不是独立证据数，文本变化不是新实绩。"
+  }
+}

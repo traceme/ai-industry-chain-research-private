@@ -1,0 +1,37 @@
+{
+  "passed": true,
+  "changedExistingFiles": [
+    "companies/ONTO.md",
+    "docs/BRIEF.md",
+    "docs/NEXT-PHASE.md",
+    "docs/PHASE.md",
+    "handoff.md",
+    "reviews/2026-10-15-next-phase-review.md",
+    "reviews/2026-10-16-p13-acceptance-gaps.md",
+    "tasks/results/p13-acceptance-gaps.json",
+    "tasks/results/p13-company-audit.json",
+    "tasks/results/p13-company-audit.md"
+  ],
+  "historicalCompanyTextPreservedExceptLatestVerificationSummary": true,
+  "untouched": [
+    "AGENTS.md",
+    "watchlist.md",
+    "signals/_scan-list.md",
+    "all constraints and other companies",
+    "site source and tests"
+  ],
+  "scanStatus": {
+    "有读数": 49,
+    "部分读数": 219,
+    "本周未取": 37,
+    "季度待发布": 2
+  },
+  "primaryPDFAndTextHashesVerified": 4,
+  "issuerFeedHashVerified": true,
+  "visuallyCheckedPDFPages": 10,
+  "voteDenominatorBridgesVerified": 2,
+  "sharesAndThresholdCalculationsVerified": true,
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

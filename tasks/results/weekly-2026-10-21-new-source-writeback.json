@@ -1,0 +1,820 @@
+{
+  "date": "2026-10-21",
+  "updatedRows": 58,
+  "full307ScanComplete": true,
+  "rows": [
+    {
+      "id": "C06-1",
+      "before": {
+        "reading": "【事实／机构综合观察】Radar005于10月12日列DRAM交期20周、平衡8周，与10月5日Radar004相同。来源：[radar005](https://insights.trendforce.com/p/weekly-radar-005)（2026-10-12；核验2026-10-15）；[radar005-image](https://substack-post-media.s3.amazonaws.com/public/images/e566c593-5538-4cc1-847d-3b5c0cccabc7_2048x1838.png)（2026-10-12；核验2026-10-15）；[radar004](https://insights.trendforce.com/p/weekly-radar-004)（2026-10-05；核验2026-10-15）。本次两期相邻比较未见缩短；非固定SKU/区域客户合同，不能判连续两次缩短与服务器结算停涨。",
+        "date": "2026-10-12（机构发布；非访问日）",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "【事实／机构综合观察】Radar005于10月12日列DRAM交期20周、平衡8周，与10月5日Radar004相同。来源：[radar005](https://insights.trendforce.com/p/weekly-radar-005)（2026-10-12；核验2026-10-15）；[radar005-image](https://substack-post-media.s3.amazonaws.com/public/images/e566c593-5538-4cc1-847d-3b5c0cccabc7_2048x1838.png)（2026-10-12；核验2026-10-15）；[radar004](https://insights.trendforce.com/p/weekly-radar-004)（2026-10-05；核验2026-10-15）。本次两期相邻比较未见缩短；非固定SKU/区域客户合同，不能判连续两次缩短与服务器结算停涨。 【2026-10-21查新】Radar006于10月19日发布，但本轮无需登录可读摘要仅列HDD等内容，没有取得新的DRAM交期；上述20周仍为10月12日旧值，不推断新一期无变化。（来源：https://insights.trendforce.com/p/weekly-radar-006，2026-10-19）",
+        "date": "DRAM原读数2026-10-12；最新摘要2026-10-19未含DRAM；核验2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C05-9",
+      "before": {
+        "reading": "【生产值未取】HiCache L2为节点本地/实例私有，L3须共享配置；Dynamo路由预测KV命中与响应实际cached tokens、tokenizer命中不同。缺符合缓存资格输入分母及同窗客户遥测。来源：https://docs.sglang.io/docs/advanced_features/hicache_design；https://docs.nvidia.com/dynamo/v1.5.1/reference/observability/metrics-catalog.md；详见C05补记。",
+        "date": "动态文档访问2026-10-16；Dynamo v1.5.1；无生产期",
+        "status": "本周未取"
+      },
+      "after": {
+        "reading": "【厂商演示／PoC·一手】SK hynix 10月16日披露与NAVER Cloud的CXL KV共享验证为PoC，并展示多方KV复用演示；未公布生产环境可复用token命中率、分层或字节命中。本周目标生产读数仍未取，不把演示当客户正式部署。（来源：https://news.skhynix.com/en/ocp-global-summit-2026/，2026-10-16；核验2026-10-21）",
+        "date": "公告2026-10-16；生产读数未取；核验2026-10-21",
+        "status": "本周未取"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C05-10",
+      "before": {
+        "reading": "【生产值未取】进程显存GiB不等于任务KV峰值；FPM默认sampled、full亦可能丢记录。缺共享块分摊、字节参数、驻留时间及淘汰/重计算事件；示例JSON非实测。来源：https://docs.nvidia.com/dynamo/v1.5.1/reference/observability/forward-pass-metrics-traces.md；详见连续证据第三十五批。",
+        "date": "Dynamo v1.5.1；访问2026-10-16；无生产观测期",
+        "status": "本周未取"
+      },
+      "after": {
+        "reading": "【厂商演示／PoC·一手】SK hynix 10月16日展示KV缓存复用、预取和DRAM/SSD分层，但未披露固定任务的峰值GPU KV字节、驻留时间、淘汰及重计算生产遥测。本周仍未取；产品容量和演示性能不补作单位任务生产读数。（来源：https://news.skhynix.com/en/ocp-global-summit-2026/，2026-10-16；核验2026-10-21）",
+        "date": "公告2026-10-16；生产遥测未取；核验2026-10-21",
+        "status": "本周未取"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C05-12",
+      "before": {
+        "reading": "【事实·公司出货】Marvell 称 Structera X 向超大规模部署出货；内存池交换规格不等于同样量产，任务成本与卸载遥测未核实（来源：https://www.marvell.com/blogs/marvell-structera-cxl-portfolio.html，2026-08-04；据候选评估）",
+        "date": "2026-08-04",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【事实·公司出货】Marvell 称 Structera X 向超大规模部署出货；内存池交换规格不等于同样量产，任务成本与卸载遥测未核实（来源：https://www.marvell.com/blogs/marvell-structera-cxl-portfolio.html，2026-08-04；据候选评估） 【2026-10-21补核／厂商演示】SK hynix的MARS/CXL混合内存演示展示KV预取及SSD存储，未给同任务卸载字节、读放大、重计算和总成本的生产序列；NAVER验证明确为PoC。（来源：https://news.skhynix.com/en/ocp-global-summit-2026/，2026-10-16）",
+        "date": "2026-08-04；新增演示2026-10-16；核验2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C07-1",
+      "before": {
+        "reading": "【共识·调查·公开摘要】企业 SSD 增量供给多数已获承诺、公开市场余量有限；同 SKU 净价和收货日未核实（来源：https://www.trendforce.com/presscenter/news/20260930-13258.html，2026-09-30；据候选评估）",
+        "date": "2026-09-30",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【共识·调查·公开摘要】企业 SSD 增量供给多数已获承诺、公开市场余量有限；同 SKU 净价和收货日未核实（来源：https://www.trendforce.com/presscenter/news/20260930-13258.html，2026-09-30；据候选评估） 【2026-10-21查新／机构观察】Radar006称4Q26 eSSD议价已开始、超过30%的涨幅难推动；这是机构谈判观察，不是固定容量/TLC/QLC/耐久/认证的已结算净价或收货交期，目标读数继续缺失。（来源：https://insights.trendforce.com/p/weekly-radar-006，2026-10-19）",
+        "date": "2026-09-30；新议价观察2026-10-19；核验2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C83-1",
+      "before": {
+        "reading": "【合同口径／管理层自述】Seagate称大部分近线EB已分配到2028自然年，配置及价格条款覆盖2027全年；Mozaic 3主要云客户认证/生产、Mozaic 4两家客户爬坡，Mozaic 5送样仍计划2027年末。来源：[stx-q4-transcript](https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/STX-US-CORRECTED-TRANSCRIPT-Seagate-Technology-Holdings-PlcSTXUS-Q4-2026-Earnings-Call-28-ET-PM-27-07-2026-2026-07-27-0.pdf)（2026-07-28；核验2026-10-15）。逐规格净价、保修、数量绑定细则及延期条款仍缺；容量协议不当交付。",
+        "date": "披露2026-07-28；核验2026-10-15",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【机构公开摘要／综合观察与预期】10月19日Radar006列HDD交期50周、平衡16周，并称大客户虽已谈2028长约仍预期供给不足；并非本行固定容量/保修/认证的净价、可交付EB或完整长约条款。2028是机构预期，不是已实现的供需缺口。（来源：https://insights.trendforce.com/p/weekly-radar-006，2026-10-19；核验2026-10-21）",
+        "date": "2026-10-19公开摘要；核验2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C38-6",
+      "before": {
+        "reading": "同插损等级/芯数的客户认证批次良率及批量周交期未取。US Conec MT目录仅给Standard/Elite/Low Loss/Super Elite、单/多模、芯数及APC/PC规格；MMC互操作不当FAU整体良率。来源：https://www.usconec.com/ferrules/mt，发布日期未单列核实，核验2026-10-15。",
+        "date": "产品目录无发布日期；批次实绩未取；核验2026-10-15",
+        "status": "本周未取"
+      },
+      "after": {
+        "reading": "同插损等级/芯数的客户认证批次良率及批量周交期未取。US Conec MT目录仅给Standard/Elite/Low Loss/Super Elite、单/多模、芯数及APC/PC规格；MMC互操作不当FAU整体良率。来源：https://www.usconec.com/ferrules/mt，发布日期未单列核实，核验2026-10-15。 【2026-10-21范围核对／研发计划】NTT Innovative Devices等联合光芯粒制造项目获NEDO选定，目标建设/评估中试线；这是研发与未来量产技术计划，不是本行固定插损/芯数的MT插芯或FAU批产良率、认证和交期。（来源：https://www.furukawaelectric.com/en/release/2026/comp_20261020.html，2026-10-20）",
+        "date": "产品目录无发布日期；批次实绩未取；核验2026-10-15；研发公告2026-10-20；核验2026-10-21",
+        "status": "本周未取"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C29-1",
+      "before": {
+        "reading": "目标字段未取。Entegris FY2025年报已核CMP液/垫/后清洗分列、返利抵销售及大客户议价风险（https://www.sec.gov/Archives/edgar/data/1101302/000110130226000055/ars2025final.pdf，发布日期未核实，核验2026-10-15）；Q2仍为混合MS分部（https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex991.htm，2026-08-04，核验2026-10-15）。专利声明只涉及特定浆料；无同配方节点客户的续购、净价、切换耗时序列，不用分部增长替代。",
+        "date": "FY2025及2026Q2；Q2公告2026-08-04；核验2026-10-15",
+        "status": "本周未取"
+      },
+      "after": {
+        "reading": "目标字段未取。Entegris FY2025年报已核CMP液/垫/后清洗分列、返利抵销售及大客户议价风险（https://www.sec.gov/Archives/edgar/data/1101302/000110130226000055/ars2025final.pdf，发布日期未核实，核验2026-10-15）；Q2仍为混合MS分部（https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex991.htm，2026-08-04，核验2026-10-15）。专利声明只涉及特定浆料；无同配方节点客户的续购、净价、切换耗时序列，不用分部增长替代。 【2026-10-21新路线观察／投资公告】丰田通商宣布通过SAFE投资ChEmpower，开发无磨粒CMP化学品与抛光垫；尚非具名晶圆客户的量产续购、净价或替换周期证据，不自动判断在位供应商收费权已被侵蚀。（来源：https://www.toyota-tsusho.com/english/press/detail/261021_006948.html，2026-10-21）",
+        "date": "FY2025及2026Q2；Q2公告2026-08-04；核验2026-10-15；新路线公告2026-10-21；核验2026-10-21",
+        "status": "本周未取"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C31-9",
+      "before": {
+        "reading": "【指引】Sivers—Jabil Q4 Beta→客户认证→2027H1预期量产PO→H2爬坡；其他客户光源送样不能当Jabil资格，非约束性管线不是订单。未取得该项目实际PO、取消权、交货与回款。来源：https://mb.cision.com/Main/11695/4388331/4236264.pdf，2026-08-27，核验2026-10-15，第3页。",
+        "date": "2026Q2报告，公告2026-08-27；核验2026-10-15",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【指引】Sivers—Jabil Q4 Beta→客户认证→2027H1预期量产PO→H2爬坡；其他客户光源送样不能当Jabil资格，非约束性管线不是订单。未取得该项目实际PO、取消权、交货与回款。来源：https://mb.cision.com/Main/11695/4388331/4236264.pdf，2026-08-27，核验2026-10-15，第3页。 【2026-10-21边界复核】Sivers 10月20日公布的是汽车/工业LiDAR客户生产订单，计划2026Q4开始出货、客户项目2027放量；不是本行Jabil AI CW激光器项目，不能用其关闭本行量产PO与回款缺口。（来源：https://www.sivers-semiconductors.com/press/strategic-lidar-customer-initiates-production-orders-with-sivers-semiconductors/，2026-10-20）",
+        "date": "2026Q2报告，公告2026-08-27；核验2026-10-15；LiDAR公告2026-10-20；核验2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "New source/limits recorded; not a verified production or current-valuation conclusion"
+    },
+    {
+      "id": "C52-4",
+      "before": {
+        "reading": "【事实／实绩·一手】【计算】CEG/VST/TLN/NRG三季集团OCF与全额资本支出已核，TTM投资后现金309/2255/444/348百万美元；三期原始桥见tasks/results/p13-sixth-batch-financials.md。来源：https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm（2026-08-06）、https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm（2026-08-07）、https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm（2026-08-05）、https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-second-quarter-2026-results-and-reaffirms（2026-08-04）。【合同／计划】CEG Google890MW首批目标2028，既有2700MW另列，来源https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html（2026-10-06）。TLN Q2股权奖励现金495保留，VST核燃料/保险/付息口径分开；并购非同资产增长。已供MWh、净新增可靠MW、维护资本和PPA净现金未齐，维持部分读数。 【第五十九批补核2026-10-16】CEG六月现金697与受限380分列；旧净债务24,003已复现，实付息税/租赁TTM仍缺。10月14日Brazos606MW已交割，原协议860百万美元不当净到账或自动偿债，PJM约4.4GW仍计划。来源：https://www.constellationenergy.com/news/2026/10/constellation-completes-sale-of-brazos-valley-energy-center-to-ls-power.html；https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm附注2/7/9/13/18。 【第六十批补核2026-10-16】VST资本支出外环保配额净投入TTM620，扣后现金1,635百万美元；TTM实付税58，不等于税费584。9月24日次级债1,500已发行，10月15日A优先股1,000赎回；完整租赁/PPA现金待核。来源：https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm、https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm、https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm、https://investor.vistracorp.com/2026-10-15-Vistra-Announces-Redemption-of-All-Outstanding-Series-A-Preferred-Stock。 【第六十一批补核2026-10-16】TLN三季实付息90/52/102、税−2/−4/3百万美元；奖励495与融资代扣税140分开。9月25日签约转让名义1,500未来容量收入，ASR另耗现金/改变股数；旧估值不能重复未来回款，PPA实际净现金仍缺。来源：https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm、https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm、https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm。 【第六十二批补核2026-10-16】NRG半年旧净债务23,305含经营租赁211、未含优先股650；非受限现金162。年度净现金税与公告差3/2、合同成本季度合计差5，实际PPA现金仍缺。来源：https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm、https://www.sec.gov/Archives/edgar/data/1013871/000101387126000020/nrg-20260630.htm。 【第八十四批补核2026-10-16】NRG合同成本两季合计比半年多5，与营运等项反向抵销；OCF−169＋1,117＝948百万美元。无需额外调整OCF；分类原因、年度税差3/2及PPA实收仍缺。来源：https://investors.nrg.com/node/45616/pdf（2026-05-06）、https://investors.nrg.com/static-files/e31451ad-ed80-4702-a3a1-4906debec5ee（2026-08-04）。 【第八十五批补核2026-10-16】VST核电DOE承诺最高42亿美元有条件贷款，433MW增容不当已投运；NRC四机组计划2029Q3/2030Q3/2031Q3/2032Q3提交申请。施工、许可、实拨及PPA实收分列，维持部分。来源：https://www.energy.gov/articles/energy-department-announces-42-billion-investment-boost-nuclear-power-and-help-lower（2026-10-05）、https://www.nrc.gov/facilities-safety/operating-reactors/operating-reactor-licensing/power-uprates/status-of-power-uprate-applications/expected-applications-for-power-uprates（最后复核2026-09-08）。",
+        "date": "财务至2026-06-30；合同2026-10-06；处置2026-10-14；赎回2026-10-15；补核2026-10-16；TLN容量转让合同2026-09-25；核电融资承诺2026-10-05／申请计划表09-08",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【事实／实绩·一手】【计算】CEG/VST/TLN/NRG三季集团OCF与全额资本支出已核，TTM投资后现金309/2255/444/348百万美元；三期原始桥见tasks/results/p13-sixth-batch-financials.md。来源：https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm（2026-08-06）、https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm（2026-08-07）、https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm（2026-08-05）、https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-second-quarter-2026-results-and-reaffirms（2026-08-04）。【合同／计划】CEG Google890MW首批目标2028，既有2700MW另列，来源https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html（2026-10-06）。TLN Q2股权奖励现金495保留，VST核燃料/保险/付息口径分开；并购非同资产增长。已供MWh、净新增可靠MW、维护资本和PPA净现金未齐，维持部分读数。 【第五十九批补核2026-10-16】CEG六月现金697与受限380分列；旧净债务24,003已复现，实付息税/租赁TTM仍缺。10月14日Brazos606MW已交割，原协议860百万美元不当净到账或自动偿债，PJM约4.4GW仍计划。来源：https://www.constellationenergy.com/news/2026/10/constellation-completes-sale-of-brazos-valley-energy-center-to-ls-power.html；https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm附注2/7/9/13/18。 【第六十批补核2026-10-16】VST资本支出外环保配额净投入TTM620，扣后现金1,635百万美元；TTM实付税58，不等于税费584。9月24日次级债1,500已发行，10月15日A优先股1,000赎回；完整租赁/PPA现金待核。来源：https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm、https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm、https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm、https://investor.vistracorp.com/2026-10-15-Vistra-Announces-Redemption-of-All-Outstanding-Series-A-Preferred-Stock。 【第六十一批补核2026-10-16】TLN三季实付息90/52/102、税−2/−4/3百万美元；奖励495与融资代扣税140分开。9月25日签约转让名义1,500未来容量收入，ASR另耗现金/改变股数；旧估值不能重复未来回款，PPA实际净现金仍缺。来源：https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm、https://www.sec.gov/Archives/edgar/data/1622536/000162253626000017/tln-20251231.htm、https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm。 【第六十二批补核2026-10-16】NRG半年旧净债务23,305含经营租赁211、未含优先股650；非受限现金162。年度净现金税与公告差3/2、合同成本季度合计差5，实际PPA现金仍缺。来源：https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm、https://www.sec.gov/Archives/edgar/data/1013871/000101387126000020/nrg-20260630.htm。 【第八十四批补核2026-10-16】NRG合同成本两季合计比半年多5，与营运等项反向抵销；OCF−169＋1,117＝948百万美元。无需额外调整OCF；分类原因、年度税差3/2及PPA实收仍缺。来源：https://investors.nrg.com/node/45616/pdf（2026-05-06）、https://investors.nrg.com/static-files/e31451ad-ed80-4702-a3a1-4906debec5ee（2026-08-04）。 【第八十五批补核2026-10-16】VST核电DOE承诺最高42亿美元有条件贷款，433MW增容不当已投运；NRC四机组计划2029Q3/2030Q3/2031Q3/2032Q3提交申请。施工、许可、实拨及PPA实收分列，维持部分。来源：https://www.energy.gov/articles/energy-department-announces-42-billion-investment-boost-nuclear-power-and-help-lower（2026-10-05）、https://www.nrc.gov/facilities-safety/operating-reactors/operating-reactor-licensing/power-uprates/status-of-power-uprate-applications/expected-applications-for-power-uprates（最后复核2026-09-08）。 【2026-10-21来源去重】Calvert Cliffs介绍页重述既有20年协议及拟增190MW、2030—2032上线安排；现有电力继续流入PJM，现场Amazon开发提议已撤回，不等于购电合同取消。本轮不重复计新增签约，不把拟增容当已投运、实际MWh或PPA实收。（来源：https://www.constellationenergy.com/about/locations/calvert-cliffs-clean-energy-center/amazon-and-constellation-agreement-to-add-clean-energy-at-calvert-cliffs.html，2026-10-21访问；原合同已记2026-09-30，介绍页独立发布日期未核实）",
+        "date": "财务至2026-06-30；合同2026-10-06；处置2026-10-14；赎回2026-10-15；补核2026-10-16；TLN容量转让合同2026-09-25；核电融资承诺2026-10-05／申请计划表09-08；介绍页访问2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "De-duplicate an existing contract and distinguish withdrawn onsite proposals from PPA cancellation"
+    },
+    {
+      "id": "C01-5",
+      "before": {
+        "reading": "博通 FY26Q3 AI 半导体收入约 167 亿美元；Amazon 2026 Capex 指引 2,200 亿美元（AP 转述）",
+        "date": "博通 2026-09-02；Amazon 2026-07-30",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "博通 FY26Q3 AI 半导体收入约 167 亿美元；Amazon 2026 Capex 指引 2,200 亿美元（AP 转述） 【2026-10-21口径复核】原行只给博通AI收入与AP转述的Amazon目标，未齐Amazon同季Capex/AWS/现金一手桥；改为部分读数，不抬升为完整实绩。",
+        "date": "博通 2026-09-02；Amazon 2026-07-30",
+        "status": "部分读数"
+      },
+      "scope": "原行只给博通AI收入与AP转述的Amazon目标，未齐Amazon同季Capex/AWS/现金一手桥；改为部分读数，不抬升为完整实绩。"
+    },
+    {
+      "id": "C02-5",
+      "before": {
+        "reading": "首款目标 2026Q4 量产、第二款 2028；2026 数据中心收入目标 >20 亿美元，均为目标",
+        "date": "2026-07-31",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "首款目标 2026Q4 量产、第二款 2028；2026 数据中心收入目标 >20 亿美元，均为目标 【2026-10-21口径复核】现有读数只有首款量产与收入目标，缺实际量产/数据中心收入；改为部分读数，精确下一披露日未在本轮确认。",
+        "date": "2026-07-31",
+        "status": "部分读数"
+      },
+      "scope": "现有读数只有首款量产与收入目标，缺实际量产/数据中心收入；改为部分读数，精确下一披露日未在本轮确认。"
+    },
+    {
+      "id": "C05-3",
+      "before": {
+        "reading": "Samsung 2026Q2 演示「Scaled up HBM4 sales」（来源：https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_2Q_conference_eng.pdf，2026-07-30；实绩）；SK hynix 2026Q2 开始 HBM4 批量出货、下半年扩产为计划（来源：https://news.skhynix.com/en/q2-2026-business-results/，2026-07-29；实绩）；Micron FY2026Q4 净资本开支 107.7 亿美元（来源：https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm，2026-09-30；实绩，集团代理）；分代 ASP、TSV 产能、供需比未取",
+        "date": "2026Q2；Micron 截至 2026-09-03；核验 2026-10-10",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "Samsung 2026Q2 演示「Scaled up HBM4 sales」（来源：https://images.samsung.com/is/content/samsung/assets/global/ir/docs/2026_2Q_conference_eng.pdf，2026-07-30；实绩）；SK hynix 2026Q2 开始 HBM4 批量出货、下半年扩产为计划（来源：https://news.skhynix.com/en/q2-2026-business-results/，2026-07-29；实绩）；Micron FY2026Q4 净资本开支 107.7 亿美元（来源：https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm，2026-09-30；实绩，集团代理）；分代 ASP、TSV 产能、供需比未取 【日程·公司计划】SK hynix于2026-10-21公告Q3结果拟于10月28日首尔09:00前发布、09:00电话会，即北京时间08:00；未当作已发布新实绩。（来源：https://news.skhynix.com/en/q3-2026-earnings-conference-call-invitation/，2026-10-21）",
+        "date": "2026Q2；Micron 截至 2026-09-03；核验 2026-10-10；日程公告2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "SK 10-21邀请将Q3结果计划在10-28发布；本轮未取得新HBM bit/TSV/分代量价实绩，Q2与MU既有期间保留。"
+    },
+    {
+      "id": "C09-6",
+      "before": {
+        "reading": "2027 HBM 混合均价预测 +121%；客户评估降低单颗容量，未确认为量产配置",
+        "date": "2026-09-29",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "2027 HBM 混合均价预测 +121%；客户评估降低单颗容量，未确认为量产配置 【2026-10-21口径复核】原读数仅有混合ASP预测与客户评估，未齐层数、单位容量和晶圆实际投入；归部分读数，不记为量产配置确认。",
+        "date": "2026-09-29",
+        "status": "部分读数"
+      },
+      "scope": "原读数仅有混合ASP预测与客户评估，未齐层数、单位容量和晶圆实际投入；归部分读数，不记为量产配置确认。"
+    },
+    {
+      "id": "C11-3",
+      "before": {
+        "reading": "Q1法说：台南N3计划2027H1、Arizona第二厂建筑完工且N3计划2027H2、日本第二厂N3计划2028；Q2继续扩建/N5转N3。Q3目录无转录入口，逐厂新验收缺；详见C11本批补记及p13-twenty-first-batch-foundry-lithography.json 【第八十三批补核2026-10-16】Q3官方转录现已取得，第5页Arizona第二厂设备搬入/安装中，量产计划2027Q3；台南既定厂2027H1、追加N3厂2028H1、日本第二厂2028。原无入口为历史读取状态，建设/计划不当客户验收。来源：https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf；官方公开、Reader读取，同发行人不重复算独立证据。",
+        "date": "2026-04-16／07-16计划与建设；核验2026-10-16；Q3会议2026-10-15，取源补正10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【公司自述／工程现状与计划·一手】Q3官方转录10月15日已取得：Arizona第二厂建筑已完成、设备搬入/安装中，量产计划2027Q3；台南既定N3厂计划2027H1、追加N3厂2028H1、日本第二厂2028。N2已进入量产的公司表述不补逐厂客户验收。旧“Q3无转录入口”仅为历史读取状态，不再作现行结论。（来源：https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf，2026-10-15；复核2026-10-21）",
+        "date": "Q3会议/转录2026-10-15；复核2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "清理原阅读失败与后补成功混列的现行读数，统一为已取得的Q3官方转录；厂区安装与未来量产计划不改为客户验收。"
+    },
+    {
+      "id": "C12-3",
+      "before": {
+        "reading": "季度设备 Capex 16.95 亿美元、ATM 毛利率 27.3%；全年 LEAP 目标超过原 35 亿美元",
+        "date": "2026Q2；发布 2026-07-30",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "季度设备 Capex 16.95 亿美元、ATM 毛利率 27.3%；全年 LEAP 目标超过原 35 亿美元 【2026-10-21口径复核】原ASE设备开支、ATM毛利及LEAP目标保留，缺本期LEAP实际收入和客户认证拆分；SEC入口只含6-K封面，不能把封面可读当财务附件已核，改部分。",
+        "date": "2026Q2；发布 2026-07-30",
+        "status": "部分读数"
+      },
+      "scope": "原ASE设备开支、ATM毛利及LEAP目标保留，缺本期LEAP实际收入和客户认证拆分；SEC入口只含6-K封面，不能把封面可读当财务附件已核，改部分。"
+    },
+    {
+      "id": "C12-4",
+      "before": {
+        "reading": "季度 Computing 占 22%；Advanced products 收入 15.57 亿美元；总收入 18.98 亿美元",
+        "date": "2026Q2；发布 2026-07-27",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "【实绩与指引·一手】Amkor Q2 2026收入1,898百万美元、集团毛利率16.8%；Computing占22%、Advanced products收入1,557百万美元为原期业务代理。2026全年Capex 2.5—3.0十亿美元为指引，不是当季实际现金开支；本轮仍缺预付款及Arizona认证/营收对应，不增加新季度点。（来源：https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-second-quarter-2026，2026-07-27；同季补读2026-10-21）",
+        "date": "2026Q2；发布2026-07-27；同季补读2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "同一Q2官方新闻稿补到16.8%集团毛利与全年Capex指引；实际现金Capex、预付款和Arizona收入/认证仍缺，不当新增季度或全部字段齐备。"
+    },
+    {
+      "id": "C13-4",
+      "before": {
+        "reading": "居林原厂已获 AMD 大量生产认证；追加产量主要目标 FY2028/29，非已兑现",
+        "date": "认证 2025-05-05；排期更新 2026-08-04",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "【原认证＋同季集团代理·一手】居林既有厂获AMD认证与新增产量FY2028/29计划分列。FY26/27 Q1集团EBITDA约165百万欧元、利润率30.1%、OCF39.9百万、净Capex34.8百万；OCF尚无相关扩厂新客户协议重大流入，原同期184百万含恢复保理146百万，不能单看同比判断交付恶化。微电子外销/分部EBITDA、逐合同实收仍未齐。（来源：https://ats.net/en/ir-news/ats-delivers-a-strong-first-quarter-and-reaffirms-full-year-guidance/，2026-08-04；同季补读2026-10-21）",
+        "date": "原认证2025-05-05；FY26/27 Q1发布2026-08-04；补读2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "补同一FY26/27 Q1集团现金/EBITDA代理，保留旧认证和新增产量计划；微电子外销和同合同现金未齐，归部分，不把集团数当分部。"
+    },
+    {
+      "id": "C19-2",
+      "before": {
+        "reading": "最新季测试系统收入 3,336 亿日元；集团营业利润率 51.7%（非分项毛利率）",
+        "date": "2026-07-29",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "【同季补读·实绩/计算/预测分列】FY26Q1测试系统收入333.6十亿日元；集团收入367.5、毛利255.6，毛利率69.5%、营业利润率51.7%；6月底集团库存273.7。库存/季度销货成本＝273.7/(367.5−255.6)≈2.446，不能用分部收入作集团成本分母。7月市场预测SoC 10.5—11.5、存储2.5—3.0十亿美元，4月为8.7—9.5/2.2—2.7；均为预测，总市场中点上修约19%，不是实际交付。（来源：https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_260729_slide.pdf，2026-07-29；同季原表补读2026-10-21）",
+        "date": "FY26Q1截至2026-06-30；发布2026-07-29；同季补读2026-10-21",
+        "status": "有读数"
+      },
+      "scope": "已用原始PDF按版式补出集团毛利、库存/季成本与市场预测修订；分部收入与集团比率分开，仍是7月发布的同季度。"
+    },
+    {
+      "id": "C19-4",
+      "before": {
+        "reading": "半年已发生 Capex 约 9,000 万欧元；截至次年首季投入计划 3.5 亿欧元；半年 EBITDA 率 44.4%",
+        "date": "2026H1；发布 2026-08-05",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "【同季实绩/计划分列·一手】Technoprobe 2026H1集团EBITDA206.2百万欧元、利润率44.4%，经营现金流约93百万；【计算】约93/206.2≈45.1%，近似输入且非所有者收益率。同期已发生Capex约90百万，至2027Q1投入350百万仍为计划；在建转固与逐笔付款对应未在此拆出。（来源：https://www.technoprobe.com/wp-content/uploads/2026/08/PR-H1-2026.pdf，2026-08-05；同季补读2026-10-21）",
+        "date": "2026H1；发布2026-08-05；同季补读2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "H1官方报告补OCF约93/EBITDA206.2百万欧元，近似比率45.1%；发生Capex和未来投入计划分开，转固明细仍需对应原表。"
+    },
+    {
+      "id": "C19-5",
+      "before": {
+        "reading": "2026Q2 半导体测试收入 11.22 亿美元，集团收入 13.29 亿美元",
+        "date": "2026Q2；发布 2026-07-28",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "【实绩/指引·一手】Teradyne 2026Q2半导体测试收入1,122、集团收入1,329百万美元；公司称存储收入创高，但本轮未取得金额和半导体分部利润率。Q3集团收入1,200—1,300百万美元为7月28日指引，不是当前已实现收入。（来源：https://investors.teradyne.com/news-events/press-releases/detail/445/teradyne-reports-second-quarter-2026-results，2026-07-28；同季补读2026-10-21）",
+        "date": "2026Q2及Q3指引；发布2026-07-28；补读2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "Q2正式稿补到Q3集团收入指引，但未齐存储收入金额和半导体分部利润率，不以集团EPS替代，记部分。"
+    },
+    {
+      "id": "C19-8",
+      "before": {
+        "reading": "【实绩／一手】FY26Q2/Q3/Q4收入9.9/10.3/18.8、订单6.2/37.2/60.7、期末积压11.8/38.7/80.6百万美元；订单/收入0.6263/3.6117/3.2287（计算），不满足连续两季低于1且积压下降。来源：[aehr-q2](https://www.aehr.com/2026/01/aehr-test-systems-reports-fiscal-2026-second-quarter-financial-results-and-reinstates-guidance-driven-by-improved-visibility-for-ai-processor-and-data-center-semiconductor-test-and-burn-in-systems/)（2026-01-08；核验2026-10-15）；[aehr-q3](https://www.aehr.com/2026/04/aehr-test-systems-reports-over-37-million-in-quarterly-bookings-driven-by-strong-ai-and-data-center-infrastructure-demand/)（2026-04-07；核验2026-10-15）；[aehr-q4](https://www.aehr.com/2026/07/aehr-test-systems-reports-fiscal-2026-fourth-quarter-and-full-year-financial-results-with-record-quarterly-bookings-and-100-million-effective-backlog/)（2026-07-14；核验2026-10-15）。新FY27Q1改为6月27日至9月25日，11月2日发布；来源：[aehr-q1-date](https://www.aehr.com/2026/10/aehr-test-systems-to-announce-first-quarter-fiscal-2027-financial-results-on-november-2-2026/)（2026-10-08；核验2026-10-15）。期后有效积压不重复累加，新季仍待发布。",
+        "date": "最近实绩期末2026-05-29；日历公告2026-10-08；核验2026-10-15",
+        "status": "季度待发布"
+      },
+      "after": {
+        "reading": "【实绩／一手】FY26Q2/Q3/Q4收入9.9/10.3/18.8、订单6.2/37.2/60.7、期末积压11.8/38.7/80.6百万美元；订单/收入0.6263/3.6117/3.2287（计算），不满足连续两季低于1且积压下降。来源：[aehr-q2](https://www.aehr.com/2026/01/aehr-test-systems-reports-fiscal-2026-second-quarter-financial-results-and-reinstates-guidance-driven-by-improved-visibility-for-ai-processor-and-data-center-semiconductor-test-and-burn-in-systems/)（2026-01-08；核验2026-10-15）；[aehr-q3](https://www.aehr.com/2026/04/aehr-test-systems-reports-over-37-million-in-quarterly-bookings-driven-by-strong-ai-and-data-center-infrastructure-demand/)（2026-04-07；核验2026-10-15）；[aehr-q4](https://www.aehr.com/2026/07/aehr-test-systems-reports-fiscal-2026-fourth-quarter-and-full-year-financial-results-with-record-quarterly-bookings-and-100-million-effective-backlog/)（2026-07-14；核验2026-10-15）。新FY27Q1改为6月27日至9月25日，11月2日发布；来源：[aehr-q1-date](https://www.aehr.com/2026/10/aehr-test-systems-to-announce-first-quarter-fiscal-2027-financial-results-on-november-2-2026/)（2026-10-08；核验2026-10-15）。期后有效积压不重复累加，新季仍待发布。 【本轮补读／公司订单声明】10月7日公司披露约600万美元Sonoma复购，支持同一客户第二代AI处理器，交付拟在随后6个月、客户放量预计2027；不是已验收收入或回款，不能叠加到5月旧期末积压。来源：https://www.aehr.com/2026/10/aehr-receives-follow-on-sonoma-production-orders-for-lead-hyperscale-customer-s-next-generation-ai-processor/（2026-10-07；补读2026-10-21）。11月2日财报计划本轮已在官方10月8日公告重核，新季仍待发布。",
+        "date": "最近实绩期末2026-05-29；日历公告2026-10-08；核验2026-10-15；订单10-07/日程10-08，重核2026-10-21",
+        "status": "季度待发布"
+      },
+      "scope": "官方重核FY27Q1 11-02披露及会计期间变更；10-07约600万美元Sonoma复购为期后订单，不与旧积压叠加或当验收现金，新季仍待发布。"
+    },
+    {
+      "id": "C24-1",
+      "before": {
+        "reading": "功能材料 FY26Q1 收入 331 亿日元；收入同比 +54%、业务利润同比 +77%，非纯 ABF",
+        "date": "FY26Q1；发布 2026-08-06",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "【实绩/同季计算·一手】味之素FY26Q1功能材料（电子材料及其他）营收331、业务利润191亿日元；上年同期215/108，按原表舍入值同比约54.0%/76.9%。【计算】业务利润率191/331≈57.7%；集团收入4,121亿日元，对应收入占比331/4121≈8.0%。这不是纯ABF收入/利润或独立现金流。（来源：https://www.ajinomoto.co.jp/company/en/ir/event/presentation/main/011111113/teaserItems1/01/linkList/02/link/FY26Q1_Forecast_E.pdf，2026-08-06；同季原表补读2026-10-21）",
+        "date": "FY26Q1；发布2026-08-06；同季原表补读2026-10-21",
+        "status": "有读数"
+      },
+      "scope": "从官方分部原表补业务利润191亿日元及集团占比，计算期间/单位一致；功能材料含其他业务，不能当纯ABF利润。"
+    },
+    {
+      "id": "C25-2",
+      "before": {
+        "reading": "季度电子材料对外收入 145.89 亿日元、同比 +29.5%；不等于 T 布吨数增长",
+        "date": "2026-08-05",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "季度电子材料对外收入 145.89 亿日元、同比 +29.5%；不等于 T 布吨数增长 【2026-10-21口径复核】电子材料收入不能当T布吨数，原行缺营业利润与NE/NER/T销售拆分；官方正文/原图未齐，保留原收入并记部分。",
+        "date": "2026-08-05",
+        "status": "部分读数"
+      },
+      "scope": "电子材料收入不能当T布吨数，原行缺营业利润与NE/NER/T销售拆分；官方正文/原图未齐，保留原收入并记部分。"
+    },
+    {
+      "id": "C30-3",
+      "before": {
+        "reading": "中际半年产能/产量 2,215/1,886 万只；新易盛 2,836/1,091 万只；均全产品报告期口径",
+        "date": "2026H1；中际发布 2026-08-22，新易盛 2026-08-25",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "中际半年产能/产量 2,215/1,886 万只；新易盛 2,836/1,091 万只；均全产品报告期口径 【2026-10-21口径复核】原产能/产量是全产品半年口径，不能当高速收入或速度结构；保留原数但标部分读数。",
+        "date": "2026H1；中际发布 2026-08-22，新易盛 2026-08-25",
+        "status": "部分读数"
+      },
+      "scope": "原产能/产量是全产品半年口径，不能当高速收入或速度结构；保留原数但标部分读数。"
+    },
+    {
+      "id": "C30-5",
+      "before": {
+        "reading": "季度 Datacom 收入 2.580 亿美元、总收入 13.158 亿；新楼部分投产（非模块独立产能）",
+        "date": "2026-08-17",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "季度 Datacom 收入 2.580 亿美元、总收入 13.158 亿；新楼部分投产（非模块独立产能） 【2026-10-21口径复核】Datacom并非纯Data Center，楼层投用不是模块独立产能或客户验收；分类和收入桥未齐，记部分。",
+        "date": "2026-08-17",
+        "status": "部分读数"
+      },
+      "scope": "Datacom并非纯Data Center，楼层投用不是模块独立产能或客户验收；分类和收入桥未齐，记部分。"
+    },
+    {
+      "id": "C31-1",
+      "before": {
+        "reading": "十二月季度 EML 出货同比目标 >50%，管理层称届时仍落后需求；非实绩",
+        "date": "2026-08-11（指引）",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "十二月季度 EML 出货同比目标 >50%，管理层称届时仍落后需求；非实绩 【2026-10-21口径复核】EML十二月同比目标不是季度出货实绩，CW/EML实际分配与缺口量仍缺；保留8月指引并记部分。",
+        "date": "2026-08-11（指引）",
+        "status": "部分读数"
+      },
+      "scope": "EML十二月同比目标不是季度出货实绩，CW/EML实际分配与缺口量仍缺；保留8月指引并记部分。"
+    },
+    {
+      "id": "C31-2",
+      "before": {
+        "reading": "Q2 InP 收入 3,070 万美元；集团 GAAP 毛利率 44.9%；年底 InP 季度产能收入当量目标约 6,000 万美元",
+        "date": "2026Q2；发布 2026-07-30",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "Q2 InP 收入 3,070 万美元；集团 GAAP 毛利率 44.9%；年底 InP 季度产能收入当量目标约 6,000 万美元 【2026-10-21口径复核】Q2 InP收入、集团毛利和年底收入当量目标分开，实际现金预收/出口许可与交付勾稽未齐，不以目标作有效产能。",
+        "date": "2026Q2；发布 2026-07-30",
+        "status": "部分读数"
+      },
+      "scope": "Q2 InP收入、集团毛利和年底收入当量目标分开，实际现金预收/出口许可与交付勾稽未齐，不以目标作有效产能。"
+    },
+    {
+      "id": "C31-4",
+      "before": {
+        "reading": "半年数通收入 77,421.66 万元、同比 +640.29%；CW 70/100mW 及 100G EML 已批量",
+        "date": "2026H1；发布 2026-08-29",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "半年数通收入 77,421.66 万元、同比 +640.29%；CW 70/100mW 及 100G EML 已批量 【2026-10-21口径复核】H1数通合并收入和CW/EML批量措辞保留；尚缺同口径集团/分项毛利与型号合格量，不以产品发布补利润。",
+        "date": "2026H1；发布 2026-08-29",
+        "status": "部分读数"
+      },
+      "scope": "H1数通合并收入和CW/EML批量措辞保留；尚缺同口径集团/分项毛利与型号合格量，不以产品发布补利润。"
+    },
+    {
+      "id": "C33-2",
+      "before": {
+        "reading": "Fabrinet 总新楼 200 万平方英尺、已认证 25 万；预计 2027 年初完工，非 CPO 件数",
+        "date": "2026-08-17",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "Fabrinet 总新楼 200 万平方英尺、已认证 25 万；预计 2027 年初完工，非 CPO 件数 【2026-10-21口径复核】Fabrinet已认证厂房面积不是CPO产出、良率或客户导入时间，COUPE认证/实际产出未齐；原面积保留，记部分。",
+        "date": "2026-08-17",
+        "status": "部分读数"
+      },
+      "scope": "Fabrinet已认证厂房面积不是CPO产出、良率或客户导入时间，COUPE认证/实际产出未齐；原面积保留，记部分。"
+    },
+    {
+      "id": "C38-3",
+      "before": {
+        "reading": "康宁 Q2 光通信收入 20.72 亿美元、同比 +32%，企业网 +65%；藤仓信息通信外销 2,644.02 亿日元/利润 979.59 亿",
+        "date": "康宁发布 2026-07-28；藤仓 2026-08-07",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "康宁 Q2 光通信收入 20.72 亿美元、同比 +32%，企业网 +65%；藤仓信息通信外销 2,644.02 亿日元/利润 979.59 亿 【2026-10-21口径复核】集团Q2光通信/信息通信收入利润仅局部已知，康宁分部净收益率及藤仓对应比率未全列，不直接代同规格价格。",
+        "date": "康宁发布 2026-07-28；藤仓 2026-08-07",
+        "status": "部分读数"
+      },
+      "scope": "集团Q2光通信/信息通信收入利润仅局部已知，康宁分部净收益率及藤仓对应比率未全列，不直接代同规格价格。"
+    },
+    {
+      "id": "C39-1",
+      "before": {
+        "reading": "【公司披露】沪电泰国>90%海外客户认证、既有30层内/400G相关板量产；800G打样、新设备Q2进厂调试分别记录。胜宏越南/泰国32.52%/87.53%为投资进度，目标2028-12-31；集团制程不套项目。金像电厂址/能力不当合格面积，Petasys目录未给目标正文。来源：https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF，2026-08-26，核验2026-10-15，PDF13—14页；https://static.cninfo.com.cn/finalpage/2026-08-28/1225522515.PDF，2026-08-28，核验2026-10-15，PDF30页；https://www.gce.com.tw/file/%E6%B3%95%E8%AA%AA%E6%9C%8320260828%E8%8B%B1%E6%96%87%E7%89%88.pdf，2026-08-28，核验2026-10-15。",
+        "date": "2026H1；公告2026-08-26／08-28；核验2026-10-15",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【公司披露】沪电泰国>90%海外客户认证、既有30层内/400G相关板量产；800G打样、新设备Q2进厂调试分别记录。胜宏越南/泰国32.52%/87.53%为投资进度，目标2028-12-31；集团制程不套项目。金像电厂址/能力不当合格面积，Petasys目录未给目标正文。来源：https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF，2026-08-26，核验2026-10-15，PDF13—14页；https://static.cninfo.com.cn/finalpage/2026-08-28/1225522515.PDF，2026-08-28，核验2026-10-15，PDF30页；https://www.gce.com.tw/file/%E6%B3%95%E8%AA%AA%E6%9C%8320260828%E8%8B%B1%E6%96%87%E7%89%88.pdf，2026-08-28，核验2026-10-15。 【本轮补读／公司供货声明】10-15投资者活动记录称224Gbps相关核心产品小批供货、1.6T交换机相关产品批量出货，448Gbps/3.2T相关产品仍预研；记录未把这些规格逐项归到泰国工厂，也未披露新增客户合格面积。来源：https://static.cninfo.com.cn/finalpage/2026-10-15/1225607039.PDF（2026-10-15；读取2026-10-21）。",
+        "date": "2026H1；公告2026-08-26／08-28；核验2026-10-15；调研2026-10-15；补读2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "10-15沪电调研补到224Gbps小批供货/1.6T交换机相关PCB批量与448Gbps/3.2T预研；不将集团产品规格套到泰国厂或推出合格面积。"
+    },
+    {
+      "id": "C39-4",
+      "before": {
+        "reading": "【实绩／计算】沪电H1数据通讯GM43.26%（同比+4.60pp），非PCB总体40.52%；OCF11.5069亿/归母29.2336亿=39.36%，长期资产现金购置36.0201亿、扣后−24.5132亿。三项营运资金净占用24.1815亿。181天简化应收/存货周转89.08/110.97天，无可比季度趋势；不能据单项低现金率认定复合触发。来源：https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF，2026-08-26，核验2026-10-15，PDF16/17/46/48/124页。",
+        "date": "2026H1及2025H1比较，公告2026-08-26；核验2026-10-15",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【实绩／计算】沪电H1数据通讯GM43.26%（同比+4.60pp），非PCB总体40.52%；OCF11.5069亿/归母29.2336亿=39.36%，长期资产现金购置36.0201亿、扣后−24.5132亿。三项营运资金净占用24.1815亿。181天简化应收/存货周转89.08/110.97天，无可比季度趋势；不能据单项低现金率认定复合触发。来源：https://static.cninfo.com.cn/finalpage/2026-08-26/1225502252.PDF，2026-08-26，核验2026-10-15，PDF16/17/46/48/124页。 【期后预告／非正式季报】10-15预告前三季归母净利54.5—57亿元、同比100.54%—109.74%；初步估算未经审计，不含本指标所需Q3数据通讯毛利/现金/周转，不能把H1 OCF除以此预告利润。来源：https://static.cninfo.com.cn/finalpage/2026-10-15/1225604423.PDF（2026-10-15；读取2026-10-21）。",
+        "date": "2026H1及2025H1比较，公告2026-08-26；核验2026-10-15；预告2026-10-15；补读2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "新增前三季业绩预告只给利润区间，未给正式Q3现金/分部毛利和周转；H1现金率不能和Q3预告分母拼接。"
+    },
+    {
+      "id": "C40-3",
+      "before": {
+        "reading": "台光电月产能基数 585 万张（2025 年末），2026–2028 年末目标 615/930/1,110 万张；台燿 ELL/SLL Q2 占 39%，非 M8/M9 合格量",
+        "date": "台光电简报 2026-09-03；台燿 2026-07-29",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "台光电月产能基数 585 万张（2025 年末），2026–2028 年末目标 615/930/1,110 万张；台燿 ELL/SLL Q2 占 39%，非 M8/M9 合格量 【2026-10-21口径复核】台光电张/月未来目标与台燿ELL/SLL收入结构不是合格M8/M9产能或实际出货量，记部分。",
+        "date": "台光电简报 2026-09-03；台燿 2026-07-29",
+        "status": "部分读数"
+      },
+      "scope": "台光电张/月未来目标与台燿ELL/SLL收入结构不是合格M8/M9产能或实际出货量，记部分。"
+    },
+    {
+      "id": "C40-4",
+      "before": {
+        "reading": "【事实】台光电（2383，TWSE）Q2毛利率33.9%；应收周转108天（Q1 114天、去年同期117天），库存65天（Q1 74天、去年同期60天）；原文摘句：“Inventory Turnover Days”（来源：https://financialfilings.com/filings/emc-2383/investor-presentation/2026/59461482/，2026-09-03）；本周未取：公开镜像；经营现金流/净利、FCF与其他公司可比拆分未取",
+        "date": "核验 2026-10-09；来源日期 2026-09-03",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【事实】台光电（2383，TWSE）Q2毛利率33.9%；应收周转108天（Q1 114天、去年同期117天），库存65天（Q1 74天、去年同期60天）；原文摘句：“Inventory Turnover Days”（来源：https://financialfilings.com/filings/emc-2383/investor-presentation/2026/59461482/，2026-09-03）；本周未取：公开镜像；经营现金流/净利、FCF与其他公司可比拆分未取 【日程／计划】台光电公告Q3财报拟提报10月28日董事会；这是计划，非已发布Q3数据。来源：https://www.emctw.com/zh-CN/investors_news/detail/2026092901/1（公告2026-10-05；读取2026-10-21）。",
+        "date": "核验 2026-10-09；来源日期 2026-09-03；日程公告2026-10-05；重核2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "台光电原Q2毛利/周转保留，现金率/FCF及其他公司拆分仍缺；公司公告董事会拟10-28审Q3，不提前作结果。"
+    },
+    {
+      "id": "C31-7",
+      "before": {
+        "reading": "【官方政策】2025年第72号仅暂停2024年第46号第二款至2026-11-27，不取消第一款军事用户/用途限制；2025年第10号InP一般许可另列。检索未得新续期/恢复决定，不把未检出当全量无变更。来源：https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html；https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_e623090907fc4e1092f0a4db72f57b95.html。",
+        "date": "法定发文2024-12-03/2025-02-04/11-09；核验2026-10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【官方政策】2025年第72号仅暂停2024年第46号第二款至2026-11-27，不取消第一款军事用户/用途限制；2025年第10号InP一般许可另列。检索未得新续期/恢复决定，不把未检出当全量无变更。来源：https://www.mofcom.gov.cn/zcfb/blgg/gg/2025/art/2025/art_bc4513421bb24faaa84e44c2e4f36dc5.html；https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_e623090907fc4e1092f0a4db72f57b95.html。 【政策范围补核】商务部/科技部2026年第48号（10-16）涉及AI等技术目录征求意见及临时出口前登记，不能据此认定2025年第72号的镓锗相关暂停已延期或InP一般许可被取消。本轮未取得目标续期/恢复决定。来源：https://www.mofcom.gov.cn/zfxxgk/gkml/art/2026/art_ccd0391072a94c809ae7e820abe2536b.html（2026-10-16；重核2026-10-21）。",
+        "date": "法定发文2024-12-03/2025-02-04/11-09；核验2026-10-16；范围公告2026-10-16；重核2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "重查商务部官方结果；10-16第48号是AI等技术目录征求意见及临时登记，不能当镓锗暂停延期。2025年第72号暂停条款与InP一般许可分开；本轮未取得续期/恢复目标决定，仍部分。"
+    },
+    {
+      "id": "C68-3",
+      "before": {
+        "reading": "【事实／行业统计·一手】2025Q3/Q4/2026Q1三期CAE收入2097.8/1887.4/2018.4百万美元、滚动增速11.6%/10.8%/13.1%；物理设计验证865.4/777.2/751.3、−1.2%/−5.1%/−0.9%；PCB/MCM466.2/484.6/419.2、8.1%/4.5%/4.3%。来源：https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.6-billion-dollars-in-revenue-in-q3-2025（2026-01-12）；https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.5-billion-dollars-in-revenue-in-q4-2025（2026-04-13）；https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.7-billion-dollars-in-revenue-in-q1-2026（2026-07-13）。【推断】Q4三类滚动均降是历史复核线索；Q1不满足三类均降。官方档案本次最新列Q1，Q2公开稿未取得，不等于已证实未发布；见https://www.semi.org/en/products-services/market-data/electronic-design-article-archive（访问2026-10-15）。",
+        "date": "2025Q3/2025Q4/2026Q1；发布2026-01-12/04-13/07-13；补核10-15",
+        "status": "季度待发布"
+      },
+      "after": {
+        "reading": "【行业统计实绩／一手】SEMI 10月19日新披露2026Q2：CAE收入2077.6百万美元、同比+7.7%、四季滚动+10.7%；物理设计/验证818.3、+16.6%、滚动+5.4%；PCB/MCM364.2、−15.4%、滚动−1.3%。上期2026Q1对应收入2018.4/751.3/419.2、滚动13.1%/−0.9%/4.3%（原来源沿用）。【推断】CAE和PCB/MCM滚动降，物理设计回升，不满足三类同步走弱；行业类别不等同两家公司核心有机续费或收费权。来源：https://www.semi.org/en/semi-press-release/electronic-system-design-industry-posts-%245.7-billion-in-revenue-in-q2-2026-esd-alliance-reports（发布2026-10-19；核验2026-10-21）。",
+        "date": "观测2026Q2；发布2026-10-19；核验2026-10-21",
+        "status": "有读数"
+      },
+      "scope": "新取得SEMI 10-19发布Q2行业实绩，补CAE/物理验证/PCB-MCM收入、同比和滚动增速；不能由行业三类补SNPS/CDNS核心续约利润。"
+    },
+    {
+      "id": "C83-2",
+      "before": {
+        "reading": "【实绩／一手】FY26Q2/Q3/Q4：STX近线165/175/195EB、GAAP毛利率41.6/46.5/52.3%、集团经营现金723/1114/1305百万美元；WDC近线192/199/209EB、GAAP毛利率45.7/50.2/54.1%、集团经营现金745/1123/1389百万美元。来源：[stx-q4-supp](https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/v2/STX-FQ4-26-Supplemental.pdf)（2026-07-28；核验2026-10-15）；[wd-slides-reader](https://investor.wdc.com/static-files/e1f02f77-4432-42c3-8bd4-024371f40e54)（2026-08-05；核验2026-10-15）；[wd-q2-release-reader](https://investor.wdc.com/static-files/62ff5153-94c5-479d-9611-6cf7ada99099)（2026-01-29；核验2026-10-15）；[wd-q4-release](https://investor.wdc.com/node/28586)（2026-08-05；核验2026-10-15）。WDC容量图仅文本复核，原PDF403；现金流仅取分拆后季度，集团指标不当近线分部利润。",
+        "date": "期末2026-01-02/04-03/07-03；核验2026-10-15",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【实绩／一手】FY26Q2/Q3/Q4：STX近线165/175/195EB、GAAP毛利率41.6/46.5/52.3%、集团经营现金723/1114/1305百万美元；WDC近线192/199/209EB、GAAP毛利率45.7/50.2/54.1%、集团经营现金745/1123/1389百万美元。来源：[stx-q4-supp](https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/v2/STX-FQ4-26-Supplemental.pdf)（2026-07-28；核验2026-10-15）；[wd-slides-reader](https://investor.wdc.com/static-files/e1f02f77-4432-42c3-8bd4-024371f40e54)（2026-08-05；核验2026-10-15）；[wd-q2-release-reader](https://investor.wdc.com/static-files/62ff5153-94c5-479d-9611-6cf7ada99099)（2026-01-29；核验2026-10-15）；[wd-q4-release](https://investor.wdc.com/node/28586)（2026-08-05；核验2026-10-15）。WDC容量图仅文本复核，原PDF403；现金流仅取分拆后季度，集团指标不当近线分部利润。 【官方日程／计划】WDC FY27Q1拟10月22日美股收盘后公布，不能将当前7月止季度刷新为新季度。来源：https://investor.wdc.com/news-releases/news-release-details/wd-announce-first-quarter-fiscal-year-2027-financial-results（2026-10-08；重核2026-10-21）。",
+        "date": "期末2026-01-02/04-03/07-03；核验2026-10-15；日程公告2026-10-08；重核2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "STX/WDC三期近线EB与集团毛利/现金分开；重核WDC拟10-22发布FY27Q1，新季尚未发生，不制造第四期实绩。"
+    },
+    {
+      "id": "C14-1",
+      "before": {
+        "reading": "【订单／实绩·一手】LPKF Q1生产用途复购，Q2特种玻璃厂资格用途及Penn State研究订单分列；H1集团收入36.5/EBIT−14.1、Electronics收入12.8/调整EBIT−4.0百万欧元，非LIDE独立利润。来源：[lpkf-h1](https://www.lpkf.com/fileadmin/mediafiles/Half-yearly_Financial_Report_2026.pdf)（2026-07-23；核验2026-10-15）。同一LOI→PO对应、取消条件、专属预付款及客户验收缺，不升级新路线。",
+        "date": "2026H1；披露2026-07-23；核验2026-10-15",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【订单／实绩·一手】LPKF Q1生产用途复购，Q2特种玻璃厂资格用途及Penn State研究订单分列；H1集团收入36.5/EBIT−14.1、Electronics收入12.8/调整EBIT−4.0百万欧元，非LIDE独立利润。来源：[lpkf-h1](https://www.lpkf.com/fileadmin/mediafiles/Half-yearly_Financial_Report_2026.pdf)（2026-07-23；核验2026-10-15）。同一LOI→PO对应、取消条件、专属预付款及客户验收缺，不升级新路线。 【历史补读／LOI及客户资格声明】9-23公司宣布亚洲先进封装客户有意采购NEXAR LIDE系统，称客户既有设备且LIDE技术已合格；仍是LOI，未取得新增正式PO、取消/预付款及量产验收。来源：https://www.lpkf.com/en/news-press/press-releases-teaser/leading-asian-advanced-semiconductor-packaging-manufacturer-selects-lpkfs-glass-processing-equipment-for-production-ramp-up（2026-09-23；补读2026-10-21）。",
+        "date": "2026H1；披露2026-07-23；核验2026-10-15；LOI2026-09-23；补读2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "补读9-23具名未公开亚洲客户LOI及已合格技术声明；新增LOI不是正式PO/已交付验收/预付到账，原H1损益不能当LIDE独立利润。"
+    },
+    {
+      "id": "C43-3",
+      "before": {
+        "reading": "AEIS Q2 DC 收入 1.915 亿美元、同比 +35.2%；全年增长指引 >50%；泰国首次生产目标 2026Q4",
+        "date": "2026-08-03",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "AEIS Q2 DC 收入 1.915 亿美元、同比 +35.2%；全年增长指引 >50%；泰国首次生产目标 2026Q4 【2026-10-21口径复核】AEIS集团数据中心收入与全年目标保留，泰国首次生产Q4仍计划，取消/实际量产收入缺失，记部分。",
+        "date": "2026-08-03",
+        "status": "部分读数"
+      },
+      "scope": "AEIS集团数据中心收入与全年目标保留，泰国首次生产Q4仍计划，取消/实际量产收入缺失，记部分。"
+    },
+    {
+      "id": "C45-4",
+      "before": {
+        "reading": "三星 Q2 Component 收入 1.6494 万亿韩元，非全部高容 MLCC",
+        "date": "2026Q2；发布 2026-07-30",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "三星 Q2 Component 收入 1.6494 万亿韩元，非全部高容 MLCC 【2026-10-21口径复核】三星Component集团代理不等高容MLCC，长约变更、预付及菲律宾首批商业交付仍缺，记部分。",
+        "date": "2026Q2；发布 2026-07-30",
+        "status": "部分读数"
+      },
+      "scope": "三星Component集团代理不等高容MLCC，长约变更、预付及菲律宾首批商业交付仍缺，记部分。"
+    },
+    {
+      "id": "C45-5",
+      "before": {
+        "reading": "2026-06 全品类月出货：村田 1,400 亿颗、三星 980 亿颗、太阳诱电 400 亿颗；非高容值产能",
+        "date": "数据期 2026-06；发布 2026-07-28",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "2026-06 全品类月出货：村田 1,400 亿颗、三星 980 亿颗、太阳诱电 400 亿颗；非高容值产能 【2026-10-21口径复核】全品类月出货不是高端固定规格产能/合格率/ASP或利润；保留6月原数但记部分。",
+        "date": "数据期 2026-06；发布 2026-07-28",
+        "status": "部分读数"
+      },
+      "scope": "全品类月出货不是高端固定规格产能/合格率/ASP或利润；保留6月原数但记部分。"
+    },
+    {
+      "id": "C48-1",
+      "before": {
+        "reading": "GEV三期正式/SRA余额40/43、44/56、53/63 GW；Q2新SRA18、直接订单2、转单10、出货3。SRA勾稽差-1GW未解释，不能当取消；9月在谈12GW不加期末余额。整项改部分，见C48本批补记",
+        "date": "2025年末/2026Q1/Q2；9-16展望；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "GEV三期正式/SRA余额40/43、44/56、53/63 GW；Q2新SRA18、直接订单2、转单10、出货3。SRA勾稽差-1GW未解释，不能当取消；9月在谈12GW不加期末余额。整项改部分，见C48本批补记 【公司订单／期后公告】GEV 10-20宣布科特迪瓦Songon 9E燃机及发电机订单，明确计入2026Q3；联合循环电站372MW、2029运营仍项目计划，不当单机已交付功率，不加到Q2余额。来源：https://www.gevernova.com/news/press-releases/ge-vernova-secures-order-aimed-strengthen-regional-energy-capacity-cote-divoire（2026-10-20）。",
+        "date": "2025年末/2026Q1/Q2；9-16展望；核验10-16；订单公告2026-10-20；入账属2026Q3；核验10-21",
+        "status": "部分读数"
+      },
+      "scope": "新Songon项目公司称Q3入账，不加到Q2期末余额；保留SRA差-1GW未解释及正式转单边界，未视作取消。"
+    },
+    {
+      "id": "C48-2",
+      "before": {
+        "reading": "年化产能目标 2026H2 20 GW、2028 24 GW、2030 30 GW；九月称后续季度达 5 GW/季，均目标",
+        "date": "财报 2026-07-22；更新 2026-09-16",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "年化产能目标 2026H2 20 GW、2028 24 GW、2030 30 GW；九月称后续季度达 5 GW/季，均目标 【2026-10-21口径复核】GEV年化/季度产能目标不是实际季度产量，同机型可用槽位与已签/在谈桥缺，记部分。",
+        "date": "财报 2026-07-22；更新 2026-09-16",
+        "status": "部分读数"
+      },
+      "scope": "GEV年化/季度产能目标不是实际季度产量，同机型可用槽位与已签/在谈桥缺，记部分。"
+    },
+    {
+      "id": "C48-4",
+      "before": {
+        "reading": "Siemens 正式积压 69 GW、SRA 26 GW、当季接单 15 GW/出货 6 GW；年末总承诺目标约 100 GW",
+        "date": "FY26Q3 发布 2026-08-05；目标更新 2026-09-30",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "Siemens 正式积压 69 GW、SRA 26 GW、当季接单 15 GW/出货 6 GW；年末总承诺目标约 100 GW 【2026-10-21口径复核】Siemens正式积压、SRA及当季GW和未来总承诺分列，未齐取消/转单及配套蒸汽轮机桥，集团目标不能当新增现货。",
+        "date": "FY26Q3 发布 2026-08-05；目标更新 2026-09-30",
+        "status": "部分读数"
+      },
+      "scope": "Siemens正式积压、SRA及当季GW和未来总承诺分列，未齐取消/转单及配套蒸汽轮机桥，集团目标不能当新增现货。"
+    },
+    {
+      "id": "C48-5",
+      "before": {
+        "reading": "三菱当季 GTCC 接单 9,300 亿日元、收入 2,749 亿；大型机新单 10 台，已接项目主要 2028–2030 交付",
+        "date": "财报 2026-08-04；问答 2026-08-06",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "三菱当季 GTCC 接单 9,300 亿日元、收入 2,749 亿；大型机新单 10 台，已接项目主要 2028–2030 交付 【2026-10-21口径复核】MHI GTCC接单/收入与大型机台数、交付计划分开；未拆公用事业/DC及实际认证扩产，不由金额转MW。",
+        "date": "财报 2026-08-04；问答 2026-08-06",
+        "status": "部分读数"
+      },
+      "scope": "MHI GTCC接单/收入与大型机台数、交付计划分开；未拆公用事业/DC及实际认证扩产，不由金额转MW。"
+    },
+    {
+      "id": "C49-1",
+      "before": {
+        "reading": "PPI 2026-08 475.065（来源：https://fred.stlouisfed.org/series/PCU335311335311，2026-09-10；实绩）；35C 电气设备积压月数 5.68 个月＝未交付订单 28,460 ÷ 当月出货 5,012 百万美元，2026-08 季调初值（来源：https://www.census.gov/manufacturing/m3/prel/pdf/table3p.pdf；https://www.census.gov/manufacturing/m3/prel/pdf/table1p.pdf，2026-10-02；实绩代理）；GE Vernova Electrification RPO 44,563 百万美元（2026Q2，截至 2026-06-30；来源：https://www.sec.gov/Archives/edgar/data/1996810/000199681026000148/gev-20260630.htm，2026-07-22；合同存量）；同规格交期原话未取",
+        "date": "2026-08（PPI、M3）；2026Q2（GEV）；核验 2026-10-10",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "PPI 2026-08 475.065（来源：https://fred.stlouisfed.org/series/PCU335311335311，2026-09-10；实绩）；35C 电气设备积压月数 5.68 个月＝未交付订单 28,460 ÷ 当月出货 5,012 百万美元，2026-08 季调初值（来源：https://www.census.gov/manufacturing/m3/prel/pdf/table3p.pdf；https://www.census.gov/manufacturing/m3/prel/pdf/table1p.pdf，2026-10-02；实绩代理）；GE Vernova Electrification RPO 44,563 百万美元（2026Q2，截至 2026-06-30；来源：https://www.sec.gov/Archives/edgar/data/1996810/000199681026000148/gev-20260630.htm，2026-07-22；合同存量）；同规格交期原话未取 【月度更新】FRED 10-15新列2026-09 PPI475.065（8月同值）；M3仍保留原2026-08，不能将两个属月拼为新同月积压/价格观察。来源：https://fred.stlouisfed.org/series/PCU335311335311（更新2026-10-15；核验2026-10-21）。",
+        "date": "2026-08（PPI、M3）；2026Q2（GEV）；核验 2026-10-10；PPI2026-09／10-15发布，M3仍2026-08；核验10-21",
+        "status": "部分读数"
+      },
+      "scope": "补到9月PPI但M3仍8月原表，两者不串期；行业积压月数不是同规格变压器/GSU厂商承诺交期。"
+    },
+    {
+      "id": "C49-2",
+      "before": {
+        "reading": "【事实／实绩·官方转载BLS】本次FRED仍显示2026-08=475.065、07=474.831、06=456.602，未季调，1981-06=100；最近更新2026-09-10，下一发布日列2026-10-15，本次尚未显示9月值。【边界】保留旧数据期，不能记为十月价格；铜钢合同调价条款仍未取。（来源：https://fred.stlouisfed.org/series/PCU335311335311，访问2026-10-15）",
+        "date": "数据期2026-08；发布2026-09-10；复核2026-10-15",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【实绩／BLS经FRED转载】未季调PCU335311335311：2026-09=475.065、08=475.065、07=474.831、06=456.602；基期1981-06=100。官网更新10-15 09:20 CDT，下一发布计划11-13。9月较8月持平是指数观察，不是固定地区/kV/MVA合同净价或十月价格；铜钢调价条款仍未取得。来源：https://fred.stlouisfed.org/series/PCU335311335311（更新2026-10-15；读取2026-10-21）。",
+        "date": "观测2026-09；发布2026-10-15；核验2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "FRED现已披露9月475.065，与8月相同；按属月新增一点，不误称10月价格，铜钢合同条款仍缺。"
+    },
+    {
+      "id": "C57-3",
+      "before": {
+        "reading": "台达 2025 液冷收入占比约 10%；2026 指引 >12%，非已实现全年占比",
+        "date": "2026-07-30（法说）",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "台达 2025 液冷收入占比约 10%；2026 指引 >12%，非已实现全年占比 【2026-10-21口径复核】2025历史收入占比与2026全年指引分开，L2A/L2L及全年实际比例缺失，记部分。",
+        "date": "2026-07-30（法说）",
+        "status": "部分读数"
+      },
+      "scope": "2025历史收入占比与2026全年指引分开，L2A/L2L及全年实际比例缺失，记部分。"
+    },
+    {
+      "id": "C57-4",
+      "before": {
+        "reading": "【事实·首次补录】Vertiv（VRT，NYSE）Q2 集团收入 3,274.3、销售成本 2,039.4 百万美元；【计算】GAAP 毛利率 37.71%，去年同期 33.99%；（来源：https://www.sec.gov/Archives/edgar/data/1674101/000162828026050323/q22026exhibit991vrt07292026.htm，2026-07-29） 调整后营业利润率不是毛利率；液冷未拆。订单同比、订单/收入、积压和认证供应商新增本周未取：本次公告未给这些数值。",
+        "date": "2026Q2；发布 2026-07-29",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【事实·首次补录】Vertiv（VRT，NYSE）Q2 集团收入 3,274.3、销售成本 2,039.4 百万美元；【计算】GAAP 毛利率 37.71%，去年同期 33.99%；（来源：https://www.sec.gov/Archives/edgar/data/1674101/000162828026050323/q22026exhibit991vrt07292026.htm，2026-07-29） 调整后营业利润率不是毛利率；液冷未拆。订单同比、订单/收入、积压和认证供应商新增本周未取：本次公告未给这些数值。 【官方日程／计划】Q3结果拟10月28日美股盘前公布、11时美东电话会；本轮仍保留Q2实际值。来源：https://investors.vertiv.com/news/news-details/2026/Vertiv-Announces-Date-of-Third-Quarter-2026-Earnings-Release-and-Conference-Call/（2026-10-14；重核2026-10-21）。",
+        "date": "2026Q2；发布 2026-07-29；日程公告2026-10-14；重核2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "Q2集团GAAP毛利仅代理，未齐订单/积压与认证供方变化；10-14官方安排Q3拟10-28，尚非实绩。"
+    },
+    {
+      "id": "C63-1",
+      "before": {
+        "reading": "【实绩】FIX Q2收入3265.656百万USD、6月末积压14061.509；同比排除并购358.5后约13703.009；环比只扣Hunt217.4。实际取消项目桥缺，由有读数改部分，见C63。",
+        "date": "2026-07-23（Q2/H1）；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【实绩】FIX Q2收入3265.656百万USD、6月末积压14061.509；同比排除并购358.5后约13703.009；环比只扣Hunt217.4。实际取消项目桥缺，由有读数改部分，见C63。 【官方日程／计划】FIX拟10月22日美股收盘后发Q3结果、10月23日10时美国中部开会；本轮不新增Q3利润/订单点。来源：https://investors.comfortsystemsusa.com/news-releases/news-release-details/comfort-systems-usa-announces-third-quarter-2026-conference-call（2026-10-16；重核2026-10-21）。",
+        "date": "2026-07-23（Q2/H1）；核验10-16；日程公告2026-10-16；重核2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "FIX积压剔并购应区分同比/环比桥；10-16公告Q3结果拟10-22收盘后，实际取消项目仍缺。"
+    },
+    {
+      "id": "C63-3",
+      "before": {
+        "reading": "EME 集团 RPO 171.4 亿美元、同比 +43.9%，非全 DC；IES Communications 当季收入 4.531 亿美元",
+        "date": "EME 2026-07-30；IES 2026-07-31",
+        "status": "有读数"
+      },
+      "after": {
+        "reading": "EME 集团 RPO 171.4 亿美元、同比 +43.9%，非全 DC；IES Communications 当季收入 4.531 亿美元 【2026-10-21口径复核】EME集团RPO非全DC且未给目标机电利润/IES非约束订单桥，10-29季报日程不能补结果，记部分。",
+        "date": "EME 2026-07-30；IES 2026-07-31",
+        "status": "部分读数"
+      },
+      "scope": "EME集团RPO非全DC且未给目标机电利润/IES非约束订单桥，10-29季报日程不能补结果，记部分。"
+    },
+    {
+      "id": "D02-1",
+      "before": {
+        "reading": "【平台用量】截至10-14滚动7天固定三模型37.4/7.07/5.65T，合计50.12T，篮子份额74.62/14.11/11.27%。距旧截止日6天，不称周环比；输入输出/缓存/付费拆分仍缺。 来源：https://openrouter.ai/rankings；详见资金质量账本第三十一批。",
+        "date": "数据截至2026-10-14；访问10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【平台样本／原版本固定篮子】截至2026-10-20滚动7天：DeepSeek V4.1 Flash27.3T、GPT-6 Luna6.21T、Claude Opus5.5 6.80T，合计40.31T；比旧截止10-14晚6天、窗口重叠1天，仅记快照差。独立新增1017版本11.5T另列，不能补入原固定篮子或据旧版下降推需求萎缩。输入/输出/缓存/付费拆分仍缺。来源：https://openrouter.ai/rankings（数据截至10-20；访问2026-10-21）。",
+        "date": "用量截至2026-10-20滚动7天；读取2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "重取截至10-20滚动七天固定原三版本，截止日比旧10-14晚六天，窗口重叠一天；新1017版本单列，不当旧版需求流失或付费增长。"
+    },
+    {
+      "id": "D02-2",
+      "before": {
+        "reading": "【报价】固定relace=0.0064/0.80/0.01、openai=0.10/0.50/0.01、anthropic=4/20/0.20美元/百万输入/输出/缓存读；Relace缓存高于输入未解释，Luna272000阈值另档0.20/0.75/0.02；生效日/实付未核。 来源：https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints；详见资金质量账本第三十一批。",
+        "date": "2026-10-16快照；生效日未知",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【挂牌／公开API快照】固定原模型基础端点tag：relace输入/输出/缓存读0.07/0.50/0.008、openai 0.10/0.50/0.01、anthropic 4/20/0.20美元/百万Token；Relace旧10-16为0.0064/0.80/0.01，输入升、输出降，不能合成统一涨跌幅。Luna272000输入阈值加价档仍单列，生效日、真实路由账单/服务条件未核。来源：https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints；https://openrouter.ai/api/v1/models/openai/gpt-6-luna/endpoints；https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints（读取2026-10-21；原始单位USD/token，乘1000000换算）。",
+        "date": "快照2026-10-21；生效日未知",
+        "status": "部分读数"
+      },
+      "scope": "curl直读三模型官方公开端点并固定tag/service_tier；Relace挂牌变动，另两者基础价未变，生效日/真实账单与完整SLA仍缺。"
+    },
+    {
+      "id": "D02-15",
+      "before": {
+        "reading": "【平台样本】同D02-1固定三模型合计50.12T（截至10-14滚动7天），仅prompt+completion总量；free变体单列、私有请求排除。输入/输出/缓存/批量/付费拆分仍未取，由未取改部分；不外推全市场。 来源：https://openrouter.ai/rankings；详见资金质量账本第三十一批。",
+        "date": "数据截至2026-10-14；访问10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【平台样本／原版本固定篮子】截至2026-10-20滚动7天：DeepSeek V4.1 Flash27.3T、GPT-6 Luna6.21T、Claude Opus5.5 6.80T，合计40.31T；比旧截止10-14晚6天、窗口重叠1天，仅记快照差。独立新增1017版本11.5T另列，不能补入原固定篮子或据旧版下降推需求萎缩。输入/输出/缓存/付费拆分仍缺。来源：https://openrouter.ai/rankings（数据截至10-20；访问2026-10-21）。 与D02-1同源，不重复算独立证据。",
+        "date": "用量截至2026-10-20滚动7天；读取2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "与D02-1同一平台样本非独立第二证据；截至10-20固定篮子更新，输入/输出/缓存/免费付费拆分仍缺。"
+    },
+    {
+      "id": "D03-3",
+      "before": {
+        "reading": "【挂牌】Nebius H100/H200/B200/B300按量4.50/5.40/8.50/9.50美元/GPU小时，spot起价0.79/0.79/0.99/0.99，实际控制台动态价未取。Lambda H100 SXM80GB按8/4/2/1卡分别3.99/4.09/4.19/4.29，配置价差非调价。地区/SLA/互联及实付仍缺。来源：https://nebius.com/prices；https://lambda.ai/pricing；详见连续证据账本第三十四批。",
+        "date": "动态报价访问2026-10-16；生效日未注明，旧调价历史另列",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【挂牌】Nebius H100/H200/B200/B300按量4.50/5.40/8.50/9.50美元/GPU小时，spot起价0.79/0.79/0.99/0.99，实际控制台动态价未取。Lambda H100 SXM80GB按8/4/2/1卡分别3.99/4.09/4.19/4.29，配置价差非调价。地区/SLA/互联及实付仍缺。来源：https://nebius.com/prices；https://lambda.ai/pricing；详见连续证据账本第三十四批。 【本轮条款补核】官方计算价格文档明确普通价格自10-01调整、10-08起可中断GPU改动态spot，“From”为最低价，控制台才显示当时/历史成交条件；不能把最低起价当固定有效租金。来源：https://docs.nebius.com/compute/resources/pricing（生效边界2026-10-01/08；读取2026-10-21）。",
+        "date": "动态报价访问2026-10-16；生效日未注明，旧调价历史另列；条款重核2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "Nebius文档明确10-1普通价调整、10-8动态spot最低价，更新生效边界；未拿到实际控制台spot/实付和地区SLA，不认同规格租金连续下降。"
+    },
+    {
+      "id": "D07-2",
+      "before": {
+        "reading": "【实绩】ERCOT6/7/8月非同时月峰合计3966/4370/4316MW；各月原报获准8926/9456/9456MW，但8月回列7月9326，差130原因未知。不同于历史最高送电口径；未算同批兑现或GPU利用率。",
+        "date": "2026-07-16/08-17/09-16（观察6/7/8月）；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【运行实绩／官方】ERCOT9月报告：获准送电9456MW，9月非同时月峰合计4132MW（逐负荷月最大值求和）；8月4316→9月4132、差−184MW，不是同步峰值、同批兑现率或GPU付费利用率。原7月回列差130MW仍未解释，不能归为取消。来源：https://www.ercot.com/files/docs/2026/10/16/ERCOT-Monthly-Operational-Overview-September.pdf（观测2026-09，目录发布10-16，PDF第9页；核验2026-10-21）。",
+        "date": "观测2026-09；目录发布2026-10-16；读取2026-10-21",
+        "status": "部分读数"
+      },
+      "scope": "已取得ERCOT9月官方报告：获准9456MW，非同时月峰合计4132MW；8月4316下降184，非同批兑现率/付费GPU利用率，历史7月130MW版本差保留。"
+    },
+    {
+      "id": "D07-8",
+      "before": {
+        "reading": "【事件初报】PJM8-06演示：7-22线路故障正常清除后约3800MW转备电，频率60.092Hz、BAAL9分钟内恢复；非合同柔性实调或全部训练振荡。NERC Q3补10-08注册修订程序；站点波形/控制版本仍缺。",
+        "date": "事件2026-07-22；报告08-06；NERC Q3含10-08决定，目录10-14；核验10-16",
+        "status": "部分读数"
+      },
+      "after": {
+        "reading": "【事件初报】PJM8-06演示：7-22线路故障正常清除后约3800MW转备电，频率60.092Hz、BAAL9分钟内恢复；非合同柔性实调或全部训练振荡。NERC Q3补10-08注册修订程序；站点波形/控制版本仍缺。 【新增官方事件统计】ERCOT9月报第14页列9月大负荷穿越事件2次、振荡0次；年度累计分别10/1次。只是该地区该类事件数，不是全部数据中心同因故障或已落实合同柔性；逐站波形/控制版本、损失与整改测试仍缺，启动工程可靠性复核。来源：https://www.ercot.com/files/docs/2026/10/16/ERCOT-Monthly-Operational-Overview-September.pdf（观测2026-09；目录发布10-16；读取2026-10-21）。",
+        "date": "事件2026-07-22；报告08-06；NERC Q3含10-08决定，目录10-14；核验10-16；ERCOT观测2026-09／目录10-16；读取10-21",
+        "status": "部分读数"
+      },
+      "scope": "ERCOT9月新增2次大负荷穿越事件为官方事件统计，触发工程可靠性补核；无站点控制版本/波形和客户损失，不当同一故障或全域失稳。"
+    }
+  ],
+  "scope": "58行新来源/同季补读/范围或状态纠正；另11行市场快照，合计69行回写，不等69个本周新事件。"
+}

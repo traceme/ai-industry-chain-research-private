@@ -1,0 +1,226 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T05:19:20.464586+00:00",
+  "status": "progress;published;goal active",
+  "validation": {
+    "sourceCashCapitalChecks": 36,
+    "newFinancialTests": 6,
+    "sharedFundingTests": 6,
+    "sharedBudgetTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 190,
+    "HTTPRoutes": 9,
+    "reportNumericCells": 32,
+    "additionalTextNumbers": 8,
+    "classificationAndInputCells": 66,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "sourcePdfPagesViewed": 9,
+    "finalVisualHTMLandCSSUnchanged": true,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "conditionalCompanies": 19,
+    "missingValuationFactsCompanies": 3,
+    "operatingDCF": 15,
+    "assetCashExpressions": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "originalLasertecPaths": 6,
+    "newGrowthPaths": 0,
+    "selectedWorkingBases": [
+      "BESI",
+      "DISCO",
+      "CDNS",
+      "GUC",
+      "Lasertec"
+    ]
+  },
+  "researchDecision": {
+    "revenue": "250000",
+    "grossMargin": "0.55",
+    "sga": "31220",
+    "rdAlreadyInSga": "16292",
+    "workingEBIT": "106280.00"
+  },
+  "historicalCash": {
+    "cashAfterFixedIntangible": "46749",
+    "cashBeforeOperatingTaxAndOtherAdjustments": "89952",
+    "actualOperatingCashTax": null,
+    "actualFinancingInterestPaid": null,
+    "knownReportedCellResidual": "1",
+    "cashCapex": "1791",
+    "reportedEquipmentInvestment": "2361",
+    "reportedDA": "4674",
+    "newFinancingLeaseInvestment": null
+  },
+  "funding": {
+    "inventory": "167791",
+    "selectedBookFundingStock": "130142",
+    "selectedScope": "Inventory+gross trade/contract receivables-trade payables-advances-deferred revenue;not full invested capital or actual customer receipts",
+    "assumedFirstYearFundingIncrease": "14116.10300019524047118033712",
+    "assumedFirstYearDAReplacement": "5576.718658481029134216977245",
+    "firstYearGrossInvestmentBudget": "34880.66106977315913421697724",
+    "otherNetBudgetAfterSelectedWC": "15187.83941109688952881966288"
+  },
+  "capital": {
+    "juneKnownBridge": 91356.0,
+    "optionBookProxy": 21,
+    "effectiveDistribution": 17657,
+    "distributionEffectiveDate": "2026-09-28",
+    "paidIllustration": {
+      "illustrationPaid": true,
+      "cashAfterIllustratedPayment": 73846.0,
+      "distributionPayable": 0,
+      "knownBridge": 73678.0
+    },
+    "unpaidIllustration": {
+      "illustrationPaid": false,
+      "cashAfterIllustratedPayment": 91503.0,
+      "distributionPayable": 17657,
+      "knownBridge": 73678.0
+    },
+    "partialKnownBridgeAfterDistribution": 73678,
+    "oldUIdentity": "oldU=17678+newU",
+    "actualDistributionPayment": null,
+    "actualCurrentCash": null,
+    "newU": null,
+    "currentFairValue": null,
+    "shareAwardProvisionBook": "2551",
+    "limits": "Partial post-distribution bridge only;not latest cash or full EV. Remaining award settlement/dilution,option fair-value differences and all other post-June flows stay in U."
+  },
+  "sources": {
+    "lt-fy": {
+      "key": "lt-fy",
+      "url": "https://ssl4.eir-parts.net/doc/6920/tdnet/2865490/00.pdf",
+      "status": "retrieved",
+      "bytes": 497299,
+      "sha256": "078555c31752a828a285ee4c477a5bdf6f2ea4db0db36ba7c82e9acb1836495e",
+      "path": "/tmp/ai-chain-p13-20261015/lt-fy.pdf",
+      "accessDate": "2026-10-15下载，本批沿用",
+      "independence": "与年度报告为同发行人；不另计独立经营证据"
+    },
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch49-lt-annual-edinet.pdf",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf",
+      "publicationDate": "2026-09-24",
+      "accessDate": "2026-10-16",
+      "sha256": "268c272e297aea328cab7fe708fa27ae2afd353cc195566d83ba149673af662e",
+      "nature": "发行人/监管原始披露，同发行人不计独立经营证据"
+    },
+    "agm": {
+      "path": "/tmp/ai-chain-p13-20261015/batch49-lt-agm.pdf",
+      "url": "https://ssl4.eir-parts.net/doc/6920/ir_material/286369/00.pdf",
+      "publicationDate": "2026-09-28",
+      "accessDate": "2026-10-16",
+      "sha256": "659ca6fc553461f35ef94b2eefa53128fec13bd18ce706aec7dea59068492ae3",
+      "nature": "发行人/监管原始披露，同发行人不计独立经营证据"
+    },
+    "financialReader": {
+      "url": "https://r.jina.ai/https://ssl4.eir-parts.net/doc/6920/tdnet/2865490/00.pdf",
+      "sha256": "d0dc21b6246320da09d1ca9c907d10c21f636e21b23a0a3ffb3247025b89f288",
+      "path": "/tmp/ai-chain-p14-lasertec-normalization/financial-jina.txt",
+      "accessDate": "2026-10-19"
+    },
+    "agmReader": {
+      "url": "https://r.jina.ai/https://ssl4.eir-parts.net/doc/6920/ir_material/286369/00.pdf",
+      "sha256": "a8361dd3b73794bb198b70fb44401fef45acd62fac99c6ec5b88f87aca6ffd47",
+      "path": "/tmp/ai-chain-p14-lasertec-normalization/agm-jina.txt",
+      "accessDate": "2026-10-19"
+    }
+  },
+  "originalModelsUnchanged": {
+    "tasks/results/p14-besi-conditional-dcf.json": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+    "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+    "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+    "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+    "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+    "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+    "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+    "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431"
+  },
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "hashes": {
+    "tasks/p14_lasertec_normalization.py": "9fb127ad121cdcbdbcffcba413e9e037768d79c0b79b02321378fa7dd9e6fae6",
+    "tasks/test_p14_lasertec_normalization.py": "03774c47c2ab11261acc0b37b19e7ca662429a5882f8bd88c3c93d348fa0a5da",
+    "tasks/p14_besi_normalization.py": "76a293ac7acc892c9019f5b1a947999bf25721671c7a9ac67b36e98cd1c5d809",
+    "tasks/p14_guc_normalization.py": "a99a22cfd81a3b8612c341f445455d38914f67806316e71528af0384fce3fa67",
+    "reviews/2026-10-19-lasertec-maintenance-capital.md": "921fd0ee020721928a853988dc264d2f1122a7417902e9e5f2aef211751ff339",
+    "reviews/2026-10-18-priority-reinvestment-valuation.md": "719ab409bb8dea98c25d6a5dd699fd36a8ee8ca0020bbd9687ca01abc5d4dff7",
+    "companies/6920-T.md": "80200f295fdd1d0e30d03f2889aa94f9b39e5b6642b3cf5be4901e2e8e364fd5",
+    "signals/_weekly-status.md": "e89d5c53a4c17c65b331e86e6f275f75eae0d59523423aada9e127a81a6c7789",
+    "signals/_valuation-readiness.md": "4e5790e6545aa05fb1a3122264430f868d279493d367a31d5470189567024010",
+    "watchlist.md": "6566a92d6e44393cea1386f70fe9eb23f0ef33100337a518ae80ec16139df9fd",
+    "docs/BRIEF.md": "f8cf65662c5c2719983b1780ccaa0b255c8d37b1a36c8c64fee8327d8c7f996b",
+    "docs/PHASE.md": "aa76ff214a5a1b057bb5fd57e665a1396c8d6707f8bbe8dd4bcbfe33c1bf49d1",
+    "docs/NEXT-PHASE.md": "4a61a81e6dbb01e5decdb3b1b8ea4510e5db7d40bfd0b157693f7876cd116abc",
+    "handoff.md": "524e1a1839443042f5676742e4d08d896e0ce7f3787a88d25c29778839e7a9b5",
+    "tasks/results/p14-lasertec-normalization-checks.md": "286e4404658249b1493637075035935bc441245422e6bbda25bad20b1aa81f66"
+  },
+  "evidenceHashes": {
+    "p14-lasertec-normalization-search.json": "4af131b54850690c5b37285a23d5c9eb0357c788ef98adb0453cbe45896eba2a",
+    "p14-lasertec-normalization-source-check.json": "c48d931eb3544a0d17866806fbc9b50be614d7107622f432bf7d7e5a0af6e735",
+    "p14-lasertec-normalization-http.json": "36e5643d6100a54c215c050a5f7700395977a62380fbc97cb53b44cc47e0e338",
+    "p14-lasertec-normalization-layout.json": "a0224801b191eb2ccf61fd25b8d7a422672eec9b04952ad2e7fba4f83dfbac41",
+    "p14-lasertec-normalization.json": "8d573ec5fc7be0013a904aa001e42af7a70eb9905e98535101bdb0a0cc0f52bd"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": "Specific annual cash,maintenance budget and approved effective distribution gaps advanced;no future actual report or calendar refresh claimed.",
+    "2_cards": "9 cards x6 fields verified;product evidence gaps remain explicit.",
+    "3_cashValuation": "Lasertec working profit/investment selected;five priority work bases now established. Cash tax,actual maintenance,award settlement/hedging and other current capital inputs still require calibration;22-company classification retained.",
+    "4_status": "Single weekly source drives homepage/targets/progress/brief;watchlist/company/readiness/phase/next/handoff synchronized. Final9HTTP routes,32table+8text values,66classification/input cells,4viewedlayouts and real search destination verified."
+  },
+  "scopeGuard": "P13 core0/9 and company0/22 remain historical quality indicators,not sole completion gates. Explicit priority financial closure remains incomplete.",
+  "previousGoalTurn": "Progress:GUC source-bound working earnings,unit-revenue investment and customer-funding stress published;CDNS QA/mobile archival completed.",
+  "thisGoalTurn": "Progress:Lasertec annual cash and replacement/WC budget,working earnings,funding mismatch and effective-distribution capital mapping published;outdated current summaries corrected.",
+  "nextAction": "Audit remaining necessary priority tax,award/hedging and post-balance capital inputs by selected methods;close accessible facts before scheduled actual releases;no repeat of closed rows or uncalibrated new growth grids.",
+  "remaining": {
+    "actualOperatingCashTax": null,
+    "actualMaintenance": null,
+    "newFinancingLeaseInvestment": null,
+    "actualCurrentCash": null,
+    "shareAwardSettlementAndDilution": null,
+    "otherCurrentCapital": null,
+    "independentProductCash": null
+  },
+  "browserSession": "p14-lasertec-normalization closed;terminalexit0;original watcher3088 terminalexit0",
+  "searchVerification": {
+    "date": "2026-10-19",
+    "verifiedAt": "2026-10-19T05:19:20.464586+00:00",
+    "query": "股息资本桥",
+    "actualVisibleResultClick": true,
+    "resultTitle": "Lasertec：维护预算与股息资本桥",
+    "visibleResultPosition": 2,
+    "firstResultWas": "Vistra (VST, NYSE)",
+    "destination": "http://127.0.0.1:4322/reviews/2026-10-19-lasertec-maintenance-capital/",
+    "reportTables": 5,
+    "workAssumptionsVisible": true,
+    "actualPaymentUnknownVisible": true,
+    "residualCapitalUnknownVisible": true,
+    "actualMaintenanceUnknownVisible": true,
+    "quotedChineseTitleLimitationNotRetested": true,
+    "rankingNote": "Broad Chinese token matching persists;no ranking repair claimed",
+    "afterFinalBuild": true,
+    "verificationMethod": "Existing own agent-browser Chrome CDP;observed search link centered,hit-tested and actual mouse pressed/released;no direct navigation used",
+    "actualDestination": {
+      "url": "http://127.0.0.1:4322/reviews/2026-10-19-lasertec-maintenance-capital/",
+      "title": "Lasertec：维护预算与股息资本桥",
+      "tables": 5,
+      "workAssumptions": true,
+      "actualPaymentUnknown": true,
+      "residualUnknown": true,
+      "actualMaintenanceUnknown": true
+    },
+    "originalCliAttempt": "Offscreen result at y677 with innerHeight577;CLI ref click did not navigate and URL waiter became unresponsive;kept same browser and verified live state before native-pointer fallback",
+    "browserSessionClosed": true,
+    "originalWaitingSession": "3088 terminalexit0 after actual pointer navigation",
+    "sameBrowserRetainedDuringVerification": true
+  },
+  "originalModelValuesChanged": false,
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false
+}

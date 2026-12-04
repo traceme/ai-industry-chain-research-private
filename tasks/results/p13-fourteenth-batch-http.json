@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "98d78dfc8c9c16527d74a1207b397210db3e16be5f6fab996ce918557de65e3d"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "7cd83b53245649f5ee8aa8cc012a8799ee8b5af65b4f6928417597c3e3ffa079"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十四批更新",
+      "termFound": true,
+      "sha256": "962c336b475f49a08997b3bf563ce708c26e1eb9f4967e4ac70145ecc3591a30"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "5ba1b63c4bfd8bcbf56227695a13d4f3e2d4058b5338ec7f03cd83d9c4b6b1e7"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "7d619e4a6ca7966119f5fcd714631fb6b3cba096882d2b804b616dd44b4c4ee7"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计78行",
+      "termFound": true,
+      "sha256": "bce6aa5ea274532a366231a67c717037aa719f49fc9c5efcd3b9d00e53bb6f7c"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十四批：近线容量",
+      "termFound": true,
+      "sha256": "b0b030f0e28958ecaa9e6b5eaa02f7a922015c0b389f7812f501089729ec8932"
+    },
+    {
+      "route": "/c/C07/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "存储平台调价与现金流",
+      "termFound": true,
+      "sha256": "24ebe2e7fb2678071f50578dcacbfc85c282d475987e9cbd8b04a87b6dd67db4"
+    },
+    {
+      "route": "/c/C08/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "MRDIMM接口物料与合格供给",
+      "termFound": true,
+      "sha256": "aed66c2c3892b48db65dbf1e59033d264770d8c2dcaab4b0b39a1583880e5825"
+    },
+    {
+      "route": "/c/C13/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "玻璃芯基板研究与量产结构",
+      "termFound": true,
+      "sha256": "9d99be17a37c53dcb778142026334cbbaee443ea65b7836aea1dc0717c10791e"
+    },
+    {
+      "route": "/c/C83/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "近线容量出货与现金兑现",
+      "termFound": true,
+      "sha256": "8e6fa43b3e0c43c2987b3c3a354b803801a9aca26c2391f025aa8b7ba7c72c21"
+    }
+  ]
+}

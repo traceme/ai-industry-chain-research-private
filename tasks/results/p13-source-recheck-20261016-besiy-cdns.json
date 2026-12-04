@@ -1,0 +1,81 @@
+{
+  "asOf": "2026-10-16",
+  "kind": "定向来源复查；无新增可验收研究结果",
+  "previousGoalTurnClassification": "no_progress：项目回顾未改变研究状态",
+  "currentResearchOutcome": "no_material_progress",
+  "scope": [
+    "BESIY有效协议查找",
+    "CDNS既有半年租赁附注复读"
+  ],
+  "goalComplete": false,
+  "goalStatus": "active",
+  "wholeGoalBlockedProven": false,
+  "noPublicationChange": true,
+  "findings": [
+    "未取得BESIY现行有效协议；历史申报不得替代现行法律称谓核验。",
+    "CDNS半年原文仍只明确列非流动经营租赁169.159百万美元；没有取得可支持流动部分相减的完整租赁负债总额，不能推算流动金额。",
+    "本次仅定向复查，未证明其他公司与全部公开路径均已穷尽。"
+  ],
+  "nextActionConstraints": [
+    "不把再次读取BNY目录作为新证券身份成果。",
+    "历史BESI申报仅作背景；法律称谓缺口须有现行有效协议或发行人/登记银行明确说明。",
+    "CDNS需新附注或其他原始租赁总额/流动拆分；旧非流动值和年末流动值不能填半年缺口。"
+  ],
+  "sources": [
+    {
+      "url": "https://www.adrbny.com/directory/dr-details/_jcr_content/root/drDetailsComponent.overview.overview.073320103.html",
+      "publicationOrPeriod": "当前目录；未标发布日期",
+      "collected": "2026-10-16",
+      "nature": "一手原始页面或申报；同发行人资料不增加独立来源数",
+      "capture": "/tmp/ai-chain-p13-20261015/batch99-bny-direct.html",
+      "sha256": "1a39d3e57d56650faa9ee50ed4e216420e0c64dc2061ab73a34d2a0319a1239e",
+      "result": "身份和比例已在历史批次核验；Fees中Deposit Agreement是列标题，本次HTML未提供有效协议链接"
+    },
+    {
+      "url": "https://data.sec.gov/submissions/CIK0001003196.json",
+      "publicationOrPeriod": "SEC提交目录快照",
+      "collected": "2026-10-16",
+      "nature": "一手原始页面或申报；同发行人资料不增加独立来源数",
+      "capture": "/tmp/ai-chain-p13-20261015/batch99-besi-submissions.txt",
+      "sha256": "456cc1af830c4bcb29b9d530510f5b8b777804121c34071dd7ece6008e33d0cf",
+      "result": "定位历史申报，不将目录无近期申报推断为公司所有渠道无披露"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1003196/000095013506002099/b59550bie20vf.txt",
+      "publicationOrPeriod": "2006-04-03申报；2005年度",
+      "collected": "2026-10-16",
+      "nature": "一手原始页面或申报；同发行人资料不增加独立来源数",
+      "capture": "/tmp/ai-chain-p13-20261015/batch99-besi-20f.txt",
+      "sha256": "4101e285d2549075989205e10d95e764325d2032597394cc4567264570686fdd",
+      "result": "历史New York Shares与美国转让代理说明，不证明2026有效法律结构"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1003196/000095013506007411/b63418beexv99w1.htm",
+      "publicationOrPeriod": "2006-12-13公告；12-14申报",
+      "collected": "2026-10-16",
+      "nature": "一手原始页面或申报；同发行人资料不增加独立来源数",
+      "capture": "/tmp/ai-chain-p13-20261015/batch99-besi-delist-release.txt",
+      "sha256": "b243b42a6cb5173589afe31e84c69526b412a2809ff271c541d8258afdd2ed99",
+      "result": "退市安排与历史跨市场转让说明，不当当前操作规则"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1003196/000095013507000070/b63473bge15v12g.htm",
+      "publicationOrPeriod": "2007-01-08",
+      "collected": "2026-10-16",
+      "nature": "一手原始页面或申报；同发行人资料不增加独立来源数",
+      "capture": "/tmp/ai-chain-p13-20261015/batch99-besi-15.txt",
+      "sha256": "0958c1beae51e4b59b762c3eab58c9a6c89288e754ebcd695a97ea1e625d6c4e",
+      "result": "Form15所列证券Ordinary Shares；不证明现行BESIY协议或当前豁免资格"
+    }
+  ],
+  "baselineManifest": {
+    "path": "tasks/results/p13-ninety-eighth-batch-final-build.json",
+    "filesChecked": 21,
+    "mismatches": []
+  },
+  "localReview": {
+    "path": "/tmp/ai-chain-p13-20261015/batch76-cdns-q2-reader.txt",
+    "originalUrl": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+    "newInternetObservation": false
+  }
+}

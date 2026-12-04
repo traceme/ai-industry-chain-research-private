@@ -1,0 +1,206 @@
+{
+  "date": "2026-10-24",
+  "baseCommit": "6c97dd04d7af77f8c31f99819c5a17ad70a98e35",
+  "scope": "顺序执行五项后的交付质量验收；研究执行、技术通过与产业事实达标分列。",
+  "overallObjectiveSatisfied": false,
+  "requirements": [
+    {
+      "step": 1,
+      "execution": "当前公开披露、六家日程及Childress融资条件补核完成",
+      "objectiveSatisfied": false,
+      "evidence": "priority-2026-10-24-step1-evidence.json",
+      "remaining": "未来正式财报；H2—4设备/接口/客户接受、同批现金及独立延期原因"
+    },
+    {
+      "step": 2,
+      "execution": "两产品竞争路径、工况边界及五字段缺项复核完成",
+      "objectiveSatisfied": false,
+      "evidence": "priority-2026-10-24-step2-evidence.json",
+      "remaining": "各产品具名资格、合格产出、复购净价、同站替换与产品现金"
+    },
+    {
+      "step": 3,
+      "execution": "两起事件日期/损失图页及规则状态复核完成",
+      "objectiveSatisfied": false,
+      "evidence": "priority-2026-10-24-step3-evidence.json",
+      "remaining": "正式事件ID、站址、POI波形、控制版本、根因及整改复测"
+    },
+    {
+      "step": 4,
+      "execution": "26份版本/范围/缺项/结论已明确，8份文字整改完成，C32/C37阶段v3复审完成",
+      "objectiveSatisfied": false,
+      "evidence": "priority-2026-10-24-step4-evidence.json",
+      "remaining": "原阶段确认及产品资格/净价/现金等产业保留项；26份均有保留"
+    },
+    {
+      "step": 5,
+      "execution": "307项处置、十面板、七触发完成",
+      "objectiveSatisfied": true,
+      "evidence": "priority-2026-10-24-step5-evidence.json",
+      "remaining": "后续观察窗口继续更新，现有未知未补成事实"
+    }
+  ],
+  "qualityGates": {
+    "research": {
+      "report": "priority-2026-10-24-research-acceptance.json",
+      "checks": 24,
+      "passed": true
+    },
+    "unitTests": {
+      "command": "cd site && npm test",
+      "total": 156,
+      "passed": 156,
+      "failed": 0,
+      "log": "artifacts/acceptance-2026-10-24/unit-tests.txt"
+    },
+    "build": {
+      "command": "cd site && npm run build",
+      "pageTests": 51,
+      "passed": 51,
+      "indexedPages": 238,
+      "status": "passed, including final documentation rebuild",
+      "log": "artifacts/acceptance-2026-10-24/build-final.txt"
+    },
+    "t3": {
+      "command": "cd site && node --experimental-strip-types scripts/check-t3.mjs",
+      "passed": true
+    },
+    "browser": {
+      "report": "priority-2026-10-24-browser-acceptance.json",
+      "routeViewportThemeCases": 28,
+      "nativeThemeSwitch": true,
+      "searchAndResultClick": true,
+      "frameworkEndReachable": true,
+      "passed": true
+    },
+    "http": {
+      "server": "http://172.16.22.239:4322",
+      "checks": [
+        {
+          "route": "/",
+          "http": 200,
+          "sha256": "7c44d0552a7b9fa22dae9da717fe1f15097f518225a75f0530ee009ed95f37b9",
+          "matchesFinalBuild": true,
+          "bytes": 215923
+        },
+        {
+          "route": "/framework/",
+          "http": 200,
+          "sha256": "857d5b599f9fd3744b00cb86835557602daaf6a7886a8dce218be432cea78bfa",
+          "matchesFinalBuild": true,
+          "bytes": 17747
+        },
+        {
+          "route": "/panel/",
+          "http": 200,
+          "sha256": "6acfa954112615efecdb99be401ab063011c317c61e8e915f78fa38eae72a01f",
+          "matchesFinalBuild": true,
+          "bytes": 979666
+        },
+        {
+          "route": "/progress/",
+          "http": 200,
+          "sha256": "a1403d67afef1cea4297776c181046a25267be5a7098fd068376de97b3a2c343",
+          "matchesFinalBuild": true,
+          "bytes": 113973
+        },
+        {
+          "route": "/c/C32/",
+          "http": 200,
+          "sha256": "d2907cfb512cadf8647906a1b3738cd61b53fb81ea864a8927bc947a33cbc83c",
+          "matchesFinalBuild": true,
+          "bytes": 67125
+        },
+        {
+          "route": "/c/C37/",
+          "http": 200,
+          "sha256": "36ba2e12bada13eb7eb4d58deb8e392b262256aff4c3d322301ff7f8998ef901",
+          "matchesFinalBuild": true,
+          "bytes": 42889
+        },
+        {
+          "route": "/signals/2026-10-24-scan-a/",
+          "http": 200,
+          "sha256": "8122e7cdf2caf9ed79229ad13ae38107a2da0fcc28687abbb2df4baa93773914",
+          "matchesFinalBuild": true,
+          "bytes": 115207
+        },
+        {
+          "route": "/signals/2026-10-24-scan-b/",
+          "http": 200,
+          "sha256": "5136a5fd7eeb73c9ce455de73340362be39282eeae8c0159ca2c8c449e8cc705",
+          "matchesFinalBuild": true,
+          "bytes": 47536
+        },
+        {
+          "route": "/reviews/2026-10-24-priority-execution-review/",
+          "http": 200,
+          "sha256": "cf2c91d80e2b4e52f5a7b99e82449840bb2aab7b2c50c4b2a8d013856295a043",
+          "matchesFinalBuild": true,
+          "bytes": 11025
+        },
+        {
+          "route": "/reviews/2026-10-24-scan-source-findings/",
+          "http": 200,
+          "sha256": "6a8ba8f6d7130229766d3137b8cb8c97f350321e11dabded5d0e389435c83905",
+          "matchesFinalBuild": true,
+          "bytes": 15189
+        },
+        {
+          "route": "/reviews/2026-10-24-earnings-childress-evidence-followup/",
+          "http": 200,
+          "sha256": "4d0a0cea0fc48d20a1777f37c3c9574b0bbed430ac4345d4a70b6dc31fb65f6a",
+          "matchesFinalBuild": true,
+          "bytes": 12260
+        },
+        {
+          "route": "/reviews/2026-10-24-product-qualification-economics-review/",
+          "http": 200,
+          "sha256": "2fc491ecea70c5ce3584668f06588455facbfed9c7dd0fe54cb2a42e121cbd84",
+          "matchesFinalBuild": true,
+          "bytes": 12250
+        },
+        {
+          "route": "/reviews/2026-10-24-ercot-event-identity-review/",
+          "http": 200,
+          "sha256": "7101926896713f8c5dacf3b59fa5d7361ceb193b6bc3aa9887578e30684d9ea2",
+          "matchesFinalBuild": true,
+          "bytes": 10880
+        },
+        {
+          "route": "/reviews/2026-10-24-c32-c37-stage-evidence-review/",
+          "http": 200,
+          "sha256": "0037db60e8458edc83733d8cc8a532e60a43429be3e4d622b879eaa0027983ea",
+          "matchesFinalBuild": true,
+          "bytes": 15061
+        },
+        {
+          "route": "/search/",
+          "http": 200,
+          "sha256": "debfe7ee279b495dabb5cbe4eb89b33a881c8781da5423777340ed98909eadb9",
+          "matchesFinalBuild": true,
+          "bytes": 4356
+        }
+      ],
+      "passed": true
+    },
+    "diffCheck": {
+      "passed": true,
+      "scope": "代码、研究Markdown和结构化记录；排除原样归档的网页响应与运行日志。",
+      "preservedWhitespace": "原件与工具日志自带行尾空白，不修改源字节或更新哈希来通过风格检查。"
+    }
+  },
+  "limitations": [
+    "同一代理执行、复审和验收，非独立第三方审计",
+    "未声称307新读数、全部历史来源重抓或全站逐页目视",
+    "部分来源仅搜索/代理文本；可用性在逐源记录明确",
+    "技术验收不证明核心产业缺项已经成立"
+  ],
+  "publication": {
+    "repository": "traceme/ai-industry-chain-research",
+    "visibilityVerified": "PRIVATE",
+    "branch": "main",
+    "verification": "提交与同步状态以Git HEAD和origin/main实际核对为准；本文件不自证上传。"
+  },
+  "deliveryQualityAccepted": true
+}

@@ -1,0 +1,11 @@
+---
+import { loadKnowledgeBase } from '../lib/load';
+import type { KnowledgeBase } from '../lib/kb';
+interface Props { kb?: Pick<KnowledgeBase, 'glossary'> }
+const kb = Astro.props.kb ?? loadKnowledgeBase();
+const terms = kb.glossary ?? [];
+---
+<details class="glossary">
+  <summary>术语 <span class="source-note">{terms.length ? `${terms.length} 条 · 展开查看` : '术语表未填'}</span></summary>
+  {terms.length ? <dl>{terms.map(({ term, explanation }) => <div><dt>{term}</dt><dd>{explanation}</dd></div>)}</dl> : <p>术语表未填</p>}
+</details>

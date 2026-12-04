@@ -1,0 +1,896 @@
+{
+  "asOf": "2026-10-16",
+  "scope": [
+    "C57-1",
+    "C57-2",
+    "C57-6",
+    "C58-1",
+    "C53-1"
+  ],
+  "sources": [
+    {
+      "key": "nautilus-lead",
+      "url": "https://nautilusdt.com/in-the-news/all-news/blog/speed-without-sacrifice-how-nautilus-achieves-12-week-cdu-deliveries/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-lead.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6ea7c043405cef0aa11ebdccbb5581f75e18b2d35ac808cde4669607194a96a9",
+      "bytes": 16979,
+      "publicationDate": "2025-10-14",
+      "reportPeriod": "历史首台交付周数；不是2026年新报价",
+      "claimNature": "公司交期主张",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "nautilus-rcd-original",
+      "url": "https://nautilusdt.com/wp-content/uploads/EcoCore_RCD_ProductDataSheet_091826-3.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-rcd-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1e3321098d6edbb61bffb75f392eeb103fdc4d33b1d968b1b318d7d841a073e2",
+      "bytes": 795425,
+      "publicationDate": null,
+      "reportPeriod": "2026版权产品表；PDF物理第1页，未标正式发布日期",
+      "claimNature": "厂商规格，不是客户验收",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "nautilus-fcd-original",
+      "url": "https://nautilusdt.com/wp-content/uploads/FCD_DataSheet_091026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-fcd-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a6da33f1652719c5ebd00c55acf30a280d6f11dab24dd0676da7315a8628c7c0",
+      "bytes": 997772,
+      "publicationDate": null,
+      "reportPeriod": "2026版权产品表；PDF物理第1页，页内标2；未标正式发布日期",
+      "claimNature": "厂商规格，不是客户验收",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "coolit-25",
+      "url": "https://www.coolitsystems.com/resources/news/coolit-25-years-liquid-cooling/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-coolit-25.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "8591e5eeaa9a7172a42d2302e81689e91521c476ad4f3f49eed161d7625801de",
+      "bytes": 5250,
+      "publicationDate": "2026-02-25",
+      "reportPeriod": "截至公告时月产数量级及2026扩产计划",
+      "claimNature": "公司生产主张/计划",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "vertiv-factories",
+      "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Expands-Global-Manufacturing-Capacity-for-AI-Ready-Data-Center-Cooling-Solutions/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-vertiv-factories.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "49bab962db12395a01dce8446d5c2b725e3aefb8a35aa0adc5cb7ac956f520cb",
+      "bytes": 5161,
+      "publicationDate": "2026-07-21",
+      "reportPeriod": "Tognana区域冷水机产能，2026末/2027初计划",
+      "claimNature": "公司扩产计划",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "vertiv-q2",
+      "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Second-Quarter-2026-with-Diluted-EPS-Growth-of-53-Adjusted-Diluted-EPS-Growth-of-60-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-vertiv-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "481c07c609a73a089a68599de4e5faaf9419b820e8fcbcbfbbe0e31f38fb2af6",
+      "bytes": 40696,
+      "publicationDate": "2026-07-29",
+      "reportPeriod": "2026Q2集团销售",
+      "claimNature": "集团实绩，非液冷独立收入",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "vertiv-news",
+      "url": "https://investors.vertiv.com/news/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-vertiv-news.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "e83484ae56899aed21a61ed1511c240400055491d0735fa5b0e484a066ca6d00",
+      "bytes": 89684,
+      "publicationDate": null,
+      "reportPeriod": "访问时公告索引，仅用于确认两份公告日期",
+      "claimNature": "同发行人日期索引",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "delta-zh",
+      "url": "https://www.deltaww.com/zh-TW/products/data-center",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-zh.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "40d261251f4744826f3ed6868029c92b2d42aee326d45adc9dfa04ea20091d63",
+      "bytes": 25462,
+      "publicationDate": null,
+      "reportPeriod": "栏目内3月17/27日、10月2/15日独立文章各按原日期",
+      "claimNature": "公司展示、出货主张、未来量产计划；不能混为同次发布",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "delta-us",
+      "url": "https://www.delta-americas.com/en-US/news/40160",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-us.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ca9475159dfd3a72a3e0348379edb5eae91a4a8af7db7dffc59773d9276dd1f6",
+      "bytes": 58985,
+      "publicationDate": "2026-04-20",
+      "reportPeriod": "北美DPM Gen-2与UZR3/UZR3-S规格",
+      "claimNature": "公司规格及认证主张，未独立查证证书",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "coolit-manufacturing",
+      "url": "https://www.coolitsystems.com/manufacturing/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-coolit-manufacturing.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "003ed953ef34de184e40f6e82dffacf10ffd2e462ab12eb09ceb7616e906bac7",
+      "bytes": 12332,
+      "publicationDate": null,
+      "reportPeriod": "访问时制造流程页，无更新日",
+      "claimNature": "厂商生产质量流程说明",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "trendforce-liquid",
+      "url": "https://www.trendforce.com/presscenter/news/20260817-13183.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-trendforce-liquid.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c08af5c8943722f94b405fc291894301a3371077334aa8448b41c6867f3132e5",
+      "bytes": 4591,
+      "publicationDate": "2026-08-17",
+      "reportPeriod": "2025估计及2026/2027预测，AI芯片/服务器分母分开",
+      "claimNature": "行业机构公开研究摘要，非一手供应商实绩",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "urenco-fy",
+      "url": "https://www.urenco.com/news/global/2026/full-year-2025-audited-results",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-fy.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "7419f5c82d10d650ba6724e72d840ca6600e819f38da11aa0828eb92ccf0b7ca",
+      "bytes": 6519,
+      "publicationDate": "2026-03-12",
+      "reportPeriod": "2025年度集团结果与扩产",
+      "claimNature": "公司全年实绩/计划",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "urenco-h1-original",
+      "url": "https://www.urenco.com/cdn/uploads/supporting-files/Urenco_Interim_Report_2026_120826.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-h1-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "88e48075f0260980426929299246010707d0dd88afe0778759421907eee2e581",
+      "bytes": 693064,
+      "publicationDate": "2026-08-12",
+      "reportPeriod": "2026H1/2025H1/2025全年；半年报原PDF",
+      "claimNature": "集团财报及管理层归因；税前税后现金分开",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "centrus-fy",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-fy.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "4d1bfcb0bcf7e6c06c19c5253b9c985d88719ec8537d2710fad20833bb068f58",
+      "bytes": 585348,
+      "publicationDate": "2026-02-11",
+      "reportPeriod": "2025年度SWU量价与实物对价",
+      "claimNature": "SEC原始申报，不是SEC背书",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "centrus-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/leu-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-10q.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "890f5b4965ac161b44310fd41d6a4652cc0bfdcd9a7b8d1e33ecacefe92e12b1",
+      "bytes": 197274,
+      "publicationDate": "2026-08-06",
+      "reportPeriod": "2026Q2/H1及2025同期间；签署日8月6日",
+      "claimNature": "SEC原始申报；与8月5日业绩公告分开",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "centrus-q2-ir",
+      "url": "https://centrusenergy.gcs-web.com/node/21021",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-q2-ir.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "742cfd4c84bdd8b655e76e2092ae7b97948e1c60866f4d12586fdb45c9a7d2b5",
+      "bytes": 27136,
+      "publicationDate": "2026-08-05",
+      "reportPeriod": "2026Q2/H1业绩公告",
+      "claimNature": "同发行人财报摘要",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "centrus-x-agreement",
+      "url": "https://www.centrusenergy.com/news/centrus-energy-signs-leu-and-haleu-supply-agreement-with-x-energy/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-x-agreement.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c807993411cc66aa88f4eb0abd47b8394b6210b04dd260644c3c7e91513335fd",
+      "bytes": 7361,
+      "publicationDate": "2026-08-06",
+      "reportPeriod": "正文公告日期；网页Published Time为8月10日",
+      "claimNature": "已签正式供货合同含预付款条款，非到账/交付",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "centrus-radiant",
+      "url": "https://investors.centrusenergy.com/news-releases/news-release-details/centrus-and-radiant-announce-long-term-partnership-domestic",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-radiant.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "44de1a10bb5f2883c31c7bbb1dcc186417f1fcb2ed0170cda9aad18672fed040",
+      "bytes": 9127,
+      "publicationDate": "2026-09-09",
+      "reportPeriod": "HALEU多年合同，计划本十年末前交付",
+      "claimNature": "联合公告；非独立验收",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "centrus-antares",
+      "url": "https://investors.centrusenergy.com/news-releases/news-release-details/centrus-and-antares-sign-multi-year-haleu-supply-contract",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-antares.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2ba20603c6ef463155e6f0d9df0aa19c67028562ae9ab6c900e89fcf3a64fba0",
+      "bytes": 8732,
+      "publicationDate": "2026-09-17",
+      "reportPeriod": "HALEU多年合同，计划本十年末前交付",
+      "claimNature": "联合公告；非独立验收",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    },
+    {
+      "key": "centrus-latest",
+      "url": "https://investors.centrusenergy.com/news-releases",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-latest.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "21f439036e16e4eb634cc80a18c45ef66ac36f95ab33cabd431792a6ee360f08",
+      "bytes": 3315,
+      "publicationDate": null,
+      "reportPeriod": "访问时IR新闻索引；最新列至9月17日",
+      "claimNature": "检索范围记录，不能证明没有其他公告",
+      "independence": "原始发布方；同发行人、联合公告及转述不增加独立客户验收证据"
+    }
+  ],
+  "sourceDocumentCount": 20,
+  "attempts": [
+    {
+      "key": "nautilus-cdu",
+      "url": "https://nautilusdt.com/tag/cdu/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-cdu.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b6d429e3a60e20c3db7bc5a3a5394e52f59f183ad1a3f577d140706206c39e76",
+      "bytes": 14283,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "nautilus-lead",
+      "url": "https://nautilusdt.com/in-the-news/all-news/blog/speed-without-sacrifice-how-nautilus-achieves-12-week-cdu-deliveries/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-lead.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6ea7c043405cef0aa11ebdccbb5581f75e18b2d35ac808cde4669607194a96a9",
+      "bytes": 16979,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "coolit-25",
+      "url": "https://www.coolitsystems.com/resources/news/coolit-25-years-liquid-cooling/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-coolit-25.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "8591e5eeaa9a7172a42d2302e81689e91521c476ad4f3f49eed161d7625801de",
+      "bytes": 5250,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "vertiv-news",
+      "url": "https://investors.vertiv.com/news/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-vertiv-news.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "e83484ae56899aed21a61ed1511c240400055491d0735fa5b0e484a066ca6d00",
+      "bytes": 89684,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "trendforce-liquid",
+      "url": "https://www.trendforce.com/presscenter/news/20260817-13183.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-trendforce-liquid.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c08af5c8943722f94b405fc291894301a3371077334aa8448b41c6867f3132e5",
+      "bytes": 4591,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "delta-data",
+      "url": "https://www.deltaww.com/en-US/products/data-center",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-data.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "aa520871a60b3de2d12cc6c39e3d3f3e7b2dd7d1b5c449b9f4881a1d6b58baf1",
+      "bytes": 29055,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "urenco-fy",
+      "url": "https://www.urenco.com/news/global/2026/full-year-2025-audited-results",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-fy.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "7419f5c82d10d650ba6724e72d840ca6600e819f38da11aa0828eb92ccf0b7ca",
+      "bytes": 6519,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "urenco-h1",
+      "url": "https://www.urenco.com/news/global/2026/half-year-2026-unaudited-financial-results",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-h1.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "148f707c45eb0a4c0222bed1c576a24d5489571b12dd05f6a61efba89940c912",
+      "bytes": 7286,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "centrus-fy",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026007117/leu-20251231.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-fy.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "4d1bfcb0bcf7e6c06c19c5253b9c985d88719ec8537d2710fad20833bb068f58",
+      "bytes": 585348,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "vertiv-q2",
+      "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Second-Quarter-2026-with-Diluted-EPS-Growth-of-53-Adjusted-Diluted-EPS-Growth-of-60-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-vertiv-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "481c07c609a73a089a68599de4e5faaf9419b820e8fcbcbfbbe0e31f38fb2af6",
+      "bytes": 40696,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "vertiv-factories",
+      "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Expands-Global-Manufacturing-Capacity-for-AI-Ready-Data-Center-Cooling-Solutions/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-vertiv-factories.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "49bab962db12395a01dce8446d5c2b725e3aefb8a35aa0adc5cb7ac956f520cb",
+      "bytes": 5161,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "coolit-manufacturing",
+      "url": "https://www.coolitsystems.com/manufacturing/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-coolit-manufacturing.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "003ed953ef34de184e40f6e82dffacf10ffd2e462ab12eb09ceb7616e906bac7",
+      "bytes": 12332,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "delta-gtc",
+      "url": "https://landing.deltaww.com/en-US/solutions/Datacenter-Solutions/containerized-data-center",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-gtc.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0c94357eb6adcf2ddf8ab03fa8f37d66826f61c70d6f23dcab990e89f5b55f86",
+      "bytes": 13106,
+      "contentAssessment": "redirected generic solution page; cached 20kW/15s snippets not adopted"
+    },
+    {
+      "key": "delta-zh",
+      "url": "https://www.deltaww.com/zh-TW/products/data-center",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-zh.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "40d261251f4744826f3ed6868029c92b2d42aee326d45adc9dfa04ea20091d63",
+      "bytes": 25462,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "centrus-q2",
+      "url": "https://www.centrusenergy.com/news/centrus-reports-second-quarter-2026-results/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0f5e0bb905c9742d726a4a9f8377f85a39a3a1c8162900bd6de8f2bb7ddf9b50",
+      "bytes": 9502,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "centrus-x",
+      "url": "https://www.centrusenergy.com/news/category/news-releases/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-x.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6ae8578e9d75912f52ef1f2d7d7906c25d3472a4c6fe0565ae736be2b49cb793",
+      "bytes": 15966,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "centrus-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1065059/000162828026053863/leu-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-10q.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "890f5b4965ac161b44310fd41d6a4652cc0bfdcd9a7b8d1e33ecacefe92e12b1",
+      "bytes": 197274,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "urenco-h1-original",
+      "url": "https://www.urenco.com/cdn/uploads/supporting-files/Urenco_Interim_Report_2026_120826.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-h1-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "88e48075f0260980426929299246010707d0dd88afe0778759421907eee2e581",
+      "bytes": 693064,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "delta-ups-original",
+      "url": "https://www.deltapowersolutions.com/media/download/Brochure_UPS_DPM-Gen2_en_EMAKCG-09-JYr.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-ups-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "status": "failed",
+      "error": "HTTP Error 404: Not Found",
+      "contentAssessment": "404; no PDF specifications adopted"
+    },
+    {
+      "key": "delta-us",
+      "url": "https://www.delta-americas.com/en-US/news/40160",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-us.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ca9475159dfd3a72a3e0348379edb5eae91a4a8af7db7dffc59773d9276dd1f6",
+      "bytes": 58985,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "centrus-q2-ir",
+      "url": "https://centrusenergy.gcs-web.com/node/21021",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-q2-ir.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "742cfd4c84bdd8b655e76e2092ae7b97948e1c60866f4d12586fdb45c9a7d2b5",
+      "bytes": 27136,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "nautilus-rcd",
+      "url": "https://nautilusdt.com/ecocore-rcd/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-rcd.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "222184e8d34a2d9186e8df5e7d5f9cc7d254e5d3755e63cad8c54d8bb5e8bcd6",
+      "bytes": 17025,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "nautilus-fcd",
+      "url": "https://nautilusdt.com/ecocore-fcd/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-fcd.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "4e7ac9a94390120b3149bfe46846002b6bcbda89d20c1d0d65b1dbd2f4df1d4a",
+      "bytes": 19191,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "nautilus-rcd-original",
+      "url": "https://nautilusdt.com/wp-content/uploads/EcoCore_RCD_ProductDataSheet_091826-3.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-rcd-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1e3321098d6edbb61bffb75f392eeb103fdc4d33b1d968b1b318d7d841a073e2",
+      "bytes": 795425,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "nautilus-fcd-original",
+      "url": "https://nautilusdt.com/wp-content/uploads/FCD_DataSheet_091026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-nautilus-fcd-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a6da33f1652719c5ebd00c55acf30a280d6f11dab24dd0676da7315a8628c7c0",
+      "bytes": 997772,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "delta-computex",
+      "url": "https://www.deltaww.com/en-US/press/39729",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-computex.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0431663ba2253eb9a2323f0381235085078098925f5850375a03e0e60121f981",
+      "bytes": 9092,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "delta-gocool",
+      "url": "https://www.deltaww.com/en-US/company/insights-stories/stories/gocool-3mw-cdu-now-shipping-powering-the-next-generation-of-ai-data-centers",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-gocool.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b2807c6a4613483b67af454ad88d372a2478e9ee5636b783427c78382ad09ea5",
+      "bytes": 9438,
+      "contentAssessment": "not used as evidence; supplemental/navigation/body unavailable"
+    },
+    {
+      "key": "delta-cap",
+      "url": "https://www.deltaww.com/en-US/press/39632",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-delta-cap.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "d415ea0c246207501781b1053fe9b70aaf00ee191adf4c37fb6217e7b796b57b",
+      "bytes": 9541,
+      "contentAssessment": "candidate URL not substantiated; no claims adopted"
+    },
+    {
+      "key": "centrus-x-agreement",
+      "url": "https://www.centrusenergy.com/news/centrus-energy-signs-leu-and-haleu-supply-agreement-with-x-energy/",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-x-agreement.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c807993411cc66aa88f4eb0abd47b8394b6210b04dd260644c3c7e91513335fd",
+      "bytes": 7361,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "centrus-antares",
+      "url": "https://investors.centrusenergy.com/news-releases/news-release-details/centrus-and-antares-sign-multi-year-haleu-supply-contract",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-antares.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2ba20603c6ef463155e6f0d9df0aa19c67028562ae9ab6c900e89fcf3a64fba0",
+      "bytes": 8732,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "centrus-radiant",
+      "url": "https://investors.centrusenergy.com/news-releases/news-release-details/centrus-and-radiant-announce-long-term-partnership-domestic",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-radiant.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "44de1a10bb5f2883c31c7bbb1dcc186417f1fcb2ed0170cda9aad18672fed040",
+      "bytes": 9127,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "centrus-latest",
+      "url": "https://investors.centrusenergy.com/news-releases",
+      "path": "/tmp/ai-chain-p13-20261015/batch24-centrus-latest.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "21f439036e16e4eb634cc80a18c45ef66ac36f95ab33cabd431792a6ee360f08",
+      "bytes": 3315,
+      "contentAssessment": "used with explicit scope limits"
+    }
+  ],
+  "updates": {
+    "C57-1": {
+      "reading": "【事实/规格及历史主张】Nautilus RCD最高3900kW/ATD3°C；FCD额定双泵3200kW/3°C、单泵2100kW/2°C，不能拼标题4.1MW与2°C。旧12—16周为2025-10-14首次接洽至首台主张；当前同型号/温度/数量/地区报价缺，见C57",
+      "date": "交期2025-10-14；产品PDF未标发布日期，读取2026-10-16",
+      "review": "型号/工况与历史交期已核；当前同规格净价交期缺",
+      "status": "部分读数"
+    },
+    "C57-2": {
+      "reading": "【事实/公司主张及计划】CoolIT2-25每月数百CDU/数千歧管/数万冷板液路，非精确季度销量；台达3-27 GoCool称出货、10-15 Deschutes计划2027Q1量产；Vertiv Tognana为区域chiller扩产计划，非CDU已翻倍。客户合格季度台数仍缺，见C57",
+      "date": "2026-02-25/03-27/07-21/10-15；核验10-16",
+      "review": "生产/展示/未来量产分列；同型号季度合格出货缺",
+      "status": "部分读数"
+    },
+    "C57-6": {
+      "reading": "【共识/预测】TrendForce8-17 AI芯片液冷2025约33%、2026预测53%、2027近60%；Google>80%分母为AI服务器。Vertiv Q2集团销售3274百万USD不能替液冷专属收入，完整预测修订/季度兑现缺，由有读数改部分，见C57",
+      "date": "预测2026-08-17；财报07-29（Q2）；核验10-16",
+      "review": "预测分母及集团收入边界已核；液冷独立兑现与修订链缺",
+      "status": "部分读数"
+    },
+    "C58-1": {
+      "reading": "【事实/厂商规格】台达北美DPM Gen-2 UPS250—2500kVA/415V或480V；BBU每架80kW、系统480kW，与电容缓冲分开。UZR3认证仅公司主张；持续时间/寿命/净价/交期及电容功率缺。旧入口重定向及PDF404，不采用缓存20kW/15秒，见C58",
+      "date": "2026-03-17/04-20/10-02；核验10-16",
+      "review": "UPS/BBU/缓冲拆分已核；时长寿命净价交期缺",
+      "status": "部分读数"
+    },
+    "C53-1": {
+      "reading": "【事实/实绩及合同】Urenco三连续半年净OCF334.8/583.9/166.8百万EUR，H2差额；Centrus Q2SWU销量−23%/均价+3%/单位成本+13%，LEU增长含铀销售，H1 OCF−16.7百万USD。X-energy/Radiant/Antares正式合同预付款条款不当已到账；同客户同规格续约净价缺，见C53",
+      "date": "Urenco2026-03-12/08-12；Centrus02-11/08-05/08-06/09-09/09-17；核验10-16",
+      "review": "两家公司量价/现金及供给节点已核；固定规格净价与交付回款缺",
+      "status": "部分读数"
+    }
+  },
+  "preservedFields": {
+    "constraints/C57-liquid-cooling.md": {
+      "阶段": "| 阶段 | 【推断】S2；标注日期2026-10-09。保留登记阶段：需求放量、供货约束与重估有证据；扩产触发S3观察，但缺少同口径估值历史分位；缺少价格、交期持续回落证据，未标S4。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：申菱披露的液冷相关供应链、中国及其境外客户（国别、型号未披露），不外推全部CDU、冷板、快接头与冷却液；日期：2026-10-09；依据：「机制：为什么卡」的供应链紧张表述，且「供给响应与距缓解时间」注明主流部件同规格交期与冷却液缺口未核实。 |",
+      "优势状态": "| 优势状态 | 【推断】验证中；租金来源：认证、交付权；范围：高密度平台合格液路、境内外数据中心客户（逐国及逐型号未核实）；日期：2026-10-09；依据：「机制：为什么卡」的可靠性验证支持壁垒，但「投资结论」的混合业务毛利下降与液冷利润拆分缺失使超额租金仍待验证。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【推断】【假设】3/5；认证、漏液责任与服务网络支撑粘性，标准接口、多供应商和客户集中采购限制提价。 |",
+      "对象属性": "| 对象属性 | 【推断】主：物理短缺——「机制：为什么卡」记载申菱供应链紧张并与境内外客户沟通产能安排，证据仅覆盖其披露范围；次：技术-生态收费权——同节的整套液路验证及「技术替代风险」的接口标准化反证，说明收费权取决于认证与切换成本。 |"
+    },
+    "constraints/C58-ups-bbu.md": {
+      "阶段": "| 阶段 | S1 到 S2（假设），2026-10-09；配电与集成系统扩容已有披露，机架 BBU 的独立供需紧缺证据仍不足 |",
+      "供需状态": "| 供需状态 | 未证实；范围：数据中心 UPS、配电及机架 BBU，按规格、地区和认证客户分别核实，北美集成设施扩容不能外推至全部产品；2026-10-09；据「机制：为什么卡」及「领先指标」，组合扩容和厂房面积不代表单项有效产能，独立 BBU 交期及客户资格未核实。 |",
+      "优势状态": "| 优势状态 | 验证中；潜在租金来源：短缺、认证；2026-10-09；据「机制：为什么卡」及「投资结论」，系统测试与可靠性认证可能形成壁垒，但谁掌握客户认证、系统定价及实际利润尚待验证。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 简档阶段未填，升级为 A 级时补 |",
+      "对象属性": "| 对象属性 | 主：物理短缺。【推断】据「机制：为什么卡」，备电切换与瞬态负载响应所需的认证、功率电子和系统测试可能限制合格供给，但 UPS 与机架 BBU 须分层验证。 |"
+    },
+    "constraints/C53-nuclear-fuel.md": {
+      "阶段": "| 阶段 | S1（假设，2026-10-10；沿用登记表）：实现价格与续约出现核心证据，供需仍未证实 |",
+      "供需状态": "| 供需状态 | 未证实；2026-10-10；范围：指定客户、交付地与期限的浓缩服务；铀矿、转化与 HALEU 不互证 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-10；租金来源：认证及长期客户关系候选；净价持续性、成本和现金回报尚待拆分 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 简档阶段未填，升级为 A 级时补 |",
+      "对象属性": "| 对象属性 | 主：技术-生态收费权——Urenco 披露已实现价格提高与既有客户合同延续（来源：https://www.urenco.com/news/global/2026/full-year-2025-audited-results，2026-03-12）；次：物理短缺【假设】——长周期供给可能约束指定交付，但同服务可交付余量未核实（推断） |"
+    }
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5"
+  },
+  "counts": {
+    "有读数": 49,
+    "部分读数": 205,
+    "本周未取": 50,
+    "季度待发布": 3
+  },
+  "summary": "第二十四批补液冷型号/工况与合格出货边界、UPS/BBU/缓冲拆分、核燃料量价/现金与正式合同；五行应取人工复核回写。累计144行（应取133、主动补核11），234项应取仍101项待审；当前49有读数/205部分/50未取/3待发布。",
+  "manualReview": {
+    "total": 144,
+    "due": 133,
+    "extra": 11,
+    "pending": 101
+  },
+  "calculations": {
+    "urencoSeries": [
+      {
+        "period": "2025H1",
+        "revenue": 830.4,
+        "cashGenerated": 384.1,
+        "taxPaid": 49.3,
+        "netOCF": 334.8,
+        "ppe": 209.0,
+        "intangibles": 15.9,
+        "interestPaid": 8.1,
+        "derived": false,
+        "cashCapex": 224.9,
+        "netOCFLessCashCapex": 109.9
+      },
+      {
+        "period": "2025H2",
+        "revenue": 1265.8,
+        "cashGenerated": 663.3,
+        "taxPaid": 79.4,
+        "netOCF": 583.9,
+        "ppe": 326.9,
+        "intangibles": 59.4,
+        "interestPaid": 17.1,
+        "derived": true,
+        "cashCapex": 386.3,
+        "netOCFLessCashCapex": 197.6
+      },
+      {
+        "period": "2026H1",
+        "revenue": 645.4,
+        "cashGenerated": 220.4,
+        "taxPaid": 53.6,
+        "netOCF": 166.8,
+        "ppe": 244.1,
+        "intangibles": 15.1,
+        "interestPaid": 39.6,
+        "derived": false,
+        "cashCapex": 259.2,
+        "netOCFLessCashCapex": -92.4
+      }
+    ],
+    "urencoUnits": "EURmillion",
+    "urencoFY2025": {
+      "revenue": 2096.2,
+      "cashGenerated": 1047.4,
+      "taxPaid": 128.7,
+      "netOCF": 918.7,
+      "ppe": 535.9,
+      "intangibles": 75.3,
+      "interestPaid": 25.2
+    },
+    "centrusRows": [
+      {
+        "period": "2026Q2",
+        "swu": 100.0,
+        "uranium": 53.4,
+        "leu": 153.4,
+        "volumeYoY": -23,
+        "priceYoY": 3,
+        "costYoY": 13
+      },
+      {
+        "period": "2026H1",
+        "swu": 141.6,
+        "uranium": 56.4,
+        "leu": 198.0,
+        "volumeYoY": -31,
+        "priceYoY": 16,
+        "costYoY": 23
+      }
+    ],
+    "centrusCash": [
+      {
+        "period": "2025H1",
+        "netOCF": 89.3,
+        "capex": 5.7,
+        "difference": 83.6
+      },
+      {
+        "period": "2026H1",
+        "netOCF": -16.7,
+        "capex": 94.8,
+        "difference": -111.5
+      }
+    ],
+    "centrusUnits": "USDmillion"
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch24-rcd-spec.png",
+      "sha256": "21e0a282f8fffd09c26239e613c47691bc1c78a91c417505d243961b7f965ec3"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch24-fcd-spec.png",
+      "sha256": "b2feec9567c9a4557ef1d7ba17cd13de47862d15dbc05d8e51862b0806034abd"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-financial.png",
+      "sha256": "40ef5861df45748f0af0d2103e42f315ca3dadc7e75a7945a027ed9f62fffcc0"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-cash.png",
+      "sha256": "4c5dc54e06cc1946a388be90a076cfd7c1eaf392a367af9b5024e4432b2af92d"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-capacity-page6.png",
+      "physicalPDFPage": 6,
+      "sha256": "b3d9ee046229334911bbddc77487c82b6f6104d91292ab44a1386985265add32"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch24-urenco-capacity.png",
+      "physicalPDFPage": 9,
+      "sha256": "36f1227d28a8795abe0b42aa0925173570f9ba6ab583f308f0bfb125b47ee4ee"
+    }
+  ],
+  "limitations": [
+    "产品规格不当同型号报价或客户验收",
+    "渗透预测不当液冷独立收入",
+    "核燃料合同预付款条款不当实际到账；两币种分开",
+    "三期Urenco集团半年现金不计九项核心验证通过"
+  ],
+  "futureRechecksActualComplete": false
+}

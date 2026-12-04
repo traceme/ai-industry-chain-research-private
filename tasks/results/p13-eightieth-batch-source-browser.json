@@ -1,0 +1,44 @@
+{
+  "passed": true,
+  "sourceTables": [
+    {
+      "url": "https://kind.krx.co.kr/external/2026/08/13/001190/20260813003134/11012.htm",
+      "index": 0,
+      "header": [
+        "신고일자\n(최초/정정)\t계약내역\t\n\n계약금액\n\n총액\n\n\t판매ㆍ공급금액\t대금수령금액",
+        "계약명\t계약상대방\t계약시작일\t계약종료일\t주요\n계약조건\t당기\t누적\t당기\t누적"
+      ],
+      "row": "2026-02-10\t765kV Transformer and Reactor Purchase\nAgreement\tHICO America Sales\n& Tech.\t2026-02-09\t2031-01-31\t공급계약 진행에\n따른 청구 및 지급\t787,064\t-\t-\t-\t-"
+    },
+    {
+      "url": "https://kind.krx.co.kr/external/2026/08/13/001190/20260813003134/11012.htm",
+      "index": 1,
+      "header": [
+        "신고일자\n(최초/정정)\t계약명\t계약금액\n총액\t대금 미수령 사유",
+        "2019-07-10\t둔촌2차 현대아파트 리모델링사업\t61,012\t정상 현장으로 조합에서 정한 일정에 따라 진행중"
+      ],
+      "row": "2026-02-10\t765kV Transformer and Reactor Purchase Agreement\t787,064\t1차 수금조건 미도래"
+    },
+    {
+      "url": "https://kind.krx.co.kr/external/2026/08/13/001190/20260813003134/11012.htm",
+      "index": 2,
+      "header": [
+        "신고일자\t계약명\t계약금액\n총액\t향후 추진계획\t변동가능성",
+        "판매ㆍ공급이행\t대금수령"
+      ],
+      "row": "2026-02-10\t765kV Transformer and Reactor Purchase\nAgreement\t787,064\t- 계약서상 납기 일정에 맞춰 순차 납품 및 예정\t선적 후 수금 예정\t변동가능성 낮음"
+    },
+    {
+      "url": "https://kind.krx.co.kr/external/2026/08/13/001190/20260813003134/11012.htm",
+      "text": "\n(2) 주요 제품 등의 가격변동 추이 및 산출기준, 원인\n\n당사 주력 사업부문(송배전설비 및 건설 등)의 경우 대부분 개별 수주에 의한 판매이고, 수주 제품의 기능이나 옵션, 시장 등에 따라 제품의 가격이 상이하여 객관적인 가격변동 추이, 산출기준 및 원인을 보여주기 곤란함에 따라 기재를 생략합니다.\n\n\n"
+    }
+  ],
+  "visualInspection": "五张原始截图已目视，合同对手/关联关系/无预付/变更条款和三行进展、价格省略均与文本一致",
+  "screenshots": [
+    "/tmp/ai-chain-p13-20261015/batch80-dart-contract.png",
+    "/tmp/ai-chain-p13-20261015/batch80-h1-contract-0.png",
+    "/tmp/ai-chain-p13-20261015/batch80-h1-contract-1.png",
+    "/tmp/ai-chain-p13-20261015/batch80-h1-contract-2.png",
+    "/tmp/ai-chain-p13-20261015/batch80-price-omission.png"
+  ]
+}

@@ -1,0 +1,221 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/2330-TW/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "TSM美股成交样本复核",
+        "4,709.98"
+      ],
+      "sha256": "7454cc73a24b9be9e9c023c9bd45599bfc42e8a7a215268c78f98cd87d276365"
+    },
+    {
+      "route": "/companies/APLD/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "APLD美股成交样本复核",
+        "572.35"
+      ],
+      "sha256": "c1e30ef5198ba72cf757c2ec1e53081f417a97c37c4c2b81f2038307f0a3b6e0"
+    },
+    {
+      "route": "/companies/ASML/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "ASML美股成交样本复核",
+        "2,659.13"
+      ],
+      "sha256": "e87432ece5897ec04a4bc0515c4fdbd686e79bc47d07b6f3eba578e1d7d45552"
+    },
+    {
+      "route": "/companies/AVGO/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "AVGO美股成交样本复核",
+        "8,225.31"
+      ],
+      "sha256": "b85e88eb44271828f227afa5ec04e5a6ebfe938e569e8e4cb054bae995d40561"
+    },
+    {
+      "route": "/companies/CAMT/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "CAMT美股成交样本复核",
+        "73.11"
+      ],
+      "sha256": "dc3bf98980e710afe42639282e19282f48d88a1c05e145ffcff48b759df5174f"
+    },
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "CDNS美股成交样本复核",
+        "792.59"
+      ],
+      "sha256": "5a0f044c394e6c380eaac7e097d79c941228923cd8ac37fec6a69582d849322f"
+    },
+    {
+      "route": "/companies/CEG/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "CEG美股成交样本复核",
+        "1,155.70"
+      ],
+      "sha256": "be2808d102747b8ac68cf1eee00ff40c9efdd718ab3ae1ac0eb2d6178cf0d13d"
+    },
+    {
+      "route": "/companies/MRVL/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "MRVL美股成交样本复核",
+        "5,377.84"
+      ],
+      "sha256": "51ca6d77a75171983ca552a23a7ec89f7c4b52dd186181bf9f8fd1afb85e9097"
+    },
+    {
+      "route": "/companies/NRG/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "NRG美股成交样本复核",
+        "326.80"
+      ],
+      "sha256": "6a426faadb5b8e00e81bf1fda138562c30aec3d1938d9483f9b5720a9296b7c1"
+    },
+    {
+      "route": "/companies/ONTO/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "ONTO美股成交样本复核",
+        "257.76"
+      ],
+      "sha256": "4d4ca1c328b883b1571253cc9e836a15d1ba7646f5522055c172191d271a5e46"
+    },
+    {
+      "route": "/companies/SNPS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "SNPS美股成交样本复核",
+        "1,230.45"
+      ],
+      "sha256": "07385be70e9fe164f6bf9ce3df522fed51bacd44f303e9b4e6d2014912a48d13"
+    },
+    {
+      "route": "/companies/TLN/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "TLN美股成交样本复核",
+        "402.80"
+      ],
+      "sha256": "968b4f73ee070caa0c03e8c5086f4be02204ab55bf01d910bb6060c75f3a44d9"
+    },
+    {
+      "route": "/companies/VST/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "VST美股成交样本复核",
+        "1,110.80"
+      ],
+      "sha256": "4168d454208caee01973271825fccee75b34fd2f3c730d6565aec24e654fa513"
+    },
+    {
+      "route": "/companies/WULF/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "WULF美股成交样本复核",
+        "472.40"
+      ],
+      "sha256": "15fc3047823d16ea6619aa2d103e8c3fd17469df06e5130dd71add7e8c5458c6"
+    },
+    {
+      "route": "/signals/_liquidity/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "证券成交样本与流动性缺口",
+        "280行",
+        "DSCSY",
+        "LSRCY",
+        "BESIY"
+      ],
+      "sha256": "02019a8675f7c123b081dd0157d3f35336f2ce82b27971ce6119984871c71a2f"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "c5fc178462f6b48768d365bcad6d38fcd5a4e34dd5968d3e1bfaac99bb630fd5"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "d255e2e3764981ad80c20aca5cb13ba517c632c0022c631f70b15e592eba0b73"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "8d176f75087b4408fd3abdf7df13c44f1460a7b4f7ec843b159d87ff30065ae3"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十五批"
+      ],
+      "sha256": "9a2d515aed1858bd6a0771eb725e9999cbf590b25a6c314f7af63630d2987a82"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十五批：证券流动性样本"
+      ],
+      "sha256": "2d8f3b864cf915a5a1ddd4642c478166ef11ea02ef0f9cddccdb14611987f8e8"
+    }
+  ]
+}

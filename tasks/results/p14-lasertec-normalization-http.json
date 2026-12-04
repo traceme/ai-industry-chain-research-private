@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T05:11:57.694879+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "f9dff17ecde3bcc7a36c025221ba735fca8a54a16bcbcfb0ea0a8eb14da13ee7"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "e903c940fa002e8d19401810c6ff0d7accd456a1cda0fdb62a39094990984ae3"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "032362ccee47168b8474854be13f95e0a48699913f66f3c38db78f88feed2029"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "09f67cbf46df3176d300da33d6796003acefa5b36ce4e153d40de6c47326a786"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "fccccf6e1e29c2d3ee606dc058319c2940421b8e001df4d0eb55596930585779"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2df31c50ce2b9cbcd9b2ab917e4225eecb302adc1eb773ce7b2aef90caead455"
+    },
+    {
+      "route": "/companies/6920-T/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "79d1ee12addc78b8928952d6d8d6aaa121733188582b7c7997ab2856a681ad89"
+    },
+    {
+      "route": "/reviews/2026-10-18-priority-reinvestment-valuation/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "abb46b12d0da4076ce0dd3408eee3a029678894a89994fe4f85306f79fba7e6f"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-maintenance-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "cf77d20c035c2a1746140732b005cf1c50df021ce40b521982168cbd7d56d657"
+    }
+  ],
+  "reportTables": 5,
+  "reportNumericCellsMatched": 32,
+  "additionalTextNumbersMatched": 8,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "workingBases": [
+    "BESI",
+    "DISCO",
+    "CDNS",
+    "GUC",
+    "Lasertec"
+  ],
+  "actualPaymentClaimed": false,
+  "currentFairValueClaimed": false
+}

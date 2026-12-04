@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/MRVL/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Marvell保理现金与客户认股权复核",
+        "58,970,907",
+        "620.7",
+        "12,182.210"
+      ],
+      "sha256": "c51e173cba2ce14373941feebc12e2af0e46cba35230312cb1f0f83ae79a18ed"
+    },
+    {
+      "route": "/c/C02/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Marvell保理现金与客户认股权",
+        "1,200亿美元"
+      ],
+      "sha256": "001f79dcbc2f57d28a6c7b84b15500785a3b5e6b2b358ec136e262d77a7c072e"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十七批",
+        "58,970,907"
+      ],
+      "sha256": "938e813f49cd64a752248965644e8a6924be3466c84b6179a459b5314c9d63f7"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十七批",
+        "Google"
+      ],
+      "sha256": "2991a2374ce2e28b75bcf25e77bb96ec444017b474bc617b9172465498b1b0ac"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十七批补核"
+      ],
+      "sha256": "b1175fcebad22c188df3360bc6129f27b9b9f9caeef594709ac65685679cbd71"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "5ed5030434b1b5cac05975f7083e439a4d6f57b500d04b9561bacb54b47c5bfb"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "98fb281ebc869e24d1de799e92b1d8f0d018dba1f120644314c536046b2bc24c"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "2a7201f3cc3884ec93cd3caeb5ea57d6a22f14dae13bfc16d9225c42032f9fc3"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十七批"
+      ],
+      "sha256": "d714271bc88be3da2359592af70eae1cf52145f22f5767989438215447c1f7d1"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十七批：Marvell回款与权益条件"
+      ],
+      "sha256": "1bc1db92ef6274ca35d5d71bc693965e4fb6332be894712e48c75c13c0b39c37"
+    }
+  ]
+}

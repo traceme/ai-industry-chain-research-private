@@ -1,0 +1,140 @@
+{
+  "checkedAt": "2026-10-24",
+  "step": 3,
+  "executionStatus": "current-public-source-check-complete",
+  "objectiveSatisfied": false,
+  "sources": [
+    {
+      "key": "ercot-289",
+      "url": "https://www.ercot.com/mktrules/issues/NOGRR289",
+      "retrievedAt": "2026-10-24T20:46:18.499282+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "6263dbb0be2abf923513235cce72b065a66c56e9e4a7a9c9bd4e1f661974accc",
+      "bytes": 23029,
+      "cache": "/tmp/ai-chain-priority-20261024/ercot-289.txt",
+      "archive": "sources/archive/2026-10-24-priority/text/step3-ercot-289.txt"
+    },
+    {
+      "key": "ercot-pdcwg",
+      "url": "https://www.ercot.com/committees/ros/pdcwg",
+      "retrievedAt": "2026-10-24T20:46:18.073668+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "69b531bf910696f9f353a01825a811e4ac34d5050f218e720739e384cd8a2012",
+      "bytes": 24350,
+      "cache": "/tmp/ai-chain-priority-20261024/ercot-pdcwg.txt",
+      "archive": "sources/archive/2026-10-24-priority/text/step3-ercot-pdcwg.txt"
+    },
+    {
+      "key": "ercot-llwg-oct",
+      "url": "https://www.ercot.com/calendar/10152026-LLWG-Meeting",
+      "retrievedAt": "2026-10-24T20:46:18.145706+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "2f772e88da6256c42c67c0cbdb5933d9582ec5e85c5e9b773a1431edaf68ed4c",
+      "bytes": 22384,
+      "cache": "/tmp/ai-chain-priority-20261024/ercot-llwg-oct.txt",
+      "archive": "sources/archive/2026-10-24-priority/text/step3-ercot-llwg-oct.txt"
+    },
+    {
+      "key": "ercot-ros-nov",
+      "url": "https://www.ercot.com/calendar/11052026-ROS-Meeting",
+      "retrievedAt": "2026-10-24T20:46:18.514099+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "003a6e19575474a3fd798aa947ad70cd59af0ec13a41ae7111eeb68c846f3046",
+      "bytes": 21229,
+      "cache": "/tmp/ai-chain-priority-20261024/ercot-ros-nov.txt",
+      "archive": "sources/archive/2026-10-24-priority/text/step3-ercot-ros-nov.txt"
+    },
+    {
+      "key": "nerc-voltage",
+      "url": "https://www.nerc.com/newsroom/reliability-insights--large-computational-load-risks-due-to-voltage-sensitivity",
+      "retrievedAt": "2026-10-24T20:46:21.918634+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "31c01d7dcb7f89c0b2d945d7cc8c921ad4dd6ee26e1da9112a7c1e7fdb1d1791",
+      "bytes": 23149,
+      "cache": "/tmp/ai-chain-priority-20261024/nerc-voltage.txt",
+      "archive": "sources/archive/2026-10-24-priority/text/step3-nerc-voltage.txt"
+    },
+    {
+      "key": "ercot-september-overview",
+      "url": "https://www.ercot.com/files/docs/2026/10/16/ERCOT-Monthly-Operational-Overview-September.pdf",
+      "publishedAt": "2026-10-16",
+      "retrievedAt": "2026-10-24",
+      "archive": "sources/archive/2026-10-24-priority/ercot-september.pdf",
+      "sha256": "1df610adc6d8ab045ad4b82a0ab5bd2e1d5c5ae3a35f40cb5bede58adb8acb26"
+    },
+    {
+      "key": "ercot-september-operations",
+      "url": "https://www.ercot.com/files/docs/2026/10/22/September-2026-ERCOT-Operations-Report-Public.docx",
+      "publishedAt": "2026-10-22",
+      "retrievedAt": "2026-10-24",
+      "archive": "sources/archive/2026-10-24-priority/ercot-september-operations.docx",
+      "sha256": "eb2c668ef2cfa4f0e39aaec0cc85e2459129112b0e90c3b056bdf44d122179b1"
+    },
+    {
+      "key": "nerc-oct-llwg",
+      "url": "https://www.ercot.com/files/docs/2026/10/14/02.-NERC-Computational-Load-Update-for-ERCOT-October-LLWG.pdf",
+      "publishedAt": "2026-10-14",
+      "retrievedAt": "2026-10-24",
+      "archive": "sources/archive/2026-10-24-priority/nerc-oct-llwg.pdf",
+      "sha256": "09afe79b3cbdc0a6aab9437b4fe7ca4440e18f011a1d69c467ad7f5524109cd0"
+    }
+  ],
+  "visualReview": {
+    "pages": [
+      13,
+      14
+    ],
+    "detailImage": "sources/archive/2026-10-24-priority/ercot-overview-page13.png",
+    "correction": "低分辨率初读09-02，放大原图后明确09-20；最终以09-20为准。",
+    "sameAgentReview": true,
+    "sha256": "a6a556b5fda2d5dc5a1fc3443918629f11fb856da8bbb5e3e4cee5a452400457"
+  },
+  "events": [
+    {
+      "researchKey": "ERCOT-LCL-20260920",
+      "officialEventId": null,
+      "dateLabel": "2026-09-20",
+      "timeOfDay": null,
+      "site": null,
+      "affectedSiteCount": null,
+      "MWLossOfLCLs": 155,
+      "preDisturbanceMWExact": null,
+      "POIWaveform": null,
+      "controlFirmwareVersion": null,
+      "rootCause": null,
+      "remediation": null,
+      "sameConditionRetest": null
+    },
+    {
+      "researchKey": "ERCOT-LCL-20260923",
+      "officialEventId": null,
+      "dateLabel": "2026-09-23",
+      "timeOfDay": null,
+      "site": null,
+      "affectedSiteCount": null,
+      "MWLossOfLCLs": 137,
+      "preDisturbanceMWExact": null,
+      "POIWaveform": null,
+      "controlFirmwareVersion": null,
+      "rootCause": null,
+      "remediation": null,
+      "sameConditionRetest": null
+    }
+  ],
+  "rules": {
+    "NOGRR289": "Pending; last action tabled 2026-08-06",
+    "CLO001to003": "10-15 presentation of proposed standards; not site compliance proof"
+  },
+  "excludedMatches": [
+    "Operations report 09-06/09-27 frequency events are not the two LCL events",
+    "No stability events does not negate LCL category",
+    "Dominion cases not mapped to ERCOT sites",
+    "research keys not official incident IDs"
+  ],
+  "report": "reviews/2026-10-24-ercot-event-identity-review.md"
+}

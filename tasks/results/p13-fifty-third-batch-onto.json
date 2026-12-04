@@ -1,0 +1,978 @@
+{
+  "asOf": "2026-10-16",
+  "units": "金额百万美元；Rigaku原币日元/实际股数另标；CAP年",
+  "sources": {
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/onto-fy25-official.pdf",
+      "sha256": "34061938637049e93ed7f31a586bdf9e334ca5631463b2f77d3bd5bddb7b9497",
+      "url": "https://s24.q4cdn.com/480160064/files/doc_financials/2025/ar/onto-innovation-annual-report-25-web-IR.pdf",
+      "reportOrPublicationDate": "FY2025截至2026-01-03；原PDF发布日期未单列",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证",
+      "textPath": "/tmp/ai-chain-p13-20261015/onto-fy25-official-layout.txt",
+      "textSha256": "856e2a6747ddd602551ebfd86d4a9ea94d3fafd6ff41c8a5ef204d9be33b8ad0",
+      "captureDate": "2026-10-15；本批重新核读和渲染"
+    },
+    "q2": {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-q2-jina.txt",
+      "sha256": "2986fb93e2fd095f4cb53d470aaa9d64bbe79db35c356e69eed07740175edad1",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
+      "reportOrPublicationDate": "2026-08-06；截至2026-06-30",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证"
+    },
+    "q2Prior": {
+      "path": "/tmp/ai-chain-p13-20261015/batch42-onto-q2.txt",
+      "sha256": "7ebc3faa78d31587ae52e2d8296768c5776026d07a030513651f34b8864d5386",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
+      "reportOrPublicationDate": "2026-08-06；截至2026-06-30",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证"
+    },
+    "q1": {
+      "path": "/tmp/ai-chain-p13-20261015/onto-q1-sec.txt",
+      "sha256": "68d072e4bc08558fc3d4aaa30c669130b34e09bab205c006fff5ea436b19611a",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526206707/onto-20260331.htm",
+      "reportOrPublicationDate": "2026-05-05；截至2026-03-31",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证",
+      "captureDate": "2026-10-15；本批重读"
+    },
+    "nine": {
+      "path": "/tmp/ai-chain-p13-20261015/onto-9m25-sec.txt",
+      "sha256": "097817e3fa564fc5d0c8717322ff6122a882c553cef164011a2a1f59f40e25d1",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312525270040/onto-20250927.htm",
+      "reportOrPublicationDate": "2025-11-06；截至2025-09-27",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证",
+      "captureDate": "2026-10-15；本批重读"
+    },
+    "closing": {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-rigaku-close-sec.txt",
+      "sha256": "5724ecd71818a6254cefe1be64bace0af5c66ef27ba03d7d3c23d8e487c9322e",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526341337/d125405d8k.htm",
+      "reportOrPublicationDate": "2026-08-10",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证"
+    },
+    "agreement": {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-rigaku-agreement.txt",
+      "sha256": "14ae872d3fca478c5c2b7f9266856deba2281fc49df55d74abd5daccca927f0e",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526164529/d75499dex21.htm",
+      "reportOrPublicationDate": "协议东京2026-04-21；8-K说明4月20日美东",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证"
+    },
+    "market": {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-market-web.json",
+      "sha256": "592e2fb1d9ee719e7fb5b436eb4bb53576f5b12df83a69d94688e560bec69500",
+      "url": "https://stockanalysis.com/stocks/onto/statistics/",
+      "reportOrPublicationDate": "2026-10-15美东收盘",
+      "accessDate": "2026-10-16",
+      "nature": "报价/共识"
+    },
+    "forecast": {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-market-web.json",
+      "sha256": "592e2fb1d9ee719e7fb5b436eb4bb53576f5b12df83a69d94688e560bec69500",
+      "url": "https://stockanalysis.com/stocks/onto/forecast/",
+      "reportOrPublicationDate": "更新2026-10-02；FY2027/FY2026",
+      "accessDate": "2026-10-16",
+      "nature": "报价/共识"
+    }
+  },
+  "rawInputs": {
+    "annual": {
+      "ocf": {
+        "label": "Net cash and cash equivalents provided by operating activities",
+        "excerpt": "Net cash and cash equivalents provided by operating activities .................... 328,315 245,676 171,973 Cash flows from investing activities: Purchases of marketable securities....................................................................... (475,805) (708,707) (480,458) Proceeds from maturi",
+        "raw": [
+          "328,315",
+          "245,676",
+          "171,973"
+        ],
+        "values": [
+          328.315,
+          245.676,
+          171.973
+        ]
+      },
+      "capex": {
+        "label": "Purchases of property, plant and equipment",
+        "excerpt": "Purchases of property, plant and equipment ......................................................... (28,513) (31,903) (22,573) Purchases of non-marketable equity securities ..................................................... (8,000) — — Proceeds from sale of property, plant and ",
+        "raw": [
+          "(28,513)",
+          "(31,903)",
+          "(22,573)"
+        ],
+        "values": [
+          -28.513,
+          -31.903,
+          -22.573
+        ]
+      },
+      "sbc": {
+        "label": "Share-based compensation",
+        "excerpt": "Share-based compensation................................................................................... 27,617 28,577 25,513 Write-off of acquired in-process research and development.................................. — 4,168 — Provision for inventory valuation",
+        "raw": [
+          "27,617",
+          "28,577",
+          "25,513"
+        ],
+        "values": [
+          27.617,
+          28.577,
+          25.513
+        ]
+      },
+      "discount": {
+        "label": "Accretion of discount on marketable securities",
+        "excerpt": "Accretion of discount on marketable securities .................................................... (4,734) (7,202) (4,762) Amortization of intangibles ................................................................................. 39,409 49,437 54,822 Share-based compensation.......",
+        "raw": [
+          "(4,734)",
+          "(7,202)",
+          "(4,762)"
+        ],
+        "values": [
+          -4.734,
+          -7.202,
+          -4.762
+        ]
+      },
+      "taxPaid": {
+        "label": "Income taxes paid",
+        "excerpt": "Income taxes paid, net ......................................................................................... $ 36,039 $ 35,505 $ 34,104 Supplemental noncash investing and financing activities: Issuance of shares for acquisition..........................",
+        "raw": [
+          "36,039",
+          "35,505",
+          "34,104"
+        ],
+        "values": [
+          36.039,
+          35.505,
+          34.104
+        ]
+      },
+      "netInterest": {
+        "label": "Interest income, net",
+        "excerpt": "Interest income, net ................................................................................. 34,971 33,489 20,356 Other expense, net ................................................................................... (4,996) (145) (3,852) Income befo",
+        "raw": [
+          "34,971",
+          "33,489",
+          "20,356"
+        ],
+        "values": [
+          34.971,
+          33.489,
+          20.356
+        ]
+      },
+      "taxExpense": {
+        "label": "Provision for income taxes",
+        "excerpt": "Provision for income taxes ...................................................................... 26,143 18,777 11,423 Net income .............................................................................................. $ 136,759 $ 201,670 $ 121,159 Earnings pe",
+        "raw": [
+          "26,143",
+          "18,777",
+          "11,423"
+        ],
+        "values": [
+          26.143,
+          18.777,
+          11.423
+        ]
+      }
+    },
+    "q2": {
+      "ocf": {
+        "label": "Net cash and cash equivalents provided by operating activities",
+        "excerpt": "Net cash and cash equivalents provided by operating activities 87,829 149,923 Cash flows from investing activities: Purchases of marketable securities (652,144 ) (419,312 ) Proceeds from maturities and sales of marketable securities 316,622 384,554 Purchases of property, plant and equipment (7,242 ) (",
+        "raw": [
+          "87,829",
+          "149,923"
+        ],
+        "values": [
+          87.829,
+          149.923
+        ]
+      },
+      "capex": {
+        "label": "Purchases of property, plant and equipment",
+        "excerpt": "Purchases of property, plant and equipment (7,242 ) (22,005 ) Purchases of non-marketable equity securities — (8,000 ) Acquisition related adjustments — (57 ) Net cash and cash equivalents used in investing activities (342,764 ) (64,820 ) Cash flows from financing activities: Purch",
+        "raw": [
+          "(7,242 )",
+          "(22,005 )"
+        ],
+        "values": [
+          -7.242,
+          -22.005
+        ]
+      },
+      "sbc": {
+        "label": "Share-based compensation",
+        "excerpt": "Share-based compensation 17,026 13,492 Provision for inventory valuation 2,689 18,060 Deferred income taxes 1,257 (7,272 ) Other, net (382 ) 4,733 Changes in operating assets and liabilities (76,424 ) (1,194 ) Net cash and cash equivalents provided by operating ac",
+        "raw": [
+          "17,026",
+          "13,492"
+        ],
+        "values": [
+          17.026,
+          13.492
+        ]
+      },
+      "discount": {
+        "label": "Accretion of discount on marketable securities",
+        "excerpt": "Accretion of discount on marketable securities (1,199 ) (3,030 ) Depreciation 11,611 10,237 Share-based compensation 17,026 13,492 Provision for inventory valuation 2,689 18,060 Deferred income taxes 1,257 (7,272 ) Other, net (382 ) 4,733 Changes in operating assets and liabilities (76",
+        "raw": [
+          "(1,199 )",
+          "(3,030 )"
+        ],
+        "values": [
+          -1.199,
+          -3.03
+        ]
+      },
+      "taxPaid": {
+        "label": "Income taxes paid",
+        "excerpt": "Income taxes paid (net of refunds) $ 5,117 $ 32,641 Supplemental noncash disclosure of cash flow information: Unpaid excise tax on repurchases of common stock $ 2,050 $ — Unpaid debt issuance costs related to issuance of 2031 Notes $ 1,941 $ — Unpaid debt i",
+        "raw": [
+          "5,117",
+          "32,641"
+        ],
+        "values": [
+          5.117,
+          32.641
+        ]
+      },
+      "netInterest": {
+        "label": "Interest income, net",
+        "excerpt": "Interest income, net 5,245 8,631 10,347 17,897 Foreign currency exchange losses (139 ) (1,149 ) (600 ) (1,911 ) Other (expense) income, net (160 ) 12 (263 ) 31 Total other income, net 4,946 7,494 9,484 16,017 Income before provision for income taxes 68,496 39,",
+        "raw": [
+          "5,245",
+          "8,631",
+          "10,347",
+          "17,897"
+        ],
+        "values": [
+          5.245,
+          8.631,
+          10.347,
+          17.897
+        ]
+      },
+      "taxExpense": {
+        "label": "Provision for income taxes",
+        "excerpt": "Provision for income taxes 8,394 5,830 12,696 13,392 Net income $ 60,102 $ 33,911 $ 93,852 $ 98,006 Earnings per share: Basic $ 1.22 $ 0.69 $ 1.89 $ 2.00 Diluted $ 1.21 $ 0.69 $ 1.88 $ 1.99 Weighted average number of shares outstanding: Basic 49,412 48,925 49,575 49",
+        "raw": [
+          "8,394",
+          "5,830",
+          "12,696",
+          "13,392"
+        ],
+        "values": [
+          8.394,
+          5.83,
+          12.696,
+          13.392
+        ]
+      }
+    },
+    "q1": {
+      "ocf": {
+        "label": "Net cash and cash equivalents provided by operating activities",
+        "excerpt": "Net cash and cash equivalents provided by operating activities 26,322 91,980 Cash flows from investing activities: Purchases of marketable securities (179,508 ) (208,526 ) Proceeds from maturities and sales of marketable securities 70,487 203,012 Purchases of property, plant and equipment (3,585 ) (8,",
+        "raw": [
+          "26,322",
+          "91,980"
+        ],
+        "values": [
+          26.322,
+          91.98
+        ]
+      },
+      "capex": {
+        "label": "Purchases of property, plant and equipment",
+        "excerpt": "Purchases of property, plant and equipment (3,585 ) (8,233 ) Purchases of non-marketable equity securities — (8,000 ) Acquisition related adjustments — (57 ) Net cash and cash equivalents used in investing activities (112,606 ) (21,804 ) Cash flows from financing activities: Purcha",
+        "raw": [
+          "(3,585 )",
+          "(8,233 )"
+        ],
+        "values": [
+          -3.585,
+          -8.233
+        ]
+      },
+      "sbc": {
+        "label": "Share-based compensation",
+        "excerpt": "Share-based compensation 7,011 6,814 Provision for inventory valuation 1,191 1,534 Deferred income taxes 14 (3,774 ) Other, net 679 1,171 Changes in operating assets and liabilities (41,573 ) 10,837 Net cash and cash equivalents provided by operating activities 26",
+        "raw": [
+          "7,011",
+          "6,814"
+        ],
+        "values": [
+          7.011,
+          6.814
+        ]
+      },
+      "discount": {
+        "label": "Accretion of discount on marketable securities",
+        "excerpt": "Accretion of discount on marketable securities (234 ) (1,537 ) Depreciation 5,784 4,395 Share-based compensation 7,011 6,814 Provision for inventory valuation 1,191 1,534 Deferred income taxes 14 (3,774 ) Other, net 679 1,171 Changes in operating assets and liabilities (41,573 ) 10,837",
+        "raw": [
+          "(234 )",
+          "(1,537 )"
+        ],
+        "values": [
+          -0.234,
+          -1.537
+        ]
+      },
+      "taxPaid": {
+        "label": "Income taxes paid",
+        "excerpt": "Income taxes paid (net of refunds) $ 1,569 $ 770 The accompanying notes are an integral part of these Condensed Consolidated Financial Statements. 4 Table of Contents ONTO INNOVATION INC. CONDENSED CONSOLIDATED STATEMENTS OF STOCKHOLDERS’ EQUITY (In thousan",
+        "raw": [
+          "1,569",
+          "770"
+        ],
+        "values": [
+          1.569,
+          0.77
+        ]
+      },
+      "netInterest": {
+        "label": "Interest income, net",
+        "excerpt": "Interest income, net 5,102 9,266 Foreign currency exchange losses (461 ) (762 ) Other (expense) income, net (103 ) 19 Total other income, net 4,538 8,523 Income before provision for income taxes 38,052 71,657 Provision for income taxes 4,302 7,562 Net income $",
+        "raw": [
+          "5,102",
+          "9,266"
+        ],
+        "values": [
+          5.102,
+          9.266
+        ]
+      },
+      "taxExpense": {
+        "label": "Provision for income taxes",
+        "excerpt": "Provision for income taxes 4,302 7,562 Net income $ 33,750 $ 64,095 Earnings per share: Basic $ 0.68 $ 1.30 Diluted $ 0.67 $ 1.30 Weighted average number of shares outstanding: Basic 49,742 49,180 Diluted 50,004 49,408 The accompanying notes are an integral part of ",
+        "raw": [
+          "4,302",
+          "7,562"
+        ],
+        "values": [
+          4.302,
+          7.562
+        ]
+      }
+    },
+    "nine": {
+      "ocf": {
+        "label": "Net cash and cash equivalents provided by operating activities",
+        "excerpt": "Net cash and cash equivalents provided by operating activities 233,319 189,677 Cash flows from investing activities: Purchases of marketable securities (421,154 ) (538,132 ) Proceeds from maturities and sales of marketable securities 684,526 342,958 Purchases of property, plant and equipment (23,384 )",
+        "raw": [
+          "233,319",
+          "189,677"
+        ],
+        "values": [
+          233.319,
+          189.677
+        ]
+      },
+      "capex": {
+        "label": "Purchases of property, plant and equipment",
+        "excerpt": "Purchases of property, plant and equipment (23,384 ) (27,277 ) Purchases of non-marketable equity securities (8,000 ) — Acquisitions, net of cash acquired (57 ) — Net cash and cash equivalents provided by (used in) investing activities 231,931 (222,451 ) Cash flows from financing a",
+        "raw": [
+          "(23,384 )",
+          "(27,277 )"
+        ],
+        "values": [
+          -23.384,
+          -27.277
+        ]
+      },
+      "sbc": {
+        "label": "Share-based compensation",
+        "excerpt": "Share-based compensation 20,378 21,826 Provision for inventory valuation 20,385 5,925 Deferred income taxes (14,509 ) (15,951 ) Other, net 4,624 (97 ) Changes in operating assets and liabilities 39,993 (19,682 ) Net cash and cash equivalents provided by operating ",
+        "raw": [
+          "20,378",
+          "21,826"
+        ],
+        "values": [
+          20.378,
+          21.826
+        ]
+      },
+      "discount": {
+        "label": "Accretion of discount on marketable securities",
+        "excerpt": "Accretion of discount on marketable securities (4,292 ) (5,353 ) Depreciation 15,174 10,818 Share-based compensation 20,378 21,826 Provision for inventory valuation 20,385 5,925 Deferred income taxes (14,509 ) (15,951 ) Other, net 4,624 (97 ) Changes in operating assets and liabilities",
+        "raw": [
+          "(4,292 )",
+          "(5,353 )"
+        ],
+        "values": [
+          -4.292,
+          -5.353
+        ]
+      },
+      "taxPaid": {
+        "label": "Income taxes paid",
+        "excerpt": "Income taxes paid (net of refunds) $ 35,468 $ 30,232 The accompanying notes are an integral part of these financial statements. 4 Table of Contents ONTO INNOVATION INC. CONDENSED CONSOLIDATED STATEMENTS OF STOCKHOLDERS’ EQUITY (In thousands) (Unaudited) Com",
+        "raw": [
+          "35,468",
+          "30,232"
+        ],
+        "values": [
+          35.468,
+          30.232
+        ]
+      },
+      "netInterest": {
+        "label": "Interest income, net",
+        "excerpt": "Interest income, net 9,290 8,667 27,187 24,524 Other (expense) income, net (999 ) (724 ) (2,879 ) 10 Income before provision for income taxes 31,979 61,015 143,377 169,176 Provision for income taxes 3,755 7,964 17,147 16,323 Net income $ 28,224 $ 53,051 $ 126,",
+        "raw": [
+          "9,290",
+          "8,667",
+          "27,187",
+          "24,524"
+        ],
+        "values": [
+          9.29,
+          8.667,
+          27.187,
+          24.524
+        ]
+      },
+      "taxExpense": {
+        "label": "Provision for income taxes",
+        "excerpt": "Provision for income taxes 3,755 7,964 17,147 16,323 Net income $ 28,224 $ 53,051 $ 126,230 $ 152,853 Earnings per share: Basic $ 0.58 $ 1.07 $ 2.57 $ 3.10 Diluted $ 0.57 $ 1.07 $ 2.57 $ 3.08 Weighted average number of shares outstanding: Basic 49,023 49,426 49,044 ",
+        "raw": [
+          "3,755",
+          "7,964",
+          "17,147",
+          "16,323"
+        ],
+        "values": [
+          3.755,
+          7.964,
+          17.147,
+          16.323
+        ]
+      }
+    }
+  },
+  "periods": {
+    "FY25": {
+      "ocf": 328.315,
+      "capex": -28.513,
+      "sbc": 27.617,
+      "discount": -4.734,
+      "taxPaid": 36.039,
+      "netInterest": 34.971,
+      "taxExpense": 26.143,
+      "fcf": 299.802
+    },
+    "FY24": {
+      "ocf": 245.676,
+      "capex": -31.903,
+      "sbc": 28.577,
+      "discount": -7.202,
+      "taxPaid": 35.505,
+      "netInterest": 33.489,
+      "taxExpense": 18.777,
+      "fcf": 213.773
+    },
+    "FY23": {
+      "ocf": 171.973,
+      "capex": -22.573,
+      "sbc": 25.513,
+      "discount": -4.762,
+      "taxPaid": 34.104,
+      "netInterest": 20.356,
+      "taxExpense": 11.423,
+      "fcf": 149.4
+    },
+    "H126": {
+      "ocf": 87.829,
+      "capex": -7.242,
+      "sbc": 17.026,
+      "discount": -1.199,
+      "taxPaid": 5.117,
+      "netInterest": 10.347,
+      "taxExpense": 12.696,
+      "fcf": 80.587
+    },
+    "H125": {
+      "ocf": 149.923,
+      "capex": -22.005,
+      "sbc": 13.492,
+      "discount": -3.03,
+      "taxPaid": 32.641,
+      "netInterest": 17.897,
+      "taxExpense": 13.392,
+      "fcf": 127.918
+    },
+    "Q126": {
+      "ocf": 26.322,
+      "capex": -3.585,
+      "sbc": 7.011,
+      "discount": -0.234,
+      "taxPaid": 1.569,
+      "netInterest": 5.102,
+      "taxExpense": 4.302,
+      "fcf": 22.737
+    },
+    "9M25": {
+      "ocf": 233.319,
+      "capex": -23.384,
+      "sbc": 20.378,
+      "discount": -4.292,
+      "taxPaid": 35.468,
+      "netInterest": 27.187,
+      "taxExpense": 17.147,
+      "fcf": 209.935
+    },
+    "Q425": {
+      "ocf": 94.996,
+      "capex": -5.129,
+      "sbc": 7.239,
+      "discount": -0.442,
+      "taxPaid": 0.571,
+      "netInterest": 7.784,
+      "taxExpense": 8.996,
+      "fcf": 89.867
+    },
+    "Q226": {
+      "ocf": 61.507,
+      "capex": -3.657,
+      "sbc": 10.015,
+      "discount": -0.965,
+      "taxPaid": 3.548,
+      "netInterest": 5.245,
+      "taxExpense": 8.394,
+      "fcf": 57.85
+    },
+    "TTM": {
+      "ocf": 266.221,
+      "capex": -13.75,
+      "sbc": 31.151,
+      "discount": -2.903,
+      "taxPaid": 8.515,
+      "netInterest": 27.421,
+      "taxExpense": 25.447,
+      "fcf": 252.471
+    }
+  },
+  "balance": {
+    "cash": 1253.205,
+    "securities": 628.945,
+    "liquidTotal": 1882.15,
+    "debtBook": 1471.731,
+    "debtFace": 1500,
+    "debtFairJune": 1982.25,
+    "debtUnamortized": 28.269,
+    "netBorrowing": 1469.779,
+    "cappedCall": 88.95,
+    "cappedCallEquityNetTax": 69.675,
+    "cappedCallDTA": 19.275,
+    "buybackCash": 204.979,
+    "buybackEquity": 207.029,
+    "buybackExciseUnpaid": 2.05,
+    "bridgeCashFee": 3.75,
+    "bridgeUnpaid": 0.678,
+    "issuanceUnpaid": 1.941,
+    "bridgeLimitTerminated": 500,
+    "regularCoupon": 0,
+    "conversionPrice": 381.8,
+    "conversionRate": 2.6192,
+    "maxConversionRate": 3.9288,
+    "cappedCallCap": 509.06,
+    "sharesJuneMillion": 49.033,
+    "leaseCashFY25": 7.031,
+    "leaseCashFY24": 6.372,
+    "newLeaseFY25": 9.054,
+    "newLeaseFY24": 1.334,
+    "leaseLiabilityFY25": 17.474,
+    "leaseUndiscountedFY25": 19.77,
+    "leaseInterestFY25": 2.296,
+    "leaseCurrent": null,
+    "leaseCashTTM": null,
+    "nonmarketableEquity": 8.0,
+    "rigakuShares": 61123436,
+    "rigakuPriceJPY": 1850,
+    "rigakuCostUSDApprox": 720,
+    "actualPostInvestmentCash": null,
+    "currentRigakuFairValue": null
+  },
+  "calculations": {
+    "marketCap": 11380,
+    "close": 231.95,
+    "growth": 0.3079,
+    "ttmTaxPaid": 8.515,
+    "ttmTaxExpense": 25.447,
+    "ttmNetInterest": 27.421,
+    "ttmFCF": 252.471,
+    "ttmSBC": 31.151,
+    "netCashBook": 410.419,
+    "netCashPrincipal": 382.15,
+    "rigakuJPY": 113078356600,
+    "cashAfterInvestmentProxy": 1162.15,
+    "evBook": 10969.581,
+    "evPrincipal": 10997.85,
+    "halfCashChange": 907.086,
+    "halfOperatingCash": 87.829,
+    "halfInvestCash": -342.764,
+    "halfFinanceCash": 1162.965,
+    "halfFx": -0.944,
+    "halfOperatingAssetsLiabilities": -76.424,
+    "halfPriorOperatingAssetsLiabilities": -1.194,
+    "netDebtAfterInvestmentProxy": 337.85,
+    "incomeProxyFCFF": 230.5342,
+    "sbcPressure": 199.3832
+  },
+  "semilab": {
+    "Q425": {
+      "revenue": 8.6,
+      "operatingIncome": -6.2
+    },
+    "Q126": {
+      "revenue": 25.4,
+      "operatingIncome": -4.5
+    },
+    "Q226": {
+      "revenue": 20.7,
+      "operatingIncome": -4.5
+    },
+    "H126": {
+      "revenue": 46.1,
+      "operatingIncome": -9.0
+    }
+  },
+  "cap": [
+    {
+      "scenario": "原模型冻结",
+      "EV": 13949.58,
+      "F0": 252.47,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.385650147377624,
+      "repriced": 13949.580000000002
+    },
+    {
+      "scenario": "原模型冻结",
+      "EV": 13949.58,
+      "F0": 252.47,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 6.209650004327058,
+      "repriced": 13949.580000000002
+    },
+    {
+      "scenario": "仅更新行情",
+      "EV": 10969.58,
+      "F0": 252.47,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 3.262276794410323,
+      "repriced": 10969.580000000002
+    },
+    {
+      "scenario": "仅更新行情",
+      "EV": 10969.58,
+      "F0": 252.47,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 4.979625812913915,
+      "repriced": 10969.58
+    },
+    {
+      "scenario": "本金口径与原始现金",
+      "EV": 10997.85,
+      "F0": 252.471,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 3.274134818640576,
+      "repriced": 10997.85
+    },
+    {
+      "scenario": "本金口径与原始现金",
+      "EV": 10997.85,
+      "F0": 252.471,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 4.9925953285376705,
+      "repriced": 10997.850000000002
+    },
+    {
+      "scenario": "净利息收入调整代理",
+      "EV": 10997.85,
+      "F0": 230.5342,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 3.6957913651615866,
+      "repriced": 10997.85
+    },
+    {
+      "scenario": "净利息收入调整代理",
+      "EV": 10997.85,
+      "F0": 230.5342,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.453981765540964,
+      "repriced": 10997.849999999999
+    },
+    {
+      "scenario": "Rigaku计成本敏感性",
+      "EV": 10997.85,
+      "F0": 230.5342,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 3.6957913651615866,
+      "repriced": 10997.85
+    },
+    {
+      "scenario": "Rigaku计成本敏感性",
+      "EV": 10997.85,
+      "F0": 230.5342,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.453981765540964,
+      "repriced": 10997.849999999999
+    },
+    {
+      "scenario": "Rigaku计半成本敏感性",
+      "EV": 11357.85,
+      "F0": 230.5342,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 3.8462130082850847,
+      "repriced": 11357.85
+    },
+    {
+      "scenario": "Rigaku计半成本敏感性",
+      "EV": 11357.85,
+      "F0": 230.5342,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.618670442161882,
+      "repriced": 11357.849999999999
+    },
+    {
+      "scenario": "Rigaku不给抵扣敏感性",
+      "EV": 11717.85,
+      "F0": 230.5342,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 3.992423507294415,
+      "repriced": 11717.85
+    },
+    {
+      "scenario": "Rigaku不给抵扣敏感性",
+      "EV": 11717.85,
+      "F0": 230.5342,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.77879375253166,
+      "repriced": 11717.850000000002
+    },
+    {
+      "scenario": "股份支付成本压力",
+      "EV": 10997.85,
+      "F0": 199.3832,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.377674506032179,
+      "repriced": 10997.849999999999
+    },
+    {
+      "scenario": "股份支付成本压力",
+      "EV": 10997.85,
+      "F0": 199.3832,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 6.200908172031164,
+      "repriced": 10997.850000000004
+    },
+    {
+      "scenario": "旧中位现金率冻结",
+      "EV": 13949.58,
+      "F0": 231.7799009760426,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 4.791805695694405,
+      "repriced": 13949.579999999998
+    },
+    {
+      "scenario": "旧中位现金率冻结",
+      "EV": 13949.58,
+      "F0": 231.7799009760426,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 6.6549778894300236,
+      "repriced": 13949.580000000002
+    },
+    {
+      "scenario": "旧中位现金率更新",
+      "EV": 10997.85,
+      "F0": 231.7799009760426,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.08,
+      "N": 3.6706744483916247,
+      "repriced": 10997.850000000002
+    },
+    {
+      "scenario": "旧中位现金率更新",
+      "EV": 10997.85,
+      "F0": 231.7799009760426,
+      "g": 0.3079,
+      "h": 0.03,
+      "r": 0.1,
+      "N": 5.426487273256283,
+      "repriced": 10997.849999999997
+    }
+  ],
+  "sourceVisuals": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-annual-65.png",
+      "pdfPage": 65,
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-annual-68.png",
+      "pdfPage": 68,
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-annual-83.png",
+      "pdfPage": 83,
+      "inspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-annual-84.png",
+      "pdfPage": 84,
+      "inspected": true
+    }
+  ],
+  "limitations": [
+    "半年/季度原文通过Jina读取并与旧监管正文交叉核数；发行人浏览器入口为安全验证页，未称半年PDF已目视",
+    "FY2025为53周，Q4为14周；2026改自然季度，TTM拼接不是严格365天",
+    "现金实收利息与融资付息净额未拆，净利息收入只是收益调整代理",
+    "当前租赁余额与TTM租赁现金未拆，不能沿用年末值冒充当前",
+    "Rigaku约720不是精确美元结算额；交易后现金、当前股权价值及可转债价值未核",
+    "独立先进封装检测利润/现金、有机复购、正常化维护投入和完整估值仍缺"
+  ],
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "constraints/C11-leading-edge-foundry.md": "8a79d595f622d1be2a735aa67b35d3251cf4afbb6a0622fbd4e851eedb9fcbe6",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "5941cd77c12fe8907852fde61b87c2cb4a1f2f1270466d6e527f4d55aa1d54ac",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "f6541bbb6a3e3238879c2d0113a6de33839cdf27cd4acacabf32963474cdc638",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "companies/TLN.md": "55b233e44b2a156025dcdebdfeef2841d877dc612527fc8fb78a94e9fcd845fd",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "79018f266227fe2ae6d44966cde02259cd7271f6c4c1678837334202f0282d40",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "ed3cfaa6d1ad01df2fd3ac722292b8f015f88d407d102b17af6996241cb927c3",
+    "companies/APLD.md": "6318327c61feb50013c299a9aa9435558544a1950cb0309708ec2093db1930e4",
+    "companies/600089-SS.md": "098216759bd55a38eee8a3a14fe46984c497078d20fb60de0f3f35c3a2928fbe",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "c855553fa2bcae35721ac97dfb82cec2d86f40348be5876855cbabd18798ceea",
+    "companies/AVGO.md": "e067c44f9198390badff1ddd94ae5e0666beda3c1fc324aae7376e85b34a0d49",
+    "companies/CEG.md": "fc63282996e2f5410c6a346f9910fae34d946d3a74a35c00cd4ab483765bf262",
+    "companies/3661-TW.md": "81d2f1c76145912144e3b5b0ba60bf6b8d5c9af1f0e47c519e6a5c3c22b20d42",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "57c67396d072c4809febdcd2a15c5d879ed57539e962225c3625b90e1d2b2d77",
+    "companies/3443-TW.md": "d3be11af79db16322ee3ef0dc1bd553a36ab8856131f222039209d6ccef2aa9f",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "a939b8f07fec67dedb44d3047fcc20cee84ecdc69818711b25fd6aa2420ab16a"
+  },
+  "scanUpdates": {
+    "C20-5": {
+      "reading": "【第五十三批补核，2026-10-16】Onto三季实付税0.571/1.569/3.548、TTM8.515百万美元，财务费用口径不作现金；Semilab三期收入8.6/25.4/20.7、营业利润−6.2/−4.5/−4.5，Q425仅交割后。Rigaku不并表，现金与股权配对，集团融资不作检测回款。独立订单/利润和具名验收仍缺，SUSS未重取。来源：https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm附注2/7及现金流，https://s24.q4cdn.com/480160064/files/doc_financials/2025/ar/onto-innovation-annual-report-25-web-IR.pdf、https://www.sec.gov/Archives/edgar/data/704532/000119312526206707/onto-20260331.htm、https://www.sec.gov/Archives/edgar/data/704532/000119312525270040/onto-20250927.htm。",
+      "date": "Onto Q425—Q226；补核2026-10-16",
+      "status": "部分读数",
+      "previousReading": "【事实／公司认证声明·一手】Onto Q1公告称Dragonfly G5通过一家2.5D逻辑及一家HBM客户认证，客户未具名；Q2公告称集团积压首次超过10亿美元，未给先进封装检测独立订单/利润。来源：https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2026-First-Quarter-Results/default.aspx（2026-05-05）、https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2026-Second-Quarter-Results/default.aspx（2026-08-06）。三季GAAP收入266.866/291.949/343.129、设备后现金89.867/22.737/57.850百万美元；Q425为14周，2026改自然季度，不能忽略周数/并购差异。SUSS键合/后道分项本批未新取，Onto具名验收和独立业务拆分仍缺，改部分读数。",
+      "previousDate": "Onto Q425—Q226；公告05-05/08-06；补核2026-10-15"
+    }
+  },
+  "acceptance": "tasks/results/p13-fifty-third-batch-checks.md"
+}

@@ -1,0 +1,542 @@
+{
+  "asOf": "2026-10-16",
+  "scope": [
+    "C48-6",
+    "C52-2",
+    "D07-8",
+    "D07-9"
+  ],
+  "sources": [
+    {
+      "key": "eia-index",
+      "url": "https://www.eia.gov/electricity/data/eia860m/index.php",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-index.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "68ed8914a01804e14ccaa25af5bf38a6e68d748088a7516c8a27cad7621bbe41",
+      "bytes": 35025,
+      "publicationDate": "2026-09-24",
+      "reportPeriod": "2026年8月初步机组清单；下次10月23日",
+      "claimNature": "官方数据目录、覆盖及修订规则",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    },
+    {
+      "key": "eia-august",
+      "url": "https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-august.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX direct",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b4b70abb4c217e8e2658c3bde7608a3d530e86a81279ccc572ced82a200e9f1c",
+      "bytes": 13955142,
+      "publicationDate": "2026-09-24",
+      "reportPeriod": "2026-08月末",
+      "claimNature": "官方机组初步记录，不是容量承诺或客户验收",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    },
+    {
+      "key": "eia-july-archive",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/july_generator2026.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-july-archive.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX archive linked from EIA index",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9f348be6d6609b7e0c49a8c3cf872354a3bd2370051d0d4720246dc81bbe540d",
+      "bytes": 13932124,
+      "publicationDate": null,
+      "reportPeriod": "2026-07月末；准确发布日期未核",
+      "claimNature": "官方历史月度原表",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    },
+    {
+      "key": "eia-june-archive",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/june_generator2026.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-june-archive.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX archive linked from EIA index",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "47d28a1e5599135b619d249971f35f03fef8a5b3062c2d66c436b55e8f8c3072",
+      "bytes": 13860880,
+      "publicationDate": null,
+      "reportPeriod": "2026-06月末；准确发布日期未核",
+      "claimNature": "官方历史月度原表",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    },
+    {
+      "key": "eia-codes-archive",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/energy_source_codes_prime_mover.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-codes-archive.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX archive linked from EIA index",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "661176329dd77269ceb9d5b5883277c6cd319660c10e29ac4a7d65e61a8c4795",
+      "bytes": 16047,
+      "publicationDate": null,
+      "reportPeriod": "能源/原动机代码表；读取10月16日",
+      "claimNature": "官方分类定义",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    },
+    {
+      "key": "pjm-event-reader",
+      "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/oc/2026/20260806/20260806-item-05---dominion-july-loss-of-load-event---presentation.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-pjm-event-reader.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "079b63461341553ce05c27c0163ce42789e6b0b31080c86fd36aa43527424f73",
+      "bytes": 15609,
+      "publicationDate": "2026-08-06",
+      "reportPeriod": "2026-07-22负荷转备电事件",
+      "claimNature": "电网初步事件报告；官方托管PDF正文",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    },
+    {
+      "key": "nerc-load",
+      "url": "https://www.nerc.com/initiatives/large-loads-action-plan",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-nerc-load.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6894d421f830973f8f55ee5a8c74c9c77edcb836eb90d38bc4c6331fd50294fe",
+      "bytes": 35034,
+      "publicationDate": null,
+      "reportPeriod": "10月16日读取；Q3文件目录修改日10月14日",
+      "claimNature": "标准制定与文件目录，非站点合规证书",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    },
+    {
+      "key": "nerc-q3-original",
+      "url": "https://www.nerc.com/globalassets/initiatives/large-loads-action-plan/llap-quarterly-update-q3-2026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-nerc-q3-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "87494437fa9b7a1ee219ffe68e24f1b1f4bb38f19a67b5d299f70830d0482d8a",
+      "bytes": 6439954,
+      "publicationDate": null,
+      "reportPeriod": "Q3更新含10月8日董事会决定；目录10月14日",
+      "claimNature": "NERC程序进展；FERC批准与站点验收仍分开",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    },
+    {
+      "key": "ercot-nogrr",
+      "url": "https://www.ercot.com/mktrules/issues/NOGRR282",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-ercot-nogrr.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6add0ab16325d049f7d37cce4a02f8f97e8f08b36b32938b2f60fd598d0a7848",
+      "bytes": 32556,
+      "publicationDate": "2026-07-09",
+      "reportPeriod": "NOGRR282批准，2026-08-01生效",
+      "claimNature": "电网规则登记，不是逐站穿越测试结果",
+      "independence": "原始发布主体；同主体多份材料不增加独立来源，事件初报与标准进展不互为验收"
+    }
+  ],
+  "sourceDocumentCount": 9,
+  "attempts": [
+    {
+      "key": "eia-index",
+      "url": "https://www.eia.gov/electricity/data/eia860m/index.php",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-index.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "68ed8914a01804e14ccaa25af5bf38a6e68d748088a7516c8a27cad7621bbe41",
+      "bytes": 35025,
+      "contentAssessment": "adopted with stated limits"
+    },
+    {
+      "key": "pjm-event",
+      "url": "https://insidelines.pjm.com/pjm-dominion-review-large-load-transfer-event/",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-pjm-event.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0c16c3a108ea00aa38e029ff88d84d21daa9f4b9ee28594662c8f7f293d204a4",
+      "bytes": 459,
+      "contentAssessment": "challenge/insufficient body; not article evidence"
+    },
+    {
+      "key": "nerc-load",
+      "url": "https://www.nerc.com/initiatives/large-loads-action-plan",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-nerc-load.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6894d421f830973f8f55ee5a8c74c9c77edcb836eb90d38bc4c6331fd50294fe",
+      "bytes": 35034,
+      "contentAssessment": "adopted with stated limits"
+    },
+    {
+      "key": "ercot-nogrr",
+      "url": "https://www.ercot.com/mktrules/issues/NOGRR282",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-ercot-nogrr.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6add0ab16325d049f7d37cce4a02f8f97e8f08b36b32938b2f60fd598d0a7848",
+      "bytes": 32556,
+      "contentAssessment": "adopted with stated limits"
+    },
+    {
+      "key": "musashi-ir",
+      "url": "https://www.musashi.co.jp/en/ir/",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-musashi-ir.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "fa493b333e20899c84c4d342153e5f4eb673072984d4bf287c3a68fe12c8a77a",
+      "bytes": 10094,
+      "contentAssessment": "not adopted in batch27; retained for later verification or failed access"
+    },
+    {
+      "key": "musashi-old",
+      "url": "https://www.musashi.co.jp/en/newsrelease/summary_of_the_latest_ir_information_sharing.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-musashi-old.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f2bce0f6391ff2d4ffcce149fc22b5c438ceccf702fcbbcaaaf02ef5f03f7e1d",
+      "bytes": 10663,
+      "contentAssessment": "not adopted in batch27; retained for later verification or failed access"
+    },
+    {
+      "key": "xai-facts",
+      "url": "https://x.ai/memphis/fact-v-fiction",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-xai-facts.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "7a8de0e01ca1c908d9dd4534653203cd9a0e7f55dd895245d37b4926a6253d21",
+      "bytes": 10907,
+      "contentAssessment": "not adopted in batch27; retained for later verification or failed access"
+    },
+    {
+      "key": "tesla-resources",
+      "url": "https://www.tesla.com/support/energy/megapack/resources",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-tesla-resources.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "734707eb4ad638183d8defd0c4fa051904c6cb7de0be1ba6f14741d459b52908",
+      "bytes": 372,
+      "contentAssessment": "insufficient/challenge body; not product or warranty evidence"
+    },
+    {
+      "key": "tesla-proxy-original",
+      "url": "https://ir.tesla.com/_flysystem/s3/sec/000110465925090875/tm252787d3_ars.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-tesla-proxy-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1b93a72b07a995fca3837cfde2deadbaea01d88888d6098416fd89a747a69348",
+      "bytes": 21461370,
+      "contentAssessment": "not adopted in batch27; retained for later verification or failed access"
+    },
+    {
+      "key": "eia-august",
+      "url": "https://www.eia.gov/electricity/data/eia860m/xls/august_generator2026.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-august.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX direct",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b4b70abb4c217e8e2658c3bde7608a3d530e86a81279ccc572ced82a200e9f1c",
+      "bytes": 13955142,
+      "contentAssessment": "adopted with stated limits"
+    },
+    {
+      "key": "nerc-q3-original",
+      "url": "https://www.nerc.com/globalassets/initiatives/large-loads-action-plan/llap-quarterly-update-q3-2026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-nerc-q3-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "87494437fa9b7a1ee219ffe68e24f1b1f4bb38f19a67b5d299f70830d0482d8a",
+      "bytes": 6439954,
+      "contentAssessment": "adopted with stated limits"
+    },
+    {
+      "key": "nerc-ferc-original",
+      "url": "https://www.nerc.com/globalassets/initiatives/large-loads-action-plan/ferc-order-on-computational-loads.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-nerc-ferc-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a95a4d31ef6a7cb568dcee7c79cf915967ed6d43cb7eee2471bfaba3dc40bef4",
+      "bytes": 172181,
+      "contentAssessment": "actually NERC statement about FERC order, not FERC original order; not adopted as regulator original"
+    },
+    {
+      "key": "pjm-event-original",
+      "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/oc/2026/20260806/20260806-item-05---dominion-july-loss-of-load-event---presentation.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-pjm-event-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "status": "failed",
+      "error": "<urlopen error [Errno 8] nodename nor servname provided, or not known>",
+      "contentAssessment": "not adopted in batch27; retained for later verification or failed access"
+    },
+    {
+      "key": "musashi-financial",
+      "url": "https://www.musashi.co.jp/en/ir/library/financial_data/",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-musashi-financial.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "aa3e9b98b4b4a81e2622791e780be83d746e4fe3ceded10baeacc732ecfe240e",
+      "bytes": 3705,
+      "contentAssessment": "404 page body; no financial document obtained"
+    },
+    {
+      "key": "musashi-use",
+      "url": "https://musashi-es.co.jp/en/use-case/",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-musashi-use.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "dbcddfc1c1ca2aaabcf4d9e639d50da4660fdfa6c70ae852bb5894e6077f04ac",
+      "bytes": 4792,
+      "contentAssessment": "not adopted in batch27; retained for later verification or failed access"
+    },
+    {
+      "key": "tesla-megapack",
+      "url": "https://www.tesla.com/megapack",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-tesla-megapack.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ad3d54a92c6ebbe7c1139f9192d6c0c4eb35d228717c9e418120da9237e771f7",
+      "bytes": 322,
+      "contentAssessment": "insufficient/challenge body; not product or warranty evidence"
+    },
+    {
+      "key": "eia-july",
+      "url": "https://www.eia.gov/electricity/data/eia860m/xls/july_generator2026.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-july.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX direct",
+      "httpStatus": 200,
+      "status": "failed",
+      "error": "",
+      "contentAssessment": "non-archive URL returned HTTP200 but failed ZIP signature check; official index archive URL subsequently used"
+    },
+    {
+      "key": "eia-june",
+      "url": "https://www.eia.gov/electricity/data/eia860m/xls/june_generator2026.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-june.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX direct",
+      "httpStatus": 200,
+      "status": "failed",
+      "error": "",
+      "contentAssessment": "non-archive URL returned HTTP200 but failed ZIP signature check; official index archive URL subsequently used"
+    },
+    {
+      "key": "eia-july-archive",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/july_generator2026.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-july-archive.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX archive linked from EIA index",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9f348be6d6609b7e0c49a8c3cf872354a3bd2370051d0d4720246dc81bbe540d",
+      "bytes": 13932124,
+      "contentAssessment": "adopted with stated limits"
+    },
+    {
+      "key": "eia-june-archive",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/june_generator2026.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-june-archive.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX archive linked from EIA index",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "47d28a1e5599135b619d249971f35f03fef8a5b3062c2d66c436b55e8f8c3072",
+      "bytes": 13860880,
+      "contentAssessment": "adopted with stated limits"
+    },
+    {
+      "key": "eia-codes-archive",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/energy_source_codes_prime_mover.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-eia-codes-archive.xlsx",
+      "accessDate": "2026-10-16",
+      "backend": "official XLSX archive linked from EIA index",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "661176329dd77269ceb9d5b5883277c6cd319660c10e29ac4a7d65e61a8c4795",
+      "bytes": 16047,
+      "contentAssessment": "adopted with stated limits"
+    },
+    {
+      "key": "pjm-event-reader",
+      "url": "https://www.pjm.com/-/media/DotCom/committees-groups/committees/oc/2026/20260806/20260806-item-05---dominion-july-loss-of-load-event---presentation.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch27-pjm-event-reader.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "079b63461341553ce05c27c0163ce42789e6b0b31080c86fd36aa43527424f73",
+      "bytes": 15609,
+      "contentAssessment": "adopted with stated limits"
+    }
+  ],
+  "updates": {
+    "C48-6": {
+      "reading": "【初步机组表】EIA6/7/8月已取并按Plant ID+Generator ID匹配，NG的CT/GT/CA分列。8月Canyon Peak六GT合计156.6铭牌/133.2夏季MW进入OP；Riverton两GT退役。既有五CT铭牌修订不当新机交付，容量缺项保留，由未取改部分。",
+      "date": "2026-06/07/08月末；8月表发布09-24；核验10-16",
+      "review": "三期机组主键/原动机/日期/容量已提取；部分夏季字段及独立验收和修订原因缺",
+      "status": "部分读数"
+    },
+    "C52-2": {
+      "reading": "【初步机组表】8月7表40008记录；Operating28377中OP26126，其余备用/停运；Planned2311含TS155非商运。Retired7336含12条缺Plant ID历史记录；空容量不填零，保留源行。获取障碍已解除，由未取改部分。",
+      "date": "2026-08月末；发布2026-09-24；核验10-16",
+      "review": "全量原表及三期对照已读；缺主键/容量保留，运营月不替代独立商运验收",
+      "status": "部分读数"
+    },
+    "D07-8": {
+      "reading": "【事件初报】PJM8-06演示：7-22线路故障正常清除后约3800MW转备电，频率60.092Hz、BAAL9分钟内恢复；非合同柔性实调或全部训练振荡。NERC Q3补10-08注册修订程序；站点波形/控制版本仍缺。",
+      "date": "事件2026-07-22；报告08-06；NERC Q3含10-08决定，目录10-14；核验10-16",
+      "review": "事件原演示与新标准程序已核，未补成逐站最大斜率或合规验收",
+      "status": "部分读数"
+    },
+    "D07-9": {
+      "reading": "【规则/程序】NOGRR282于7-09批准、8-01生效；NERC10-08董事会注册修订50MW/100kV仍待FERC批准，不等于站点穿越通过。未取得逐站模型、测试、豁免及获准MW，保持部分。",
+      "date": "2026-07-09/08-01；NERC Q3含10-08决定，目录10-14；核验10-16",
+      "review": "地区规则批准/生效与NERC注册程序分列，站点测试和豁免缺",
+      "status": "部分读数"
+    }
+  },
+  "preservedFields": {
+    "constraints/C48-gas-turbines.md": {
+      "阶段": "| 阶段 | 【推断】**S2（确认，后段）**，标注日期 **2026-10-09**。保留登记表假设：远期交付槽位已商业化、订单价格仍强，满足确认期；扩产密集与估值偏高构成 S3 风险，但本次未核实同口径历史估值分位，不能确认“共识顶”。扩产兑现不自动等于 S4，尚缺订单价格企稳或下降、交期缩短的证据。具体依据见供给、估值及投资结论。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：大型固定式燃机，北美与亚洲公用事业、工业及数据中心项目，证据限核心 OEM 已接／在谈项目；日期：2026-10-09；依据：「供给响应与距缓解时间」三菱远期交付窗口及 Siemens 大机型供给受限，不外推全机型统一交期。 |",
+      "优势状态": "| 优势状态 | 【推断】增强；租金来源：短缺、交付权、生态；范围：核心 OEM 大型燃机设备与维护服务，北美及亚洲项目客户；日期：2026-10-09；依据：「机制：为什么卡」GEV 新订单价格上升及「谁拿租」三菱美国新机项目利润改善支持设备优势增强，服务租须单独验证。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【假设】**4/5**（本档案研究评分，非外部统计）：铸锻件、热端制造、工程验证与服务网络限制快速供给；但现有厂商扩产、模块化发电替代和需求延期能够压缩设备稀缺租，不能按永久垄断计价。 |",
+      "对象属性": "| 对象属性 | 【推断】主：物理短缺——「供给响应与距缓解时间」记录三菱已接大型燃机远期交付窗口及 Siemens 大机型供给受限，证明可靠可交付槽位受约束，而非仅凭寡头结构判断。 |"
+    },
+    "constraints/C52-power-availability-ipp.md": {
+      "阶段": "| 阶段 | 【推断】S2，标注日期 2026-10-09；保留登记表阶段。长协和容量紧张已确认；扩产密集，但尚无同口径估值处于周期高位的证据，不标 S3。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：美国PJM区域经可靠性折算的容量及数据中心等负荷客户，不能外推全国电力或所有IPP资产；日期：2026-10-09；依据：「机制：为什么卡」的容量拍卖触顶及可靠容量缺口，且「供给响应与距缓解时间」注明德州新增电力不能直接填补PJM。 |",
+      "优势状态": "| 优势状态 | 【推断】稳定；租金来源：交付权、短缺；范围：美国PJM现有核电及可交付可靠容量、已签长协的云厂客户；日期：2026-10-09；依据：「供给响应与距缓解时间」的长协与慢供给响应支持现有站址价值，但「可交付MW：资产与权利分列」的接入费用与净价缺口限制净租金判断。 |",
+      "定价与证据状态": "| 定价与证据状态 | 【推断】【假设】市场隐含预期：现有估值要求长期增长或现金率恢复，主分歧为所需增长年限超过证据；研究情景：沿用估值深研的冻结与有限调整FCFF双版，逐项区分VST中性格点、其余增长要求及CEG和NRG的现值上限不足，并以实际起供和净现金验证；置信度：低（完整EV、分部经济利润及PPA净价未核实）；最新核验日：2026-10-09（沿用档案证据）。 |",
+      "持久性评分": "| 持久性评分 | 【推断】【假设】4/5；现有接入点难复制，新增稳定电源建设慢；灵活负荷、自备电源及电价干预限制租金。 |",
+      "对象属性": "| 对象属性 | 【推断】主：区域交付权——「机制：为什么卡」要求节点、可靠容量及负荷接入同时成立，「可交付MW：资产与权利分列」进一步区分PPA、资产与接入权；次：物理短缺——「机制：为什么卡」的PJM可靠容量拍卖触顶且仍有缺口，构成区域可靠供给不足证据。 |"
+    }
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5"
+  },
+  "counts": {
+    "有读数": 47,
+    "部分读数": 211,
+    "本周未取": 46,
+    "季度待发布": 3
+  },
+  "summary": "第二十七批取得EIA三个月原始机组表，按主键追踪投运、退役及容量修订，并补PJM负荷事件和穿越制度；4行应取人工复核回写。累计168行（应取157、主动补核11），234项应取仍77项待审；当前47有读数/211部分/46未取/3待发布。",
+  "manualReview": {
+    "total": 168,
+    "due": 157,
+    "extra": 11,
+    "pending": 77
+  },
+  "dataset": "tasks/results/p13-eia860m-three-months.json",
+  "datasetSHA256": "733ed9c365380a79da6c7555d4e83aceab535f8acaa6fb42cd0fd2f8e3025369",
+  "artifacts": [
+    {
+      "path": "tasks/results/p13-eia860m-2026-08-records.csv",
+      "sha256": "26a2bf195417d0e4b502a6781a74097bffff01c595db66d9302a5a42830c9674",
+      "records": 40008,
+      "columns": [
+        "snapshotMonth",
+        "sheet",
+        "sourceRow",
+        "Plant ID",
+        "Generator ID",
+        "Unit Code",
+        "Plant Name",
+        "Plant State",
+        "Balancing Authority Code",
+        "Status",
+        "Energy Source Code",
+        "Prime Mover Code",
+        "Nameplate Capacity (MW)",
+        "Net Summer Capacity (MW)",
+        "Operating Year",
+        "Operating Month",
+        "Planned Operation Year",
+        "Planned Operation Month",
+        "Retirement Year",
+        "Retirement Month"
+      ]
+    },
+    {
+      "path": "tasks/results/p13-eia860m-ng-three-months.csv",
+      "sha256": "e98f0aa4b0c96989bb59ed9ad99577ab4949e7cbb184165f5f3830b21903875a",
+      "records": 17805,
+      "columns": [
+        "snapshotMonth",
+        "sheet",
+        "sourceRow",
+        "Plant ID",
+        "Generator ID",
+        "Unit Code",
+        "Plant Name",
+        "Plant State",
+        "Balancing Authority Code",
+        "Status",
+        "Energy Source Code",
+        "Prime Mover Code",
+        "Nameplate Capacity (MW)",
+        "Net Summer Capacity (MW)",
+        "Operating Year",
+        "Operating Month",
+        "Planned Operation Year",
+        "Planned Operation Month",
+        "Retirement Year",
+        "Retirement Month"
+      ]
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch27-nerc-q3-page1.png",
+      "sha256": "686778945497d41a89c06c8b8f60e630b179e9c5663fe26319fd6c8fcf7accb8",
+      "visuallyReviewed": true
+    }
+  ],
+  "limitations": [
+    "EIA初步记录可追溯修订，匹配变更不等于新建事件",
+    "12条历史退役记录主键缺失，夏季容量空值不填零",
+    "CT/GT/CA不包含全部天然气机组；CA非另一台燃机",
+    "NERC程序和ERCOT规则不代替逐站测试",
+    "未完成全库扫描、九项核心及22家公司完整验收"
+  ],
+  "futureRechecksActualComplete": false
+}

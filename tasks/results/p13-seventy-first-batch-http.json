@@ -1,0 +1,99 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "混合键合客户与交付口径",
+        "基数冲突",
+        "评价机"
+      ],
+      "sha256": "fefddf5d17a8b3088371f9b24e24f031d57f57cf31852d2ef96ee4ff44d7cf44"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESI客户基数与安装边界",
+        "18／15"
+      ],
+      "sha256": "800cbcc9bc5c84c39b58b209be46e063b0f138aced479cb74545c095eedfbba1"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十一批",
+        "18／15冲突"
+      ],
+      "sha256": "8166e13b6b223a16fdb0d463553d82a8edd40278a17c9d7778b0977a4dcd817d"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十一批口径补正"
+      ],
+      "sha256": "6d06e816900fc590f8e80ca4155a888c97fa427109b3ea8e958a38056e8a3838"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "054fdc642b2909fabd056fad876731fe789f70e6cb85af956889a6ae27b507b7"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "7bb2a42b7131c483af819b9bcd2ad3dcb5c954185c675b5b0900ee15ecb3508c"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "2c9d6d0c1e658add7f89a384425388d054693569f1ff9f74bb32cc97306b1bdf"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十一批"
+      ],
+      "sha256": "540e2860f0533bb07a97caa911216a5a4f7f07ab996444b0ba5cec757c9208ec"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十一批：BESI客户基数与安装边界"
+      ],
+      "sha256": "0ed9d78ad0febc90cd23aa90d7dc7fe93f4f052fa2573a9d18074a35041ab2ab"
+    }
+  ]
+}

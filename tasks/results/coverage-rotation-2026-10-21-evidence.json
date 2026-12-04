@@ -1,0 +1,153 @@
+{
+  "date": "2026-10-21",
+  "scope": "覆盖盲区、经济租接口与五条条件迁移路径的方法审计；不是全库周扫描或预测验证",
+  "baselineCommit": "60c832a0af843a46c9e7b7b8f4e96f50d60a0ad7",
+  "localEvidence": [
+    {
+      "path": "constraints/C17-euv-mask-inspection.md",
+      "finding": "所属环节明确排除晶圆检测；不能代表前道晶圆过程控制"
+    },
+    {
+      "path": "constraints/C20-advanced-packaging-equipment.md",
+      "finding": "先进封装设备边界；不等于前道晶圆检测"
+    },
+    {
+      "path": "reviews/2026-10-10-panorama-audit.md",
+      "finding": "量测与缺陷检测用C17/C20标为覆盖，存在对象错配；原文保留为历史"
+    },
+    {
+      "path": "constraints/C29-cmp-consumables.md",
+      "finding": "CMP边界不覆盖全部超纯过滤；集团业务不可重复归租"
+    },
+    {
+      "path": "constraints/C10-hbm-materials.md",
+      "finding": "NCF/TIM合并投资不能证明TIM独立短缺"
+    },
+    {
+      "path": "map/05-互联与网络.md",
+      "finding": "OCS和NIC/DPU已有待补入口；不得当作全新遗漏"
+    },
+    {
+      "path": "map/14-AI运行软件.md",
+      "finding": "共同负载D02已登记；新增行与已取得生产读数分开"
+    },
+    {
+      "path": "docs/BRIEF.md",
+      "finding": "五条路径原本已是条件关系；没有逐条固定对象/基线/原始判定窗口"
+    },
+    {
+      "path": "site/src/lib/views.ts",
+      "finding": "当前紧张为S2/S3且档案紧张标签，非全球关键路径求解；预测台账是提醒/回溯工具"
+    }
+  ],
+  "sources": [
+    {
+      "id": "KLA-FY2026",
+      "url": "https://ir.kla.com/sec-filings/annual-reports/content/0000319201-26-000027/klac-20260630.htm",
+      "periodEnd": "2026-06-30",
+      "publicationDate": "2026-08-06",
+      "accessDate": "2026-10-21",
+      "retrieval": "Exa检索及官方HTML正文",
+      "nature": "发行人年报",
+      "supports": "过程控制为独立业务对象，覆盖晶圆/掩膜/材料等",
+      "doesNotSupport": "各产品短缺、统一份额、客户净价或资本回报"
+    },
+    {
+      "id": "ENTG-CONTAMINATION",
+      "url": "https://www.entegris.com/en/home/our-science/by-solution-area/contamination-control.html",
+      "publicationDate": null,
+      "accessDate": "2026-10-21",
+      "retrieval": "官方HTML正文",
+      "nature": "供应商技术说明",
+      "supports": "液体/气体/空气过滤与污染控制的独立工艺接口",
+      "doesNotSupport": "客户净价、良率增益、全球缺口与经济租"
+    },
+    {
+      "id": "HENKEL-TIM",
+      "url": "https://next.henkel-adhesives.com/au/en/brochures/material-solutions-for-ai-data-center.html",
+      "publicationDate": null,
+      "accessDate": "2026-10-21",
+      "retrieval": "公开页及检索索引；动态产品详情未完整提取",
+      "nature": "供应商方案",
+      "supports": "热界面材料作为待核验技术子对象",
+      "doesNotSupport": "营销改善比例、客户资格、短缺或持续收费权"
+    },
+    {
+      "id": "GOOGLE-JUPITER",
+      "url": "https://research.google/pubs/jupiter-evolving-transforming-googles-datacenter-network-via-optical-circuit-switches-and-software-defined-networking/",
+      "publicationDate": "2022",
+      "accessDate": "2026-10-21",
+      "retrieval": "官方论文页正文及Jina Reader",
+      "nature": "历史生产网络论文，SIGCOMM 2022",
+      "supports": "OCS/拓扑与软件可改变网络架构及资源系数",
+      "doesNotSupport": "全部2026 AI训练网络均采用该方案或全光链同向收益"
+    },
+    {
+      "id": "META-RELIABILITY",
+      "url": "https://engineering.fb.com/2025/07/22/data-infrastructure/how-meta-keeps-its-ai-hardware-reliable/",
+      "publicationDate": "2025-07-22",
+      "accessDate": "2026-10-21",
+      "retrieval": "官方工程博客正文",
+      "nature": "运营者历史经验",
+      "supports": "所述Llama 3样本硬件问题造成超过66%训练中断，诊断/节点资格/恢复影响产出",
+      "doesNotSupport": "2026全行业故障率或独立软件租金"
+    },
+    {
+      "id": "NERC-ELECTRIC-GAS",
+      "url": "https://www.nerc.com/globalassets/initiatives/electric-gas-interdependence/electricity_natural_gas_strategy.pdf",
+      "publicationDate": "2025-08",
+      "accessDate": "2026-10-21",
+      "retrieval": "原始PDF正文，5页；采用封面日期",
+      "nature": "可靠性机构战略机制分析",
+      "supports": "天然气供应、运输与交付依赖风险需要逐站核验",
+      "doesNotSupport": "特定管线已短缺或所有自备气电不可靠"
+    },
+    {
+      "id": "STANFORD-DUAL",
+      "url": "https://web.stanford.edu/class/msande314/lecture04OPTMLDS",
+      "publicationDate": null,
+      "accessDate": "2026-10-21",
+      "retrieval": "原始PDF，第5页影子价格与敏感度",
+      "nature": "优化理论讲义",
+      "supports": "在相应假设/有效范围内，约束放松的边际目标贡献",
+      "doesNotSupport": "供应商实际报价/利润，或AI产业模型已经拟合"
+    }
+  ],
+  "retrievalLimits": {
+    "skills": [
+      "agent-reach",
+      "buffett"
+    ],
+    "exa": "KLA请求成功；部分其他请求免费限流，限流不是不存在证据",
+    "fallback": "官方HTML与原始PDF；未取得客户合同、作业日志或采购净价",
+    "updateCheck": "agent-reach v1.5.0，check-update确认已是最新；未修改安装环境",
+    "temporarySourceDirectory": "/tmp/ai-chain-omissions-2026-10-21"
+  },
+  "conclusions": {
+    "newUnnumberedObservations": [
+      "前道晶圆过程控制（缺陷检测与量测）",
+      "超纯过滤、净化与污染控制"
+    ],
+    "measurementOrSubobjectGaps": [
+      "热界面材料",
+      "OCS与NIC/DPU",
+      "集群可靠性/恢复/成功作业",
+      "同站址供气/许可/降额/共同故障"
+    ],
+    "registeredPathIds": [
+      "MH01",
+      "MH02",
+      "MH03",
+      "MH04",
+      "MH05"
+    ],
+    "scoreablePaths": 0,
+    "outOfSampleValidated": false,
+    "readinessReviewDate": "2027-01-31",
+    "readinessDateIsIndustryForecast": false,
+    "toyExampleIsEmpirical": false,
+    "noNewCIds": true,
+    "noStageGradeOrAccessChanges": true,
+    "p14Restarted": false
+  }
+}

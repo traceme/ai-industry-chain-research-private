@@ -1,0 +1,161 @@
+Title: OpenRouter Top Models (Oct 2026): Rankings & Prices
+URL: https://www.teamday.ai/blog/top-ai-models-openrouter-2026
+Published: 2026-03-06T00:00:00.000Z
+Author: Jozo
+Highlights:
+Source: OpenRouter's public rankings, fetched October 31, 2026. The weekly view covers the trailing seven days that end with the most recent complete day, so October 24 through October 30, 2026. "Change" compares those seven days with the seven before them. "Share" is each model's share of the top 20 models' tokens (154.6T in total), not of all OpenRouter traffic. Tokens are input plus output.
+
+Prices are per 1M input / output tokens from OpenRouter's per-model endpoint API (`/api/v1/models/ /endpoints`) on October 31, 2026, and each one names its provider: the model maker's own endpoint where it serves the model on OpenRouter, otherwise the provider shown. The single price on each OpenRouter model page is one provider's quote and moves as providers join: on October 31 it showed GLM 5.3 at $0.07 input / $1.40 output from Wafer's FP4 route, while Z.ai's own endpoint charged $1.40 / $4.40.
+
+| Rank | Model | OpenRouter ID | Tokens (week) | Share | Change | Input / output per 1M (provider) | Context |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| 1 | DeepSeek V4.1 Flash 1017 | `deepseek/deepseek-v4.1-flash-1017` | 45.5T | 29.4% | +70% | $0.15 / $0.60 off-peak; $0.30 / $1.20 peak (DeepSeek) | 1,048,576 |
+| 2 | GLM 5.3 Flash | `z-ai/glm-5.3-flash` | 16.1T | 10.4% | +36% | $0.15 / $0.50 (Z.ai) | 1,048,576 |
+| 3 | DeepSeek V4.1 Flash (0910) | `deepseek/deepseek-v4.1-flash` | 15.2T | 9.8% | −26% | $0.14 / $0.42, 30% promotional discount (DeepInfra) | 1,048,576 |
+| 4 | GPT-6 Luna | `openai/gpt-6-luna` | 10.9T | 7.1% | +62% | $0.10 / $0.50 (OpenAI) | 1,050,000 |
+| 5 | Tencent Hy4 preview | `tencent/hy4-preview` | 9.33T | 6.0% | +6% | $0.834 / $2.501; 10% less 16:00–24:00 UTC (Tencent) | 1,048,576 |
+| 6 | Claude Opus 5.5 | `anthropic/claude-opus-5.5` | 7.31T | 4.7% | −9% | $4 / $20 (Anthropic) | 1,000,000 |
+| 7 | Step 5 Preview | `stepfun/step-5-preview` | 6.30T | 4.1% | +209% | $1 / $2.70 (StepFun) | 1,000,000 |
+| 8 | MiniMax M3.1 Flash | `minimax/minimax-m3.1-flash` | 5.04T | 3.3% | +2,599% | $0.15 / $0.60; half 15:00–01:00 UTC (MiniMax) | 1,048,576 |
+| 9 | GLM 5.3 | `z-ai/glm-5.3` | 4.62T | 3.0% | −8% | $1.40 / $4.40 (Z.ai) | 1,048,576 |
+| 10 | DeepSeek V4 Flash 0731 | `deepseek/deepseek-v4-flash-0731` | 3.93T | 2.5% | −6% | $0.06 / $0.18 (DeepInfra) | 1,048,576 |
+| 11 | GPT-6.1 Sol | `openai/gpt-6.1-sol` | 3.73T | 2.4% | +55% | $2 / $10 (OpenAI) | 1,050,000 |
+| 12 | Nemotron 3 Ultra (free) | `nvidia/nemotron-3-ultra-550b-a55b:free` | 3.45T | 2.2% | −37% | $0 / $0 | 1,000,000 |
+| 13 | Jev 1.13 | `typesafe/jev-1.13` | 3.16T | 2.0% | +8% | $0.042 input, no output charge (TypeSafe) | 262,144 |
+| 14 | MiMo-V2.6-Flash | `xiaomi/mimo-v2.6-flash` | 3.11T | 2.0% | −58% | $0.14 / $0.28 (Xiaomi) | 1,048,576 |
+| 15 | GPT-5.6 Luna | `openai/gpt-5.6-luna` | 3.11T | 2.0% | +85% | $0.20 / $1.20 (OpenAI) | 1,050,000 |
+| 16 | Tencent Hy3 | `tencent/hy3` | 3.04T | 2.0% | +2% | $0.132 / $0.528; $0.0825 / $0.33 16:00–24:00 UTC (Tencent) | 262,144 |
+| 17 | DeepSeek V4 Flash 0423 | `deepseek/deepseek-v4-flash` | 2.78T | 1.8% | 0% | $0.09 / $0.18 (DeepInfra) | 1,048,576 |
+| 18 | Claude Haiku 5.5 | `anthropic/claude-haiku-5.5` | 2.66T | 1.7% | 0% | $0.10 / $0.50; $0.50 / $2.50 above 100K prompt tokens (Anthropic) | 1,000,000 |
+| 19 | Claude Sonnet 5.5 | `anthropic/claude-sonnet-5.5` | 2.63T | 1.7% | +2% | $2 / $10 (Anthropic) | 1,000,000 |
+| 20 | Muse Spark 1.3 Contributor | `meta/muse-spark-1.3-contributor` | 2.63T | 1.7% | −12% | $0.10 / $0.20 (Meta) | 1,048,576 |
+
+---
+
+Title: Most Used AI Models: Daily Token Rankings (OpenRouter) | SF·SIX
+URL: https://sfsi.exchange/rankings/most-used-ai-models
+Published: N/A
+Author: SF
+Highlights:
+On 2026-11-02 (UTC), the most-used AI model on OpenRouter was DeepSeek V4.1 Flash 1017 with 7,788,209,424,509 tokens, 27.00% of the tokens in OpenRouter’s named daily rows. Source: OpenRouter rankings, 2026-10-04 to 2026-11-02.
+
+## Top 50 models by tokens on 2026-11-02
+
+Top 50 models by tokens on 2026-11-02
+
+| Rank | Model | Tokens (UTC day) | Share of named rows | Change vs 2026-10-26 | Standard price (in / out) |
+| --- | --- | --- | --- | --- | --- |
+| 1 | DeepSeek V4.1 Flash 1017 DeepSeek | 7,788,209,424,509 | 27.00% | +43.6% | $0.035 / $0.315 |
+| 2 | GLM 5.3 Flash Z.ai (Zhipu) | 2,584,995,378,456 | 8.96% | +13.7% | $0.033 / $0.242 |
+| 3 | DeepSeek V4.1 Flash DeepSeek | 2,414,388,490,679 | 8.37% | +9.1% | $0.035 / $0.315 |
+| 4 | Hy4 preview Tencent | 1,580,500,567,481 | 5.48% | +13.0% | $0.834 / $2.50 |
+| 5 | GPT-5.6 Luna OpenAI | 1,313,342,434,267 | 4.55% | +311.2% | $0.20 / $1.20 |
+| 6 | GPT-6 Luna OpenAI | 1,122,007,411,481 | 3.89% | −26.2% | $0.10 / $0.50 |
+| 7 | Step 5 Preview StepFun | 1,011,767,065,339 | 3.50% | +26.3% | $1.00 / $2.70 |
+| 8 | Claude Opus 5.5 Anthropic | 978,280,169,099 | 3.39% | −6.0% | $4.00 / $20.00 |
+| 9 | MiniMax M3.1 Flash MiniMax | 906,469,511,379 | 3.14% | +33.7% | $0.05 / $0.20 |
+| 10 | Kimi K3.1 Pro Moonshot AI | 720,072,899,816 | 2.49% | +275.8% | $2.00 / $10.00 |
+| 11 | DeepSeek V4 Flash 0731 DeepSeek | 571,178,343,052 | 1.98% | −8.7% | $0.07 / $0.14 |
+| 12 | GPT-6.1 Sol OpenAI | 550,356,779,317 | 1.90% | +48.4% | $2.00 / $10.00 |
+| 13 | GLM 5.3 Z.ai (Zhipu) | 532,066,459,406 | 1.84% | −40.3% | $0.28 / $0.88 |
+| 14 | Nemotron 3.5 Super VL NVIDIA | 471,241,090,562 | 1.63% | +119.7% | $0.10 / $0.40 |
+| 15 | typesafe/jev-1.13-20260917 No current SF·SIX profile | 467,921,544,702 | 1.62% | +11.2% | Not reported |
+| 16 | Hy3 Tencent | 456,397,016,045 | 1.58% | −12.9% | $0.132 / $0.528 |
+| 17 | meta/muse-spark-1.3-contributor-20260902 No current SF·SIX profile | 398,447,743,285 | 1.38% | +5.3% | Not reported |
+| 18 | Nemotron 3 Ultra NVIDIA | 361,083,794,250 | 1.25% | −17.5% | $0.50 / $2.20 |
+| 19 | MiMo-V2.6-Flash Xiaomi | 358,857,178,707 | 1.24% | −24.8% | $0.112 / $0.224 |
+| 20 | DeepSeek V4 Flash 0423 DeepSeek | 355,594,028,064 | 1.23% | −12.2% | $0.0826 / $0.1652 |
+| 21 | Claude Haiku 5.5 Anthropic | 352,881,494,431 | 1.22% | +2.1% | $0.10 / $0.50 |
+| 22 | Claude Sonnet 5.5 Anthropic | 337,986,340,245 | 1.17% | −1.1% | $2.00 / $10.00 |
+| 23 | Kimi K3 Moonshot AI | 260,952,704,993 | 0.90% | +32.8% | $0.1729 / $9.74 |
+| 24 | Gemini 3.8 Flash Google DeepMind | 247,842,541,526 | 0.85% | +3.0% | $0.75 / $3.75 |
+| 25 | typesafe/jev-1.14-20261014 No current SF·SIX profile | 247,414,658,433 | 0.85% | +5.6% | Not reported |
+| 26 | Solar Mini 4 Upstage | 214,844,636,970 | 0.74% | +7.4% | $0.05 / $0.20 |
+| 27 | Nemotron 3.5 Lightning NVIDIA | 161,805,343,469 | 0.56% | +15.1% | $0.025 / $0.12 |
+| 28 | Gemini 4 Argon Google DeepMind | 160,097,889,917 | 0.55% | +32.5% | $2.00 / $10.00 |
+| 29 | MiMo-V2.6-Pro Xiaomi | 145,944,309,139 | 0.50% | −31.3% | $0.387 / $0.783 |
+| 30 | GLM 5.2 Z.ai (Zhipu) | 136,256,027,419 | 0.47% | −2.0% | $0.12 / $1.40 |
+| 31 | GPT-6.1 Terra OpenAI | 122,810,286,498 | 0.42% | Not in named rows | $1.00 / $5.00 |
+| 32 | Dots3-Note Preview (free) Dots Studio | 109,509,945,711 | 0.37% | +9.1% | Not reported |
+| 33 | Qwen3.8 27B Qwen (Alibaba) | 104,699,700,174 | 0.36% | +41.6% | $0.039 / $1.25 |
+| 34 | DeepSeek V4 Pro 0423 DeepSeek | 103,878,760,400 | 0.36% | +18.8% | $0.90 / $1.50 |
+| 35 | MiniMax M3 MiniMax | 100,290,594,268 | 0.34% | −54.2% | $0.23 / $0.96 |
+| 36 | DeepSeek V4 Pro 0813 DeepSeek | 100,147,225,948 | 0.34% | −14.5% | $0.66 / $1.98 |
+| 37 | GPT-6 Luna Pro OpenAI | 94,215,773,438 | 0.32% | +11.5% | $0.10 / $0.50 |
+| 38 | Gemini 3 Flash Preview Google DeepMind | 91,089,582,145 | 0.31% | −6.1% | $0.50 / $3.00 |
+| 39 | Step 3.7 Flash StepFun | 86,654,211,350 | 0.30% | +56.2% | $0.20 / $1.15 |
+| 40 | Gemini 3.1 Flash Lite Google DeepMind | 83,257,673,290 | 0.28% | −16.3% | $0.25 / $1.50 |
+| 41 | Claude Sonnet 5 Anthropic | 80,814,419,108 | 0.28% | −6.2% | $2.00 / $10.00 |
+| 42 | Qwen3.7 Flash Qwen (Alibaba) | 72,736,454,914 | 0.25% | Not in named rows | $0.03 / $0.13 |
+| 43 | Solar Pro 4 Upstage | 68,855,030,134 | 0.23% | +1.9% | $0.15 / $0.60 |
+| 44 | Gemma 4 31B Google DeepMind | 68,458,668,361 | 0.23% | +3.1% | $0.104 / $0.174 |
+| 45 | Qwen3.8 Flash Qwen (Alibaba) | 63,911,014,126 | 0.22% | −26.7% | $0.15 / $0.47 |
+| 46 | Gemini 3.7 Flash Google DeepMind | 59,816,751,432 | 0.20% | +9.5% | $0.75 / $3.75 |
+| 47 | Inkling Thinking Machines | 56,357,211,136 | 0.19% | +6.6% | $1.00 / $4.05 |
+| 48 | Gemma 4 26B A4B Google DeepMind | 55,025,643,186 | 0.19% | +1.4% | $0.04 / $0.15 |
+| 49 | gpt-oss-120b OpenAI | 54,685,209,297 | 0.18% | +5.4% | $0.035 / $0.129 |
+| 50 | GPT-6 Astra OpenAI | 49,361,927,432 | 0.17% | −4.0% | $10.00 / $50.00 |
+
+...
+
+Tokens routed through OpenRouter only, not global usage of these models: direct API traffic to each lab and other gateways is not included. OpenRouter publishes named rows for the most-used models each day; models outside them are not zero, they are unknown. Batch and other routing variants are counted with their base model. The same data feeds the NATDAQ usage indexes (index method there) and the usage ladders of the AI prediction markets.
+
+---
+
+Title: DeepSeek V4.1 Flash vs GPT-6 Luna - AI Model Comparison | OpenRouter
+URL: https://openrouter.ai/compare/deepseek/deepseek-v4.1-flash/openai/gpt-6-luna
+Published: N/A
+Author: N/A
+Highlights:
+## Pricing
+
+DeepSeek V4.1 Flash
+
+Input
+
+$0.033/ M tokens
+
+GPT-6 Luna
+
+$0.10/ M tokens
+
+DeepSeek V4.1 Flash
+
+Output
+
+$0.132/ M tokens
+
+GPT-6 Luna
+
+Output
+
+$0.50/ M tokens
+
+DeepSeek V4.1 Flash
+
+Cached input
+
+$0.00066/ M tokens
+
+GPT-6 Luna
+
+Cached input
+
+$0.
+
+---
+
+Title: Anthropic Model Token Volume on OpenRouter Up 3.6x Since Opus 5.5 Launch | TokenPost
+URL: https://www.tokenpost.com/news/technology/41426
+Published: 2026-10-26T23:15:38.000Z
+Author: Simon Yoon
+Highlights:
+Token volume for Anthropic models routed through OpenRouter was up 3.6x on a ... 22, a rise that coincided with two later releases and lower-priced model options.
+
+...
+
+OpenRouter groups prompt and completion tokens routed through its API into daily UTC buckets. Its rankings exclude requests that users or apps keep private and do not measure user counts or spending. The 3.6x change therefore describes token activity on OpenRouter, rather than Anthropic’s total usage, customer base or revenue.
+
+...
+
+Opus costs $4 per million input tokens and $20 per million output tokens. Sonnet costs $2 and $10, respectively. Haiku costs $0.10 per million input tokens and $0.50 per million output tokens for prompts up to 100,000 tokens; for longer prompts, those rates rise to $0.50 and $2.50. At the lower tier, Haiku’s input and output rates are each one-twentieth of Sonnet’s. The listed rates are per million tokens, rather than an estimate of what OpenRouter users spent.

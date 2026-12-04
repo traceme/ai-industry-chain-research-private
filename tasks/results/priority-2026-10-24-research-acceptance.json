@@ -1,0 +1,190 @@
+{
+  "date": "2026-10-24",
+  "baseCommit": "6c97dd04d7af77f8c31f99819c5a17ad70a98e35",
+  "scope": "Offline file integrity, record alignment, selected arithmetic and explicit unknown boundaries; not all external facts independently verified.",
+  "checks": [
+    {
+      "name": "pre-work snapshot protection: historical audits, P14/P15, images, protocols, AGENTS",
+      "passed": true,
+      "detail": {
+        "files": 2401,
+        "mismatches": []
+      }
+    },
+    {
+      "name": "84 register identities, stages, grades and admission preserved",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "307 unique live and reviewed IDs",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "scope, triggers, status and panel fields unchanged",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "row decisions agree with baseline and live readings",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "20 changes and 287 retained, including preserved BE additions",
+      "passed": true,
+      "detail": {
+        "changed": [
+          "C30-1",
+          "C30-3",
+          "C31-4",
+          "C33-3",
+          "C48-6",
+          "C52-2",
+          "D01-5",
+          "D02-1",
+          "D02-2",
+          "D03-1",
+          "D04-2",
+          "C08-1",
+          "D02-15",
+          "D03-3",
+          "D04-4",
+          "D07-8",
+          "D12-2",
+          "C83-2",
+          "C38-6",
+          "C49-8"
+        ],
+        "retained": 287
+      }
+    },
+    {
+      "name": "reading status counts",
+      "passed": true,
+      "detail": {
+        "有读数": 24,
+        "部分读数": 245,
+        "本周未取": 37,
+        "季度待发布": 1
+      }
+    },
+    {
+      "name": "A/B cover all 307 IDs once",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ten panels identical in A/B",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "seven triggers preserve unknown and historical boundaries",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "58 search groups cover every row; four failed attempts excluded",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "26 current dossier hashes, review texts and index match",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "no unqualified audit pass; C32/C37 v3, six v2 and eighteen v1",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "21 scan originals and 37 priority responses archived without alteration",
+      "passed": true,
+      "detail": []
+    },
+    {
+      "name": "ERCOT original binaries and inspected chart retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "EIA all seven sheets and keyed month comparison reproduce exactly",
+      "passed": true,
+      "detail": {
+        "augustRecords": true,
+        "septemberRecords": true,
+        "sevenSheetsEach": true,
+        "oldMissingIDsRemainUnmatched": true,
+        "onlyNGTargetEnteringOP": true,
+        "GRECActualMonth": true,
+        "GRECActualYear": true,
+        "GRECNameplateMW": true,
+        "GRECSummerMW": true
+      }
+    },
+    {
+      "name": "fixed providers, standard tier and per-million units",
+      "passed": true,
+      "detail": {
+        "deepseek": [
+          "0.07000000",
+          "0.5000000",
+          "0.008000000"
+        ],
+        "openai": [
+          "0.1000000",
+          "0.5000000",
+          "0.01000000"
+        ],
+        "anthropic": [
+          "4.000000",
+          "20.00000",
+          "0.2000000"
+        ]
+      }
+    },
+    {
+      "name": "fixed rolling basket arithmetic (not independent weekly samples)",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "WDC same-quarter cash bridge arithmetic",
+      "passed": true,
+      "detail": "Arithmetic only; statement classification and period reviewed in source-findings, not independently attested."
+    },
+    {
+      "name": "four workstreams retain explicit factual gaps",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "Childress original window, reported floor and unknown cash retained",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "both product objects retain five missing economic fields",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "ERCOT two events are not falsely assigned sites or causes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local Markdown targets in changed research and review files exist",
+      "passed": true,
+      "detail": {
+        "files": 30,
+        "broken": []
+      }
+    }
+  ],
+  "passed": true,
+  "overallObjectiveSatisfied": false
+}

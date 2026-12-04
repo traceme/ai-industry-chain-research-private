@@ -1,0 +1,793 @@
+{
+  "date": "2026-10-19",
+  "period": "TTM ended 2026-06-30; capital at June 30",
+  "unit": "million USD",
+  "sources": {
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      "path": "/tmp/ai-chain-p14-cdns-lease-tax/annual.txt",
+      "sha256": "6cb9403175c3f83c8f711c9e7738b2a342f74ca336343013a24b9024122a9fb1",
+      "periodEnd": "2025-12-31",
+      "publicationDate": "2026-02-19",
+      "reviewDate": "2026-10-19",
+      "method": "Fresh agent-reach/Jina HTTP200; official SEC page crosscheck",
+      "independence": "发行人一手；跨期/镜像不计独立来源"
+    },
+    "half": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "path": "/tmp/ai-chain-p14-cdns-lease-tax/half.txt",
+      "sha256": "8e9109fa170b4a3c90deee6d14206125fbe36bf71a7f57e6e71227d1b942a4bc",
+      "periodEnd": "2026-06-30",
+      "publicationDate": "2026-07-29",
+      "reviewDate": "2026-10-19",
+      "method": "Fresh agent-reach/Jina HTTP200; official SEC page crosscheck",
+      "independence": "发行人一手；跨期/镜像不计独立来源"
+    }
+  },
+  "bindings": {
+    "annual:Net income": {
+      "label": "Net income",
+      "sourceTokens": [
+        "1,108,888",
+        "1,055,484",
+        "1,041,144"
+      ],
+      "values": [
+        "1108.888",
+        "1055.484",
+        "1041.144"
+      ]
+    },
+    "half:Net income": {
+      "label": "Net income",
+      "sourceTokens": [
+        "702,736",
+        "433,630"
+      ],
+      "values": [
+        "702.736",
+        "433.63"
+      ]
+    },
+    "annual:Depreciation and amortization": {
+      "label": "Depreciation and amortization",
+      "sourceTokens": [
+        "227,828",
+        "196,935",
+        "145,292"
+      ],
+      "values": [
+        "227.828",
+        "196.935",
+        "145.292"
+      ]
+    },
+    "half:Depreciation and amortization": {
+      "label": "Depreciation and amortization",
+      "sourceTokens": [
+        "201,611",
+        "106,592"
+      ],
+      "values": [
+        "201.611",
+        "106.592"
+      ]
+    },
+    "annual:Stock-based compensation": {
+      "label": "Stock-based compensation",
+      "sourceTokens": [
+        "455,175",
+        "391,219",
+        "325,611"
+      ],
+      "values": [
+        "455.175",
+        "391.219",
+        "325.611"
+      ]
+    },
+    "half:Stock-based compensation": {
+      "label": "Stock-based compensation",
+      "sourceTokens": [
+        "285,073",
+        "225,938"
+      ],
+      "values": [
+        "285.073",
+        "225.938"
+      ]
+    },
+    "annual:Gain on divestitures and investments, net": {
+      "label": "Gain on divestitures and investments, net",
+      "sourceTokens": [
+        "(69,089)",
+        "(49,593)",
+        "(34,602)"
+      ],
+      "values": [
+        "-69.089",
+        "-49.593",
+        "-34.602"
+      ]
+    },
+    "half:Gain on divestitures and investments, net": {
+      "label": "Gain on divestitures and investments, net",
+      "sourceTokens": [
+        "(85,817)",
+        "(36,654)"
+      ],
+      "values": [
+        "-85.817",
+        "-36.654"
+      ]
+    },
+    "annual:Deferred income taxes": {
+      "label": "Deferred income taxes",
+      "sourceTokens": [
+        "66,048",
+        "(128,737)",
+        "(36,512)"
+      ],
+      "values": [
+        "66.048",
+        "-128.737",
+        "-36.512"
+      ]
+    },
+    "half:Deferred income taxes": {
+      "label": "Deferred income taxes",
+      "sourceTokens": [
+        "76,189",
+        "3,241"
+      ],
+      "values": [
+        "76.189",
+        "3.241"
+      ]
+    },
+    "annual:ROU asset amortization and change in operating lease liabilities": {
+      "label": "ROU asset amortization and change in operating lease liabilities",
+      "sourceTokens": [
+        "6,016",
+        "(1,920)",
+        "451"
+      ],
+      "values": [
+        "6.016",
+        "-1.92",
+        "0.451"
+      ]
+    },
+    "half:ROU asset amortization and change in operating lease liabilities": {
+      "label": "ROU asset amortization and change in operating lease liabilities",
+      "sourceTokens": [
+        "1,072",
+        "2,629"
+      ],
+      "values": [
+        "1.072",
+        "2.629"
+      ]
+    },
+    "annual:Other non-cash items": {
+      "label": "Other non-cash items",
+      "sourceTokens": [
+        "7,166",
+        "6,138",
+        "6,570"
+      ],
+      "values": [
+        "7.166",
+        "6.138",
+        "6.57"
+      ]
+    },
+    "half:Other non-cash items": {
+      "label": "Other non-cash items",
+      "sourceTokens": [
+        "3,921",
+        "3,502"
+      ],
+      "values": [
+        "3.921",
+        "3.502"
+      ]
+    },
+    "annual:Net cash provided by operating activities": {
+      "label": "Net cash provided by operating activities",
+      "sourceTokens": [
+        "1,728,781",
+        "1,260,551",
+        "1,349,176"
+      ],
+      "values": [
+        "1728.781",
+        "1260.551",
+        "1349.176"
+      ]
+    },
+    "half:Net cash provided by operating activities": {
+      "label": "Net cash provided by operating activities",
+      "sourceTokens": [
+        "990,711",
+        "864,624"
+      ],
+      "values": [
+        "990.711",
+        "864.624"
+      ]
+    },
+    "annual:Cash paid for interest": {
+      "label": "Cash paid for interest",
+      "sourceTokens": [
+        "111,951",
+        "43,219",
+        "34,934"
+      ],
+      "values": [
+        "111.951",
+        "43.219",
+        "34.934"
+      ]
+    },
+    "half:Cash paid for interest": {
+      "label": "Cash paid for interest",
+      "sourceTokens": [
+        "63,629",
+        "55,971"
+      ],
+      "values": [
+        "63.629",
+        "55.971"
+      ]
+    },
+    "annual:Receivables": {
+      "label": "Receivables",
+      "sourceTokens": [
+        "(274,894)",
+        "(180,287)",
+        "(11,748)"
+      ],
+      "values": [
+        "-274.894",
+        "-180.287",
+        "-11.748"
+      ]
+    },
+    "half:Receivables": {
+      "label": "Receivables",
+      "sourceTokens": [
+        "(38,326)",
+        "(11,211)"
+      ],
+      "values": [
+        "-38.326",
+        "-11.211"
+      ]
+    },
+    "annual:Inventories": {
+      "label": "Inventories",
+      "sourceTokens": [
+        "(91,029)",
+        "(82,771)",
+        "(65,895)"
+      ],
+      "values": [
+        "-91.029",
+        "-82.771",
+        "-65.895"
+      ]
+    },
+    "half:Inventories": {
+      "label": "Inventories",
+      "sourceTokens": [
+        "(106,987)",
+        "7,528"
+      ],
+      "values": [
+        "-106.987",
+        "7.528"
+      ]
+    },
+    "annual:Prepaid expenses and other": {
+      "label": "Prepaid expenses and other",
+      "sourceTokens": [
+        "43,382",
+        "(81,529)",
+        "39,015"
+      ],
+      "values": [
+        "43.382",
+        "-81.529",
+        "39.015"
+      ]
+    },
+    "half:Prepaid expenses and other": {
+      "label": "Prepaid expenses and other",
+      "sourceTokens": [
+        "56,296",
+        "(24,201)"
+      ],
+      "values": [
+        "56.296",
+        "-24.201"
+      ]
+    },
+    "annual:Other assets": {
+      "label": "Other assets",
+      "sourceTokens": [
+        "(18,569)",
+        "11,866",
+        "(45,784)"
+      ],
+      "values": [
+        "-18.569",
+        "11.866",
+        "-45.784"
+      ]
+    },
+    "half:Other assets": {
+      "label": "Other assets",
+      "sourceTokens": [
+        "(20,470)",
+        "12,239"
+      ],
+      "values": [
+        "-20.47",
+        "12.239"
+      ]
+    },
+    "annual:Accounts payable and accrued liabilities": {
+      "label": "Accounts payable and accrued liabilities",
+      "sourceTokens": [
+        "184,897",
+        "33,676",
+        "5,415"
+      ],
+      "values": [
+        "184.897",
+        "33.676",
+        "5.415"
+      ]
+    },
+    "half:Accounts payable and accrued liabilities": {
+      "label": "Accounts payable and accrued liabilities",
+      "sourceTokens": [
+        "(255,486)",
+        "115,603"
+      ],
+      "values": [
+        "-255.486",
+        "115.603"
+      ]
+    },
+    "annual:Deferred revenue": {
+      "label": "Deferred revenue",
+      "sourceTokens": [
+        "69,411",
+        "66,478",
+        "(21,583)"
+      ],
+      "values": [
+        "69.411",
+        "66.478",
+        "-21.583"
+      ]
+    },
+    "half:Deferred revenue": {
+      "label": "Deferred revenue",
+      "sourceTokens": [
+        "169,728",
+        "21,824"
+      ],
+      "values": [
+        "169.728",
+        "21.824"
+      ]
+    },
+    "annual:Other long-term liabilities": {
+      "label": "Other long-term liabilities",
+      "sourceTokens": [
+        "13,551",
+        "23,592",
+        "1,802"
+      ],
+      "values": [
+        "13.551",
+        "23.592",
+        "1.802"
+      ]
+    },
+    "half:Other long-term liabilities": {
+      "label": "Other long-term liabilities",
+      "sourceTokens": [
+        "1,171",
+        "3,964"
+      ],
+      "values": [
+        "1.171",
+        "3.964"
+      ]
+    },
+    "half:Cash paid for income taxes, net": {
+      "label": "Cash paid for income taxes, net",
+      "sourceTokens": [
+        "333,744",
+        "154,807"
+      ],
+      "values": [
+        "333.744",
+        "154.807"
+      ]
+    },
+    "annual:cashTax": {
+      "section": "Cash Taxes Paid",
+      "sourceTokens": [
+        "247,367"
+      ],
+      "values": [
+        "247.367"
+      ]
+    },
+    "annual:Total provision for income taxes": {
+      "label": "Total provision for income taxes",
+      "sourceTokens": [
+        "413,155",
+        "340,335",
+        "240,782"
+      ],
+      "values": [
+        "413.155",
+        "340.335",
+        "240.782"
+      ]
+    },
+    "half:Provision for income taxes": {
+      "label": "Provision for income taxes",
+      "sourceTokens": [
+        "143,158",
+        "120,556",
+        "235,601",
+        "202,669"
+      ],
+      "values": [
+        "143.158",
+        "120.556",
+        "235.601",
+        "202.669"
+      ]
+    },
+    "annual:Operating lease expense": {
+      "label": "Operating lease expense",
+      "sourceTokens": [
+        "70,846",
+        "61,827",
+        "56,805"
+      ],
+      "values": [
+        "70.846",
+        "61.827",
+        "56.805"
+      ]
+    },
+    "annual:Cash paid for amounts included in the measurement of operating lease liabilities": {
+      "label": "Cash paid for amounts included in the measurement of operating lease liabilities",
+      "sourceTokens": [
+        "55,244",
+        "49,978",
+        "46,069"
+      ],
+      "values": [
+        "55.244",
+        "49.978",
+        "46.069"
+      ]
+    },
+    "annual:ROU assets obtained in exchange for operating lease obligations": {
+      "label": "ROU assets obtained in exchange for operating lease obligations",
+      "sourceTokens": [
+        "79,567",
+        "42,614",
+        "32,597"
+      ],
+      "values": [
+        "79.567",
+        "42.614",
+        "32.597"
+      ]
+    },
+    "half:2027 Notes": {
+      "label": "2027 Notes",
+      "sourceTokens": [
+        "500,000",
+        "(1,488)",
+        "498,512",
+        "500,000",
+        "(2,073)",
+        "497,927"
+      ],
+      "values": [
+        "500",
+        "-1.488",
+        "498.512",
+        "500",
+        "-2.073",
+        "497.927"
+      ]
+    },
+    "half:2029 Notes": {
+      "label": "2029 Notes",
+      "sourceTokens": [
+        "1,000,000",
+        "(6,756)",
+        "993,244",
+        "1,000,000",
+        "(7,747)",
+        "992,253"
+      ],
+      "values": [
+        "1000",
+        "-6.756",
+        "993.244",
+        "1000",
+        "-7.747",
+        "992.253"
+      ]
+    },
+    "half:2034 Notes": {
+      "label": "2034 Notes",
+      "sourceTokens": [
+        "1,000,000",
+        "(9,556)",
+        "990,444",
+        "1,000,000",
+        "(10,030)",
+        "989,970"
+      ],
+      "values": [
+        "1000",
+        "-9.556",
+        "990.444",
+        "1000",
+        "-10.03",
+        "989.97"
+      ]
+    },
+    "half:Cash and cash equivalents": {
+      "label": "Cash and cash equivalents",
+      "sourceTokens": [
+        "1,440,443",
+        "3,001,317"
+      ],
+      "values": [
+        "1440.443",
+        "3001.317"
+      ]
+    }
+  },
+  "raw": {
+    "netIncome": [
+      "1108.888",
+      "433.63",
+      "702.736",
+      "1377.994"
+    ],
+    "da": [
+      "227.828",
+      "106.592",
+      "201.611",
+      "322.847"
+    ],
+    "sbc": [
+      "455.175",
+      "225.938",
+      "285.073",
+      "514.310"
+    ],
+    "investmentGain": [
+      "-69.089",
+      "-36.654",
+      "-85.817",
+      "-118.252"
+    ],
+    "deferredTax": [
+      "66.048",
+      "3.241",
+      "76.189",
+      "138.996"
+    ],
+    "leaseAdjustment": [
+      "6.016",
+      "2.629",
+      "1.072",
+      "4.459"
+    ],
+    "otherNoncash": [
+      "7.166",
+      "3.502",
+      "3.921",
+      "7.585"
+    ],
+    "ocf": [
+      "1728.781",
+      "864.624",
+      "990.711",
+      "1854.868"
+    ],
+    "cashInterest": [
+      "111.951",
+      "55.971",
+      "63.629",
+      "119.609"
+    ],
+    "workingCash": [
+      "-73.251",
+      "125.746",
+      "-194.074",
+      "-393.071"
+    ],
+    "cashTax": [
+      "247.367",
+      "154.807",
+      "333.744",
+      "426.304"
+    ],
+    "taxProvision": [
+      "413.155",
+      "202.669",
+      "235.601",
+      "446.087"
+    ]
+  },
+  "workingRows": [
+    [
+      "-274.894",
+      "-11.211",
+      "-38.326",
+      "-302.009"
+    ],
+    [
+      "-91.029",
+      "7.528",
+      "-106.987",
+      "-205.544"
+    ],
+    [
+      "43.382",
+      "-24.201",
+      "56.296",
+      "123.879"
+    ],
+    [
+      "-18.569",
+      "12.239",
+      "-20.47",
+      "-51.278"
+    ],
+    [
+      "184.897",
+      "115.603",
+      "-255.486",
+      "-186.192"
+    ],
+    [
+      "69.411",
+      "21.824",
+      "169.728",
+      "217.315"
+    ],
+    [
+      "13.551",
+      "3.964",
+      "1.171",
+      "10.758"
+    ]
+  ],
+  "leaseHistory": {
+    "expense": [
+      "70.846",
+      "61.827",
+      "56.805"
+    ],
+    "liabilityMeasurementCash": [
+      "55.244",
+      "49.978",
+      "46.069"
+    ],
+    "newROU": [
+      "79.567",
+      "42.614",
+      "32.597"
+    ]
+  },
+  "taxDiagnostic": {
+    "provision": "446.087",
+    "deferred": "138.996",
+    "provisionLessDeferredAdjustment": "307.091",
+    "cashPaid": "426.304",
+    "provisionLessCash": "19.783",
+    "cashLessProvisionMinusDeferred": "119.213",
+    "inferredCurrentTaxExpense": null,
+    "normalizedOperatingCashTax": null
+  },
+  "debt": [
+    {
+      "year": 2027,
+      "principal": "500",
+      "book": "498.512",
+      "fair": "498.7",
+      "fairLessPrincipal": "-1.3"
+    },
+    {
+      "year": 2029,
+      "principal": "1000",
+      "book": "993.244",
+      "fair": "991.1",
+      "fairLessPrincipal": "-8.9"
+    },
+    {
+      "year": 2034,
+      "principal": "1000",
+      "book": "990.444",
+      "fair": "978.2",
+      "fairLessPrincipal": "-21.8"
+    }
+  ],
+  "capital": {
+    "balanceDate": "2026-06-30",
+    "cash": "1440.443",
+    "principal": "2500",
+    "book": "2482.200",
+    "debtFairValueRounded": "2468.0",
+    "fairRoundingTolerance": "0.15",
+    "previousPrincipalIntercept": "-1059.557",
+    "knownFairDebtIntercept": "-1027.557",
+    "changeFromPrincipal": "32.000",
+    "leaseConvention": "expense",
+    "U": null,
+    "currentEquityValue": null,
+    "unknownU": "required/unavailable cash + other claims - nonoperating assets + all post-June changes, including later debt fair-value changes"
+  },
+  "conditionalCash": {
+    "existingBase": "1703.323",
+    "observedLeaseAdjustment": "4.459",
+    "normalizedLeaseAdjustment": null,
+    "actualCashInterestReceived": null,
+    "normalOperatingTax": null,
+    "normalFCFF": null
+  },
+  "guidance": {
+    "asOf": "2026-07-29 disclosure",
+    "reportedFY2026ETRPercent": 26,
+    "normalizedOperatingCashTaxRate": null
+  },
+  "checks": [
+    "FY2025 complete OCF bridge",
+    "H12025 complete OCF bridge",
+    "H12026 complete OCF bridge",
+    "TTM202606 complete OCF bridge",
+    "TTM OCF matches original capital-cash bridge",
+    "TTM paid interest matches prior source",
+    "TTM lease adjustment",
+    "FY2025 cash tax source total",
+    "TTM cash tax matches prior source",
+    "Tax provision/deferred/payment diagnostic",
+    "Lease cost vs measurement payment scope differs",
+    "2027 book debt source",
+    "2029 book debt source",
+    "2034 book debt source",
+    "Three fair values source sum",
+    "Debt book value independent source sum",
+    "Cash balance source",
+    "Fair debt replaces principal once",
+    "Unknown current lease does not gate expense convention",
+    "Debt convention still needs total lease",
+    "Unknown U still prevents point equity value",
+    "Observed lease net adjustment already in base",
+    "Unknown normal lease cash adjustment remains unknown",
+    "Book ETR guidance source distinguished"
+  ],
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false
+}

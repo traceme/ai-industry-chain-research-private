@@ -1,0 +1,118 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "9b0db22303e920217fb9fd6e136bd73a16c1355fffe7a86dd5f5f476de9d3a3b"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "a98a4fa0e4a8c7dc37acd4894343f25acec9478d6908c12a8447c428c9eeb94b"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十二批更新",
+      "termFound": true,
+      "sha256": "7a3bc6fe829628b773475eed12e29bf8dd5b2611d09e94253a8c84e6986ad457"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "df3a021338571e86d836fc2bff6c49292ed647ac45e8b3ca8de0fe4f91105e8d"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "386921d9d709aecd5ac49075d9f4ce1081f446579f68c3e7f439ae2589dd1b35"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计199行",
+      "termFound": true,
+      "sha256": "e4f5a15ba147121e4b0929328ac7fdf9af23e6e751fcf599918581203b8cc9a0"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十二批：推理性能与实际成本边界",
+      "termFound": true,
+      "sha256": "fec557fa664e9602394892e83eb6851e9fef875f974cbfab1a0afa0542737c30"
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "通电、RFS、客户接受与GPU利用率逐层区分",
+      "termFound": true,
+      "sha256": "34a6ddb9d34423bb1e52c8e7d1efffbe87f61ed70cd7e6637ada4bbf7773605f"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十一批：固定模型用量与计费口径",
+      "termFound": true,
+      "sha256": "c9f1c409de937c761fe54579ad3081d5dc7b4de15bf53b809a1c605f9d2ec17f"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "负荷切离事件与穿越制度：初报、审批和站点合规分开",
+      "termFound": true,
+      "sha256": "42a351c9c688a4e5a12ef3b9c7aa5de51302e3f227b4650f89f38dd21b3f27ae"
+    },
+    {
+      "route": "/c/C48/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Canyon Peak Power Station",
+      "termFound": true,
+      "sha256": "1a035298c6dbaa8cec03f977d84f8257b7e82bcd4cb711235d6aa925736413c4"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

@@ -1,0 +1,1135 @@
+{
+  "asOf": "2026-10-15",
+  "unit": "USD million unless specified",
+  "sources": {
+    "apldH1": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000006/apld-20251130.htm",
+    "apldQ3": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000030/apld-20260228.htm",
+    "apldQ3release": "https://ir.applieddigital.com/news-events/press-releases/detail/148/applied-digital-reports-fiscal-third-quarter-2026-results",
+    "apldFY": "https://ir.applieddigital.com/news-events/press-releases/detail/159/applied-digital-reports-fiscal-fourth-quarter-and-full-year",
+    "apldQ1": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm",
+    "apldQ1release": "https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results",
+    "wulfFY": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+    "wulf9m": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-25-000099/wulf-20250930.htm",
+    "wulfQ1": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000092/wulf-20260331.htm",
+    "wulfH1": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm",
+    "pjm26": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf",
+    "pjm27": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-report.pdf",
+    "pjm28": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf",
+    "pjmIndex": "https://www.pjm.com/markets-and-operations/rpm"
+  },
+  "sourceCaches": [
+    {
+      "key": "apldH1",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000006/apld-20251130.htm",
+      "accessDate": "2026-10-15",
+      "cache": "apld-h1.txt",
+      "sha256": "30e1d1bfe6da1e53435c6972a54e429d1b019654c910a081675a1a0c58b27591",
+      "bytes": 254142,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "apldQ3",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000030/apld-20260228.htm",
+      "accessDate": "2026-10-15",
+      "cache": "apld-q3-10q.txt",
+      "sha256": "bd29f12876aaec6f2f2affbc58021b79393cec3fa10cb5bfc77d21f7b8e277bf",
+      "bytes": 299037,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "apldQ3release",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/148/applied-digital-reports-fiscal-third-quarter-2026-results",
+      "accessDate": "2026-10-15",
+      "cache": "apld-q3.txt",
+      "sha256": "b6ce23e8f6b57f1f5de74fb4e6e20992a292e6595d0352510e42b21e79325a87",
+      "bytes": 47975,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "apldFY",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/159/applied-digital-reports-fiscal-fourth-quarter-and-full-year",
+      "accessDate": "2026-10-15",
+      "cache": "apld-q4.txt",
+      "sha256": "22a71786deafee814fa2a086c1fc36e0feb77b6d0227eb9a5ac6a67446daa340",
+      "bytes": 55540,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "apldQ1",
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm",
+      "accessDate": "2026-10-15",
+      "cache": "apld-q1-10q.txt",
+      "sha256": "06c70fcb7fe9274960e0b7c981d5401b9e4cc19c6687f6a73b55e8087582b938",
+      "bytes": 197248,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "apldQ1release",
+      "url": "https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results",
+      "accessDate": "2026-10-15",
+      "cache": "sources/93d068c716887c84-retry.txt",
+      "sha256": "1f4e443b38730d2ae4955d3b9361f4bfd29be1b400a1e1b80c4c894545b19714",
+      "bytes": 41403,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "wulfFY",
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000108330126000031/wulf-20251231.htm",
+      "accessDate": "2026-10-15",
+      "cache": "wulf-fy25.txt",
+      "sha256": "751c107d3399c2497bdad3b2c01c6b7e993c8dd92bd2dd4e9b28d290deb21983",
+      "bytes": 488269,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "wulf9m",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-25-000099/wulf-20250930.htm",
+      "accessDate": "2026-10-15",
+      "cache": "wulf-q325.txt",
+      "sha256": "6afa6c2daba31605d23895486a6250d6b41d0b1b0fe3acea1439d67891d38169",
+      "bytes": 274946,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "wulfQ1",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000092/wulf-20260331.htm",
+      "accessDate": "2026-10-15",
+      "cache": "wulf-q126.txt",
+      "sha256": "59a7db7f9d9422552c097d37db0d35b3fb20c729d10ac090747c6e3f784d20f2",
+      "bytes": 286089,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "wulfH1",
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000166/wulf-20260630.htm",
+      "accessDate": "2026-10-15",
+      "cache": "sources/ffc2b6c3f39238fe-retry.txt",
+      "sha256": "3b3e96bbf659207342a2064d6c15de2b388158c59242b83adeb240a401a0787a",
+      "bytes": 310310,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    },
+    {
+      "key": "pjm28",
+      "url": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf",
+      "accessDate": "2026-10-15",
+      "cache": "sources/701c691513a40dbf-retry.txt",
+      "sha256": "94a1f00db6eb968039cce1c039f0845824d8ff698bd60a0880fab52d1f7f5555",
+      "bytes": 35463,
+      "method": "Jina正文；本轮人工核读",
+      "independence": "同一发行人或PJM；多期非多家独立验证"
+    }
+  ],
+  "apld": {
+    "cumulative": [
+      {
+        "period": "FY26H1",
+        "end": "2025-11-30",
+        "ocf": -97.868,
+        "ppeOther": 801.49,
+        "cashInterest": 20.643,
+        "source": "apldH1"
+      },
+      {
+        "period": "FY26九个月",
+        "end": "2026-02-28",
+        "ocf": -42.86,
+        "ppeOther": 1576.697,
+        "cashInterest": 93.455,
+        "source": "apldQ3"
+      },
+      {
+        "period": "FY26全年",
+        "end": "2026-05-31",
+        "ocf": 89.685,
+        "ppeOther": 2865.765,
+        "cashInterest": 263.402,
+        "source": "apldFY"
+      },
+      {
+        "period": "FY27Q1",
+        "end": "2026-08-31",
+        "ocf": 63.921,
+        "ppeOther": 2074.698,
+        "cashInterest": 242.852,
+        "source": "apldQ1"
+      },
+      {
+        "period": "FY26Q1比较期",
+        "end": "2025-08-31",
+        "ocf": -81.531,
+        "ppeOther": 249.914,
+        "cashInterest": 9.039,
+        "source": "apldQ1"
+      }
+    ],
+    "quarters": [
+      {
+        "period": "FY26Q3",
+        "end": "2026-02-28",
+        "baseRent": 44.1,
+        "fitOut": 18.9,
+        "recoveries": 8.1,
+        "hpcRevenue": 71.0,
+        "ocf": 55.008,
+        "ppeOther": 775.207,
+        "cashInterest": 72.812,
+        "cashAfterPPE": -720.199,
+        "rentCashReceived": null
+      },
+      {
+        "period": "FY26Q4",
+        "end": "2026-05-31",
+        "baseRent": 44.1,
+        "fitOut": 152.4,
+        "recoveries": 6.5,
+        "hpcRevenue": 203.0,
+        "ocf": 132.545,
+        "ppeOther": 1289.068,
+        "cashInterest": 169.947,
+        "cashAfterPPE": -1156.523,
+        "rentCashReceived": null
+      },
+      {
+        "period": "FY27Q1",
+        "end": "2026-08-31",
+        "baseRent": 65.8,
+        "fitOut": 183.5,
+        "recoveries": 13.3,
+        "hpcRevenue": 262.6,
+        "ocf": 63.921,
+        "ppeOther": 2074.698,
+        "cashInterest": 242.852,
+        "cashAfterPPE": -2010.777,
+        "rentCashReceived": null
+      }
+    ],
+    "ttm": {
+      "ocf": 235.137,
+      "ppeOther": 4690.549,
+      "cashInterest": 497.215,
+      "revenue": 872.252,
+      "cashAfterPPE": -4455.412,
+      "normalisedFCFF": null
+    },
+    "restrictedCash": {
+      "current": 313.385,
+      "noncurrent": 414.649,
+      "total": 728.034
+    },
+    "unbilledAssets": 103.1,
+    "accountsReceivable": 114.11
+  },
+  "wulf": {
+    "cumulative": [
+      {
+        "period": "2025九个月",
+        "ocf": -35.009,
+        "ppe": 445.199,
+        "cashInterest": 7.119,
+        "source": "wulf9m"
+      },
+      {
+        "period": "2025全年",
+        "ocf": -123.18,
+        "ppe": 1060.189,
+        "cashInterest": 13.999,
+        "digitalSales": 151.327,
+        "source": "wulfFY"
+      },
+      {
+        "period": "2026Q1",
+        "ocf": -17.591,
+        "ppe": 522.954,
+        "cashInterest": 5.31,
+        "assetAcquisition": 201.35,
+        "digitalSales": 11.481,
+        "source": "wulfQ1"
+      },
+      {
+        "period": "2026H1",
+        "ocf": -154.3,
+        "ppe": 1378.514,
+        "cashInterest": 131.072,
+        "assetAcquisition": 231.35,
+        "digitalSales": 24.643,
+        "source": "wulfH1"
+      },
+      {
+        "period": "2025H1比较期",
+        "ocf": 1.677,
+        "ppe": 213.629,
+        "cashInterest": 7.114,
+        "assetAcquisition": 0,
+        "digitalSales": 82.382,
+        "source": "wulfH1"
+      }
+    ],
+    "quarters": [
+      {
+        "period": "2025Q4",
+        "fixedLease": 8.003,
+        "variableLease": 1.694,
+        "hpcRevenue": 9.697,
+        "ocf": -88.171,
+        "ppe": 614.99,
+        "cashInterest": 6.88,
+        "cashAfterPPE": -703.161,
+        "rentCashReceived": null,
+        "assetAcquisition": 0,
+        "cashAfterPPEAndAssetAcquisition": -703.161
+      },
+      {
+        "period": "2026Q1",
+        "fixedLease": 17.561,
+        "variableLease": 3.461,
+        "hpcRevenue": 21.022,
+        "ocf": -17.591,
+        "ppe": 522.954,
+        "cashInterest": 5.31,
+        "cashAfterPPE": -540.545,
+        "rentCashReceived": null,
+        "assetAcquisition": 201.35,
+        "cashAfterPPEAndAssetAcquisition": -741.895
+      },
+      {
+        "period": "2026Q2",
+        "fixedLease": 26.924,
+        "variableLease": 5.008,
+        "hpcRevenue": 31.932,
+        "ocf": -136.709,
+        "ppe": 855.56,
+        "cashInterest": 125.762,
+        "cashAfterPPE": -992.269,
+        "rentCashReceived": null,
+        "assetAcquisition": 30.0,
+        "cashAfterPPEAndAssetAcquisition": -1022.269
+      }
+    ],
+    "ttm": {
+      "ocf": -279.157,
+      "ppe": 2225.074,
+      "cashInterest": 137.957,
+      "digitalSales": 93.588,
+      "revenue": 165.193,
+      "assetAcquisition": 231.35,
+      "normalisedFCFF": null,
+      "cashAfterPPE": -2504.231,
+      "cashAfterPPEAndAssetAcquisition": -2735.581
+    },
+    "deferredRent": [
+      {
+        "date": "2025-12-31",
+        "value": 81.469
+      },
+      {
+        "date": "2026-03-31",
+        "value": 70.718
+      },
+      {
+        "date": "2026-06-30",
+        "value": 50.626
+      }
+    ],
+    "abernathySale": {
+      "effectiveDate": "2026-07-06",
+      "amount": 530,
+      "installments": [
+        {
+          "amount": 250,
+          "due": "effective date +14 days"
+        },
+        {
+          "amount": 150,
+          "due": "2026-12-31"
+        },
+        {
+          "amount": 130,
+          "due": "2027-04-30",
+          "subjectToAdjustment": true
+        }
+      ],
+      "cashReceiptVerified": false
+    }
+  },
+  "quotes": {
+    "APLD": {
+      "price": 20.33,
+      "marketCap": 6150,
+      "vendorEV": 9680,
+      "oldMarketCap": 7000,
+      "oldProxyEV": 12670.489,
+      "frozenBalanceSheetEV": 11820.489,
+      "growth": 0.565,
+      "previousSameFYgrowth": 0.4514,
+      "forecastFY": "FY2027",
+      "forecastUpdated": "2026-10-09",
+      "quoteTime": "2026-10-14 16:00 America/New_York",
+      "accessDate": "2026-10-15",
+      "quoteSource": "https://stockanalysis.com/stocks/apld/statistics/",
+      "forecastSource": "https://stockanalysis.com/stocks/apld/forecast/",
+      "nature": "报价／卖方预测·数据商，非一手财务",
+      "fullyCurrentEV": null
+    },
+    "WULF": {
+      "price": 11.54,
+      "marketCap": 5760,
+      "vendorEV": 8380,
+      "oldMarketCap": 6900,
+      "oldProxyEV": 10887.083,
+      "frozenBalanceSheetEV": 9747.083,
+      "growth": 0.5653,
+      "previousSameFYgrowth": 0.5653,
+      "forecastFY": "FY2026",
+      "forecastUpdated": "2026-10-12",
+      "quoteTime": "2026-10-14 16:00 America/New_York",
+      "accessDate": "2026-10-15",
+      "quoteSource": "https://stockanalysis.com/stocks/wulf/statistics/",
+      "forecastSource": "https://stockanalysis.com/stocks/wulf/forecast/",
+      "nature": "报价／卖方预测·数据商，非一手财务",
+      "fullyCurrentEV": null
+    }
+  },
+  "cap": [
+    {
+      "ticker": "APLD",
+      "version": "2026-10-10参数冻结",
+      "EV": 12670.489,
+      "R": 872.252,
+      "f": -5.108454896062147,
+      "g": 0.4514,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "2026-10-10参数冻结",
+      "EV": 12670.489,
+      "R": 872.252,
+      "f": -3.4869557989053637,
+      "g": 0.4514,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "2026-10-10参数冻结",
+      "EV": 12670.489,
+      "R": 872.252,
+      "f": -5.108454896062147,
+      "g": 0.4514,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "2026-10-10参数冻结",
+      "EV": 12670.489,
+      "R": 872.252,
+      "f": -3.4869557989053637,
+      "g": 0.4514,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "仅行情更新且旧资产负债桥",
+      "EV": 11820.489,
+      "R": 872.252,
+      "f": -5.108454896062147,
+      "g": 0.4514,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "仅行情更新且旧资产负债桥",
+      "EV": 11820.489,
+      "R": 872.252,
+      "f": -3.4869557989053637,
+      "g": 0.4514,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "仅行情更新且旧资产负债桥",
+      "EV": 11820.489,
+      "R": 872.252,
+      "f": -5.108454896062147,
+      "g": 0.4514,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "仅行情更新且旧资产负债桥",
+      "EV": 11820.489,
+      "R": 872.252,
+      "f": -3.4869557989053637,
+      "g": 0.4514,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "本次原始现金与同财年预测，旧资产负债桥",
+      "EV": 11820.489,
+      "R": 872.252,
+      "f": -5.107941283023714,
+      "g": 0.565,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "本次原始现金与同财年预测，旧资产负债桥",
+      "EV": 11820.489,
+      "R": 872.252,
+      "f": -3.4869557989053637,
+      "g": 0.565,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "本次原始现金与同财年预测，旧资产负债桥",
+      "EV": 11820.489,
+      "R": 872.252,
+      "f": -5.107941283023714,
+      "g": 0.565,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "APLD",
+      "version": "本次原始现金与同财年预测，旧资产负债桥",
+      "EV": 11820.489,
+      "R": 872.252,
+      "f": -3.4869557989053637,
+      "g": 0.565,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "2026-10-10参数冻结",
+      "EV": 10887.083,
+      "R": 165.193,
+      "f": -16.557360178700065,
+      "g": 0.5653,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "2026-10-10参数冻结",
+      "EV": 10887.083,
+      "R": 165.193,
+      "f": -4.555086128185149,
+      "g": 0.5653,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "2026-10-10参数冻结",
+      "EV": 10887.083,
+      "R": 165.193,
+      "f": -16.557360178700065,
+      "g": 0.5653,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "2026-10-10参数冻结",
+      "EV": 10887.083,
+      "R": 165.193,
+      "f": -4.555086128185149,
+      "g": 0.5653,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "仅行情更新且旧资产负债桥",
+      "EV": 9747.083,
+      "R": 165.193,
+      "f": -16.557360178700065,
+      "g": 0.5653,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "仅行情更新且旧资产负债桥",
+      "EV": 9747.083,
+      "R": 165.193,
+      "f": -4.555086128185149,
+      "g": 0.5653,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "仅行情更新且旧资产负债桥",
+      "EV": 9747.083,
+      "R": 165.193,
+      "f": -16.557360178700065,
+      "g": 0.5653,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "仅行情更新且旧资产负债桥",
+      "EV": 9747.083,
+      "R": 165.193,
+      "f": -4.555086128185149,
+      "g": 0.5653,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "本次原始现金与同财年预测，旧资产负债桥",
+      "EV": 9747.083,
+      "R": 165.193,
+      "f": -16.559908712838922,
+      "g": 0.5653,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "本次原始现金与同财年预测，旧资产负债桥",
+      "EV": 9747.083,
+      "R": 165.193,
+      "f": -4.555086128185149,
+      "g": 0.5653,
+      "r": 0.08,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "本次原始现金与同财年预测，旧资产负债桥",
+      "EV": 9747.083,
+      "R": 165.193,
+      "f": -16.559908712838922,
+      "g": 0.5653,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "TTM压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    },
+    {
+      "ticker": "WULF",
+      "version": "本次原始现金与同财年预测，旧资产负债桥",
+      "EV": 9747.083,
+      "R": 165.193,
+      "f": -4.555086128185149,
+      "g": 0.5653,
+      "r": 0.1,
+      "h": 0.03,
+      "basis": "历史中位压力代理",
+      "N": null,
+      "result": "无有限非负N；固定负现金率下各期及终值均负",
+      "normalisedFCFFVerified": false
+    }
+  ],
+  "contractCoverageSensitivity": [
+    {
+      "ticker": "APLD",
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5155.422,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧供应商",
+      "EV": 10530,
+      "coverage": 0.48959373219373215,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5155.422,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧索取权代理",
+      "EV": 12670.489,
+      "coverage": 0.40688421733367985,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5155.422,
+      "netPVDate": "2026-10-10",
+      "evBasis": "本次供应商",
+      "EV": 9680,
+      "coverage": 0.5325849173553718,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5155.422,
+      "netPVDate": "2026-10-10",
+      "evBasis": "仅行情变动的旧桥",
+      "EV": 11820.489,
+      "coverage": 0.4361428702315107,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 3085.677,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧供应商",
+      "EV": 10530,
+      "coverage": 0.2930367521367522,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 3085.677,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧索取权代理",
+      "EV": 12670.489,
+      "coverage": 0.24353258978402492,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 3085.677,
+      "netPVDate": "2026-10-10",
+      "evBasis": "本次供应商",
+      "EV": 9680,
+      "coverage": 0.31876828512396693,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 3085.677,
+      "netPVDate": "2026-10-10",
+      "evBasis": "仅行情变动的旧桥",
+      "EV": 11820.489,
+      "coverage": 0.2610447841878623,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 3315.138,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧供应商",
+      "EV": 10530,
+      "coverage": 0.3148279202279202,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 3315.138,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧索取权代理",
+      "EV": 12670.489,
+      "coverage": 0.26164246699555166,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 3315.138,
+      "netPVDate": "2026-10-10",
+      "evBasis": "本次供应商",
+      "EV": 9680,
+      "coverage": 0.3424729338842975,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 3315.138,
+      "netPVDate": "2026-10-10",
+      "evBasis": "仅行情变动的旧桥",
+      "EV": 11820.489,
+      "coverage": 0.2804569252591834,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 1300.308,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧供应商",
+      "EV": 10530,
+      "coverage": 0.12348603988603989,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 1300.308,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧索取权代理",
+      "EV": 12670.489,
+      "coverage": 0.10262492631499857,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 1300.308,
+      "netPVDate": "2026-10-10",
+      "evBasis": "本次供应商",
+      "EV": 9680,
+      "coverage": 0.1343293388429752,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "APLD",
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 1300.308,
+      "netPVDate": "2026-10-10",
+      "evBasis": "仅行情变动的旧桥",
+      "EV": 11820.489,
+      "coverage": 0.11000458610468654,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5415.869,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧供应商",
+      "EV": 9510,
+      "coverage": 0.5694920084121976,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5415.869,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧索取权代理",
+      "EV": 10887.083,
+      "coverage": 0.4974582264138153,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5415.869,
+      "netPVDate": "2026-10-10",
+      "evBasis": "本次供应商",
+      "EV": 8380,
+      "coverage": 0.6462850835322196,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.08,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 5415.869,
+      "netPVDate": "2026-10-10",
+      "evBasis": "仅行情变动的旧桥",
+      "EV": 9747.083,
+      "coverage": 0.5556399796739188,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 4068.902,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧供应商",
+      "EV": 9510,
+      "coverage": 0.42785509989484755,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 4068.902,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧索取权代理",
+      "EV": 10887.083,
+      "coverage": 0.3737366565497847,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 4068.902,
+      "netPVDate": "2026-10-10",
+      "evBasis": "本次供应商",
+      "EV": 8380,
+      "coverage": 0.4855491646778043,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.08,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 4068.902,
+      "netPVDate": "2026-10-10",
+      "evBasis": "仅行情变动的旧桥",
+      "EV": 9747.083,
+      "coverage": 0.41744817398189793,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 4071.564,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧供应商",
+      "EV": 9510,
+      "coverage": 0.42813501577287066,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 4071.564,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧索取权代理",
+      "EV": 10887.083,
+      "coverage": 0.37398116648876467,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 4071.564,
+      "netPVDate": "2026-10-10",
+      "evBasis": "本次供应商",
+      "EV": 8380,
+      "coverage": 0.4858668257756563,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.1,
+      "remainingCapexScenario": "低",
+      "frozenNetPV": 4071.564,
+      "netPVDate": "2026-10-10",
+      "evBasis": "仅行情变动的旧桥",
+      "EV": 9747.083,
+      "coverage": 0.41772128133104025,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 2747.689,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧供应商",
+      "EV": 9510,
+      "coverage": 0.28892628811777077,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 2747.689,
+      "netPVDate": "2026-10-10",
+      "evBasis": "旧索取权代理",
+      "EV": 10887.083,
+      "coverage": 0.25238064227121254,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 2747.689,
+      "netPVDate": "2026-10-10",
+      "evBasis": "本次供应商",
+      "EV": 8380,
+      "coverage": 0.3278865155131265,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    },
+    {
+      "ticker": "WULF",
+      "r": 0.1,
+      "remainingCapexScenario": "高",
+      "frozenNetPV": 2747.689,
+      "netPVDate": "2026-10-10",
+      "evBasis": "仅行情变动的旧桥",
+      "EV": 9747.083,
+      "coverage": 0.28189859468725154,
+      "scope": "仅分母敏感性；不是当前完整合同净覆盖"
+    }
+  ],
+  "pjm": [
+    {
+      "deliveryYear": "2026/27",
+      "reportDate": "2025-07-22",
+      "price": 329.17,
+      "cap": 329.17,
+      "unit": "USD/UCAP MW-day",
+      "atCap": true,
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2026-2027/2026-2027-bra-report.pdf"
+    },
+    {
+      "deliveryYear": "2027/28",
+      "reportDate": "2025-12-17",
+      "price": 333.44,
+      "cap": 333.44,
+      "unit": "USD/UCAP MW-day",
+      "atCap": true,
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2027-2028/2027-2028-bra-report.pdf"
+    },
+    {
+      "deliveryYear": "2028/29",
+      "reportDate": "2026-07-14",
+      "price": 325,
+      "cap": 325,
+      "unit": "USD/UCAP MW-day",
+      "atCap": true,
+      "source": "https://www.pjm.com/-/media/DotCom/markets-ops/rpm/rpm-auction-info/2028-2029/2028-2029-bra-results-report.pdf"
+    }
+  ],
+  "pjmLatest": {
+    "clearedUCAP": 138317.8,
+    "FRR": 10863.8,
+    "totalUCAP": 149181.6,
+    "shortfallUCAP": 6831.3
+  },
+  "completion": {
+    "coreRentCash": false,
+    "normalisedCompanyValuation": false,
+    "fullC52": false,
+    "fullScan": false
+  }
+}

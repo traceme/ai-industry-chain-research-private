@@ -1,0 +1,16 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "session": "p13-batch10",
+  "query": "Intersect",
+  "results": [
+    "重点跟踪连续证据账本",
+    "需求付费与融资质量账本"
+  ],
+  "clickedHeading": "七条复核条件：本批证据，不是全库扫描",
+  "destination": "/signals/_funding-quality/#七条复核条件本批证据不是全库扫描",
+  "headingVisible": true,
+  "viewportWidth": 1280,
+  "documentScrollWidth": 1280,
+  "note": "首次点击时结果位于视口下方，CLI返回Done但没有导航；终止本次URL等待，滚动300px后重新点击并确认真实URL/目标标题可见。没有修改网站代码。"
+}

@@ -1,0 +1,885 @@
+{
+  "date": "2026-10-19",
+  "unit": "million JPY",
+  "sources": {
+    "lt-fy": {
+      "key": "lt-fy",
+      "url": "https://ssl4.eir-parts.net/doc/6920/tdnet/2865490/00.pdf",
+      "status": "retrieved",
+      "bytes": 497299,
+      "sha256": "078555c31752a828a285ee4c477a5bdf6f2ea4db0db36ba7c82e9acb1836495e",
+      "path": "/tmp/ai-chain-p13-20261015/lt-fy.pdf",
+      "accessDate": "2026-10-15下载，本批沿用",
+      "independence": "与年度报告为同发行人；不另计独立经营证据"
+    },
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch49-lt-annual-edinet.pdf",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf",
+      "publicationDate": "2026-09-24",
+      "accessDate": "2026-10-16",
+      "sha256": "268c272e297aea328cab7fe708fa27ae2afd353cc195566d83ba149673af662e",
+      "nature": "发行人/监管原始披露，同发行人不计独立经营证据"
+    },
+    "agm": {
+      "path": "/tmp/ai-chain-p13-20261015/batch49-lt-agm.pdf",
+      "url": "https://ssl4.eir-parts.net/doc/6920/ir_material/286369/00.pdf",
+      "publicationDate": "2026-09-28",
+      "accessDate": "2026-10-16",
+      "sha256": "659ca6fc553461f35ef94b2eefa53128fec13bd18ce706aec7dea59068492ae3",
+      "nature": "发行人/监管原始披露，同发行人不计独立经营证据"
+    },
+    "financialReader": {
+      "url": "https://r.jina.ai/https://ssl4.eir-parts.net/doc/6920/tdnet/2865490/00.pdf",
+      "sha256": "d0dc21b6246320da09d1ca9c907d10c21f636e21b23a0a3ffb3247025b89f288",
+      "path": "/tmp/ai-chain-p14-lasertec-normalization/financial-jina.txt",
+      "accessDate": "2026-10-19"
+    },
+    "agmReader": {
+      "url": "https://r.jina.ai/https://ssl4.eir-parts.net/doc/6920/ir_material/286369/00.pdf",
+      "sha256": "a8361dd3b73794bb198b70fb44401fef45acd62fac99c6ec5b88f87aca6ffd47",
+      "path": "/tmp/ai-chain-p14-lasertec-normalization/agm-jina.txt",
+      "accessDate": "2026-10-19"
+    }
+  },
+  "bindings": {
+    "lt-fy:revenue": {
+      "pdfPage": 11,
+      "labelRegex": "Net\\ sales",
+      "excerpt": "Net sales 251,477 230,485 Cost of sales 103,220 94,005 Gross profit 148,256 136,479 Selling, general and administrative expenses 25,413 31,220 Operating income 122,843 105,259 Non-operating income Interest inc",
+      "tokens": [
+        "251,477",
+        "230,485"
+      ],
+      "unit": "million JPY"
+    },
+    "lt-fy:cost": {
+      "pdfPage": 11,
+      "labelRegex": "Cost\\ of\\ sales",
+      "excerpt": "Cost of sales 103,220 94,005 Gross profit 148,256 136,479 Selling, general and administrative expenses 25,413 31,220 Operating income 122,843 105,259 Non-operating income Interest income 157 239 Dividend income 14",
+      "tokens": [
+        "103,220",
+        "94,005"
+      ],
+      "unit": "million JPY"
+    },
+    "lt-fy:grossProfit": {
+      "pdfPage": 11,
+      "labelRegex": "Gross\\ profit",
+      "excerpt": "Gross profit 148,256 136,479 Selling, general and administrative expenses 25,413 31,220 Operating income 122,843 105,259 Non-operating income Interest income 157 239 Dividend income 14 14 Gain on sale of investme",
+      "tokens": [
+        "148,256",
+        "136,479"
+      ],
+      "unit": "million JPY"
+    },
+    "lt-fy:sga": {
+      "pdfPage": 11,
+      "labelRegex": "Selling,\\ general\\ and\\ administrative\\ expenses",
+      "excerpt": "Selling, general and administrative expenses 25,413 31,220 Operating income 122,843 105,259 Non-operating income Interest income 157 239 Dividend income 14 14 Gain on sale of investment securities -- 221 Foreign exchange gains -- 2,068 Other 15",
+      "tokens": [
+        "25,413",
+        "31,220"
+      ],
+      "unit": "million JPY"
+    },
+    "lt-fy:ebit": {
+      "pdfPage": 11,
+      "labelRegex": "Operating\\ income",
+      "excerpt": "Operating income 122,843 105,259 Non-operating income Interest income 157 239 Dividend income 14 14 Gain on sale of investment securities -- 221 Foreign exchange gains -- 2,068 Other 152 114 Total non-operating incom",
+      "tokens": [
+        "122,843",
+        "105,259"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:ocf": {
+      "pdfPage": 15,
+      "labelRegex": "Net\\ cash\\ provided\\ by\\ \\(used\\ in\\)\\ operating\\ activities",
+      "excerpt": "Net cash provided by (used in) operating activities 77,874 48,540 Cash flows from investing activities Purchase of property, plant and equipment (2,113) (1,492) Proceeds from sale of property, plant and equipment 6 -- Purchase of intangible assets (21",
+      "tokens": [
+        "77,874",
+        "48,540"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:capex": {
+      "pdfPage": 15,
+      "labelRegex": "Purchase\\ of\\ property,\\ plant\\ and\\ equipment",
+      "excerpt": "Purchase of property, plant and equipment (2,113) (1,492) Proceeds from sale of property, plant and equipment 6 -- Purchase of intangible assets (210) (299) Proceeds from sale of investment securities -- 267 Payments for guarantee deposits (",
+      "tokens": [
+        "(2,113)",
+        "(1,492)"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:intangible": {
+      "pdfPage": 15,
+      "labelRegex": "Purchase\\ of\\ intangible\\ assets",
+      "excerpt": "Purchase of intangible assets (210) (299) Proceeds from sale of investment securities -- 267 Payments for guarantee deposits (102) (358) Net cash provided by (used in) investing activities (2,420) (1,883) Cash flows from financin",
+      "tokens": [
+        "(210)",
+        "(299)"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:da": {
+      "pdfPage": 15,
+      "labelRegex": "Depreciation\\ and\\ amortization",
+      "excerpt": "Depreciation and amortization 4,676 4,674 Loss (gain) on sale of investment securities -- (221) Increase (decrease) in allowance for doubtful accounts 114 (138) Increase (decrease) in provision for bonuses (91) (29) Increase (dec",
+      "tokens": [
+        "4,676",
+        "4,674"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:tax": {
+      "pdfPage": 15,
+      "labelRegex": "Income\\ taxes\\ paid",
+      "excerpt": "Income taxes paid (29,013) (43,451) Net cash provided by (used in) operating activities 77,874 48,540 Cash flows from investing activities Purchase of property, plant and equipment (2,113) (1,492) Proceeds from sale o",
+      "tokens": [
+        "(29,013)",
+        "(43,451)"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:financeReceived": {
+      "pdfPage": 15,
+      "labelRegex": "Interest\\ and\\ dividend\\ income\\ received",
+      "excerpt": "Interest and dividend income received 160 248 Interest paid (11) -- Income taxes paid (29,013) (43,451) Net cash provided by (used in) operating activities 77,874 48,540 Cash flows from investing activities Purchase of property, plant an",
+      "tokens": [
+        "160",
+        "248"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:interestPaid": {
+      "pdfPage": 15,
+      "labelRegex": "Interest\\ paid",
+      "excerpt": "Interest paid (11) -- Income taxes paid (29,013) (43,451) Net cash provided by (used in) operating activities 77,874 48,540 Cash flows from investing activities Purchase of property, plant and equipment (2,113) (1",
+      "tokens": [
+        "(11)",
+        "--"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:subtotal": {
+      "pdfPage": 15,
+      "labelRegex": "Sub\\-total",
+      "excerpt": "Sub-total 106,738 91,742 Interest and dividend income received 160 248 Interest paid (11) -- Income taxes paid (29,013) (43,451) Net cash provided by (used in) operating activities 77,874 48,540 Cash flows fro",
+      "tokens": [
+        "106,738",
+        "91,742"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:inventory": {
+      "pdfPage": 15,
+      "labelRegex": "Decrease\\ \\(increase\\)\\ in\\ inventories",
+      "excerpt": "Decrease (increase) in inventories (9,679) 1,759 Increase (decrease) in accounts payable-trade (1,789) 2,757 Increase (decrease) in advances received (8,046) (21,120) Other, net 1,712 (2,889) Sub-total 106,738 91,742 Interest and divi",
+      "tokens": [
+        "(9,679)",
+        "1,759"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:receivables": {
+      "pdfPage": 15,
+      "labelRegex": "Decrease\\ \\(increase\\)\\ in\\ notes\\ and\\ accounts\\ receivable\\-trade",
+      "excerpt": "Decrease (increase) in notes and accounts receivable-trade (2,862) (1,185) Decrease (increase) in inventories (9,679) 1,759 Increase (decrease) in accounts payable-trade (1,789) 2,757 Increase (decrease) in advances received (8,046) (21,120) Other, net 1,712",
+      "tokens": [
+        "(2,862)",
+        "(1,185)"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:payables": {
+      "pdfPage": 15,
+      "labelRegex": "Increase\\ \\(decrease\\)\\ in\\ accounts\\ payable\\-trade",
+      "excerpt": "Increase (decrease) in accounts payable-trade (1,789) 2,757 Increase (decrease) in advances received (8,046) (21,120) Other, net 1,712 (2,889) Sub-total 106,738 91,742 Interest and dividend income received 160 248 Interest paid (11) -- Income ta",
+      "tokens": [
+        "(1,789)",
+        "2,757"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:advances": {
+      "pdfPage": 15,
+      "labelRegex": "Increase\\ \\(decrease\\)\\ in\\ advances\\ received",
+      "excerpt": "Increase (decrease) in advances received (8,046) (21,120) Other, net 1,712 (2,889) Sub-total 106,738 91,742 Interest and dividend income received 160 248 Interest paid (11) -- Income taxes paid (29,013) (43,451) Net cash provided by (used i",
+      "tokens": [
+        "(8,046)",
+        "(21,120)"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:cfi": {
+      "pdfPage": 15,
+      "labelRegex": "Net\\ cash\\ provided\\ by\\ \\(used\\ in\\)\\ investing\\ activities",
+      "excerpt": "Net cash provided by (used in) investing activities (2,420) (1,883) Cash flows from financing activities Cash dividends paid (24,531) (31,131) Purchase of treasury shares (0) (12,003) Other, net (36) (46) Net cash provided by (used in) financing activ",
+      "tokens": [
+        "(2,420)",
+        "(1,883)"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:cff": {
+      "pdfPage": 15,
+      "labelRegex": "Net\\ cash\\ provided\\ by\\ \\(used\\ in\\)\\ financing\\ activities",
+      "excerpt": "Net cash provided by (used in) financing activities (24,568) (43,181) Effect of exchange rate change on cash and cash (2,951) 1,940 equivalents Net increase (decrease) in cash and cash equivalents 47,934 5,416 Cash and cash equivalents at beginning of",
+      "tokens": [
+        "(24,568)",
+        "(43,181)"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:startCash": {
+      "pdfPage": 15,
+      "labelRegex": "Cash\\ and\\ cash\\ equivalents\\ at\\ beginning\\ of\\ period",
+      "excerpt": "Cash and cash equivalents at beginning of period 38,152 86,087 Cash and cash equivalents at end of period 86,087 91,503 - 12 - ",
+      "tokens": [
+        "38,152",
+        "86,087"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:endCash": {
+      "pdfPage": 15,
+      "labelRegex": "Cash\\ and\\ cash\\ equivalents\\ at\\ end\\ of\\ period",
+      "excerpt": "Cash and cash equivalents at end of period 86,087 91,503 - 12 - ",
+      "tokens": [
+        "86,087",
+        "91,503"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:deltaCash": {
+      "pdfPage": 15,
+      "labelRegex": "Net\\ increase\\ \\(decrease\\)\\ in\\ cash\\ and\\ cash\\ equivalents",
+      "excerpt": "Net increase (decrease) in cash and cash equivalents 47,934 5,416 Cash and cash equivalents at beginning of period 38,152 86,087 Cash and cash equivalents at end of period 86,087 91,503 - 12 - ",
+      "tokens": [
+        "47,934",
+        "5,416"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:awardChange": {
+      "pdfPage": 15,
+      "labelRegex": "Increase\\ \\(decrease\\)\\ in\\ provision\\ for\\ share\\ awards(?! for directors)",
+      "excerpt": "Increase (decrease) in provision for share awards (167) 1,742 Increase (decrease) in provision for share awards for directors -- 84 Interest and dividend income (172) (254) Interest expenses 12 -- Foreign exchange losses (gains) 3,724 (1,136) Decrea",
+      "tokens": [
+        "(167)",
+        "1,742"
+      ],
+      "unit": "million JPY"
+    },
+    "cash:directorAwardChange": {
+      "pdfPage": 15,
+      "labelRegex": "Increase\\ \\(decrease\\)\\ in\\ provision\\ for\\ share\\ awards\\ for\\ directors",
+      "excerpt": "Increase (decrease) in provision for share awards for directors -- 84 Interest and dividend income (172) (254) Interest expenses 12 -- Foreign exchange losses (gains) 3,724 (1,136) Decrease (increase) in notes and accounts receivable-trade (2,862) (1,185) Decreas",
+      "tokens": [
+        "--",
+        "84"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:cash": {
+      "pdfPage": 9,
+      "labelRegex": "Cash\\ and\\ deposits",
+      "excerpt": "Cash and deposits 86,087 91,503 Notes and accounts receivable-trade, and 24,790 26,963 contract assets Work in process 123,672 122,449 Raw materials and supplies 45,333 45,342 Other 7,145 8,854 Allowance for doubtful ",
+      "tokens": [
+        "86,087",
+        "91,503"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:receivables": {
+      "pdfPage": 9,
+      "labelRegex": "Notes\\ and\\ accounts\\ receivable\\-trade,\\ and",
+      "excerpt": "Notes and accounts receivable-trade, and 24,790 26,963 contract assets Work in process 123,672 122,449 Raw materials and supplies 45,333 45,342 Other 7,145 8,854 Allowance for doubtful accounts (167) (31) Total current assets 286,861 295,08",
+      "tokens": [
+        "24,790",
+        "26,963"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:wip": {
+      "pdfPage": 9,
+      "labelRegex": "Work\\ in\\ process",
+      "excerpt": "Work in process 123,672 122,449 Raw materials and supplies 45,333 45,342 Other 7,145 8,854 Allowance for doubtful accounts (167) (31) Total current assets 286,861 295,082 Noncurrent assets Property, plant and equipm",
+      "tokens": [
+        "123,672",
+        "122,449"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:materials": {
+      "pdfPage": 9,
+      "labelRegex": "Raw\\ materials\\ and\\ supplies",
+      "excerpt": "Raw materials and supplies 45,333 45,342 Other 7,145 8,854 Allowance for doubtful accounts (167) (31) Total current assets 286,861 295,082 Noncurrent assets Property, plant and equipment Buildings and structures 15,162 15,377 ",
+      "tokens": [
+        "45,333",
+        "45,342"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:payables": {
+      "pdfPage": 10,
+      "labelRegex": "Accounts\\ payable\\-trade",
+      "excerpt": "Accounts payable-trade 9,606 12,534 Income taxes payable 26,119 12,767 Advances received 64,388 44,284 Deferred revenue 10,085 7,794 Provision for bonuses 59 87 Provision for directors' bonuses 907 818 Other 6,752 8,082 To",
+      "tokens": [
+        "9,606",
+        "12,534"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:advances": {
+      "pdfPage": 10,
+      "labelRegex": "Advances\\ received",
+      "excerpt": "Advances received 64,388 44,284 Deferred revenue 10,085 7,794 Provision for bonuses 59 87 Provision for directors' bonuses 907 818 Other 6,752 8,082 Total current liabilities 117,919 86,368 Noncurrent liabilities Reti",
+      "tokens": [
+        "64,388",
+        "44,284"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:deferredRevenue": {
+      "pdfPage": 10,
+      "labelRegex": "Deferred\\ revenue",
+      "excerpt": "Deferred revenue 10,085 7,794 Provision for bonuses 59 87 Provision for directors' bonuses 907 818 Other 6,752 8,082 Total current liabilities 117,919 86,368 Noncurrent liabilities Retirement benefit liability 607 50",
+      "tokens": [
+        "10,085",
+        "7,794"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:rights": {
+      "pdfPage": 10,
+      "labelRegex": "Subscription\\ rights\\ to\\ shares",
+      "excerpt": "Subscription rights to shares 21 21 Total net assets 209,900 246,850 Total liabilities and net assets 329,601 336,650 -7- ",
+      "tokens": [
+        "21",
+        "21"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:awards": {
+      "pdfPage": 10,
+      "labelRegex": "Provision\\ for\\ share\\ awards(?! for directors)",
+      "excerpt": "Provision for share awards 687 2,467 Provision for share awards for directors -- 84 Asset retirement obligations 254 257 Other 231 121 Total noncurrent liabilities 1,782 3,432 Total liabilities 119,701 89,800 Net assets Shareh",
+      "tokens": [
+        "687",
+        "2,467"
+      ],
+      "unit": "million JPY"
+    },
+    "balance:directorAwards": {
+      "pdfPage": 10,
+      "labelRegex": "Provision\\ for\\ share\\ awards\\ for\\ directors",
+      "excerpt": "Provision for share awards for directors -- 84 Asset retirement obligations 254 257 Other 231 121 Total noncurrent liabilities 1,782 3,432 Total liabilities 119,701 89,800 Net assets Shareholders' equity Capital stock 931 931 Capital surplu",
+      "tokens": [
+        "--",
+        "84"
+      ],
+      "unit": "million JPY"
+    }
+  },
+  "checks": [
+    "lt-fy verified original PDF",
+    "annual verified original PDF",
+    "agm verified original PDF",
+    "financial fresh official Reader body",
+    "agm fresh official Reader body",
+    "fresh financial current period matches",
+    "fresh financial capital and funding captions",
+    "revenue original amount columns",
+    "cost original amount columns",
+    "grossProfit original amount columns",
+    "sga original amount columns",
+    "ebit original amount columns",
+    "reported gross profit less SG&A agrees EBIT",
+    "published sales-cost precision difference retained",
+    "interest dash remains unknown",
+    "OCF known-cell precision residual1 not interest inferred",
+    "annual cash balance movement",
+    "annual total cash bridge with FX1940",
+    "cash after fixed and intangible46749",
+    "before operating tax and other adjustments89952",
+    "advance drain21120 remains in historical cash",
+    "inventory167791 and selected funding stock130142",
+    "R&D16292 already in SG&A",
+    "reported equipment investment2361",
+    "no significant new facility plan at fiscal close",
+    "inventory write-down5019 not added back",
+    "distribution amount and effective date",
+    "AGM original proposal approved197",
+    "directors RSU cash/share method approved",
+    "rights21 and awards2551 separately tracked",
+    "consolidated original EBIT105259",
+    "working EBIT106280",
+    "funding stress discounted once19200",
+    "gross and net budget cash identity",
+    "paid and unpaid same partial capital73678",
+    "capital reclassification from U17678"
+  ],
+  "checksPassed": 36,
+  "income": {
+    "revenue": {
+      "FY2025": "251477",
+      "FY2026": "230485"
+    },
+    "cost": {
+      "FY2025": "103220",
+      "FY2026": "94005"
+    },
+    "grossProfit": {
+      "FY2025": "148256",
+      "FY2026": "136479"
+    },
+    "sga": {
+      "FY2025": "25413",
+      "FY2026": "31220"
+    },
+    "ebit": {
+      "FY2025": "122843",
+      "FY2026": "105259"
+    }
+  },
+  "cash": {
+    "ocf": {
+      "FY2025": "77874",
+      "FY2026": "48540"
+    },
+    "capex": {
+      "FY2025": "-2113",
+      "FY2026": "-1492"
+    },
+    "intangible": {
+      "FY2025": "-210",
+      "FY2026": "-299"
+    },
+    "da": {
+      "FY2025": "4676",
+      "FY2026": "4674"
+    },
+    "tax": {
+      "FY2025": "-29013",
+      "FY2026": "-43451"
+    },
+    "financeReceived": {
+      "FY2025": "160",
+      "FY2026": "248"
+    },
+    "interestPaid": {
+      "FY2025": "-11",
+      "FY2026": null
+    },
+    "subtotal": {
+      "FY2025": "106738",
+      "FY2026": "91742"
+    },
+    "inventory": {
+      "FY2025": "-9679",
+      "FY2026": "1759"
+    },
+    "receivables": {
+      "FY2025": "-2862",
+      "FY2026": "-1185"
+    },
+    "payables": {
+      "FY2025": "-1789",
+      "FY2026": "2757"
+    },
+    "advances": {
+      "FY2025": "-8046",
+      "FY2026": "-21120"
+    },
+    "cfi": {
+      "FY2025": "-2420",
+      "FY2026": "-1883"
+    },
+    "cff": {
+      "FY2025": "-24568",
+      "FY2026": "-43181"
+    },
+    "startCash": {
+      "FY2025": "38152",
+      "FY2026": "86087"
+    },
+    "endCash": {
+      "FY2025": "86087",
+      "FY2026": "91503"
+    },
+    "deltaCash": {
+      "FY2025": "47934",
+      "FY2026": "5416"
+    },
+    "awardChange": {
+      "FY2025": "-167",
+      "FY2026": "1742"
+    },
+    "directorAwardChange": {
+      "FY2025": null,
+      "FY2026": "84"
+    }
+  },
+  "balances": {
+    "cash": {
+      "FY2025": "86087",
+      "FY2026": "91503"
+    },
+    "receivables": {
+      "FY2025": "24790",
+      "FY2026": "26963"
+    },
+    "wip": {
+      "FY2025": "123672",
+      "FY2026": "122449"
+    },
+    "materials": {
+      "FY2025": "45333",
+      "FY2026": "45342"
+    },
+    "payables": {
+      "FY2025": "9606",
+      "FY2026": "12534"
+    },
+    "advances": {
+      "FY2025": "64388",
+      "FY2026": "44284"
+    },
+    "deferredRevenue": {
+      "FY2025": "10085",
+      "FY2026": "7794"
+    },
+    "rights": {
+      "FY2025": "21",
+      "FY2026": "21"
+    },
+    "awards": {
+      "FY2025": "687",
+      "FY2026": "2467"
+    },
+    "directorAwards": {
+      "FY2025": null,
+      "FY2026": "84"
+    }
+  },
+  "historicalCash": {
+    "cashAfterFixedIntangible": "46749",
+    "cashBeforeOperatingTaxAndOtherAdjustments": "89952",
+    "actualOperatingCashTax": null,
+    "actualFinancingInterestPaid": null,
+    "knownReportedCellResidual": "1",
+    "cashCapex": "1791",
+    "reportedEquipmentInvestment": "2361",
+    "reportedDA": "4674",
+    "newFinancingLeaseInvestment": null
+  },
+  "funding": {
+    "inventory": "167791",
+    "selectedBookFundingStock": "130142",
+    "selectedScope": "Inventory+gross trade/contract receivables-trade payables-advances-deferred revenue;not full invested capital or actual customer receipts",
+    "assumedFirstYearFundingIncrease": "14116.10300019524047118033712",
+    "assumedFirstYearDAReplacement": "5576.718658481029134216977245",
+    "firstYearGrossInvestmentBudget": "34880.66106977315913421697724",
+    "otherNetBudgetAfterSelectedWC": "15187.83941109688952881966288"
+  },
+  "chosenWorkingBase": {
+    "revenue": "250000",
+    "grossMargin": "0.55",
+    "sga": "31220",
+    "rdAlreadyInSga": "16292",
+    "workingEBIT": "106280.00"
+  },
+  "originalCase": "B 持续增长",
+  "originalAssumptions": {
+    "name": "B 持续增长",
+    "growth": 0.1,
+    "tax": 0.3,
+    "wacc": 0.1,
+    "incremental_return": 0.3,
+    "terminal_return": 0.12,
+    "terminal_growth": 0.03,
+    "first_growth": null
+  },
+  "revenueScale": 1.0846692843352062,
+  "result": {
+    "years": [
+      {
+        "year": 1,
+        "growth": 0.1,
+        "nopat": 81835.59999999999,
+        "netReinvestment": 29303.94241129213,
+        "fcff": 52531.657588707865,
+        "impliedIncrementalReturn": 0.2792648130801167,
+        "presentValue": 47756.05235337078,
+        "discountFactor": 0.9090909090909091
+      },
+      {
+        "year": 2,
+        "growth": 0.1,
+        "nopat": 90019.15999999999,
+        "netReinvestment": 32234.33665242134,
+        "fcff": 57784.82334757865,
+        "impliedIncrementalReturn": 0.2792648130801167,
+        "presentValue": 47756.052353370775,
+        "discountFactor": 0.8264462809917354
+      },
+      {
+        "year": 3,
+        "growth": 0.1,
+        "nopat": 99021.076,
+        "netReinvestment": 35457.77031766348,
+        "fcff": 63563.30568233652,
+        "impliedIncrementalReturn": 0.2792648130801167,
+        "presentValue": 47756.052353370775,
+        "discountFactor": 0.7513148009015775
+      },
+      {
+        "year": 4,
+        "growth": 0.1,
+        "nopat": 108923.18360000002,
+        "netReinvestment": 39003.54734942983,
+        "fcff": 69919.63625057018,
+        "impliedIncrementalReturn": 0.2792648130801167,
+        "presentValue": 47756.05235337078,
+        "discountFactor": 0.6830134553650705
+      },
+      {
+        "year": 5,
+        "growth": 0.1,
+        "nopat": 119815.50196000002,
+        "netReinvestment": 42903.902084372814,
+        "fcff": 76911.5998756272,
+        "impliedIncrementalReturn": 0.2792648130801167,
+        "presentValue": 47756.05235337078,
+        "discountFactor": 0.6209213230591549
+      },
+      {
+        "year": 6,
+        "growth": 0.08600000000000001,
+        "nopat": 130119.63512856004,
+        "netReinvestment": 45534.691353091854,
+        "fcff": 84584.94377546819,
+        "impliedIncrementalReturn": 0.2457530355105027,
+        "presentValue": 47745.9956363163,
+        "discountFactor": 0.5644739300537772
+      },
+      {
+        "year": 7,
+        "growth": 0.07200000000000001,
+        "nopat": 139488.24885781636,
+        "netReinvestment": 47319.51749249384,
+        "fcff": 92168.73136532251,
+        "impliedIncrementalReturn": 0.21224125794088866,
+        "presentValue": 47297.13274714039,
+        "discountFactor": 0.5131581182307065
+      },
+      {
+        "year": 8,
+        "growth": 0.058,
+        "nopat": 147578.56729156972,
+        "netReinvestment": 47891.13069164796,
+        "fcff": 99687.43659992176,
+        "impliedIncrementalReturn": 0.17872948037127467,
+        "presentValue": 46504.924888053356,
+        "discountFactor": 0.4665073802097331
+      },
+      {
+        "year": 9,
+        "growth": 0.044,
+        "nopat": 154072.02425239878,
+        "netReinvestment": 46682.80062496638,
+        "fcff": 107389.2236274324,
+        "impliedIncrementalReturn": 0.14521770280166066,
+        "presentValue": 45543.51397926423,
+        "discountFactor": 0.42409761837248455
+      },
+      {
+        "year": 10,
+        "growth": 0.03,
+        "nopat": 158694.18497997077,
+        "netReinvestment": 42619.275025111354,
+        "fcff": 116074.90995485941,
+        "impliedIncrementalReturn": 0.11170592523204667,
+        "presentValue": 44751.90260423316,
+        "discountFactor": 0.3855432894295314
+      }
+    ],
+    "terminalNextNopat": 163455.0105293699,
+    "terminalNetReinvestment": 43897.85327586469,
+    "terminalValue": 1707959.3893357886,
+    "terminalPresentValue": 658492.2811765736,
+    "impliedTerminalReturn": 0.11170592523204667,
+    "conditionalOperatingValue": 1129116.012798435,
+    "currentFairValue": null
+  },
+  "fundingStress": {
+    "extraInvestment": "21120",
+    "year": 1,
+    "reference": "A further mismatch of the same magnitude as FY2026 advance drain,beyond original total budget;not charging past cash twice",
+    "result": {
+      "years": [
+        {
+          "year": 1,
+          "growth": 0.1,
+          "nopat": 81835.59999999999,
+          "netReinvestment": 50423.942411292126,
+          "fcff": 31411.657588707865,
+          "impliedIncrementalReturn": 0.2792648130801167,
+          "presentValue": 28556.052353370782,
+          "discountFactor": 0.9090909090909091,
+          "extraFundingInvestment": 21120.0
+        },
+        {
+          "year": 2,
+          "growth": 0.1,
+          "nopat": 90019.15999999999,
+          "netReinvestment": 32234.33665242134,
+          "fcff": 57784.82334757865,
+          "impliedIncrementalReturn": 0.2792648130801167,
+          "presentValue": 47756.052353370775,
+          "discountFactor": 0.8264462809917354,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 3,
+          "growth": 0.1,
+          "nopat": 99021.076,
+          "netReinvestment": 35457.77031766348,
+          "fcff": 63563.30568233652,
+          "impliedIncrementalReturn": 0.2792648130801167,
+          "presentValue": 47756.052353370775,
+          "discountFactor": 0.7513148009015775,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 4,
+          "growth": 0.1,
+          "nopat": 108923.18360000002,
+          "netReinvestment": 39003.54734942983,
+          "fcff": 69919.63625057018,
+          "impliedIncrementalReturn": 0.2792648130801167,
+          "presentValue": 47756.05235337078,
+          "discountFactor": 0.6830134553650705,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 5,
+          "growth": 0.1,
+          "nopat": 119815.50196000002,
+          "netReinvestment": 42903.902084372814,
+          "fcff": 76911.5998756272,
+          "impliedIncrementalReturn": 0.2792648130801167,
+          "presentValue": 47756.05235337078,
+          "discountFactor": 0.6209213230591549,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 6,
+          "growth": 0.08600000000000001,
+          "nopat": 130119.63512856004,
+          "netReinvestment": 45534.691353091854,
+          "fcff": 84584.94377546819,
+          "impliedIncrementalReturn": 0.2457530355105027,
+          "presentValue": 47745.9956363163,
+          "discountFactor": 0.5644739300537772,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 7,
+          "growth": 0.07200000000000001,
+          "nopat": 139488.24885781636,
+          "netReinvestment": 47319.51749249384,
+          "fcff": 92168.73136532251,
+          "impliedIncrementalReturn": 0.21224125794088866,
+          "presentValue": 47297.13274714039,
+          "discountFactor": 0.5131581182307065,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 8,
+          "growth": 0.058,
+          "nopat": 147578.56729156972,
+          "netReinvestment": 47891.13069164796,
+          "fcff": 99687.43659992176,
+          "impliedIncrementalReturn": 0.17872948037127467,
+          "presentValue": 46504.924888053356,
+          "discountFactor": 0.4665073802097331,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 9,
+          "growth": 0.044,
+          "nopat": 154072.02425239878,
+          "netReinvestment": 46682.80062496638,
+          "fcff": 107389.2236274324,
+          "impliedIncrementalReturn": 0.14521770280166066,
+          "presentValue": 45543.51397926423,
+          "discountFactor": 0.42409761837248455,
+          "extraFundingInvestment": 0
+        },
+        {
+          "year": 10,
+          "growth": 0.03,
+          "nopat": 158694.18497997077,
+          "netReinvestment": 42619.275025111354,
+          "fcff": 116074.90995485941,
+          "impliedIncrementalReturn": 0.11170592523204667,
+          "presentValue": 44751.90260423316,
+          "discountFactor": 0.3855432894295314,
+          "extraFundingInvestment": 0
+        }
+      ],
+      "terminalNextNopat": 163455.0105293699,
+      "terminalNetReinvestment": 43897.85327586469,
+      "terminalValue": 1707959.3893357886,
+      "terminalPresentValue": 658492.2811765736,
+      "impliedTerminalReturn": 0.11170592523204667,
+      "conditionalOperatingValue": 1109916.012798435,
+      "currentFairValue": null,
+      "fundingPresentCost": 19200.0
+    }
+  },
+  "capital": {
+    "juneKnownBridge": 91356.0,
+    "optionBookProxy": 21,
+    "effectiveDistribution": 17657,
+    "distributionEffectiveDate": "2026-09-28",
+    "paidIllustration": {
+      "illustrationPaid": true,
+      "cashAfterIllustratedPayment": 73846.0,
+      "distributionPayable": 0,
+      "knownBridge": 73678.0
+    },
+    "unpaidIllustration": {
+      "illustrationPaid": false,
+      "cashAfterIllustratedPayment": 91503.0,
+      "distributionPayable": 17657,
+      "knownBridge": 73678.0
+    },
+    "partialKnownBridgeAfterDistribution": 73678,
+    "oldUIdentity": "oldU=17678+newU",
+    "actualDistributionPayment": null,
+    "actualCurrentCash": null,
+    "newU": null,
+    "currentFairValue": null,
+    "shareAwardProvisionBook": "2551",
+    "limits": "Partial post-distribution bridge only;not latest cash or full EV. Remaining award settlement/dilution,option fair-value differences and all other post-June flows stay in U."
+  },
+  "originalModelSHA256": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+  "originalModelsChanged": false,
+  "workingBaseSelected": true,
+  "actualNormalizedEarningsVerified": false,
+  "actualProductCash": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limits": [
+    "R&D and recurring award expense remain in earnings;cash provision movements are not full economic SBC expense.",
+    "Replacement equal to scaled D&A and constant selected funding ratios are explicit working assumptions,not actual maintenance needs.",
+    "Original total net budget already covers fixed/intangible/qualifying leases,WC and related needs;do not add the same historical cash or commitments again.",
+    "Paid/unpaid distribution are equivalent capital illustrations;no bank payment or latest balances inferred.",
+    "Rights book proxy and future economic dilution require consistent residual U;share awards not blindly classified as extra debt.",
+    "No market quote,date refresh,product acceptance or complete valuation inferred."
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "reviewDate": "2026-10-19",
+  "unit": "million EUR",
+  "sources": {
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch50-annual.pdf",
+      "url": "https://view.publitas.com/60602/2853139/pdfs/31ed4b55-0aa2-4bf7-ac62-a9d6983b4d99.pdf",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "sha256": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+      "independence": "发行人一手；多期与发布镜像不另计独立经营证据",
+      "reviewDate": "2026-10-19",
+      "freshDownload": false
+    },
+    "half": {
+      "path": "/tmp/ai-chain-p13-20261015/batch50-half.pdf",
+      "url": "https://www.besi.com/fileadmin/data/Investor_Relations/_Semi__Annual_Reports/Half_Year_2026_Report.pdf",
+      "publicationDate": "2026-07-23",
+      "accessDate": "2026-10-16",
+      "sha256": "78dc23e51c10a9223c7b56217025907841161fa3cb990ddba2a97383c69da735",
+      "independence": "发行人一手；多期与发布镜像不另计独立经营证据",
+      "reviewDate": "2026-10-19",
+      "freshDownload": false
+    },
+    "q2": {
+      "path": "/tmp/ai-chain-p14-besi-rd/q2.pdf",
+      "url": "https://www.besi.com/fileadmin/user_upload/PR_Q2-2026.pdf",
+      "publicationDate": "2026-07-23",
+      "accessDate": "2026-10-16",
+      "sha256": "c7c177c4ee9bc7d9a49ee582ba0a55fb718e87b1a4ff0799494e463e52f44a44",
+      "independence": "发行人一手；多期与发布镜像不另计独立经营证据",
+      "reviewDate": "2026-10-19",
+      "freshDownload": true,
+      "currentAccess": "Jina HTTP200 and direct official PDF HTTP200; web tool PDF open failed"
+    }
+  },
+  "checks": [
+    "annual archived original hash",
+    "half archived original hash",
+    "q2 archived original hash",
+    "Fresh Q2 official PDF matches archived binary",
+    "As reported six amount cells",
+    "Capitalization of R&D charges six amount cells",
+    "Amortization of intangibles** six amount cells",
+    "R&D expenses as adjusted six amount cells",
+    "Q4 impairment included in amortization row",
+    "2026Q2 R&D bridge",
+    "2026Q1 R&D bridge",
+    "2025Q4 R&D bridge",
+    "2025Q3 R&D bridge",
+    "2025Q2 R&D bridge",
+    "2025Q1 R&D bridge",
+    "Rounded TTM net capitalization",
+    "Rounding interval retained",
+    "Original cash base preserved",
+    "R&D presentation does not create cash",
+    "No development double deduction",
+    "Actual missing tax/lease inputs not zero",
+    "Same tax base reconciles",
+    "Restatement does not prove cash tax saving",
+    "Annual gross R&D context",
+    "Audited development inputs"
+  ],
+  "sourcePages": {
+    "quarterRDBridge": 8,
+    "annualRDNarrative": 51,
+    "annualIntangibles": 215,
+    "annualCF": 198,
+    "halfCF": 12
+  },
+  "inputArtifacts": {
+    "taxBridge": "tasks/results/p14-besi-tax-bridge.json",
+    "taxBridgeSha256": "e833cb280e1a4e621218c403610d028f891c42dd724966c9d0dcf82c33d98376"
+  },
+  "quarters": [
+    {
+      "quarter": "2026Q2",
+      "reportedRD": "23.1",
+      "capitalization": "6.1",
+      "amortizationIncludingImpairment": "5.9",
+      "adjustedRD": "23.3",
+      "netCapitalizationAdjustment": "0.2"
+    },
+    {
+      "quarter": "2026Q1",
+      "reportedRD": "23.4",
+      "capitalization": "5.7",
+      "amortizationIncludingImpairment": "5.9",
+      "adjustedRD": "23.2",
+      "netCapitalizationAdjustment": "-0.2"
+    },
+    {
+      "quarter": "2025Q4",
+      "reportedRD": "21.7",
+      "capitalization": "5.6",
+      "amortizationIncludingImpairment": "6.1",
+      "adjustedRD": "21.2",
+      "netCapitalizationAdjustment": "-0.5"
+    },
+    {
+      "quarter": "2025Q3",
+      "reportedRD": "20.2",
+      "capitalization": "6.4",
+      "amortizationIncludingImpairment": "5.6",
+      "adjustedRD": "21.0",
+      "netCapitalizationAdjustment": "0.8"
+    },
+    {
+      "quarter": "2025Q2",
+      "reportedRD": "19.6",
+      "capitalization": "7.3",
+      "amortizationIncludingImpairment": "3.9",
+      "adjustedRD": "23.0",
+      "netCapitalizationAdjustment": "3.4"
+    },
+    {
+      "quarter": "2025Q1",
+      "reportedRD": "19.5",
+      "capitalization": "6.7",
+      "amortizationIncludingImpairment": "3.7",
+      "adjustedRD": "22.5",
+      "netCapitalizationAdjustment": "3.0"
+    }
+  ],
+  "ttmReportedRD": "88.4",
+  "ttmAdjustedRD": "88.7",
+  "ttmBookCapitalizationRounded": "23.8",
+  "ttmRelatedAmortizationRounded": "23.5",
+  "ttmNetCapitalizationRoundingInterval": {
+    "center": "0.3",
+    "conservativeLower": "-0.1",
+    "conservativeUpper": "0.7",
+    "roundingOnly": true,
+    "exactBookAdjustment": null,
+    "assumption": "Each field independently rounded to nearest EUR0.1m when decimals=1; closed bounds are conservative"
+  },
+  "ebitProxyAfterRDRestatement": {
+    "center": "262.714",
+    "lower": "262.314",
+    "upper": "263.114",
+    "actualNormalizedEBIT": null
+  },
+  "cashPresentationReconciliation": {
+    "originalEbit": "263.014",
+    "originalDA": "38.564",
+    "otherCashCapex": "6.396",
+    "workingCapitalCash": "-45.262",
+    "sourceResidual": "-0.001",
+    "bookCapitalization": "23.8",
+    "cashDevelopment": "23.75",
+    "relatedAmortization": "23.5",
+    "adjustedEbit": "262.714",
+    "adjustedDA": "15.064",
+    "capitalizationLessCash": "0.05",
+    "originalPretaxCash": "226.169",
+    "adjustedPretaxCash": "226.169",
+    "erroneousCashIfDevelopmentDeductedAgain": "202.419",
+    "exactFCFF": null
+  },
+  "assumedTaxBasisReconciliation": {
+    "originalAssumedTax": "52.60280",
+    "adjustedEbit": "262.714",
+    "naiveTaxFromRestatedEbit": "52.54280",
+    "requiredBasisAdjustment": "0.060",
+    "reconciledAssumedTax": "52.60280",
+    "actualOperatingTax": null
+  },
+  "meanings": {
+    "amortization": "Company supplemental R&D intangible-amortization line; includes Q4 impairment. Not asserted to be precise development-only amortization.",
+    "precision": "Quarter amounts rounded independently to EUR0.1m; interval is rounding arithmetic, not economic uncertainty or a valuation range.",
+    "cashDifference": "Rounded book capitalization minus exact published development cash; source rounding/accrual cause unverified, not an actual cash release.",
+    "tax": "Fixed-basis 20% illustration only; no actual operating tax or extra deduction inferred.",
+    "budget": "Restated earnings require matching amortization, reinvestment and capital-base definitions; do not rerun old RONIC paths by only changing EBIT."
+  },
+  "missingInputs": {
+    "actualOperatingCashTax": null,
+    "ttmNewROUInvestment": null,
+    "normalWorkingCapital": null,
+    "completeCurrentCapitalBridge": null,
+    "productCash": null
+  },
+  "currentFairValue": null,
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false
+}

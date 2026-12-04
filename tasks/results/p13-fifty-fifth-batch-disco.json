@@ -1,0 +1,728 @@
+{
+  "asOf": "2026-10-16",
+  "unit": "million JPY, except CAP billion JPY and ratios",
+  "sources": {
+    "fy25": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260422.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fy25.pdf",
+      "sha256": "b8d341336c13662b079a16e5d3459b5e3e5a764f1f8eeafdfc016061dc83bcea",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fy25.txt",
+      "textSha256": "78b7b46309f71aa9e8d1fe3c9f73d8711aa9ee20da2468ca91cbf5844ee69804",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2026-04-22",
+      "periodEnd": "2026-03-31"
+    },
+    "fy23": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20240425.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fy23.pdf",
+      "sha256": "3de0415ae9f123b46a8280dba7125f07dfdf5ddd12fbc9d66d2d34f94333e5cd",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fy23.txt",
+      "textSha256": "2e7bdd1c4ded371797d54c73738b43bb6a4b89fe82fbdb5149c6242a511a7d21",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2024-04-25",
+      "periodEnd": "2024-03-31"
+    },
+    "q126": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260723.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-q126.pdf",
+      "sha256": "1a309924444b0569f8dbc99eb2c19df8768bc0ce788e4f252a7ce90b222e280d",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-q126.txt",
+      "textSha256": "653b9dfd0a19341323786d6061fef0e9c1f93f742a8de967d14463cd33a95cae",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2026-07-23",
+      "periodEnd": "2026-06-30"
+    },
+    "fs87": {
+      "url": "https://www.disco.co.jp/jp/ir/library/doc/fs/fs87.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fs87.pdf",
+      "sha256": "28a92dc73e79c8763726bc1cfca65644873145361df0920fa91466afd169e9c2",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fs87.txt",
+      "textSha256": "a1e66efc8c150289b98cdc495bcf3b60c38b519e5b3260dd36fecbd58642363c",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "filed": "2026-06-16",
+      "periodEnd": "2026-03-31"
+    },
+    "xlsx": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260723.xlsx",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-q126.xlsx",
+      "sha256": "a4798719caa6d6cb038fe4e3058acb0e372001298f52f41c60550a678f4fdaf1",
+      "accessDate": "2026-10-16"
+    },
+    "index": {
+      "url": "https://www.disco.co.jp/eg/ir/library/fr.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-index-recheck.txt",
+      "sha256": "4fcd31fe91df510d4215521b1f9c0e02b4cb208ed729d4066873e6f5db3982d2",
+      "accessDate": "2026-10-16"
+    },
+    "market": {
+      "url": "https://stockanalysis.com/quote/tyo/6146/statistics/",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-market-web.json",
+      "sha256": "c2e4f6c89bad0e32c098f3f5b885d608a18ffb1fb6bc7178597bc6f00f157513",
+      "accessDate": "2026-10-16",
+      "forecastUrl": "https://stockanalysis.com/quote/tyo/6146/forecast/"
+    }
+  },
+  "rawInputs": {
+    "fy23": {
+      "ocf": {
+        "excerpt": "Net cash provided by (used in) operating activities                        81,783             97,524",
+        "tokens": [
+          "81,783",
+          "97,524"
+        ],
+        "values": [
+          81783,
+          97524
+        ]
+      },
+      "ppe": {
+        "excerpt": "Purchase of property, plant and equipment                                     (14,208)           (16,140)",
+        "tokens": [
+          "(14,208)",
+          "(16,140)"
+        ],
+        "values": [
+          -14208,
+          -16140
+        ]
+      },
+      "demolition": {
+        "excerpt": "Payments for demolition of non-current assets                                    -              (74)",
+        "tokens": [
+          "-",
+          "(74)"
+        ],
+        "values": [
+          null,
+          -74
+        ]
+      },
+      "intangibles": {
+        "excerpt": "Purchase of intangible assets                                                 (43)             (111)",
+        "tokens": [
+          "(43)",
+          "(111)"
+        ],
+        "values": [
+          -43,
+          -111
+        ]
+      },
+      "cashInterestReceived": {
+        "excerpt": "Interest and dividends received                                                 39                77",
+        "tokens": [
+          "39",
+          "77"
+        ],
+        "values": [
+          39,
+          77
+        ]
+      },
+      "cashTax": {
+        "excerpt": "Income taxes refund (paid)                                               (33,463)           (31,600)",
+        "tokens": [
+          "(33,463)",
+          "(31,600)"
+        ],
+        "values": [
+          -33463,
+          -31600
+        ]
+      },
+      "icf": {
+        "excerpt": "Net cash provided by (used in) investing activities                      (13,077)           (16,403)",
+        "tokens": [
+          "(13,077)",
+          "(16,403)"
+        ],
+        "values": [
+          -13077,
+          -16403
+        ]
+      },
+      "contractCashChange": {
+        "excerpt": "Increase (decrease) in contract liabilities                                11,107              5,784",
+        "tokens": [
+          "11,107",
+          "5,784"
+        ],
+        "values": [
+          11107,
+          5784
+        ]
+      },
+      "subsidies": {
+        "excerpt": "Subsidies received                                                            926                963",
+        "tokens": [
+          "926",
+          "963"
+        ],
+        "values": [
+          926,
+          963
+        ]
+      }
+    },
+    "fy25": {
+      "ocf": {
+        "excerpt": "Net cash provided by (used in) operating activities                        120,364                 133,543",
+        "tokens": [
+          "120,364",
+          "133,543"
+        ],
+        "values": [
+          120364,
+          133543
+        ]
+      },
+      "ppe": {
+        "excerpt": "Purchase of property, plant and equipment                                  (66,861)                (35,143)",
+        "tokens": [
+          "(66,861)",
+          "(35,143)"
+        ],
+        "values": [
+          -66861,
+          -35143
+        ]
+      },
+      "demolition": {
+        "excerpt": "Payments for demolition of non-current assets                               (1,091)                   (571)",
+        "tokens": [
+          "(1,091)",
+          "(571)"
+        ],
+        "values": [
+          -1091,
+          -571
+        ]
+      },
+      "intangibles": {
+        "excerpt": "Purchase of intangible assets                                                  (69)                    (84)",
+        "tokens": [
+          "(69)",
+          "(84)"
+        ],
+        "values": [
+          -69,
+          -84
+        ]
+      },
+      "cashInterestReceived": {
+        "excerpt": "Interest and dividends received                                                   93                     91",
+        "tokens": [
+          "93",
+          "91"
+        ],
+        "values": [
+          93,
+          91
+        ]
+      },
+      "cashTax": {
+        "excerpt": "Income taxes refund (paid)                                                 (37,738)                (55,110)",
+        "tokens": [
+          "(37,738)",
+          "(55,110)"
+        ],
+        "values": [
+          -37738,
+          -55110
+        ]
+      },
+      "icf": {
+        "excerpt": "Net cash provided by (used in) investing activities                        (68,002)               (135,769)",
+        "tokens": [
+          "(68,002)",
+          "(135,769)"
+        ],
+        "values": [
+          -68002,
+          -135769
+        ]
+      },
+      "contractCashChange": {
+        "excerpt": "Increase (decrease) in contract liabilities                                 (3,856)                   1,566",
+        "tokens": [
+          "(3,856)",
+          "1,566"
+        ],
+        "values": [
+          -3856,
+          1566
+        ]
+      },
+      "subsidies": {
+        "excerpt": "Subsidies received                                                              782                     886",
+        "tokens": [
+          "782",
+          "886"
+        ],
+        "values": [
+          782,
+          886
+        ]
+      }
+    }
+  },
+  "q1Raw": {
+    "cash": {
+      "excerpt": "Cash and deposits                                                284,575              283,892",
+      "values": [
+        284575,
+        283892
+      ]
+    },
+    "contractLiabilities": {
+      "excerpt": "Contract liabilities                                              50,006               72,970",
+      "values": [
+        50006,
+        72970
+      ]
+    },
+    "minority": {
+      "excerpt": "Non-controlling interests                                              366                  352",
+      "values": [
+        366,
+        352
+      ]
+    }
+  },
+  "periods": {
+    "FY2023": {
+      "ocf": 97524,
+      "ppe": 16140,
+      "demolition": 74,
+      "intangibles": 111,
+      "cashInterestReceived": 77,
+      "cashTax": 31600,
+      "icf": -16403,
+      "contractCashChange": 5784,
+      "subsidies": 963,
+      "source": "fy23",
+      "column": 1,
+      "periodEnd": "2024-03-31",
+      "afterPPE": 81384,
+      "afterIdentifiedInvestment": 81199,
+      "ocfPlusIcf": 81121
+    },
+    "FY2024": {
+      "ocf": 120364,
+      "ppe": 66861,
+      "demolition": 1091,
+      "intangibles": 69,
+      "cashInterestReceived": 93,
+      "cashTax": 37738,
+      "icf": -68002,
+      "contractCashChange": -3856,
+      "subsidies": 782,
+      "source": "fy25",
+      "column": 0,
+      "periodEnd": "2025-03-31",
+      "afterPPE": 53503,
+      "afterIdentifiedInvestment": 52343,
+      "ocfPlusIcf": 52362
+    },
+    "FY2025": {
+      "ocf": 133543,
+      "ppe": 35143,
+      "demolition": 571,
+      "intangibles": 84,
+      "cashInterestReceived": 91,
+      "cashTax": 55110,
+      "icf": -135769,
+      "contractCashChange": 1566,
+      "subsidies": 886,
+      "source": "fy25",
+      "column": 1,
+      "periodEnd": "2026-03-31",
+      "afterPPE": 98400,
+      "afterIdentifiedInvestment": 97745,
+      "ocfPlusIcf": -2226
+    }
+  },
+  "workbookCells": {
+    "Quarterly!CX3": 89914,
+    "Quarterly!CX6": 34480,
+    "Quarterly!CX16": 198498,
+    "Quarterly!CX29": 111142,
+    "Quarterly!CX35": 4919,
+    "Quarterly!CX52": 0.61,
+    "Quarterly!CX56": 0.23,
+    "Quarterly!CX28": "-",
+    "Quarterly!CX32": "-",
+    "Quarterly!CY3": 104622,
+    "Quarterly!CY6": 44391,
+    "Quarterly!CY16": 222909,
+    "Quarterly!CY29": 96351,
+    "Quarterly!CY35": 7963,
+    "Quarterly!CY52": 0.62,
+    "Quarterly!CY56": 0.22,
+    "Quarterly!CY28": "-",
+    "Quarterly!CY32": "-",
+    "Quarterly!CZ3": 109291,
+    "Quarterly!CZ6": 47340,
+    "Quarterly!CZ16": 246143,
+    "Quarterly!CZ29": 113665,
+    "Quarterly!CZ35": 3688,
+    "Quarterly!CZ52": 0.61,
+    "Quarterly!CZ56": 0.23,
+    "Quarterly!CZ28": "-",
+    "Quarterly!CZ32": "-",
+    "Quarterly!DA3": 133060,
+    "Quarterly!DA6": 58777,
+    "Quarterly!DA16": 284575,
+    "Quarterly!DA29": 121664,
+    "Quarterly!DA35": 16136,
+    "Quarterly!DA52": 0.66,
+    "Quarterly!DA56": 0.19,
+    "Quarterly!DA28": "-",
+    "Quarterly!DA32": "-",
+    "Quarterly!DB3": 114308,
+    "Quarterly!DB6": 49033,
+    "Quarterly!DB16": 283892,
+    "Quarterly!DB29": 135906,
+    "Quarterly!DB35": 3351,
+    "Quarterly!DB52": 0.59,
+    "Quarterly!DB56": 0.24,
+    "Quarterly!DB28": "-",
+    "Quarterly!DB32": "-",
+    "Yearly!Y3": 307554,
+    "Yearly!Y16": 16519,
+    "Yearly!Y46": 97524,
+    "Yearly!Y47": -16403,
+    "Yearly!Y48": 81120,
+    "Yearly!Z3": 393313,
+    "Yearly!Z16": 69835,
+    "Yearly!Z46": 120364,
+    "Yearly!Z47": -68002,
+    "Yearly!Z48": 52362,
+    "Yearly!AA3": 436889,
+    "Yearly!AA16": 32708,
+    "Yearly!AA46": 133543,
+    "Yearly!AA47": -135769,
+    "Yearly!AA48": -2225
+  },
+  "quarterly": {
+    "FY2025Q1": {
+      "revenue": 89914,
+      "operatingIncome": 34480,
+      "cashDeposits": 198498,
+      "shipments": 111142,
+      "capex": 4919,
+      "equipmentShare": 0.61,
+      "consumablesShare": 0.23,
+      "orders": "-",
+      "backlog": "-",
+      "shipmentMinusSales": 21228
+    },
+    "FY2025Q2": {
+      "revenue": 104622,
+      "operatingIncome": 44391,
+      "cashDeposits": 222909,
+      "shipments": 96351,
+      "capex": 7963,
+      "equipmentShare": 0.62,
+      "consumablesShare": 0.22,
+      "orders": "-",
+      "backlog": "-",
+      "shipmentMinusSales": -8271
+    },
+    "FY2025Q3": {
+      "revenue": 109291,
+      "operatingIncome": 47340,
+      "cashDeposits": 246143,
+      "shipments": 113665,
+      "capex": 3688,
+      "equipmentShare": 0.61,
+      "consumablesShare": 0.23,
+      "orders": "-",
+      "backlog": "-",
+      "shipmentMinusSales": 4374
+    },
+    "FY2025Q4": {
+      "revenue": 133060,
+      "operatingIncome": 58777,
+      "cashDeposits": 284575,
+      "shipments": 121664,
+      "capex": 16136,
+      "equipmentShare": 0.66,
+      "consumablesShare": 0.19,
+      "orders": "-",
+      "backlog": "-",
+      "shipmentMinusSales": -11396
+    },
+    "FY2026Q1": {
+      "revenue": 114308,
+      "operatingIncome": 49033,
+      "cashDeposits": 283892,
+      "shipments": 135906,
+      "capex": 3351,
+      "equipmentShare": 0.59,
+      "consumablesShare": 0.24,
+      "orders": "-",
+      "backlog": "-",
+      "shipmentMinusSales": 21598
+    }
+  },
+  "annualWorkbook": {
+    "FY2023": {
+      "revenue": 307554,
+      "capex": 16519,
+      "ocf": 97524,
+      "icf": -16403,
+      "companyFCF": 81120,
+      "cashPPEMinusCapex": -379,
+      "companyFCFMinusSum": -1
+    },
+    "FY2024": {
+      "revenue": 393313,
+      "capex": 69835,
+      "ocf": 120364,
+      "icf": -68002,
+      "companyFCF": 52362,
+      "cashPPEMinusCapex": -2974,
+      "companyFCFMinusSum": 0
+    },
+    "FY2025": {
+      "revenue": 436889,
+      "capex": 32708,
+      "ocf": 133543,
+      "icf": -135769,
+      "companyFCF": -2225,
+      "cashPPEMinusCapex": 2435,
+      "companyFCFMinusSum": 1
+    }
+  },
+  "scenarios": [
+    {
+      "name": "冻结旧输入",
+      "EV": 6386.108,
+      "revenue": 461.283,
+      "f": 0.22522883386855702,
+      "F0": 103.8942321733896,
+      "r": 0.08,
+      "g": 0.1893,
+      "h": 0.03,
+      "N": 8.631480379415562,
+      "PV": 6386.108,
+      "gAtN10": 0.16927789919222136,
+      "completeValuation": false
+    },
+    {
+      "name": "冻结旧输入",
+      "EV": 6386.108,
+      "revenue": 461.283,
+      "f": 0.22522883386855702,
+      "F0": 103.8942321733896,
+      "r": 0.1,
+      "g": 0.1893,
+      "h": 0.03,
+      "N": 12.571502319208761,
+      "PV": 6386.108,
+      "gAtN10": 0.22354424671757978,
+      "completeValuation": false
+    },
+    {
+      "name": "行情与少数权益敏感性",
+      "EV": 5486.46,
+      "revenue": 461.283,
+      "f": 0.22522883386855702,
+      "F0": 103.8942321733896,
+      "r": 0.08,
+      "g": 0.1893,
+      "h": 0.03,
+      "N": 7.309133990016258,
+      "PV": 5486.46,
+      "gAtN10": 0.14963371168243167,
+      "completeValuation": false
+    },
+    {
+      "name": "行情与少数权益敏感性",
+      "EV": 5486.46,
+      "revenue": 461.283,
+      "f": 0.22522883386855702,
+      "F0": 103.8942321733896,
+      "r": 0.1,
+      "g": 0.1893,
+      "h": 0.03,
+      "N": 10.99493365279985,
+      "PV": 5486.46,
+      "gAtN10": 0.20270939058556936,
+      "completeValuation": false
+    },
+    {
+      "name": "补扣投入年度现金率代理",
+      "EV": 5486.46,
+      "revenue": 461.283,
+      "f": 0.2237295972203466,
+      "F0": 103.20265979459315,
+      "r": 0.08,
+      "g": 0.1893,
+      "h": 0.03,
+      "N": 7.366609607902213,
+      "PV": 5486.460000000001,
+      "gAtN10": 0.1504948182099174,
+      "completeValuation": false
+    },
+    {
+      "name": "补扣投入年度现金率代理",
+      "EV": 5486.46,
+      "revenue": 461.283,
+      "f": 0.2237295972203466,
+      "F0": 103.20265979459315,
+      "r": 0.1,
+      "g": 0.1893,
+      "h": 0.03,
+      "N": 11.063311527298012,
+      "PV": 5486.459999999999,
+      "gAtN10": 0.20362295506719386,
+      "completeValuation": false
+    }
+  ],
+  "market": {
+    "priceJPY": 53180,
+    "quoteDate": "2026-10-15 15:30 JST",
+    "marketCapBillionJPY": 5770,
+    "marketCapRounded": true,
+    "platformEVBillionJPY": 5480,
+    "forecastPageUpdated": "2026-10-07",
+    "forecastRevenueBillionJPY": [
+      564.96,
+      671.91
+    ],
+    "forecastPeriodEnds": [
+      "2027-03-31",
+      "2028-03-31"
+    ],
+    "g": 0.1893
+  },
+  "lease": {
+    "periodEnd": "2026-03-31",
+    "withinYear": 947,
+    "afterYear": 2767,
+    "total": 3714,
+    "previousTotal": 2647,
+    "type": "undiscounted noncancelable operating lease commitments, not lease debt"
+  },
+  "cashBridge": {
+    "deposits": 284575,
+    "overThreeMonths": 100000,
+    "equivalents": 184575
+  },
+  "TTMCashFlow": null,
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "visualSources": {
+    "batch55-fy25-cash.png": "529770cce914ae9f082acd54989661eb4d01c6f955469f208e5786155b597a96",
+    "batch55-fy23-cash.png": "d1593cd674855e4caf98c843468db035e012372182106a58ae2a70e654ee6be3",
+    "batch55-q126-balance.png": "99fdb5bfe9e9d2ada2e0a4d397183ffa400da462580a0fcb15e4f9138342622c",
+    "batch55-fs87-lease.png": "1bac5065a034ac4972aa8268ffb42f3a3e514bff3f9a8338aeff528166d23ef0",
+    "batch55-fs87-debt.png": "7201b387c66f6acafe2548cfe756a7d8248458f2871bf127ff9cef772547a4dc"
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "companies/TLN.md": "55b233e44b2a156025dcdebdfeef2841d877dc612527fc8fb78a94e9fcd845fd",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "ed3cfaa6d1ad01df2fd3ac722292b8f015f88d407d102b17af6996241cb927c3",
+    "companies/APLD.md": "6318327c61feb50013c299a9aa9435558544a1950cb0309708ec2093db1930e4",
+    "companies/ONTO.md": "030c1bafdc2f5273c9f795d26cfd7e293436d8682f8304746b8e512a73dd0860",
+    "companies/600089-SS.md": "098216759bd55a38eee8a3a14fe46984c497078d20fb60de0f3f35c3a2928fbe",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "c855553fa2bcae35721ac97dfb82cec2d86f40348be5876855cbabd18798ceea",
+    "companies/AVGO.md": "e067c44f9198390badff1ddd94ae5e0666beda3c1fc324aae7376e85b34a0d49",
+    "companies/CEG.md": "fc63282996e2f5410c6a346f9910fae34d946d3a74a35c00cd4ab483765bf262",
+    "companies/3661-TW.md": "81d2f1c76145912144e3b5b0ba60bf6b8d5c9af1f0e47c519e6a5c3c22b20d42",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "57c67396d072c4809febdcd2a15c5d879ed57539e962225c3625b90e1d2b2d77",
+    "companies/3443-TW.md": "d3be11af79db16322ee3ef0dc1bd553a36ab8856131f222039209d6ccef2aa9f",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "ae0eb9113a49add0143dd56f5bae00c651ea5624c9cad03ac4e539ddc3b041b6",
+    "constraints/C11-leading-edge-foundry.md": "2d4b8fc4bc9984c3e979e2034b965a817c334d96983ed7bf71f955ead0f62332",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "5941cd77c12fe8907852fde61b87c2cb4a1f2f1270466d6e527f4d55aa1d54ac",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "f6541bbb6a3e3238879c2d0113a6de33839cdf27cd4acacabf32963474cdc638",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6"
+  },
+  "scanUpdates": {
+    "C20-2": {
+      "previousReading": "【事实／非合并初报·一手】DISCO FY2026Q2（2026年7–9月）销售1185亿日元、出货1239亿，同比分别+38.9%/+60.0%；出货环比+6.4%。【计算】出货减销售为54亿，上季215亿；FY2025Q4为−68亿。设备销售按客户检查/验收确认，但两总额之差不是逐台未验收积压。精密设备/刀片砂轮仅定性称高位，分项金额未列；正式合并财报待10月22日。（来源：https://www.disco.co.jp/eg/ir/library/doc/news/202610061_Preliminary_Report_on_Non-Consolidated_Sales_Figures_and_Shipment_Figures_%28Second_Quarter_of_Fiscal_Year_2026%29.pdf，发布2026-10-06，原PDF文本与图像核验2026-10-15）",
+      "reading": "【第五十五批补核2026-10-16】官方Excel三期合并出货113.665/121.664/135.906、销售109.291/133.060/114.308十亿日元，耗材占比23%/19%/24%；不与Q2非合并初报混接，不用差额推验收速度。FY2025扣设备/拆除/无形现金97.745十亿；TTM现金仍缺。来源：https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260723.xlsx；https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260422.pdf。",
+      "status": "部分读数"
+    }
+  },
+  "acceptance": "tasks/results/p13-fifty-fifth-batch-checks.md"
+}

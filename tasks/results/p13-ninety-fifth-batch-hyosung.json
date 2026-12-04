@@ -1,0 +1,547 @@
+{
+  "asOf": "2026-10-16",
+  "ticker": "298040-KS",
+  "sources": {
+    "annual2": {
+      "url": "https://kind.krx.co.kr/external/2026/03/11/002630/20260311005812/11011.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch47-annual2.html",
+      "sha256": "ec9110fb2773d7ec48c401d930ed41d6fed8e6ad99edda36426819fb84812838",
+      "publicationDate": "2026-03-11",
+      "accessDate": "2026-10-16",
+      "period": "FY2025",
+      "representation": "official KRX HTML",
+      "scope": "consolidated",
+      "independence": "same issuer; no additional independent source",
+      "retrieval": "same-day downloaded source reanalysed; stored hash reverified"
+    },
+    "q1": {
+      "url": "https://kind.krx.co.kr/external/2026/05/14/001423/20260514003098/11013.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch47-q1.html",
+      "sha256": "a70f7321ccd88ceca04754462ec54ea60851b41d3319c07f7da140d527662ee7",
+      "publicationDate": "2026-05-14",
+      "accessDate": "2026-10-16",
+      "period": "Q12026",
+      "representation": "official KRX HTML",
+      "scope": "consolidated",
+      "independence": "same issuer; no additional independent source",
+      "retrieval": "same-day downloaded source reanalysed; stored hash reverified"
+    },
+    "h1-review": {
+      "url": "https://kind.krx.co.kr/external/2026/08/13/001190/20260813003136/90320.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch95-hyosung-h1-review.html",
+      "sha256": "63421a529acd3dcafd8076c43f3e62b80d45576022da3faab727dc8d705c41b9",
+      "publicationDate": "2026-08-13",
+      "accessDate": "2026-10-16",
+      "period": "H12026",
+      "representation": "official KRX HTML",
+      "scope": "consolidated",
+      "independence": "same issuer; no additional independent source",
+      "retrieval": "fresh direct download, unchanged bytes"
+    }
+  },
+  "sourceTables": {
+    "annual2": {
+      "640": [
+        [
+          "",
+          "리스 부채"
+        ],
+        [
+          "기초",
+          "22,793"
+        ],
+        [
+          "증가",
+          "65,261"
+        ],
+        [
+          "이자비용",
+          "2,042"
+        ],
+        [
+          "지급",
+          "(19,361)"
+        ],
+        [
+          "감소",
+          "(22,954)"
+        ],
+        [
+          "외화평가",
+          "768"
+        ],
+        [
+          "기말",
+          "48,549"
+        ]
+      ],
+      "661": [
+        [
+          "",
+          "",
+          "공시금액"
+        ],
+        [
+          "감가상각비, 사용권자산",
+          ""
+        ],
+        [
+          "감가상각비, 사용권자산",
+          "건물",
+          "14,091"
+        ],
+        [
+          "시설",
+          "1,752"
+        ],
+        [
+          "차량운반구",
+          "1,256"
+        ],
+        [
+          "기타자산",
+          "1,951"
+        ],
+        [
+          "리스부채에 대한 이자비용",
+          "2,042"
+        ],
+        [
+          "단기리스료",
+          "6,468"
+        ],
+        [
+          "단기리스가 아닌 소액 기초자산 리스료",
+          "1,372"
+        ],
+        [
+          "리스부채 측정에 포함되지 아니한 변동리스료",
+          "13,918"
+        ],
+        [
+          "외화환산손익",
+          "768"
+        ],
+        [
+          "리스 현금유출",
+          "39,077"
+        ]
+      ],
+      "664": [
+        [
+          "",
+          "",
+          "공시금액"
+        ],
+        [
+          "감가상각비, 사용권자산",
+          ""
+        ],
+        [
+          "감가상각비, 사용권자산",
+          "건물",
+          "11,366"
+        ],
+        [
+          "시설",
+          "1,863"
+        ],
+        [
+          "차량운반구",
+          "1,070"
+        ],
+        [
+          "기타자산",
+          "1,441"
+        ],
+        [
+          "리스부채에 대한 이자비용",
+          "1,115"
+        ],
+        [
+          "단기리스료",
+          "6,644"
+        ],
+        [
+          "단기리스가 아닌 소액 기초자산 리스료",
+          "1,148"
+        ],
+        [
+          "리스부채 측정에 포함되지 아니한 변동리스료",
+          "14,716"
+        ],
+        [
+          "외화환산손익",
+          "873"
+        ],
+        [
+          "리스 현금유출",
+          ""
+        ]
+      ]
+    },
+    "q1": {
+      "335": [
+        [
+          "",
+          "리스 부채"
+        ],
+        [
+          "기초",
+          "48,549"
+        ],
+        [
+          "증가",
+          "3,827"
+        ],
+        [
+          "이자비용",
+          "583"
+        ],
+        [
+          "지급",
+          "(5,293)"
+        ],
+        [
+          "감소",
+          "(698)"
+        ],
+        [
+          "외화평가",
+          "655"
+        ],
+        [
+          "분기말",
+          "47,623"
+        ]
+      ]
+    },
+    "h1-review": {
+      "83": [
+        [
+          "구분",
+          "당반기",
+          "전반기"
+        ],
+        [
+          "기초",
+          "48,549",
+          "22,793"
+        ],
+        [
+          "증가",
+          "14,375",
+          "52,852"
+        ],
+        [
+          "이자비용",
+          "1,218",
+          "921"
+        ],
+        [
+          "지급",
+          "(10,784)",
+          "(8,836)"
+        ],
+        [
+          "감소",
+          "(1,001)",
+          "(20,726)"
+        ],
+        [
+          "외화평가",
+          "1,110",
+          "(100)"
+        ],
+        [
+          "기말",
+          "53,467",
+          "46,904"
+        ],
+        [
+          "차감: 유동성",
+          "(17,534)",
+          "(14,411)"
+        ],
+        [
+          "차감계",
+          "35,933",
+          "32,493"
+        ]
+      ],
+      "213": [
+        [
+          "담보제공자산",
+          "담보설정액",
+          "담보권자"
+        ],
+        [
+          "당기손익-공정가치측정금융자산",
+          "3,644",
+          "자본재공제조합"
+        ],
+        [
+          "당기손익-공정가치측정금융자산",
+          "26,095",
+          "건설공제조합"
+        ],
+        [
+          "당기손익-공정가치측정금융자산",
+          "17,798",
+          "하나금융투자 등"
+        ],
+        [
+          "유형자산",
+          "287,120",
+          "우리은행"
+        ],
+        [
+          "유형자산",
+          "278,320",
+          "산업은행"
+        ],
+        [
+          "유형자산",
+          "33,000",
+          "신한은행"
+        ],
+        [
+          "유형자산",
+          "23,000",
+          "하나은행"
+        ],
+        [
+          "유형자산 및 투자부동산",
+          "311,600",
+          "국민은행"
+        ],
+        [
+          "유형자산",
+          "7,561",
+          "신세대 테크"
+        ],
+        [
+          "매출채권",
+          "6,733",
+          "우리은행 등"
+        ],
+        [
+          "합계",
+          "994,871",
+          ""
+        ]
+      ],
+      "195": [
+        [
+          "구분",
+          "당반기말",
+          "전기말",
+          "사용제한내역"
+        ],
+        [
+          "현금및현금성자산",
+          "11,369",
+          "7,114",
+          "질권설정 등"
+        ],
+        [
+          "기타비유동금융자산",
+          "36",
+          "36",
+          "당좌개설보증금"
+        ],
+        [
+          "합계",
+          "11,405",
+          "7,150",
+          ""
+        ]
+      ],
+      "61": [
+        [
+          "구분",
+          "당반기말",
+          "전기말"
+        ],
+        [
+          "기타금융자산"
+        ],
+        [
+          "상각후원가측정금융자산",
+          "91,707",
+          "33,041"
+        ],
+        [
+          "당기손익-공정가치측정금융자산",
+          "64,974",
+          "62,015"
+        ],
+        [
+          "기타포괄손익-공정가치측정금융자산",
+          "3,727",
+          "5,497"
+        ],
+        [
+          "파생상품자산",
+          "10,839",
+          "9,139"
+        ],
+        [
+          "확정계약자산",
+          "626,527",
+          "360,779"
+        ],
+        [
+          "소계",
+          "797,774",
+          "470,471"
+        ],
+        [
+          "차감: 유동항목",
+          "(463,360)",
+          "(279,437)"
+        ],
+        [
+          "차감계",
+          "334,414",
+          "191,034"
+        ],
+        [
+          "기타금융부채"
+        ],
+        [
+          "파생상품부채",
+          "479,793",
+          "266,465"
+        ],
+        [
+          "리스부채",
+          "53,467",
+          "48,549"
+        ],
+        [
+          "확정계약부채",
+          "15,511",
+          "17,409"
+        ],
+        [
+          "금융보증부채",
+          "1,566",
+          "1,054"
+        ],
+        [
+          "소계",
+          "550,337",
+          "333,477"
+        ],
+        [
+          "차감: 유동항목",
+          "(229,371)",
+          "(160,493)"
+        ],
+        [
+          "차감계",
+          "320,966",
+          "172,983"
+        ]
+      ]
+    }
+  },
+  "periods": [
+    {
+      "period": "FY2025",
+      "leaseRollForwardKRWmillion": {
+        "기초": 22793,
+        "증가": 65261,
+        "이자비용": 2042,
+        "지급": -19361,
+        "감소": -22954,
+        "외화평가": 768,
+        "기말": 48549
+      },
+      "rollForwardVerified": true,
+      "financingLeasePaymentKRW": 17319602949,
+      "notePaymentKRWmillion": 19361,
+      "accruedLeaseInterestKRWmillion": 2042,
+      "paymentMinusPrincipalMinusAccruedInterestKRWmillion": "-0.602949",
+      "cashLeaseInterestSeparatelyVerified": false
+    },
+    {
+      "period": "Q12026",
+      "leaseRollForwardKRWmillion": {
+        "기초": 48549,
+        "증가": 3827,
+        "이자비용": 583,
+        "지급": -5293,
+        "감소": -698,
+        "외화평가": 655,
+        "분기말": 47623
+      },
+      "rollForwardVerified": true,
+      "financingLeasePaymentKRW": 4709365442,
+      "notePaymentKRWmillion": 5293,
+      "accruedLeaseInterestKRWmillion": 583,
+      "paymentMinusPrincipalMinusAccruedInterestKRWmillion": "0.634558",
+      "cashLeaseInterestSeparatelyVerified": false
+    },
+    {
+      "period": "H12026",
+      "leaseRollForwardKRWmillion": {
+        "기초": 48549,
+        "증가": 14375,
+        "이자비용": 1218,
+        "지급": -10784,
+        "감소": -1001,
+        "외화평가": 1110,
+        "기말": 53467,
+        "차감: 유동성": -17534,
+        "차감계": 35933
+      },
+      "rollForwardVerified": true,
+      "financingLeasePaymentKRW": 9565989782,
+      "notePaymentKRWmillion": 10784,
+      "accruedLeaseInterestKRWmillion": 1218,
+      "paymentMinusPrincipalMinusAccruedInterestKRWmillion": "0.010218",
+      "cashLeaseInterestSeparatelyVerified": false
+    }
+  ],
+  "annualLeaseExpenseAndCash": {
+    "unit": "KRW million",
+    "shortTermExpense": 6468,
+    "lowValueExpense": 1372,
+    "variableExpense": 13918,
+    "reportedLeaseCashOutflow": 39077,
+    "leaseLiabilityNotePayment": 19361,
+    "expenseSumPlusNotePayment": 41119,
+    "unexplainedDifference": 2042,
+    "doNotTreatExpenseAsCash": true,
+    "totalCashScopeNotReconciled": true
+  },
+  "pledges": {
+    "unit": "KRW million",
+    "fairValueThroughProfitLossAssetPledgeAmounts": [
+      3644,
+      26095,
+      17798
+    ],
+    "sumPledgeAmounts": 47537,
+    "reportedFvtplAssetCarryingValue": 64974,
+    "pledgeAmountIsNotAssetCarryingValue": true,
+    "currentAmortizedCostAssetsAvailableVerified": false
+  },
+  "cashProxy": {
+    "period": "TTM ended 2026-06-30",
+    "unit": "KRW",
+    "ocfMinusPpeIntangibleInvestmentProperty": 502622325949,
+    "financingLeasePayment": 18971013792,
+    "afterFinancingLeasePayment": 483651312157,
+    "normalisedFCFF": false,
+    "valuationInputReplaced": false
+  },
+  "original625CashGapClosed": false,
+  "allLeaseCashVerified": false,
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "nextAction": "继续核62.5调节与金融资产品种/转列；按账面价值核质押对应及解除条件，核年度租赁现金总额范围与半年费用现金拆分，再统一EV/FCFF租赁处理；合同验收付款继续"
+}

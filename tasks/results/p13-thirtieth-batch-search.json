@@ -1,0 +1,40 @@
+{
+  "asOf": "2026-10-16",
+  "query": "Nameplate",
+  "resultCount": 2,
+  "before": {
+    "query": "Nameplate",
+    "resultText": "找到 2 条结果",
+    "links": [
+      {
+        "text": "重型燃气轮机",
+        "url": "http://172.16.22.239:4322/c/C48/"
+      },
+      {
+        "text": "EIA 机组投运进度",
+        "url": "http://172.16.22.239:4322/c/C48/#eia-%E6%9C%BA%E7%BB%84%E6%8A%95%E8%BF%90%E8%BF%9B%E5%BA%A6"
+      },
+      {
+        "text": "需求付费与融资质量账本",
+        "url": "http://172.16.22.239:4322/signals/_funding-quality/"
+      },
+      {
+        "text": "Colossus：取消条款改变合同覆盖解释",
+        "url": "http://172.16.22.239:4322/signals/_funding-quality/#colossus%E5%8F%96%E6%B6%88%E6%9D%A1%E6%AC%BE%E6%94%B9%E5%8F%98%E5%90%88%E5%90%8C%E8%A6%86%E7%9B%96%E8%A7%A3%E9%87%8A"
+      }
+    ]
+  },
+  "after": {
+    "url": "http://172.16.22.239:4322/signals/_funding-quality/#colossus%E5%8F%96%E6%B6%88%E6%9D%A1%E6%AC%BE%E6%94%B9%E5%8F%98%E5%90%88%E5%90%8C%E8%A6%86%E7%9B%96%E8%A7%A3%E9%87%8A",
+    "targetText": "Colossus：取消条款改变合同覆盖解释",
+    "targetTop": 90.40625,
+    "width": 1280,
+    "scrollWidth": 1280
+  },
+  "clicked": true,
+  "screenshot": "/tmp/ai-chain-p13-20261015/batch30-search.png",
+  "screenshotSha256": "35e44a5769c25354c0e9037558ae8e9e5279b63d3c162207a7794007da6f7e59",
+  "screenshotVisuallyReviewed": true,
+  "sessionClosed": true,
+  "limitations": "仅核本次查询及资金账本新增段落；未改UI，未重复手机/双主题。"
+}

@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T02:15:35.582346+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "51fd9065804e7d40c5a5f48023c96fc6968a3ecab65c6f9b1aeba8bbb1e9821f"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "d077a2366cd23e3d017ee21da998ea5410c8d5ffe55982d0b983c578ec8153a4"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "1d5919d512f1bad4313b62b4f68d491071efcd55a84026460f97e2ede7d34ade"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "cda57b48500b5139b0ce1c0d78775fceffc80f0dc9ef82d91bdf56978b19582f"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "8295b77766b190589cd30f1c8b7de2857cc022d1f599c95300d5c81e12da4b52"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "c00787363697d40e5335b79ab53deb7be8e874c1fa5f734ae9b39865ff2f4124"
+    },
+    {
+      "route": "/companies/267260-KS/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "cce831283dacbd5aa6ebf85739b452d57d31d740212791850e0dd4d2d487245a"
+    },
+    {
+      "route": "/companies/298040-KS/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "77ad09aec0dc7b8a93695a5700f3b72faded8df893224e2a8699bc888a7ce1c9"
+    },
+    {
+      "route": "/companies/3661-TW/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "1a99b4140c9d1c33517a5b815d9d92781fbfe29d90a72baa79c86607f09a1d17"
+    },
+    {
+      "route": "/companies/600089-SS/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "50ef97d413d4f9f558920036dac8193204a839b426f1844190daef60726d4357"
+    },
+    {
+      "route": "/reviews/2026-10-19-manufacturing-working-capital/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "d7f8335b8c71208427fef4f3412f4f455b85b3ff1fb771cf6e3d1d4dd12d10f4"
+    }
+  ],
+  "numericCellsMatched": 111,
+  "DCFResultRows": 15,
+  "inventoryRows": 2,
+  "budgetRows": 9,
+  "counts": "15 operating DCFs + 1 budget; six pending; budget not DCF"
+}

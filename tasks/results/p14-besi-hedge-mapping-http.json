@@ -1,0 +1,68 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T06:03:24.014455+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2f0dfbc787c0b93ea3e9eff222c4df4334d6a94b2b4868efca12d939085d6085"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "78cf9b5ea55ecb9e1f5fad2f07ef57c14c6ff6c5d21667245a4ca77cc8feed51"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "43afd886405a4978d5916364884ab214aaaf7029711dbe8ea29ae2a54cd1fa05"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a340326b84d80ceba65edd336171ccc1d571516f0f73c745380c11a8ab2a86fc"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "1c88361d5d4de6a5e4ef9baf9ad8ffed18412442ba7fdbee6154fc99379a9904"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "bb9ad73f7d8927904ca49a8e8e9e8668a5d859edb60673f233497f6fb4f943b9"
+    },
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "e9ba651f1af71904b2a938eefdf3e74b605b3669236a9de9df1fcdac486ada8e"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-normalized-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "87b6fb81eebf271a955ea27b03fb568a4e5479c63f9c969915eef3d3e9148a46"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-hedge-cash-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "e97951514ac115198cd9e30ce530d724b94c0054793a9e3dd3ed6e7fc87390cf"
+    }
+  ],
+  "reportTables": 3,
+  "numericCellsMatched": 21,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "actualSettlementClaimed": false,
+  "actualCurrentFairValueClaimed": false
+}

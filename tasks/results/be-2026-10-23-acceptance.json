@@ -1,0 +1,148 @@
+{
+  "arithmetic": "pass",
+  "AGENTS_unchanged": true,
+  "current_audit_hashes_match": 26,
+  "scan_rows": 307,
+  "scan_changed_ids": [
+    "C48-7",
+    "C52-6",
+    "C52-9"
+  ],
+  "scan_status_counts": {
+    "有读数": 24,
+    "部分读数": 245,
+    "本周未取": 37,
+    "季度待发布": 1
+  },
+  "protected_files_unchanged": 254,
+  "date": "2026-10-23",
+  "base_commit": "3ea9c2cd4801b992bfaccb142f3a0e3e4f6f3522",
+  "build": {
+    "command": "npm run build (site/)",
+    "passed": true,
+    "page_tests_passed": 51,
+    "page_tests_failed": 0,
+    "html_pages": 229,
+    "indexed_pages": 228
+  },
+  "web": {
+    "http": [
+      {
+        "route": "/reviews/2026-10-23-bloom-energy-onsite-power-moat-valuation/",
+        "status": 200,
+        "matches_dist": true
+      },
+      {
+        "route": "/c/C52/",
+        "status": 200,
+        "matches_dist": true
+      },
+      {
+        "route": "/signals/_scan-list/",
+        "status": 200,
+        "matches_dist": true
+      },
+      {
+        "route": "/search/",
+        "status": 200,
+        "matches_dist": true
+      }
+    ],
+    "layout": [
+      {
+        "viewport": [
+          1280,
+          900
+        ],
+        "theme": "light",
+        "source_links_checked": 62,
+        "hasEnd": true,
+        "overflow": false,
+        "tableCount": 8,
+        "title": "Bloom Energy：现场供电卡点、竞争优势与估值压力测试 · AI 产业链研究",
+        "width": 1280
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "theme": "dark",
+        "source_links_checked": 62,
+        "hasEnd": true,
+        "overflow": false,
+        "tableCount": 8,
+        "title": "Bloom Energy：现场供电卡点、竞争优势与估值压力测试 · AI 产业链研究",
+        "width": 390
+      }
+    ],
+    "search_query": "Cheyenne",
+    "search_results": [
+      {
+        "title": "Bloom Energy：现场供电卡点、竞争优势与估值压力测试",
+        "url": "/reviews/2026-10-23-bloom-energy-onsite-power-moat-valuation/"
+      },
+      {
+        "title": "现成电力与并网容量：独立发电商、核电 PPA",
+        "url": "/c/C52/"
+      },
+      {
+        "title": "从建账，到持续复盘。",
+        "url": "/progress/"
+      },
+      {
+        "title": "全部美股标的",
+        "url": "/targets/"
+      },
+      {
+        "title": "领先指标扫描清单",
+        "url": "/signals/_scan-list/"
+      },
+      {
+        "title": "本周需要复核什么？",
+        "url": "/panel/"
+      }
+    ],
+    "native_search_query": "Bloom",
+    "native_search_results_present": true
+  },
+  "visual_inspection": "390px dark screenshot inspected; text wraps and content scrolls, no document overflow",
+  "scope": "Research content and isolated arithmetic script; no site source, global stage/rating/admission, old scan snapshot or P14 edits.",
+  "files": [
+    {
+      "path": "reviews/2026-10-23-bloom-energy-onsite-power-moat-valuation.md",
+      "sha256": "b4aeb73874db530b5750b5b24b746a8f519ea57e78b14fcbd95d1fba7228456f"
+    },
+    {
+      "path": "constraints/C52-power-availability-ipp.md",
+      "sha256": "b8153a7676bacd6058aa8ad048474ae994df4a4eba581dc2832965bb3aa7c1e9"
+    },
+    {
+      "path": "signals/_scan-list.md",
+      "sha256": "46d164c8a055f6f82c6fa91072c6de37648500611ef41e81763e238eab9bf7e0"
+    },
+    {
+      "path": "handoff.md",
+      "sha256": "ec5832f8fdd132b9dbff94d422f8a1f5ccdf8b3b3aa20f6a20a259e66e7a91ba"
+    },
+    {
+      "path": "tasks/be_20261023_valuation.py",
+      "sha256": "a0d066ae5cf1ceccc56a5c2889a21d33bd7c046eba1147fbbf2ce9a937b1234d"
+    },
+    {
+      "path": "tasks/results/be-2026-10-23-evidence.json",
+      "sha256": "b1194302d9cbad9c552efd3ac7131d195f9aa394d3745d2e0b04fd6cfa942f47"
+    },
+    {
+      "path": "tasks/results/be-2026-10-23-valuation.json",
+      "sha256": "5112739b20c228eeb896dc8ce32f96c6914f324f5da286aba77b90be4ef46a96"
+    }
+  ],
+  "remaining_gaps": [
+    "Q3 full footnotes",
+    "Qualified factory throughput",
+    "Named-site acceptance, net pricing, service cost and matching cash receipts",
+    "Normalized owner earnings and ROIC",
+    "Tax project eligibility and IRS effective-date discrepancy"
+  ]
+}

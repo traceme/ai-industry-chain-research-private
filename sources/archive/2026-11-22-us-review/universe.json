@@ -1,0 +1,3877 @@
+{
+  "reviewDate": "2026-11-22",
+  "priceDate": "2026-11-20",
+  "returnStart": "2026-09-22",
+  "baselineCommit": "1b0f506e63bbc9c83508fbfbc6a02bff8788699c",
+  "scope": "84项登记及全部卡点档案关联的美国上市与OTC证券；含登记未证实对象，分别审查，不默认皆为已证实卡点",
+  "counts": {
+    "companies": 152,
+    "exchange": 109,
+    "otc": 43
+  },
+  "identityCorrections": [
+    {
+      "ticker": "GM",
+      "decision": "剔除伪代码",
+      "basis": "C30 AAOI行Nasdaq GM表示Global Market，不是General Motors证券关联"
+    },
+    {
+      "tickers": [
+        "ABBNY",
+        "SBGSY"
+      ],
+      "decision": "拆成两个不同发行人",
+      "basis": "C51/C58独立拿租者；C49相邻环节说明被错误解析为拿租者且合并两个发行人。剔除两者C49直接暴露，保留各自真实关联"
+    },
+    {
+      "ticker": "QCOM",
+      "decision": "用上市母公司身份审查",
+      "basis": "旧登记名Alphawave不是QCOM上市发行人名称；并购状态与现金需单独核验"
+    },
+    {
+      "ticker": "ASX",
+      "decision": "移除C64/C76错误归属，保留C12",
+      "basis": "NEXTDC及Lynas的ASX是澳大利亚证券交易所，不是日月光ADS；不增加或删除公司"
+    }
+  ],
+  "companies": [
+    {
+      "ticker": "AAOI",
+      "name": "Applied Optoelectronics",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C30",
+          "name": "高速光模块 800G 与 1.6T",
+          "stage": "S3",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AAOI",
+      "legacyName": "Applied Optoelectronics",
+      "legacyThesis": "高（数据中心口径；CATV 仍占四成多，50%–60%【假设】）；【事实｜实绩】CATV 当季占 42.0%，区间为依据宽口径结构的工作假设，非高速实绩（来源：https://www.sec.gov/Archives/edgar/data/1158114/000143774926026278/aaoi20260630_10q.htm，2026-08-06，一手（非独立））。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AAON",
+      "name": "AAON",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C57",
+          "name": "液冷：CDU、冷板、快接头、冷却液",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AAON",
+      "legacyName": "AAON",
+      "legacyThesis": "【推断】CDU 产品直接，卡点纯度未定；【推断】CDU 定制集成与液路适配形成拿租候选。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ABBNY",
+      "name": "ABB",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C51",
+          "name": "中压开关与配电设备",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C58",
+          "name": "UPS、配电与机架备电 BBU",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ABBNY",
+      "legacyName": "Schneider Electric / Motivair",
+      "legacyThesis": "中；成套配电与服务；自动化业务稀释",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AEHR",
+      "name": "Aehr",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C19",
+          "name": "测试：测试机、探针卡、测试座、老化",
+          "stage": "S3",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AEHR",
+      "legacyName": "Aehr",
+      "legacyThesis": "高；老化设备及接触耗材；AI 暴露、盈利稳定性另评",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AEIS",
+      "name": "Advanced Energy",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C43",
+          "name": "机架电源与 48V 到 800V 直流架构",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AEIS",
+      "legacyName": "Advanced Energy",
+      "legacyThesis": "中；数据中心分部为上限，剔除非机架产品；半导体电源不计入",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AHKSY",
+      "name": "Asahi Kasei",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C26",
+          "name": "高端 CCL 树脂与低 Dk 填料",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AHKSY",
+      "legacyName": "Asahi Kasei",
+      "legacyThesis": "推断：低、待确认；有 PPE 材料；高端 CCL 对应牌号、订单及收入未核实",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AJNMY",
+      "name": "味之素 Ajinomoto",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C24",
+          "name": "ABF 树脂",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AJNMY",
+      "legacyName": "味之素 Ajinomoto",
+      "legacyThesis": "【推断】中；主要直接拿租者；利润暴露远高于收入暴露",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C36",
+          "name": "AEC 有源铜缆与 Retimer",
+          "stage": "S2",
+          "purity": "未填"
+        },
+        {
+          "id": "C47",
+          "name": "PCIe Switch 与 Retimer",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ALAB",
+      "legacyName": "Astera Labs",
+      "legacyThesis": "推断：较高，但含交换芯片；Aries / Taurus；不能把全部收入归为 Retimer（来源：https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-second-quarter-2026-financial-results，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C18",
+          "name": "沉积与刻蚀设备（存储扩产受益）",
+          "stage": "S1",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AMAT",
+      "legacyName": "Applied Materials",
+      "legacyThesis": "中（推断）；沉积等工艺平台候选；需拆分存储、逻辑及服务",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C01",
+          "name": "GPU 与 CUDA 生态",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C03",
+          "name": "服务器 CPU",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AMD",
+      "legacyName": "AMD",
+      "legacyThesis": "【推断】中；挑战者；CPU 收入须剔除，收入暴露不证明已获同等超额利润。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AMKR",
+      "name": "Amkor Technology",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C12",
+          "name": "CoWoS 与 SoIC 先进封装产能",
+          "stage": "S3",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AMKR",
+      "legacyName": "Amkor Technology",
+      "legacyThesis": "【推断】低；拿租候选及溢出承接者，整体仍较分散。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon / AWS",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C03",
+          "name": "服务器 CPU",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AMZN",
+      "legacyName": "Amazon / AWS",
+      "legacyThesis": "【推断】低；【推断】Graviton 通过云服务留存成本优势；不是外售 CPU 涨价受益者。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C35",
+          "name": "以太网交换芯片与 Scale-up 互联",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ANET",
+      "legacyName": "Arista",
+      "legacyThesis": "高【推断】；【推断】整机、EOS 和运维租；AI fabrics 只是其中部分，剔除园区及非相关路由。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "APH",
+      "name": "Amphenol",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C37",
+          "name": "高速连接器与铜缆",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "APH",
+      "legacyName": "Amphenol",
+      "legacyThesis": "推断：中，连接业务广泛；高速组件候选；上市信息（来源：https://www.amphenol.com/about，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "APLD",
+      "name": "Applied Digital",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C65",
+          "name": "持有现成电力与土地的园区（含矿工转型）",
+          "stage": "S1",
+          "purity": "中"
+        }
+      ],
+      "companySlug": "APLD",
+      "legacyKey": "APLD",
+      "legacyName": "Applied Digital",
+      "legacyThesis": "【推断】具名园区具有指定时间的交付价值；估值需要比目前收租证据更充分的现金流与资本效率支持。",
+      "legacyValuation": {
+        "date": "2026-10-14",
+        "wording": "租赁确认不等于实收；剩余工程及优先资本请求权决定普通股现金。"
+      }
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm",
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C03",
+          "name": "服务器 CPU",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C69",
+          "name": "处理器与接口 IP",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ARM",
+      "legacyName": "Arm",
+      "legacyThesis": "【推断】低（AGI CPU 自有芯片口径）；AGI CPU 自有芯片，产能锁定型新供给，与 C69 授权版税性质不同。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C16",
+          "name": "EUV 与 High-NA 光刻",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": "ASML",
+      "legacyKey": "ASML",
+      "legacyName": "ASML Holding",
+      "legacyThesis": "【推断】技术壁垒支持长期收费，但增长必须转化为现金。",
+      "legacyValuation": {
+        "date": "2026-10-09",
+        "wording": "服务与升级收入增长；当期EUV逐台验收及产品现金仍缺。"
+      }
+    },
+    {
+      "ticker": "ASMVY",
+      "name": "ASMPT",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C20",
+          "name": "先进封装设备：切割研磨、键合、检测",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C09",
+          "name": "HBM 制造设备：TC bonder、混合键合、压缩成型",
+          "stage": "S3",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ASMVY",
+      "legacyName": "ASMPT",
+      "legacyThesis": "【推断】低；【推断】热压、倒装和混合键合；剔除广义先进封装口径中的光通信和高精度 SMT。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ASX",
+      "name": "日月光投控 ASEH",
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C12",
+          "name": "CoWoS 与 SoIC 先进封装产能",
+          "stage": "S3",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ASX",
+      "legacyName": "日月光投控 ASEH",
+      "legacyThesis": "高；上市运营商；签约、在建与已起租容量分开。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ATEYY",
+      "name": "Advantest",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C19",
+          "name": "测试：测试机、探针卡、测试座、老化",
+          "stage": "S3",
+          "purity": "高"
+        },
+        {
+          "id": "C17",
+          "name": "EUV 掩膜检测与计量",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ATEYY",
+      "legacyName": "Advantest",
+      "legacyThesis": "高；平台、维护、接口一体化；测试系统披露口径更窄",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "AVGO",
+      "name": "博通 Broadcom",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C02",
+          "name": "定制 ASIC 设计服务与 IP 整合",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C01",
+          "name": "GPU 与 CUDA 生态",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C35",
+          "name": "以太网交换芯片与 Scale-up 互联",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C31",
+          "name": "光芯片：EML、CW 激光器、InP 衬底",
+          "stage": "S3",
+          "purity": "低"
+        },
+        {
+          "id": "C33",
+          "name": "CPO 共封装光学",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C34",
+          "name": "光模块 DSP",
+          "stage": "S2",
+          "purity": "未填"
+        },
+        {
+          "id": "C47",
+          "name": "PCIe Switch 与 Retimer",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": "AVGO",
+      "legacyKey": "AVGO",
+      "legacyName": "博通 Broadcom",
+      "legacyThesis": "【推断】接口 IP 与量产交付可跨代复用，但当前公司估值还要求收入规模显著扩张。",
+      "legacyValuation": {
+        "date": "2026-10-14",
+        "wording": "GUC Q3增长主要来自Turnkey，NRE & Others下降；独立利润和现金仍待核。"
+      }
+    },
+    {
+      "ticker": "AXTI",
+      "name": "AXT",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C31",
+          "name": "光芯片：EML、CW 激光器、InP 衬底",
+          "stage": "S3",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "AXTI",
+      "legacyName": "AXT",
+      "legacyThesis": "高；衬底直接暴露；含非 AI 应用，出口许可影响实际交付。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C52",
+          "name": "现成电力与并网容量：独立发电商、核电 PPA",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "BE",
+      "legacyName": "Bloom Energy",
+      "legacyThesis": "【推断】低；替代路线高；【推断】获设备交付租，不等同于存量核电 PPA 租。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "BESIY",
+      "name": "BE Semiconductor Industries",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C20",
+          "name": "先进封装设备：切割研磨、键合、检测",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C09",
+          "name": "HBM 制造设备：TC bonder、混合键合、压缩成型",
+          "stage": "S3",
+          "purity": "低"
+        }
+      ],
+      "companySlug": "BESI-AS",
+      "legacyKey": "BESIY",
+      "legacyName": "BE Semiconductor Industries",
+      "legacyThesis": "【推断】技术路径正确仍不足以解释现值，需验证量产复购带来的收入及现金利润扩张。",
+      "legacyValuation": {
+        "date": "2026-10-15",
+        "wording": "订单与复购仍需验收现金验证；BESI现金下降已有报表归因，不能直接判客户拒收。"
+      }
+    },
+    {
+      "ticker": "CAMT",
+      "name": "Camtek",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C20",
+          "name": "先进封装设备：切割研磨、键合、检测",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": "CAMT",
+      "legacyKey": "CAMT",
+      "legacyName": "Camtek",
+      "legacyThesis": "【推断】高暴露与认证提供多年续租条件，但估值需要利润规模扩大。",
+      "legacyValuation": {
+        "date": "2026-10-09",
+        "wording": "订单与复购仍需验收现金验证；BESI现金下降已有报表归因，不能直接判客户拒收。"
+      }
+    },
+    {
+      "ticker": "CARR",
+      "name": "Carrier",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C60",
+          "name": "大型冷水机组与制冷",
+          "stage": "S1",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CARR",
+      "legacyName": "Carrier",
+      "legacyThesis": "中；风冷、水冷冷机；须核对扩产后的价格与利润。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C61",
+          "name": "数据中心柴油发电机",
+          "stage": "S1",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CAT",
+      "legacyName": "Caterpillar",
+      "legacyThesis": "中低；发动机、整机与经销服务候选；集团含工程机械等业务。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CBRS",
+      "name": "Cerebras",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C04",
+          "name": "推理专用芯片",
+          "stage": "S0",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CBRS",
+      "legacyName": "Cerebras",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CCJ",
+      "name": "Cameco",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C53",
+          "name": "核燃料与浓缩",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CCJ",
+      "legacyName": "Cameco",
+      "legacyThesis": "登记候选，产品组合不同；不把 Urenco 浓缩租金外推为铀矿、燃料或其他业务回报",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C68",
+          "name": "EDA",
+          "stage": "S2",
+          "purity": "高"
+        },
+        {
+          "id": "C69",
+          "name": "处理器与接口 IP",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": "CDNS",
+      "legacyKey": "CDNS",
+      "legacyName": "Cadence Design Systems",
+      "legacyThesis": "【推断】认证工具链持续收取租金；但估值必须由有机增长、每股现金回报和更持久的增量利润共同支撑。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CEG",
+      "name": "Constellation Energy",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C52",
+          "name": "现成电力与并网容量：独立发电商、核电 PPA",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": "CEG",
+      "legacyKey": "CEG",
+      "legacyName": "Constellation Energy",
+      "legacyThesis": "【推断】核电长协可锁定稀缺交付价值，缓解后仍可能保留合同收益。",
+      "legacyValuation": {
+        "date": "2026-10-08",
+        "wording": "容量拍卖价不能替代PPA实收；期后资本事项可能改变每股现金。"
+      }
+    },
+    {
+      "ticker": "CIFR",
+      "name": "Cipher Digital",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C65",
+          "name": "持有现成电力与土地的园区（含矿工转型）",
+          "stage": "S1",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CIFR",
+      "legacyName": "Cipher Digital",
+      "legacyThesis": "低；季后始收租",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CLF",
+      "name": "Cleveland-Cliffs",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C50",
+          "name": "取向硅钢 GOES（变压器上游二阶）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CLF",
+      "legacyName": "Cleveland-Cliffs",
+      "legacyThesis": "推断：低，集团钢铁业务稀释；区域供应壁垒及 GOES 利润贡献待核验（来源：https://www.clevelandcliffs.com/investors/sec-filings/all-sec-filings/content/0000764065-24-000038/clf-20231231.htm，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CLS",
+      "name": "Celestica",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C35",
+          "name": "以太网交换芯片与 Scale-up 互联",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CLS",
+      "legacyName": "Celestica",
+      "legacyThesis": "中【推断】；【推断】平台设计、认证和制造租；不把 CCS 服务器收入计入。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CMI",
+      "name": "Cummins",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C61",
+          "name": "数据中心柴油发电机",
+          "stage": "S1",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CMI",
+      "legacyName": "Cummins",
+      "legacyThesis": "中；Power Systems 暴露；须剔除燃气、工业与其他电源业务。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C30",
+          "name": "高速光模块 800G 与 1.6T",
+          "stage": "S3",
+          "purity": "中"
+        },
+        {
+          "id": "C31",
+          "name": "光芯片：EML、CW 激光器、InP 衬底",
+          "stage": "S3",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "COHR",
+      "legacyName": "Coherent",
+      "legacyThesis": "【推断】中；【推断】光源与模块纵向整合，可能保留上游稀缺租金；产业链内部自供不重复计算收入。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CRDO",
+      "name": "Credo Technology",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C34",
+          "name": "光模块 DSP",
+          "stage": "S2",
+          "purity": "未填"
+        },
+        {
+          "id": "C36",
+          "name": "AEC 有源铜缆与 Retimer",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CRDO",
+      "legacyName": "Credo Technology",
+      "legacyThesis": "推断：互连直接、光侧待拆；有光 DSP 产品；AEC 增长不能直接证明光 DSP 拿租",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C66",
+          "name": "Neocloud 算力租赁",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "CRWV",
+      "legacyName": "CoreWeave",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C42",
+          "name": "AI 服务器与机柜 ODM",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "DELL",
+      "legacyName": "Dell",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "DLR",
+      "name": "Digital Realty",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C64",
+          "name": "数据中心 REIT 与批发托管",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "DLR",
+      "legacyName": "Digital Realty",
+      "legacyThesis": "高；REIT；批发、托管及合资权益分开核算。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "DNKAY",
+      "name": "Denka",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C26",
+          "name": "高端 CCL 树脂与低 Dk 填料",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "DNKAY",
+      "legacyName": "Denka",
+      "legacyThesis": "推断：部分暴露；有球形熔融硅微粉；不能将全部填料认作低 Dk 高端料",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "DOV",
+      "name": "Dover / CPC",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C57",
+          "name": "液冷：CDU、冷板、快接头、冷却液",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "DOV",
+      "legacyName": "Dover / CPC",
+      "legacyThesis": "【推断】低；【推断】只计CPC数据中心连接件，不能套用整个泵与过程业务收入。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "DOW",
+      "name": "Dow",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C57",
+          "name": "液冷：CDU、冷板、快接头、冷却液",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "DOW",
+      "legacyName": "Dow",
+      "legacyThesis": "【推断】低；【推断】配方兼容与检测服务比基础醇类更有租金潜力。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "DSCSY",
+      "name": "DISCO",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C20",
+          "name": "先进封装设备：切割研磨、键合、检测",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": "6146-T",
+      "legacyKey": "DSCSY",
+      "legacyName": "DISCO",
+      "legacyThesis": "【推断】复购壁垒强，但估值要求的利润增长远超仅维持现有利润率溢价。",
+      "legacyValuation": {
+        "date": "2026-10-09",
+        "wording": "订单与复购仍需验收现金验证；BESI现金下降已有报表归因，不能直接判客户拒收。"
+      }
+    },
+    {
+      "ticker": "ECL",
+      "name": "CoolIT / Ecolab",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C57",
+          "name": "液冷：CDU、冷板、快接头、冷却液",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ECL",
+      "legacyName": "CoolIT / Ecolab",
+      "legacyThesis": "【推断】业务高／集团低；【事实】已完成收购，依据见下；【推断】水处理协同不全计为液冷收入。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "EME",
+      "name": "EMCOR Group",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C63",
+          "name": "电气与机械承包商、电工劳动力",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "EME",
+      "legacyName": "EMCOR Group",
+      "legacyThesis": "【推断】中；机电施工总占比较高，医院、工业等非数据中心工程须剔除。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ENTG",
+      "name": "Entegris",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C29",
+          "name": "CMP 耗材",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ENTG",
+      "legacyName": "Entegris",
+      "legacyThesis": "材料分部含其他业务；不把分部利润全归 CMP",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "EQIX",
+      "name": "Equinix",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C64",
+          "name": "数据中心 REIT 与批发托管",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "EQIX",
+      "legacyName": "Equinix",
+      "legacyThesis": "高；REIT；零售互联与 xScale 合资项目须分开。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ETN",
+      "name": "Boyd Thermal / Eaton",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C57",
+          "name": "液冷：CDU、冷板、快接头、冷却液",
+          "stage": "S2",
+          "purity": "高"
+        },
+        {
+          "id": "C51",
+          "name": "中压开关与配电设备",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C58",
+          "name": "UPS、配电与机架备电 BBU",
+          "stage": "S1",
+          "purity": "未填"
+        },
+        {
+          "id": "C62",
+          "name": "负载平滑储能与超级电容",
+          "stage": "S0",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ETN",
+      "legacyName": "Boyd Thermal / Eaton",
+      "legacyThesis": "【推断】业务高／集团低；【推断】扣非数据中心液冷。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "FCX",
+      "name": "Freeport-McMoRan",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C54",
+          "name": "电力电缆与铜",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "FCX",
+      "legacyName": "Freeport-McMoRan",
+      "legacyThesis": "铜高；电缆无直接暴露；拿铜资源与成本优势的租，不拿电缆制造租",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "FIX",
+      "name": "Comfort Systems USA",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C63",
+          "name": "电气与机械承包商、电工劳动力",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "FIX",
+      "legacyName": "Comfort Systems USA",
+      "legacyThesis": "【推断】高；Technology 占比扣除芯片制造；模块化并入机电口径，不重复加总。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "FJIKY",
+      "name": "Fujikura 藤仓",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C38",
+          "name": "数据中心光纤、光缆、MPO 连接",
+          "stage": "S3",
+          "purity": "高"
+        },
+        {
+          "id": "C33",
+          "name": "CPO 共封装光学",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "FJIKY",
+      "legacyName": "Fujikura 藤仓",
+      "legacyThesis": "【推断】高；【推断】SWR/WTC、AFL 与精密连接拿租；剔除通信施工及普通电信。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "FN",
+      "name": "Fabrinet",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C30",
+          "name": "高速光模块 800G 与 1.6T",
+          "stage": "S3",
+          "purity": "低"
+        },
+        {
+          "id": "C33",
+          "name": "CPO 共封装光学",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "FN",
+      "legacyName": "Fabrinet",
+      "legacyThesis": "【推断】低；【事实】新版 Data Center 收入 6.693 亿美元（同上），含 DCI 与计算板卡；不能全算本卡点。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "FORM",
+      "name": "FormFactor",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C19",
+          "name": "测试：测试机、探针卡、测试座、老化",
+          "stage": "S3",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "FORM",
+      "legacyName": "FormFactor",
+      "legacyThesis": "高；分部除集团收入；不将研究用探针台、低温系统全算 AI",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "FUJIY",
+      "name": "Fujifilm",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C22",
+          "name": "光刻胶与 EUV 胶",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "FUJIY",
+      "legacyName": "Fujifilm",
+      "legacyThesis": "推断：集团暴露稀释；需区分胶、清洗液及其他电子材料",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "FUWAY",
+      "name": "Furukawa 古河电工",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C38",
+          "name": "数据中心光纤、光缆、MPO 连接",
+          "stage": "S3",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "FUWAY",
+      "legacyName": "Furukawa 古河电工",
+      "legacyThesis": "【推断】低；【推断】Lightera 与白山拿租；集团电装、金属等分母大。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova／Prolec GE",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C48",
+          "name": "重型燃气轮机",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C55",
+          "name": "HVDC 与特高压输电设备",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C49",
+          "name": "大型电力变压器",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "GEV",
+      "legacyName": "GE Vernova／Prolec GE",
+      "legacyThesis": "【推断】中；核心名单中相对最高；【事实（有源）】Gas Power 混有航改机、服务及重组纳入的相邻业务，不能使用整个 Power 分部代替；Power 分部当季 EBITDA 率 18.8%（来源：https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_07222026.pdf，2026-07-22）。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "GFS",
+      "name": "GlobalFoundries",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C32",
+          "name": "硅光与薄膜铌酸锂",
+          "stage": "S3",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "GFS",
+      "legacyName": "GlobalFoundries",
+      "legacyThesis": "推断：平台直接、集团稀释；收购 AMF 扩展硅光能力；新增合格产能待核实",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning 康宁",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C38",
+          "name": "数据中心光纤、光缆、MPO 连接",
+          "stage": "S3",
+          "purity": "中"
+        },
+        {
+          "id": "C33",
+          "name": "CPO 共封装光学",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "GLW",
+      "legacyName": "Corning 康宁",
+      "legacyThesis": "【推断】中；【推断】系统认证、光纤与连接方案拿租；显示及太阳能稀释集团暴露。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C61",
+          "name": "数据中心柴油发电机",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "GNRC",
+      "legacyName": "Generac",
+      "legacyThesis": "待核；大功率机组扩张候选，须核对柴油产品、客户认证及家用业务稀释。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "HRBAY",
+      "name": "HORIBA 堀场",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C82",
+          "name": "质量流量控制器 MFC（刻蚀、沉积设备气路核心部件）",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "HRBAY",
+      "legacyName": "HORIBA 堀场",
+      "legacyThesis": "中高（相对，待拆分）；直接品牌商；材料与半导体分部不等同 MFC（来源：https://static.horiba.com/fileadmin/Horiba/Company/Investor_Relations/IR_Library/Presentation_Materials/20260225_PR_en_01_B5s.pdf，2026-02-25）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "HSAI",
+      "name": "禾赛",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C81",
+          "name": "机器人激光雷达与 3D 视觉",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "HSAI",
+      "legacyName": "禾赛",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "HTHIY",
+      "name": "Hitachi Energy / Hitachi",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C49",
+          "name": "大型电力变压器",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C55",
+          "name": "HVDC 与特高压输电设备",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "HTHIY",
+      "legacyName": "Hitachi Energy / Hitachi",
+      "legacyThesis": "【推断】低；【推断】产业地位强，但股票收益受 IT、铁路等业务共同影响；不能把“Hitachi Energy”当独立可交易证券。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "HUBB",
+      "name": "Hubbell",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C51",
+          "name": "中压开关与配电设备",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "HUBB",
+      "legacyName": "Hubbell",
+      "legacyThesis": "中低；电网器件与连接件，非纯中压成套",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "IBIDY",
+      "name": "Ibiden",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C13",
+          "name": "ABF 封装基板",
+          "stage": "S3",
+          "purity": "高"
+        },
+        {
+          "id": "C24",
+          "name": "ABF 树脂",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "IBIDY",
+      "legacyName": "Ibiden",
+      "legacyThesis": "【推断】高；已证实高端涨价；陶瓷等业务稀释暴露",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "IESC",
+      "name": "IES Holdings",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C63",
+          "name": "电气与机械承包商、电工劳动力",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "IESC",
+      "legacyName": "IES Holdings",
+      "legacyThesis": "【推断】中；通信布线与商业电气最直接；新增钢结构业务稀释纯度。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "IFNNY",
+      "name": "Infineon",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C44",
+          "name": "功率半导体（GaN、SiC、电源级）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "IFNNY",
+      "legacyName": "Infineon",
+      "legacyThesis": "推断：中，多类功率及其他芯片；功率工艺与系统方案候选（来源：https://www.infineon.com/press-release/2024/infxx202408-133，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C03",
+          "name": "服务器 CPU",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C11",
+          "name": "先进制程 N3 与 N2 代工",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C14",
+          "name": "玻璃基板与面板级封装",
+          "stage": "S0",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "INTC",
+      "legacyName": "Intel",
+      "legacyThesis": "【推断】中；【推断】Xeon 直接拿租；集团受代工亏损与资本开支稀释。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C65",
+          "name": "持有现成电力与土地的园区（含矿工转型）",
+          "stage": "S1",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "IREN",
+      "legacyName": "IREN",
+      "legacyThesis": "低；云服务含 GPU 消耗",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "IRM",
+      "name": "Iron Mountain",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C64",
+          "name": "数据中心 REIT 与批发托管",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "IRM",
+      "legacyName": "Iron Mountain",
+      "legacyThesis": "中低；REIT；集团含档案管理，不能整体当作数据中心。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ITW",
+      "name": "Brooks Instrument / Illinois Tool Works",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C82",
+          "name": "质量流量控制器 MFC（刻蚀、沉积设备气路核心部件）",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ITW",
+      "legacyName": "Brooks Instrument / Illinois Tool Works",
+      "legacyThesis": "极低；直接 MFC 品牌；归属 ITW 已核验（来源：https://www.brooksinstrument.com/company/careers，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "JCI",
+      "name": "Johnson Controls",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C60",
+          "name": "大型冷水机组与制冷",
+          "stage": "S1",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "JCI",
+      "legacyName": "Johnson Controls",
+      "legacyThesis": "中；YORK 冷机及楼宇系统，不能混同全部楼宇收入。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "JXAMY",
+      "name": "JX Advanced Metals",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C31",
+          "name": "光芯片：EML、CW 激光器、InP 衬底",
+          "stage": "S3",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "JXAMY",
+      "legacyName": "JX Advanced Metals",
+      "legacyThesis": "低；衬底供给与议价权重要，集团含其他材料业务。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "KKSIY",
+      "name": "Kokusai Electric",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C18",
+          "name": "沉积与刻蚀设备（存储扩产受益）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "KKSIY",
+      "legacyName": "Kokusai Electric",
+      "legacyThesis": "工艺较高、存储比例未核实；批式沉积与热处理候选；不是刻蚀全品类代理",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA/Orbotech",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C17",
+          "name": "EUV 掩膜检测与计量",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C41",
+          "name": "PCB 设备与化学品",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "KLAC",
+      "legacyName": "KLA/Orbotech",
+      "legacyThesis": "低；Teron、位置计量及服务；晶圆检测收入排除",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "KXIAY",
+      "name": "Kioxia Holdings",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C07",
+          "name": "NAND 与企业级 SSD",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "KXIAY",
+      "legacyName": "Kioxia Holdings",
+      "legacyThesis": "NAND 较高、企业盘未核实；候选经济租来自成本与客户认证；非全部收入均为企业盘",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "LEU",
+      "name": "Centrus",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C53",
+          "name": "核燃料与浓缩",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "LEU",
+      "legacyName": "Centrus",
+      "legacyThesis": "登记候选，需拆服务与供货来源；常规浓缩与 HALEU 分开；以本公司续约、实现价格及交付验证",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "LGRDY",
+      "name": "Legrand",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C51",
+          "name": "中压开关与配电设备",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "LGRDY",
+      "legacyName": "Legrand",
+      "legacyThesis": "低；低压与机房配电，间接受益",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C23",
+          "name": "特种气体",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "LIN",
+      "legacyName": "Linde",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C31",
+          "name": "光芯片：EML、CW 激光器、InP 衬底",
+          "stage": "S3",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "LITE",
+      "legacyName": "Lumentum",
+      "legacyThesis": "中；激光器直接拿租；OCS、模块、传感稀释纯度。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C18",
+          "name": "沉积与刻蚀设备（存储扩产受益）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "LRCX",
+      "legacyName": "Lam Research",
+      "legacyThesis": "较高（推断）；刻蚀与沉积候选；相关机型利润占比待核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "LSRCY",
+      "name": "Lasertec",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C17",
+          "name": "EUV 掩膜检测与计量",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": "6920-T",
+      "legacyKey": "LSRCY",
+      "legacyName": "Lasertec",
+      "legacyThesis": "【推断】保持高纯度技术租金观察，但现值所要求的增长与利润率持久性超过目前可承保的证据范围。",
+      "legacyValuation": {
+        "date": "2026-10-15",
+        "wording": "评价订单与商业验收分开；ACTIS实收和原始现场测试仍缺。"
+      }
+    },
+    {
+      "ticker": "MCHP",
+      "name": "Microchip",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C47",
+          "name": "PCIe Switch 与 Retimer",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MCHP",
+      "legacyName": "Microchip",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "MHVIY",
+      "name": "三菱重工 / Mitsubishi Power",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C48",
+          "name": "重型燃气轮机",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MHVIY",
+      "legacyName": "三菱重工 / Mitsubishi Power",
+      "legacyThesis": "【推断】低；相对集团稀释明显；【事实（有源）】三菱确认美国新机项目利润改善，GTCC 独立利润额未在本次所读文件中拆出（来源：https://www.mhi.com/finance/library/result/pdf/fy20261q/qa_20261q.pdf，2026-08-06）。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "MIELY",
+      "name": "Mitsubishi Electric",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C31",
+          "name": "光芯片：EML、CW 激光器、InP 衬底",
+          "stage": "S3",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MIELY",
+      "legacyName": "Mitsubishi Electric",
+      "legacyThesis": "低；EML 龙头的供给决策重要，集团收入弹性小。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "MKSI",
+      "name": "MKS",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C82",
+          "name": "质量流量控制器 MFC（刻蚀、沉积设备气路核心部件）",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C41",
+          "name": "PCB 设备与化学品",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MKSI",
+      "legacyName": "MKS",
+      "legacyThesis": "低；直接品牌商；集团还含真空、射频、光学及 PCB 化学品，不能以半导体终端收入替代 MFC 收入（同左来源）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "MP",
+      "name": "MP Materials",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C76",
+          "name": "稀土永磁出口管制（中国持有的反向卡点）",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MP",
+      "legacyName": "MP Materials",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "MPWR",
+      "name": "MPS / Monolithic Power Systems",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C44",
+          "name": "功率半导体（GaN、SiC、电源级）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MPWR",
+      "legacyName": "MPS / Monolithic Power Systems",
+      "legacyThesis": "推断：电源高，AI 占比未核实；电源管理与集成功率级；不等同纯 GaN/SiC（来源：https://www.nasdaq.com/de/market-activity/stocks/mpwr，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "MRAAY",
+      "name": "村田 Murata",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C45",
+          "name": "MLCC 高容值",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MRAAY",
+      "legacyName": "村田 Murata",
+      "legacyThesis": "中；【假设】披露电容占比×40%—70%；核心拿租者，材料工艺与客户认证构成壁垒。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C02",
+          "name": "定制 ASIC 设计服务与 IP 整合",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C35",
+          "name": "以太网交换芯片与 Scale-up 互联",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C34",
+          "name": "光模块 DSP",
+          "stage": "S2",
+          "purity": "未填"
+        },
+        {
+          "id": "C36",
+          "name": "AEC 有源铜缆与 Retimer",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": "MRVL",
+      "legacyKey": "MRVL",
+      "legacyName": "Marvell Technology",
+      "legacyThesis": "【推断】定制项目跨代关系有价值，但负历史利润率会把扭亏恢复误计为经济租，单一倍数不足以证明低估。",
+      "legacyValuation": {
+        "date": "2026-10-14",
+        "wording": "GUC Q3增长主要来自Turnkey，NRE & Others下降；独立利润和现金仍待核。"
+      }
+    },
+    {
+      "ticker": "MTSI",
+      "name": "MACOM Technology Solutions Holdings",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C30",
+          "name": "高速光模块 800G 与 1.6T",
+          "stage": "S3",
+          "purity": "未填"
+        },
+        {
+          "id": "C34",
+          "name": "光模块 DSP",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MTSI",
+      "legacyName": "MACOM Technology Solutions Holdings",
+      "legacyThesis": "【推断】关键器件直接，集团纯度未定；【推断】模拟前端与光源认证形成拿租候选。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology / 美光",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C06",
+          "name": "通用 DRAM 周期",
+          "stage": "S3",
+          "purity": "高"
+        },
+        {
+          "id": "C07",
+          "name": "NAND 与企业级 SSD",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C05",
+          "name": "HBM",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "MU",
+      "legacyName": "Micron Technology / 美光",
+      "legacyThesis": "【推断】高；【推断】最近财季 DRAM 收入占比减去假设 HBM 占合并收入比；保留 NAND 分散效应。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C66",
+          "name": "Neocloud 算力租赁",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "NBIS",
+      "legacyName": "Nebius",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "NEXNY",
+      "name": "Nexans",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C54",
+          "name": "电力电缆与铜",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "NEXNY",
+      "legacyName": "Nexans",
+      "legacyThesis": "电缆高；AI 专属低；优先拆分输电项目利润与普通电缆加工费",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "NGCOY",
+      "name": "Nagase",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C10",
+          "name": "HBM 材料：MR-MUF 环氧塑封料、NCF 膜、底填",
+          "stage": "待定",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "NGCOY",
+      "legacyName": "Nagase",
+      "legacyThesis": "低（推断）；应区分集团贸易利润与 Nagase ChemteX 制造利润；HBM 客户份额未核实",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "NOVT",
+      "name": "ATI/Novanta",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C80",
+          "name": "六维力与触觉传感器",
+          "stage": "S0",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "NOVT",
+      "legacyName": "ATI/Novanta",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "NPSCY",
+      "name": "Nippon Steel / 日本制铁",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C50",
+          "name": "取向硅钢 GOES（变压器上游二阶）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "NPSCY",
+      "legacyName": "Nippon Steel / 日本制铁",
+      "legacyThesis": "推断：低，综合钢企；代码及市场核验（来源：https://www.nipponsteel.com/common/secure/en/news/20250131_200_02.pdf，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "NRG",
+      "name": "NRG Energy",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C52",
+          "name": "现成电力与并网容量：独立发电商、核电 PPA",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": "NRG",
+      "legacyKey": "NRG",
+      "legacyName": "NRG Energy",
+      "legacyThesis": "【推断】新增发电暴露有助容量收益，但必须先验证集团现金利润恢复。",
+      "legacyValuation": {
+        "date": "2026-10-08",
+        "wording": "容量拍卖价不能替代PPA实收；期后资本事项可能改变每股现金。"
+      }
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C01",
+          "name": "GPU 与 CUDA 生态",
+          "stage": "S2",
+          "purity": "高"
+        },
+        {
+          "id": "C35",
+          "name": "以太网交换芯片与 Scale-up 互联",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C03",
+          "name": "服务器 CPU",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C33",
+          "name": "CPO 共封装光学",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "NVDA",
+      "legacyName": "NVIDIA",
+      "legacyThesis": "【推断】高；核心在位者；数据中心含 CPU、网络，不能全算 GPU；CUDA 利润未单列。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "NVT",
+      "name": "nVent",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C51",
+          "name": "中压开关与配电设备",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "NVT",
+      "legacyName": "nVent",
+      "legacyThesis": "中低；连接、保护及配电系统；产品组合需拆分",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "NVTS",
+      "name": "Navitas Semiconductor",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C44",
+          "name": "功率半导体（GaN、SiC、电源级）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "NVTS",
+      "legacyName": "Navitas Semiconductor",
+      "legacyThesis": "推断：宽禁带高，AI 占比未核实；GaN/SiC 候选；上市信息（来源：https://ir.navitassemi.com/shareholder-resources/investor-faqs，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "OKLO",
+      "name": "Oklo",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C52",
+          "name": "现成电力与并网容量：独立发电商、核电 PPA",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "OKLO",
+      "legacyName": "Oklo",
+      "legacyThesis": "【推断】低；【推断】开发期供电期权；不能将拟签或规划容量计作现成产能。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ON",
+      "name": "onsemi",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C44",
+          "name": "功率半导体（GaN、SiC、电源级）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ON",
+      "legacyName": "onsemi",
+      "legacyThesis": "推断：中，汽车工业等业务稀释；功率与传感并存；上市信息（来源：https://investor.onsemi.com/node/20671/pdf，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "ONTO",
+      "name": "Onto Innovation",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C20",
+          "name": "先进封装设备：切割研磨、键合、检测",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": "ONTO",
+      "legacyKey": "ONTO",
+      "legacyName": "Onto Innovation",
+      "legacyThesis": "【推断】先验证报告利润率修复、现金与有机业务增长，再比较估值隐含持久性。",
+      "legacyValuation": {
+        "date": "2026-10-09",
+        "wording": "订单与复购仍需验收现金验证；BESI现金下降已有报表归因，不能直接判客户拒收。"
+      }
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C66",
+          "name": "Neocloud 算力租赁",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ORCL",
+      "legacyName": "Oracle",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "PCRHY",
+      "name": "Panasonic Holdings",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C40",
+          "name": "高端 CCL（M8、M9 级）",
+          "stage": "S3",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "PCRHY",
+      "legacyName": "Panasonic Holdings",
+      "legacyThesis": "【推断】低；产品地位与集团收入纯度分离，MEGTRON 业务不是独立上市公司。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "PEG",
+      "name": "PSEG",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C52",
+          "name": "现成电力与并网容量：独立发电商、核电 PPA",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "PEG",
+      "legacyName": "PSEG",
+      "legacyThesis": "【推断】低；【推断】核电拿租，集团主要为受监管公用事业；按非公用事业收入扣内部销售及其他业务估计。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "PH",
+      "name": "Parker-Hannifin",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C57",
+          "name": "液冷：CDU、冷板、快接头、冷却液",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "PH",
+      "legacyName": "Parker-Hannifin",
+      "legacyThesis": "【推断】低；【推断】高可靠快接头；工业及航空业务稀释。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "PKX",
+      "name": "POSCO Holdings",
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C50",
+          "name": "取向硅钢 GOES（变压器上游二阶）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "PKX",
+      "legacyName": "POSCO Holdings",
+      "legacyThesis": "推断：低，控股集团稀释；钢铁业务由 POSCO 经营，代码不能误写为经营子公司（来源：https://www.investing.com/equities/posco-inc，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "POET",
+      "name": "POET Technologies",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C33",
+          "name": "CPO 共封装光学",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "POET",
+      "legacyName": "POET Technologies",
+      "legacyThesis": "【推断】低；规模交付及 CPO 收入纯度待证；【推断】新路线观察／反证行，非拿租者。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "POWL",
+      "name": "Powell Industries",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C51",
+          "name": "中压开关与配电设备",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "POWL",
+      "legacyName": "Powell Industries",
+      "legacyThesis": "较高；定制配电设备；数据中心占比另核实",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "PRYMY",
+      "name": "Prysmian 普睿司曼",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C38",
+          "name": "数据中心光纤、光缆、MPO 连接",
+          "stage": "S3",
+          "purity": "低"
+        },
+        {
+          "id": "C54",
+          "name": "电力电缆与铜",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "PRYMY",
+      "legacyName": "Prysmian 普睿司曼",
+      "legacyThesis": "【推断】低；【推断】美国母材、光缆拿租；数据中心电力收入不属于 C38。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C63",
+          "name": "电气与机械承包商、电工劳动力",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "PWR",
+      "legacyName": "Quanta Services",
+      "legacyThesis": "【推断】低；电网施工租金另属电力环节；不把集团订单全部归入本卡点。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm（Alphawave业务暴露另核）",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C70",
+          "name": "高速 SerDes 与 chiplet 互联 IP",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "QCOM",
+      "legacyName": "Alphawave",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "RMBS",
+      "name": "Rambus",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C08",
+          "name": "存储接口与配套芯片",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C69",
+          "name": "处理器与接口 IP",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "RMBS",
+      "legacyName": "Rambus",
+      "legacyThesis": "中（推断）；实物芯片与 IP 授权并存，需分别看利润来源",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "RNECY",
+      "name": "Renesas Electronics",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C44",
+          "name": "功率半导体（GaN、SiC、电源级）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "RNECY",
+      "legacyName": "Renesas Electronics",
+      "legacyThesis": "推断：低，其他芯片业务稀释；AI 电源级暴露需单列（来源：https://www.renesas.com/ja/about/investor-relations/stock/stock-information，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SBGSY",
+      "name": "Schneider Electric",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C51",
+          "name": "中压开关与配电设备",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C57",
+          "name": "液冷：CDU、冷板、快接头、冷却液",
+          "stage": "S2",
+          "purity": "低"
+        },
+        {
+          "id": "C58",
+          "name": "UPS、配电与机架备电 BBU",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "ABBNY",
+      "legacyName": "Schneider Electric / Motivair",
+      "legacyThesis": "中；成套配电与服务；自动化业务稀释",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SHECY",
+      "name": "Shin-Etsu Chemical",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C21",
+          "name": "硅片",
+          "stage": "S1",
+          "purity": "中"
+        },
+        {
+          "id": "C22",
+          "name": "光刻胶与 EUV 胶",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SHECY",
+      "legacyName": "Shin-Etsu Chemical",
+      "legacyThesis": "中（推断）；硅片之外有其他化工业务，需拆分盈利",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SHWDY",
+      "name": "Resonac Holdings",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C10",
+          "name": "HBM 材料：MR-MUF 环氧塑封料、NCF 膜、底填",
+          "stage": "待定",
+          "purity": "低"
+        },
+        {
+          "id": "C29",
+          "name": "CMP 耗材",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SHWDY",
+      "legacyName": "Resonac Holdings",
+      "legacyThesis": "低至中（推断）；NCF 扩产有源，综合化工业务稀释暴露",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SIEGY",
+      "name": "Siemens EDA／Siemens AG",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C51",
+          "name": "中压开关与配电设备",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C68",
+          "name": "EDA",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SIEGY",
+      "legacyName": "Siemens EDA／Siemens AG",
+      "legacyThesis": "中低；Smart Infrastructure；与 Siemens Energy 区分",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK Hynix / Solidigm",
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C05",
+          "name": "HBM",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C06",
+          "name": "通用 DRAM 周期",
+          "stage": "S3",
+          "purity": "中"
+        },
+        {
+          "id": "C07",
+          "name": "NAND 与企业级 SSD",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SKHY",
+      "legacyName": "SK Hynix / Solidigm",
+      "legacyThesis": "【推断】中，组内相对最高，不能称 HBM 纯标的。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SKSUY",
+      "name": "积水化学 Sekisui Chemical",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C24",
+          "name": "ABF 树脂",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SKSUY",
+      "legacyName": "积水化学 Sekisui Chemical",
+      "legacyThesis": "【推断】低；已商业供货的替代者；独立超额利润未核实",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SMCI",
+      "name": "SMCI",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C42",
+          "name": "AI 服务器与机柜 ODM",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SMCI",
+      "legacyName": "SMCI",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SMERY",
+      "name": "Siemens Energy",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C48",
+          "name": "重型燃气轮机",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C55",
+          "name": "HVDC 与特高压输电设备",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C49",
+          "name": "大型电力变压器",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SMERY",
+      "legacyName": "Siemens Energy",
+      "legacyThesis": "【推断】中；【事实（有源）】Gas Services 同时含燃机、汽轮机、发电机和服务，分部特殊项目前利润率 17.3%（同上）。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SMR",
+      "name": "NuScale Power",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C52",
+          "name": "现成电力与并网容量：独立发电商、核电 PPA",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SMR",
+      "legacyName": "NuScale Power",
+      "legacyThesis": "【推断】低；【推断】技术授权与工程收入不代表自有商运发电；剔出核心拿租者。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SMTOY",
+      "name": "Sumitomo Electric 住友电工",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C38",
+          "name": "数据中心光纤、光缆、MPO 连接",
+          "stage": "S3",
+          "purity": "低"
+        },
+        {
+          "id": "C31",
+          "name": "光芯片：EML、CW 激光器、InP 衬底",
+          "stage": "S3",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SMTOY",
+      "legacyName": "Sumitomo Electric 住友电工",
+      "legacyThesis": "【推断】低；【推断】精密连接及光缆受益；集团汽车线束占主导。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SNDK",
+      "name": "SanDisk",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C07",
+          "name": "NAND 与企业级 SSD",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SNDK",
+      "legacyName": "SanDisk",
+      "legacyThesis": "NAND 较高、企业盘未核实；与 Kioxia 共享合资产能；产业供给统计应避免重复计算",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C68",
+          "name": "EDA",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C69",
+          "name": "处理器与接口 IP",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C70",
+          "name": "高速 SerDes 与 chiplet 互联 IP",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": "SNPS",
+      "legacyKey": "SNPS",
+      "legacyName": "Synopsys",
+      "legacyThesis": "【推断】在位工具认证与客户流程支持拿租；集团估值还依赖 Ansys 整合、债务消化与利润率恢复。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "STM",
+      "name": "STMicroelectronics",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C44",
+          "name": "功率半导体（GaN、SiC、电源级）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "STM",
+      "legacyName": "STMicroelectronics",
+      "legacyThesis": "推断：中低，多产品组合；此处采用美股普通股代码（来源：https://investors.st.com/resources/faqs，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C83",
+          "name": "近线 HDD 合格容量与长约交付",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "STX",
+      "legacyName": "Seagate",
+      "legacyThesis": "成品盘候选，近线利润纯度未核实；优先拆同规格价格、单位容量成本与现金流",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "SUOPY",
+      "name": "SUMCO",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C21",
+          "name": "硅片",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "SUOPY",
+      "legacyName": "SUMCO",
+      "legacyThesis": "硅片较高（推断）；仍需区分先进、成熟规格与客户库存影响",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TEL",
+      "name": "TE Connectivity",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C37",
+          "name": "高速连接器与铜缆",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TEL",
+      "legacyName": "TE Connectivity",
+      "legacyThesis": "推断：中低，运输及工业业务稀释；信号连接及客户认证租待验证（来源：https://investors.te.com/overview/default.aspx，2026-10-09）",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TELWY",
+      "name": "Tokyo Electron",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C18",
+          "name": "沉积与刻蚀设备（存储扩产受益）",
+          "stage": "S1",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TELWY",
+      "legacyName": "Tokyo Electron",
+      "legacyThesis": "中（推断）；设备组合广，不能把全部收入映射至存储沉积刻蚀",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C19",
+          "name": "测试：测试机、探针卡、测试座、老化",
+          "stage": "S3",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TER",
+      "legacyName": "Teradyne",
+      "legacyThesis": "高；上述分部除集团收入计算；剔除机器人与其他产品测试",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "THNBY",
+      "name": "Technoprobe",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C19",
+          "name": "测试：测试机、探针卡、测试座、老化",
+          "stage": "S3",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "THNBY",
+      "legacyName": "Technoprobe",
+      "legacyThesis": "高；探针卡、测试接口与板卡；定制工艺拿租",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TKCYY",
+      "name": "TOK",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C22",
+          "name": "光刻胶与 EUV 胶",
+          "stage": "待定",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TKCYY",
+      "legacyName": "TOK",
+      "legacyThesis": "推断：相对直接；光刻胶供应商；EUV 胶利润贡献待核实",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TLN",
+      "name": "Talen Energy",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C52",
+          "name": "现成电力与并网容量：独立发电商、核电 PPA",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": "TLN",
+      "legacyKey": "TLN",
+      "legacyName": "Talen Energy",
+      "legacyThesis": "【推断】可供电的存量机组先于新增电源兑现容量收入与合约现金流。",
+      "legacyValuation": {
+        "date": "2026-10-08",
+        "wording": "容量拍卖价不能替代PPA实收；期后资本事项可能改变每股现金。"
+      }
+    },
+    {
+      "ticker": "TSEM",
+      "name": "Tower Semiconductor",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C32",
+          "name": "硅光与薄膜铌酸锂",
+          "stage": "S3",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TSEM",
+      "legacyName": "Tower Semiconductor",
+      "legacyThesis": "中【推断】：硅光直接，硅锗等业务稀释；认证与设计生态支持收费权候选，ASP 待验证",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TSM",
+      "name": "台积电 TSMC",
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C11",
+          "name": "先进制程 N3 与 N2 代工",
+          "stage": "S2",
+          "purity": "高"
+        },
+        {
+          "id": "C12",
+          "name": "CoWoS 与 SoIC 先进封装产能",
+          "stage": "S3",
+          "purity": "中"
+        },
+        {
+          "id": "C33",
+          "name": "CPO 共封装光学",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": "2330-TW",
+      "legacyKey": "TSM",
+      "legacyName": "台积电 TSMC",
+      "legacyThesis": "【推断】技术租金比物理短缺持久；但当前 EV 需要增长、利润率差和现金转化共同兑现，尚未证明市场低估持久性。",
+      "legacyValuation": {
+        "date": "2026-10-09",
+        "wording": "Q3集团放量与现金已有读数；节点净价/成本及完整投入仍缺。"
+      }
+    },
+    {
+      "ticker": "TT",
+      "name": "Trane Technologies",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C60",
+          "name": "大型冷水机组与制冷",
+          "stage": "S1",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TT",
+      "legacyName": "Trane Technologies",
+      "legacyThesis": "中；冷机与服务拿租候选；集团业务更广。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TTDKY",
+      "name": "TDK",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C45",
+          "name": "MLCC 高容值",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TTDKY",
+      "legacyName": "TDK",
+      "legacyThesis": "低；【假设】全部电容占比×20%—50%；边缘参与者，集团盈利还受电池、磁头等业务驱动。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TTMI",
+      "name": "TTM Technologies",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C39",
+          "name": "高端 PCB（高层数、HDI、背板）",
+          "stage": "S3",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TTMI",
+      "legacyName": "TTM Technologies",
+      "legacyThesis": "【推断】中；【推断】国防、汽车业务及并购影响整体估值。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "TYOYY",
+      "name": "太阳诱电 Taiyo Yuden",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C45",
+          "name": "MLCC 高容值",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "TYOYY",
+      "legacyName": "太阳诱电 Taiyo Yuden",
+      "legacyThesis": "中；等级拆分未披露。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "VACNY",
+      "name": "VAT Group",
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C28",
+          "name": "EUV 供应链零部件",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "VACNY",
+      "legacyName": "VAT Group",
+      "legacyThesis": "推断：真空部件直接，EUV 纯度待拆；最接近本卡点；全公司扩产不能当作 EUV 短缺证据",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "VICR",
+      "name": "Vicor",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C43",
+          "name": "机架电源与 48V 到 800V 直流架构",
+          "stage": "S2",
+          "purity": "低"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "VICR",
+      "legacyName": "Vicor",
+      "legacyThesis": "低；从核心拿租名单降为邻接观察；主要 VPD/授权暴露不能等同机架整流器",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "VNET",
+      "name": "世纪互联 VNET",
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C64",
+          "name": "数据中心 REIT 与批发托管",
+          "stage": "S2",
+          "purity": "高"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "VNET",
+      "legacyName": "世纪互联 VNET",
+      "legacyThesis": "高；区分批发与零售，不是 REIT 份额。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "VPG",
+      "name": "VPG",
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "registerOnly": true,
+      "constraints": [
+        {
+          "id": "C80",
+          "name": "六维力与触觉传感器",
+          "stage": "S0",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "VPG",
+      "legacyName": "VPG",
+      "legacyThesis": "登记，未核验",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C57",
+          "name": "液冷：CDU、冷板、快接头、冷却液",
+          "stage": "S2",
+          "purity": "中"
+        },
+        {
+          "id": "C58",
+          "name": "UPS、配电与机架备电 BBU",
+          "stage": "S1",
+          "purity": "未填"
+        },
+        {
+          "id": "C60",
+          "name": "大型冷水机组与制冷",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "VRT",
+      "legacyName": "Vertiv",
+      "legacyThesis": "【推断】中；【推断】CDU、集成与服务拿租；剔除UPS和风冷；未单列液冷收入。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C52",
+          "name": "现成电力与并网容量：独立发电商、核电 PPA",
+          "stage": "S2",
+          "purity": "中"
+        }
+      ],
+      "companySlug": "VST",
+      "legacyKey": "VST",
+      "legacyName": "Vistra",
+      "legacyThesis": "【推断】现成核电与燃气组合可在新增电源建成前获得容量和长协收益。",
+      "legacyValuation": {
+        "date": "2026-10-08",
+        "wording": "容量拍卖价不能替代PPA实收；期后资本事项可能改变每股现金。"
+      }
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C83",
+          "name": "近线 HDD 合格容量与长约交付",
+          "stage": "S2",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "WDC",
+      "legacyName": "Western Digital",
+      "legacyThesis": "成品盘候选，近线利润纯度未核实；持续经营口径与闪存分开",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "WOLF",
+      "name": "Wolfspeed",
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C44",
+          "name": "功率半导体（GaN、SiC、电源级）",
+          "stage": "S1",
+          "purity": "未填"
+        }
+      ],
+      "companySlug": null,
+      "legacyKey": "WOLF",
+      "legacyName": "Wolfspeed",
+      "legacyThesis": "【推断】SiC 纯度高，AI 占比未核实；非拿租者，当前亏损尚未证明租金兑现。",
+      "legacyValuation": {
+        "date": "未填",
+        "wording": "未评估"
+      }
+    },
+    {
+      "ticker": "WULF",
+      "name": "TeraWulf",
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "registerOnly": false,
+      "constraints": [
+        {
+          "id": "C65",
+          "name": "持有现成电力与土地的园区（含矿工转型）",
+          "stage": "S1",
+          "purity": "高"
+        }
+      ],
+      "companySlug": "WULF",
+      "legacyKey": "WULF",
+      "legacyName": "TeraWulf",
+      "legacyThesis": "【推断】现成接入在指定日期有交付价值，但价格要求的现金兑现证据尚不充分。",
+      "legacyValuation": {
+        "date": "2026-10-14",
+        "wording": "租赁确认不等于实收；剩余工程及优先资本请求权决定普通股现金。"
+      }
+    }
+  ]
+}

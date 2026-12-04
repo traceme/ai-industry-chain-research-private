@@ -1,0 +1,7554 @@
+{
+  "passed": true,
+  "count": 1887,
+  "checks": [
+    {
+      "name": "source hash annual",
+      "passed": true
+    },
+    {
+      "name": "source hash annual2",
+      "passed": true
+    },
+    {
+      "name": "source hash q1",
+      "passed": true
+    },
+    {
+      "name": "source hash h1-kind",
+      "passed": true
+    },
+    {
+      "name": "source hash h1-review",
+      "passed": true
+    },
+    {
+      "name": "source hash audit",
+      "passed": true
+    },
+    {
+      "name": "source hash ir-q4",
+      "passed": true
+    },
+    {
+      "name": "source hash ir-q1",
+      "passed": true
+    },
+    {
+      "name": "source hash ir-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash market",
+      "passed": true
+    },
+    {
+      "name": "source hash forecast",
+      "passed": true
+    },
+    {
+      "name": "unchanged AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged signals/_scan-list.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C34-optical-dsp.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C31-laser-chips-inp.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C60-chillers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C68-eda.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C03-server-cpu.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C22-photoresist.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C46-bmc.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C33-cpo.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C08-memory-interface-chips.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C28-euv-supply-chain-parts.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C12-cowos-soic.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C65-power-ready-campuses.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C13-abf-substrate.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C36-aec-retimer.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C45-mlcc.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C77-planetary-roller-screw.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C07-nand-essd.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C37-connectors-copper-cable.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C09-hbm-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C32-silicon-photonics-tfln.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C57-liquid-cooling.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C10-hbm-materials.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C50-goes-steel.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C69-processor-interface-ip.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C56-china-power-equipment-export.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C83-nearline-hdd.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C63-electrical-contractors.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C24-abf-resin.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/_status.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C05-hbm.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C21-silicon-wafers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C02-custom-asic.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C25-t-glass.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C19-semiconductor-test.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C61-diesel-generators.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C29-cmp-consumables.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C30-optical-transceivers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C18-deposition-etch.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C26-ccl-resin-fillers.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C06-dram-cycle.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C55-hvdc.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C54-power-cable-copper.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C82-mass-flow-controller.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C52-power-availability-ipp.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C01-gpu-cuda.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C39-high-end-pcb.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C44-power-semis.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C64-dc-reit.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C58-ups-bbu.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged constraints/C53-nuclear-fuel.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/TLN.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/ASML.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/6920-T.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/6146-T.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/SNPS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/CDNS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/MRVL.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/APLD.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/ONTO.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/600089-SS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/CAMT.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/267260-KS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/NRG.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/AVGO.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/CEG.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/3661-TW.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/WULF.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/VST.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/3443-TW.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/BESI-AS.md",
+      "passed": true
+    },
+    {
+      "name": "unchanged companies/2330-TW.md",
+      "passed": true
+    },
+    {
+      "name": "source issuer annual",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 영업활동으로 인한 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 영업활동으로 인한 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 영업활동으로 인한 현금흐름 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 영업으로부터 창출된 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 영업으로부터 창출된 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 영업으로부터 창출된 현금흐름 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 법인세납부 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 법인세납부 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 법인세납부 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 이자납부 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 이자납부 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 이자납부 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 이자수취 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 이자수취 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 이자수취 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 배당금수취 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 배당금수취 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 배당금수취 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자활동으로인한현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자활동으로인한현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자활동으로인한현금흐름 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 대여금의 회수 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 대여금의 회수 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 대여금의 회수 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기보증금의 회수 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기보증금의 회수 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기보증금의 회수 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기금융상품의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기금융상품의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기금융상품의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타금융자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타금융자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타금융자산의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 당기손익-공정가치금융자산의처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 당기손익-공정가치금융자산의처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 당기손익-공정가치금융자산의처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타포괄손익-공정가치측정금융자산의처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타포괄손익-공정가치측정금융자산의처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타포괄손익-공정가치측정금융자산의처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기보증금의 감소 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기보증금의 감소 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기보증금의 감소 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 정부보조금의 수령 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 정부보조금의 수령 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 정부보조금의 수령 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유형자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유형자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유형자산의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자부동산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자부동산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자부동산의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 무형자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 무형자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 무형자산의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 대여금의 대여 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 대여금의 대여 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 대여금의 대여 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기보증금의 증가 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기보증금의 증가 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기보증금의 증가 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기금융상품의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기금융상품의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기금융상품의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 당기손익-공정가치측정금융자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 당기손익-공정가치측정금융자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 당기손익-공정가치측정금융자산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타포괄손익-공정가치측정금융자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타포괄손익-공정가치측정금융자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기타포괄손익-공정가치측정금융자산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기보증금의 증가 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기보증금의 증가 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기보증금의 증가 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유형자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유형자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유형자산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자부동산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자부동산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 투자부동산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 무형자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 무형자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 무형자산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 관계기업투자주식의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 관계기업투자주식의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 관계기업투자주식의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 파생상품의 순현금유입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 파생상품의 순현금유입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 파생상품의 순현금유입 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 연결범위의 변동 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 연결범위의 변동 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 연결범위의 변동 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 재무활동으로 인한 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 재무활동으로 인한 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 재무활동으로 인한 현금흐름 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기차입금의 차입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기차입금의 차입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기차입금의 차입 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기차입금의 차입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기차입금의 차입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기차입금의 차입 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 사채의 발행 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 사채의 발행 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 사채의 발행 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 예수보증금의 수령 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 예수보증금의 수령 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 예수보증금의 수령 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 단기차입금의 상환 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유동성장기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유동성장기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유동성장기차입금의 상환 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 장기차입금의 상환 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유동성사채의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유동성사채의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유동성사채의 상환 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유상증자 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유상증자 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 유상증자 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 리스부채의 지급 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 리스부채의 지급 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 리스부채의 지급 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 배당금의 지급 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 배당금의 지급 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 배당금의 지급 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 현금및현금성자산의 환율변동으로 인한 효과 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 현금및현금성자산의 환율변동으로 인한 효과 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 현금및현금성자산의 환율변동으로 인한 효과 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 현금및현금성자산의 순감소 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 현금및현금성자산의 순감소 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 현금및현금성자산의 순감소 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기초 현금및현금성자산 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기초 현금및현금성자산 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기초 현금및현금성자산 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기말 현금및현금성자산 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기말 현금및현금성자산 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual 기말 현금및현금성자산 2",
+      "passed": true
+    },
+    {
+      "name": "source issuer annual2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 영업활동으로 인한 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 영업활동으로 인한 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 영업활동으로 인한 현금흐름 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 영업으로부터 창출된 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 영업으로부터 창출된 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 영업으로부터 창출된 현금흐름 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 법인세납부 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 법인세납부 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 법인세납부 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 이자납부 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 이자납부 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 이자납부 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 이자수취 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 이자수취 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 이자수취 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 배당금수취 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 배당금수취 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 배당금수취 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자활동으로인한현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자활동으로인한현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자활동으로인한현금흐름 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 대여금의 회수 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 대여금의 회수 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 대여금의 회수 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기보증금의 회수 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기보증금의 회수 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기보증금의 회수 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기금융상품의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기금융상품의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기금융상품의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타금융자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타금융자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타금융자산의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 당기손익-공정가치금융자산의처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 당기손익-공정가치금융자산의처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 당기손익-공정가치금융자산의처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타포괄손익-공정가치측정금융자산의처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타포괄손익-공정가치측정금융자산의처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타포괄손익-공정가치측정금융자산의처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기보증금의 감소 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기보증금의 감소 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기보증금의 감소 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 정부보조금의 수령 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 정부보조금의 수령 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 정부보조금의 수령 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유형자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유형자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유형자산의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자부동산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자부동산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자부동산의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 무형자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 무형자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 무형자산의 처분 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 대여금의 대여 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 대여금의 대여 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 대여금의 대여 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기보증금의 증가 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기보증금의 증가 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기보증금의 증가 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기금융상품의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기금융상품의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기금융상품의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 당기손익-공정가치측정금융자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 당기손익-공정가치측정금융자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 당기손익-공정가치측정금융자산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타포괄손익-공정가치측정금융자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타포괄손익-공정가치측정금융자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기타포괄손익-공정가치측정금융자산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기보증금의 증가 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기보증금의 증가 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기보증금의 증가 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유형자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유형자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유형자산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자부동산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자부동산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 투자부동산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 무형자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 무형자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 무형자산의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 관계기업투자주식의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 관계기업투자주식의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 관계기업투자주식의 취득 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 파생상품의 순현금유입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 파생상품의 순현금유입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 파생상품의 순현금유입 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 연결범위의 변동 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 연결범위의 변동 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 연결범위의 변동 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 재무활동으로 인한 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 재무활동으로 인한 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 재무활동으로 인한 현금흐름 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기차입금의 차입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기차입금의 차입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기차입금의 차입 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기차입금의 차입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기차입금의 차입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기차입금의 차입 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 사채의 발행 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 사채의 발행 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 사채의 발행 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 예수보증금의 수령 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 예수보증금의 수령 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 예수보증금의 수령 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 단기차입금의 상환 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유동성장기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유동성장기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유동성장기차입금의 상환 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 장기차입금의 상환 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유동성사채의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유동성사채의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유동성사채의 상환 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유상증자 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유상증자 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 유상증자 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 리스부채의 지급 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 리스부채의 지급 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 리스부채의 지급 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 배당금의 지급 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 배당금의 지급 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 배당금의 지급 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 현금및현금성자산의 환율변동으로 인한 효과 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 현금및현금성자산의 환율변동으로 인한 효과 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 현금및현금성자산의 환율변동으로 인한 효과 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 현금및현금성자산의 순감소 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 현금및현금성자산의 순감소 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 현금및현금성자산의 순감소 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기초 현금및현금성자산 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기초 현금및현금성자산 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기초 현금및현금성자산 2",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기말 현금및현금성자산 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기말 현금및현금성자산 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell annual2 기말 현금및현금성자산 2",
+      "passed": true
+    },
+    {
+      "name": "source issuer q1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 영업활동으로 인한 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 영업활동으로 인한 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 영업으로부터 창출된 현금 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 영업으로부터 창출된 현금 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 법인세납부 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 법인세납부 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 이자납부 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 이자납부 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 이자수취 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 이자수취 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 배당금수취 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 배당금수취 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 투자활동으로인한현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 투자활동으로인한현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 대여금의 회수 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 대여금의 회수 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기보증금의 회수 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기보증금의 회수 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기금융상품의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기금융상품의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 기타포괄손익-공정가치측정금융자산의처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 기타포괄손익-공정가치측정금융자산의처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기보증금의 감소 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기보증금의 감소 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 정부보조금의 수령 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 정부보조금의 수령 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유형자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유형자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 투자부동산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 투자부동산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 무형자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 무형자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 대여금의 대여 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 대여금의 대여 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기보증금의 증가 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기보증금의 증가 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기금융상품의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기금융상품의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 당기손익-공정가치측정금융자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 당기손익-공정가치측정금융자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 기타포괄손익-공정가치측정금융자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 기타포괄손익-공정가치측정금융자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기보증금의 증가 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기보증금의 증가 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유형자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유형자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 무형자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 무형자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 관계기업투자의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 관계기업투자의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 파생상품의 순현금유입(유출) 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 파생상품의 순현금유입(유출) 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 재무활동으로 인한 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 재무활동으로 인한 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기차입금의 차입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기차입금의 차입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기차입금의 차입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기차입금의 차입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 예수보증금의 수령 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 예수보증금의 수령 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 단기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유동성장기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유동성장기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 사채의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 사채의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유동성사채의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유동성사채의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기예수보증금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 장기예수보증금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유상증자 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 유상증자 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 리스부채의 지급 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 리스부채의 지급 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 현금및현금성자산의 환율변동으로 인한 효과 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 현금및현금성자산의 환율변동으로 인한 효과 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 현금및현금성자산의 감소 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 현금및현금성자산의 감소 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 기초 현금및현금성자산 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 기초 현금및현금성자산 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 분기말 현금및현금성자산 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell q1 분기말 현금및현금성자산 1",
+      "passed": true
+    },
+    {
+      "name": "source issuer h1-kind",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 영업활동으로 인한 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 영업활동으로 인한 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 영업으로부터 창출된 현금 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 영업으로부터 창출된 현금 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 법인세납부 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 법인세납부 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 이자납부 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 이자납부 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 이자수취 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 이자수취 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 배당금수취 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 배당금수취 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 투자활동으로인한현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 투자활동으로인한현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 대여금의 회수 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 대여금의 회수 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기보증금의 회수 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기보증금의 회수 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기금융상품의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기금융상품의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 당기손익-공정가치측정금융자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 당기손익-공정가치측정금융자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 기타포괄손익-공정가치측정금융자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 기타포괄손익-공정가치측정금융자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기보증금의 감소 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기보증금의 감소 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 정부보조금의 수령 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 정부보조금의 수령 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유형자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유형자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 투자부동산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 투자부동산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 무형자산의 처분 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 무형자산의 처분 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 대여금의 대여 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 대여금의 대여 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기보증금의 증가 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기보증금의 증가 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기금융상품의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기금융상품의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 당기손익-공정가치 측정 금융자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 당기손익-공정가치 측정 금융자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 기타포괄손익-공정가치 측정 금융자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 기타포괄손익-공정가치 측정 금융자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기보증금의 증가 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기보증금의 증가 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유형자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유형자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 투자부동산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 투자부동산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 무형자산의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 무형자산의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 관계기업 및 공동기업투자의 취득 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 관계기업 및 공동기업투자의 취득 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 파생상품의 순현금유입(유출) 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 파생상품의 순현금유입(유출) 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 재무활동으로 인한 현금흐름 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 재무활동으로 인한 현금흐름 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기차입금의 차입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기차입금의 차입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기차입금의 차입 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기차입금의 차입 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 예수보증금의 수령 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 예수보증금의 수령 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 단기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유동성장기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유동성장기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기차입금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기차입금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 사채의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 사채의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유동성사채의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유동성사채의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기예수보증금의 상환 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 장기예수보증금의 상환 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유상증자 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 유상증자 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 리스부채의 지급 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 리스부채의 지급 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 배당금의 지급 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 배당금의 지급 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 현금및현금성자산의 환율변동으로 인한 효과 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 현금및현금성자산의 환율변동으로 인한 효과 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 현금및현금성자산의 감소 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 현금및현금성자산의 감소 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 기초 현금및현금성자산 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 기초 현금및현금성자산 1",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 반기말 현금및현금성자산 0",
+      "passed": true
+    },
+    {
+      "name": "raw cell h1-kind 반기말 현금및현금성자산 1",
+      "passed": true
+    },
+    {
+      "name": "cash reconciles FY2025",
+      "passed": true
+    },
+    {
+      "name": "cash investment subtraction FY2025",
+      "passed": true
+    },
+    {
+      "name": "cash reconciles H12025",
+      "passed": true
+    },
+    {
+      "name": "cash investment subtraction H12025",
+      "passed": true
+    },
+    {
+      "name": "cash reconciles Q12026",
+      "passed": true
+    },
+    {
+      "name": "cash investment subtraction Q12026",
+      "passed": true
+    },
+    {
+      "name": "cash reconciles H12026",
+      "passed": true
+    },
+    {
+      "name": "cash investment subtraction H12026",
+      "passed": true
+    },
+    {
+      "name": "cash reconciles Q22026",
+      "passed": true
+    },
+    {
+      "name": "cash investment subtraction Q22026",
+      "passed": true
+    },
+    {
+      "name": "missing Q1 property remains unknown",
+      "passed": true
+    },
+    {
+      "name": "TTM ocf",
+      "passed": true
+    },
+    {
+      "name": "TTM ppe",
+      "passed": true
+    },
+    {
+      "name": "TTM intangible",
+      "passed": true
+    },
+    {
+      "name": "TTM property",
+      "passed": true
+    },
+    {
+      "name": "TTM tax",
+      "passed": true
+    },
+    {
+      "name": "TTM interestPaid",
+      "passed": true
+    },
+    {
+      "name": "TTM interestReceived",
+      "passed": true
+    },
+    {
+      "name": "TTM leasePaid",
+      "passed": true
+    },
+    {
+      "name": "annual FCF rounds to old source",
+      "passed": true
+    },
+    {
+      "name": "TTM FCF rounds to old source",
+      "passed": true
+    },
+    {
+      "name": "intangibles deducted",
+      "passed": true
+    },
+    {
+      "name": "cash classification match",
+      "passed": true
+    },
+    {
+      "name": "cash-only EV",
+      "passed": true
+    },
+    {
+      "name": "EV difference not a cash flow",
+      "passed": true
+    },
+    {
+      "name": "62.5 reconciliation",
+      "passed": true
+    },
+    {
+      "name": "CAP reprices 原模型冻结0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP reprices 原模型冻结0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP reprices 旧净债务与当前行情0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP reprices 旧净债务与当前行情0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP reprices 仅修正账面EV0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP reprices 仅修正账面EV0.1",
+      "passed": true
+    },
+    {
+      "name": "CAP reprices 账面EV及补扣无形资产代理0.08",
+      "passed": true
+    },
+    {
+      "name": "CAP reprices 账面EV及补扣无形资产代理0.1",
+      "passed": true
+    },
+    {
+      "name": "company historical line 0",
+      "passed": true
+    },
+    {
+      "name": "company historical line 2",
+      "passed": true
+    },
+    {
+      "name": "company historical line 4",
+      "passed": true
+    },
+    {
+      "name": "company historical line 5",
+      "passed": true
+    },
+    {
+      "name": "company historical line 6",
+      "passed": true
+    },
+    {
+      "name": "company historical line 7",
+      "passed": true
+    },
+    {
+      "name": "company historical line 8",
+      "passed": true
+    },
+    {
+      "name": "company historical line 9",
+      "passed": true
+    },
+    {
+      "name": "company historical line 10",
+      "passed": true
+    },
+    {
+      "name": "company historical line 11",
+      "passed": true
+    },
+    {
+      "name": "company historical line 12",
+      "passed": true
+    },
+    {
+      "name": "company historical line 14",
+      "passed": true
+    },
+    {
+      "name": "company historical line 16",
+      "passed": true
+    },
+    {
+      "name": "company historical line 18",
+      "passed": true
+    },
+    {
+      "name": "company historical line 19",
+      "passed": true
+    },
+    {
+      "name": "company historical line 21",
+      "passed": true
+    },
+    {
+      "name": "company historical line 23",
+      "passed": true
+    },
+    {
+      "name": "company historical line 25",
+      "passed": true
+    },
+    {
+      "name": "company historical line 26",
+      "passed": true
+    },
+    {
+      "name": "company historical line 27",
+      "passed": true
+    },
+    {
+      "name": "company historical line 28",
+      "passed": true
+    },
+    {
+      "name": "company historical line 29",
+      "passed": true
+    },
+    {
+      "name": "company historical line 30",
+      "passed": true
+    },
+    {
+      "name": "company historical line 31",
+      "passed": true
+    },
+    {
+      "name": "company historical line 32",
+      "passed": true
+    },
+    {
+      "name": "company historical line 34",
+      "passed": true
+    },
+    {
+      "name": "company historical line 36",
+      "passed": true
+    },
+    {
+      "name": "company historical line 37",
+      "passed": true
+    },
+    {
+      "name": "company historical line 39",
+      "passed": true
+    },
+    {
+      "name": "company historical line 40",
+      "passed": true
+    },
+    {
+      "name": "company historical line 41",
+      "passed": true
+    },
+    {
+      "name": "company historical line 42",
+      "passed": true
+    },
+    {
+      "name": "company historical line 43",
+      "passed": true
+    },
+    {
+      "name": "company historical line 44",
+      "passed": true
+    },
+    {
+      "name": "company historical line 45",
+      "passed": true
+    },
+    {
+      "name": "company historical line 46",
+      "passed": true
+    },
+    {
+      "name": "company historical line 48",
+      "passed": true
+    },
+    {
+      "name": "company historical line 50",
+      "passed": true
+    },
+    {
+      "name": "company historical line 52",
+      "passed": true
+    },
+    {
+      "name": "company historical line 54",
+      "passed": true
+    },
+    {
+      "name": "company historical line 55",
+      "passed": true
+    },
+    {
+      "name": "company historical line 56",
+      "passed": true
+    },
+    {
+      "name": "company historical line 57",
+      "passed": true
+    },
+    {
+      "name": "company historical line 58",
+      "passed": true
+    },
+    {
+      "name": "company historical line 59",
+      "passed": true
+    },
+    {
+      "name": "company historical line 60",
+      "passed": true
+    },
+    {
+      "name": "company historical line 62",
+      "passed": true
+    },
+    {
+      "name": "company historical line 63",
+      "passed": true
+    },
+    {
+      "name": "company historical line 64",
+      "passed": true
+    },
+    {
+      "name": "company historical line 65",
+      "passed": true
+    },
+    {
+      "name": "company historical line 66",
+      "passed": true
+    },
+    {
+      "name": "company historical line 67",
+      "passed": true
+    },
+    {
+      "name": "company historical line 69",
+      "passed": true
+    },
+    {
+      "name": "company historical line 71",
+      "passed": true
+    },
+    {
+      "name": "company historical line 73",
+      "passed": true
+    },
+    {
+      "name": "company historical line 75",
+      "passed": true
+    },
+    {
+      "name": "company historical line 77",
+      "passed": true
+    },
+    {
+      "name": "company historical line 79",
+      "passed": true
+    },
+    {
+      "name": "company historical line 81",
+      "passed": true
+    },
+    {
+      "name": "company historical line 83",
+      "passed": true
+    },
+    {
+      "name": "company historical line 85",
+      "passed": true
+    },
+    {
+      "name": "company historical line 86",
+      "passed": true
+    },
+    {
+      "name": "company historical line 87",
+      "passed": true
+    },
+    {
+      "name": "company historical line 88",
+      "passed": true
+    },
+    {
+      "name": "company historical line 90",
+      "passed": true
+    },
+    {
+      "name": "company historical line 91",
+      "passed": true
+    },
+    {
+      "name": "company historical line 92",
+      "passed": true
+    },
+    {
+      "name": "company historical line 93",
+      "passed": true
+    },
+    {
+      "name": "company historical line 94",
+      "passed": true
+    },
+    {
+      "name": "company historical line 95",
+      "passed": true
+    },
+    {
+      "name": "company historical line 96",
+      "passed": true
+    },
+    {
+      "name": "company historical line 98",
+      "passed": true
+    },
+    {
+      "name": "company historical line 100",
+      "passed": true
+    },
+    {
+      "name": "company historical line 102",
+      "passed": true
+    },
+    {
+      "name": "company historical line 104",
+      "passed": true
+    },
+    {
+      "name": "company historical line 106",
+      "passed": true
+    },
+    {
+      "name": "company historical line 108",
+      "passed": true
+    },
+    {
+      "name": "company historical line 110",
+      "passed": true
+    },
+    {
+      "name": "company historical line 112",
+      "passed": true
+    },
+    {
+      "name": "company historical line 114",
+      "passed": true
+    },
+    {
+      "name": "company historical line 116",
+      "passed": true
+    },
+    {
+      "name": "company historical line 118",
+      "passed": true
+    },
+    {
+      "name": "company historical line 119",
+      "passed": true
+    },
+    {
+      "name": "company historical line 120",
+      "passed": true
+    },
+    {
+      "name": "company historical line 121",
+      "passed": true
+    },
+    {
+      "name": "company historical line 123",
+      "passed": true
+    },
+    {
+      "name": "company historical line 125",
+      "passed": true
+    },
+    {
+      "name": "company historical line 127",
+      "passed": true
+    },
+    {
+      "name": "company historical line 128",
+      "passed": true
+    },
+    {
+      "name": "company historical line 129",
+      "passed": true
+    },
+    {
+      "name": "company historical line 130",
+      "passed": true
+    },
+    {
+      "name": "company historical line 131",
+      "passed": true
+    },
+    {
+      "name": "company historical line 133",
+      "passed": true
+    },
+    {
+      "name": "company historical line 135",
+      "passed": true
+    },
+    {
+      "name": "company historical line 136",
+      "passed": true
+    },
+    {
+      "name": "company historical line 137",
+      "passed": true
+    },
+    {
+      "name": "company historical line 138",
+      "passed": true
+    },
+    {
+      "name": "company historical line 139",
+      "passed": true
+    },
+    {
+      "name": "company historical line 141",
+      "passed": true
+    },
+    {
+      "name": "company historical line 143",
+      "passed": true
+    },
+    {
+      "name": "company historical line 145",
+      "passed": true
+    },
+    {
+      "name": "company historical line 147",
+      "passed": true
+    },
+    {
+      "name": "company historical line 148",
+      "passed": true
+    },
+    {
+      "name": "company historical line 149",
+      "passed": true
+    },
+    {
+      "name": "company historical line 150",
+      "passed": true
+    },
+    {
+      "name": "company historical line 151",
+      "passed": true
+    },
+    {
+      "name": "company historical line 152",
+      "passed": true
+    },
+    {
+      "name": "company historical line 154",
+      "passed": true
+    },
+    {
+      "name": "company historical line 156",
+      "passed": true
+    },
+    {
+      "name": "company historical line 158",
+      "passed": true
+    },
+    {
+      "name": "company historical line 160",
+      "passed": true
+    },
+    {
+      "name": "company historical line 162",
+      "passed": true
+    },
+    {
+      "name": "company historical line 164",
+      "passed": true
+    },
+    {
+      "name": "company historical line 166",
+      "passed": true
+    },
+    {
+      "name": "company historical line 168",
+      "passed": true
+    },
+    {
+      "name": "company historical line 169",
+      "passed": true
+    },
+    {
+      "name": "company historical line 170",
+      "passed": true
+    },
+    {
+      "name": "company historical line 172",
+      "passed": true
+    },
+    {
+      "name": "company historical line 174",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 0",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 2",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 4",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 5",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 6",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 7",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 8",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 10",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 11",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 12",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 13",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 14",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 15",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 16",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 17",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 18",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 19",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 20",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 21",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 23",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 25",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 28",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 30",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 31",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 32",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 33",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 34",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 35",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 36",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 38",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 40",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 41",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 42",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 43",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 44",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 45",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 46",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 47",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 48",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 50",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 52",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 53",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 55",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 57",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 58",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 59",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 61",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 63",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 64",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 65",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 67",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 69",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 70",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 72",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 74",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 75",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 77",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 79",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 80",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 82",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 84",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 85",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 87",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 89",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 90",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 92",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 94",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 95",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 96",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 97",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 98",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 100",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 102",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 104",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 105",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 106",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 107",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 108",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 109",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 110",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 111",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 113",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 115",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 117",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 118",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 119",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 120",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 122",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 124",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 125",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 126",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 127",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 128",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 129",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 130",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 131",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 132",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 134",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 136",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 137",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 138",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 139",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 141",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 142",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 143",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 144",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 145",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 147",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 148",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 150",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 152",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 153",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 155",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 157",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 159",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 160",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 161",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 162",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 163",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 164",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 166",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 168",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 170",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 171",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 172",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 173",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 174",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 176",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 178",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 180",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 181",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 182",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 183",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 184",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 185",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 187",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 189",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 191",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 192",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 193",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 194",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 195",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 196",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 198",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 200",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 202",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 203",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 204",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 205",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 206",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 207",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 209",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 211",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 213",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 214",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 215",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 216",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 217",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 218",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 220",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 222",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 224",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 225",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 226",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 227",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 228",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 229",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 231",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 233",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 234",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 235",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 236",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 238",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 239",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 240",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 241",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 242",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 243",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 244",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 246",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 248",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 249",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 250",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 251",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 252",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 253",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 254",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 255",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 256",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 257",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 259",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 261",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 263",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 265",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 266",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 268",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 270",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 271",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 273",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 275",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 276",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 277",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 279",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 281",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 282",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 284",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 286",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 287",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 289",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 291",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 292",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 293",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 295",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 297",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 299",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 301",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 302",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 303",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 304",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 306",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 308",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 309",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 310",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 311",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 313",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 315",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 316",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 317",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 318",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 320",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 322",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 323",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 324",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 325",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 326",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 327",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 329",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 331",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 333",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 335",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 336",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 338",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 340",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 341",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 342",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 343",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 344",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 345",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 346",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 347",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 348",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 349",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 351",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 352",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 353",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 355",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 356",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 357",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 358",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 359",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 361",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 363",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 364",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 365",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 366",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 368",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 369",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 371",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 372",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 373",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 374",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 375",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 377",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 379",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 380",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 381",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 382",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 383",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 384",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 385",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 386",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 387",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 388",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 390",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 391",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 392",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 393",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 394",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 396",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 398",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 400",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 401",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 403",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 405",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 406",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 408",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 409",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 411",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 412",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 413",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 414",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 415",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 416",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 418",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 419",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 421",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 422",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 423",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 425",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 427",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 429",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 430",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 431",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 432",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 433",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 434",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 436",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 437",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 438",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 439",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 441",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 442",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 443",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 445",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 447",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 449",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 450",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 451",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 452",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 453",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 454",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 455",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 456",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 457",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 458",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 460",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 462",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 463",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 464",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 466",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 468",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 469",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 470",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 471",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 473",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 474",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 475",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 477",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 479",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 480",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 481",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 482",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 483",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 485",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 487",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 489",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 491",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 493",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 495",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 497",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 499",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 501",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 503",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 505",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 507",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 509",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 511",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 513",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 515",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 517",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 519",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 521",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 523",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 525",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 527",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 529",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 530",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 531",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 532",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 533",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 534",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 536",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 538",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 539",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 541",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 542",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 543",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 544",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 546",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 548",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 550",
+      "passed": true
+    },
+    {
+      "name": "historical constraints/C49-power-transformers.md 552",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 0",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 2",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 4",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 5",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 6",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 7",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 8",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 9",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 10",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 11",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 12",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 13",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 14",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 16",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 18",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 20",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 21",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 22",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 23",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 24",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 26",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 28",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 30",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 32",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 33",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 34",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 35",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 36",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 38",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 40",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 42",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 44",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 45",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 46",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 47",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 48",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 50",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 52",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 54",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 56",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 57",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 58",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 59",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 60",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 62",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 64",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 66",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 68",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 70",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 72",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 74",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 76",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 77",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 78",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 79",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 80",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 81",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 82",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 83",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 85",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 87",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 89",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 91",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 93",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 94",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 95",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 96",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 97",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 99",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 101",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 103",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 105",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 107",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 109",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 111",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 113",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 115",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 117",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 119",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 121",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 123",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 125",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 127",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 129",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 131",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 133",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 135",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 137",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 138",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 139",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 140",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 141",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 142",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 144",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 146",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 148",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 150",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 152",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 154",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 156",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 158",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 160",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 161",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 162",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 163",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 164",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 166",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 168",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 170",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 172",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 174",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 176",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 178",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 180",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 182",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 183",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 184",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 185",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 186",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 187",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 188",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 189",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 191",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 193",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 195",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 197",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 199",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 201",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 203",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 205",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 207",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 209",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 211",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 213",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 215",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 217",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 218",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 219",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 220",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 222",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 224",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 226",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 228",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 229",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 230",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 231",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 233",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 235",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 237",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 239",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 240",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 241",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 243",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 245",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 247",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 249",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 251",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 254",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 256",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 258",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 259",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 261",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 263",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 264",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 265",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 267",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 269",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 270",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 271",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 273",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 275",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 277",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 279",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 281",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 282",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 283",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 285",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 286",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 287",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 288",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 289",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 290",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 291",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 293",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 295",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 296",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 298",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 300",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 301",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 303",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 305",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 306",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 307",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 309",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 311",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 312",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 313",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 315",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 317",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 319",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 321",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 323",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 325",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 326",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 327",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 328",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 329",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 331",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 332",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 333",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 335",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 337",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 338",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 339",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 340",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 342",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 344",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 346",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 347",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 348",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 349",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 350",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 352",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 354",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 356",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 358",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 360",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 361",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 362",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 363",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 364",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 365",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 366",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 368",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 370",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 372",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 374",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 375",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 376",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 377",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 379",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 381",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 382",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 383",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 384",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 386",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 388",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 390",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 392",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 394",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 395",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 396",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 397",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 398",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 399",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 400",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 402",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 404",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 406",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 408",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 410",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 412",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 414",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 416",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 418",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 420",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 421",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 422",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 423",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 424",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 425",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 426",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 428",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 430",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 432",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 434",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 436",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 438",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 440",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 442",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 444",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 446",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 448",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 450",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 452",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 454",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 456",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 458",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 460",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 462",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 464",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 466",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 468",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 470",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 472",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 474",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 476",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 478",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 480",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 482",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 484",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 485",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 486",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 487",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 488",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 490",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 492",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 494",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 496",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 498",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 500",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 502",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 504",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 506",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 508",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 510",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 512",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 514",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 516",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 518",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 520",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 522",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 524",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 526",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 528",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 529",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 530",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 531",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 532",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 534",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 536",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 538",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 540",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 542",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 544",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 546",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 548",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 550",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 552",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 554",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 556",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 557",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 558",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 559",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 560",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 562",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 564",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 566",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 568",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 570",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 572",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 574",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 576",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 578",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 580",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 582",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 584",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 586",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 588",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 590",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 592",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 594",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 596",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 598",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 600",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 601",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 602",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 603",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 604",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 605",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 607",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 609",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 611",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 613",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 615",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 616",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 617",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 618",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 619",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 621",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 623",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 625",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 627",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 629",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 631",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 633",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 635",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 637",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 638",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 639",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 640",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 641",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 642",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 643",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 645",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 647",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 649",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 651",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 652",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 653",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 654",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 655",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 656",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 657",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 658",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 659",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 660",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 661",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 663",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 665",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 667",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 669",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 671",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 673",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 675",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 677",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 679",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 681",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 683",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 685",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 687",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 689",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 691",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 693",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 695",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 697",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 699",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 701",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 703",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 705",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 706",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 707",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 708",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 709",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 710",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 711",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 712",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 714",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 716",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 718",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 720",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 722",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 724",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 726",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 728",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 730",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 732",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 734",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 736",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 738",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 740",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 742",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 744",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 746",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 747",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 748",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 749",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 750",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 751",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 753",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 755",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 757",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 759",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 761",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 763",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 765",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 767",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 769",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 771",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 773",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 775",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 777",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 779",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 781",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 783",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 785",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 787",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 789",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 791",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 793",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 795",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 797",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 799",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 801",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 803",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 805",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 807",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 809",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 811",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 813",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 815",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 817",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 819",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 821",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 823",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 825",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 827",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 829",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 831",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 833",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 835",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 837",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 839",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 841",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 843",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 845",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 847",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 849",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 851",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 853",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 855",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 857",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 859",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 861",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 863",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 865",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 867",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 869",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 870",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 871",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 872",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 874",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 876",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 878",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 880",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 882",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 884",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 885",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 886",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 887",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 888",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 890",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 892",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 894",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 896",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 898",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 899",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 900",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 901",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 902",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 903",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 904",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 905",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 906",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 907",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 908",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 909",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 911",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 913",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 915",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 917",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 919",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 921",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 923",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 925",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 927",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 929",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 930",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 931",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 932",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 933",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 935",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 936",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 937",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 938",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 939",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 941",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 942",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 944",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 945",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 946",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 947",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 949",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 950",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 951",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 952",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 954",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 955",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 957",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 958",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 959",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 960",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 961",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 963",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 964",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 965",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 966",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 967",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 969",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 970",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 972",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 973",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 974",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 975",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 976",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 977",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 979",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 980",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 981",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 982",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 983",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 984",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 986",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 987",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 989",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 990",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 991",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 992",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 993",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 995",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 996",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 997",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 998",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 999",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1001",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1002",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1004",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1005",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1006",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1007",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1009",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1010",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1011",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1012",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1014",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1015",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1017",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1018",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1019",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1020",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1021",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1023",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1024",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1025",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1026",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1027",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1029",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1030",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1032",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1033",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1034",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1035",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1036",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1037",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1039",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1040",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1041",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1042",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1043",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1044",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1046",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1047",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1049",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1050",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1051",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1052",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1053",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1055",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1056",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1057",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1058",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1059",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1061",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1063",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1065",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1067",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1069",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1071",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1073",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1075",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1077",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1079",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1081",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1083",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1085",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1087",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1089",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1091",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1093",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1095",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1097",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1099",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1101",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1103",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1105",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1106",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1107",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1108",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1109",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1110",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1111",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1112",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1114",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1116",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1118",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1120",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1121",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1122",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1123",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1124",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1126",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1128",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1130",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1132",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1134",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1136",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1138",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1140",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1142",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1144",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1146",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1148",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1150",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1152",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1154",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1156",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1157",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1158",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1159",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1161",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1163",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1165",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1167",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1169",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1171",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1173",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1175",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1176",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1177",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1178",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1179",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1181",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1182",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1183",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1184",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1185",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1187",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1189",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1191",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1193",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1195",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1197",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1199",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1201",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1202",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1203",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1204",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1205",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1206",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1207",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1208",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1209",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1210",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1212",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1214",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1216",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1218",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1220",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1222",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1223",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1224",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1225",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1226",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1227",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1228",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1230",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1232",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1234",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1236",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1238",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1240",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1242",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1244",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1246",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1248",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1250",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1252",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1254",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1256",
+      "passed": true
+    },
+    {
+      "name": "historical signals/_evidence-series.md 1258",
+      "passed": true
+    },
+    {
+      "name": "published number 316.624841",
+      "passed": true
+    },
+    {
+      "name": "published number 301.023394",
+      "passed": true
+    },
+    {
+      "name": "published number 502.622326",
+      "passed": true
+    },
+    {
+      "name": "published number 527.049498",
+      "passed": true
+    },
+    {
+      "name": "published number 17,628.515088",
+      "passed": true
+    },
+    {
+      "name": "published number 62.5",
+      "passed": true
+    },
+    {
+      "name": "published number −0.044282",
+      "passed": true
+    },
+    {
+      "name": "BRIEF seven H2",
+      "passed": true
+    },
+    {
+      "name": "22 companies",
+      "passed": true
+    },
+    {
+      "name": "no complete companies",
+      "passed": true
+    },
+    {
+      "name": "full goal not overstated",
+      "passed": true
+    }
+  ]
+}

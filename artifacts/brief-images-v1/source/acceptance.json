@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-22",
+  "status": "passed",
+  "goal": "参考图样式的紧凑可读多图产业汇报第一版",
+  "reference": {
+    "attachment": "3d3cb1fa-b7ca-4aba-83d3-f427ad3d1ab2/image-1.png",
+    "sha256": "77291df94ed164915dd843ca1daa4100b3420667a5d1ced6691bb2c4e66fdbf8"
+  },
+  "style": {
+    "background": "#0e1827",
+    "cards": "三栏两行，彩色描边标题及验证框",
+    "font": "Arial / PingFang SC；视觉匹配，未声称识别原图字体",
+    "width": 1680,
+    "heightRange": [
+      1679,
+      2568
+    ]
+  },
+  "coverage": {
+    "editorial": 8,
+    "appendix": 14,
+    "registeredConstraints": 84,
+    "filed": 60,
+    "unfiledCandidates": 24,
+    "companyOccurrences": 393,
+    "mainReport": "BRIEF全部主题与8链/4时间线/5迁移，另含10-22三项研究与进度",
+    "allNamesMechanismsStagesConditionsAndCompaniesRendered": true
+  },
+  "visualReview": {
+    "contactSheets": [
+      "contact-01.png",
+      "contact-02.png",
+      "contact-03.png",
+      "contact-04.png"
+    ],
+    "originalsInspected": [
+      1,
+      6,
+      7,
+      8,
+      14,
+      18,
+      22
+    ],
+    "conclusion": "原尺寸中文清晰、层级与参考一致，未见裁切或重叠；长标题/15公司卡与候选标记均可读"
+  },
+  "browserChecks": {
+    "pages": 22,
+    "overflow": 0,
+    "cardClipping": 0,
+    "galleryNativeClick": "index.html -> images/01-panorama.png"
+  },
+  "protected": {
+    "researchAndSiteUnchangedAgainst": "a753a27",
+    "agentsSha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0"
+  },
+  "limits": [
+    "本轮编排没有重新联网取证，原日期保留",
+    "6个名称/代码组合市场标签有歧义，图卡显示上市地待核；原快照未覆盖",
+    "未添加网站菜单或重新跑无关网站测试；网站源文件未变"
+  ]
+}

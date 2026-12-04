@@ -1,0 +1,304 @@
+{
+  "status": "passed",
+  "verified_utc": "2026-11-02T00:14:08.770177+00:00",
+  "url": "http://172.16.22.239:4322/brief/slides/",
+  "scope": "2027 bottleneck research verdict, eight-slide publication, original deck preservation",
+  "checks": [
+    {
+      "check": "original research and historical artifacts preserved",
+      "passed": true,
+      "evidence": {
+        "baseline_files": 3205,
+        "changed": [
+          "docs/PHASE.md",
+          "handoff.md",
+          "site/src/lib/load.ts",
+          "site/src/pages/brief/slides.astro",
+          "site/tests/p16-pages.mjs"
+        ],
+        "allowed": [
+          "docs/PHASE.md",
+          "handoff.md",
+          "site/src/lib/load.ts",
+          "site/src/pages/brief/slides.astro",
+          "site/tests/p16-pages.mjs"
+        ]
+      }
+    },
+    {
+      "check": "fresh-source-manifest.json six source records",
+      "passed": true,
+      "evidence": 6
+    },
+    {
+      "check": "archived original asml-q3.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/asml-q3.txt"
+    },
+    {
+      "check": "archived original tsmc-q3.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/tsmc-q3.txt"
+    },
+    {
+      "check": "archived original samsung-q3.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/samsung-q3.txt"
+    },
+    {
+      "check": "archived original sk-q3.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/sk-q3.txt"
+    },
+    {
+      "check": "archived original pjm-large-load.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/pjm-large-load.txt"
+    },
+    {
+      "check": "archived original nvda-memory.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/nvda-memory.txt"
+    },
+    {
+      "check": "inherited-source-manifest.json six source records",
+      "passed": true,
+      "evidence": 6
+    },
+    {
+      "check": "archived original inherited-iea-report.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/inherited-iea-report.txt"
+    },
+    {
+      "check": "archived original inherited-gev-q3.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/inherited-gev-q3.txt"
+    },
+    {
+      "check": "archived original inherited-be-q3-sec.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/inherited-be-q3-sec.txt"
+    },
+    {
+      "check": "archived original inherited-cohr-capacity.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/inherited-cohr-capacity.txt"
+    },
+    {
+      "check": "archived original inherited-nvda-lite.txt",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/inherited-nvda-lite.txt"
+    },
+    {
+      "check": "archived original inherited-micron-q4-remarks.md",
+      "passed": true,
+      "evidence": "sources/archive/2026-11-02-bottleneck-verdict/inherited-micron-q4-remarks.md"
+    },
+    {
+      "check": "conditional verdict, counterevidence, investment boundary and prior diff",
+      "passed": true,
+      "evidence": "Manual review of sections 1–9; these markers only guard accidental omission, not source truth."
+    },
+    {
+      "check": "annual average ramp illustration",
+      "passed": true,
+      "evidence": "Hypothetical 100 baseline + 100 final-quarter linear ramp; not company production forecast."
+    },
+    {
+      "check": "LAN HTTP /brief/slides/",
+      "passed": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 736307
+      }
+    },
+    {
+      "check": "LAN equals built artifact /brief/slides/",
+      "passed": true,
+      "evidence": "e4fd4d6a002fb940297313559e406d8dbce0f4ce061f45e0b14ec19d54198231"
+    },
+    {
+      "check": "browser backend equals LAN /brief/slides/",
+      "passed": true,
+      "evidence": "same bytes on both service addresses"
+    },
+    {
+      "check": "LAN HTTP /reviews/2026-11-02-bottleneck-verdict/",
+      "passed": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 29239
+      }
+    },
+    {
+      "check": "LAN equals built artifact /reviews/2026-11-02-bottleneck-verdict/",
+      "passed": true,
+      "evidence": "9327126129eb5b17d01c229bc5537dae672eb44286de0e96e3c68ea342943668"
+    },
+    {
+      "check": "browser backend equals LAN /reviews/2026-11-02-bottleneck-verdict/",
+      "passed": true,
+      "evidence": "same bytes on both service addresses"
+    },
+    {
+      "check": "eight research pages plus all original ordered deep links",
+      "passed": true,
+      "evidence": {
+        "new": 93,
+        "original": 85,
+        "prefix": [
+          "verdict-2027",
+          "logic-2027",
+          "foundry-2027",
+          "memory-2027",
+          "power-2027",
+          "supply-2027",
+          "investment-2027",
+          "falsify-2027"
+        ]
+      }
+    },
+    {
+      "check": "84 original constraint IDs",
+      "passed": true,
+      "evidence": "84 original IDs + overview + 8 new = 93"
+    },
+    {
+      "check": "LAN HTTP /_astro/Base.Q_C5Z_nz.css",
+      "passed": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 42059
+      }
+    },
+    {
+      "check": "live asset matches build /_astro/Base.Q_C5Z_nz.css",
+      "passed": true,
+      "evidence": "/_astro/Base.Q_C5Z_nz.css"
+    },
+    {
+      "check": "LAN HTTP /_astro/slides.-JvGCard.css",
+      "passed": true,
+      "evidence": {
+        "status": 200,
+        "bytes": 17579
+      }
+    },
+    {
+      "check": "live asset matches build /_astro/slides.-JvGCard.css",
+      "passed": true,
+      "evidence": "/_astro/slides.-JvGCard.css"
+    },
+    {
+      "check": "unit test log",
+      "passed": true,
+      "evidence": {
+        "passed": 165,
+        "log": "tasks/results/bottleneck-2027-unit.log"
+      }
+    },
+    {
+      "check": "build test log",
+      "passed": true,
+      "evidence": {
+        "passed": 57,
+        "log": "tasks/results/bottleneck-2027-build.log"
+      }
+    },
+    {
+      "check": "eight mobile pages no horizontal overflow",
+      "passed": true,
+      "evidence": [
+        {
+          "bodyScroll": 367,
+          "check": "mobile-dark",
+          "id": "verdict-2027",
+          "scrollWidth": 433,
+          "slideWidth": 401.3541870117187,
+          "width": 433
+        },
+        {
+          "bodyScroll": 367,
+          "check": "mobile-dark",
+          "id": "logic-2027",
+          "scrollWidth": 433,
+          "slideWidth": 401.3541870117187,
+          "width": 433
+        },
+        {
+          "bodyScroll": 367,
+          "check": "mobile-dark",
+          "id": "foundry-2027",
+          "scrollWidth": 433,
+          "slideWidth": 401.3541870117187,
+          "width": 433
+        },
+        {
+          "bodyScroll": 367,
+          "check": "mobile-dark",
+          "id": "memory-2027",
+          "scrollWidth": 433,
+          "slideWidth": 401.3541870117187,
+          "width": 433
+        },
+        {
+          "bodyScroll": 367,
+          "check": "mobile-dark",
+          "id": "power-2027",
+          "scrollWidth": 433,
+          "slideWidth": 401.3541870117187,
+          "width": 433
+        },
+        {
+          "bodyScroll": 367,
+          "check": "mobile-dark",
+          "id": "supply-2027",
+          "scrollWidth": 433,
+          "slideWidth": 401.3541870117187,
+          "width": 433
+        },
+        {
+          "bodyScroll": 367,
+          "check": "mobile-dark",
+          "id": "investment-2027",
+          "scrollWidth": 433,
+          "slideWidth": 401.3541870117187,
+          "width": 433
+        },
+        {
+          "bodyScroll": 367,
+          "check": "mobile-dark",
+          "id": "falsify-2027",
+          "scrollWidth": 433,
+          "slideWidth": 401.3541870117187,
+          "width": 433
+        }
+      ]
+    },
+    {
+      "check": "browser opened new report through live search",
+      "passed": true,
+      "evidence": [
+        "8-page next navigation",
+        "research notes open/close",
+        "directory C11 search and old link",
+        "directory research return",
+        "theme switch both ways",
+        "full report from slide",
+        "live Pagefind query and click"
+      ]
+    },
+    {
+      "check": "desktop/mobile and both theme screenshots",
+      "passed": true,
+      "evidence": "Screenshots visually reviewed; browser used loopback, LAN independently verified above."
+    }
+  ],
+  "limitations": [
+    "No measured global shortage ranking or same-platform wait queue.",
+    "Company plans are not realized qualified output; no new complete equity valuation.",
+    "This delivery does not close the earlier five-item industrial evidence program.",
+    "Browser tested loopback of same service; LAN HTTP artifacts independently match byte for byte."
+  ]
+}

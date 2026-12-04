@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>AI产业链研究 · 图卡第一版</title><style>
+:root { color-scheme: dark; --bg:#0e1827; --panel:#132034; --dark:#0b1625; --head:#1b304a; --ink:#dce6f5; --muted:#afbed0; --rule:#2b4766; --blue:#4a98df; --green:#48bd79; --amber:#ecb02f; --orange:#ff7a4d; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif; -webkit-font-smoothing:antialiased; }
+a { color:inherit; text-decoration:none; }
+.sheet { width:1680px; padding:22px; }
+.top { border:2px solid var(--rule); border-radius:10px; background:#15253a; display:grid; grid-template-columns:1fr 160px; }
+.top-main { padding:19px 22px 17px; }
+h1 { font-size:38px; line-height:1.22; margin:0 0 13px; letter-spacing:.2px; }
+.sub { font-size:21px; color:var(--muted); line-height:1.45; }
+.folio { border-left:2px solid var(--rule); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; font-size:32px; font-weight:700; }
+.folio small {font-size:18px; font-weight:400; color:var(--muted);}
+.lead { padding:17px 3px 18px; font-size:24px; line-height:1.5; font-weight:600; }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
+.card { --accent:var(--blue); background:var(--panel); border:2px solid var(--rule); border-radius:10px; padding:12px; display:flex; flex-direction:column; min-width:0; }
+.card.green {--accent:var(--green)} .card.amber {--accent:var(--amber)} .card.orange {--accent:var(--orange)}
+.card h2 { margin:0 0 10px; border:2px solid var(--accent); background:var(--head); border-radius:7px; padding:11px 12px; font-size:27px; line-height:1.4; display:flex; gap:10px; align-items:flex-start; }
+.dot { background:var(--accent); border-radius:50%; width:20px; height:20px; flex:0 0 20px; margin-top:8px; }
+.summary,.status {background:var(--dark); border-radius:6px; padding:12px 13px; font-size:24px; line-height:1.55; margin-bottom:12px;}
+.rows { display:grid; gap:12px; margin:0 12px 16px; }
+.row {font-size:23px; line-height:1.55; }
+.row b {color:var(--muted); font-weight:700; margin-right:8px;}
+.callout { margin-top:auto; border:2px solid var(--accent); border-radius:7px; background:var(--dark); padding:12px 13px; font-size:23px; line-height:1.55; }
+.source { color:var(--muted); font-size:18px; line-height:1.45; margin:12px 2px 0; }
+.band { border:2px solid var(--rule); border-radius:10px; background:var(--panel); margin-top:16px; padding:16px 18px; }
+.band h3 {font-size:25px; margin:0 0 9px; color:var(--blue);}
+.band p {margin:0; font-size:23px; line-height:1.55;}
+.footer { padding:16px 3px 0; font-size:18px; line-height:1.5; color:var(--muted); display:grid; grid-template-columns:1fr auto; gap:20px; }
+.appendix .card h2 {font-size:25px; min-height:101px;}
+.appendix .status {font-size:21px; line-height:1.45;}
+.appendix .status strong {display:block; color:var(--accent); margin-bottom:5px;}
+.appendix .row {font-size:22px; line-height:1.5;}
+.appendix .rows {gap:12px; margin:0 9px 12px;}
+.companies {font-size:20px; line-height:1.55; padding:11px 12px; background:var(--dark); border-radius:6px; margin-bottom:14px; overflow-wrap:anywhere;}
+.companies b {color:var(--muted); display:block; margin-bottom:4px;}
+.company {display:inline;}
+.appendix .callout {font-size:21px; line-height:1.5;}
+.appendix .callout .reverse {margin-top:10px; border-top:1px solid var(--rule); padding-top:10px;}
+.appendix .callout b {color:var(--accent);}
+.appendix .source {font-size:17px;}
+@media print { @page{size:1680px 2240px;margin:0} body{-webkit-print-color-adjust:exact;print-color-adjust:exact;} }
+body{padding:25px;max-width:1400px;margin:auto}h1{margin:20px 0}.gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:20px}.gallery a{border:1px solid #2b4766;padding:10px;border-radius:8px}.gallery img{width:100%;height:430px;object-fit:contain;object-position:top}p{line-height:1.7;color:#afbed0}</style><h1>AI产业链研究 · 图卡第一版</h1><p>22张原尺寸PNG。01—08：全景、机制、迁移与最新研究；09—22：全部84项速查。点击图片查看原图。参考样式：深蓝底、无衬线字体、彩色描边卡片。编排日不替代原始数据日期。</p><div class="gallery"><a href="images/01-panorama.png"><img src="images/01-panorama.png" loading="lazy" alt="AI产业链全景 · 先看系统能否交付"><p>01 · AI产业链全景 · 先看系统能否交付</p></a><a href="images/02-compute-manufacturing.png"><img src="images/02-compute-manufacturing.png" loading="lazy" alt="技术供给 · 计算、存储与制造如何衔接"><p>02 · 技术供给 · 计算、存储与制造如何衔接</p></a><a href="images/03-network-delivery.png"><img src="images/03-network-delivery.png" loading="lazy" alt="交付链条 · 光、电、散热与付款"><p>03 · 交付链条 · 光、电、散热与付款</p></a><a href="images/04-clocks-scenarios.png"><img src="images/04-clocks-scenarios.png" loading="lazy" alt="轮动节奏 · 四条时间线分别判断"><p>04 · 轮动节奏 · 四条时间线分别判断</p></a><a href="images/05-conditional-migration.png"><img src="images/05-conditional-migration.png" loading="lazy" alt="卡点迁移 · 五条有条件的路径"><p>05 · 卡点迁移 · 五条有条件的路径</p></a><a href="images/06-childress-baseline.png"><img src="images/06-childress-baseline.png" loading="lazy" alt="首组基线 · Childress—微软四批次"><p>06 · 首组基线 · Childress—微软四批次</p></a><a href="images/07-new-research.png"><img src="images/07-new-research.png" loading="lazy" alt="最新研究 · 前道过程控制与超纯过滤"><p>07 · 最新研究 · 前道过程控制与超纯过滤</p></a><a href="images/08-progress-next.png"><img src="images/08-progress-next.png" loading="lazy" alt="研究进展 · 已交付什么、下一步补什么"><p>08 · 研究进展 · 已交付什么、下一步补什么</p></a><a href="images/09-constraints-01.png"><img src="images/09-constraints-01.png" loading="lazy" alt="卡点速查 01 · 算力芯片 / 存储"><p>09 · 卡点速查 01 · 算力芯片 / 存储</p></a><a href="images/10-constraints-02.png"><img src="images/10-constraints-02.png" loading="lazy" alt="卡点速查 02 · 存储"><p>10 · 卡点速查 02 · 存储</p></a><a href="images/11-constraints-03.png"><img src="images/11-constraints-03.png" loading="lazy" alt="卡点速查 03 · 先进制程与封装 / 半导体设备与材料"><p>11 · 卡点速查 03 · 先进制程与封装 / 半导体设备与材料</p></a><a href="images/12-constraints-04.png"><img src="images/12-constraints-04.png" loading="lazy" alt="卡点速查 04 · 半导体设备与材料"><p>12 · 卡点速查 04 · 半导体设备与材料</p></a><a href="images/13-constraints-05.png"><img src="images/13-constraints-05.png" loading="lazy" alt="卡点速查 05 · 半导体设备与材料"><p>13 · 卡点速查 05 · 半导体设备与材料</p></a><a href="images/14-constraints-06.png"><img src="images/14-constraints-06.png" loading="lazy" alt="卡点速查 06 · 半导体设备与材料 / 互联与网络"><p>14 · 卡点速查 06 · 半导体设备与材料 / 互联与网络</p></a><a href="images/15-constraints-07.png"><img src="images/15-constraints-07.png" loading="lazy" alt="卡点速查 07 · 互联与网络"><p>15 · 卡点速查 07 · 互联与网络</p></a><a href="images/16-constraints-08.png"><img src="images/16-constraints-08.png" loading="lazy" alt="卡点速查 08 · 互联与网络 / 服务器与整机"><p>16 · 卡点速查 08 · 互联与网络 / 服务器与整机</p></a><a href="images/17-constraints-09.png"><img src="images/17-constraints-09.png" loading="lazy" alt="卡点速查 09 · 服务器与整机 / 电力"><p>17 · 卡点速查 09 · 服务器与整机 / 电力</p></a><a href="images/18-constraints-10.png"><img src="images/18-constraints-10.png" loading="lazy" alt="卡点速查 10 · 电力 / 散热与数据中心基础设施"><p>18 · 卡点速查 10 · 电力 / 散热与数据中心基础设施</p></a><a href="images/19-constraints-11.png"><img src="images/19-constraints-11.png" loading="lazy" alt="卡点速查 11 · 散热与数据中心基础设施 / 数据中心建设与运营"><p>19 · 卡点速查 11 · 散热与数据中心基础设施 / 数据中心建设与运营</p></a><a href="images/20-constraints-12.png"><img src="images/20-constraints-12.png" loading="lazy" alt="卡点速查 12 · 数据中心建设与运营 / EDA 与 IP"><p>20 · 卡点速查 12 · 数据中心建设与运营 / EDA 与 IP</p></a><a href="images/21-constraints-13.png"><img src="images/21-constraints-13.png" loading="lazy" alt="卡点速查 13 · EDA 与 IP / 中国国产替代链（背景，政策型）"><p>21 · 卡点速查 13 · EDA 与 IP / 中国国产替代链（背景，政策型）</p></a><a href="images/22-constraints-14.png"><img src="images/22-constraints-14.png" loading="lazy" alt="卡点速查 14 · 中国国产替代链（背景，政策型） / 具身智能延伸链（观察）"><p>22 · 卡点速查 14 · 中国国产替代链（背景，政策型） / 具身智能延伸链（观察）</p></a></div></html>

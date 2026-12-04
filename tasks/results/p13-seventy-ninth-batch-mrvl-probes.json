@@ -1,0 +1,79 @@
+{
+  "asOf": "2026-10-16",
+  "probes": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/FilingSummary.xml",
+      "path": "/tmp/ai-chain-p13-20261015/batch79-q2-summary.txt",
+      "sha256": "bf7f9a9962d2d29fe14259f74b31c8265cfd9d3cb906243642e4fd1796699fa2",
+      "result": "报告目录，指向业务合并/商誉/股份支付明细；目录不算付款证据",
+      "accessDate": "2026-10-16",
+      "nature": "监管申报同一发行人，不额外算独立来源"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/R40.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch79-R40.txt",
+      "sha256": "e86f2c48997cb360dee97c2b6bacadd5c4541bdad0dfd6a53b117225b198fbfa",
+      "result": "业务合并叙述明细，未取得更精确分交易实付款",
+      "accessDate": "2026-10-16",
+      "nature": "监管申报同一发行人，不额外算独立来源"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/R41.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch79-R41.txt",
+      "sha256": "5ffcfd01208ab4a2242d2364312cd6d2828a9e664c7d540ff0e612f0e1277596",
+      "result": "购买对价明细；不能将通用标签当作3.7的现金支付性质",
+      "accessDate": "2026-10-16",
+      "nature": "监管申报同一发行人，不额外算独立来源"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/R43.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch79-R43.txt",
+      "sha256": "9139e6b19333661e6b8d0644608600272acde58da17563843eb3d62e22b7c8bf",
+      "result": "商誉叙述明细，约2.8b不是另一笔收购的明确现金对价",
+      "accessDate": "2026-10-16",
+      "nature": "监管申报同一发行人，不额外算独立来源"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/R59.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch79-R59.txt",
+      "sha256": "fbe37027a0c35850a8f48aafb3de8b68fd17a233d7bf176ccafa09d9f1f4e86e",
+      "result": "Celestial替换股权激励；不能当作现金付款",
+      "accessDate": "2026-10-16",
+      "nature": "监管申报同一发行人，不额外算独立来源"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/R60.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch79-R60.txt",
+      "sha256": "844cecbd86e4cfd825a5de841916dc1511f29b79e7ce0d0a6d552787c0d5c6ee",
+      "result": "XConn替换股权激励；不能当作现金付款",
+      "accessDate": "2026-10-16",
+      "nature": "监管申报同一发行人，不额外算独立来源"
+    },
+    {
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-032861/d45933d8ka.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch79-celestial-close.txt",
+      "sha256": "9fe58d521d7d9ffaa281105fdf0ff609ddae5bd30419f504148c03ecba279085",
+      "result": "2026-02-02交割8-K/A只补股数，未补现金调节",
+      "accessDate": "2026-10-16",
+      "nature": "监管申报同一发行人，不额外算独立来源"
+    }
+  ],
+  "webOnlyChecks": [
+    {
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-147640/d143900d424b2.htm",
+      "publicationDate": "2026-04-08",
+      "result": "融资用途及引述披露，正文未取得收购分交易结算调节；未保存全文，不作关键数字依据"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526040202/d55169d8k.htm",
+      "publicationDate": "2026-02-06",
+      "result": "证券发行法律意见附件，非XConn交割报告，排除该线索"
+    }
+  ],
+  "rejectedIncompleteDownload": "/tmp/ai-chain-p13-20261015/batch79-q1-full.html",
+  "originalGapUSDmillion": "22.5",
+  "gapClosed": false,
+  "nextAction": "分交易现金、保留款结算或明确调节附注；不再仅重复读取这些相同细表",
+  "limitation": "本次覆盖的附件未取得明细，不证明所有公开资料均未披露；不把其他不重大收购自动视为差额答案",
+  "goalComplete": false
+}

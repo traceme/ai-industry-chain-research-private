@@ -1,0 +1,102 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "ad6c6dc0feae17b09418a175eb79db077183542402998538235827db9cfb1eef"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "1021029a0c0f515afcfa83f4bc8891d43f904d6f0a8ef50846a3fe3456471742"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十五批更新",
+      "termFound": true,
+      "sha256": "b8be4de2ec133dffa166963d6aadae4855154196d8ba8c45b4884adc2215a0c2"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "830d7296c164883ada9cce3a6933e14a4b125566f83a68a46b2dca21c160ee67"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "d91893587a4c49c5817cc2a8646749303cf7d3f9d4458763bb8987d91937de0d"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计85行",
+      "termFound": true,
+      "sha256": "dee5cb0ea432a7e72fb8309f45d66e25695a2e50c04f0c172ae227a010b194b1"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "LPKF订单用途与利润边界",
+      "termFound": true,
+      "sha256": "de4ae94ab18120b866641541a80560889d4fdf9cbc92dadf33175bd15c5a81e4"
+    },
+    {
+      "route": "/c/C19/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Aehr订单与积压的三期对照",
+      "termFound": true,
+      "sha256": "cac68b5fb03a0ab3b201f3674cac72686a9850fc3bf6c5b5371d98d3171a2546"
+    },
+    {
+      "route": "/c/C24/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "替代膜材的型号与客户证据",
+      "termFound": true,
+      "sha256": "2c2fa22c83c13e394719d618e19f5b4d8d35aadc61c1f4e13e485d5a5e089bf3"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C14",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

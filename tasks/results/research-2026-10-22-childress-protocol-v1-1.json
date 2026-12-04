@@ -1,0 +1,91 @@
+{
+  "id": "MH02-CH01",
+  "version": "v1.1",
+  "registeredAtUtc": "2026-10-22T02:03:42Z",
+  "parent": "MH02",
+  "baselineCommit": "9c6b38c0d3ac53bfb0c468e0afc500b50c54a13b",
+  "siteKey": "childress",
+  "supplier": {
+    "name": "IREN",
+    "ticker": "IREN",
+    "market": "Nasdaq"
+  },
+  "customer": {
+    "name": "Microsoft",
+    "ticker": "MSFT",
+    "market": "Nasdaq"
+  },
+  "tranches": [
+    "H1",
+    "H2",
+    "H3",
+    "H4"
+  ],
+  "metric": "issuer_reported_customer_accepted_it_mw",
+  "baseline": {
+    "reportedLowerBound": 50,
+    "unit": "IT MW",
+    "reportedOn": "2026-08-13",
+    "eventDatePrecision": "2026-08",
+    "exactCurrentTotal": null,
+    "actualSuccessfulTasks": null,
+    "paidGpuHours": null,
+    "trancheCashReceipts": null,
+    "independentCustomerAcceptanceDocument": false
+  },
+  "capacityPerTranche": 50,
+  "contractTotalItMw": 200,
+  "acceptanceStates": {
+    "H1": "issuer_reports_accepted",
+    "H2": null,
+    "H3": null,
+    "H4": null
+  },
+  "deliveryTest": {
+    "id": "E1",
+    "state": "observing_not_due",
+    "windowStart": "2026-10-22",
+    "windowEndLocal": "2026-12-31T23:59:59 America/Chicago",
+    "thresholdItMw": 200,
+    "dataCutoffLocal": "2027-01-31T23:59:59 Asia/Shanghai",
+    "support": "正式原件明确四批均在截止前获微软接受",
+    "reject": "明确同口径证据表明至少一批截止时未接受或实际接受晚于截止",
+    "inconclusive": "覆盖不足、日期或接受定义未知、对象变化不可比",
+    "preRegistrationKnownEventsAreExcluded": true
+  },
+  "migrationTest": {
+    "id": "M1",
+    "state": "conditional_not_scoreable",
+    "requires": [
+      "同批设备就绪实际日",
+      "同批未完站址/调试接口及时间",
+      "接受延后原因可归因",
+      "需求/资金仍有效",
+      "独立主体交叉原件"
+    ],
+    "deliveryTestPassImpliesMigration": false,
+    "rejectionClarification": "单独放松一项无产出提升，只有其余必要接口已满足且同条件测量可比时才可否定该接口的边际约束；共同绑定或无法排除其他约束时为不可判定"
+  },
+  "effectiveTaskTest": {
+    "id": "Q1",
+    "state": "no_measured_baseline"
+  },
+  "supplierEvidenceIndependentCount": 1,
+  "sourceUrls": [
+    "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-delivers-horizon-1-microsoft-and-achieves-nvidia-exemplar",
+    "https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-fy26-results",
+    "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm"
+  ],
+  "sourceAccessDate": "2026-10-22",
+  "disclosureGaps": [
+    "公司新闻目录读取受限，定向检索不是排他证明",
+    "未取得微软独立接受原件、成功任务或同批回款",
+    "宽限为跨批区间，未填统一法律到期日"
+  ],
+  "stageChanges": [],
+  "newConstraintIds": [],
+  "valuationUpdated": false,
+  "amendedAtUtc": "2026-10-22T02:12:46Z",
+  "previousVersion": "tasks/results/research-2026-10-22-childress-protocol-v1.json",
+  "amendmentReason": "明确共同绑定的排除条件；未读取新的批次结果，不改E1、基线或窗口"
+}

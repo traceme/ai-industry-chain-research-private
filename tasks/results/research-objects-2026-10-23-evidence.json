@@ -1,0 +1,120 @@
+{
+  "checkedAt": "2026-10-23",
+  "baselineCommit": "adedb53",
+  "newConstraintIds": [],
+  "childress": {
+    "protocol": "tasks/results/research-2026-10-22-childress-protocol-v1.json",
+    "protocolSha256": "658ec09376bbb940f37e9b978149ce0dea43fbf829fa4cca53c68b75bfe7b9c4",
+    "reportedAcceptedLowerBoundItMW": 50,
+    "newAcceptanceObtained": false,
+    "preciseCurrentAcceptedItMW": null,
+    "nextDisclosure": "2026-11-05",
+    "callTime": "2026-11-06T06:00:00+08:00",
+    "calendarSource": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-release-q1-fy27-results-november-5-2026",
+    "E1": "observing original window",
+    "M1": "not scorable",
+    "Q1": "no baseline",
+    "batches": [
+      {
+        "id": "H1",
+        "contractItMW": 50,
+        "preciseAcceptanceDate": null,
+        "reportedAcceptedItMW": 50,
+        "equipmentReadyDate": null,
+        "interfaceCompleteDate": null,
+        "successfulTasks": null,
+        "paidGpuHours": null,
+        "cashReceived": null
+      },
+      {
+        "id": "H2",
+        "contractItMW": 50,
+        "preciseAcceptanceDate": null,
+        "reportedAcceptedItMW": null,
+        "equipmentReadyDate": null,
+        "interfaceCompleteDate": null,
+        "successfulTasks": null,
+        "paidGpuHours": null,
+        "cashReceived": null
+      },
+      {
+        "id": "H3",
+        "contractItMW": 50,
+        "preciseAcceptanceDate": null,
+        "reportedAcceptedItMW": null,
+        "equipmentReadyDate": null,
+        "interfaceCompleteDate": null,
+        "successfulTasks": null,
+        "paidGpuHours": null,
+        "cashReceived": null
+      },
+      {
+        "id": "H4",
+        "contractItMW": 50,
+        "preciseAcceptanceDate": null,
+        "reportedAcceptedItMW": null,
+        "equipmentReadyDate": null,
+        "interfaceCompleteDate": null,
+        "successfulTasks": null,
+        "paidGpuHours": null,
+        "cashReceived": null
+      }
+    ]
+  },
+  "processControl": {
+    "model": "ASML YieldStar 1390",
+    "operation": "post-etch in-device overlay",
+    "namedFab": null,
+    "node": null,
+    "configuration": null,
+    "qualifiedOutputBaseline": null,
+    "netPrice": null,
+    "renewalRate": null,
+    "qualifiedSubstitute": null,
+    "shipmentClaims": [
+      {
+        "period": "2024",
+        "type": "early-access",
+        "source": "https://ourbrand.asml.com/m/5f0bf644f7e26c9a/original/2024-Strategic-report-section.pdf",
+        "page": 25
+      },
+      {
+        "period": "2025",
+        "type": "first customer shipment, qualification not established",
+        "source": "https://ourbrand.asml.com/m/1a5a2a9d0491701c/original/2026_01_28-Presentation-ASML-Press-Conference-Q4FY2025_FINAL.pdf",
+        "page": 18
+      }
+    ],
+    "versionRelation": "unresolved, not a repurchase series",
+    "sourcesIndependent": false
+  },
+  "filtration": {
+    "productGrade": "Torrento X 7 nm retention rating",
+    "chemistry": "sulfuric acid / hydrogen peroxide (SPM)",
+    "proposedUsePoint": "wafer wet clean point of use; actual placement unknown",
+    "sku": null,
+    "namedFab": null,
+    "temperature": null,
+    "flow": null,
+    "lifetime": null,
+    "netPrice": null,
+    "qualifiedOutputBaseline": null,
+    "qualifiedSecondSource": null,
+    "competingUseCase": "Pall UltiKleen SPM / G2 SPM KC; ratings and qualification not equivalent",
+    "originalProductNotice": "https://www.entegris.com/content/dam/web/about-us/news/documents/single-ultraclean-filtration-071217.pdf",
+    "noticeDate": "2017-07-12"
+  },
+  "cacheHashes": {
+    "irenpress.txt": "fd7cf5e8dbf07f882a9545e06a50d620dcbcbd810a52ad89d311744719dd3a77",
+    "yieldstar1390.txt": "05f67e837e3962a13459ea3220038164769235070b824feeff5eafa7327c0a04",
+    "irenfy26.txt": "bca7a0301f5465f3971c99d984efd1edc1ae0c1df61c63a63e181c32c4059cc2",
+    "pallspm.txt": "19adb5af0fc0088d1f2a5699e81adc10c656fbb0f380cde05a6b42a3e9f44d0f",
+    "asml2024.pdf": "b191ddad3b05af84add482d081e448083916efdcdd98840b9697d78301623725"
+  },
+  "limitations": [
+    "BESI Q3 actuals not obtained",
+    "new product cards do not establish qualified customer samples",
+    "no new migration result",
+    "not a new full 307-row scan"
+  ]
+}

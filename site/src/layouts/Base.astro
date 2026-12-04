@@ -1,0 +1,86 @@
+---
+import '../styles/global.css';
+import '../styles/decision.css';
+import '../styles/research.css';
+import '../styles/guide.css';
+interface Props { title: string; active?: string; description?: string; wide?: boolean; indexable?: boolean }
+const { title, active = '', description = '从产业链全景到卡点档案，追踪供给约束、经济租与缓解路径。', wide = false, indexable = true } = Astro.props;
+const nav = [ ['/', '全局判断'], ['/compare/', '机会比较'], ['/changes/', '变化追踪'], ['/evidence/', '证据下钻'], ['/search/', '搜索'] ];
+const primaryActive = active === '/search/' ? '/search/' : ['/', '/compare/', '/changes/', '/evidence/'].includes(active) ? active : (['/targets/'].includes(active) ? '/compare/' : ['/rotation/', '/timeline/', '/panel/'].includes(active) ? '/changes/' : '/evidence/');
+const mobileNav = nav.filter(([href]) => ['/', '/compare/', '/changes/', '/evidence/', '/search/'].includes(href));
+---
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content={description} />
+    <meta name="color-scheme" content="light dark" />
+    <title>{title} · AI 产业链研究</title>
+    <script is:inline>
+      try {
+        const saved = localStorage.getItem('kb-theme');
+        if (saved === 'light' || saved === 'dark') document.documentElement.dataset.theme = saved;
+      } catch { /* System preference remains available when storage is disabled. */ }
+    </script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main">跳到正文</a>
+    <header class="masthead" data-pagefind-ignore>
+      <div class="masthead-inner">
+        <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">◈</span> AI 产业链研究 <small>机制 · 现金 · 预期</small></a>
+        <nav class="desktop-nav" aria-label="四个研究入口">
+          {nav.filter(([href]) => href !== '/search/').map(([href, label]) => <a href={href} aria-current={primaryActive === href ? 'page' : undefined}>{label}</a>)}
+        </nav>
+        <a class="desktop-search" href="/search/" aria-current={active === "/search/" ? "page" : undefined}>搜索</a>
+        <a class="mobile-search" href="/search/">搜索</a>
+        <button id="theme-toggle" class="theme-toggle" type="button" aria-label="切换深色模式" aria-pressed="false">◐ <span>主题</span></button>
+      </div>
+    </header>
+    <main id="main" class:list={['wrap', { wide }]} data-pagefind-body={indexable ? '' : undefined}>
+      <slot />
+    </main>
+    <footer class="footer" data-pagefind-ignore>
+      <span>AI 产业链卡点研究 · 公开信息研究</span>
+      <span><a href="/framework/">研究方法</a> · <a href="/evidence/">资料目录</a> · <a href="/progress/">研究进展</a></span>
+    </footer>
+    <nav class="tabbar" aria-label="移动导航" data-pagefind-ignore>
+      {mobileNav.map(([href, label]) => <a href={href} aria-current={primaryActive === href ? 'page' : undefined}>{label}</a>)}
+    </nav>
+    <script is:inline>
+      // Direct links into folded material remain usable.
+      (() => {
+        const reveal = () => {
+          let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+          let target = document.getElementById(id); const anchor = target;
+          let unfolded = false;
+          while (target) {
+            if (target instanceof HTMLDetailsElement && !target.open) { target.open = true; unfolded = true; }
+            target = target.parentElement;
+          }
+          if (unfolded) requestAnimationFrame(() => anchor?.scrollIntoView());
+        };
+        addEventListener('hashchange', reveal); reveal();
+      })();
+    </script>
+    <script is:inline>
+      (() => {
+        const button = document.getElementById('theme-toggle');
+        const system = matchMedia('(prefers-color-scheme: dark)');
+        const isDark = () => document.documentElement.dataset.theme ? document.documentElement.dataset.theme === 'dark' : system.matches;
+        const update = () => {
+          button.setAttribute('aria-pressed', String(isDark()));
+          button.setAttribute('aria-label', isDark() ? '切换浅色模式' : '切换深色模式');
+        };
+        button.addEventListener('click', () => {
+          const theme = isDark() ? 'light' : 'dark';
+          document.documentElement.dataset.theme = theme;
+          try { localStorage.setItem('kb-theme', theme); } catch { /* Switching still works in this tab. */ }
+          update();
+        });
+        system.addEventListener('change', update);
+        update();
+      })();
+    </script>
+  </body>
+</html>

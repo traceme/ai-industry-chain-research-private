@@ -1,0 +1,109 @@
+Title: The Future of AI Infrastructure: Why Ethernet and Optical Connectivity Are Redefining Scale-Up Networks | Asad Khamisy, Senior Vice President and General Manager, Core Switching Group
+URL: https://www.broadcom.com/company/news/articles/ai-infrastructure/the-future-of-ai-infrastructure-why-ethernet-and-optical-connectivity-are-redefining-scale-up-networks
+Published: 2026-10-08T00:00:00.000Z
+Author: Asad Khamisy Senior Vice President, General Manager, Core Switching Group
+Highlights:
+#### Ethernet at Every Scale
+
+Ethernet is already the industry standard for scale-out and scale-across networking. The open question has been scale-up, where proprietary interconnects have held on. I believe that the last stronghold is giving way. Tightly coupled AI workloads need low latency, lossless operation and efficient handling of small messages. Open Ethernet can deliver all three, so there's no longer a reason to accept the tradeoffs of a closed approach.
+
+This isn't a future promise. Broadcom Tomahawk Ultra is shipping in production volumes today. It offers 51.2 Tbps of bandwidth, 800 Gb/s per logical port and latency under 250 nanoseconds. Broadcom’s comprehensive portfolio consisting of Tomahawk, Tomahawk Ultra and Jericho product families supports scale-up, scale-out and scale-across on one Ethernet operating model, with a multi-vendor ecosystem behind it.
+
+Open standards are what make this last:
+
+- SUE-T (Scale-Up Ethernet Transport) targets efficient memory fabric models and designs the transport together with the compute architecture.
+- ESUN (Ethernet for Scale-Up Networking) delivers highly reliable, lossless Ethernet with efficient multi-hop topologies. Its v1.0 specification was published in early 2026, and its founding members are driving industry alignment.
+
+...
+
+The results are already visible in the market today. Today, more than five hyperscalers run Ethernet scale-up in production, and more than 10 partners are building racks based on scale-up Ethernet. Multiple racks built on both custom and merchant XPUs are expected to be in production in the next six months.
+
+---
+
+Title: OCP Global Summit 2026: Broadcom Open Ethernet for AI | Broadcom Newsroom
+URL: https://www.broadcom.com/company/news/articles/ai-infrastructure/ocp-global-summit-2026-broadcom-advances-open-ethernet-scalable-ai
+Published: 2026-10-29T00:00:00.000Z
+Author: Asad Khamisy Senior Vice President, General Manager, Core Switching Group
+Highlights:
+October 29, 2026 6 min read
+
+# 2026 OCP Global Summit: Broadcom Advances Open Ethernet for Scalable AI Infrastructure
+
+## Asad Khamisy
+
+### Senior Vice President and General Manager, Core Switching Group
+
+With Ethernet scale-up already in production at more than five hyperscalers, the industry is building one fabric for scale-up, scale-across, and scale-out AI networks
+
+The record-breaking 2026 Open Compute Project (OCP) Global Summit drew 15,000 attendees, with 3,000 more waitlisted, and made one point unmistakeable: open Ethernet, advanced optics and integrated system design are coming together to make AI infrastructure scalable from the chip to the grid. Broadcom was everywhere at the sold-out show, from my keynote to my colleagues participating in more than 20 technical sessions while more than 15 partners demonstrated Broadcom innovations, including Tomahawk ® 6, Tomahawk Ultra, and Jericho 4 Ethernet switches, the Thor Ultra 800G and Thor 2 400G AI Ethernet NICs, and Broadcom's third-generation TH6-Davisson Co-Packaged Optics (CPO).
+
+...
+
+In my keynote, “Scaling AI Infrastructure Through Open Innovation,” I set out to answer the question I hear across the industry: what should the scale-up network for AI look like? My definitive answer is Ethernet. It can provide one operational model for scale-up, scale-out, and scale-across networking.
+
+We started talking about Ethernet for scale-up just two years ago. Look where we are today: more than five hyperscalers run it in production and more than 10 Broadcom partners are building Ethernet-based scale-up systems, all enabled by volume-production silicon.
+
+...
+
+In “SUE-T: An Ethernet Transport for Scale-Up Networking,” Broadcom vice president, Karen Schramm explained how SUE-T ... Built on Ultra Ethernet Transport, it separates the information that tells a packet what to do from the mechanisms that make sure it arrives, so chip designers can prioritize either simpler hardware or more efficient use of the link. Because packets are delivered in order and lost packets are resent from the point of loss, the design avoids complex tracking and keeps chips small, even at 800G speeds. For XPU vendors, the payoff is an interoperable Ethernet standard in place of proprietary interconnects, one that supports hybrid networks, storage, and communication between different types of accelerators.
+
+...
+
+The 2026 OCP Global Summit underscored that scaling AI infrastructure now depends on open collaboration across the entire system. With initiatives like ESUN and SUE-T, and the move from legacy optics to OCI, the industry is well-positioned to meet the growing demands of AI clusters across scale-up, scale-across, and scale-out networks. Broadcom's technical innovations and industry leadership supporting an open Ethernet ecosystem are driving forces behind this progress. The OCP Global Summit moves to San Francisco's Moscone Center next year, October 4–7, 2027. See you there!
+
+---
+
+Title: Broadcom Redefines AI Infrastructure with Industry-Leading Networking Innovations at 2026 OCP Global Summit | Broadcom Inc.
+URL: https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking
+Published: 2026-10-08T16:00:16.000Z
+Author: N/A
+Highlights:
+### Company to Highlight OCP Rack-Based Innovations Enabling Scale-Up, Scale-Out, and Scale-Across Networks Across AI Clusters
+
+PALO ALTO, Calif., Oct. 08, 2026 (GLOBE NEWSWIRE) -- Broadcom Inc. (NASDAQ: AVGO), a global technology leader that designs, develops, and supplies semiconductor and infrastructure software solutions, today announced it is set to present its latest innovations in scale-up, scale-out, and scale-across AI networking at the 2026 Open Compute Project (OCP) Global Summit. Running from October 12–15 in San Jose, Broadcom will feature Ethernet switches, NICs, PCIe components and integrated optics to power Open Rack Version 3 (ORV3) solutions for scaling AI infrastructure.
+
+Featured innovations include Tomahawk ® 6, Tomahawk Ultra, and Jericho 4 Ethernet switches, the Thor Ultra 800G and Thor 2 400G AI Ethernet NICs, and Broadcom's third-generation TH6-Davisson Co-Packaged Optics (CPO) — a portfolio built to meet the exponential bandwidth demands of frontier AI models as they grow in scale and complexity.
+
+...
+
+At this year’s summit, Asad Khamisy, Ph. D., senior vice president and general manager, Broadcom’s Core Switching Group, will deliver a keynote titled “Scaling AI Infrastructure Through Open Innovation” on Monday, October 12, 2026, at 5:30 p.m. Pacific Time in the South Hall of the San Jose Convention Center (SJCC). His presentation will present Broadcom’s vision for scaling AI infrastructure, highlighting breakthroughs in open networking, optical interconnects, and modular rack designs for clusters of over 100,000 accelerators. Khamisy will also address challenges in building switch hardware for AI networks and share innovations that deliver greater bandwidth, reliability, and efficiency for distributed AI computing. To learn more about Khamisy’s upcoming keynote, click here to read his blog, "The Future of AI Infrastructure: Why Ethernet and Optical Connectivity Are Redefining Scale-up Networks."
+
+...
+
+- 224G AECs for AI Data Centers: Extending Reach, Enhancing Telemetry, and Redefining Copper Connectivity, Rajesh Annapillai, Broadcom, and Clay Miller, Molex, Monday October 12, 12:00pm-12:20pm | SJCC - Concourse Level - 210AE.
+- Designing the Next AI Fabric: When Compute Meets Optics, Manish Mehta, Broadcom, Tareq Bustami, Celestica, and Binbin Guan, OpenAI, Monday, October 12, 1:15pm-1:35pm | SJCC - Concourse Level - 210CG.
+- Current Activities in the Open Cluster Designs for AI Strategic Initiative, Lowell Lamb, Broadcom, and Loren Staley, Celestica, Tuesday, October 13, 1:25pm-1:40pm | SJCC - Concourse Level - 220B.
+- Using SPDM for PLDM Firmware Updates: Authorization Policy and Measurement Manifest Capabilities, Brett Henning, Broadcom, Patrick Caporale, Lenovo, and Scott Phuong, Microsoft, Tuesday, October 13,4:00pm-4:20pm| SJCC - Lower Level - LL21BC.
+
+...
+
+- Standards and Future Technologies (OCP Special Focus: Photonics), Rajiv Pancholy, Broadcom, Nathan Tracy, TE Connectivity, Rang-Chen Yu, TeraHop, Andy Bechtolsheim, Arista Networks, Vlad Kozlov, Lightcounting (Moderator), Wednesday, October 14, 4:40pm-5:00pm| SJCC - Concourse Level - 210AE.
+- Deep Buffers: The Essential Foundation for Scalable AI Training and Inference Infrastructure, Golan Schuzkin, Broadcom, and Hugh Holbrook, Arista Networks, Thursday, October 15, 12:30pm-12:45pm| SJCC - Concourse Level - 210AE.
+- Precision Time for AI Infrastructure: Deploying PTP Boundary Clocks at Scale, Bhaskar Chinni, Broadcom, and Vikram Chandra, Nokia, Thursday, October 15, 12:50pm-1:05pm | SJCC - Lower Level - LL21BC. 
+
+At OCP, Broadcom will partner with 15 plus companies to showcase its latest solutions across the show floor, underscoring its leadership in shaping the future of AI infrastructure. Key partner demos on the show floor include:
+
+- Accton/Edgecore Networks will feature Tomahawk 6 demos, Expo Hall 3, Booth D1.
+- Alpha Networks will showcase live demos with their Tomahawk 6 liquid cooled solution, Expo Hall 3, Booth D9.
+- Celestica will display Tomahawk 6-Davisson 102.4T CPO and Tomahawk 6 demos, Expo Hall 2, Booth C2.
+- Delta Electronics will showcase Tomahawk 6-Davisson 102.4T CPO, Expo Hall 3, Booth D5.
+- Micas Networks will showcase Tomahawk 6-Davisson 102.4T CPO, Expo Hall 3, Booth E5.
+
+---
+
+Title: Broadcom Q3 Results: CEO Tan Forecasts Surging AI Infrastructure Buildout
+URL: https://www.crn.com/news/ai/2026/broadcom-q3-ceo-tan-forecasts-surging-ai-infrastructure-buildout
+Published: N/A
+Author: Wade Tyler Millward
+Highlights:
+## AI Networking, Switching Chip Growth
+
+Tan called Broadcom “the leader in AI networking” and the leader in every generation of peripheral component interconnect express (PCIe) switching and leading-edge optical digital signal processors (DSPs). The vendor also has a rapidly expanding capacity and market position in a variety of laser options for optical interconnects, the CEO said.
+
+Broadcom’s AI networking revenue for the quarter more than doubled year on year. Tan expects AI networking revenue to grow just as fast as XPUs over the next few years.
+
+Charlie Kawwas, president of Broadcom’s Semiconductor Solutions Group, described on the call growing adoption of the vendor’s Tomahawk Ultra, an Ethernet switching chip designed to connect thousands of AI accelerators and graphics processing units (GPUs).
+
+Broadcom saw customers deploy the chip in the quarter and expects scale-up application in the 2027 fiscal year, he said.
+
+Tomahawk 5 customers have been upgrading to Ultra in part for latency improvement or to the higher-bandwidth Tomahawk 6. Customers have also deployed the more advanced Tomahawk products with both XPU and GPU clusters, Kawwas said.

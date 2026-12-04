@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "f23e2f1eef34c193a40269d84ee1609dec11f16bad880ece208f60eca1e4b6dd"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "56e53fcd0d4fdf40f614a136532c329a46d64f01762f0f96c1fc85176f1aed80"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十九批更新",
+      "termFound": true,
+      "sha256": "2cfd3a5cf58f4204ee2e32a3da695c9e929bc9e44174c33e170ad0a3cd8ba307"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "70bb8f1fabc7657ecf4dc60152919d237057d563cec857af8b1b5f147f24af8e"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "5783a284c0510f244c0044bcae283791331a47cafa0aecd7697789584cc52264"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计242行",
+      "termFound": true,
+      "sha256": "bdd54e2ef5a59b031ad740a0ddebfd499856f98998738628358cd690d9682e57"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十九批：光互联与材料证据",
+      "termFound": true,
+      "sha256": "2f5b7f72817e7e44ee1988b05946d22b0f25728dbfd370ffef77b5bbb1aa4d7d"
+    },
+    {
+      "route": "/c/C30/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "光模块半年量价代理与预测修订",
+      "termFound": true,
+      "sha256": "51a475243d75da3d7bdfe5483efa16a55392e297727a38f915b3cfa7a0da1d0a"
+    },
+    {
+      "route": "/c/C31/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "出口政策边界与金属铟统计口径",
+      "termFound": true,
+      "sha256": "872074f1268cb66cdfa662413f559693af976a529e69dee59d94e366c959e71c"
+    },
+    {
+      "route": "/c/C45/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "固定电容料号：挂牌交期与库存分开",
+      "termFound": true,
+      "sha256": "8f8ce8d9c1304ab65a040a4ed21ee7096b2630d24cc655b72aea11f087f8f2d3"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

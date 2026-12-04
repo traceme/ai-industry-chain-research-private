@@ -1,0 +1,81 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Cadence债务桥",
+        "426.304",
+        "1,157.410",
+        "18.1297",
+        "90,373.73834"
+      ],
+      "sha256": "b7c8414ab9379fa45c613b618e72425fce2c5bcacc3de5baf87039ece1a8fce1"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十四批：Cadence债务与并购现金"
+      ],
+      "sha256": "c1e482d31115374d0bddd253a8c52f8fab82a8deb88c476123f7e0674ad2e617"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "4753e9a9f7c680dbbda334600bfe1d22666d0ba6f84ba2e6aa60cf287d82b1f4"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "47f8729f8a52d6a675a480fbdb5d7cf72779b015cf398a8c0d2a086b029b5baa"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "9d3f1db918669f1aca95421fdff602b945b051ff0055d91355ea878e9c1f89fc"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十四批"
+      ],
+      "sha256": "5c15a3e51d7e39a471281ee795130cddbac3a10036499887431f5df0a604fc9a"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

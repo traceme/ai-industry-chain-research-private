@@ -1,0 +1,92 @@
+[
+  {
+    "id": "asml-q3",
+    "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
+    "retrieved_utc": "2026-11-01T23:57:46.067642+00:00",
+    "path": "sources/archive/2026-11-02-bottleneck-verdict/asml-q3.txt",
+    "bytes": 13113,
+    "sha256": "972e685a2d7fe0ef758f5e0bcb51462a6ebdc86348bd8472599e166cbcf67af0",
+    "exit": 0,
+    "status": "reviewed_primary_source",
+    "content_markers": [
+      "low na",
+      "2027",
+      "2028"
+    ]
+  },
+  {
+    "id": "tsmc-q3",
+    "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+    "retrieved_utc": "2026-11-01T23:57:51.292145+00:00",
+    "path": "sources/archive/2026-11-02-bottleneck-verdict/tsmc-q3.txt",
+    "bytes": 63502,
+    "sha256": "77647939ce26eff960f3a32d9031e201e744293c0a5d0cb85713f9501f116628",
+    "exit": 0,
+    "status": "reviewed_primary_source",
+    "content_markers": [
+      "n2",
+      "power",
+      "cowos"
+    ]
+  },
+  {
+    "id": "samsung-q3",
+    "url": "https://news.samsung.com/kr/삼성전자-2026년-3분기-실적-발표",
+    "retrieved_utc": "2026-11-01T23:57:46.923028+00:00",
+    "path": "sources/archive/2026-11-02-bottleneck-verdict/samsung-q3.txt",
+    "bytes": 8539,
+    "sha256": "65c71f87e1ab5b9fba8b96d2f1dffa9620699c7ca9065d1f886741951434fae2",
+    "exit": 0,
+    "status": "reviewed_primary_source",
+    "content_markers": [
+      "2나노",
+      "hbm4",
+      "2027"
+    ]
+  },
+  {
+    "id": "sk-q3",
+    "url": "https://news.skhynix.com/en/q3-2026-business-results/",
+    "retrieved_utc": "2026-11-01T23:57:44.259394+00:00",
+    "path": "sources/archive/2026-11-02-bottleneck-verdict/sk-q3.txt",
+    "bytes": 13225,
+    "sha256": "c0241d5094d938d546cf08af9603c7b664a85a8e03e6529aba4cc6ded8f67965",
+    "exit": 0,
+    "status": "reviewed_primary_source",
+    "content_markers": [
+      "m15x",
+      "50%",
+      "2027"
+    ]
+  },
+  {
+    "id": "pjm-large-load",
+    "url": "https://insidelines.pjm.com/pjm-ferc-focus-on-large-load-challenges-at-tech-conference/",
+    "retrieved_utc": "2026-11-01T23:57:45.525372+00:00",
+    "path": "sources/archive/2026-11-02-bottleneck-verdict/pjm-large-load.txt",
+    "bytes": 5792,
+    "sha256": "760162746008cef516d63322bf41a13e211f8118e1f13c78e7990e64ed957bc9",
+    "exit": 0,
+    "status": "reviewed_primary_source",
+    "content_markers": [
+      "3,900",
+      "july 22",
+      "flexibility"
+    ]
+  },
+  {
+    "id": "nvda-memory",
+    "url": "https://developer.nvidia.com/blog/introducing-nvidia-bluefield-4-powered-inference-context-memory-storage-platform-for-the-next-frontier-of-ai/",
+    "retrieved_utc": "2026-11-01T23:57:49.262730+00:00",
+    "path": "sources/archive/2026-11-02-bottleneck-verdict/nvda-memory.txt",
+    "bytes": 17961,
+    "sha256": "602bde7f7aa6b6714297ae0cb782ab9bc08fed3c1cbd95b3b494ba3c6bb49009",
+    "exit": 0,
+    "status": "reviewed_primary_source",
+    "content_markers": [
+      "hbm",
+      "g3.5",
+      "bluefield"
+    ]
+  }
+]

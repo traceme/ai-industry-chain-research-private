@@ -1,0 +1,3515 @@
+{
+  "asOf": "2026-10-16",
+  "passed": true,
+  "checks": 876,
+  "scope": 307,
+  "dueReviewed": 234,
+  "reviewed": 245,
+  "retained": 62,
+  "details": [
+    {
+      "check": "inventory unchanged",
+      "passed": true
+    },
+    {
+      "check": "preserved AGENTS.md",
+      "passed": true
+    },
+    {
+      "check": "preserved watchlist.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/_register.md",
+      "passed": true
+    },
+    {
+      "check": "preserved docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "check": "preserved signals/_funding-quality.md",
+      "passed": true
+    },
+    {
+      "check": "preserved signals/_delivery-ledger.md",
+      "passed": true
+    },
+    {
+      "check": "preserved signals/_regional-power.md",
+      "passed": true
+    },
+    {
+      "check": "preserved tasks/results/p13-scan-inventory.json",
+      "passed": true
+    },
+    {
+      "check": "preserved tasks/results/p13-source-progress.json",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C34-optical-dsp.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C31-laser-chips-inp.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C60-chillers.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C68-eda.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C03-server-cpu.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C22-photoresist.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C46-bmc.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C49-power-transformers.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C33-cpo.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C08-memory-interface-chips.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C28-euv-supply-chain-parts.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C12-cowos-soic.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C65-power-ready-campuses.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C13-abf-substrate.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C36-aec-retimer.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C45-mlcc.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C77-planetary-roller-screw.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C07-nand-essd.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C37-connectors-copper-cable.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C09-hbm-equipment.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C32-silicon-photonics-tfln.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C57-liquid-cooling.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C10-hbm-materials.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C50-goes-steel.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C69-processor-interface-ip.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C56-china-power-equipment-export.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C83-nearline-hdd.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C63-electrical-contractors.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C24-abf-resin.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C05-hbm.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C21-silicon-wafers.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C02-custom-asic.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C25-t-glass.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C19-semiconductor-test.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C61-diesel-generators.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C29-cmp-consumables.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C30-optical-transceivers.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C18-deposition-etch.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C26-ccl-resin-fillers.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C06-dram-cycle.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C55-hvdc.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C54-power-cable-copper.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C82-mass-flow-controller.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C52-power-availability-ipp.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C01-gpu-cuda.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C39-high-end-pcb.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C44-power-semis.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C64-dc-reit.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C58-ups-bbu.md",
+      "passed": true
+    },
+    {
+      "check": "preserved constraints/C53-nuclear-fuel.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/TLN.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/ASML.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/6920-T.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/6146-T.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/SNPS.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/CDNS.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/MRVL.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/APLD.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/ONTO.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/600089-SS.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/CAMT.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/298040-KS.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/267260-KS.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/NRG.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/AVGO.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/CEG.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/3661-TW.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/WULF.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/VST.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/3443-TW.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/BESI-AS.md",
+      "passed": true
+    },
+    {
+      "check": "preserved companies/2330-TW.md",
+      "passed": true
+    },
+    {
+      "check": "scope 307 unique",
+      "passed": true
+    },
+    {
+      "check": "source indicator rows unchanged",
+      "passed": true
+    },
+    {
+      "check": "a cutoff explicit",
+      "passed": true
+    },
+    {
+      "check": "a reviewed rows exactly match manifest",
+      "passed": true
+    },
+    {
+      "check": "a retained rows exactly match manifest",
+      "passed": true
+    },
+    {
+      "check": "a complete unique partition",
+      "passed": true
+    },
+    {
+      "check": "a D01-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-9 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-9 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-9 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D01-10 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-10 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D01-10 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-9 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-9 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-9 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-10 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-10 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-10 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-11 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-11 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-11 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-12 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-12 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-12 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-13 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-13 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-13 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-14 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-14 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-14 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-15 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-15 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-15 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-16 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-16 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-16 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D02-17 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-17 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D02-17 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D03-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D03-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D03-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D03-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D03-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D03-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D03-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D03-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D03-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D04-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D04-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D04-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D04-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D04-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D04-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D04-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D04-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D04-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D04-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D04-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D04-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D05-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D05-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D05-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D05-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D05-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D05-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D06-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D06-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D06-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D06-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D06-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D06-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-9 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-9 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-9 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-10 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-10 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-10 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-11 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-11 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-11 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D07-12 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-12 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D07-12 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D08-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D08-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D08-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D08-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D08-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D08-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D09-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D09-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D09-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D09-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D09-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D09-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D09-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D09-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D09-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D10-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D10-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D10-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D10-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D10-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D10-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D11-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D11-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D11-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D11-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D11-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D11-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D11-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D11-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D11-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D12-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D12-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D12-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D12-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D12-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D12-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D13-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D13-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D13-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D13-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D13-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D13-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D14-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D14-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D14-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a D14-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a D14-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a D14-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C01-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C01-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C01-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C01-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C01-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C01-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C01-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C01-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C01-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C02-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C02-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C02-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C02-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C02-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C02-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C02-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C03-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C03-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C03-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C03-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C03-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C03-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C03-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C05-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C05-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C05-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C05-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C05-9 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-9 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-9 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C05-10 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-10 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C05-10 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C06-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C06-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C06-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C06-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C06-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C06-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C09-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C09-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C09-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C09-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C09-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C09-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C09-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C09-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C09-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C09-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C09-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C09-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C11-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C11-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C11-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C11-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C11-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C11-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C11-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C12-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C12-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C12-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C12-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C12-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C12-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C13-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C13-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C13-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C13-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C13-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C13-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C13-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C13-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C13-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C16-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C16-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C16-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C16-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C16-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C16-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C17-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C17-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C17-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C17-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C17-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C17-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C19-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C19-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C19-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C19-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C19-9 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-9 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C19-9 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C20-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C20-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C20-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C20-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C20-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C20-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C24-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C24-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C24-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C24-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C24-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C24-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C24-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C24-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C24-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C24-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C24-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C24-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C25-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C25-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C25-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C25-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C25-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C25-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C25-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C25-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C25-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C25-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C25-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C25-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C30-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C30-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C30-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C30-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C30-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C30-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C30-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C30-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C30-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-9 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-9 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-9 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-10 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-10 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-10 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-11 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-11 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-11 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-12 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-12 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-12 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-13 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-13 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-13 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C31-14 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-14 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C31-14 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C33-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C33-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C33-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C33-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C33-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C33-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C33-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C33-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C33-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C33-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C33-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C33-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C35-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C35-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C35-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C35-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C35-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C35-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C35-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C35-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C38-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C38-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C38-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C38-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C38-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C38-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C38-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C38-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C38-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C38-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C38-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C38-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C39-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C39-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C39-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C39-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C39-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C39-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C40-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C40-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C40-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C40-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C40-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C40-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C40-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C40-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C40-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C40-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C40-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C40-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C07-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C07-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C07-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C07-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C07-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C07-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C08-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C08-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C08-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C36-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C36-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C36-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C83-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C83-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C83-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C83-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C83-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C83-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C29-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C29-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C29-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C23-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C23-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C23-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C23-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C23-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C23-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C32-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C32-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C32-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a C14-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "a C14-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "a C14-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "a ten panel categories",
+      "passed": true
+    },
+    {
+      "check": "a T1 status correct",
+      "passed": true
+    },
+    {
+      "check": "a T1 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "a T2 status correct",
+      "passed": true
+    },
+    {
+      "check": "a T2 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "a T3 status correct",
+      "passed": true
+    },
+    {
+      "check": "a T3 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "a T4 status correct",
+      "passed": true
+    },
+    {
+      "check": "a T4 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "a T5 status correct",
+      "passed": true
+    },
+    {
+      "check": "a T5 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "a T6 status correct",
+      "passed": true
+    },
+    {
+      "check": "a T6 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "a T7 status correct",
+      "passed": true
+    },
+    {
+      "check": "a T7 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "a historical trigger dates",
+      "passed": true
+    },
+    {
+      "check": "b cutoff explicit",
+      "passed": true
+    },
+    {
+      "check": "b reviewed rows exactly match manifest",
+      "passed": true
+    },
+    {
+      "check": "b retained rows exactly match manifest",
+      "passed": true
+    },
+    {
+      "check": "b complete unique partition",
+      "passed": true
+    },
+    {
+      "check": "b C43-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C43-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C43-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C43-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C43-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C43-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C45-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C45-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C45-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C45-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C45-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C45-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C48-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C48-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C48-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C48-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C48-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C48-9 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-9 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-9 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C48-10 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-10 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C48-10 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C49-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C49-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C49-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C49-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C49-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C49-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C49-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C49-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-8 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-8 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-8 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-9 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-9 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-9 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C52-10 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-10 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C52-10 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C57-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C57-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C57-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C57-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C57-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C57-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C57-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C57-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C57-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C63-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C63-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C63-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C63-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C63-7 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-7 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C63-7 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C68-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C68-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C68-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C68-4 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-4 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-4 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C68-5 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-5 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-5 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C68-6 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-6 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C68-6 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C51-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C51-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C51-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C58-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C58-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C58-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C61-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C61-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C61-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C62-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C62-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C62-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C62-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C62-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C62-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C62-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C62-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C62-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C65-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C65-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C65-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C65-2 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C65-2 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C65-2 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C65-3 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C65-3 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C65-3 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b C53-1 reading faithful",
+      "passed": true
+    },
+    {
+      "check": "b C53-1 date and status faithful",
+      "passed": true
+    },
+    {
+      "check": "b C53-1 source entry available",
+      "passed": true
+    },
+    {
+      "check": "b ten panel categories",
+      "passed": true
+    },
+    {
+      "check": "b T1 status correct",
+      "passed": true
+    },
+    {
+      "check": "b T1 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "b T2 status correct",
+      "passed": true
+    },
+    {
+      "check": "b T2 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "b T3 status correct",
+      "passed": true
+    },
+    {
+      "check": "b T3 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "b T4 status correct",
+      "passed": true
+    },
+    {
+      "check": "b T4 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "b T5 status correct",
+      "passed": true
+    },
+    {
+      "check": "b T5 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "b T6 status correct",
+      "passed": true
+    },
+    {
+      "check": "b T6 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "b T7 status correct",
+      "passed": true
+    },
+    {
+      "check": "b T7 evidence faithful",
+      "passed": true
+    },
+    {
+      "check": "b historical trigger dates",
+      "passed": true
+    },
+    {
+      "check": "307 unique scope across batches",
+      "passed": true
+    },
+    {
+      "check": "234 due all reviewed",
+      "passed": true
+    },
+    {
+      "check": "245 reviewed + 62 retained",
+      "passed": true
+    },
+    {
+      "check": "ten shared panels identical",
+      "passed": true
+    },
+    {
+      "check": "global statuses match actual list",
+      "passed": true
+    },
+    {
+      "check": "six unknown and one historical trigger",
+      "passed": true
+    },
+    {
+      "check": "no premature overall completion",
+      "passed": true
+    }
+  ]
+}

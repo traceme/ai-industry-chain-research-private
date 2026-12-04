@@ -1,0 +1,45 @@
+{
+  "passed": true,
+  "visualInspection": "Three final screenshots viewed; text and source labels readable; no horizontal overflow. This is a content update, no UI code changes.",
+  "cases": [
+    {
+      "width": 1280,
+      "theme": "light",
+      "browserResult": {
+        "url": "http://172.16.22.239:4322/reviews/2026-10-16-recheck-aixtron-preliminary/",
+        "width": 1280,
+        "scrollWidth": 1280,
+        "theme": "light",
+        "hasNewText": true,
+        "sourceLink": true
+      },
+      "screenshot": "/tmp/ai-chain-p13-20261015/batch100-review-1280-light.png"
+    },
+    {
+      "width": 390,
+      "theme": "light",
+      "browserResult": {
+        "url": "http://172.16.22.239:4322/reviews/2026-10-16-recheck-aixtron-preliminary/",
+        "width": 390,
+        "scrollWidth": 390,
+        "theme": "light",
+        "hasNewText": true,
+        "sourceLink": true
+      },
+      "screenshot": "/tmp/ai-chain-p13-20261015/batch100-review-390-light.png"
+    },
+    {
+      "width": 390,
+      "theme": "dark",
+      "browserResult": {
+        "url": "http://172.16.22.239:4322/reviews/2026-10-16-recheck-aixtron-preliminary/",
+        "width": 390,
+        "scrollWidth": 390,
+        "theme": "dark",
+        "hasNewText": true,
+        "sourceLink": true
+      },
+      "screenshot": "/tmp/ai-chain-p13-20261015/batch100-review-390-dark.png"
+    }
+  ]
+}

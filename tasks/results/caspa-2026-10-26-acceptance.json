@@ -1,0 +1,695 @@
+{
+  "date": "2026-10-26",
+  "objective": "将指定CASPA微信访谈的全部有效思想吸收进本项目研究与网站",
+  "scope": "方法和研究线索吸收；不代表新的产业实绩或既有五项取证目标完成",
+  "sourceReview": {
+    "dispositionRows": 12,
+    "provenance": "sources/archive/2026-10-26-caspa-source-notes.md",
+    "sameSourceNotIndependent": true,
+    "unverifiedNumbersExcluded": true
+  },
+  "requirements": {
+    "article_disposition": {
+      "path": "reviews/2026-10-26-caspa-insights-integration.md",
+      "sha256": "d8909b38fad435735b704f2377a17fc3d7b5d3efd6c440d4f5e245f9f30b125c",
+      "result": "verified"
+    },
+    "relationship_evidence": {
+      "path": "signals/_supply-dependencies.md",
+      "sha256": "8efb16ef4587a1b3c8b00e429e6a491119161dbbd27ffc3e72634831cba32bc4",
+      "result": "verified"
+    },
+    "framework": {
+      "path": "docs/RESEARCH-FRAMEWORK.md",
+      "sha256": "cb0eaa64244189c8119fab9b335cde37109784784bf585a4206be2029986051b",
+      "result": "verified"
+    },
+    "migration_method": {
+      "path": "docs/ROTATION-METHOD.md",
+      "sha256": "6952a98f0079fc232f925c3c9db1eccf6daff4f8254808c0c7a7f6237d79414a",
+      "result": "verified"
+    },
+    "research_charter": {
+      "path": "RESEARCH-CHARTER.md",
+      "sha256": "680f75d8c9fc4748395c574c99f4ac629802b7325bca3e98b8216358196ace5f",
+      "result": "verified"
+    },
+    "constraint_template": {
+      "path": "templates/constraint.md",
+      "sha256": "f0fa94188af23db85bdcb1e9ac92dba74557814250d6b8b786cb442006fed71d",
+      "result": "verified"
+    },
+    "company_template": {
+      "path": "templates/company.md",
+      "sha256": "94ce98fed102e19516a1ac863de50bad0eedd0e4dd9fe7dc2ca2192cd911d9f7",
+      "result": "verified"
+    },
+    "migration_template": {
+      "path": "templates/migration-hypothesis.md",
+      "sha256": "b808252975f78201ee3d8a4d0a5578d1a2436047631b56b921ccbfd341332ba0",
+      "result": "verified"
+    },
+    "source_provenance": {
+      "path": "sources/archive/2026-10-26-caspa-source-notes.md",
+      "sha256": "87d7931d512788ee48774ba5f31297a4d0a6aabb6fd8f05d2bf8e0b59d25efe5",
+      "result": "verified"
+    },
+    "handoff": {
+      "path": "handoff.md",
+      "sha256": "5ac232f5c92e3ae0acbccab9c8ae3ec5f65337bb6db359d375cc2bfe4a1c7b3c",
+      "result": "verified"
+    },
+    "panorama": {
+      "path": "docs/PROJECT-OVERVIEW.md",
+      "sha256": "1068905514bdcd2923aace8dac30a300a943e379a68799e3b303af5b3669045c",
+      "result": "verified"
+    },
+    "next_work": {
+      "path": "docs/NEXT-PHASE.md",
+      "sha256": "2f228a47b675f3bdca297729724fdc5d0c35b34691cd621178e04dc8ab1b20c0",
+      "result": "verified"
+    },
+    "rendering": {
+      "path": "site/src/components/SupplyRelations.astro",
+      "sha256": "268811f2929dda0a494d5cef57e87f5a47f91e85124004019049eb1d92a11e45",
+      "result": "verified"
+    },
+    "isolation_tests": {
+      "path": "site/tests/supply-relations.test.mjs",
+      "sha256": "509dec001eea3b9a256c78b5bad66dcb6bb6fa14a80c2426644b832e8c400e8b",
+      "result": "verified"
+    },
+    "route_tests": {
+      "path": "site/tests/supply-relations-pages.mjs",
+      "sha256": "468b9e68585b2efe4e3694df0ca6f1d40981c40569c4f1df0279813f0115d5fd",
+      "result": "verified"
+    }
+  },
+  "mapFiles": [
+    "map/14-AI运行软件.md",
+    "map/03-先进制程与封装.md",
+    "map/17-资金合同与交付.md",
+    "map/01-算力芯片.md",
+    "map/02-存储.md",
+    "map/11-模型与应用-需求侧指标.md",
+    "map/07-电力.md",
+    "map/04-半导体设备与材料.md",
+    "map/05-互联与网络.md",
+    "map/06-服务器与整机.md",
+    "map/09-数据中心建设与运营.md"
+  ],
+  "stats": {
+    "register": 84,
+    "dossiers": 60,
+    "companies": 22,
+    "targets": 290,
+    "indicators": 307,
+    "relations": 9,
+    "relatedDossiers": 30,
+    "matchedAudits": 26,
+    "stageDate": "2026-10-24"
+  },
+  "checks": {
+    "unit": {
+      "command": "cd site && npm test",
+      "passed": 159,
+      "failed": 0
+    },
+    "build": {
+      "command": "cd site && npm run build",
+      "passed": 53,
+      "failed": 0,
+      "all84DossierRelationsChecked": true
+    },
+    "additional": "node --experimental-strip-types scripts/check-t3.mjs passed",
+    "diffCheck": "git diff --check passed"
+  },
+  "protectedSources": {
+    "unchanged": 91,
+    "sha256": {
+      "constraints/C11-leading-edge-foundry.md": "c04251e1dd64520c86c70287511c3e60c959f1d22c318912fabe1f042ad7b55c",
+      "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+      "constraints/C31-laser-chips-inp.md": "a8d18ff18973aec311a71e93a4e1b48cb94788433d0a1f581c1c09906f265795",
+      "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+      "constraints/C68-eda.md": "666abd2ba531e6d1b67c6db6deb8bd71a12dd73b79bd311ab0f7e150276bffe6",
+      "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+      "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+      "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+      "constraints/C46-bmc.md": "3014d3ed92d4a80c64d1ed52f3d1e444358bb2313cad4d78ee9b8bdeb97fb5b6",
+      "constraints/C49-power-transformers.md": "691b5917d82ed1570ebdeee456a925bddc1660d211c41178a51dbb9fef0d8277",
+      "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+      "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+      "constraints/C28-euv-supply-chain-parts.md": "6762e9131061107ec28d72aed164ac443d1d0ab7ee75d4197a4815dcdcd9e2f6",
+      "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+      "constraints/C17-euv-mask-inspection.md": "e47deaa36f55cc464d8fddb272fa39426ab14fd65fb8ec92f9740bcd1435ae42",
+      "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+      "constraints/C65-power-ready-campuses.md": "4ef395305dcdf640a606c41419838da24573c55a6ec15b74e13757800178bd3a",
+      "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+      "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+      "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+      "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+      "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+      "constraints/C07-nand-essd.md": "88717f9ce313fceeeb2e8750e4bf0526cf4bfa636a3400b6506fd9d57e9a6df3",
+      "constraints/C37-connectors-copper-cable.md": "ae24935ccd2e0a4f819fb830511b3c11b8d09de3170431b73ae998fdb566657a",
+      "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+      "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+      "constraints/C32-silicon-photonics-tfln.md": "24fe2ede1e8f57d74c51754edc73daaad5fb6277940d2db5e685be6d64a452db",
+      "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+      "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+      "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+      "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+      "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+      "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+      "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+      "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+      "constraints/C20-advanced-packaging-equipment.md": "d0921c02a6771bb65b4f8107dab2604e7aa7cda1c78faf3472bdda5aef2c6c95",
+      "constraints/_status.md": "ecdd4bf8abec8f69fb0f310889fbebfa86926d919280e5031284b20dcc14c2a0",
+      "constraints/_register.md": "cf1615daf101498d58c16aae0a5014be81ac973f8baeef7591b6c9443e87ce98",
+      "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+      "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+      "constraints/C02-custom-asic.md": "3b31d633434d33b29f7743b5988ffb4565931a7b70f606001c14353ba7c10d76",
+      "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+      "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+      "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+      "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+      "constraints/C61-diesel-generators.md": "1863f2547ac9dbf2411df5b2b9a347c76084d4cbcabee9c7ab8680f63504c1ce",
+      "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+      "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+      "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+      "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+      "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+      "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+      "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+      "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+      "constraints/C52-power-availability-ipp.md": "b8153a7676bacd6058aa8ad048474ae994df4a4eba581dc2832965bb3aa7c1e9",
+      "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+      "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+      "constraints/C44-power-semis.md": "f7b27a4745bd85bc6c941bad6abdf18082985fe8ce32a09e2256458a3bc15aa1",
+      "constraints/C16-euv-lithography.md": "c66ce0850825f59ca159a639f88a143b14883788f69d7166d963824fd9ba7e89",
+      "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+      "constraints/C58-ups-bbu.md": "994181a17fe28c6471c8656acb3f085dc62edb57226e85a20c18e407a76f3b1e",
+      "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+      "companies/TLN.md": "34669940f5162c1f6d84eb55cddd84f4b1676b3355336649158d3475ba96f2de",
+      "companies/ASML.md": "6d28759656edcb4a3e15059056daa0022ba7c1ad8fe946c92bfa01043b42618b",
+      "companies/6920-T.md": "0739afb600e82120cd383cdf1dd20d331fc5361a5fb2bcac7c01eaacc7d68351",
+      "companies/6146-T.md": "a257af42420b2d53ac6db108f3660dc62d056339877f074d0611a508ddffbebd",
+      "companies/SNPS.md": "31f0c637cfc171e454c9c2c018ca11e31ab6552410edb64a4e1ae3e8a1db0cea",
+      "companies/CDNS.md": "f27bc7c889c3c47b8fd6fca0949d3ca3da04f5000b94ee77491918dc265924a6",
+      "companies/MRVL.md": "c9322169c255033a9230db330734da636f1a57d980e81c056a8708c7325f7d05",
+      "companies/APLD.md": "565415f312a3e4353de450f78e47c8958741a961c3c398a20f67b31cdff29bb3",
+      "companies/ONTO.md": "563a45e5970c24b570acf8f79a99a5982a64ba00abc7e89f441a9eabb1e66880",
+      "companies/600089-SS.md": "e20dea4d3a1a942ddb76f654ef5b23cd989423a410b28438a80a7f054f4c5b2a",
+      "companies/CAMT.md": "33c4c42f2dc14912a6bea66d13965b49f8b0e137e952e0b47e542d41e6ceba9a",
+      "companies/298040-KS.md": "9815ea0358c150d57eb1418cd3643f81fbc7c10d632ee92f278409d6bcf3f5ee",
+      "companies/267260-KS.md": "17a7c7d7d88d2ceea2efb9c5a296746843e729cd278a100fbae3bb96c0db17e5",
+      "companies/NRG.md": "fb143ef6ab5041008364b6ed56a5064ebbf9d806a692a4c6112bfaf3f292b923",
+      "companies/AVGO.md": "ac2ee57a85bf595be76bf36162c922933b9aa3f4b1593307b0900d861f25c4ab",
+      "companies/CEG.md": "ea07d03c8fae4df4ec8f4b491010e469e9a38ec090721387003914a61e76b4ed",
+      "companies/3661-TW.md": "e049e3fbb99a8364d36f50e910e4e3c348f34bce2145bec498e927f798b3eb0f",
+      "companies/WULF.md": "7ca845be34339e4e36ee08023ae36016acfd196f2b97f95a2d2e96abef906129",
+      "companies/VST.md": "b3972c567b1ea118563d14e60003ce77104df1db2b784693d9a285ad91d9cdd4",
+      "companies/3443-TW.md": "d9b3c54985ab155030f0c7be87eb146aaea67fc48ea50cc6f482b0c623f479e6",
+      "companies/BESI-AS.md": "0585b34d79c714035751040ead19c5476c2c83ea868c25c46d921ddfbf062ea5",
+      "companies/2330-TW.md": "510877a8cc25c07ddd22d31df2b411a6eba2e373b33e9adad5563d679d468ebd",
+      "signals/_scan-list.md": "630a534487fdf82ecdf9fed1d77c0544594cdffce6774156dc06b3b0ede1619c",
+      "signals/_weekly-status.md": "40899f720e1f3a131d39897695d0c630273a4ac258dcbd163cf09acbca1f5184",
+      "signals/2026-10-22-mh02-childress-baseline.md": "3106fec0cc916c44d293c5a1ee4793d08c8a3826ac0f5fd61103c06182d244a6",
+      "signals/2026-10-23-mh02-childress-followup.md": "52341da85a959504262a11fb6b7584f3d92be18e9c3472a8c2c8159f3bb211e9",
+      "docs/BRIEF.md": "01e9269852975ac3dd1de8967aabb152e01f22d21209a47b2740547663d3e144",
+      "tasks/review-index.md": "bd017ee0d3bea193b803b6c4c82820697cb9855306530d6b5e5de339a719bea7"
+    }
+  },
+  "browser": {
+    "server": "http://172.16.22.239:4322",
+    "method": "agent-browser; DOM geometry; native detail click/Enter; Pagefind UI query and keyboard result activation",
+    "checks": [
+      {
+        "bodyChars": 18358,
+        "completeRelations": true,
+        "heading": "瓶颈图谱",
+        "main": true,
+        "relations": [],
+        "theme": "light",
+        "title": "瓶颈图谱 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 3795,
+        "completeRelations": true,
+        "heading": "AI 产业链研究框架",
+        "main": true,
+        "relations": [],
+        "theme": "light",
+        "title": "研究框架与证据入口 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/framework/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 16118,
+        "completeRelations": true,
+        "heading": "卡点轮动",
+        "main": true,
+        "relations": [
+          "SD01",
+          "SD02",
+          "SD03",
+          "SD04",
+          "SD05",
+          "SD06",
+          "SD07",
+          "SD08",
+          "SD09"
+        ],
+        "theme": "light",
+        "title": "卡点轮动 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/rotation/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 19175,
+        "completeRelations": true,
+        "heading": "｜ABF 封装基板",
+        "main": true,
+        "relations": [
+          "SD01",
+          "SD06"
+        ],
+        "theme": "light",
+        "title": "C13 ｜ABF 封装基板 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/c/C13/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 11363,
+        "completeRelations": true,
+        "heading": "质量流量控制器 MFC",
+        "main": true,
+        "relations": [
+          "SD04"
+        ],
+        "theme": "light",
+        "title": "C82 质量流量控制器 MFC · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/c/C82/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 2318,
+        "completeRelations": true,
+        "heading": "供给依赖与替代关系账本",
+        "main": true,
+        "relations": [],
+        "theme": "light",
+        "title": "供给依赖与替代关系账本 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/signals/_supply-dependencies/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 3420,
+        "completeRelations": true,
+        "heading": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验",
+        "main": true,
+        "relations": [],
+        "theme": "light",
+        "title": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/reviews/2026-10-26-caspa-insights-integration/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 18358,
+        "completeRelations": true,
+        "heading": "瓶颈图谱",
+        "main": true,
+        "relations": [],
+        "theme": "dark",
+        "title": "瓶颈图谱 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 3795,
+        "completeRelations": true,
+        "heading": "AI 产业链研究框架",
+        "main": true,
+        "relations": [],
+        "theme": "dark",
+        "title": "研究框架与证据入口 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/framework/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 16118,
+        "completeRelations": true,
+        "heading": "卡点轮动",
+        "main": true,
+        "relations": [
+          "SD01",
+          "SD02",
+          "SD03",
+          "SD04",
+          "SD05",
+          "SD06",
+          "SD07",
+          "SD08",
+          "SD09"
+        ],
+        "theme": "dark",
+        "title": "卡点轮动 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/rotation/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 19175,
+        "completeRelations": true,
+        "heading": "｜ABF 封装基板",
+        "main": true,
+        "relations": [
+          "SD01",
+          "SD06"
+        ],
+        "theme": "dark",
+        "title": "C13 ｜ABF 封装基板 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/c/C13/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 11363,
+        "completeRelations": true,
+        "heading": "质量流量控制器 MFC",
+        "main": true,
+        "relations": [
+          "SD04"
+        ],
+        "theme": "dark",
+        "title": "C82 质量流量控制器 MFC · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/c/C82/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 2318,
+        "completeRelations": true,
+        "heading": "供给依赖与替代关系账本",
+        "main": true,
+        "relations": [],
+        "theme": "dark",
+        "title": "供给依赖与替代关系账本 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/signals/_supply-dependencies/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 3420,
+        "completeRelations": true,
+        "heading": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验",
+        "main": true,
+        "relations": [],
+        "theme": "dark",
+        "title": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/reviews/2026-10-26-caspa-insights-integration/",
+        "viewport": 1440,
+        "width": 1440
+      },
+      {
+        "bodyChars": 18318,
+        "completeRelations": true,
+        "heading": "瓶颈图谱",
+        "main": true,
+        "relations": [],
+        "theme": "light",
+        "title": "瓶颈图谱 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 3776,
+        "completeRelations": true,
+        "heading": "AI 产业链研究框架",
+        "main": true,
+        "relations": [],
+        "theme": "light",
+        "title": "研究框架与证据入口 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/framework/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 16145,
+        "completeRelations": true,
+        "heading": "卡点轮动",
+        "main": true,
+        "relations": [
+          "SD01",
+          "SD02",
+          "SD03",
+          "SD04",
+          "SD05",
+          "SD06",
+          "SD07",
+          "SD08",
+          "SD09"
+        ],
+        "theme": "light",
+        "title": "卡点轮动 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/rotation/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 19156,
+        "completeRelations": true,
+        "heading": "｜ABF 封装基板",
+        "main": true,
+        "relations": [
+          "SD01",
+          "SD06"
+        ],
+        "theme": "light",
+        "title": "C13 ｜ABF 封装基板 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/c/C13/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 11344,
+        "completeRelations": true,
+        "heading": "质量流量控制器 MFC",
+        "main": true,
+        "relations": [
+          "SD04"
+        ],
+        "theme": "light",
+        "title": "C82 质量流量控制器 MFC · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/c/C82/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 2299,
+        "completeRelations": true,
+        "heading": "供给依赖与替代关系账本",
+        "main": true,
+        "relations": [],
+        "theme": "light",
+        "title": "供给依赖与替代关系账本 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/signals/_supply-dependencies/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 3401,
+        "completeRelations": true,
+        "heading": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验",
+        "main": true,
+        "relations": [],
+        "theme": "light",
+        "title": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/reviews/2026-10-26-caspa-insights-integration/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 18318,
+        "completeRelations": true,
+        "heading": "瓶颈图谱",
+        "main": true,
+        "relations": [],
+        "theme": "dark",
+        "title": "瓶颈图谱 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 3776,
+        "completeRelations": true,
+        "heading": "AI 产业链研究框架",
+        "main": true,
+        "relations": [],
+        "theme": "dark",
+        "title": "研究框架与证据入口 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/framework/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 16145,
+        "completeRelations": true,
+        "heading": "卡点轮动",
+        "main": true,
+        "relations": [
+          "SD01",
+          "SD02",
+          "SD03",
+          "SD04",
+          "SD05",
+          "SD06",
+          "SD07",
+          "SD08",
+          "SD09"
+        ],
+        "theme": "dark",
+        "title": "卡点轮动 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/rotation/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 19156,
+        "completeRelations": true,
+        "heading": "｜ABF 封装基板",
+        "main": true,
+        "relations": [
+          "SD01",
+          "SD06"
+        ],
+        "theme": "dark",
+        "title": "C13 ｜ABF 封装基板 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/c/C13/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 11344,
+        "completeRelations": true,
+        "heading": "质量流量控制器 MFC",
+        "main": true,
+        "relations": [
+          "SD04"
+        ],
+        "theme": "dark",
+        "title": "C82 质量流量控制器 MFC · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/c/C82/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 2299,
+        "completeRelations": true,
+        "heading": "供给依赖与替代关系账本",
+        "main": true,
+        "relations": [],
+        "theme": "dark",
+        "title": "供给依赖与替代关系账本 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/signals/_supply-dependencies/",
+        "viewport": 390,
+        "width": 390
+      },
+      {
+        "bodyChars": 3401,
+        "completeRelations": true,
+        "heading": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验",
+        "main": true,
+        "relations": [],
+        "theme": "dark",
+        "title": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验 · AI 产业链研究",
+        "url": "http://172.16.22.239:4322/reviews/2026-10-26-caspa-insights-integration/",
+        "viewport": 390,
+        "width": 390
+      }
+    ],
+    "search": {
+      "query": "CASPA",
+      "results": [
+        {
+          "text": "CASPA访谈精华吸收：约束依赖、利润归属与证据检验",
+          "url": "http://172.16.22.239:4322/reviews/2026-10-26-caspa-insights-integration/"
+        },
+        {
+          "text": "来源核对与边界",
+          "url": "http://172.16.22.239:4322/reviews/2026-10-26-caspa-insights-integration/#%E6%9D%A5%E6%BA%90%E6%A0%B8%E5%AF%B9%E4%B8%8E%E8%BE%B9%E7%95%8C"
+        },
+        {
+          "text": "本次交付与完成边界",
+          "url": "http://172.16.22.239:4322/reviews/2026-10-26-caspa-insights-integration/#%E6%9C%AC%E6%AC%A1%E4%BA%A4%E4%BB%98%E4%B8%8E%E5%AE%8C%E6%88%90%E8%BE%B9%E7%95%8C"
+        },
+        {
+          "text": "候选评估与复盘",
+          "url": "http://172.16.22.239:4322/reviews/"
+        },
+        {
+          "text": "AI 产业链研究框架",
+          "url": "http://172.16.22.239:4322/framework/"
+        },
+        {
+          "text": "约束依赖与利润归属",
+          "url": "http://172.16.22.239:4322/framework/#%E7%BA%A6%E6%9D%9F%E4%BE%9D%E8%B5%96%E4%B8%8E%E5%88%A9%E6%B6%A6%E5%BD%92%E5%B1%9E"
+        },
+        {
+          "text": "从建账，到持续复盘。",
+          "url": "http://172.16.22.239:4322/progress/"
+        },
+        {
+          "text": "8. Phase 1 执行记录",
+          "url": "http://172.16.22.239:4322/progress/#8-phase-1-%E6%89%A7%E8%A1%8C%E8%AE%B0%E5%BD%95"
+        },
+        {
+          "text": "瓶颈图谱",
+          "url": "http://172.16.22.239:4322/"
+        },
+        {
+          "text": "光互联：沿交付链拆解瓶颈",
+          "url": "http://172.16.22.239:4322/#optics-path"
+        }
+      ],
+      "followed": "http://172.16.22.239:4322/reviews/2026-10-26-caspa-insights-integration/",
+      "keyboardDisclosure": true
+    },
+    "screenshots": [
+      "artifacts/caspa-2026-10-26/rotation-390-light.png",
+      "artifacts/caspa-2026-10-26/framework-390-light.png",
+      "artifacts/caspa-2026-10-26/rotation-390-dark.png",
+      "artifacts/caspa-2026-10-26/rotation-1440-dark.png",
+      "artifacts/caspa-2026-10-26/framework-390-dark.png",
+      "artifacts/caspa-2026-10-26/rotation-1440-light.png"
+    ],
+    "manualVisualInspection": [
+      "rotation-1440-light.png",
+      "rotation-1440-dark.png",
+      "rotation-390-light.png",
+      "rotation-390-dark.png",
+      "framework-390-dark.png"
+    ]
+  },
+  "boundary": [
+    "原阶段/评级/准入不变",
+    "26份审核继续匹配原文件，不覆盖新增关系",
+    "完整扫描仍10-24，307项清单不变",
+    "Childress原始窗口和E1/M1/Q1保持",
+    "新增九关系缺完整对象/基线/原窗，不计可评分预测",
+    "P14/P15与历史图卡未变",
+    "既有五项产业事实缺口继续保留"
+  ]
+}

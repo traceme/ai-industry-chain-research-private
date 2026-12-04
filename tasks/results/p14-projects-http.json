@@ -1,0 +1,69 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T02:48:26.591252+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "8da1371faa1fe7169e7edb1198495d2e6d18f73078f6fa94ab137a954c1fa577"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "5e76e7306fbbc33f0a214320867804d7daabb02fb995645cfd507fbd880585b1"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "69d46ed0d286e619c8cec2765155a0d9f40da7b9e352dbd44b5e9cc55fcb5069"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "333aa400c6e2db20b76987d17e04eebc5126fc1c60b63e79360f4887bb52f201"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "d34fc2c3202de03a7d346668438b19e94ab8b525062d7edb1c94e4ed2e2c1e58"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "630c799ed2ef943652e18bbdedffb0e369de3b7d562116a515e30d1cc45ce727"
+    },
+    {
+      "route": "/companies/WULF/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "748d72dd0d42901b52bad331dc709c078c6b66480c3dae936121778b4fdc32c6"
+    },
+    {
+      "route": "/companies/APLD/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "f8de21edcbda75a9d6b409021210e30bb952452ec9d46c748ef4494921819438"
+    },
+    {
+      "route": "/reviews/2026-10-19-project-delivery-cash/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "f68261bc1b2304f777476425f42cbf4196d5337eb59f6e6e935c3513a5eaa2b1"
+    }
+  ],
+  "numericCellsMatched": 85,
+  "tableRows": [
+    2,
+    12,
+    3,
+    5,
+    3
+  ],
+  "pointEquityValuesRemainUnknown": true
+}

@@ -1,0 +1,234 @@
+{
+  "date": "2026-10-22",
+  "baselineCommit": "9c6b38c0d3ac53bfb0c468e0afc500b50c54a13b",
+  "originalProtocolCommit": "14c0d0d",
+  "scope": [
+    "先固定一组客户/站址的接受基线、支持/否定及原始窗口",
+    "再完成前道过程控制和超纯过滤两项专项评估",
+    "内容回写、网站构建/搜索与既有私有仓库同步"
+  ],
+  "skills": [
+    "agent-reach（Exa/Jina；原件正文回退）",
+    "buffett（认证/切换/收费/现金接口；不作买卖或重启P14）"
+  ],
+  "sources": [
+    {
+      "id": "IREN-H1",
+      "url": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-delivers-horizon-1-microsoft-and-achieves-nvidia-exemplar",
+      "published": "2026-08-13",
+      "accessed": "2026-10-22",
+      "retrieval": "Jina及官方正文",
+      "nature": "发行人声明",
+      "boundary": "H1客户接受、每批50 IT MW、H1 GB300；非微软独立原件"
+    },
+    {
+      "id": "IREN-FY26",
+      "url": "https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-fy26-results",
+      "published": "2026-08-27",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "发行人计划/财务",
+      "boundary": "H2调试、H3/4建设及Q4目标；ARR不等于任务或现金"
+    },
+    {
+      "id": "IREN-10K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+      "published": "2026-08-27（签署）",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文及Jina",
+      "nature": "发行人年报",
+      "boundary": "H1设备延迟历史原因、H2—4Q4目标与跨批宽限；三源仍一主体"
+    },
+    {
+      "id": "KLA-10K",
+      "url": "https://ir.kla.com/sec-filings/annual-reports/content/0000319201-26-000027/klac-20260630.htm",
+      "published": "2026-08-06",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "发行人年报",
+      "boundary": "SPC/服务边界、FY2025/FY2026财务；非纯前道或单机型租金"
+    },
+    {
+      "id": "AMAT-ENLIGHT",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-introduces-new-playbook-process-control-based",
+      "published": "2021-03-16",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "历史供应商产品/量产声明",
+      "boundary": "光学、复查和分类路线；未外推成2026份额或营销倍数"
+    },
+    {
+      "id": "ASML-PRINCIPLE",
+      "url": "https://www.asml.com/en/technology/lithography-principles/measuring-accuracy",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "供应商技术说明",
+      "boundary": "光学与电子束功能/取舍，非全市场同规格性能结论"
+    },
+    {
+      "id": "ASML-PRODUCTS",
+      "url": "https://www.asml.com/en/products/metrology-and-inspection-systems",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "供应商产品说明",
+      "boundary": "YieldStar/HMI产品边界"
+    },
+    {
+      "id": "HITACHI-CDSEM",
+      "url": "https://www.hitachi-hightech.com/global/en/products/semiconductor-manufacturing/cd-sem/metrology-solution/",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "供应商产品说明",
+      "boundary": "CD-SEM与应用，未用自报70%份额"
+    },
+    {
+      "id": "HITACHI-HISTORY",
+      "url": "https://www.hitachi-hightech.com/global/en/company/history.html",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方索引",
+      "nature": "公司沿革",
+      "boundary": "2020退市及全资归属，旧8036不是独立现行载体"
+    },
+    {
+      "id": "NOVA-METRION",
+      "url": "https://www.novami.com/nova-product/nova-metrion/",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "供应商产品说明",
+      "boundary": "在线SIMS/材料量测；未采独家营销声明为市场事实"
+    },
+    {
+      "id": "NOVA-ANCOSCENE",
+      "url": "https://www.novami.com/nova-product/nova-ancoscene/",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "供应商产品说明",
+      "boundary": "化学量测的产品存在"
+    },
+    {
+      "id": "NOVA-FY25",
+      "url": "https://www.novami.com/investors/press-releases/nova-reports-fourth-quarter-and-record-full-year-2025-results/",
+      "published": "2026-02-12",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "发行人匿名客户声明",
+      "boundary": "集成量测客户选择，不猜客户或当独立验证"
+    },
+    {
+      "id": "NOVA-Q226",
+      "url": "https://www.novami.com/investors/press-releases/nova-reports-record-second-quarter-2026-financial-results/",
+      "published": "2026-08-06",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文/检索",
+      "nature": "发行人财务/产品说明",
+      "boundary": "先进逻辑与封装混合口径，不全归前道"
+    },
+    {
+      "id": "ENTG-REORG",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130225000039/a2024arsfinal.htm",
+      "published": "2025-04-23（年报汇编封面）",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "发行人历史年报",
+      "boundary": "2024Q4 MC/AMH合并APS，包含非过滤业务；并非2026才合并"
+    },
+    {
+      "id": "ENTG-Q226",
+      "url": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex991.htm",
+      "published": "2026-08-04",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "发行人财务",
+      "boundary": "同次APS三期可比列、集团Q2现金与购置；非产品独立现金"
+    },
+    {
+      "id": "ENTG-TORRENTO",
+      "url": "https://www.entegris.com/content/dam/product-assets/torrentoxfilter/datasheet-torrento-x-series-7552.pdf",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方PDF正文",
+      "nature": "供应商规格",
+      "boundary": "酸碱/清洗、膜相容性与使用点；截留等级不当实际缺陷改善"
+    },
+    {
+      "id": "ENTG-AMC",
+      "url": "https://www.entegris.com/en/home/products/gas-filtration-and-purification/amc-filters.html",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "供应商分类",
+      "boundary": "光刻机/工具/厂房AMC分开"
+    },
+    {
+      "id": "PALL-LITHO",
+      "url": "https://www.pall.com/en/microelectronics/semiconductor/photolithography.html",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "竞争供应商说明",
+      "boundary": "光刻化学过滤竞争路线，不证明与任一型号可互换"
+    },
+    {
+      "id": "PALL-SINGAPORE",
+      "url": "https://www.pall.com/en/about-pall/press-release/singapore-grand-opening.html",
+      "published": "2024-06-13",
+      "accessed": "2026-10-22",
+      "retrieval": "官方正文",
+      "nature": "历史工厂声明",
+      "boundary": "光刻/湿刻过滤供给扩展，工厂不代表各型号合格增供"
+    },
+    {
+      "id": "PALL-PHOTOKLEEN",
+      "url": "https://shop.pall.com/us/en/microelectronics/semiconductor/zidgri78kcc",
+      "published": null,
+      "accessed": "2026-10-22",
+      "retrieval": "官方检索索引；正文403",
+      "nature": "受限产品索引",
+      "boundary": "仅作产品/相容性线索；不据数值规格判性能"
+    }
+  ],
+  "findings": {
+    "cohort": "IREN—Microsoft Childress H1—4",
+    "reportedAcceptedLowerBoundItMw": 50,
+    "exactCurrentAcceptedTotal": null,
+    "actualSuccessfulTasks": null,
+    "paidGpuHours": null,
+    "trancheReceipts": null,
+    "deliveryTargetItMw": 200,
+    "eventDeadline": "2026-12-31 America/Chicago",
+    "dataCutoff": "2027-01-31 Asia/Shanghai",
+    "fullMigrationScoreable": false,
+    "deliveryTargetObservations": 1,
+    "deliveryResult": "not_due",
+    "newCIds": 0,
+    "originalCandidateRows": 19,
+    "currentCandidateRows": 19,
+    "candidateDecisions": [
+      "前道：专项评估完成，维持未编号观察",
+      "过滤：专项评估完成，维持未编号观察"
+    ],
+    "filtrationReportingChange": "2024Q4 MC+AMH→APS，APS非纯过滤，MS CMP另列",
+    "procurementLinkToChildressProven": false
+  },
+  "limits": [
+    "公开接受容量只是交付代理，不是任务产出或付费利用率",
+    "IREN目录读取受限，定向检索未见后续接受不构成排他证明，登记前已知事件需剔除",
+    "Exa APLD检索成功，过滤检索免费限流后用官方原文；未安装或读取平台登录态",
+    "客户采购净价、同工况资格、更换/复购、主题投入与现金未齐，不确认产品短缺或超额回报",
+    "未做全量周扫、估值刷新、S阶段调整或新C编号"
+  ],
+  "artifacts": {
+    "original": "tasks/results/research-2026-10-22-childress-protocol-v1.json",
+    "clarified": "tasks/results/research-2026-10-22-childress-protocol-v1-1.json",
+    "financials": "tasks/results/research-2026-10-22-financial-bridge.json",
+    "cohort": "signals/2026-10-22-mh02-childress-baseline.md",
+    "frontEnd": "reviews/2026-10-22-front-end-process-control.md",
+    "filtration": "reviews/2026-10-22-ultrapure-filtration.md"
+  }
+}

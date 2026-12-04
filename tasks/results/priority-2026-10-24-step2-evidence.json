@@ -1,0 +1,161 @@
+{
+  "checkedAt": "2026-10-24",
+  "step": 2,
+  "executionStatus": "current-public-source-check-complete",
+  "objectiveSatisfied": false,
+  "sources": [
+    {
+      "key": "amat-provision-news",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-unveils-next-gen-chipmaking-products",
+      "retrievedAt": "2026-10-24T20:44:17.669263+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "1e62dbdfdda01fdb551e5cef037dd8897efc05c2c69190d9369938737b751709",
+      "bytes": 13113,
+      "cache": "/tmp/ai-chain-priority-20261024/amat-provision-news.txt",
+      "sourceType": "supplier_first_party",
+      "independentCustomerConfirmation": false,
+      "usableBody": true,
+      "publishedAt": "2025-10-07",
+      "finding": "PROVision 10器件内套刻；匿名多客户使用。无同场与1390替换比较。",
+      "archive": "sources/archive/2026-10-24-priority/text/step2-amat-provision-news.txt"
+    },
+    {
+      "key": "amat-provision-product",
+      "url": "https://www.appliedmaterials.com/us/en/product-library/provision-10-ebeam-metrology.html",
+      "retrievedAt": "2026-10-24T20:44:19.316411+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "1aa704644182b06af9dbd08f7d9a1a9af95b1fad38dbf1fb42e30f4951ae69ef",
+      "bytes": 2805,
+      "cache": "/tmp/ai-chain-priority-20261024/amat-provision-product.txt",
+      "sourceType": "supplier_first_party",
+      "independentCustomerConfirmation": false,
+      "usableBody": true,
+      "archive": "sources/archive/2026-10-24-priority/text/step2-amat-provision-product.txt"
+    },
+    {
+      "key": "yieldstar-product",
+      "url": "https://www.asml.com/en/products/metrology-and-inspection-systems/yieldstar-1390",
+      "retrievedAt": "2026-10-24T20:44:22.312919+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "76ca4f85fb6ca38028ae00247d0dd4289e68ce74ce40bee2673ef73ac2aa9671",
+      "bytes": 16090,
+      "cache": "/tmp/ai-chain-priority-20261024/yieldstar-product.txt",
+      "sourceType": "supplier_first_party",
+      "independentCustomerConfirmation": false,
+      "usableBody": true,
+      "archive": "sources/archive/2026-10-24-priority/text/step2-yieldstar-product.txt"
+    },
+    {
+      "key": "entg-2017",
+      "url": "https://www.entegris.com/en/home/about-us/news/entegris-announces-single-ultraclean-filtration-solution-for-fine-chemical-and-semiconductor-manufacturing.html",
+      "retrievedAt": "2026-10-24T20:44:17.745314+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "94c4ed73f483c56c0354e64b5388c4d7d0354929030aa4611b9e0022e31daa41",
+      "bytes": 379,
+      "cache": "/tmp/ai-chain-priority-20261024/entg-2017.txt",
+      "sourceType": "supplier_first_party",
+      "independentCustomerConfirmation": false,
+      "usableBody": false,
+      "finding": "提取失败/只有图片；HTTP200未取得有效正文，不新确认SKU或现场资格。",
+      "archive": "sources/archive/2026-10-24-priority/text/step2-entg-2017.txt"
+    },
+    {
+      "key": "entg-sku",
+      "url": "https://www.entegris.com/shop/en/USD/products/liquid-filtration-and-purification/liquid-filters/Torrento-X-Filter/p/TorrentoXFilter?variant=TRSM04E00P6M31SP",
+      "retrievedAt": "2026-10-24T20:44:19.383758+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "d669eaade57c13bb5d081b8ff95c30bcf76d9613b0c004c84f921626a0cd5244",
+      "bytes": 362,
+      "cache": "/tmp/ai-chain-priority-20261024/entg-sku.txt",
+      "sourceType": "supplier_first_party",
+      "independentCustomerConfirmation": false,
+      "usableBody": false,
+      "finding": "提取失败/只有图片；HTTP200未取得有效正文，不新确认SKU或现场资格。",
+      "archive": "sources/archive/2026-10-24-priority/text/step2-entg-sku.txt"
+    },
+    {
+      "key": "pall-spm",
+      "url": "https://shop.pall.com/us/en/microelectronics/semiconductor/chemicals/zidgri78maz",
+      "retrievedAt": "2026-10-24T20:44:21.868660+08:00",
+      "http": "200",
+      "error": "",
+      "sha256": "19adb5af0fc0088d1f2a5699e81adc10c656fbb0f380cde05a6b42a3e9f44d0f",
+      "bytes": 7326,
+      "cache": "/tmp/ai-chain-priority-20261024/pall-spm.txt",
+      "sourceType": "supplier_first_party",
+      "independentCustomerConfirmation": false,
+      "usableBody": true,
+      "publishedAt": null,
+      "finding": "Pall SPM路线温压配对可读取；不同过滤等级，不能证明7nm同场替换。",
+      "archive": "sources/archive/2026-10-24-priority/text/step2-pall-spm.txt"
+    }
+  ],
+  "retrievalLimit": "Exa free MCP 429; fallback web search + Jina; not all commercial records public",
+  "objects": [
+    {
+      "key": "YieldStar1390",
+      "fields": {
+        "namedCustomerQualification": {
+          "value": null,
+          "status": "not-obtained"
+        },
+        "qualifiedOutput": {
+          "value": null,
+          "status": "not-obtained"
+        },
+        "repeatNetPrice": {
+          "value": null,
+          "status": "not-obtained"
+        },
+        "sameSiteReplacement": {
+          "value": null,
+          "status": "not-obtained"
+        },
+        "productCash": {
+          "value": null,
+          "status": "not-obtained"
+        }
+      }
+    },
+    {
+      "key": "TorrentoX-TRSM04E00P6M31SP-SPM",
+      "fields": {
+        "namedCustomerQualification": {
+          "value": null,
+          "status": "not-obtained"
+        },
+        "qualifiedOutput": {
+          "value": null,
+          "status": "not-obtained"
+        },
+        "repeatNetPrice": {
+          "value": null,
+          "status": "not-obtained"
+        },
+        "sameSiteReplacement": {
+          "value": null,
+          "status": "not-obtained"
+        },
+        "productCash": {
+          "value": null,
+          "status": "not-obtained"
+        }
+      }
+    }
+  ],
+  "newEvidence": [
+    "AMAT PROVision10 direct on-device overlay route",
+    "Pall SPM rated pressure-temperature pairs"
+  ],
+  "prohibitedInferences": [
+    "anonymous customer = named qualification",
+    "ratings = actual fab conditions",
+    "group margin = product cash",
+    "different retention = qualified replacement"
+  ]
+}

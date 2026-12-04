@@ -1,0 +1,66 @@
+---
+import Base from '../layouts/Base.astro';
+import type { ImageBrief } from '../lib/image-brief';
+interface Props { brief: ImageBrief }
+const { brief } = Astro.props;
+const version = brief.version;
+const reviewHref = version === 5 ? '/reviews/2026-10-27-image-brief-v5-concise/' : version === 4 ? '/reviews/2026-10-27-image-brief-project-global/' : '/reviews/2026-10-26-image-brief-v3-review/';
+---
+<Base title={`产业汇报图片 · V${version}`} active="/brief/" wide>
+  <header class="page-heading"><p class="kicker">产业汇报图片 / V{version}</p><h1>{version === 5 ? 'AI产业链研究 · 精简汇报' : version === 4 ? 'AI产业链研究 · 项目全局汇报' : '从全景到每一个卡点'}</h1>
+    <p class="lead">{brief.counts.boards}张三栏总览 · {brief.counts.mobile}张手机大字图。保留全部{brief.counts.constraints}项登记，围绕需求、交付、利润与证据展开。</p>
+    {version >= 4 && <p class="source-note">项目全景、研究主线、重点案例与下一步；原事实日期和未知项保留。</p>}
+    <p class="source-note">图卡编排 {brief.date} · 完整扫描 {brief.scanDate} · 事实观察期逐卡保留。研究情景与待验证关系不作为已确认实绩。</p>
+    <div class="image-links"><a href={`/downloads/ai-industry-brief-v${version}.zip`} download>下载总览 ZIP</a><a href={`/downloads/ai-industry-brief-v${version}-mobile.zip`} download>下载手机版 ZIP</a><a href={reviewHref}>内容复核与来源</a><a href="/brief/">长文汇报</a>{version !== 5 && <a href="/brief/images/">阅读精简版V5</a>}{version !== 4 && <a href="/brief/images/v4/">26张版V4</a>}{version !== 3 && <a href="/brief/images/v3/">历史V3</a>}</div>
+  </header>
+  <section class="image-toolbar" aria-label="图卡筛选"><div class="image-modes"><button type="button" data-image-mode="boards" aria-pressed="true">总览 {brief.counts.boards}张</button><button type="button" data-image-mode="mobile" aria-pressed="false">手机 {brief.counts.mobile}张</button></div><label>查找主题、卡点或公司<input type="search" id="image-search" placeholder="例如 C57、MFC、AXTI" /></label></section>
+  <p id="image-count" role="status">总览 {brief.counts.boards}张</p>
+  <div class="image-gallery">{brief.pages.map(page => <a class="image-card" href={`/brief/images/${page.slug}/`} data-image-card data-mobile={String(page.mobile)} data-search={page.searchText.toLowerCase()} hidden={page.mobile}>
+    <div class="image-thumb"><img src={`/brief-assets/v${version}/${page.image}`} width={page.width} height={page.height} loading="lazy" alt={`${page.title} · ${page.mobile ? '手机大字图' : '三栏总览'}`} /></div>
+    <span class="image-number">{String(page.page).padStart(2, '0')}{page.mobile ? page.slug.endsWith('-a') ? 'A' : 'B' : ''} · {page.kind === 'appendix' ? page.ids.join(' / ') : '研究正文'}</span><h2>{page.title}</h2>
+  </a>)}</div>
+  <p id="image-empty" hidden>没有匹配图卡，请换一个主题、编号或公司名称。</p>
+  <noscript><p>当前显示总览版。手机图可从任一总览的阅读页进入，也可下载手机版离线阅读。</p></noscript>
+</Base>
+<script>
+  const search = document.querySelector<HTMLInputElement>('#image-search')!;
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-image-mode]')];
+  const cards = [...document.querySelectorAll<HTMLAnchorElement>('[data-image-card]')];
+  const params = new URLSearchParams(location.search);
+  let mode = ['boards', 'mobile'].includes(params.get('view') || '') ? params.get('view')! : matchMedia('(max-width: 680px)').matches ? 'mobile' : 'boards';
+  search.value = params.get('q') || '';
+  function update() {
+    const query = search.value.trim().toLowerCase();
+    let count = 0;
+    for (const card of cards) {
+      card.hidden = (card.dataset.mobile === 'true') !== (mode === 'mobile') || !card.dataset.search!.includes(query);
+      if (!card.hidden) count++;
+    }
+    buttons.forEach(button => button.setAttribute('aria-pressed', String(button.dataset.imageMode === mode)));
+    document.querySelector('#image-count')!.textContent = `${mode === 'mobile' ? '手机' : '总览'}：${count}张匹配图卡`;
+    (document.querySelector('#image-empty') as HTMLElement).hidden = count > 0;
+    const url = new URL(location.href); url.searchParams.set('view', mode);
+    query ? url.searchParams.set('q', search.value.trim()) : url.searchParams.delete('q');
+    history.replaceState(null, '', url);
+  }
+  buttons.forEach(button => button.addEventListener('click', () => { mode = button.dataset.imageMode!; update(); }));
+  search.addEventListener('input', update); update();
+</script>
+<style>
+  h1 { text-wrap:balance; }
+  .image-links,.image-modes { display:flex;flex-wrap:wrap;gap:12px; }
+  .image-links a { padding:8px 12px;border:1px solid var(--rule);border-radius:6px; }
+  .image-toolbar { display:flex;flex-wrap:wrap;align-items:end;gap:18px;padding:18px 0;border-block:1px solid var(--rule); }
+  button,input { font:inherit;color:var(--ink);background:var(--bg-card);border:1px solid var(--rule);border-radius:6px;padding:10px 12px; }
+  button { cursor:pointer; } button[aria-pressed=true] { color:var(--accent);border-color:var(--accent); }
+  label { display:grid;gap:6px;flex:1;min-width:220px;font-size:14px; } input { width:100%;min-width:0; }
+  .image-gallery { display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-block:24px; }
+  .image-card { min-width:0;border:1px solid var(--rule);border-radius:10px;padding:12px;background:var(--bg-card);color:var(--ink); }
+  .image-thumb { height:330px;background:#0e1827;overflow:hidden;border-radius:6px; }
+  .image-thumb img { width:100%;height:100%;object-fit:contain;object-position:top; }
+  h2 { font-size:18px;line-height:1.5;margin:8px 0;overflow-wrap:anywhere; }
+  .image-number { display:block;font-size:12px;color:var(--muted);margin-top:12px;overflow-wrap:anywhere; }
+  [hidden] { display:none!important; }
+  @media(max-width:950px) { .image-gallery { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+  @media(max-width:550px) { .image-gallery { grid-template-columns:minmax(0,1fr); }.image-thumb { height:380px; } }
+</style>

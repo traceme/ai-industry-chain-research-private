@@ -1,0 +1,115 @@
+{
+  "date": "2026-10-16",
+  "scope": "MRVL收购付款核验：Celestial单一原股东实际收款及两份转售注册文件",
+  "sources": {
+    "sellerQuarter": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1616533/000161653326000043/peng-20260529.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch87-penguin-q3.txt",
+      "sha256": "2a0b4536c533a0039619e6eb6e204d82c2859335ffe8747d78c389960549ff3e",
+      "publicationDate": "2026-07-07",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina读取官方申报",
+      "independence": "Penguin对自己收款的一手披露；正文/附注/目录同一申报",
+      "periodEnd": "2026-05-29"
+    },
+    "sellerIndex": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1616533/000161653326000043/0001616533-26-000043-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch87-penguin-index.txt",
+      "sha256": "7a5cd2b6c6c5864fe2475e64e3dc311d3a1292dcc295c8c2359124b27b9c461a",
+      "publicationDate": "2026-07-07",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina读取官方申报",
+      "independence": "Penguin对自己收款的一手披露；正文/附注/目录同一申报"
+    },
+    "sellerNote": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1616533/000161653326000043/R11.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch87-penguin-investments.txt",
+      "sha256": "be0e296f80305ae2165c8000b89af2a12dc0bf06d19528fb3bd7e5a19c9b389e",
+      "publicationDate": "2026-07-07",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina读取官方申报",
+      "independence": "Penguin对自己收款的一手披露；正文/附注/目录同一申报"
+    },
+    "resaleFebruary": {
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001193125-26-040188/d10843d424b7.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch87-mrvl-resale.txt",
+      "sha256": "612c0d70793af2a969140a02d2834785d29fa482b32c48f8df9f5b6c75e17633",
+      "publicationDate": "2026-02-06",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina读取官方申报",
+      "independence": "Marvell一手注册文件，非成交或付款凭证"
+    },
+    "resaleMarch": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000119312526115973/d11165d424b7.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch87-mrvl-resale2.txt",
+      "sha256": "b4a2b75d3a787608d579079978583ea746047cad8e33ca7c0cc5201e3f53a67f",
+      "publicationDate": "2026-03-19",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina读取官方申报",
+      "independence": "Marvell一手注册文件，非成交或付款凭证"
+    }
+  },
+  "seller": {
+    "name": "Penguin Solutions, Inc.",
+    "ticker": "PENG",
+    "market": "Nasdaq",
+    "cik": "1616533",
+    "investmentBookUSDm": 5.2,
+    "investmentBookDate": "2025-08-29",
+    "closingDate": "2026-02-02",
+    "cashReceivedUSDm": 10.5,
+    "stockReceivedShares": 281834,
+    "stockFairValueUSDm": 22.2,
+    "recognizedGainUSDm": 27.5,
+    "stockSaleDate": "2026-02-23",
+    "stockSoldShares": 281834,
+    "stockSaleProceedsUSDm": 21.7,
+    "recognizedSaleLossUSDm": 0.5,
+    "totalCashFromMergerAndLaterStockSaleUSDm": 32.2,
+    "totalCashIsNotAllMarvellPayment": true
+  },
+  "earnout": {
+    "beneficiary": "Penguin仅自身权利",
+    "firstRevenueThresholdUSDm": 500,
+    "firstThresholdComparator": ">=",
+    "fullRevenueThresholdUSDm": 2000,
+    "fullThresholdComparator": ">",
+    "deadline": "Marvell FY2029期末",
+    "settlement": "可变数量MRVL普通股",
+    "sellerAssetRecognizedAsOf20260529": false,
+    "marvellLiabilityZeroProven": false,
+    "actualMilestoneAchievedProven": false
+  },
+  "probes": [
+    {
+      "source": "resaleFebruary",
+      "finding": "24,222,758股转售登记，注册不等于售出；Marvell不取得售股款；小股东合并列示，未找到Penguin单列名称/281,834股对应行",
+      "closesCashReconciliation": false
+    },
+    {
+      "source": "resaleMarch",
+      "finding": "300,874股转售登记，不提供逐笔现金付款/保留款结算",
+      "closesCashReconciliation": false
+    }
+  ],
+  "cashReconciliation": {
+    "previousEvidence": "tasks/results/p13-seventy-third-batch-mrvl.json",
+    "originalResidualUSDm": 22.5,
+    "measurementAdjustmentUSDm": 3.7,
+    "latestResidualUSDm": 26.2,
+    "closed": false,
+    "reason": "单一股东收款及转售登记不能推出总交易净付款、保留款或第三笔收购的现金"
+  },
+  "coreComplete": false,
+  "companyComplete": false,
+  "valuationChanged": false,
+  "closedFields": [
+    "Penguin交割现金、收到股票及后续卖股现金分列",
+    "该股东收入里程碑条款及截至5月29日未确认或有资产"
+  ],
+  "remaining": [
+    "整笔收购付款、取得现金、保留款及其他交易之间的完整勾稽",
+    "MRVL当期实付息税及完整正常化FCFF/EV",
+    "custom核心收入/利润/回款三期证据、业务纯度及完整流动性"
+  ]
+}

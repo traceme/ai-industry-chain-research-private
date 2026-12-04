@@ -1,0 +1,123 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T06:03:24.279536+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "Project Review: repository checks/status report; no authoritative research change, classified no research progress, no external-blocker streak.",
+  "thisGoalTurn": "Source-bound hedge classification, explicit operating/capital single-count policy, cash-base qualification, publication and current/historical handoff separation.",
+  "validation": {
+    "sourceAndFingerprintChecks": 56,
+    "besiFinancialTests": 36,
+    "newFinancialTests": 8,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 192,
+    "indexedPages": 191,
+    "httpRoutes": 9,
+    "reportNumericCells": 21,
+    "classificationAndInputCells": 66,
+    "visuallyInspectedLayouts": 4,
+    "actualSearchClick": true,
+    "finalBuildAfterDocumentCleanup": true,
+    "finalHtmlMatchesInspectedBuild": true
+  },
+  "source": {
+    "annualOfficialBinaryMatchesArchive": true,
+    "halfOfficialJinaMatchesArchive": true,
+    "annualPDFPagesVisuallyInspected": [
+      198,
+      233,
+      239,
+      240
+    ],
+    "halfPDFPagesVisuallyInspected": [
+      12,
+      15
+    ],
+    "webToolPDFsAccessible": false,
+    "fallback": "Official annual direct binary; official half-year Jina body plus matching archived PDF, same-day research acquisition; access failure is not nondisclosure.",
+    "juneBalancesAlreadyKnownInP13": true,
+    "newQuote": false,
+    "newReportingPeriod": false,
+    "newCalendarCheck": false
+  },
+  "accountingPolicy": {
+    "hedges": "operating",
+    "historicalResidual": "matched pretax settlement cost minus cash already retained in base",
+    "forwardResidual": "incremental after-tax cash versus all embedded forecast costs/WC",
+    "duplicateCapitalDeductionAllowed": false
+  },
+  "documentCleanup": {
+    "currentHandoffLines": 56,
+    "currentNextPhaseLines": 20,
+    "archivedHandoffLines": 922,
+    "archivedNextPhaseLines": 717,
+    "historyPreserved": true
+  },
+  "completionAudit": [
+    {
+      "requirement": "1. Recent disclosures and high-value gaps",
+      "state": "partial",
+      "evidence": [
+        "reviews/2026-10-18-disclosure-checkpoints.md",
+        "reviews/2026-10-19-besi-hedge-cash-capital.md"
+      ],
+      "remaining": "Actual scheduled results and decisive cash/product evidence are not yet complete."
+    },
+    {
+      "requirement": "2. Nine concise six-field cards",
+      "state": "structure complete",
+      "evidence": "signals/_focus-cards.md",
+      "verifiedCards": 9,
+      "verifiedFields": 54,
+      "limits": "Underlying core evidence gaps retained; not full 9/9 economic validation."
+    },
+    {
+      "requirement": "3. Priority financial/valuation closure extended to22",
+      "state": "incomplete",
+      "evidence": "signals/_valuation-readiness.md",
+      "conditional": 19,
+      "missingValuationFacts": 3,
+      "remaining": "Matched operating tax/hedge cash, new ROU/current capital and broader normalized inputs still missing; five working baselines are research choices, not verified current fair values."
+    },
+    {
+      "requirement": "4. Shared status entry points",
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-besi-hedge-mapping-http.json"
+      ],
+      "limits": "Shared state includes unknowns; historical/current handoffs separated."
+    }
+  ],
+  "requiredRemainingInputs": [
+    "Actual net hedge settlement and its cash-flow classification/amount retained in the base",
+    "Same-contract/date/FX scope and matched operating cash tax",
+    "TTM new ROU, additional WC excluding duplicate hedges, and current other capital"
+  ],
+  "nextAction": "Check BESI half-year disclosure coverage/new ROU, then necessary cash tax, settlements/other awards and post-period capital; preserve unavailable facts and avoid re-fetching known balances or adding growth grids.",
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_besi_hedge_mapping.py": "f848d4c5743639e6a700c7ff721c4d537786cd60a95bdca58b254f19f2f724d8",
+    "tasks/test_p14_besi_hedge_mapping.py": "3d01434447314300afaba3806d63cac0fc2c75711d284c190a997511b85e559d",
+    "reviews/2026-10-19-besi-hedge-cash-capital.md": "764150433bff950ea0e26912cec69ec9530530653e9ab6fd268f49775e0a05e0",
+    "reviews/2026-10-19-besi-normalized-budget.md": "0fe0f1ffd75dd95f82600f0f87aa97bfc587acf53ab8f60f6d74f79ec3e9ebaa",
+    "companies/BESI-AS.md": "4508586bc124f68ed6a6deb7ae58ffcbeaeb541fa9e685ba4ecd59c24f92c167",
+    "signals/_weekly-status.md": "3ad0aedae9d4a595273a895449211e87e5ca4fea90e3e853708eb1e4fc0624e7",
+    "signals/_valuation-readiness.md": "068035ef58503c465c55fff295dc2b0743634e48cba79aa15b067e58d22f3480",
+    "watchlist.md": "11b07a3ca57c39f7ef2e7df15c369e398b5e59c3adb233211e0c99f5fe95400f",
+    "docs/BRIEF.md": "4b7571928ac5039d0727162ce7e0e2ab6234e03671e4567f47f45287d6f7b555",
+    "docs/PHASE.md": "62410d2ab44781e427af50ae789c889ea2870c3babc0819206a199a062e635e8",
+    "docs/NEXT-PHASE.md": "fde364df2feff545a60793a2d9a7472afaccfdba3f97dad36c3ede7507e174be",
+    "handoff.md": "0b9aa8515d99ccf6062400a69b7e491155c214d2a5d4fe89fbb9a51885948cf1",
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "browserSession": "p14-besi-hedge-mapping closed; native CDP input and hit-tested result click, no destination direct navigation",
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "consecutiveExternalBlockerTurns": 0
+}

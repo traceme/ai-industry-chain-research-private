@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "desktop": {
+    "heading": 90.375,
+    "url": "http://172.16.22.239:4322/companies/ASML/#asml%E7%9F%AD%E5%80%BA%E4%B8%8E%E7%A7%9F%E8%B5%81%E6%97%A7%E5%87%80%E7%8E%B0%E9%87%91%E7%BC%BA%E9%A1%B9%E5%AE%9A%E4%BD%8D",
+    "viewport": 1280,
+    "width": 1280
+  },
+  "mobileLight": {
+    "tables": [
+      {
+        "client": 356,
+        "scroll": 450,
+        "text": "2025年末项目\t读数与勾稽\n现金及短期投资\t12,916.0＋405.9＝13,321.9\n非流动债务\t2,709.0\n短期借款与到期长期债务\t1,681.9＝到期长期债务990.2＋商业票据账面691.7；票据本金693.0不混作账面金额\n租赁负债\t流动60.8＋非流动190.6＝251.4，其中融资租赁16.5；位于应计及其他负债，不能因债务表未列而记零\n账面净现金计算\t不含租赁8,931.0；计融资租赁8,914.5；计全部租赁8,679.6"
+      },
+      {
+        "client": 356,
+        "scroll": 450,
+        "text": "现金项目\tUS GAAP\tEU-IFRS\tIFRS减US GAAP\n经营现金\t-482.6\t-481.5\t1.1\n投资现金\t-1,413.9\t-1,399.7\t14.2\n融资现金\t-4,354.5\t-4,369.8\t-15.3\n三类合计\t-6,251.0\t-6,251.0\t0.0\nOCF减固定及无形投入\t-1,290.9\t-1,275.6\t15.3"
+      }
+    ],
+    "viewport": 390,
+    "width": 390
+  },
+  "mobileDark": {
+    "cashTable": "现金项目\tUS GAAP\tEU-IFRS\tIFRS减US GAAP\n经营现金\t-482.6\t-481.5\t1.1\n投资现金\t-1,413.9\t-1,399.7\t14.2\n融资现金\t-4,354.5\t-4,369.8\t-15.3\n三类合计\t-6,251.0\t-6,251.0\t0.0\nOCF减固定及无形投入\t-1,290.9\t-1,275.6\t15.3",
+    "cashTableScroll": 94,
+    "debtTableScroll": 94,
+    "theme": "dark",
+    "viewport": 390,
+    "width": 390
+  },
+  "visualInspection": "五张截图已视检；两个新表格移动端保留局部横向滚动，滚动后读到尾列；全页无横向溢出",
+  "screenshots": [
+    "/tmp/ai-chain-p13-20261015/batch43-desktop.png",
+    "/tmp/ai-chain-p13-20261015/batch43-mobile-light.png",
+    "/tmp/ai-chain-p13-20261015/batch43-mobile-right.png",
+    "/tmp/ai-chain-p13-20261015/batch43-mobile-dark.png",
+    "/tmp/ai-chain-p13-20261015/batch43-mobile-cash-right.png"
+  ]
+}

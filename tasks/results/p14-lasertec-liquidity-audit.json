@@ -1,0 +1,147 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T06:57:14.787883+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "Lasertec other awards and approved director bonus paired and published; real progress.",
+  "thisGoalTurn": "Selected and paired initial/forward operating-cash budget; integrated dated credit and fixed-cost revenue-decline liquidity stress; published.",
+  "validation": {
+    "sourceBudgetCapitalAndFingerprintChecks": 76,
+    "lasertecFinancialTests": 29,
+    "newFinancialTests": 8,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 195,
+    "indexedPages": 194,
+    "httpRoutes": 10,
+    "reportNumericCellsMatched": 31,
+    "classificationAndInputCellsMatched": 66,
+    "visuallyInspectedLayouts": 4,
+    "actualSearchClickVerified": true
+  },
+  "source": {
+    "archivedOfficialPdfHashMatched": true,
+    "officialAnnualJinaFresh": true,
+    "annualPagesVisuallyInspected": [
+      20,
+      70,
+      74,
+      90
+    ],
+    "credit40000AlreadyKnownNotNewDiscovery": true,
+    "newQuote": false,
+    "newReportingPeriod": false,
+    "newCalendarCheck": false
+  },
+  "model": {
+    "initialCashResearchReserve": "80000",
+    "actualMinimumCashVerified": false,
+    "sourceSamePathQuarterEnvelope": "55617.085602823035",
+    "extraFutureAdvanceGap": "21120",
+    "datedLeasePrincipal": "44",
+    "combinedResearchEnvelope": "76781.085602823035",
+    "firstYearCashRetention": "8000",
+    "firstYearOtherNetInvestment": "7187.83941109688952881966288",
+    "priorTotalNetInvestmentFcffAndOperatingValueUnchanged": true,
+    "initialAndIncrementalCashPairedOnce": true,
+    "creditAddedToEquity": false,
+    "currentCreditAvailability": null,
+    "partialCapitalAfterReserve": "-7121.219969",
+    "negativeNetBridgeClaimedAsCurrentBankDeficit": false,
+    "realNoncashAwardExpense": null,
+    "provisionAddbackUsedAsFullSbc": false,
+    "stressRevenueDecline": ".30",
+    "automaticOperatingAssetRelease": false,
+    "positiveStressCashUsedAsSolvencyProof": false,
+    "financialPrincipalDeductedTwiceFromValuation": false,
+    "currentFairValueClaimed": false
+  },
+  "completionAudit": [
+    {
+      "requirement": "1. Close recent high-value evidence gaps",
+      "state": "partial",
+      "evidence": [
+        "reviews/2026-10-18-disclosure-checkpoints.md",
+        "reviews/2026-10-19-besi-lease-liquidity-budget.md",
+        "reviews/2026-10-19-lasertec-awards-bonus-capital.md",
+        "reviews/2026-10-19-lasertec-liquidity-budget.md"
+      ],
+      "remaining": "Scheduled actual reports, cash/product evidence and capital remain incomplete."
+    },
+    {
+      "requirement": "2. Nine concise six-field cards",
+      "state": "structure complete",
+      "evidence": "signals/_focus-cards.md",
+      "cards": 9,
+      "fields": 54,
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": "3. Priority cash/valuation closure extended to22",
+      "state": "incomplete",
+      "evidence": "signals/_valuation-readiness.md",
+      "conditionalCompanies": 19,
+      "missingValuationFacts": 3,
+      "remaining": [
+        "DISCO cash buffer and future cash retention matched with full tax/growth investment budget",
+        "Evidence of chosen funding/maintenance budget adequacy; actual operating tax and matching award settlements",
+        "Current credit terms, dated shares and complete capital pairing; required facts kept distinct from research choices"
+      ]
+    },
+    {
+      "requirement": "4. Shared current status",
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-lasertec-liquidity-http.json"
+      ],
+      "currentAndHistoricalHandoffsSeparated": true
+    }
+  ],
+  "nextAction": "DISCO65.000 billionJPY buffer currently references quarterly expenses; pair full same-path tax/reinvestment and future cash retention, without duplicating management use-of-funds or construction plans.",
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "priorLasertecThreeFinancialJsonUnchanged": true,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_lasertec_liquidity.py": "1382d5f36faa0b1467c39bfb8b57a57ee6d079ab51c20d134147a36f9caf59e9",
+    "tasks/test_p14_lasertec_liquidity.py": "93ee00a5ac9f719e9427ed71aff57cd4666bed0f59f4d9a7f8518829a87ddde6",
+    "reviews/2026-10-19-lasertec-liquidity-budget.md": "43fecbafd80b095ffb730fd899ae3edf3f2e549c832ab2596edbb61e36bf6a89",
+    "reviews/2026-10-19-lasertec-awards-bonus-capital.md": "ecf97dcf61400d4bfe43ab86420ee7a7c4eb7f422ae9fd06d988e58344f5f60b",
+    "reviews/2026-10-19-lasertec-maintenance-capital.md": "a484b2e8e042e8a3377293e01fa31841481dfffc50f358f7f6a7884f37bcc04c",
+    "companies/6920-T.md": "54de3cf2d6026d3a3ddf4f21fb11dab74d755fc18605b823d0fd09881de1611f",
+    "signals/_weekly-status.md": "d6c35ab0939ce8da47642ec73883ec933374955056136542be874e1df6e0a5ad",
+    "signals/_valuation-readiness.md": "a32cc7be67f83502a4f6249fffd1c3dd205812fb6a59880ef42952b8d7ce2795",
+    "watchlist.md": "cd0357fc7b1e74af8b5b381e6d18badfa9103062cf60bba4f008a64b92cf6657",
+    "docs/BRIEF.md": "a1e30e9451b8a768a25173ec536e897616632d38771a05f7da1325a2c207e21c",
+    "docs/PHASE.md": "a6fd015ce8d3b57453cb5b7e9676de9a5c6ad5bb50330acf976cb562e8e93321",
+    "docs/NEXT-PHASE.md": "df818ffda9d06d09b7c0eef3b1c22645aa24a99544a4e7383ed21a57d362a052",
+    "handoff.md": "32847606e3ffc524ffaebb42b35ddc821b0da83f583bc64ab691443b94b33f91",
+    "tasks/results/p14-lasertec-liquidity-checks.md": "a9299117f858cda667d47f5a0543ba5fcd266b569ee68d2397cea7117fabbaa8"
+  },
+  "evidenceHashes": {
+    "tasks/results/p14-lasertec-liquidity.json": "2ca085f98ef53c812a3bfa9460587c9232f156e9e3587377adcedd190c81e352",
+    "tasks/results/p14-lasertec-liquidity-http.json": "83a8bf299ce194fcc9f403f4f206523d9843c28b9bd01a0cf5eb0128282ff721",
+    "tasks/results/p14-lasertec-liquidity-layout.json": "45f46a783e24cd5c6b5f94ac86d7544506c33e738dd0162e12eaf58f4374877a",
+    "tasks/results/p14-lasertec-liquidity-search.json": "466bf202958104c962b7f4901cf2372a869a1aa0547a9d4702d50d6ad14ad329"
+  },
+  "sourceVisualEvidenceHashes": {
+    "/tmp/ai-chain-p14-lasertec-liquidity/annual-20.png": "8c67e04606d52cb4256c7ec21f03eb05de6e3718c53b83eae385a2c0f300e3f5",
+    "/tmp/ai-chain-p14-lasertec-liquidity/annual-70.png": "6d9efaa35785c9fa018cf21f0a97de644dd16d6c50b66bf1f9a553553e89bf1a",
+    "/tmp/ai-chain-p14-lasertec-liquidity/annual-74.png": "25c762a9d907840c78e75725783ea92dca316e835e00f7cdab54235348b91168",
+    "/tmp/ai-chain-p14-lasertec-liquidity/annual-90.png": "6191b4909b58ceec0dc9af20eae5b88b893268ac00c193f5be6ff3d484f007d0"
+  },
+  "validationLogHashes": {
+    "/tmp/ai-chain-p14-lasertec-liquidity/site-test.log": "8c31cbff9ecd814b581a848836b92340aa27bee7bfd1ac5a9018947fd3b3c813",
+    "/tmp/ai-chain-p14-lasertec-liquidity/site-build.log": "87fccc934d1302412e1ad8d8c187801227b7b25fea86344d6f237b63068d6ec3"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "browserSession": "p14-lasertec-liquidity closed; native input and observed hit-tested pointer search click",
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "consecutiveExternalBlockerTurns": 0
+}

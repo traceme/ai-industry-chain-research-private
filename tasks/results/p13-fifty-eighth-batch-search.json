@@ -1,0 +1,15 @@
+{
+  "passed": true,
+  "query": "特变电工",
+  "nativeInput": true,
+  "nativeAnchorClick": true,
+  "snapshot": "/tmp/ai-chain-p13-20261015/batch58-search-snapshot.txt",
+  "destination": {
+    "url": "http://172.16.22.239:4322/companies/600089-SS/#2026-10-16-%E7%89%B9%E5%8F%98%E7%94%B5%E5%B7%A5%E7%8E%B0%E9%87%91%E5%88%86%E7%B1%BB%E4%B8%8E%E7%94%B5%E6%B0%94%E8%AE%BE%E5%A4%87%E5%BA%8F%E5%88%97%E6%A0%B8%E9%AA%8C",
+    "viewport": 1280,
+    "width": 1280,
+    "heading": 90.484375
+  },
+  "interactionNote": "初次native click未自动滚动，目标y=1487.234375超出720高视口；显式scrollIntoView后重新native click到新增公司锚点。wait --url曾返回daemon忙错误，后续实际URL/heading位置独立核实。",
+  "firstAttemptScreenshot": "/tmp/ai-chain-p13-20261015/batch58-search-click-check.png"
+}

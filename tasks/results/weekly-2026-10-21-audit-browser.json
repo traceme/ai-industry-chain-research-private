@@ -1,0 +1,130 @@
+{
+  "checks": [
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "theme": "light",
+      "id": "C07",
+      "status": "待补原审",
+      "summaryHitTest": true,
+      "sourceSummaryHitTest": true,
+      "nativeOpen": true,
+      "horizontalOverflow": false,
+      "screenshot": "tasks/results/weekly-2026-10-21-ui/audit-C07-1280-light.png",
+      "sha256": "c49e31c3c90a7e1d6881b93a6a114ec57342ef6b1613b99c70b23ee0ae52656f"
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "theme": "light",
+      "id": "C65",
+      "status": "已关联原审",
+      "summaryHitTest": true,
+      "sourceSummaryHitTest": true,
+      "nativeOpen": true,
+      "horizontalOverflow": false,
+      "screenshot": "tasks/results/weekly-2026-10-21-ui/audit-C65-1280-light.png",
+      "sha256": "fe0e0fbd5401cb181f55cea5d0e4eba00c22c26bb01a22909003f1c350a61b89"
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "theme": "dark",
+      "id": "C07",
+      "status": "待补原审",
+      "summaryHitTest": true,
+      "sourceSummaryHitTest": true,
+      "nativeOpen": true,
+      "horizontalOverflow": false,
+      "screenshot": "tasks/results/weekly-2026-10-21-ui/audit-C07-1280-dark.png",
+      "sha256": "fd7b5cc3059b5a305a62adcedab136011080af2b2990e69598b15c5eb95f2de6"
+    },
+    {
+      "viewport": [
+        1280,
+        900
+      ],
+      "theme": "dark",
+      "id": "C65",
+      "status": "已关联原审",
+      "summaryHitTest": true,
+      "sourceSummaryHitTest": true,
+      "nativeOpen": true,
+      "horizontalOverflow": false,
+      "screenshot": "tasks/results/weekly-2026-10-21-ui/audit-C65-1280-dark.png",
+      "sha256": "26d1bcaf1b605fea0a5b19bb098ef727221efb5cc3d8089f99bf179f3f60e45e"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "id": "C07",
+      "status": "待补原审",
+      "summaryHitTest": true,
+      "sourceSummaryHitTest": true,
+      "nativeOpen": true,
+      "horizontalOverflow": false,
+      "screenshot": "tasks/results/weekly-2026-10-21-ui/audit-C07-390-light.png",
+      "sha256": "ea003556a63d5b1d0fc1f70a60e7366db95a3659c6ab568239f04a65e8393fbf"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "light",
+      "id": "C65",
+      "status": "已关联原审",
+      "summaryHitTest": true,
+      "sourceSummaryHitTest": true,
+      "nativeOpen": true,
+      "horizontalOverflow": false,
+      "screenshot": "tasks/results/weekly-2026-10-21-ui/audit-C65-390-light.png",
+      "sha256": "f3750df7881b3d0ba9d10ffefc542142529c0501323428caa191f1ed970910bc"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "id": "C07",
+      "status": "待补原审",
+      "summaryHitTest": true,
+      "sourceSummaryHitTest": true,
+      "nativeOpen": true,
+      "horizontalOverflow": false,
+      "screenshot": "tasks/results/weekly-2026-10-21-ui/audit-C07-390-dark.png",
+      "sha256": "4e9fb83f9924d37584b8030f534933b9376f5e9d53f71031d935819f49428183"
+    },
+    {
+      "viewport": [
+        390,
+        844
+      ],
+      "theme": "dark",
+      "id": "C65",
+      "status": "已关联原审",
+      "summaryHitTest": true,
+      "sourceSummaryHitTest": true,
+      "nativeOpen": true,
+      "horizontalOverflow": false,
+      "screenshot": "tasks/results/weekly-2026-10-21-ui/audit-C65-390-dark.png",
+      "sha256": "d6a06f448bc1877bf1aa8677de376f39bf98f3148a78bdbdec37dccc473c40b1"
+    }
+  ],
+  "originalRegression": "Sticky TOC covered review summary; disabling only its sticky position restored native clicks",
+  "fix": "One scrollable sticky sidebar stack; inner TOC static; mobile normal document flow",
+  "date": "2026-10-21",
+  "status": "pass",
+  "finalBuild": "209 pages / 208 indexed",
+  "scope": "8 native click checks after final scan build; source/date/scope and overflow verified"
+}

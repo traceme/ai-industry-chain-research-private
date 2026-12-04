@@ -1,0 +1,108 @@
+{
+  "recordedAt": "2026-11-07T09:10:27.604566+00:00",
+  "baselineCommit": "8683f3b",
+  "subject": "MH02-CH01",
+  "latestListedFilingDate": "2026-11-05",
+  "latestListedIssuerNewsDate": "2026-11-05",
+  "newCustomerAcceptanceAcquired": false,
+  "newTrancheCashAcquired": false,
+  "newSignedNetworkAmendmentAcquired": false,
+  "negativeSearchDoesNotProveAbsence": true,
+  "sourceManifest": "sources/archive/2026-11-07-iren-contract/manifest.json",
+  "pilotInputsChanged": false,
+  "sqliteObservations": 72,
+  "sqliteSourceAssets": 75,
+  "originalWindowEnd": "2026-12-31T23:59:59 America/Chicago",
+  "originalDataCutoff": "2027-01-31T23:59:59 Asia/Shanghai",
+  "acceptedLowerBoundItMw": 50,
+  "exactAcceptedTotal": null,
+  "contractEvidenceStatus": "old_executed_SOW_2025-11-02_filed_2026-02-05_deeper_review",
+  "tranches": [
+    {
+      "id": "H1",
+      "acceptance": "issuer_reported_accepted_Aug2026",
+      "acceptanceDate": null,
+      "cashReceived": null,
+      "invoiceDate": null,
+      "paymentDueDate": null,
+      "signedRevisedDate": null,
+      "signedRevisedFees": null
+    },
+    {
+      "id": "H2",
+      "acceptance": null,
+      "acceptanceDate": null,
+      "cashReceived": null,
+      "invoiceDate": null,
+      "paymentDueDate": null,
+      "signedRevisedDate": null,
+      "signedRevisedFees": null
+    },
+    {
+      "id": "H3",
+      "acceptance": null,
+      "acceptanceDate": null,
+      "cashReceived": null,
+      "invoiceDate": null,
+      "paymentDueDate": null,
+      "signedRevisedDate": null,
+      "signedRevisedFees": null
+    },
+    {
+      "id": "H4",
+      "acceptance": null,
+      "acceptanceDate": null,
+      "cashReceived": null,
+      "invoiceDate": null,
+      "paymentDueDate": null,
+      "signedRevisedDate": null,
+      "signedRevisedFees": null
+    }
+  ],
+  "trackingFields": [
+    "minimum_gpu_condition",
+    "delivery_notice_received_at",
+    "acceptance_mode_and_quantity",
+    "H1_H2_cluster_merge_or_exception",
+    "invoice_gross_credits_net_due",
+    "bank_receipt_and_customer_allocation",
+    "signed_change_effective_date_batch_scope",
+    "excluded_delay_cause_period_and_supporting_documents"
+  ],
+  "unknowns": [
+    "customer acceptance notices or valid deemed-acceptance facts for H2-H4",
+    "per-tranche prepayment and service cash",
+    "executed network-change dates fees credits reimbursement allocation",
+    "current legal successor relation between Inc. in SOW and LLC in financing"
+  ],
+  "clauses": [
+    {
+      "id": "2.1",
+      "meaning": "minimum GPU and delivery notice required; silence outside verified acceptance process is not acceptance"
+    },
+    {
+      "id": "3.2.a",
+      "meaning": "accepted GPU billing; 20% prepayment credited after month24; payment deadlines redacted"
+    },
+    {
+      "id": "3.2.d",
+      "meaning": "supplier expenses subject to contract exceptions and written customer consent"
+    },
+    {
+      "id": "3.3.a",
+      "meaning": "excluded delays include conditional NVIDIA GPU supply failures requiring documentation"
+    },
+    {
+      "id": "3.3.b-d",
+      "meaning": "agreed revised date does not erase prior delay credits; tranche termination and prepayment refund conditional"
+    },
+    {
+      "id": "3.3.f",
+      "meaning": "H3/H4 delivery tied to H1/H2 merged single cluster with exceptions"
+    },
+    {
+      "id": "9.u",
+      "meaning": "amendment or modification must be written and signed by both parties"
+    }
+  ]
+}

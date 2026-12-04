@@ -1,0 +1,335 @@
+{
+  "reviewDate": "2026-10-19",
+  "unit": "million EUR unless ratios",
+  "sources": {
+    "annual": {
+      "url": "https://view.publitas.com/60602/2853139/pdfs/31ed4b55-0aa2-4bf7-ac62-a9d6983b4d99.pdf",
+      "sha256": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+      "pdfPages": [
+        9,
+        48,
+        195,
+        196,
+        198,
+        220,
+        233
+      ],
+      "period": "FY2021—FY2025"
+    },
+    "half": {
+      "url": "https://www.besi.com/fileadmin/data/Investor_Relations/_Semi__Annual_Reports/Half_Year_2026_Report.pdf",
+      "sha256": "78dc23e51c10a9223c7b56217025907841161fa3cb990ddba2a97383c69da735",
+      "pdfPages": [
+        9,
+        10,
+        12
+      ],
+      "publicationDate": "2026-07-23",
+      "freshDownload": true
+    },
+    "q2": {
+      "url": "https://www.besi.com/fileadmin/user_upload/PR_Q2-2026.pdf",
+      "sha256": "c7c177c4ee9bc7d9a49ee582ba0a55fb718e87b1a4ff0799494e463e52f44a44",
+      "pdfPages": [
+        8
+      ],
+      "publicationDate": "2026-07-23",
+      "freshBinaryDownload": false,
+      "freshJinaRead": true
+    }
+  },
+  "sourceAndCashChecks": [
+    "annual official binary matches verified source",
+    "half official binary matches verified source",
+    "q2 official binary matches verified source",
+    "five-year revenues",
+    "five-year earnings",
+    "five-year reported R&D",
+    "sales hedge costs classified in financial result",
+    "annual hedge cost components",
+    "quarter hedge costs",
+    "annual revenue",
+    "half revenue",
+    "annual grossProfit",
+    "half grossProfit",
+    "annual sga",
+    "half sga",
+    "annual rd",
+    "half rd",
+    "annual ebit",
+    "half ebit",
+    "TTM profit reconciliation",
+    "FY2025 capital in cash table",
+    "FY2025 development in cash table",
+    "FY2025 DA in cash table",
+    "FY2025 new ROU in asset table",
+    "FY2024 capital in cash table",
+    "FY2024 development in cash table",
+    "FY2024 DA in cash table",
+    "FY2024 new ROU in asset table",
+    "FY2025 WC components",
+    "FY2024 WC components",
+    "paired FCFF accounting",
+    "terminal investment budget retained"
+  ],
+  "checksPassed": 32,
+  "rawPeriods": {
+    "FY2025": {
+      "revenue": "591.331",
+      "grossProfit": "374.274",
+      "sga": "120.243",
+      "rd": "80.975",
+      "ebit": "173.056"
+    },
+    "FY2024": {
+      "revenue": "607.473",
+      "grossProfit": "395.944",
+      "sga": "126.048",
+      "rd": "74.305",
+      "ebit": "195.591"
+    },
+    "H12026": {
+      "revenue": "434.745",
+      "grossProfit": "281.443",
+      "sga": "62.263",
+      "rd": "46.469",
+      "ebit": "172.711"
+    },
+    "H12025": {
+      "revenue": "292.246",
+      "grossProfit": "185.413",
+      "sga": "63.587",
+      "rd": "39.073",
+      "ebit": "82.753"
+    }
+  },
+  "fiveYearRounded": {
+    "years": [
+      2025,
+      2024,
+      2023,
+      2022,
+      2021
+    ],
+    "revenue": [
+      "591.3",
+      "607.5",
+      "578.9",
+      "722.9",
+      "749.3"
+    ],
+    "ebit": [
+      "173.1",
+      "195.6",
+      "213.4",
+      "294.1",
+      "317.6"
+    ],
+    "reportedRD": [
+      "81.0",
+      "74.3",
+      "56.4",
+      "53.9",
+      "36.4"
+    ]
+  },
+  "historyDiagnostic": {
+    "meanRevenueRounded": "650.0",
+    "meanEbitRounded": "238.8",
+    "note": "Means from individually rounded five-year figures; not a selected normal margin or current FX-restated forecast"
+  },
+  "ttm": {
+    "revenue": "733.830",
+    "grossProfit": "470.304",
+    "sga": "118.919",
+    "rd": "88.371",
+    "ebit": "263.014"
+  },
+  "annualInvestmentBudget": {
+    "FY2025": {
+      "cashCapital": "15.795",
+      "cashDevelopment": "25.994",
+      "newROU": "1.811",
+      "da": "33.723",
+      "workingCapitalInvestment": "14.442",
+      "netFixedInvestment": "9.877",
+      "totalNetInvestment": "24.319"
+    },
+    "FY2024": {
+      "cashCapital": "12.039",
+      "cashDevelopment": "19.437",
+      "newROU": "1.406",
+      "da": "28.601",
+      "workingCapitalInvestment": "39.095",
+      "netFixedInvestment": "4.281",
+      "totalNetInvestment": "43.376"
+    }
+  },
+  "hedging": {
+    "FY2025BookCost": "8.551",
+    "FY2024BookCost": "6.858",
+    "TTMBookCostRounded": "10.5",
+    "TTMBookRoundingBound": "0.2",
+    "actualHedgeCashSettlement": null,
+    "hedgeCashInOtherWC": null,
+    "initialDerivativeClaimsOverlap": null
+  },
+  "chosenWorkingBase": {
+    "revenue": "650",
+    "grossMargin": "0.63",
+    "hedgeCostRate": "0.015",
+    "currentSga": "118.919",
+    "currentReportedRD": "88.371",
+    "operatingEbitBeforeHedge": "202.210",
+    "hedgeExpenseBudget": "9.750",
+    "workingEbit": "192.460"
+  },
+  "originalModelSha256": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+  "originalModelValuesChanged": false,
+  "sourceCase": "温和增长",
+  "sourceCaseAssumptions": {
+    "name": "温和增长",
+    "growth": 0.1,
+    "tax": 0.258,
+    "wacc": 0.1,
+    "incremental_return": 0.2,
+    "terminal_return": 0.1,
+    "terminal_growth": 0.03,
+    "first_growth": null
+  },
+  "scale": {
+    "profit": 0.731748119871946,
+    "revenue": 0.8857637327446412
+  },
+  "paired": {
+    "years": [
+      {
+        "year": 1,
+        "growth": 0.1,
+        "nopat": 157.085852,
+        "netReinvestment": 95.07434788711282,
+        "fcff": 62.01150411288717,
+        "impliedIncrementalReturn": 0.16522422240173235,
+        "presentValue": 56.374094648079236
+      },
+      {
+        "year": 2,
+        "growth": 0.1,
+        "nopat": 172.7944372,
+        "netReinvestment": 104.58178267582412,
+        "fcff": 68.21265452417589,
+        "impliedIncrementalReturn": 0.16522422240173235,
+        "presentValue": 56.374094648079236
+      },
+      {
+        "year": 3,
+        "growth": 0.1,
+        "nopat": 190.07388092000002,
+        "netReinvestment": 115.03996094340653,
+        "fcff": 75.0339199765935,
+        "impliedIncrementalReturn": 0.16522422240173235,
+        "presentValue": 56.37409464807924
+      },
+      {
+        "year": 4,
+        "growth": 0.1,
+        "nopat": 209.08126901200004,
+        "netReinvestment": 126.54395703774719,
+        "fcff": 82.53731197425284,
+        "impliedIncrementalReturn": 0.16522422240173235,
+        "presentValue": 56.37409464807924
+      },
+      {
+        "year": 5,
+        "growth": 0.1,
+        "nopat": 229.98939591320007,
+        "netReinvestment": 139.19835274152192,
+        "fcff": 90.79104317167815,
+        "impliedIncrementalReturn": 0.16522422240173235,
+        "presentValue": 56.37409464807926
+      },
+      {
+        "year": 6,
+        "growth": 0.08600000000000001,
+        "nopat": 249.76848396173528,
+        "netReinvestment": 144.4507705849687,
+        "fcff": 105.31771337676659,
+        "impliedIncrementalReturn": 0.1487018001615591,
+        "presentValue": 59.44910357406069
+      },
+      {
+        "year": 7,
+        "growth": 0.07200000000000001,
+        "nopat": 267.75181480698024,
+        "netReinvestment": 145.84824780737216,
+        "fcff": 121.90356699960807,
+        "impliedIncrementalReturn": 0.13217937792138587,
+        "presentValue": 62.555805047129724
+      },
+      {
+        "year": 8,
+        "growth": 0.058,
+        "nopat": 283.28142006578514,
+        "netReinvestment": 142.06082346748542,
+        "fcff": 141.22059659829972,
+        "impliedIncrementalReturn": 0.11565695568121265,
+        "presentValue": 65.88045055072834
+      },
+      {
+        "year": 9,
+        "growth": 0.044,
+        "nopat": 295.74580254867965,
+        "netReinvestment": 131.26420088395653,
+        "fcff": 164.48160166472312,
+        "impliedIncrementalReturn": 0.0991345334410394,
+        "presentValue": 69.75625553210077
+      },
+      {
+        "year": 10,
+        "growth": 0.03,
+        "nopat": 304.61817662514005,
+        "netReinvestment": 110.61992201766155,
+        "fcff": 193.9982546074785,
+        "impliedIncrementalReturn": 0.08261211120086617,
+        "presentValue": 74.794725224955
+      }
+    ],
+    "terminalNextNopat": 313.75672192389425,
+    "terminalNetReinvestment": 113.9385196781914,
+    "terminalValue": 2854.5457463671833,
+    "terminalPresentValue": 1100.5509568814807,
+    "impliedTerminalReturn": 0.08261211120086617,
+    "conditionalOperatingValue": 1714.8577700508515,
+    "currentFairValue": null
+  },
+  "equityBridgeReference": {
+    "balanceDate": "2026-06-30",
+    "knownNetAssetBridge": 134.87699999999998,
+    "conditionalEquityBeforeU": 1849.7347700508515,
+    "U": null,
+    "actualCurrentEquityValue": null,
+    "caveat": "Historical June bridge only; initial derivatives, future hedge settlement and other U items require matched treatment."
+  },
+  "sameRonicDiagnostic": {
+    "value": 1954.9278691807217,
+    "firstInvestment": 78.542926,
+    "caveat": "Changing EBIT alone retains old after-tax RONIC and implicitly cuts investment per revenue; not the same retained-budget comparison"
+  },
+  "unknownCapitalU": null,
+  "currentFairValue": null,
+  "workingBaseSelected": true,
+  "actualNormalizedEbitVerified": false,
+  "actualNormalizedOperatingCashTax": null,
+  "actualTTMNewROU": null,
+  "completeCurrentCapitalBridge": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "boundaries": [
+    "One original B-path normalization comparison, not five new growth cases.",
+    "25.8% scenario tax retained only for comparability, not a group tax expiry forecast.",
+    "SBC retained; reported development capitalization policy retained, no second development cash deduction.",
+    "Historical OCF cash base is unchanged; book hedge expense is not subtracted a second time from OCF.",
+    "Initial derivative values and future settlements require matched scope to avoid capital/operating double counting.",
+    "Budget-implied RONIC is not measured company ROIC; new investment or costs can invalidate it."
+  ]
+}

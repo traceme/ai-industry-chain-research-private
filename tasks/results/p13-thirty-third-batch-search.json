@@ -1,0 +1,41 @@
+{
+  "asOf": "2026-10-16",
+  "query": "3570.8",
+  "resultCount": 2,
+  "before": {
+    "url": "http://172.16.22.239:4322/search/",
+    "query": "3570.8",
+    "resultText": "找到 2 条结果",
+    "links": [
+      {
+        "text": "需求付费与融资质量账本",
+        "url": "http://172.16.22.239:4322/signals/_funding-quality/"
+      },
+      {
+        "text": "3570.8：可转债交割后仍需扣除的费用",
+        "url": "http://172.16.22.239:4322/signals/_funding-quality/#35708%E5%8F%AF%E8%BD%AC%E5%80%BA%E4%BA%A4%E5%89%B2%E5%90%8E%E4%BB%8D%E9%9C%80%E6%89%A3%E9%99%A4%E7%9A%84%E8%B4%B9%E7%94%A8"
+      },
+      {
+        "text": "领先指标扫描清单",
+        "url": "http://172.16.22.239:4322/signals/_scan-list/"
+      },
+      {
+        "text": "D07 到 D14 需求付费与交付兑现（来自 signals/_delivery-ledger.md）",
+        "url": "http://172.16.22.239:4322/signals/_scan-list/#d07-%E5%88%B0-d14-%E9%9C%80%E6%B1%82%E4%BB%98%E8%B4%B9%E4%B8%8E%E4%BA%A4%E4%BB%98%E5%85%91%E7%8E%B0%E6%9D%A5%E8%87%AA-signals_delivery-ledgermd"
+      }
+    ]
+  },
+  "after": {
+    "url": "http://172.16.22.239:4322/signals/_funding-quality/#35708%E5%8F%AF%E8%BD%AC%E5%80%BA%E4%BA%A4%E5%89%B2%E5%90%8E%E4%BB%8D%E9%9C%80%E6%89%A3%E9%99%A4%E7%9A%84%E8%B4%B9%E7%94%A8",
+    "targetText": "3570.8：可转债交割后仍需扣除的费用",
+    "targetTop": 89.65625,
+    "width": 1280,
+    "scrollWidth": 1280
+  },
+  "clicked": true,
+  "screenshot": "/tmp/ai-chain-p13-20261015/batch33-search.png",
+  "screenshotSha256": "15afa2b2c9ddf009799fd9a888e4eab04212345a885b5eb08a90438bdc060759",
+  "screenshotVisuallyReviewed": true,
+  "sessionClosed": true,
+  "limitations": "仅验本次查询/新锚点；无UI修改，未重复手机/双主题。"
+}

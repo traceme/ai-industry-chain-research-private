@@ -1,0 +1,118 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "e17104836e317640ddd32ace3713a6529cae034acf503086f28615418efbdc5b"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "7234331629a86c1fa17c20c868e6d07caa82e464702470de9fc987b8ad6cefec"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十六批更新",
+      "termFound": true,
+      "sha256": "779ee578e05f6e4fc3e14ae391d41a4f79cf80069930f278b0cc5a39e6457986"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "d68fa6ce4bd11f616d639cf4fcb65787729939a3c54b358cb5bd1d5239749546"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "74843574c68e3681266b6ccd8ba5cf00d026531c948a80aee6ba26bfdc62f89e"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计164行",
+      "termFound": true,
+      "sha256": "f063dcf0583af7f4a88052e6cb66ef78c5922c0ef89018df997bac0def871228"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Dominion合同梯级：四期快照与实际负荷分开",
+      "termFound": true,
+      "sha256": "e2486982c00c50d662ddde324f8ab34d732edb79e71d1e62e64c6a2b64833e6b"
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "通电、RFS、客户接受与GPU利用率逐层区分",
+      "termFound": true,
+      "sha256": "34a6ddb9d34423bb1e52c8e7d1efffbe87f61ed70cd7e6637ada4bbf7773605f"
+    },
+    {
+      "route": "/signals/_regional-power/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十六批：区域负荷与接入规则",
+      "termFound": true,
+      "sha256": "783e1ffbd2cee3dff58b8f57574981563e031d5db532d573a4792c8e7b651c03"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "IRAS裁决与共址服务：接受范围和合规期限",
+      "termFound": true,
+      "sha256": "56260dd0a7cbf17f64d8e0c9ce9ab92dc650558957a67330a9e06b62f0058667"
+    },
+    {
+      "route": "/c/C65/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "合同信用支持、终止权与收入确认",
+      "termFound": true,
+      "sha256": "528bf6012810944ccecb0acd40ed872b25722913b2dd3c3f540ad8aa952d4ffa"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

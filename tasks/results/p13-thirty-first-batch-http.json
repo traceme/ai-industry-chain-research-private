@@ -1,0 +1,118 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "ee4c760289d5342b01b590aab3f0b3af1951871128c95ce8fff548e7485f445e"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "a98a4fa0e4a8c7dc37acd4894343f25acec9478d6908c12a8447c428c9eeb94b"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十一批更新",
+      "termFound": true,
+      "sha256": "3011010df73de775dc2d7596b4dede0e8941a262efe9993e5be02889c972dd70"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "f06fa970fd912ca00c9dfb8611b10b50982de50bed3685b47663bb1ec3c96f8a"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "4ce986e9b20b024399e9fae303d2862990745a035800a9651d0366ad24edbf54"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计190行",
+      "termFound": true,
+      "sha256": "bc11f20552d9776b6166c68d2fcf334bb0451df807e8407330bb383bdea9c24e"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "天然气机组三期：燃气轮机与蒸汽部分分列",
+      "termFound": true,
+      "sha256": "87475ec6bcd11386e29ee4a3d26700aae23499833a82dae90a9a2db2a0636871"
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "通电、RFS、客户接受与GPU利用率逐层区分",
+      "termFound": true,
+      "sha256": "34a6ddb9d34423bb1e52c8e7d1efffbe87f61ed70cd7e6637ada4bbf7773605f"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十一批：固定模型用量与计费口径",
+      "termFound": true,
+      "sha256": "c9f1c409de937c761fe54579ad3081d5dc7b4de15bf53b809a1c605f9d2ec17f"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "负荷切离事件与穿越制度：初报、审批和站点合规分开",
+      "termFound": true,
+      "sha256": "42a351c9c688a4e5a12ef3b9c7aa5de51302e3f227b4650f89f38dd21b3f27ae"
+    },
+    {
+      "route": "/c/C48/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Canyon Peak Power Station",
+      "termFound": true,
+      "sha256": "1a035298c6dbaa8cec03f977d84f8257b7e82bcd4cb711235d6aa925736413c4"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

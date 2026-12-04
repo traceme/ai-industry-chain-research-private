@@ -1,0 +1,141 @@
+{
+  "as_of": "2026-10-23",
+  "units": "USD millions except prices, EPS and ratios; shares in millions",
+  "price_as_of": "2026-10-22 16:00 America/New_York",
+  "price": 217.77,
+  "financial_release": "2026-10-22 after regular-session close; quarter ended 2026-09-30",
+  "shares_outstanding": 295.537217,
+  "market_cap": 64359.139746090004,
+  "book_debt": 2476.4489999999996,
+  "financing_obligations": 184.995,
+  "cash": 2486.702,
+  "minority_interest_book_value": 30.233,
+  "enterprise_value_book_proxy": 64564.11474608999,
+  "ev_limitations": "Unconverted book-debt proxy, not fair-value EV; operating leases excluded. Do not add diluted weighted-average shares to this debt basis.",
+  "forward_ps_range": [
+    13.991117336106523,
+    14.627077215020455
+  ],
+  "forward_adjusted_pe_range": [
+    64.05000000000001,
+    70.2483870967742
+  ],
+  "forward_adjusted_pe_midpoint": 67.00615384615385,
+  "ev_to_guided_adjusted_ebit_range": [
+    62.68360654960193,
+    67.25428619384374
+  ],
+  "quarterly_cash": [
+    {
+      "period": "2026Q1",
+      "ocf": 73.61,
+      "capex": 26.182,
+      "deposits": 89.539,
+      "ocf_less_capex": 47.428,
+      "ex_deposit_sensitivity_not_normalized_fcf": -42.111000000000004
+    },
+    {
+      "period": "2026Q2",
+      "ocf": 226.432,
+      "capex": 51.641,
+      "deposits": 211.693,
+      "ocf_less_capex": 174.791,
+      "ex_deposit_sensitivity_not_normalized_fcf": -36.902000000000015
+    },
+    {
+      "period": "2026Q3",
+      "ocf": -27.147,
+      "capex": 153.487,
+      "deposits": 309.333,
+      "ocf_less_capex": -180.634,
+      "ex_deposit_sensitivity_not_normalized_fcf": -489.967
+    }
+  ],
+  "nine_month_cash": {
+    "ocf": 272.895,
+    "capex": 231.31,
+    "deposits": 610.565,
+    "ocf_less_capex": 41.58500000000001,
+    "ex_deposit_sensitivity_not_normalized_fcf": -568.98
+  },
+  "q3_service_gross_margin": 0.1783530944239679,
+  "q3_product_revenue_share": 0.868731070521436,
+  "q3_effective_tax_rate": 0.0032707081463451736,
+  "q3_ebit_interest_coverage": 29.96,
+  "outstanding_share_growth_ytd": 0.05531872595013221,
+  "quarterly_stress": [
+    {
+      "revenue_decline": 0.3,
+      "gross_margin": 0.3375072926283968,
+      "fixed_quarter_opex": 191.655,
+      "quarterly_ebit": 100.3178
+    },
+    {
+      "revenue_decline": 0.3,
+      "gross_margin": 0.25,
+      "fixed_quarter_opex": 191.655,
+      "quarterly_ebit": 24.61647499999998
+    }
+  ],
+  "reverse_assumptions": {
+    "years": 5,
+    "annual_required_return": 0.1,
+    "dividends": 0,
+    "annual_share_growth": 0.02,
+    "eps_2026_adjusted_midpoint": 3.25,
+    "note": "Year-5 EPS must be after dilution, economic stock compensation and normalized tax; comparison with 2026 non-GAAP is not a constant-accounting GAAP forecast. Five years approximates FY2031."
+  },
+  "reverse_earnings": [
+    {
+      "terminal_pe": 25,
+      "required_year5_eps": 14.028830508000006,
+      "growth_vs_2026_adjusted_eps_midpoint": 0.3397618945710168,
+      "illustrative_year5_diluted_shares": 358.0412595889248,
+      "required_year5_net_income": 5022.900145643857,
+      "revenue_at_20pct_net_margin": 25114.500728219286,
+      "revenue_at_15pct_net_margin": 33486.00097095905
+    },
+    {
+      "terminal_pe": 35,
+      "required_year5_eps": 10.020593220000004,
+      "growth_vs_2026_adjusted_eps_midpoint": 0.2525700245407747,
+      "illustrative_year5_diluted_shares": 358.0412595889248,
+      "required_year5_net_income": 3587.785818317041,
+      "revenue_at_20pct_net_margin": 17938.929091585203,
+      "revenue_at_15pct_net_margin": 23918.57212211361
+    },
+    {
+      "terminal_pe": 45,
+      "required_year5_eps": 7.79379472666667,
+      "growth_vs_2026_adjusted_eps_midpoint": 0.19116828137174258,
+      "illustrative_year5_diluted_shares": 358.0412595889248,
+      "required_year5_net_income": 2790.5000809132544,
+      "revenue_at_20pct_net_margin": 13952.500404566272,
+      "revenue_at_15pct_net_margin": 18603.33387275503
+    }
+  ],
+  "conditional_scenarios": [
+    {
+      "year5_eps": 5,
+      "terminal_pe": 25,
+      "discounted_terminal_price": 77.61516538239437,
+      "gap_to_reference_price": -0.6435911035386217
+    },
+    {
+      "year5_eps": 8,
+      "terminal_pe": 35,
+      "discounted_terminal_price": 173.85797045656338,
+      "gap_to_reference_price": -0.20164407192651246
+    },
+    {
+      "year5_eps": 12,
+      "terminal_pe": 45,
+      "discounted_terminal_price": 335.2975144519437,
+      "gap_to_reference_price": 0.5396864327131545
+    }
+  ],
+  "owner_earnings": null,
+  "normalized_roic": null,
+  "intrinsic_value": null,
+  "unknown_reason": "Maintenance/growth capex, steady-state working capital, customer/site cash and durable economic margins not separately verified."
+}

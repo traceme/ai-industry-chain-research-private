@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import ReadingPath from '../components/ReadingPath.astro';
+import DecisionNav from '../components/DecisionNav.astro';
+import { loadKnowledgeBase } from '../lib/load';
+const kb = loadKnowledgeBase();
+---
+<Base title="研究方法" active="/evidence/" wide><div class="decision"><header><p class="kicker">研究方法</p><h1>从“绕不开”，走到“留得下”。</h1><p class="lead">一家公司很重要，只是研究起点。还要确认收费能持续、投入后有现金，以及市场没有提前付清全部增长。</p></header><DecisionNav active="/evidence/" /><ReadingPath detailed />
+<section class="research-summary"><h2>三条边界，避免把好故事当好价格</h2><p>重复采购不等于旧装机年费；客户分散不等于周期分散；项目制与低价铺装机都应按完整生命周期现金判断。</p><p>思路参考思想钢印<a href="https://mp.weixin.qq.com/s/bNJKy72l6tRSEDICmPE2KA">《暴跌中最值得抄底的一类公司》</a>，11-24已读取。文章数字不直接写入模型。</p><a href="/compare/#mechanisms">用五类收费机制比较公司</a></section>
+<section class="decision-section"><h2>把方法放进真实研究</h2><div class="support-links"><a href="/research/logic/">合格产出 · 台积电</a><a href="/research/ecosystem/">软件生态 · Cadence</a><a href="/research/delivery/">容量履约 · IREN</a><a href="/evidence/#maturity">检查证据成熟度</a></div></section>
+<details class="decision-section fold-section" id="full-framework"><summary>完整研究规则：产业主线、迁移、估值与证据</summary><article class="prose" set:html={kb.researchHtml.replace(/<h1\b[^>]*>[\s\S]*?<\/h1>/, '')} /></details></div></Base>
+<style>
+  .prose { max-width: none; min-width: 0; overflow-wrap: anywhere; }
+  .prose :global(h1) { font-size: 32px; }
+  .prose :global(table) { display: table; width: 100%; min-width: 0; table-layout: fixed; }
+  .prose :global(th), .prose :global(td) { min-width: 0; white-space: normal; overflow-wrap: anywhere; }
+  .prose :global(th:first-child) { width: 8%; }
+  .prose :global(th:nth-child(2)) { width: 12%; }
+  .prose :global(p), .prose :global(ul) { max-width: 90ch; }
+  @media screen and (max-width: 1100px) {
+    .prose :global(.table-scroll) { border: 0; overflow: visible; }
+    .prose :global(table) { display: block; }
+    .prose :global(thead) { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .prose :global(tbody) { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 16px; }
+    .prose :global(tbody tr) { display: block; min-width: 0; padding: 16px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--bg-card); }
+    .prose :global(td) { display: block; width: auto; padding: 10px 0; border-bottom: 1px solid var(--rule); font-size: 14px; }
+    .prose :global(td:last-child) { border-bottom: 0; }
+    .prose :global(td::before) { content: attr(data-label); display: block; margin-bottom: 4px; font-size: 12px; color: var(--muted); }
+    .prose :global(td:nth-child(2)) { font-size: 18px; font-weight: 600; color: var(--accent); }
+  }
+  @media screen and (max-width: 680px) {
+    .prose :global(tbody) { grid-template-columns: minmax(0, 1fr); }
+    .prose :global(h1) { font-size: 27px; }
+  }
+</style>

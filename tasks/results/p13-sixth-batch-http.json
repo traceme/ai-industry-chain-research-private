@@ -1,0 +1,86 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sha256": "d7b6a76c1b86286aa2d9c92f7c87e03184be2add095de505f3c809bc19b61a8b",
+      "matchesDist": true,
+      "term": "25行人工复核",
+      "termFound": true
+    },
+    {
+      "route": "/companies/CEG/",
+      "status": 200,
+      "sha256": "18ed498bfae46e3feed1c1dc1e3b4ca46acfcf8abc81cc99ea267019aaceb7d1",
+      "matchesDist": true,
+      "term": "电力公司现金复核",
+      "termFound": true
+    },
+    {
+      "route": "/companies/VST/",
+      "status": 200,
+      "sha256": "e63199ffc160924fac1437806fd516b179b7919473d4e8db55fada27f4edcb9b",
+      "matchesDist": true,
+      "term": "1,040",
+      "termFound": true
+    },
+    {
+      "route": "/companies/TLN/",
+      "status": 200,
+      "sha256": "f4c84f2464b7cc0c8c6b97a3d45dcf2480cad9a1ff79f54cd499b23c87a69def",
+      "matchesDist": true,
+      "term": "495",
+      "termFound": true
+    },
+    {
+      "route": "/companies/NRG/",
+      "status": 200,
+      "sha256": "5b38129515eec5daf8061e816c1ae70ce9457f8e7c044b97dee47a3c99ef4c86",
+      "matchesDist": true,
+      "term": "587",
+      "termFound": true
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "sha256": "8e4c210ffb360c000ed1b4a0bf8d490bbdb87a7c7b72ff0d21f8b6b8ebf1903c",
+      "matchesDist": true,
+      "term": "电力公司三季现金补核",
+      "termFound": true
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sha256": "8c29759d8168f83271158d36f9306b611c1b89a026bbfadc97d2844404d8e770",
+      "matchesDist": true,
+      "term": "第六批",
+      "termFound": true
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "sha256": "d7d226acd9994074d1b6cb7be650d90fbf1c8d5b574830fbef5bf875afc6f979",
+      "matchesDist": true,
+      "term": "2026-10-09",
+      "termFound": true
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c",
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sha256": "8cb156c7f00330888c2ddc968e876561b5a6e2cc898abfaca06c665ed02f77bb",
+      "matchesDist": true,
+      "term": "CEG",
+      "termFound": true
+    }
+  ]
+}

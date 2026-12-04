@@ -1,0 +1,67 @@
+{
+  "date": "2026-10-18",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "f63978bb8fb9fa71be2f3ec4d21f33fbab99f2d3fcb70e06cf4831aa429259f8"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "24fd85a2196b71b69d52ca3bce6326194e22b26059270c0966059f1e07e44f02"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "0d0febe98395dcbc2781d3c252e24db4930d976d730d7623a289b4f4fb86bddd"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "c77a4b3323006a0f12fc8decc2cd305e7ce3ec1589a592bb912651fb35f99e8f"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "cba13d87c373ad6418688acdfdb6f1b977e63562e51b05fc07038eefcc4908aa"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "99de20028d2853258cc32a2fa344d1c66df77b4009faa2141c9cd3e3fe46e58a"
+    },
+    {
+      "route": "/companies/6146-T/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "a4fdfc6d0359cfcd7b6939e68775b185de2cf0951b628284362e144e936e4a5c"
+    },
+    {
+      "route": "/companies/3443-TW/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "5925abe352d65bf79f1ff6a8b9a8eb08a9acf2b3e11662ebebeadcd3bea08532"
+    },
+    {
+      "route": "/companies/6920-T/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "46e3feca1d5ba10774a6169c56e554fcec73ca2edd41075a6625b857ed88bdbd"
+    },
+    {
+      "route": "/reviews/2026-10-18-priority-reinvestment-valuation/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "4cc496e4e47193b7876cae3183251a254c894466c9e5c5537849ee7d9cb7176e"
+    }
+  ],
+  "numericCellsMatched": 72,
+  "modelRowsMatched": 18
+}

@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T06:41:26.388209+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "8bc33d4717c145100fcb041950abad33baebc84e1a63a43163d6ba3f00d85e2c"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "ebf87abb5c8da04ea11513364111b3161ea837ba0d916847789926a855e3d2dc"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "637c4aa619bbda48fe23202af38dcab0759a2ab52ca79c96e4fd24d6babc43fd"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a1b7ecabe930d97557b5d2988c929f73e17627523b52665541dff5c9ba6cd228"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "25f78dab5d480303643c6ee945df0e0183b49b7f74b3fb9c9d242bdb87211942"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "504423b9b647a631f85012a2417a4e0f6f32f8a17a1bf6fd0e951c8697048b75"
+    },
+    {
+      "route": "/companies/6920-T/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "335e0ae399ec9680404e95cc4a86ac1c76ea79e129fce0a324905fdbe96ec971"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-exercise-share-pairing/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "fa8f5acc16a3e4ed6a008bc376e7e0286870f03ce009584b47d005a619b4e6e3"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-maintenance-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "955279ef59dfa4297a9230381018bc5118a21dcfc4f9a58909953f50f92c7649"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-awards-bonus-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "564ef96cc62d8e07e36234efcdb20c6db7dc32b78bc0f6fbf71fad61195681d0"
+    }
+  ],
+  "tables": 4,
+  "numericCellsMatched": 20,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "actualCurrentFairValueClaimed": false,
+  "actualRsDeliveryClaimed": false,
+  "bookProvisionOrTaxAssetUsedAsCash": false
+}

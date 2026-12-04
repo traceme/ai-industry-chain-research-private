@@ -1,0 +1,227 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-07T09:13:24.516420+00:00",
+  "scope": "IREN same-tranche acceptance, cash and signed-amendment follow-up",
+  "checks": [
+    {
+      "check": "only targeted current research documents changed",
+      "passed": true,
+      "evidence": [
+        "constraints/C65-power-ready-campuses.md",
+        "docs/NEXT-PHASE.md",
+        "docs/PROJECT-OVERVIEW.md",
+        "handoff.md",
+        "signals/_delivery-ledger.md",
+        "signals/_evidence-series.md",
+        "signals/_focus-cards.md",
+        "signals/_funding-quality.md",
+        "signals/_weekly-status.md"
+      ]
+    },
+    {
+      "check": "all other prior tracked files unchanged, including AGENTS, protocols, scans, observations, company records and images",
+      "passed": true,
+      "evidence": 3504
+    },
+    {
+      "check": "stage and state fields unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "9 page responses archived with matching hashes, 7 adopted",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "8 rejected image responses kept as HTML, never counted as inspected images",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "both search traces retained, not independent customer evidence",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "no new acceptance, cash or signed amendment asserted",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "batch cash and revised dates remain NULL",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "H2-H4 acceptance unknown",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "same 10-Q body, not a new financial period",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "database valid, inputs unchanged",
+      "passed": true,
+      "evidence": {
+        "integrity": "ok",
+        "foreignKeys": "ok",
+        "logicalSha256": "438518865dec0feda92453eb85f42748ebee38d0f08dfcf813cb0ccf6c6468de",
+        "counts": {
+          "indicators": 307,
+          "scan_runs": 3,
+          "scan_reviews": 921,
+          "reading_versions": 389,
+          "sources": 847,
+          "fetch_attempts": 734,
+          "protocols": 2,
+          "tranches": 8,
+          "audits": 26,
+          "source_assets": 75,
+          "observations": 72
+        },
+        "latestScan": "2026-11-04",
+        "latestStatuses": [
+          {
+            "status_raw": "有读数",
+            "count": 21
+          },
+          {
+            "status_raw": "本周未取",
+            "count": 37
+          },
+          {
+            "status_raw": "部分读数",
+            "count": 249
+          }
+        ],
+        "boundary": "数据库为派生查询层；扫描日不是观测日，来源链接数不是独立证据数，文本变化不是新实绩。"
+      }
+    },
+    {
+      "check": "72 observations and 75 imported assets preserved",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "original E1 window and cutoff unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "accepted lower bound remains 50, exact total unknown",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "57 built-page checks passed",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "old-contract provenance and no automatic follow-up explicitly stated",
+      "passed": true,
+      "evidence": null
+    }
+  ],
+  "limitations": [
+    "No new H2-H4 customer acceptance, tranche cash or executed network-change amendment acquired",
+    "Old SOW deeper reading; not new contract or operating observation",
+    "SEC image fetches returned 403; no visual inspection claimed",
+    "No UI code changed; no fresh browser layout/theme audit",
+    "Pre-existing output/ untouched and excluded"
+  ],
+  "publication": {
+    "base": "http://172.16.22.239:4322",
+    "verifiedAt": "2026-11-07T09:13:24.605991+00:00",
+    "checks": [
+      {
+        "route": "/reviews/2026-11-07-iren-acceptance-cash-amendment-followup/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "27a616f27939adf5c6518f539a2b57ad35db84ab3af1269b9e13e5b941cb0e9b",
+        "contentAssertion": "Updated Delivery Date"
+      },
+      {
+        "route": "/signals/_weekly-status/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "9933522140de5b59c07e09833d57fc4542deaf751d9049ba78ba4733ef5b8a10",
+        "contentAssertion": "双签"
+      },
+      {
+        "route": "/signals/_delivery-ledger/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "718b0a863c19ab1baebdbc1c45afc9af27a9e3679c2fd51ea13be1db1abe8acb",
+        "contentAssertion": "合并集群"
+      },
+      {
+        "route": "/signals/_funding-quality/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "a5efeab0c20af76d1847b9148108df7b3ad7bc2b282294107c45d0bd3c6595d0",
+        "contentAssertion": "同批"
+      },
+      {
+        "route": "/signals/_focus-cards/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "2c8d52694c34f2a778b8f3007228093320e124c514ce74c1d29efc07b6e30598",
+        "contentAssertion": "§9.u"
+      },
+      {
+        "route": "/signals/_evidence-series/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "3869b23550a04fecf2d54c9d65ba380a15fb8e65b447b10e20900d830a3b79e9",
+        "contentAssertion": "同日"
+      },
+      {
+        "route": "/c/C65/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "f0725bda0f682d1fcaa4b52a05a167293d86d0652275fd92216ea9ac5113728f",
+        "contentAssertion": "双签"
+      },
+      {
+        "route": "/panel/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "a3946944c5351e2de7946d77ea091c804ac147cd107220fad666215443f70739",
+        "contentAssertion": "2026-11-07"
+      },
+      {
+        "route": "/progress/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "f4020c51bc72d39a8a57b1d5af5a41a0a7591a7a0882dad2123072e51dc37f64",
+        "contentAssertion": "2026-11-07"
+      },
+      {
+        "route": "/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "e1fbda677a2c47bffc8a247a31c8539c689ef48fb8028f0e082d2e41ad244c86",
+        "contentAssertion": "双签"
+      }
+    ],
+    "searchChecks": [
+      {
+        "query": "双签",
+        "expected": "/reviews/2026-11-07-iren-acceptance-cash-amendment-followup/",
+        "passed": true,
+        "count": 55
+      },
+      {
+        "query": "合并集群",
+        "expected": "/reviews/2026-11-07-iren-acceptance-cash-amendment-followup/",
+        "passed": true,
+        "count": 140
+      }
+    ]
+  }
+}

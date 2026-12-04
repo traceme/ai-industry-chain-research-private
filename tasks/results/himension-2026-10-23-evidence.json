@@ -1,0 +1,117 @@
+{
+  "checked": "2026-10-23",
+  "primary_source": "S2",
+  "sources": [
+    {
+      "id": "S1",
+      "title": "SEC 13F申报封面（截至2026-06-30，2026-08-13提交）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1817652/000181765226000005/xslForm13F_X02/primary_doc.xml",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S2",
+      "title": "SEC全部168项信息表（美元及股数原值）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1817652/000181765226000005/13F-Q22026_XML.xml",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S3",
+      "title": "SEC申报索引",
+      "url": "https://www.sec.gov/Archives/edgar/data/1817652/000181765226000005/0001817652-26-000005-index.htm",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S4",
+      "title": "SEC Form 13F常见问题",
+      "url": "https://www.sec.gov/rules-regulations/staff-guidance/division-investment-management-frequently-asked-questions/frequently-asked-questions-about-form-13f",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S5",
+      "title": "iShares EIDO发行人资料及CUSIP",
+      "url": "https://www.ishares.com/us/products/239661/ishares-msci-indonesia-etf",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S6",
+      "title": "ProShares USD产品与日目标说明",
+      "url": "https://www.proshares.com/our-etfs/leveraged-and-inverse/USD",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S7",
+      "title": "Keel更名及上市代码公告（2026-04-01）",
+      "url": "https://ir.keelinfra.com/fr/node/11941/pdf",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S8",
+      "title": "Cipher更名8-K（2026-02-20）",
+      "url": "https://www.sec.gov/Archives/edgar/data/1819989/000181998926000007/cifr-20260220.htm",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S9",
+      "title": "Cerebras投资者FAQ：CBRS及上市日期",
+      "url": "https://investors.cerebras.ai/shareholder-services/investor-faqs",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S10",
+      "title": "Fervo IPO定价公告（2026-05-12）",
+      "url": "https://ir.fervoenergy.com/news-releases/news-release-details/fervo-energy-announces-pricing-its-upsized-initial-public",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S11",
+      "title": "Expand Energy更名与EXE代码（2024-10-01）",
+      "url": "https://investors.expandenergy.com/news-releases/news-release-details/chesapeake-energy-and-southwestern-energy-complete-merger-and",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S12",
+      "title": "Solstice电子材料与TIM产品",
+      "url": "https://www.solstice.com/us/en/applications/electronic-materials",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S13",
+      "title": "ProPetro PROPWR供电合同（2025-10-27；计划不作验收）",
+      "url": "https://ir.propetroservices.com/news-events/press-releases/detail/136/propwr-signs-long-term-60-megawatt-power-contract-for-hyperscaler-data-center-leveraging-hybrid-energy-storage-technology",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S14",
+      "title": "Almonty发行人股票代码与钨业务",
+      "url": "https://almonty.com/investors/shareholder-information/",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S15",
+      "title": "Bitmine发行人投资者资料",
+      "url": "https://www.bitminetech.io/investor-relations",
+      "checked": "2026-10-23"
+    },
+    {
+      "id": "S16",
+      "title": "HoldingsChannel公开聚合表（仅作差异核对，不作为金额基准）",
+      "url": "https://www.holdingschannel.com/all/stocks-held-by-himension-capital-singapore-pte-ltd/",
+      "checked": "2026-10-23"
+    }
+  ],
+  "retrieval_notes": [
+    "WhaleWisdom指定链接在本次浏览器访问返回404；HTTP工具仅获得空内容/页脚，未取得完整持仓。",
+    "SEC直连403，改经agent-reach的Jina/Exa渠道取得原始SEC信息表与封面；中介渠道不是独立证据。",
+    "本次可核实最新披露为2026Q2；未将最新SEC申报feed获取失败解释为不存在后续文件。"
+  ],
+  "reconciliation": {
+    "entry_count": 168,
+    "unique_cusips": 168,
+    "value_usd": 1630355272,
+    "matches_cover": true,
+    "put_call_rows": 0,
+    "stock_adr_count": 162,
+    "etf_count": 6
+  },
+  "mapping_scope": "所有168项均有唯一主分组与边界；次关联不重复计权；非基金意图、业务敞口、持仓成本或当前市值"
+}

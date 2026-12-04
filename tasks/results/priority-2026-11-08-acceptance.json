@@ -1,0 +1,435 @@
+{
+  "status": "passed_local_and_http_checks",
+  "verifiedAt": "2026-11-08T00:29:22.893884+00:00",
+  "baselineCommit": "1688733",
+  "industryGoalComplete": false,
+  "fullScanRerun": false,
+  "nextFullScanPlanned": "2026-11-11",
+  "automaticScheduleCreated": false,
+  "checks": [
+    {
+      "check": "tracked edits confined to intended scope",
+      "passed": true,
+      "evidence": [
+        "companies/267260-KS.md",
+        "constraints/C49-power-transformers.md",
+        "docs/DATABASE-PILOT.md",
+        "docs/NEXT-PHASE.md",
+        "docs/PHASE.md",
+        "docs/PROJECT-OVERVIEW.md",
+        "handoff.md",
+        "research_data/pilot.json",
+        "signals/_delivery-ledger.md",
+        "signals/_evidence-series.md",
+        "signals/_focus-cards.md",
+        "signals/_funding-quality.md",
+        "signals/_weekly-status.md",
+        "tasks/test_research_increment.py"
+      ]
+    },
+    {
+      "check": "all other tracked files unchanged, including AGENTS, old observations, scans, protocols, P14 and images",
+      "passed": true,
+      "evidence": {
+        "unchangedTrackedFiles": 3524
+      }
+    },
+    {
+      "check": "129 prior input bytes and hashes preserved",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "26 audits still match live versions; no new pass inferred",
+      "passed": true,
+      "evidence": [
+        {
+          "id": "C07",
+          "path": "constraints/C07-nand-essd.md",
+          "matches": true
+        },
+        {
+          "id": "C08",
+          "path": "constraints/C08-memory-interface-chips.md",
+          "matches": true
+        },
+        {
+          "id": "C10",
+          "path": "constraints/C10-hbm-materials.md",
+          "matches": true
+        },
+        {
+          "id": "C18",
+          "path": "constraints/C18-deposition-etch.md",
+          "matches": true
+        },
+        {
+          "id": "C21",
+          "path": "constraints/C21-silicon-wafers.md",
+          "matches": true
+        },
+        {
+          "id": "C22",
+          "path": "constraints/C22-photoresist.md",
+          "matches": true
+        },
+        {
+          "id": "C26",
+          "path": "constraints/C26-ccl-resin-fillers.md",
+          "matches": true
+        },
+        {
+          "id": "C28",
+          "path": "constraints/C28-euv-supply-chain-parts.md",
+          "matches": true
+        },
+        {
+          "id": "C32",
+          "path": "constraints/C32-silicon-photonics-tfln.md",
+          "matches": true
+        },
+        {
+          "id": "C34",
+          "path": "constraints/C34-optical-dsp.md",
+          "matches": true
+        },
+        {
+          "id": "C36",
+          "path": "constraints/C36-aec-retimer.md",
+          "matches": true
+        },
+        {
+          "id": "C37",
+          "path": "constraints/C37-connectors-copper-cable.md",
+          "matches": true
+        },
+        {
+          "id": "C44",
+          "path": "constraints/C44-power-semis.md",
+          "matches": true
+        },
+        {
+          "id": "C46",
+          "path": "constraints/C46-bmc.md",
+          "matches": true
+        },
+        {
+          "id": "C50",
+          "path": "constraints/C50-goes-steel.md",
+          "matches": true
+        },
+        {
+          "id": "C51",
+          "path": "constraints/C51-switchgear.md",
+          "matches": true
+        },
+        {
+          "id": "C54",
+          "path": "constraints/C54-power-cable-copper.md",
+          "matches": true
+        },
+        {
+          "id": "C55",
+          "path": "constraints/C55-hvdc.md",
+          "matches": true
+        },
+        {
+          "id": "C56",
+          "path": "constraints/C56-china-power-equipment-export.md",
+          "matches": true
+        },
+        {
+          "id": "C58",
+          "path": "constraints/C58-ups-bbu.md",
+          "matches": true
+        },
+        {
+          "id": "C60",
+          "path": "constraints/C60-chillers.md",
+          "matches": true
+        },
+        {
+          "id": "C61",
+          "path": "constraints/C61-diesel-generators.md",
+          "matches": true
+        },
+        {
+          "id": "C64",
+          "path": "constraints/C64-dc-reit.md",
+          "matches": true
+        },
+        {
+          "id": "C69",
+          "path": "constraints/C69-processor-interface-ip.md",
+          "matches": true
+        },
+        {
+          "id": "C77",
+          "path": "constraints/C77-planetary-roller-screw.md",
+          "matches": true
+        },
+        {
+          "id": "C82",
+          "path": "constraints/C82-mass-flow-controller.md",
+          "matches": true
+        }
+      ]
+    },
+    {
+      "check": "companies/267260-KS.md stage/admission/valuation fields retained",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "constraints/C49-power-transformers.md stage/admission/valuation fields retained",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "6 structured assets and 25 fetch response hashes valid",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "7 search traces archived",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "partial PDF excluded from adopted assets",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "SQLite integrity/no drift",
+      "passed": true,
+      "evidence": {
+        "integrity": "ok",
+        "foreignKeys": "ok",
+        "logicalSha256": "7232f8062be61091e5a6d80607d78524631c61b1e68771dfdcf5116ad13150c1",
+        "counts": {
+          "indicators": 307,
+          "scan_runs": 3,
+          "scan_reviews": 921,
+          "reading_versions": 389,
+          "sources": 852,
+          "fetch_attempts": 734,
+          "protocols": 2,
+          "tranches": 8,
+          "audits": 26,
+          "source_assets": 81,
+          "observations": 75
+        },
+        "latestScan": "2026-11-04",
+        "latestStatuses": [
+          {
+            "status_raw": "有读数",
+            "count": 21
+          },
+          {
+            "status_raw": "本周未取",
+            "count": 37
+          },
+          {
+            "status_raw": "部分读数",
+            "count": 249
+          }
+        ],
+        "boundary": "数据库为派生查询层；扫描日不是观测日，来源链接数不是独立证据数，文本变化不是新实绩。"
+      }
+    },
+    {
+      "check": "72 prior observations preserved and 75 current",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "prior observations exactly match original records",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "Childress original frozen windows",
+      "passed": true,
+      "evidence": {
+        "protocol_id": "MH02-CH01",
+        "version": "v1.1",
+        "test_id": "E1",
+        "state": "observing_not_due",
+        "window_start": "2026-10-22",
+        "original_window_end": "2026-12-31T23:59:59 America/Chicago",
+        "original_data_cutoff": "2027-01-31T23:59:59 Asia/Shanghai",
+        "threshold_it_mw": 200,
+        "raw_json": "{\"dataCutoffLocal\":\"2027-01-31T23:59:59 Asia/Shanghai\",\"id\":\"E1\",\"inconclusive\":\"覆盖不足、日期或接受定义未知、对象变化不可比\",\"preRegistrationKnownEventsAreExcluded\":true,\"reject\":\"明确同口径证据表明至少一批截止时未接受或实际接受晚于截止\",\"state\":\"observing_not_due\",\"support\":\"正式原件明确四批均在截止前获微软接受\",\"thresholdItMw\":200,\"windowEndLocal\":\"2026-12-31T23:59:59 America/Chicago\",\"windowStart\":\"2026-10-22\"}"
+      }
+    },
+    {
+      "check": "H1 lower bound 50, total NULL, H2-H4 acceptance and all cash unknown",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "latest full scan Nov4 with 921 reviews/389 versions",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "db-tests.log",
+      "passed": true,
+      "evidence": 32
+    },
+    {
+      "check": "site-build.log",
+      "passed": true,
+      "evidence": 57
+    }
+  ],
+  "limitations": [
+    "C49 same-unit acceptance/cash/signed amendment not obtained",
+    "Partial PDF and empty extraction not adopted; no PDF visual verification",
+    "IREN unchanged unknowns; directory and search checks are bounded",
+    "No new qualifying product or ERCOT engineering evidence obtained",
+    "Seven-trigger check scoped to new evidence, not market-wide re-research",
+    "No fresh browser layout/theme test: no UI code changed",
+    "Pre-existing output/ left untouched"
+  ],
+  "publication": {
+    "base": "http://172.16.22.239:4322",
+    "verifiedAt": "2026-11-08T00:29:22.983522+00:00",
+    "checks": [
+      {
+        "route": "/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "1fc73f0eb045b92b2bda82eda625a0f6389bcfbb8249801e897056fca1ceeac5",
+        "contentAssertions": [
+          "2026-11-08"
+        ]
+      },
+      {
+        "route": "/panel/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "dc6ab7f1e16f67296f5d412a2ca425d1df67bfaad9461fe29a5d14957ff4821f",
+        "contentAssertions": [
+          "2026-11-08",
+          "2026-11-04"
+        ]
+      },
+      {
+        "route": "/progress/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "2817e2589b46a872bf75b3bc919a7decd23c7a96f2d40359f90f57dff5e75b07",
+        "contentAssertions": [
+          "2026-11-08"
+        ]
+      },
+      {
+        "route": "/framework/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "f4058584c96d885746d6b6ae37ce6d1c9a4751233a43df20f8c8800f89c4f2fe",
+        "contentAssertions": [
+          "研究"
+        ]
+      },
+      {
+        "route": "/c/C49/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "df34625ff3659bda2ca721fadc069a504df7df0966eb057611e581bccbc891e5",
+        "contentAssertions": [
+          "2026-11-08",
+          "11,799"
+        ]
+      },
+      {
+        "route": "/signals/_weekly-status/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "dc249a1180e4ff5ce830e52ed609a06eef3fd3eeeda58d6c804cf3a9ea4a32ef",
+        "contentAssertions": [
+          "2026-11-08"
+        ]
+      },
+      {
+        "route": "/signals/_focus-cards/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "5a0935e502b52fd33f9718ad7a19433627422af82b96dfeeccb8846d18cd28e8",
+        "contentAssertions": [
+          "2026-11-08"
+        ]
+      },
+      {
+        "route": "/signals/_delivery-ledger/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "26bb0f95c727ea28ffeb03c0a25868576a41fa0d35c8c9874deb29e1700f03c9",
+        "contentAssertions": [
+          "2026-11-08"
+        ]
+      },
+      {
+        "route": "/signals/_funding-quality/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "82ac24793a3551047037bd8833ebd579fb07bdcda199bc4adb81a06f3be245e8",
+        "contentAssertions": [
+          "2026-11-08"
+        ]
+      },
+      {
+        "route": "/signals/_evidence-series/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "bc1e50d2f485aeccfed2e0dd54b5abe0235abf240fe1be5f10ed23b9fd8eaf18",
+        "contentAssertions": [
+          "2026-11-08"
+        ]
+      },
+      {
+        "route": "/reviews/2026-11-08-c49-customer-contract-followup/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "3dc741ad145aeedf39a3586a5667c8ced3e6cfd257ad1308b3410f570a8291c5",
+        "contentAssertions": [
+          "6,064,342.40"
+        ]
+      },
+      {
+        "route": "/reviews/2026-11-08-priority-execution-review/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "92cf8d59aedbc71fe91d48319c24c16a16893405e9cfb11f60c585e04cace6f5",
+        "contentAssertions": [
+          "11-11"
+        ]
+      }
+    ],
+    "searchChecks": [
+      {
+        "query": "清单审批",
+        "expected": "/reviews/2026-11-08-c49-customer-contract-followup/",
+        "passed": true,
+        "count": 122
+      },
+      {
+        "query": "初步业绩",
+        "expected": "/reviews/2026-11-08-priority-execution-review/",
+        "passed": true,
+        "count": 44
+      }
+    ],
+    "searchProbeWithoutResults": {
+      "query": "原周频维护",
+      "count": 0,
+      "disposition": "组合短语未匹配；改用正文常用查询初步业绩确认报告已索引；未修改搜索组件，不宣称所有短语均命中"
+    }
+  },
+  "contentRepairs": [
+    "保留周状态既有下一节点锚点及不恢复估值任务说明，原测试未降低"
+  ],
+  "postCommitPublication": "按章程提交后重建并重启；下列HTTP时间戳为提交前已发布构建的实测，不冒充提交后结果"
+}

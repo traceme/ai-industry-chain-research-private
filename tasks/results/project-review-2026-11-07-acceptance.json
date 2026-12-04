@@ -1,0 +1,201 @@
+{
+  "status": "passed",
+  "reviewedAt": "2026-11-07T09:44:09.894305+00:00",
+  "baselineCommit": "bfd04c7",
+  "scope": "project review and next research priorities; no new external fact verification",
+  "checks": [
+    {
+      "check": "only current plans and navigation changed",
+      "passed": true,
+      "evidence": [
+        "docs/NEXT-PHASE.md",
+        "docs/PHASE.md",
+        "docs/PROJECT-OVERVIEW.md",
+        "handoff.md",
+        "signals/_focus-cards.md",
+        "signals/_weekly-status.md"
+      ]
+    },
+    {
+      "check": "all other tracked history unchanged, including jobs, AGENTS, dossiers, protocols, scans and observations",
+      "passed": true,
+      "evidence": 3530
+    },
+    {
+      "check": "coverage recomputed via site parser",
+      "passed": true,
+      "evidence": {
+        "maps": 17,
+        "mainLines": 7,
+        "register": 84,
+        "constraints": 60,
+        "companies": 22,
+        "targets": 290,
+        "indicators": 307,
+        "qualitySource": "2026-11-06-project-review-and-next-priorities"
+      }
+    },
+    {
+      "check": "database integrity, foreign keys and input hashes",
+      "passed": true,
+      "evidence": {
+        "integrity": "ok",
+        "foreignKeys": "ok",
+        "logicalSha256": "438518865dec0feda92453eb85f42748ebee38d0f08dfcf813cb0ccf6c6468de",
+        "counts": {
+          "indicators": 307,
+          "scan_runs": 3,
+          "scan_reviews": 921,
+          "reading_versions": 389,
+          "sources": 847,
+          "fetch_attempts": 734,
+          "protocols": 2,
+          "tranches": 8,
+          "audits": 26,
+          "source_assets": 75,
+          "observations": 72
+        },
+        "latestScan": "2026-11-04",
+        "latestStatuses": [
+          {
+            "status_raw": "有读数",
+            "count": 21
+          },
+          {
+            "status_raw": "本周未取",
+            "count": 37
+          },
+          {
+            "status_raw": "部分读数",
+            "count": 249
+          }
+        ],
+        "boundary": "数据库为派生查询层；扫描日不是观测日，来源链接数不是独立证据数，文本变化不是新实绩。"
+      }
+    },
+    {
+      "check": "no scan or observation added",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "57 built-page checks passed",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "planning distinguished from fresh external evidence",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "completed C49 document extraction not re-queued",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "quality review not replaced with empty/new statistics",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "live /reviews/2026-11-07-project-review-and-next-priorities/",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "live /progress/",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "live /signals/_weekly-status/",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "live /signals/_focus-cards/",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "live /panel/",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "live /",
+      "passed": true,
+      "evidence": null
+    }
+  ],
+  "publication": {
+    "base": "http://172.16.22.239:4322",
+    "checks": [
+      {
+        "route": "/reviews/2026-11-07-project-review-and-next-priorities/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "0995b7d190a1c8c251e6d5f5f05a4032b011b5360d160e63c64890a834a90e66",
+        "contentAssertion": "最高事件响应"
+      },
+      {
+        "route": "/progress/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "95b78321b52bb4862de13559121eb6966f7a0dfe1dc3167ceb4ba3637b42d560",
+        "contentAssertion": "C49"
+      },
+      {
+        "route": "/signals/_weekly-status/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "3ebd3fb15424bf5bd0894183720cf194504a54af7392a9bdf950779efa82eae5",
+        "contentAssertion": "下一主动研究转C49"
+      },
+      {
+        "route": "/signals/_focus-cards/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "3ecb8bfa9d7e2cda4124f20e026003d108b337a73703e4d356ccc48f60b03ef9",
+        "contentAssertion": "09-18后付款"
+      },
+      {
+        "route": "/panel/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "a3946944c5351e2de7946d77ea091c804ac147cd107220fad666215443f70739",
+        "contentAssertion": "2026-11-07"
+      },
+      {
+        "route": "/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "157d09e780a37643623442cacb2f8747b3aa11d29dda98d124f78b4b2cdbe45a",
+        "contentAssertion": "2026-11-07"
+      }
+    ],
+    "searchChecks": [
+      {
+        "query": "主动研究",
+        "expected": "/reviews/2026-11-07-project-review-and-next-priorities/",
+        "passed": true,
+        "count": 26
+      },
+      {
+        "query": "Santa Clara",
+        "expected": "/reviews/2026-11-07-project-review-and-next-priorities/",
+        "passed": true,
+        "count": 9
+      }
+    ]
+  },
+  "limitations": [
+    "C49 priority based on existing evidence paths; new external records not yet acquired",
+    "No new full scan, company valuation or industry stage change",
+    "32 database tests and 165 site unit tests are prior execution records, not rerun this review",
+    "No UI code changes or fresh layout/theme audit",
+    "Historical tasks/jobs.json preserved; runtime log availability is not research completion",
+    "Pre-existing output/ untouched"
+  ]
+}

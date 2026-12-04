@@ -1,0 +1,249 @@
+{
+  "date": "2026-10-19",
+  "scope": "P15产业汇报；不做估值判断；不是84项全量当日事实复核",
+  "sources": [
+    {
+      "id": "S01",
+      "title": "台积电业绩会，发行人托管转录",
+      "url": "https://investor.tsmc.com/schinese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+      "periodAndPublication": "2026-10-15；Q3及未来规划",
+      "scopeAndLimit": "管理层产能判断/技术时点；不证明所有节点紧缺或计划必兑现",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/tsmc-q3-transcript.txt",
+      "sha256": "169c34dc9c13999411a1535070c6fd62776e02172f840d5d8705877ff935aa73",
+      "textChecks": {
+        "fourth quarter of 2025": true,
+        "2027": true,
+        "power supply": true,
+        "we still think the demand is higher than the supply": true
+      },
+      "independenceGroup": "S01",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    },
+    {
+      "id": "S02",
+      "title": "微软FY2026Q4业绩会",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+      "periodAndPublication": "2026-07-29；截至6月季度",
+      "scopeAndLimit": "Azure容量与效率表述；不证明所有GPU/地区短缺",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/microsoft-q4.txt",
+      "sha256": "492d2835a92822c6831307c05fa618c3f97ed6e1bce0cac574dd802d252c1179",
+      "textChecks": {
+        "Customer demand continues to exceed available capacity": true,
+        "earlier delivery": true
+      },
+      "independenceGroup": "S02",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    },
+    {
+      "id": "S03",
+      "title": "SK hynix Q2公告",
+      "url": "https://news.skhynix.com/en/q2-2026-business-results/",
+      "periodAndPublication": "2026-07-29；Q2/H2计划",
+      "scopeAndLimit": "HBM4实绩/爬坡；不证明全部客户完成认证",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/hynix-q2.txt",
+      "sha256": "073304ea791e6320ebcbf053d53bd1e842011e0db153f2acb56a4390d3bb453f",
+      "textChecks": {
+        "began mass shipments of HBM4 in the second quarter": true,
+        "July 29, 2026": true
+      },
+      "independenceGroup": "S03",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    },
+    {
+      "id": "S04",
+      "title": "Micron FY2026Q3公告",
+      "url": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Results-for-the-Third-Quarter-of-Fiscal-2026/default.aspx",
+      "periodAndPublication": "2026-06-24；截至5月28日财季",
+      "scopeAndLimit": "量产/送样/未来产品计划；不证明10月即时状态",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/micron-q3.txt",
+      "sha256": "6398fb745fe93cb87f4f3ae8f6f2627c74cf54b8ce446dd9a2cc995140d06edf",
+      "textChecks": {
+        "qualification samples": true,
+        "calendar 2027": true
+      },
+      "independenceGroup": "S04",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    },
+    {
+      "id": "S05",
+      "title": "IEA新报告",
+      "url": "https://www.iea.org/reports/powering-artificial-intelligence/executive-summary",
+      "periodAndPublication": "2026-10-14；跨地区研究",
+      "scopeAndLimit": "接网/队列/许可；不把申请量视为确定负荷",
+      "readOn": "2026-10-19",
+      "acquisition": "official PDF bytes + extracted text; visually inspected PDF pages 7/36/41",
+      "localEvidence": "/tmp/ai-chain-p15/iea-oct14.pdf",
+      "sha256": "b0dc1692a9b6e72a7e4dfbea36f2acbf0ee2b400f045ac362a066b0fb86faf53",
+      "textChecks": {
+        "several years": true,
+        "duplicative or speculative": true
+      },
+      "independenceGroup": "S05",
+      "publicationDateEvidence": "source text/header; period retained in source catalog",
+      "originalDocumentUrl": "https://iea.blob.core.windows.net/assets/cd360a30-aaef-43cd-84e6-a125c3a0bc67/PoweringArtificialIntelligence.pdf",
+      "visuallyInspectedPdfPages": [
+        7,
+        36,
+        41
+      ]
+    },
+    {
+      "id": "S06",
+      "title": "NVIDIA Dynamo技术说明",
+      "url": "https://developer.nvidia.com/blog/?p=106133",
+      "periodAndPublication": "2025-09-18；历史版本机制说明",
+      "scopeAndLimit": "KV缓存/卸载机制，厂商说明；不当当前版本规格或独立实测",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/nvidia-kv.txt",
+      "sha256": "e392024360a1153b3c6c53bb350b1f4d4d59f0fe7b6038176df5dd3154975e3e",
+      "textChecks": {
+        "2025-09-18": true,
+        "CPU RAM": true,
+        "remote network storage": true
+      },
+      "independenceGroup": "NVIDIA",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    },
+    {
+      "id": "S07",
+      "title": "NVIDIA FY2027Q2公告",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Second-Quarter-Fiscal-2027/default.aspx",
+      "periodAndPublication": "2026-08-26；截至7月26日财季",
+      "scopeAndLimit": "产品生产公告；不证明客户单位任务成本",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/nvidia-q2.txt",
+      "sha256": "5a094bd42ca0143a7da60d84bf9291b16bcf40dc55c3152754bd50f594797916",
+      "textChecks": {
+        "August 26, 2026": true,
+        "production": true
+      },
+      "independenceGroup": "NVIDIA",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    },
+    {
+      "id": "S08",
+      "title": "AXT Q2公告",
+      "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Second-Quarter-2026-Financial-Results/default.aspx",
+      "periodAndPublication": "2026-07-30；截至6月季度",
+      "scopeAndLimit": "InP需求表述；许可与合格产能需拆分",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/axt-q2.txt",
+      "sha256": "9ef4f2750cdc679fdfab760675f7b409f9d1bb11dca05782e6f643f4e6a54518",
+      "textChecks": {
+        "adding manufacturing capacity": true,
+        "07/30/2026": true
+      },
+      "independenceGroup": "S08",
+      "publicationDateEvidence": "numeric 07/30/2026 on issuer page"
+    },
+    {
+      "id": "S09",
+      "title": "Lumentum FY2026Q4公告",
+      "url": "https://investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-Fourth-Quarter-and-Full-Fiscal-Year-2026-Results/default.aspx",
+      "periodAndPublication": "2026-08-11；截至6月27日财季",
+      "scopeAndLimit": "不同光学导入阶段；初单不等于规模验收",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/lumentum-q4.txt",
+      "sha256": "8b236e1a47433dc2447eed4c77c318bc38f87a1fa317060616467106bfc1b81d",
+      "textChecks": {
+        "August 11, 2026": true,
+        "an initial order for ELS": true
+      },
+      "independenceGroup": "S09",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    },
+    {
+      "id": "S10",
+      "title": "Coherent FY2026Q4公告",
+      "url": "https://www.coherent.com/news/press-releases/fourth-quarter-and-fiscal-year-2026-results",
+      "periodAndPublication": "2026-08-12；截至6月财季",
+      "scopeAndLimit": "需求/扩产表述；不证明特定型号可售产出",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/coherent-q4.txt",
+      "sha256": "9d8393d77749ec7aec4fe08f85746cba7cc892c4008b307b621101c1e08f9e78",
+      "textChecks": {
+        "August 12, 2026": true,
+        "expanding production capacity": true
+      },
+      "independenceGroup": "S10",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    },
+    {
+      "id": "S11",
+      "title": "GE Vernova Q2公告",
+      "url": "https://www.gevernova.com/news/articles/ge-vernova-releases-second-quarter-2026-financial-results",
+      "periodAndPublication": "2026-07-22；Q2/未来计划",
+      "scopeAndLimit": "积压加预留、扩产锚；不当已投运MW或全部AI订单",
+      "readOn": "2026-10-19",
+      "acquisition": "Jina Reader text from linked primary host; not independent corroboration",
+      "localEvidence": "/tmp/ai-chain-p15/ge-q2.txt",
+      "sha256": "7666dfa18d7192c70fcf79e9ce80e0e1c0d477450a60fc8fb68cc36f2feee3d0",
+      "textChecks": {
+        "116 GW": true,
+        "24 GW in 2028": true,
+        "slot reservation": true
+      },
+      "independenceGroup": "S11",
+      "publicationDateEvidence": "source text/header; period retained in source catalog"
+    }
+  ],
+  "failedTextChecks": [],
+  "excludedEvidence": [
+    {
+      "file": "iea-oct14.txt",
+      "reason": "Reader 403/challenge response; replaced by public original PDF, not used as substantive evidence"
+    }
+  ],
+  "limitations": [
+    "TSMC raw PDF request returned403; issuer-hosted transcript full text read through Reader, not claimed as original-byte PDF inspection.",
+    "June/July/August disclosures retain original periods; not represented as October updates or latest available reports.",
+    "NVIDIA two documents share one issuer and are not independent company evidence.",
+    "All numerical timing remains issuer plan or regional evidence, not a fixed rotation calendar."
+  ],
+  "preservedFingerprints": {
+    "artifactFingerprints": {
+      "tasks/results/p14-besi-conditional-dcf.json": true,
+      "tasks/results/p14-cdns-conditional-dcf.json": true,
+      "tasks/results/p14-priority-conditional-dcf.json": true,
+      "tasks/results/p14-expanded-conditional-dcf.json": true,
+      "tasks/results/p14-supplier-conditional-dcf.json": true,
+      "tasks/results/p14-manufacturing-cash.json": true,
+      "tasks/results/p14-power-cash.json": true,
+      "tasks/results/p14-project-cash.json": true
+    },
+    "checkedInputAndCodeFingerprints": {
+      "tasks/results/p14-besi-tax-bridge.json": true,
+      "tasks/results/p13-fiftieth-batch-besi.json": true,
+      "tasks/results/p14-cdns-capital-cash.json": true,
+      "tasks/results/p13-forty-fourth-batch-cdns.json": true,
+      "tasks/results/p13-sixty-eighth-batch-cdns.json": true,
+      "tasks/results/p14-cdns-lease-tax.json": true,
+      "tasks/p14_cdns_conditional_dcf.py": true,
+      "tasks/p14_besi_conditional_dcf.py": true,
+      "tasks/results/p13-fifty-fifth-batch-disco.json": true,
+      "tasks/results/p13-fifty-sixth-batch-guc.json": true,
+      "tasks/results/p13-forty-ninth-batch-lasertec.json": true,
+      "tasks/p14_priority_conditional_dcf.py": true,
+      "tasks/results/p13-seventy-fifth-batch-asml.json": true,
+      "tasks/results/p13-fifty-fourth-batch-tsmc.json": true,
+      "tasks/results/p13-fifty-first-batch-avgo.json": true,
+      "tasks/results/p13-forty-fifth-batch-snps.json": true,
+      "tasks/p14_expanded_conditional_dcf.py": true,
+      "tasks/p14_supplier_conditional_dcf.py": true,
+      "tasks/p14_manufacturing_cash.py": true
+    }
+  }
+}

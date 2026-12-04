@@ -1,0 +1,149 @@
+{
+  "verifiedAt": "2026-11-05T01:58:53.483396+00:00",
+  "status": "passed_for_declared_scope",
+  "requestedWorkComplete": false,
+  "scope": "Pre-event official-source check and publication; actual IREN results and ROS postmeeting decision remain pending",
+  "checks": [
+    {
+      "name": "Both scheduled events are after evidence check time",
+      "passed": true
+    },
+    {
+      "name": "Incomplete future work explicitly retained",
+      "passed": true
+    },
+    {
+      "name": "Original observation and evidence windows preserved",
+      "passed": true
+    },
+    {
+      "name": "Unknown acceptance and cash preserved",
+      "passed": true
+    },
+    {
+      "name": "Protected files byte-identical",
+      "passed": true
+    },
+    {
+      "name": "Archived records match SHA256",
+      "passed": true
+    },
+    {
+      "name": "Cookie and failed-response limitations declared",
+      "passed": true
+    },
+    {
+      "name": "GTC original explicitly excludes IROL",
+      "passed": true
+    },
+    {
+      "name": "Database integrity and no input drift",
+      "passed": true
+    },
+    {
+      "name": "Full scan and observations unchanged",
+      "passed": true
+    },
+    {
+      "name": "test.log passed",
+      "passed": true
+    },
+    {
+      "name": "build.log passed",
+      "passed": true
+    },
+    {
+      "name": "Published HTTP pages equal current build",
+      "passed": true
+    },
+    {
+      "name": "HTTP Pagefind finds new report",
+      "passed": true
+    },
+    {
+      "name": "Current status date remains parser-compatible",
+      "passed": true
+    }
+  ],
+  "protectedFileCount": 34,
+  "archiveRecordCount": 9,
+  "archiveCountBoundary": "Records include derivatives, one cookie-only response and a fallback response bundle; not a count of independent evidence sources",
+  "database": {
+    "inputDrift": [],
+    "result": {
+      "integrity": "ok",
+      "foreignKeys": "ok",
+      "logicalSha256": "b2a66d774612ee1ec0176d02e6f3a9f593b07f2995f3dc8b93e5b7d68db0823e",
+      "counts": {
+        "indicators": 307,
+        "scan_runs": 3,
+        "scan_reviews": 921,
+        "reading_versions": 389,
+        "sources": 829,
+        "fetch_attempts": 734,
+        "protocols": 2,
+        "tranches": 8,
+        "audits": 26,
+        "source_assets": 45,
+        "observations": 32
+      },
+      "latestScan": "2026-11-04",
+      "latestStatuses": [
+        {
+          "status_raw": "有读数",
+          "count": 21
+        },
+        {
+          "status_raw": "本周未取",
+          "count": 37
+        },
+        {
+          "status_raw": "部分读数",
+          "count": 249
+        }
+      ],
+      "boundary": "数据库为派生查询层；扫描日不是观测日，来源链接数不是独立证据数，文本变化不是新实绩。"
+    }
+  },
+  "http": {
+    "checkedAt": "2026-11-05T01:58:23.720Z",
+    "routes": [
+      {
+        "path": "/",
+        "status": 200,
+        "equalsBuilt": true
+      },
+      {
+        "path": "/panel/",
+        "status": 200,
+        "equalsBuilt": true
+      },
+      {
+        "path": "/reviews/2026-11-05-iren-ros-disclosure-check/",
+        "status": 200,
+        "equalsBuilt": true
+      },
+      {
+        "path": "/signals/_weekly-status/",
+        "status": 200,
+        "equalsBuilt": true
+      }
+    ],
+    "search": {
+      "query": "NUECES",
+      "matchedUrl": "http://172.16.22.239:4322/reviews/2026-11-05-iren-ros-disclosure-check/",
+      "resultCount": 1
+    },
+    "visualCheck": false
+  },
+  "unitTests": {
+    "passed": 165,
+    "failed": 0
+  },
+  "builtPageTests": {
+    "passed": 57,
+    "failed": 0
+  },
+  "visualVerification": "No fresh browser or Office render inspection; no UI code changes; adopted slide 2 text only",
+  "automaticFollowupScheduled": false
+}

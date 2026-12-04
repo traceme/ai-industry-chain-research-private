@@ -1,0 +1,129 @@
+{
+  "reviewDate": "2026-10-18",
+  "unit": "million EUR unless raw explicitly says thousand EUR",
+  "sources": {
+    "annual": {
+      "url": "https://view.publitas.com/60602/2853139/pdfs/31ed4b55-0aa2-4bf7-ac62-a9d6983b4d99.pdf",
+      "sha256": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+      "publicationDate": null,
+      "verifiedAt": "2026-10-18",
+      "pdfPages": [
+        196,
+        198,
+        235,
+        236
+      ],
+      "nature": "实绩/发行人一手；未新增独立来源，半年未经审计"
+    },
+    "half": {
+      "url": "https://www.besi.com/fileadmin/data/Investor_Relations/_Semi__Annual_Reports/Half_Year_2026_Report.pdf",
+      "sha256": "78dc23e51c10a9223c7b56217025907841161fa3cb990ddba2a97383c69da735",
+      "publicationDate": "2026-07-23",
+      "verifiedAt": "2026-10-18",
+      "pdfPages": [
+        10,
+        12,
+        16
+      ],
+      "nature": "实绩/发行人一手；未新增独立来源，半年未经审计"
+    }
+  },
+  "archivedCashSource": "tasks/results/p13-fiftieth-batch-besi.json",
+  "archivedCashSourceSha256": "bece39b48985273bfab411c87d2ed3598de6510626d9f0a015ba6d7eeb37729d",
+  "rawThousandEUR": {
+    "FY2025": {
+      "pretax": 153948,
+      "ebit": 173056,
+      "taxExpense": 22307,
+      "cashTax": 28252,
+      "da": 33723,
+      "wcCash": -14442
+    },
+    "H12025": {
+      "pretax": 74101,
+      "ebit": 82753,
+      "taxExpense": 10545,
+      "cashTax": 23563,
+      "da": 14765,
+      "wcCash": -13145
+    },
+    "H12026": {
+      "pretax": 161194,
+      "ebit": 172711,
+      "taxExpense": 20613,
+      "cashTax": 12102,
+      "da": 19606,
+      "wcCash": -43965
+    }
+  },
+  "ttm": {
+    "pretax": "241.041",
+    "ebit": "263.014",
+    "taxExpense": "32.375",
+    "cashTax": "16.791",
+    "da": "38.564",
+    "wcCash": "-45.262"
+  },
+  "cashInputsTTMMillionEUR": {
+    "ocf": "248.447",
+    "capex": "-6.396",
+    "development": "-23.75",
+    "invest": "-30.104",
+    "finance": "-199.197",
+    "cashChange": "19.146",
+    "fx": "-0.222",
+    "interestReceived": "11.551",
+    "interestPaid": "-20.348",
+    "taxPaid": "-16.791",
+    "leasePaid": "-3.334",
+    "buyback": "-68.079",
+    "dividend": "-125.368",
+    "sbc": "17.72",
+    "fcfBeforeDevelopment": "242.051",
+    "fcfAfterDevelopment": "218.301"
+  },
+  "taxExpenseLessCashPaid": "15.584",
+  "reportedETR": "0.1343132496131363543961400758",
+  "leasePrincipalAndSbcAfterCash": "197.247",
+  "replaceCashTaxWithAccruedTaxDiagnostic": "181.663",
+  "unleveredPretaxAfterSbcBase": "226.169",
+  "ebitBasedCrosscheck": "226.170",
+  "sourceLineResidual": "-0.001",
+  "formula": "candidate FCFF = 226.169 - 263.014*t - L - W; baseline WC cash -45.262 retained",
+  "missingInputs": {
+    "operatingCashTaxRate": null,
+    "ttmNewLeaseInvestmentL": null,
+    "incrementalNormalWcInvestmentW": null,
+    "forwardReinvestmentPath": null,
+    "sameDateCompleteEV": null
+  },
+  "taxSlicesBeforeUnknownLAndW": [
+    {
+      "assumedRate": "0.145",
+      "cashBeforeLAndW": "188.031970",
+      "meaning": "假设税率切片；不是已验证FCFF，不假设L或W为零"
+    },
+    {
+      "assumedRate": "0.258",
+      "cashBeforeLAndW": "158.311388",
+      "meaning": "假设税率切片；不是已验证FCFF，不假设L或W为零"
+    }
+  ],
+  "actualFCFF": null,
+  "currentFairValue": null,
+  "companyComplete": false,
+  "newTaxFacts": {
+    "FY2025CurrentTaxExpense": "15.018",
+    "FY2025DeferredTaxExpense": "7.289",
+    "nonDeductibleInterestDisclosed": true,
+    "swissTaxAssetUsedFY2025Rounded": "6.3",
+    "potentialAustrianTaxExpenseFY2015Through2025Rounded": "5.9"
+  },
+  "limits": [
+    "Tax expense is not cash tax or an unlevered tax rate.",
+    "SBC economic-cost convention must not double count future dilution.",
+    "Lease debt treatment: include liability in EV, remove interest, deduct new ROU investment; do not deduct principal again.",
+    "No fresh price or EV; group bridge does not prove hybrid-bonding product cash.",
+    "Tax slices are diagnostic, not valuation endpoints or forecasts."
+  ]
+}

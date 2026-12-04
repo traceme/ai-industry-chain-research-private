@@ -1,0 +1,166 @@
+{
+  "date": "2026-10-16",
+  "sources": [
+    {
+      "name": "snps",
+      "url": "https://data.sec.gov/submissions/CIK0000883241.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-3-snps.txt",
+      "sha256": "fdfda0f8cb291a92c82a7102b493857abb4047706b1f4e002a081a07eb1d7f3a",
+      "latestRelevantFilings": [
+        {
+          "date": "2026-10-05",
+          "form": "8-K",
+          "accession": "0001193125-26-413359"
+        },
+        {
+          "date": "2026-08-26",
+          "form": "10-Q",
+          "accession": "0000883241-26-000025"
+        },
+        {
+          "date": "2026-08-26",
+          "form": "8-K/A",
+          "accession": "0001193125-26-368858"
+        },
+        {
+          "date": "2026-08-26",
+          "form": "8-K",
+          "accession": "0001193125-26-368620"
+        },
+        {
+          "date": "2026-08-12",
+          "form": "8-K",
+          "accession": "0001193125-26-345878"
+        }
+      ],
+      "newCompleteFinancialInputsFound": false
+    },
+    {
+      "name": "mrvl",
+      "url": "https://data.sec.gov/submissions/CIK0001835632.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-3-mrvl.txt",
+      "sha256": "1870a90aa254ce00ef56fd3a1e081a7e4c2f035a998534edd62ca08e73de4e40",
+      "latestRelevantFilings": [
+        {
+          "date": "2026-09-25",
+          "form": "8-K",
+          "accession": "0001628280-26-063592"
+        },
+        {
+          "date": "2026-08-28",
+          "form": "10-Q",
+          "accession": "0001835632-26-000025"
+        },
+        {
+          "date": "2026-08-27",
+          "form": "8-K",
+          "accession": "0001835632-26-000022"
+        },
+        {
+          "date": "2026-08-19",
+          "form": "8-K",
+          "accession": "0001193125-26-356217"
+        },
+        {
+          "date": "2026-07-09",
+          "form": "8-K",
+          "accession": "0001193125-26-299843"
+        }
+      ],
+      "newCompleteFinancialInputsFound": false
+    },
+    {
+      "name": "cdns",
+      "url": "https://data.sec.gov/submissions/CIK0000813672.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-3-cdns.txt",
+      "sha256": "aa8cd9b14713de2d6f018440159432c4e8c9159f920e1508b9bee41affc4b7d3",
+      "latestRelevantFilings": [
+        {
+          "date": "2026-07-29",
+          "form": "10-Q",
+          "accession": "0000813672-26-000092"
+        },
+        {
+          "date": "2026-07-27",
+          "form": "8-K",
+          "accession": "0000813672-26-000089"
+        },
+        {
+          "date": "2026-05-12",
+          "form": "8-K",
+          "accession": "0000813672-26-000067"
+        },
+        {
+          "date": "2026-05-12",
+          "form": "8-K/A",
+          "accession": "0000813672-26-000066"
+        },
+        {
+          "date": "2026-05-01",
+          "form": "10-Q",
+          "accession": "0000813672-26-000047"
+        }
+      ],
+      "newCompleteFinancialInputsFound": false
+    },
+    {
+      "name": "ceg",
+      "url": "https://data.sec.gov/submissions/CIK0001868275.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-3-ceg.txt",
+      "sha256": "44347cf06349e9ae1a7e33c19203ffc6fae0d8b349ed2fb83605cdea0217efa4",
+      "latestRelevantFilings": [
+        {
+          "date": "2026-08-06",
+          "form": "10-Q",
+          "accession": "0001868275-26-000104"
+        },
+        {
+          "date": "2026-08-06",
+          "form": "8-K",
+          "accession": "0001868275-26-000097"
+        },
+        {
+          "date": "2026-08-05",
+          "form": "8-K",
+          "accession": "0001868275-26-000089"
+        },
+        {
+          "date": "2026-07-14",
+          "form": "8-K",
+          "accession": "0001868275-26-000080"
+        },
+        {
+          "date": "2026-06-02",
+          "form": "8-K",
+          "accession": "0001104659-26-069482"
+        }
+      ],
+      "newCompleteFinancialInputsFound": false
+    },
+    {
+      "name": "soitec",
+      "url": "https://www.soitec.com/home/investors",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-3-soitec.txt",
+      "sha256": "57ead8f555a245517460f4a771daef3b848e85ce71db2cf848d2486393467c00",
+      "result": "未来实际报告未取得；Soitec目录发现未入库年度原件，转入本批历史基线补核"
+    },
+    {
+      "name": "aixtron",
+      "url": "https://www.aixtron.com/en/investors",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-3-aixtron.txt",
+      "sha256": "78b414c039cfbe0b010e0db02adb544172aabfff116dee21d09146c4b5b4ff39",
+      "result": "既定未来日历不当已发布财报"
+    },
+    {
+      "name": "kanto",
+      "url": "https://www.kantodenka.co.jp/ir/calendar/",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-3-kanto.txt",
+      "sha256": "0c607c283e3bde916d53bc0d247e51ce6a9b415028979dc23090c976586236a2",
+      "result": "既定未来日历不当已发布财报"
+    }
+  ],
+  "previousConsecutiveNoProgress": 2,
+  "newEvidenceChangedNextAction": true,
+  "reason": "Soitec年度原件提供合同负债拆分和承诺基线，继续可执行研究，不宣告全项目blocked",
+  "allFetchHandlesTerminal": true
+}

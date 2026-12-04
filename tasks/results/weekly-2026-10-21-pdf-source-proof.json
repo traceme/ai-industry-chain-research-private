@@ -1,0 +1,14 @@
+{
+  "advantest-20260729.pdf": {
+    "url": "https://www.advantest.com/document/en/investors/ir-library/result/JE_BIZ_260729_slide.pdf",
+    "sha256": "7bca61d9ff7a17f3ee9521d02e9bfa9d133a0e7074f6a21f19b6cb4884499045",
+    "method": "curl official PDF; pdftotext -layout for table column alignment",
+    "cashOrPriceModelChanged": false
+  },
+  "ajinomoto-FY26Q1-forecast.pdf": {
+    "url": "https://www.ajinomoto.co.jp/company/en/ir/event/presentation/main/011111113/teaserItems1/01/linkList/02/link/FY26Q1_Forecast_E.pdf",
+    "sha256": "31899f07f8c969ef039ace95a66aaa711b7ec49b9a60b64248a28dd26b8032e1",
+    "method": "curl official PDF; pdftotext -layout for table column alignment",
+    "cashOrPriceModelChanged": false
+  }
+}

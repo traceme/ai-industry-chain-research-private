@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T09:29:43.874939+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "5aaee83ff972494b86d0ac633622286b3d59d0391df6bbac701bd71f7c8b4d37"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "7f55da7fd03b64e522631596d58ad390c0f49655010cd7cde67ae84535171ab8"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "1d6f5c6ceebcfc72ac75fd3acfb5f8b47e70a6c6b3fe093d0253739e32d5da63"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9271e47dc3ac73df7cc6fa8a7704de7b8977457ff3e659b9c0b4632a653777b3"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "409faf33a4caeb6cc80cadaa4217eec0c16c82aea34bbfa9d2de6d9410951ef0"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a24e6c85edacea00849cecd4113a5e40a9ab5db0663c92bc002ce7004f98a3b6"
+    },
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "31150dbcd0b3ce16322e36a4a4fc6c6eacb8b5bd5d43f3b1241703577f961657"
+    },
+    {
+      "route": "/companies/6146-T/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a347523402607a2c2b8f152e11e17350eef7dbac0a0dd1a50a6f8d03775a1659"
+    },
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "4143ffdd3b2133679a36715c7d88bb608d711ba43dced8f8348dc05ef28a2588"
+    },
+    {
+      "route": "/companies/6920-T/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "69f0d201d5e279981d7d5e8ad9f4e7d7a83443a3cc7fb46c1c941bdb582e1b69"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-lease-liquidity-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "6df0f1fdc22179e8ec28cbf6ec30eefd2cca2573a832eee67b919d25ea0d3c62"
+    },
+    {
+      "route": "/reviews/2026-10-19-cdns-liquidity-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "db73a7d2d22d7a7a6a45101254e4468a5013e74d762651ebc58e7ada79e507b8"
+    },
+    {
+      "route": "/reviews/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "222cfbecf19f63ef8fa9f2d1deb1d632d3086f5463809493625eeea68f9973f0"
+    },
+    {
+      "route": "/reviews/2026-10-19-four-capital-market/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b8758d394727a9688fddf9c277acf778f9b4a75be7f3f12fa3b3962e18f5f658"
+    }
+  ],
+  "tables": 2,
+  "companyRows": 4,
+  "comparisonValues": 12,
+  "inputPriceAndShareValues": 8,
+  "classificationRows": 22,
+  "classificationAndInputCells": 66,
+  "conditionalCompanies": 19,
+  "missingFacts": 3,
+  "commonCloseDate": "2026-10-16",
+  "currentMarketCapFairValueOrSafetyMarginClaimed": false
+}

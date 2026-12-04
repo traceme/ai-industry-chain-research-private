@@ -1,0 +1,3739 @@
+{
+  "asOf": "2026-10-16",
+  "snapshots": [
+    {
+      "key": "quote-ams-ASML-statistics",
+      "url": "https://stockanalysis.com/quote/ams/ASML/statistics/",
+      "quoteLine": "1,464.20 -64.00 (-4.19%)",
+      "timestamps": [
+        "Oct 15, 2026, 5:39 PM CET"
+      ],
+      "fields": {
+        "Market Cap": "562.33B",
+        "Enterprise Value": "556.73B",
+        "Current Share Class": "384.05M",
+        "Shares Outstanding": "384.05M",
+        "PE Ratio": "53.17",
+        "Forward PE": "25.47",
+        "Earnings Per Share (EPS)": "27.54",
+        "Net Income": "10.64B",
+        "Revenue": "35.33B",
+        "Cash & Cash Equivalents": "7.58B",
+        "Total Debt": "1.98B"
+      },
+      "forecast": {
+        "EPS This Year": "40.75",
+        "EPS Next Year": "55.37",
+        "Revenue This Year": "44.40B",
+        "Revenue Next Year": "57.15B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "ASML",
+      "listing": "quote-ams-ASML",
+      "financialCurrency": "EUR",
+      "quoteCurrency": "EUR",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 1464.2,
+      "financialsURL": "https://stockanalysis.com/quote/ams/ASML/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/ams/ASML/forecast/",
+      "vendorTTMEnd": "Jun 28, 2026",
+      "financialTablePeriodHeader": "Jun 28, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 35328.0,
+        "priorAnnualRevenue": 32667.0,
+        "Net Income": 10638.0,
+        "priorAnnualNet Income": 9609.0,
+        "Earnings Per Share": 27.54,
+        "priorAnnualEarnings Per Share": 24.71
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "EUR",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        40.75,
+        55.37
+      ],
+      "calculatedFYPE": [
+        35.9313,
+        26.4439
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-ams-ASML-statistics",
+          "url": "https://stockanalysis.com/quote/ams/ASML/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ ASML Holding (AMS:ASML) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/ams/ASML/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-ams-ASML-statistics.txt",
+          "sha256": "4ddeb2af407be9165c54492314984d62903eb6fdf95ca5ab3ad385f52008e76b",
+          "bytes": 5611,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-ams-ASML-forecast",
+          "url": "https://stockanalysis.com/quote/ams/ASML/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ ASML Holding (AMS:ASML) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/ams/ASML/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-ams-ASML-forecast.txt",
+          "sha256": "7363d428a3f2cbc50774bb73ec6df29a23aec2393dd75d2ca276a380c4488538",
+          "bytes": 4350,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-ams-ASML-financials",
+          "url": "https://stockanalysis.com/quote/ams/ASML/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-ams-ASML-financials.txt",
+          "sha256": "ce8b7adcb23a51a64dcc4992bc4816e74651df0081d539e219defbaf360a6b1b",
+          "bytes": 5232,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "财务表TTM仅至2026-06-28，未纳入10月已公布Q3；不得把53.17当最新报表PE"
+      ]
+    },
+    {
+      "key": "quote-etr-ENR-statistics",
+      "url": "https://stockanalysis.com/quote/etr/ENR/statistics/",
+      "quoteLine": "132.36 -2.92 (-2.16%)",
+      "timestamps": [
+        "Oct 15, 2026, 5:36 PM CET"
+      ],
+      "fields": {
+        "Market Cap": "113.21B",
+        "Enterprise Value": "105.56B",
+        "Current Share Class": "855.34M",
+        "Shares Outstanding": "855.34M",
+        "PE Ratio": "44.00",
+        "Forward PE": "23.25",
+        "Earnings Per Share (EPS)": "3.07",
+        "Net Income": "2.69B",
+        "Revenue": "41.84B",
+        "Cash & Cash Equivalents": "11.09B",
+        "Total Debt": "2.96B"
+      },
+      "forecast": {
+        "EPS This Year": "4.51",
+        "EPS Next Year": "6.25",
+        "Revenue This Year": "44.19B",
+        "Revenue Next Year": "50.66B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tSep 30, 2021\tSep 30, 2022\tSep 30, 2023\tSep 30, 2024\tSep 30, 2025\tSep 30, 2026\t\nSep 30, 2027\t\nSep 30, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "ENR",
+      "listing": "quote-etr-ENR",
+      "financialCurrency": "EUR",
+      "quoteCurrency": "EUR",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 132.36,
+      "financialsURL": "https://stockanalysis.com/quote/etr/ENR/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/etr/ENR/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tSep 30, 2025\tSep 30, 2024\tSep 30, 2023\tSep 30, 2022\tSep 30, 2021",
+      "vendorTTM": {
+        "Revenue": 41844.0,
+        "priorAnnualRevenue": 39077.0,
+        "Net Income": 2692.0,
+        "priorAnnualNet Income": 1414.0,
+        "Earnings Per Share": 3.07,
+        "priorAnnualEarnings Per Share": 1.6
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "EUR",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        4.51,
+        6.25
+      ],
+      "calculatedFYPE": [
+        29.3481,
+        21.1776
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-etr-ENR-statistics",
+          "url": "https://stockanalysis.com/quote/etr/ENR/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Siemens Energy AG (ETR:ENR) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/etr/ENR/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-ENR-statistics.txt",
+          "sha256": "96be7c44a065fcf57e1f61ba822dbcadd47741a12912cff29ba4cbecc0b6890a",
+          "bytes": 5613,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-etr-ENR-forecast",
+          "url": "https://stockanalysis.com/quote/etr/ENR/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Siemens Energy AG (ETR:ENR) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/etr/ENR/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-ENR-forecast.txt",
+          "sha256": "2d0df70cd00a8b724e29f565de5affb68200161a8ab923764316de536daf5ca6",
+          "bytes": 4205,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-etr-ENR-financials",
+          "url": "https://stockanalysis.com/quote/etr/ENR/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-ENR-financials.txt",
+          "sha256": "d524e82565eb532b11549a838f099d3a6987d1375a25d904b0f746da5003317e",
+          "bytes": 5188,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF"
+      ]
+    },
+    {
+      "key": "quote-etr-JEN-statistics",
+      "url": "https://stockanalysis.com/quote/etr/JEN/statistics/",
+      "quoteLine": "36.98 -1.94 (-4.98%)",
+      "timestamps": [
+        "Oct 15, 2026, 5:35 PM CET"
+      ],
+      "fields": {
+        "Market Cap": "2.12B",
+        "Enterprise Value": "2.43B",
+        "Current Share Class": "57.24M",
+        "Shares Outstanding": "57.24M",
+        "PE Ratio": "25.66",
+        "Forward PE": "18.00",
+        "Earnings Per Share (EPS)": "1.53",
+        "Net Income": "87.32M",
+        "Revenue": "1.05B",
+        "Cash & Cash Equivalents": "126.36M",
+        "Total Debt": "435.76M"
+      },
+      "forecast": {
+        "EPS This Year": "1.89",
+        "EPS Next Year": "2.44",
+        "Revenue This Year": "1.13B",
+        "Revenue Next Year": "1.25B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "JEN",
+      "listing": "quote-etr-JEN",
+      "financialCurrency": "EUR",
+      "quoteCurrency": "EUR",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 36.98,
+      "financialsURL": "https://stockanalysis.com/quote/etr/JEN/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/etr/JEN/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 1051.0,
+        "priorAnnualRevenue": 1046.0,
+        "Net Income": 87.32,
+        "priorAnnualNet Income": 72.0,
+        "Earnings Per Share": 1.53,
+        "priorAnnualEarnings Per Share": 1.26
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "EUR",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        1.89,
+        2.44
+      ],
+      "calculatedFYPE": [
+        19.5661,
+        15.1557
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-etr-JEN-statistics",
+          "url": "https://stockanalysis.com/quote/etr/JEN/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Jenoptik AG (ETR:JEN) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/etr/JEN/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-JEN-statistics.txt",
+          "sha256": "5e1984ad5e017b742cf484219e07275c6855ea9a430e74cb24a720ebf3638a37",
+          "bytes": 5634,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-etr-JEN-forecast",
+          "url": "https://stockanalysis.com/quote/etr/JEN/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Jenoptik AG (ETR:JEN) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/etr/JEN/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-JEN-forecast.txt",
+          "sha256": "33e58cbb5f89f196cc031ee66bd79a2739ab1fa0b2f04f9705ac1f70d3f00b3f",
+          "bytes": 4296,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-etr-JEN-financials",
+          "url": "https://stockanalysis.com/quote/etr/JEN/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-JEN-financials.txt",
+          "sha256": "b00401900823993c5f2412001916976575add11ab6aa54fe181b95431ba98234",
+          "bytes": 5354,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF"
+      ]
+    },
+    {
+      "key": "quote-krx-000660-statistics",
+      "url": "https://stockanalysis.com/quote/krx/000660/statistics/",
+      "quoteLine": "1,262,000 -157,000 (-11.06%)",
+      "timestamps": [
+        "Oct 15, 2026, 3:30 PM KST"
+      ],
+      "fields": {
+        "Market Cap": "919.83T",
+        "Enterprise Value": "884.82T",
+        "Current Share Class": "728.87M",
+        "Shares Outstanding": "728.87M",
+        "PE Ratio": "5.55",
+        "Forward PE": "3.08",
+        "Earnings Per Share (EPS)": "227,588.30",
+        "Net Income": "161.97T",
+        "Revenue": "189.17T",
+        "Cash & Cash Equivalents": "87.98T",
+        "Total Debt": "21.11T"
+      },
+      "forecast": {
+        "EPS This Year": "355.22K",
+        "EPS Next Year": "470.32K",
+        "Revenue This Year": "344.27T",
+        "Revenue Next Year": "531.45T"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "000660",
+      "listing": "quote-krx-000660",
+      "financialCurrency": "KRW",
+      "quoteCurrency": "KRW",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 1262000.0,
+      "financialsURL": "https://stockanalysis.com/quote/krx/000660/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/krx/000660/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 189170615.0,
+        "priorAnnualRevenue": 97146675.0,
+        "Net Income": 161965390.0,
+        "priorAnnualNet Income": 42919287.0,
+        "Earnings Per Share": 227588.3,
+        "priorAnnualEarnings Per Share": 60377.79
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "KRW",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        355220.0,
+        470320.0
+      ],
+      "calculatedFYPE": [
+        3.5527,
+        2.6833
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-krx-000660-statistics",
+          "url": "https://stockanalysis.com/quote/krx/000660/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ SK hynix (KRX:000660) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/krx/000660/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-000660-statistics.txt",
+          "sha256": "a0221e979a8117da26c4a0fc8178337cf62006b6cfd3a45b24781f5fd145cd27",
+          "bytes": 5758,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-krx-000660-forecast",
+          "url": "https://stockanalysis.com/quote/krx/000660/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ SK hynix (KRX:000660) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/krx/000660/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-000660-forecast.txt",
+          "sha256": "6757f7a17a79fdcb17b60e5030a8a2a628be7233a5270f2977d34313c6af1500",
+          "bytes": 3694,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-krx-000660-financials",
+          "url": "https://stockanalysis.com/quote/krx/000660/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-000660-financials.txt",
+          "sha256": "a1226a035d046dfc5c1e2a96721bd5f55374f72e2eb2fc9749b03cf1313dd2d3",
+          "bytes": 5433,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF"
+      ]
+    },
+    {
+      "key": "quote-krx-005930-statistics",
+      "url": "https://stockanalysis.com/quote/krx/005930/statistics/",
+      "quoteLine": "210,000 -22,000 (-9.48%)",
+      "timestamps": [
+        "Oct 15, 2026, 3:30 PM KST"
+      ],
+      "fields": {
+        "Market Cap": "1,338.37T",
+        "Enterprise Value": "1,185.02T",
+        "Current Share Class": "5.77B",
+        "Shares Outstanding": "6.57B",
+        "PE Ratio": "10.31",
+        "Forward PE": "3.39",
+        "Earnings Per Share (EPS)": "20,372.85",
+        "Net Income": "135.26T",
+        "Revenue": "485.27T",
+        "Cash & Cash Equivalents": "190.00T",
+        "Total Debt": "22.41T"
+      },
+      "forecast": {
+        "EPS This Year": "47.83K",
+        "EPS Next Year": "72.15K",
+        "Revenue This Year": "711.03T",
+        "Revenue Next Year": "978.70T"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "005930",
+      "listing": "quote-krx-005930",
+      "financialCurrency": "KRW",
+      "quoteCurrency": "KRW",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 210000.0,
+      "financialsURL": "https://stockanalysis.com/quote/krx/005930/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/krx/005930/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 485272032.0,
+        "priorAnnualRevenue": 333605938.0,
+        "Net Income": 135264683.0,
+        "priorAnnualNet Income": 44260956.0,
+        "Earnings Per Share": 20372.85,
+        "priorAnnualEarnings Per Share": 6603.4
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "KRW",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        47830.0,
+        72150.0
+      ],
+      "calculatedFYPE": [
+        4.3905,
+        2.9106
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-krx-005930-statistics",
+          "url": "https://stockanalysis.com/quote/krx/005930/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Samsung Electronics (KRX:005930) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/krx/005930/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-005930-statistics.txt",
+          "sha256": "5c04ac24a5c667eb2ee49299c4bb62f4be8a23dace3cbc5b839f4ab1f6cc6513",
+          "bytes": 5775,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-krx-005930-forecast",
+          "url": "https://stockanalysis.com/quote/krx/005930/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Samsung Electronics (KRX:005930) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/krx/005930/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-005930-forecast.txt",
+          "sha256": "ba45260acede75c58d34cce0ab4a59e0b6278e16c00560310b01ee74b0a27660",
+          "bytes": 3716,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-krx-005930-financials",
+          "url": "https://stockanalysis.com/quote/krx/005930/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-005930-financials.txt",
+          "sha256": "4fec3be42a0b8ff2f6a32aa5c0ce96c2339ed78afd4ae3991c83e2f85a19ec98",
+          "bytes": 5488,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "多个股类，集团市值不能直接用单一普通股价格乘全股类股数复算"
+      ]
+    },
+    {
+      "key": "quote-she-300308-statistics",
+      "url": "https://stockanalysis.com/quote/she/300308/statistics/",
+      "quoteLine": "656.94 -35.96 (-5.19%)",
+      "timestamps": [
+        "Oct 15, 2026, 3:04 PM CST"
+      ],
+      "fields": {
+        "Market Cap": "769.10B",
+        "Enterprise Value": "766.18B",
+        "Current Share Class": "1.12B",
+        "Shares Outstanding": "1.17B",
+        "PE Ratio": "35.82",
+        "Forward PE": "12.80",
+        "Earnings Per Share (EPS)": "18.34",
+        "Net Income": "20.45B",
+        "Revenue": "65.23B",
+        "Cash & Cash Equivalents": "8.93B",
+        "Total Debt": "1.80B"
+      },
+      "forecast": {
+        "EPS This Year": "29.94",
+        "EPS Next Year": "66.50",
+        "Revenue This Year": "110.12B",
+        "Revenue Next Year": "219.65B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tJan 1, 2022\tJan 1, 2023\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "300308",
+      "listing": "quote-she-300308",
+      "financialCurrency": "CNY",
+      "quoteCurrency": "CNY",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 656.94,
+      "financialsURL": "https://stockanalysis.com/quote/she/300308/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/she/300308/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tJan 1, 2023\tJan 1, 2022",
+      "vendorTTM": {
+        "Revenue": 65229.0,
+        "priorAnnualRevenue": 38240.0,
+        "Net Income": 20453.0,
+        "priorAnnualNet Income": 10797.0,
+        "Earnings Per Share": 18.34,
+        "priorAnnualEarnings Per Share": 9.71
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "CNY",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        29.94,
+        66.5
+      ],
+      "calculatedFYPE": [
+        21.9419,
+        9.8788
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-she-300308-statistics",
+          "url": "https://stockanalysis.com/quote/she/300308/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Zhongji Innolight (SHE:300308) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/she/300308/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300308-statistics.txt",
+          "sha256": "cd10bfab211ff5823d172465c065c8967625507c2a2c3cef54cea54a1f8c2ee7",
+          "bytes": 5675,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-she-300308-forecast",
+          "url": "https://stockanalysis.com/quote/she/300308/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Zhongji Innolight (SHE:300308) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/she/300308/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300308-forecast.txt",
+          "sha256": "a647c159ba102e0c69eeb4db78b17fbd02126a8a22b72bc9a0af2fd201a0696e",
+          "bytes": 3768,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-she-300308-financials",
+          "url": "https://stockanalysis.com/quote/she/300308/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300308-financials.txt",
+          "sha256": "a1a1bddf64041335d9678314b8f14cbf8bff2d4df0b1dd574adebac6162b96fa",
+          "bytes": 5139,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF"
+      ]
+    },
+    {
+      "key": "quote-she-300502-statistics",
+      "url": "https://stockanalysis.com/quote/she/300502/statistics/",
+      "quoteLine": "306.01 -24.79 (-7.49%)",
+      "timestamps": [
+        "Oct 15, 2026, 3:04 PM CST"
+      ],
+      "fields": {
+        "Market Cap": "426.66B",
+        "Enterprise Value": "419.61B",
+        "Current Share Class": "1.39B",
+        "Shares Outstanding": "1.39B",
+        "PE Ratio": "32.57",
+        "Forward PE": "14.67",
+        "Earnings Per Share (EPS)": "9.40",
+        "Net Income": "13.12B",
+        "Revenue": "35.31B",
+        "Cash & Cash Equivalents": "7.24B",
+        "Total Debt": "23.83M"
+      },
+      "forecast": {
+        "EPS This Year": "17.48",
+        "EPS Next Year": "35.68",
+        "Revenue This Year": "58.05B",
+        "Revenue Next Year": "91.49B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tJan 1, 2023\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "300502",
+      "listing": "quote-she-300502",
+      "financialCurrency": "CNY",
+      "quoteCurrency": "CNY",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 306.01,
+      "financialsURL": "https://stockanalysis.com/quote/she/300502/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/she/300502/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tJan 1, 2023\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 35314.0,
+        "priorAnnualRevenue": 24842.0,
+        "Net Income": 13119.0,
+        "priorAnnualNet Income": 9532.0,
+        "Earnings Per Share": 9.4,
+        "priorAnnualEarnings Per Share": 6.84
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "CNY",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        17.48,
+        35.68
+      ],
+      "calculatedFYPE": [
+        17.5063,
+        8.5765
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-she-300502-statistics",
+          "url": "https://stockanalysis.com/quote/she/300502/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Eoptolink Technology Inc. (SHE:300502) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/she/300502/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300502-statistics.txt",
+          "sha256": "16ccee5cb295b999b82901972cc910b88e30feb7cc23146c8377e7dc13c3c4ba",
+          "bytes": 5652,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-she-300502-forecast",
+          "url": "https://stockanalysis.com/quote/she/300502/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Eoptolink Technology Inc. (SHE:300502) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/she/300502/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300502-forecast.txt",
+          "sha256": "b43325571a4a5a9eb645baae6a32245be095dfcac739f7bd07f28a50a728c1b2",
+          "bytes": 3792,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-she-300502-financials",
+          "url": "https://stockanalysis.com/quote/she/300502/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300502-financials.txt",
+          "sha256": "d91bc0c968a062277e85ee6a204a57f806b5ccccd20a3060c8499a114a628d01",
+          "bytes": 5011,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF"
+      ]
+    },
+    {
+      "key": "quote-tpe-2330-statistics",
+      "url": "https://stockanalysis.com/quote/tpe/2330/statistics/",
+      "quoteLine": "2,440.00 -50.00 (-2.01%)",
+      "timestamps": [
+        "Oct 15, 2026, 1:30 PM CST"
+      ],
+      "fields": {
+        "Market Cap": "63.27T",
+        "Enterprise Value": "60.87T",
+        "Current Share Class": "25.93B",
+        "Shares Outstanding": "25.93B",
+        "PE Ratio": "25.03",
+        "Forward PE": "17.30",
+        "Earnings Per Share (EPS)": "97.48",
+        "Net Income": "2.53T",
+        "Revenue": "4.94T",
+        "Cash & Cash Equivalents": "3.52T",
+        "Total Debt": "1.07T"
+      },
+      "forecast": {
+        "EPS This Year": "110.66",
+        "EPS Next Year": "148.09",
+        "Revenue This Year": "5.57T",
+        "Revenue Next Year": "7.57T"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "2330",
+      "listing": "quote-tpe-2330",
+      "financialCurrency": "TWD",
+      "quoteCurrency": "TWD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 2440.0,
+      "financialsURL": "https://stockanalysis.com/quote/tpe/2330/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/tpe/2330/forecast/",
+      "vendorTTMEnd": "Sep 30, 2026",
+      "financialTablePeriodHeader": "Sep 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 4944817.0,
+        "priorAnnualRevenue": 3809054.0,
+        "Net Income": 2527571.0,
+        "priorAnnualNet Income": 1697604.0,
+        "Earnings Per Share": 97.48,
+        "priorAnnualEarnings Per Share": 65.47
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "TWD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        110.66,
+        148.09
+      ],
+      "calculatedFYPE": [
+        22.0495,
+        16.4765
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-tpe-2330-statistics",
+          "url": "https://stockanalysis.com/quote/tpe/2330/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Taiwan Semiconductor Manufacturing Company (TPE:2330) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/tpe/2330/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tpe-2330-statistics.txt",
+          "sha256": "57478045587d88fa6d80f910e135b4d64ce9fbceb79f6aa9a8bd44a462e26dd0",
+          "bytes": 5444,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-tpe-2330-forecast",
+          "url": "https://stockanalysis.com/quote/tpe/2330/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Taiwan Semiconductor Manufacturing Company (TPE:2330) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/tpe/2330/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tpe-2330-forecast.txt",
+          "sha256": "ca26800301fbbbe7ffcca6dc4a7957e90108e4ec501a8f076f2be79f75355bb1",
+          "bytes": 3730,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-tpe-2330-financials",
+          "url": "https://stockanalysis.com/quote/tpe/2330/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tpe-2330-financials.txt",
+          "sha256": "735171db50975f1c5ad674f62c19cf843d3a58cea30e4f11ae4c9ed16e609125",
+          "bytes": 5342,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "财务表2025年度净利润1697604与官方归母1717883差20279百万TWD，TTM同差未解释；EPS定义亦未勾稽"
+      ]
+    },
+    {
+      "key": "quote-tyo-6857-statistics",
+      "url": "https://stockanalysis.com/quote/tyo/6857/statistics/",
+      "quoteLine": "34,340 -6,040 (-14.96%)",
+      "timestamps": [
+        "Oct 15, 2026, 3:30 PM JST"
+      ],
+      "fields": {
+        "Market Cap": "24.86T",
+        "Enterprise Value": "24.56T",
+        "Current Share Class": "723.97M",
+        "Shares Outstanding": "723.97M",
+        "PE Ratio": "54.49",
+        "Forward PE": "37.42",
+        "Earnings Per Share (EPS)": "630.24",
+        "Net Income": "459.95B",
+        "Revenue": "1.23T",
+        "Cash & Cash Equivalents": "413.12B",
+        "Total Debt": "108.17B"
+      },
+      "forecast": {
+        "EPS This Year": "n/a",
+        "EPS Next Year": "n/a",
+        "Revenue This Year": "1.76T",
+        "Revenue Next Year": "2.25T"
+      },
+      "forecastYears": "FY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\tFY 2027\t\nFY 2028\t\nFY 2029\nPeriod Ending\tMar 31, 2022\tMar 31, 2023\tMar 31, 2024\tMar 31, 2025\tMar 31, 2026\tMar 31, 2027\t\nMar 31, 2028\t\nMar 31, 2029",
+      "forecastNonGAAP": false,
+      "symbol": "6857",
+      "listing": "quote-tyo-6857",
+      "financialCurrency": "JPY",
+      "quoteCurrency": "JPY",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 34340.0,
+      "financialsURL": "https://stockanalysis.com/quote/tyo/6857/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/tyo/6857/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tMar 31, 2026\tMar 31, 2025\tMar 31, 2024\tMar 31, 2023\tMar 31, 2022",
+      "vendorTTM": {
+        "Revenue": 1232307.0,
+        "priorAnnualRevenue": 1128610.0,
+        "Net Income": 459953.0,
+        "priorAnnualNet Income": 375353.0,
+        "Earnings Per Share": 630.24,
+        "priorAnnualEarnings Per Share": 513.3
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "JPY",
+      "forecastYearsExplicit": [
+        2027,
+        2028
+      ],
+      "forecastEPSValues": [
+        null,
+        null
+      ],
+      "calculatedFYPE": [
+        null,
+        null
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-tyo-6857-statistics",
+          "url": "https://stockanalysis.com/quote/tyo/6857/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Advantest (TYO:6857) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/tyo/6857/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-6857-statistics.txt",
+          "sha256": "59bcf68944338104defcd9a96794fee255a6c5b83d3ab6dfe9de6643c5fdf156",
+          "bytes": 5692,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-tyo-6857-forecast",
+          "url": "https://stockanalysis.com/quote/tyo/6857/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Advantest (TYO:6857) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/tyo/6857/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-6857-forecast.txt",
+          "sha256": "2bc92db1dfdc581362a5dd39f9a0bc32c30c1a41a2ff463e936e907aa130a5c2",
+          "bytes": 4064,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-tyo-6857-financials",
+          "url": "https://stockanalysis.com/quote/tyo/6857/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-6857-financials.txt",
+          "sha256": "cf1f5b882942634eb2795511035e09b69ef800a60e03e1ac06436f73757790b3",
+          "bytes": 5112,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "公开预测页EPS为n/a，仅收入预测可见；不由forward PE倒推一致预期"
+      ]
+    },
+    {
+      "key": "quote-tyo-7011-statistics",
+      "url": "https://stockanalysis.com/quote/tyo/7011/statistics/",
+      "quoteLine": "3,601.00 -126.00 (-3.38%)",
+      "timestamps": [
+        "Oct 15, 2026, 3:30 PM JST"
+      ],
+      "fields": {
+        "Market Cap": "12.10T",
+        "Enterprise Value": "11.34T",
+        "Current Share Class": "3.36B",
+        "Shares Outstanding": "3.36B",
+        "PE Ratio": "29.59",
+        "Forward PE": "29.27",
+        "Earnings Per Share (EPS)": "118.60",
+        "Net Income": "398.58B",
+        "Revenue": "5.13T",
+        "Cash & Cash Equivalents": "1.68T",
+        "Total Debt": "853.82B"
+      },
+      "forecast": {
+        "EPS This Year": "n/a",
+        "EPS Next Year": "n/a",
+        "Revenue This Year": "5.59T",
+        "Revenue Next Year": "6.06T"
+      },
+      "forecastYears": "FY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\tFY 2027\t\nFY 2028\t\nFY 2029\nPeriod Ending\tMar 31, 2022\tMar 31, 2023\tMar 31, 2024\tMar 31, 2025\tMar 31, 2026\tMar 31, 2027\t\nMar 31, 2028\t\nMar 31, 2029",
+      "forecastNonGAAP": false,
+      "symbol": "7011",
+      "listing": "quote-tyo-7011",
+      "financialCurrency": "JPY",
+      "quoteCurrency": "JPY",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 3601.0,
+      "financialsURL": "https://stockanalysis.com/quote/tyo/7011/financials/",
+      "forecastURL": "https://stockanalysis.com/quote/tyo/7011/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tMar 31, 2026\tMar 31, 2025\tMar 31, 2024\tMar 31, 2023\tMar 31, 2022",
+      "vendorTTM": {
+        "Revenue": 5134262.0,
+        "priorAnnualRevenue": 4974168.0,
+        "Net Income": 398582.0,
+        "priorAnnualNet Income": 332129.0,
+        "Earnings Per Share": 118.6,
+        "priorAnnualEarnings Per Share": 95.14
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "JPY",
+      "forecastYearsExplicit": [
+        2027,
+        2028
+      ],
+      "forecastEPSValues": [
+        null,
+        null
+      ],
+      "calculatedFYPE": [
+        null,
+        null
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "quote-tyo-7011-statistics",
+          "url": "https://stockanalysis.com/quote/tyo/7011/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Mitsubishi Heavy Industries (TYO:7011) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/tyo/7011/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-7011-statistics.txt",
+          "sha256": "60e1672a3ac21540a44d6b9fd67e18d8ee903128735ccc2393b751c8dd6b04c3",
+          "bytes": 5672,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-tyo-7011-forecast",
+          "url": "https://stockanalysis.com/quote/tyo/7011/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Mitsubishi Heavy Industries (TYO:7011) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/tyo/7011/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-7011-forecast.txt",
+          "sha256": "060a442dfc570f4953df9e692222b03dacb0e1a0ad13495fe990ab6565e463db",
+          "bytes": 4047,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "quote-tyo-7011-financials",
+          "url": "https://stockanalysis.com/quote/tyo/7011/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-7011-financials.txt",
+          "sha256": "4f3d83fe97ab08f7fd9345147715e874acb07fc208eab96309020a98ea517dce",
+          "bytes": 5488,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "公开预测页EPS为n/a，仅收入预测可见；不由forward PE倒推一致预期"
+      ]
+    },
+    {
+      "key": "stocks-amd-statistics",
+      "url": "https://stockanalysis.com/stocks/amd/statistics/",
+      "quoteLine": "562.23 -8.59 (-1.50%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:22 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "918.32B",
+        "Enterprise Value": "909.48B",
+        "Current Share Class": "1.63B",
+        "Shares Outstanding": "1.63B",
+        "PE Ratio": "145.70",
+        "Forward PE": "51.32",
+        "Earnings Per Share (EPS)": "$3.90",
+        "Net Income": "6.43B",
+        "Revenue": "41.31B",
+        "Cash & Cash Equivalents": "13.11B",
+        "Total Debt": "4.28B"
+      },
+      "forecast": {
+        "EPS This Year": "7.59",
+        "EPS Next Year": "15.76",
+        "Revenue This Year": "50.95B",
+        "Revenue Next Year": "89.05B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 25, 2021\tDec 31, 2022\tDec 30, 2023\tDec 28, 2024\tDec 27, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "AMD",
+      "listing": "stocks-amd",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 562.23,
+      "financialsURL": "https://stockanalysis.com/stocks/amd/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/amd/forecast/",
+      "vendorTTMEnd": "Jun 27, 2026",
+      "financialTablePeriodHeader": "Jun 27, 2026\tDec 27, 2025\tDec 28, 2024\tDec 30, 2023\tDec 31, 2022\tDec 25, 2021",
+      "vendorTTM": {
+        "Revenue": 41305.0,
+        "priorAnnualRevenue": 34639.0,
+        "Net Income": 6434.0,
+        "priorAnnualNet Income": 4335.0,
+        "Earnings Per Share": 3.9,
+        "priorAnnualEarnings Per Share": 2.65
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        7.59,
+        15.76
+      ],
+      "calculatedFYPE": [
+        74.0751,
+        35.6745
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-amd-statistics",
+          "url": "https://stockanalysis.com/stocks/amd/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Advanced Micro Devices (AMD) Statistics & Valuation\n  https://stockanalysis.com/stocks/amd/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amd-statistics.txt",
+          "sha256": "9bab1bf36062ab98c98eccd21152bbce51eedc28556b0ce1a7729cc13859ed29",
+          "bytes": 5940,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-amd-forecast",
+          "url": "https://stockanalysis.com/stocks/amd/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Advanced Micro Devices (AMD) Stock Forecast & Price Targets\n  https://stockanalysis.com/stocks/amd/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amd-forecast.txt",
+          "sha256": "38261099d8acc921f7a3e266c09be7c158618e3a2e3b803330d440ff7dd1dd0c",
+          "bytes": 4320,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-amd-financials",
+          "url": "https://stockanalysis.com/stocks/amd/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amd-financials.txt",
+          "sha256": "47f9ae2c305150dd521ae46871bdcea6bc1cda4a638a4160793618ab6e6580fa",
+          "bytes": 4975,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "预测页面财年末为数据商标签；52/53周年实际财年末另见财务表，不自动改成日历年"
+      ]
+    },
+    {
+      "key": "stocks-amkr-statistics",
+      "url": "https://stockanalysis.com/stocks/amkr/statistics/",
+      "quoteLine": "44.05 -0.77 (-1.72%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:23 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "10.94B",
+        "Enterprise Value": "11.11B",
+        "Current Share Class": "248.45M",
+        "Shares Outstanding": "248.45M",
+        "PE Ratio": "19.78",
+        "Forward PE": "16.17",
+        "Earnings Per Share (EPS)": "$2.23",
+        "Net Income": "555.45M",
+        "Revenue": "7.46B",
+        "Cash & Cash Equivalents": "2.51B",
+        "Total Debt": "2.67B"
+      },
+      "forecast": {
+        "EPS This Year": "2.57",
+        "EPS Next Year": "2.81",
+        "Revenue This Year": "7.67B",
+        "Revenue Next Year": "8.64B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "AMKR",
+      "listing": "stocks-amkr",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 44.05,
+      "financialsURL": "https://stockanalysis.com/stocks/amkr/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/amkr/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 7458.0,
+        "priorAnnualRevenue": 6708.0,
+        "Net Income": 555.45,
+        "priorAnnualNet Income": 373.9,
+        "Earnings Per Share": 2.23,
+        "priorAnnualEarnings Per Share": 1.5
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        2.57,
+        2.81
+      ],
+      "calculatedFYPE": [
+        17.1401,
+        15.6762
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-amkr-statistics",
+          "url": "https://stockanalysis.com/stocks/amkr/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Amkor Technology (AMKR) Statistics & Valuation\n  https://stockanalysis.com/stocks/amkr/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amkr-statistics.txt",
+          "sha256": "5658658fe4166858b03c3c64e7b9adfc58db63c6ecd6e9365c92c159c600f0b3",
+          "bytes": 5837,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-amkr-forecast",
+          "url": "https://stockanalysis.com/stocks/amkr/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Amkor Technology (AMKR) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/amkr/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amkr-forecast.txt",
+          "sha256": "8d8ea9e0e2b406786b589a177b4ec86b475f61b7003124306b6dcc9ed325fab1",
+          "bytes": 4478,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-amkr-financials",
+          "url": "https://stockanalysis.com/stocks/amkr/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amkr-financials.txt",
+          "sha256": "98eaf79d0cce5ea034459fbd9e78be7cffda344c6c47705e4cf4178abe9456bd",
+          "bytes": 5256,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF"
+      ]
+    },
+    {
+      "key": "stocks-asx-statistics",
+      "url": "https://stockanalysis.com/stocks/asx/statistics/",
+      "quoteLine": "41.89 -2.44 (-5.50%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:18 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "86.36B",
+        "Enterprise Value": "93.15B",
+        "Current Share Class": "n/a",
+        "Shares Outstanding": "4.40B",
+        "PE Ratio": "47.83",
+        "Forward PE": "28.41",
+        "Earnings Per Share (EPS)": "$0.87",
+        "Net Income": "1.91B",
+        "Revenue": "22.35B",
+        "Cash & Cash Equivalents": "3.32B",
+        "Total Debt": "9.30B"
+      },
+      "forecast": {
+        "EPS This Year": null,
+        "EPS Next Year": null,
+        "Revenue This Year": null,
+        "Revenue Next Year": null
+      },
+      "forecastYears": null,
+      "forecastNonGAAP": false,
+      "symbol": "ASX",
+      "listing": "stocks-asx",
+      "financialCurrency": "TWD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 41.89,
+      "financialsURL": "https://stockanalysis.com/stocks/asx/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/asx/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 711210.0,
+        "priorAnnualRevenue": 645388.0,
+        "Net Income": 60783.0,
+        "priorAnnualNet Income": 40658.0,
+        "Earnings Per Share": 13.2,
+        "priorAnnualEarnings Per Share": 8.89
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": null,
+      "forecastYearsExplicit": null,
+      "forecastEPSValues": [
+        null,
+        null
+      ],
+      "calculatedFYPE": [
+        null,
+        null
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-asx-statistics",
+          "url": "https://stockanalysis.com/stocks/asx/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ ASE Technology Holding (ASX) Statistics & Valuation\n  https://stockanalysis.com/stocks/asx/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-asx-statistics.txt",
+          "sha256": "c3cd22dcd7d1d93b4d51b498132ff9254e8346dd8aebad41a97cd3bed7e75142",
+          "bytes": 5846,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-asx-forecast",
+          "url": "https://stockanalysis.com/stocks/asx/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ 404 - Page not found\n  https://stockanalysis.com/stocks/asx/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-asx-forecast.txt",
+          "sha256": "e38cf507ae6c1ec4b6eb64a69f9b4d03ace74ba0d73c1c0080231078e28cea36",
+          "bytes": 1143,
+          "readExit": 0,
+          "status": "not-found"
+        },
+        {
+          "key": "stocks-asx-financials",
+          "url": "https://stockanalysis.com/stocks/asx/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-asx-financials.txt",
+          "sha256": "1c915883590b90e8ba17549f27ed1ef9067e0b92e687465f92dc1c2122d0ad43",
+          "bytes": 5379,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "页面Shares Outstanding为公司普通股规模，不能直接乘美元ADS价格；按展示股数折算亦与展示市值不一致，当前股数及市值未通过核验",
+        "财务表TWD与美元ADS报价不同币种；不以历史财报翻译汇率充当当前即期汇率",
+        "预测页面404，明确财年EPS缺失；不把n/a填0"
+      ],
+      "ordinarySharesPerADS": 2,
+      "roundedSharesIllustrativeCapUSD": 92158000000.0
+    },
+    {
+      "key": "stocks-avgo-statistics",
+      "url": "https://stockanalysis.com/stocks/avgo/statistics/",
+      "quoteLine": "344.33 -1.92 (-0.55%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:21 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "1.64T",
+        "Enterprise Value": "1.68T",
+        "Current Share Class": "4.77B",
+        "Shares Outstanding": "4.77B",
+        "PE Ratio": "44.20",
+        "Forward PE": "19.97",
+        "Earnings Per Share (EPS)": "$7.83",
+        "Net Income": "38.27B",
+        "Revenue": "89.10B",
+        "Cash & Cash Equivalents": "23.98B",
+        "Total Debt": "59.42B"
+      },
+      "forecast": {
+        "EPS This Year": "11.66",
+        "EPS Next Year": "19.40",
+        "Revenue This Year": "105.98B",
+        "Revenue Next Year": "173.97B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tOct 31, 2021\tOct 30, 2022\tOct 29, 2023\tNov 3, 2024\tNov 2, 2025\tOct 31, 2026\t\nOct 31, 2027\t\nOct 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "AVGO",
+      "listing": "stocks-avgo",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 344.33,
+      "financialsURL": "https://stockanalysis.com/stocks/avgo/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/avgo/forecast/",
+      "vendorTTMEnd": "Aug 2, 2026",
+      "financialTablePeriodHeader": "Aug 2, 2026\tNov 2, 2025\tNov 3, 2024\tOct 29, 2023\tOct 30, 2022\tOct 31, 2021",
+      "vendorTTM": {
+        "Revenue": 89104.0,
+        "priorAnnualRevenue": 63887.0,
+        "Net Income": 38265.0,
+        "priorAnnualNet Income": 23126.0,
+        "Earnings Per Share": 7.83,
+        "priorAnnualEarnings Per Share": 4.77
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        11.66,
+        19.4
+      ],
+      "calculatedFYPE": [
+        29.5309,
+        17.749
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-avgo-statistics",
+          "url": "https://stockanalysis.com/stocks/avgo/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Broadcom (AVGO) Statistics & Valuation\n  https://stockanalysis.com/stocks/avgo/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-avgo-statistics.txt",
+          "sha256": "07dc3d1ac9e8c4d85ae97cd1780654217dd4f4e15123fce771afcd7884146f28",
+          "bytes": 6003,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-avgo-forecast",
+          "url": "https://stockanalysis.com/stocks/avgo/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Broadcom (AVGO) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/avgo/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-avgo-forecast.txt",
+          "sha256": "147adbbac67269bf4b9068bf07faeccfb9b16196bacb3ccb46fd8363451e5415",
+          "bytes": 4437,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-avgo-financials",
+          "url": "https://stockanalysis.com/stocks/avgo/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-avgo-financials.txt",
+          "sha256": "7e84e4212ff3c9ca07d1c249c044768b9f1db5bb4e9a0ba3850e0145ecbff219",
+          "bytes": 5322,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "预测页面财年末为数据商标签；52/53周年实际财年末另见财务表，不自动改成日历年"
+      ]
+    },
+    {
+      "key": "stocks-cohr-statistics",
+      "url": "https://stockanalysis.com/stocks/cohr/statistics/",
+      "quoteLine": "250.60 -12.72 (-4.83%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:19 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "49.25B",
+        "Enterprise Value": "50.81B",
+        "Current Share Class": "196.93M",
+        "Shares Outstanding": "196.93M",
+        "PE Ratio": "60.74",
+        "Forward PE": "26.57",
+        "Earnings Per Share (EPS)": "$4.12",
+        "Net Income": "769.90M",
+        "Revenue": "7.12B",
+        "Cash & Cash Equivalents": "1.99B",
+        "Total Debt": "3.55B"
+      },
+      "forecast": {
+        "EPS This Year": "9.42",
+        "EPS Next Year": "14.05",
+        "Revenue This Year": "10.63B",
+        "Revenue Next Year": "14.77B"
+      },
+      "forecastYears": "FY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\tFY 2027\t\nFY 2028\t\nFY 2029\nPeriod Ending\tJun 30, 2022\tJun 30, 2023\tJun 30, 2024\tJun 30, 2025\tJun 30, 2026\tJun 30, 2027\t\nJun 30, 2028\t\nJun 30, 2029",
+      "forecastNonGAAP": true,
+      "symbol": "COHR",
+      "listing": "stocks-cohr",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 250.6,
+      "financialsURL": "https://stockanalysis.com/stocks/cohr/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/cohr/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tJun 30, 2026\tJun 30, 2025\tJun 30, 2024\tJun 30, 2023\tJun 30, 2022",
+      "vendorTTM": {
+        "Revenue": 7118.0,
+        "priorAnnualRevenue": 7118.0,
+        "Net Income": 769.9,
+        "priorAnnualNet Income": 769.9,
+        "Earnings Per Share": 4.12,
+        "priorAnnualEarnings Per Share": 4.12
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2027,
+        2028
+      ],
+      "forecastEPSValues": [
+        9.42,
+        14.05
+      ],
+      "calculatedFYPE": [
+        26.603,
+        17.8363
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-cohr-statistics",
+          "url": "https://stockanalysis.com/stocks/cohr/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Coherent (COHR) Statistics & Valuation\n  https://stockanalysis.com/stocks/cohr/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-cohr-statistics.txt",
+          "sha256": "dbf778f14faa9c17fe707ad8d621853cdc6b3e73a9115d6125657cc1d08df3a8",
+          "bytes": 5864,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-cohr-forecast",
+          "url": "https://stockanalysis.com/stocks/cohr/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Coherent (COHR) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/cohr/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-cohr-forecast.txt",
+          "sha256": "a1afe580e44214d56fbadcfa51f8499a42b29bcc77b7b726a06d41e471771b30",
+          "bytes": 4250,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-cohr-financials",
+          "url": "https://stockanalysis.com/stocks/cohr/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-cohr-financials.txt",
+          "sha256": "10a822c1f1f39f13a28c452fc7dc469000fb8d0ed9da8892a45de10214301f60",
+          "bytes": 4724,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF"
+      ]
+    },
+    {
+      "key": "stocks-fn-statistics",
+      "url": "https://stockanalysis.com/stocks/fn/statistics/",
+      "quoteLine": "385.20 -7.75 (-1.97%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:19 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "13.74B",
+        "Enterprise Value": "12.87B",
+        "Current Share Class": "35.83M",
+        "Shares Outstanding": "35.83M",
+        "PE Ratio": "29.39",
+        "Forward PE": "21.07",
+        "Earnings Per Share (EPS)": "$13.05",
+        "Net Income": "473.03M",
+        "Revenue": "4.64B",
+        "Cash & Cash Equivalents": "875.06M",
+        "Total Debt": "4.01M"
+      },
+      "forecast": {
+        "EPS This Year": "18.20",
+        "EPS Next Year": "21.79",
+        "Revenue This Year": "6.10B",
+        "Revenue Next Year": "7.31B"
+      },
+      "forecastYears": "FY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\tFY 2027\t\nFY 2028\t\nFY 2029\nPeriod Ending\tJun 24, 2022\tJun 30, 2023\tJun 28, 2024\tJun 27, 2025\tJun 26, 2026\tJun 30, 2027\t\nJun 30, 2028\t\nJun 30, 2029",
+      "forecastNonGAAP": true,
+      "symbol": "FN",
+      "listing": "stocks-fn",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 385.2,
+      "financialsURL": "https://stockanalysis.com/stocks/fn/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/fn/forecast/",
+      "vendorTTMEnd": "Jun 26, 2026",
+      "financialTablePeriodHeader": "Jun 26, 2026\tJun 26, 2026\tJun 27, 2025\tJun 28, 2024\tJun 30, 2023\tJun 24, 2022",
+      "vendorTTM": {
+        "Revenue": 4641.0,
+        "priorAnnualRevenue": 4641.0,
+        "Net Income": 473.03,
+        "priorAnnualNet Income": 473.03,
+        "Earnings Per Share": 13.05,
+        "priorAnnualEarnings Per Share": 13.05
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2027,
+        2028
+      ],
+      "forecastEPSValues": [
+        18.2,
+        21.79
+      ],
+      "calculatedFYPE": [
+        21.1648,
+        17.6778
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-fn-statistics",
+          "url": "https://stockanalysis.com/stocks/fn/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Fabrinet (FN) Statistics & Valuation\n  https://stockanalysis.com/stocks/fn/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-fn-statistics.txt",
+          "sha256": "913ab4a7360a5fabdb9ae53feef0d197a30163ff941aab8ea8231fec179e216b",
+          "bytes": 5891,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-fn-forecast",
+          "url": "https://stockanalysis.com/stocks/fn/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Fabrinet (FN) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/fn/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-fn-forecast.txt",
+          "sha256": "e688179f436a0c1994ff255c4f6dd3c9b18d07b89f3ac0321dd8736c92501b84",
+          "bytes": 4255,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-fn-financials",
+          "url": "https://stockanalysis.com/stocks/fn/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-fn-financials.txt",
+          "sha256": "674a11336ef4b4f5322940f26432c49d60d12e42798a1293c7bb3665cb586791",
+          "bytes": 4870,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "预测页面财年末为数据商标签；52/53周年实际财年末另见财务表，不自动改成日历年"
+      ]
+    },
+    {
+      "key": "stocks-form-statistics",
+      "url": "https://stockanalysis.com/stocks/form/statistics/",
+      "quoteLine": "113.34 -6.37 (-5.32%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:07 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "8.85B",
+        "Enterprise Value": "8.54B",
+        "Current Share Class": "78.12M",
+        "Shares Outstanding": "78.12M",
+        "PE Ratio": "78.18",
+        "Forward PE": "32.41",
+        "Earnings Per Share (EPS)": "$1.45",
+        "Net Income": "115.47M",
+        "Revenue": "902.23M",
+        "Cash & Cash Equivalents": "345.64M",
+        "Total Debt": "29.91M"
+      },
+      "forecast": {
+        "EPS This Year": "3.06",
+        "EPS Next Year": "3.79",
+        "Revenue This Year": "1.03B",
+        "Revenue Next Year": "1.21B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 25, 2021\tDec 31, 2022\tDec 30, 2023\tDec 28, 2024\tDec 27, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "FORM",
+      "listing": "stocks-form",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 113.34,
+      "financialsURL": "https://stockanalysis.com/stocks/form/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/form/forecast/",
+      "vendorTTMEnd": "Jun 27, 2026",
+      "financialTablePeriodHeader": "Jun 27, 2026\tDec 27, 2025\tDec 28, 2024\tDec 30, 2023\tDec 31, 2022\tDec 25, 2021",
+      "vendorTTM": {
+        "Revenue": 902.23,
+        "priorAnnualRevenue": 784.99,
+        "Net Income": 115.47,
+        "priorAnnualNet Income": 54.36,
+        "Earnings Per Share": 1.45,
+        "priorAnnualEarnings Per Share": 0.69
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        3.06,
+        3.79
+      ],
+      "calculatedFYPE": [
+        37.0392,
+        29.905
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-form-statistics",
+          "url": "https://stockanalysis.com/stocks/form/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ FormFactor (FORM) Statistics & Valuation\n  https://stockanalysis.com/stocks/form/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-form-statistics.txt",
+          "sha256": "e98a57a1abdafa6a992e69e39e8a8f1344eff7f3651f775fc430fafb5da0e0f9",
+          "bytes": 5906,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-form-forecast",
+          "url": "https://stockanalysis.com/stocks/form/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ FormFactor (FORM) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/form/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-form-forecast.txt",
+          "sha256": "8957917d0ea89592ed565e76a1ad4339466bca779c0103cfe8b99c1fe44a2146",
+          "bytes": 4270,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-form-financials",
+          "url": "https://stockanalysis.com/stocks/form/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-form-financials.txt",
+          "sha256": "8090880e8787b2ad01b2ed05ac4f01da005fdfe139745207f8af6d9f13900308",
+          "bytes": 4961,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "预测页面财年末为数据商标签；52/53周年实际财年末另见财务表，不自动改成日历年"
+      ]
+    },
+    {
+      "key": "stocks-gev-statistics",
+      "url": "https://stockanalysis.com/stocks/gev/statistics/",
+      "quoteLine": "926.44 -15.34 (-1.63%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:23 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "246.86B",
+        "Enterprise Value": "237.86B",
+        "Current Share Class": "266.33M",
+        "Shares Outstanding": "266.33M",
+        "PE Ratio": "26.95",
+        "Forward PE": "44.82",
+        "Earnings Per Share (EPS)": "$34.94",
+        "Net Income": "9.53B",
+        "Revenue": "41.37B",
+        "Cash & Cash Equivalents": "12.72B",
+        "Total Debt": "3.72B"
+      },
+      "forecast": {
+        "EPS This Year": "15.17",
+        "EPS Next Year": "25.27",
+        "Revenue This Year": "46.32B",
+        "Revenue Next Year": "52.92B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "GEV",
+      "listing": "stocks-gev",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 926.44,
+      "financialsURL": "https://stockanalysis.com/stocks/gev/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/gev/forecast/",
+      "vendorTTMEnd": "Jun 30, 2026",
+      "financialTablePeriodHeader": "Jun 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 41367.0,
+        "priorAnnualRevenue": 38068.0,
+        "Net Income": 9529.0,
+        "priorAnnualNet Income": 4884.0,
+        "Earnings Per Share": 34.94,
+        "priorAnnualEarnings Per Share": 17.69
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        15.17,
+        25.27
+      ],
+      "calculatedFYPE": [
+        61.0705,
+        36.6617
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-gev-statistics",
+          "url": "https://stockanalysis.com/stocks/gev/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ GE Vernova (GEV) Statistics & Valuation\n  https://stockanalysis.com/stocks/gev/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-gev-statistics.txt",
+          "sha256": "65a8c2564015ab6a15a9d7b2c0d1e4735308fb82f7c85e200c407bb54dea8802",
+          "bytes": 5925,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-gev-forecast",
+          "url": "https://stockanalysis.com/stocks/gev/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ GE Vernova (GEV) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/gev/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-gev-forecast.txt",
+          "sha256": "878a962a60d8ff86b10932d7ccfc456837f6a3335cde3bcb90fceee60de683cb",
+          "bytes": 4369,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-gev-financials",
+          "url": "https://stockanalysis.com/stocks/gev/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-gev-financials.txt",
+          "sha256": "90bacab8f6c998ae591cdd0adf9da714c96d0c7a29b773bedcd45cca7e08565d",
+          "bytes": 5138,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF"
+      ]
+    },
+    {
+      "key": "stocks-intc-statistics",
+      "url": "https://stockanalysis.com/stocks/intc/statistics/",
+      "quoteLine": "95.37 -2.75 (-2.80%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:24 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "501.23B",
+        "Enterprise Value": "521.79B",
+        "Current Share Class": "5.25B",
+        "Shares Outstanding": "5.25B",
+        "PE Ratio": "n/a",
+        "Forward PE": "57.89",
+        "Earnings Per Share (EPS)": null,
+        "Net Income": "-11.29B",
+        "Revenue": "57.03B",
+        "Cash & Cash Equivalents": "29.73B",
+        "Total Debt": "50.54B"
+      },
+      "forecast": {
+        "EPS This Year": "1.53",
+        "EPS Next Year": "2.10",
+        "Revenue This Year": "63.13B",
+        "Revenue Next Year": "72.45B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 25, 2021\tDec 31, 2022\tDec 30, 2023\tDec 28, 2024\tDec 27, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "INTC",
+      "listing": "stocks-intc",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 95.37,
+      "financialsURL": "https://stockanalysis.com/stocks/intc/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/intc/forecast/",
+      "vendorTTMEnd": "Jun 27, 2026",
+      "financialTablePeriodHeader": "Jun 27, 2026\tDec 27, 2025\tDec 28, 2024\tDec 30, 2023\tDec 31, 2022\tDec 25, 2021",
+      "vendorTTM": {
+        "Revenue": 57032.0,
+        "priorAnnualRevenue": 52853.0,
+        "Net Income": -11289.0,
+        "priorAnnualNet Income": -267.0,
+        "Earnings Per Share": -2.3,
+        "priorAnnualEarnings Per Share": -0.06
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        1.53,
+        2.1
+      ],
+      "calculatedFYPE": [
+        62.3333,
+        45.4143
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-intc-statistics",
+          "url": "https://stockanalysis.com/stocks/intc/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Intel (INTC) Statistics & Valuation\n  https://stockanalysis.com/stocks/intc/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-intc-statistics.txt",
+          "sha256": "f90f53d47d3e5169816b130184c2821703f252c53fc1dbb0ed09567e809f8ef4",
+          "bytes": 5853,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-intc-forecast",
+          "url": "https://stockanalysis.com/stocks/intc/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Intel (INTC) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/intc/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-intc-forecast.txt",
+          "sha256": "c35b66680fe225b3799dfd017eb93b1d48d136c440b6949bcb92f8a2f00550e7",
+          "bytes": 4328,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-intc-financials",
+          "url": "https://stockanalysis.com/stocks/intc/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-intc-financials.txt",
+          "sha256": "c1093f9430403eb774dee821d3a2a52f31f4869a541931ef99f820dae8b6ecaf",
+          "bytes": 5384,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "TTM净利润为负，历史PE不适用；不与正盈利公司强行排名",
+        "预测页面财年末为数据商标签；52/53周年实际财年末另见财务表，不自动改成日历年"
+      ]
+    },
+    {
+      "key": "stocks-mu-statistics",
+      "url": "https://stockanalysis.com/stocks/mu/statistics/",
+      "quoteLine": "931.24 +17.11 (1.87%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:23 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "1.05T",
+        "Enterprise Value": "985.27B",
+        "Current Share Class": "1.13B",
+        "Shares Outstanding": "1.13B",
+        "PE Ratio": "12.30",
+        "Forward PE": "5.18",
+        "Earnings Per Share (EPS)": "$74.33",
+        "Net Income": "84.97B",
+        "Revenue": "133.19B",
+        "Cash & Cash Equivalents": "43.43B",
+        "Total Debt": "5.18B"
+      },
+      "forecast": {
+        "EPS This Year": "176.55",
+        "EPS Next Year": "204.47",
+        "Revenue This Year": "274.54B",
+        "Revenue Next Year": "317.09B"
+      },
+      "forecastYears": "FY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\tFY 2027\t\nFY 2028\t\nFY 2029\nPeriod Ending\tSep 1, 2022\tAug 31, 2023\tAug 29, 2024\tAug 28, 2025\tSep 3, 2026\tAug 31, 2027\t\nAug 31, 2028\t\nAug 31, 2029",
+      "forecastNonGAAP": true,
+      "symbol": "MU",
+      "listing": "stocks-mu",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 931.24,
+      "financialsURL": "https://stockanalysis.com/stocks/mu/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/mu/forecast/",
+      "vendorTTMEnd": "Sep 3, 2026",
+      "financialTablePeriodHeader": "Sep 3, 2026\tSep 3, 2026\tAug 28, 2025\tAug 29, 2024\tAug 31, 2023\tSep 1, 2022",
+      "vendorTTM": {
+        "Revenue": 133188.0,
+        "priorAnnualRevenue": 133188.0,
+        "Net Income": 84969.0,
+        "priorAnnualNet Income": 84969.0,
+        "Earnings Per Share": 74.33,
+        "priorAnnualEarnings Per Share": 74.33
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2027,
+        2028
+      ],
+      "forecastEPSValues": [
+        176.55,
+        204.47
+      ],
+      "calculatedFYPE": [
+        5.2747,
+        4.5544
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-mu-statistics",
+          "url": "https://stockanalysis.com/stocks/mu/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Micron Technology (MU) Statistics & Valuation\n  https://stockanalysis.com/stocks/mu/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-mu-statistics.txt",
+          "sha256": "70fa21bd423e2cad345cafd8261249e3c35e6cb92c3759f9203dfe9340d94b57",
+          "bytes": 5979,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-mu-forecast",
+          "url": "https://stockanalysis.com/stocks/mu/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Micron Technology (MU) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/mu/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-mu-forecast.txt",
+          "sha256": "232e96bf1d0dcfec6924ae6947160c161c5aa7e7e0cfd24f8dc6e32e56c39b6c",
+          "bytes": 4506,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-mu-financials",
+          "url": "https://stockanalysis.com/stocks/mu/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-mu-financials.txt",
+          "sha256": "6aa0e606982aaa65722879259474006a38703635678336ef3b68f7707072dca3",
+          "bytes": 5592,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "预测页面财年末为数据商标签；52/53周年实际财年末另见财务表，不自动改成日历年"
+      ]
+    },
+    {
+      "key": "stocks-nvda-statistics",
+      "url": "https://stockanalysis.com/stocks/nvda/statistics/",
+      "quoteLine": "217.23 -4.07 (-1.84%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:23 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "5.26T",
+        "Enterprise Value": "5.23T",
+        "Current Share Class": "24.15B",
+        "Shares Outstanding": "24.15B",
+        "PE Ratio": "27.53",
+        "Forward PE": "18.00",
+        "Earnings Per Share (EPS)": "$7.91",
+        "Net Income": "192.88B",
+        "Revenue": "302.97B",
+        "Cash & Cash Equivalents": "62.47B",
+        "Total Debt": "38.86B"
+      },
+      "forecast": {
+        "EPS This Year": "9.31",
+        "EPS Next Year": "15.91",
+        "Revenue This Year": "411.65B",
+        "Revenue Next Year": "692.21B"
+      },
+      "forecastYears": "FY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\tFY 2027\t\nFY 2028\t\nFY 2029\nPeriod Ending\tJan 30, 2022\tJan 29, 2023\tJan 28, 2024\tJan 26, 2025\tJan 25, 2026\tJan 31, 2027\t\nJan 31, 2028\t\nJan 31, 2029",
+      "forecastNonGAAP": true,
+      "symbol": "NVDA",
+      "listing": "stocks-nvda",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 217.23,
+      "financialsURL": "https://stockanalysis.com/stocks/nvda/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/nvda/forecast/",
+      "vendorTTMEnd": "Jul 26, 2026",
+      "financialTablePeriodHeader": "Jul 26, 2026\tJan 25, 2026\tJan 26, 2025\tJan 28, 2024\tJan 29, 2023\tJan 30, 2022",
+      "vendorTTM": {
+        "Revenue": 302970.0,
+        "priorAnnualRevenue": 215938.0,
+        "Net Income": 192880.0,
+        "priorAnnualNet Income": 120067.0,
+        "Earnings Per Share": 7.91,
+        "priorAnnualEarnings Per Share": 4.9
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2027,
+        2028
+      ],
+      "forecastEPSValues": [
+        9.31,
+        15.91
+      ],
+      "calculatedFYPE": [
+        23.333,
+        13.6537
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-nvda-statistics",
+          "url": "https://stockanalysis.com/stocks/nvda/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ NVIDIA (NVDA) Statistics & Valuation\n  https://stockanalysis.com/stocks/nvda/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-nvda-statistics.txt",
+          "sha256": "ea7b92c75335e0fcf161d5aeeb6c75a50316fbea83a5071e1ed1c9fb7b87c48b",
+          "bytes": 6025,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-nvda-forecast",
+          "url": "https://stockanalysis.com/stocks/nvda/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ NVIDIA (NVDA) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/nvda/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-nvda-forecast.txt",
+          "sha256": "f4658ec51dd36f8d9bc065187a20850ea0d1b022b6435d5811ca4947a34079f7",
+          "bytes": 4444,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-nvda-financials",
+          "url": "https://stockanalysis.com/stocks/nvda/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-nvda-financials.txt",
+          "sha256": "6729bf14144408e527c12d6506cb5429b9637e9ec50a545cdd1c2cd37392ca52",
+          "bytes": 5362,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "预测页面财年末为数据商标签；52/53周年实际财年末另见财务表，不自动改成日历年"
+      ]
+    },
+    {
+      "key": "stocks-ter-statistics",
+      "url": "https://stockanalysis.com/stocks/ter/statistics/",
+      "quoteLine": "343.21 -16.23 (-4.52%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:08 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "53.67B",
+        "Enterprise Value": "53.25B",
+        "Current Share Class": "156.34M",
+        "Shares Outstanding": "156.34M",
+        "PE Ratio": "47.12",
+        "Forward PE": "35.20",
+        "Earnings Per Share (EPS)": "$7.29",
+        "Net Income": "1.15B",
+        "Revenue": "4.46B",
+        "Cash & Cash Equivalents": "354.83M",
+        "Total Debt": "100.13M"
+      },
+      "forecast": {
+        "EPS This Year": "9.09",
+        "EPS Next Year": "11.65",
+        "Revenue This Year": "5.14B",
+        "Revenue Next Year": "6.26B"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "TER",
+      "listing": "stocks-ter",
+      "financialCurrency": "USD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 343.21,
+      "financialsURL": "https://stockanalysis.com/stocks/ter/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/ter/forecast/",
+      "vendorTTMEnd": "Jun 28, 2026",
+      "financialTablePeriodHeader": "Jun 28, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 4464.0,
+        "priorAnnualRevenue": 3190.0,
+        "Net Income": 1150.0,
+        "priorAnnualNet Income": 554.05,
+        "Earnings Per Share": 7.29,
+        "priorAnnualEarnings Per Share": 3.47
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "USD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        9.09,
+        11.65
+      ],
+      "calculatedFYPE": [
+        37.7569,
+        29.4601
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-ter-statistics",
+          "url": "https://stockanalysis.com/stocks/ter/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Teradyne (TER) Statistics & Valuation\n  https://stockanalysis.com/stocks/ter/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-ter-statistics.txt",
+          "sha256": "c95cf53dfc3ab0a98e88fd495dd52f3769acf67060dcd1c24f9a73adf95a4080",
+          "bytes": 5999,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-ter-forecast",
+          "url": "https://stockanalysis.com/stocks/ter/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Teradyne (TER) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/ter/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-ter-forecast.txt",
+          "sha256": "063dbafe6e4a493d28ff9741dbd0f5a95598602a9903fcd50c13a51a180572d9",
+          "bytes": 4435,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-ter-financials",
+          "url": "https://stockanalysis.com/stocks/ter/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-ter-financials.txt",
+          "sha256": "162311a68391b165d3c5d3660c3c18e213524edc3f690bb04f68d73ccd728fb9",
+          "bytes": 5237,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "预测页面财年末为数据商标签；52/53周年实际财年末另见财务表，不自动改成日历年"
+      ]
+    },
+    {
+      "key": "stocks-tsm-statistics",
+      "url": "https://stockanalysis.com/stocks/tsm/statistics/",
+      "quoteLine": "422.25 -7.75 (-1.80%)",
+      "timestamps": [
+        "At close: Oct 15, 2026, 4:00 PM EDT",
+        "Oct 15, 2026, 4:24 PM EDT"
+      ],
+      "fields": {
+        "Market Cap": "1.92T",
+        "Enterprise Value": "1.85T",
+        "Current Share Class": "n/a",
+        "Shares Outstanding": "25.93B",
+        "PE Ratio": "27.60",
+        "Forward PE": "19.39",
+        "Earnings Per Share (EPS)": "$15.29",
+        "Net Income": "79.31B",
+        "Revenue": "155.16B",
+        "Cash & Cash Equivalents": "126.04B",
+        "Total Debt": "25.68B"
+      },
+      "forecast": {
+        "EPS This Year": "110.64",
+        "EPS Next Year": "148.26",
+        "Revenue This Year": "5.57T",
+        "Revenue Next Year": "7.55T"
+      },
+      "forecastYears": "FY 2021\tFY 2022\tFY 2023\tFY 2024\tFY 2025\tFY 2026\t\nFY 2027\t\nFY 2028\nPeriod Ending\tDec 31, 2021\tDec 31, 2022\tDec 31, 2023\tDec 31, 2024\tDec 31, 2025\tDec 31, 2026\t\nDec 31, 2027\t\nDec 31, 2028",
+      "forecastNonGAAP": true,
+      "symbol": "TSM",
+      "listing": "stocks-tsm",
+      "financialCurrency": "TWD",
+      "quoteCurrency": "USD",
+      "quoteDate": "2026-10-15",
+      "accessDate": "2026-10-16",
+      "price": 422.25,
+      "financialsURL": "https://stockanalysis.com/stocks/tsm/financials/",
+      "forecastURL": "https://stockanalysis.com/stocks/tsm/forecast/",
+      "vendorTTMEnd": "Sep 30, 2026",
+      "financialTablePeriodHeader": "Sep 30, 2026\tDec 31, 2025\tDec 31, 2024\tDec 31, 2023\tDec 31, 2022\tDec 31, 2021",
+      "vendorTTM": {
+        "Revenue": 4944817.0,
+        "priorAnnualRevenue": 3809054.0,
+        "Net Income": 2527571.0,
+        "priorAnnualNet Income": 1697604.0,
+        "Earnings Per Share": 97.48,
+        "priorAnnualEarnings Per Share": 65.47
+      },
+      "financialUnits": "million financialCurrency; EPS per share, vendor definition",
+      "forecastCurrency": "TWD",
+      "forecastYearsExplicit": [
+        2026,
+        2027
+      ],
+      "forecastEPSValues": [
+        110.64,
+        148.26
+      ],
+      "calculatedFYPE": [
+        null,
+        null
+      ],
+      "forecastRevision": null,
+      "vendorForwardPEDenominatorReconciled": false,
+      "completeCurrentValuation": false,
+      "sources": [
+        {
+          "key": "stocks-tsm-statistics",
+          "url": "https://stockanalysis.com/stocks/tsm/statistics/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Taiwan Semiconductor Manufacturing Company (TSM) Statistics & Valuation\n  https://stockanalysis.com/stocks/tsm/statistics/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-tsm-statistics.txt",
+          "sha256": "c11cde6c0dbe14ec24e1f9bee7fcc06042d1b42afd86ee9c189fbc0eb9d17850",
+          "bytes": 5927,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-tsm-forecast",
+          "url": "https://stockanalysis.com/stocks/tsm/forecast/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "openOutput": "✓ Taiwan Semiconductor Manufacturing Company (TSM) Stock Forecast & Price Targets\n  https://stockanalysis.com/stocks/tsm/forecast/\n",
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-tsm-forecast.txt",
+          "sha256": "96debafe824859bf49d5de3a87aa803ffe54fb2e685ad368564079b81a6f2fd5",
+          "bytes": 4491,
+          "readExit": 0,
+          "status": "body-candidate"
+        },
+        {
+          "key": "stocks-tsm-financials",
+          "url": "https://stockanalysis.com/stocks/tsm/financials/",
+          "accessDate": "2026-10-16",
+          "backend": "agent-browser public visible body",
+          "openExit": 0,
+          "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-tsm-financials.txt",
+          "sha256": "94517d35e37f144719b691bfc145c18871d8fafa9ed79bdb58ad593372039091",
+          "bytes": 5460,
+          "status": "body-candidate"
+        }
+      ],
+      "limitations": [
+        "行情日期与盈利截止期分别记录；市值/倍数更新时钟未证明与页面报价同步",
+        "数据商forward PE未与指定财年EPS勾稽；显式财年PE单列",
+        "只有本次预测快照，未形成同财年EPS修订序列",
+        "EV为数据商展示值，未核完整债务/现金/少数权益及正常化FCFF",
+        "页面Shares Outstanding为公司普通股规模，不能直接乘美元ADS价格；按展示股数折算亦与展示市值不一致，当前股数及市值未通过核验",
+        "财务表TWD与美元ADS报价不同币种；不以历史财报翻译汇率充当当前即期汇率",
+        "财务表2025年度净利润1697604与官方归母1717883差20279百万TWD，TTM同差未解释；EPS定义亦未勾稽"
+      ],
+      "ordinarySharesPerADS": 5,
+      "roundedSharesIllustrativeCapUSD": 2189788500000.0
+    }
+  ],
+  "sources": [
+    {
+      "key": "quote-ams-ASML-statistics",
+      "url": "https://stockanalysis.com/quote/ams/ASML/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ ASML Holding (AMS:ASML) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/ams/ASML/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-ams-ASML-statistics.txt",
+      "sha256": "4ddeb2af407be9165c54492314984d62903eb6fdf95ca5ab3ad385f52008e76b",
+      "bytes": 5611,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-etr-ENR-statistics",
+      "url": "https://stockanalysis.com/quote/etr/ENR/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Siemens Energy AG (ETR:ENR) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/etr/ENR/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-ENR-statistics.txt",
+      "sha256": "96be7c44a065fcf57e1f61ba822dbcadd47741a12912cff29ba4cbecc0b6890a",
+      "bytes": 5613,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-etr-JEN-statistics",
+      "url": "https://stockanalysis.com/quote/etr/JEN/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Jenoptik AG (ETR:JEN) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/etr/JEN/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-JEN-statistics.txt",
+      "sha256": "5e1984ad5e017b742cf484219e07275c6855ea9a430e74cb24a720ebf3638a37",
+      "bytes": 5634,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-krx-000660-statistics",
+      "url": "https://stockanalysis.com/quote/krx/000660/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ SK hynix (KRX:000660) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/krx/000660/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-000660-statistics.txt",
+      "sha256": "a0221e979a8117da26c4a0fc8178337cf62006b6cfd3a45b24781f5fd145cd27",
+      "bytes": 5758,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-krx-005930-statistics",
+      "url": "https://stockanalysis.com/quote/krx/005930/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Samsung Electronics (KRX:005930) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/krx/005930/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-005930-statistics.txt",
+      "sha256": "5c04ac24a5c667eb2ee49299c4bb62f4be8a23dace3cbc5b839f4ab1f6cc6513",
+      "bytes": 5775,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-she-300308-statistics",
+      "url": "https://stockanalysis.com/quote/she/300308/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Zhongji Innolight (SHE:300308) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/she/300308/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300308-statistics.txt",
+      "sha256": "cd10bfab211ff5823d172465c065c8967625507c2a2c3cef54cea54a1f8c2ee7",
+      "bytes": 5675,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-she-300502-statistics",
+      "url": "https://stockanalysis.com/quote/she/300502/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Eoptolink Technology Inc. (SHE:300502) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/she/300502/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300502-statistics.txt",
+      "sha256": "16ccee5cb295b999b82901972cc910b88e30feb7cc23146c8377e7dc13c3c4ba",
+      "bytes": 5652,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tpe-2330-statistics",
+      "url": "https://stockanalysis.com/quote/tpe/2330/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Taiwan Semiconductor Manufacturing Company (TPE:2330) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/tpe/2330/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tpe-2330-statistics.txt",
+      "sha256": "57478045587d88fa6d80f910e135b4d64ce9fbceb79f6aa9a8bd44a462e26dd0",
+      "bytes": 5444,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tyo-6857-statistics",
+      "url": "https://stockanalysis.com/quote/tyo/6857/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Advantest (TYO:6857) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/tyo/6857/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-6857-statistics.txt",
+      "sha256": "59bcf68944338104defcd9a96794fee255a6c5b83d3ab6dfe9de6643c5fdf156",
+      "bytes": 5692,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tyo-7011-statistics",
+      "url": "https://stockanalysis.com/quote/tyo/7011/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Mitsubishi Heavy Industries (TYO:7011) Statistics & Valuation Metrics\n  https://stockanalysis.com/quote/tyo/7011/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-7011-statistics.txt",
+      "sha256": "60e1672a3ac21540a44d6b9fd67e18d8ee903128735ccc2393b751c8dd6b04c3",
+      "bytes": 5672,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-amd-statistics",
+      "url": "https://stockanalysis.com/stocks/amd/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Advanced Micro Devices (AMD) Statistics & Valuation\n  https://stockanalysis.com/stocks/amd/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amd-statistics.txt",
+      "sha256": "9bab1bf36062ab98c98eccd21152bbce51eedc28556b0ce1a7729cc13859ed29",
+      "bytes": 5940,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-amkr-statistics",
+      "url": "https://stockanalysis.com/stocks/amkr/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Amkor Technology (AMKR) Statistics & Valuation\n  https://stockanalysis.com/stocks/amkr/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amkr-statistics.txt",
+      "sha256": "5658658fe4166858b03c3c64e7b9adfc58db63c6ecd6e9365c92c159c600f0b3",
+      "bytes": 5837,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-asx-statistics",
+      "url": "https://stockanalysis.com/stocks/asx/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ ASE Technology Holding (ASX) Statistics & Valuation\n  https://stockanalysis.com/stocks/asx/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-asx-statistics.txt",
+      "sha256": "c3cd22dcd7d1d93b4d51b498132ff9254e8346dd8aebad41a97cd3bed7e75142",
+      "bytes": 5846,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-avgo-statistics",
+      "url": "https://stockanalysis.com/stocks/avgo/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Broadcom (AVGO) Statistics & Valuation\n  https://stockanalysis.com/stocks/avgo/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-avgo-statistics.txt",
+      "sha256": "07dc3d1ac9e8c4d85ae97cd1780654217dd4f4e15123fce771afcd7884146f28",
+      "bytes": 6003,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-cohr-statistics",
+      "url": "https://stockanalysis.com/stocks/cohr/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Coherent (COHR) Statistics & Valuation\n  https://stockanalysis.com/stocks/cohr/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-cohr-statistics.txt",
+      "sha256": "dbf778f14faa9c17fe707ad8d621853cdc6b3e73a9115d6125657cc1d08df3a8",
+      "bytes": 5864,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-fn-statistics",
+      "url": "https://stockanalysis.com/stocks/fn/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Fabrinet (FN) Statistics & Valuation\n  https://stockanalysis.com/stocks/fn/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-fn-statistics.txt",
+      "sha256": "913ab4a7360a5fabdb9ae53feef0d197a30163ff941aab8ea8231fec179e216b",
+      "bytes": 5891,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-form-statistics",
+      "url": "https://stockanalysis.com/stocks/form/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ FormFactor (FORM) Statistics & Valuation\n  https://stockanalysis.com/stocks/form/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-form-statistics.txt",
+      "sha256": "e98a57a1abdafa6a992e69e39e8a8f1344eff7f3651f775fc430fafb5da0e0f9",
+      "bytes": 5906,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-gev-statistics",
+      "url": "https://stockanalysis.com/stocks/gev/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ GE Vernova (GEV) Statistics & Valuation\n  https://stockanalysis.com/stocks/gev/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-gev-statistics.txt",
+      "sha256": "65a8c2564015ab6a15a9d7b2c0d1e4735308fb82f7c85e200c407bb54dea8802",
+      "bytes": 5925,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-intc-statistics",
+      "url": "https://stockanalysis.com/stocks/intc/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Intel (INTC) Statistics & Valuation\n  https://stockanalysis.com/stocks/intc/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-intc-statistics.txt",
+      "sha256": "f90f53d47d3e5169816b130184c2821703f252c53fc1dbb0ed09567e809f8ef4",
+      "bytes": 5853,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-mu-statistics",
+      "url": "https://stockanalysis.com/stocks/mu/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Micron Technology (MU) Statistics & Valuation\n  https://stockanalysis.com/stocks/mu/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-mu-statistics.txt",
+      "sha256": "70fa21bd423e2cad345cafd8261249e3c35e6cb92c3759f9203dfe9340d94b57",
+      "bytes": 5979,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-nvda-statistics",
+      "url": "https://stockanalysis.com/stocks/nvda/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ NVIDIA (NVDA) Statistics & Valuation\n  https://stockanalysis.com/stocks/nvda/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-nvda-statistics.txt",
+      "sha256": "ea7b92c75335e0fcf161d5aeeb6c75a50316fbea83a5071e1ed1c9fb7b87c48b",
+      "bytes": 6025,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-ter-statistics",
+      "url": "https://stockanalysis.com/stocks/ter/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Teradyne (TER) Statistics & Valuation\n  https://stockanalysis.com/stocks/ter/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-ter-statistics.txt",
+      "sha256": "c95cf53dfc3ab0a98e88fd495dd52f3769acf67060dcd1c24f9a73adf95a4080",
+      "bytes": 5999,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-tsm-statistics",
+      "url": "https://stockanalysis.com/stocks/tsm/statistics/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Taiwan Semiconductor Manufacturing Company (TSM) Statistics & Valuation\n  https://stockanalysis.com/stocks/tsm/statistics/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-tsm-statistics.txt",
+      "sha256": "c11cde6c0dbe14ec24e1f9bee7fcc06042d1b42afd86ee9c189fbc0eb9d17850",
+      "bytes": 5927,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-ams-ASML-forecast",
+      "url": "https://stockanalysis.com/quote/ams/ASML/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ ASML Holding (AMS:ASML) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/ams/ASML/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-ams-ASML-forecast.txt",
+      "sha256": "7363d428a3f2cbc50774bb73ec6df29a23aec2393dd75d2ca276a380c4488538",
+      "bytes": 4350,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-etr-ENR-forecast",
+      "url": "https://stockanalysis.com/quote/etr/ENR/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Siemens Energy AG (ETR:ENR) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/etr/ENR/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-ENR-forecast.txt",
+      "sha256": "2d0df70cd00a8b724e29f565de5affb68200161a8ab923764316de536daf5ca6",
+      "bytes": 4205,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-etr-JEN-forecast",
+      "url": "https://stockanalysis.com/quote/etr/JEN/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Jenoptik AG (ETR:JEN) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/etr/JEN/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-JEN-forecast.txt",
+      "sha256": "33e58cbb5f89f196cc031ee66bd79a2739ab1fa0b2f04f9705ac1f70d3f00b3f",
+      "bytes": 4296,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-krx-000660-forecast",
+      "url": "https://stockanalysis.com/quote/krx/000660/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ SK hynix (KRX:000660) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/krx/000660/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-000660-forecast.txt",
+      "sha256": "6757f7a17a79fdcb17b60e5030a8a2a628be7233a5270f2977d34313c6af1500",
+      "bytes": 3694,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-krx-005930-forecast",
+      "url": "https://stockanalysis.com/quote/krx/005930/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Samsung Electronics (KRX:005930) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/krx/005930/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-005930-forecast.txt",
+      "sha256": "ba45260acede75c58d34cce0ab4a59e0b6278e16c00560310b01ee74b0a27660",
+      "bytes": 3716,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-she-300308-forecast",
+      "url": "https://stockanalysis.com/quote/she/300308/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Zhongji Innolight (SHE:300308) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/she/300308/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300308-forecast.txt",
+      "sha256": "a647c159ba102e0c69eeb4db78b17fbd02126a8a22b72bc9a0af2fd201a0696e",
+      "bytes": 3768,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-she-300502-forecast",
+      "url": "https://stockanalysis.com/quote/she/300502/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Eoptolink Technology Inc. (SHE:300502) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/she/300502/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300502-forecast.txt",
+      "sha256": "b43325571a4a5a9eb645baae6a32245be095dfcac739f7bd07f28a50a728c1b2",
+      "bytes": 3792,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tpe-2330-forecast",
+      "url": "https://stockanalysis.com/quote/tpe/2330/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Taiwan Semiconductor Manufacturing Company (TPE:2330) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/tpe/2330/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tpe-2330-forecast.txt",
+      "sha256": "ca26800301fbbbe7ffcca6dc4a7957e90108e4ec501a8f076f2be79f75355bb1",
+      "bytes": 3730,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tyo-6857-forecast",
+      "url": "https://stockanalysis.com/quote/tyo/6857/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Advantest (TYO:6857) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/tyo/6857/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-6857-forecast.txt",
+      "sha256": "2bc92db1dfdc581362a5dd39f9a0bc32c30c1a41a2ff463e936e907aa130a5c2",
+      "bytes": 4064,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tyo-7011-forecast",
+      "url": "https://stockanalysis.com/quote/tyo/7011/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Mitsubishi Heavy Industries (TYO:7011) Stock Forecast & Price Targets\n  https://stockanalysis.com/quote/tyo/7011/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-7011-forecast.txt",
+      "sha256": "060a442dfc570f4953df9e692222b03dacb0e1a0ad13495fe990ab6565e463db",
+      "bytes": 4047,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-amd-forecast",
+      "url": "https://stockanalysis.com/stocks/amd/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Advanced Micro Devices (AMD) Stock Forecast & Price Targets\n  https://stockanalysis.com/stocks/amd/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amd-forecast.txt",
+      "sha256": "38261099d8acc921f7a3e266c09be7c158618e3a2e3b803330d440ff7dd1dd0c",
+      "bytes": 4320,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-amkr-forecast",
+      "url": "https://stockanalysis.com/stocks/amkr/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Amkor Technology (AMKR) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/amkr/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amkr-forecast.txt",
+      "sha256": "8d8ea9e0e2b406786b589a177b4ec86b475f61b7003124306b6dcc9ed325fab1",
+      "bytes": 4478,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-asx-forecast",
+      "url": "https://stockanalysis.com/stocks/asx/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ 404 - Page not found\n  https://stockanalysis.com/stocks/asx/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-asx-forecast.txt",
+      "sha256": "e38cf507ae6c1ec4b6eb64a69f9b4d03ace74ba0d73c1c0080231078e28cea36",
+      "bytes": 1143,
+      "readExit": 0,
+      "status": "not-found"
+    },
+    {
+      "key": "stocks-avgo-forecast",
+      "url": "https://stockanalysis.com/stocks/avgo/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Broadcom (AVGO) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/avgo/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-avgo-forecast.txt",
+      "sha256": "147adbbac67269bf4b9068bf07faeccfb9b16196bacb3ccb46fd8363451e5415",
+      "bytes": 4437,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-cohr-forecast",
+      "url": "https://stockanalysis.com/stocks/cohr/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Coherent (COHR) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/cohr/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-cohr-forecast.txt",
+      "sha256": "a1afe580e44214d56fbadcfa51f8499a42b29bcc77b7b726a06d41e471771b30",
+      "bytes": 4250,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-fn-forecast",
+      "url": "https://stockanalysis.com/stocks/fn/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Fabrinet (FN) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/fn/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-fn-forecast.txt",
+      "sha256": "e688179f436a0c1994ff255c4f6dd3c9b18d07b89f3ac0321dd8736c92501b84",
+      "bytes": 4255,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-form-forecast",
+      "url": "https://stockanalysis.com/stocks/form/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ FormFactor (FORM) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/form/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-form-forecast.txt",
+      "sha256": "8957917d0ea89592ed565e76a1ad4339466bca779c0103cfe8b99c1fe44a2146",
+      "bytes": 4270,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-gev-forecast",
+      "url": "https://stockanalysis.com/stocks/gev/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ GE Vernova (GEV) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/gev/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-gev-forecast.txt",
+      "sha256": "878a962a60d8ff86b10932d7ccfc456837f6a3335cde3bcb90fceee60de683cb",
+      "bytes": 4369,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-intc-forecast",
+      "url": "https://stockanalysis.com/stocks/intc/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Intel (INTC) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/intc/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-intc-forecast.txt",
+      "sha256": "c35b66680fe225b3799dfd017eb93b1d48d136c440b6949bcb92f8a2f00550e7",
+      "bytes": 4328,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-mu-forecast",
+      "url": "https://stockanalysis.com/stocks/mu/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Micron Technology (MU) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/mu/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-mu-forecast.txt",
+      "sha256": "232e96bf1d0dcfec6924ae6947160c161c5aa7e7e0cfd24f8dc6e32e56c39b6c",
+      "bytes": 4506,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-nvda-forecast",
+      "url": "https://stockanalysis.com/stocks/nvda/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ NVIDIA (NVDA) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/nvda/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-nvda-forecast.txt",
+      "sha256": "f4658ec51dd36f8d9bc065187a20850ea0d1b022b6435d5811ca4947a34079f7",
+      "bytes": 4444,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-ter-forecast",
+      "url": "https://stockanalysis.com/stocks/ter/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Teradyne (TER) Stock Forecast & Analyst Price Targets\n  https://stockanalysis.com/stocks/ter/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-ter-forecast.txt",
+      "sha256": "063dbafe6e4a493d28ff9741dbd0f5a95598602a9903fcd50c13a51a180572d9",
+      "bytes": 4435,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-tsm-forecast",
+      "url": "https://stockanalysis.com/stocks/tsm/forecast/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "openOutput": "✓ Taiwan Semiconductor Manufacturing Company (TSM) Stock Forecast & Price Targets\n  https://stockanalysis.com/stocks/tsm/forecast/\n",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-tsm-forecast.txt",
+      "sha256": "96debafe824859bf49d5de3a87aa803ffe54fb2e685ad368564079b81a6f2fd5",
+      "bytes": 4491,
+      "readExit": 0,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-ams-ASML-financials",
+      "url": "https://stockanalysis.com/quote/ams/ASML/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-ams-ASML-financials.txt",
+      "sha256": "ce8b7adcb23a51a64dcc4992bc4816e74651df0081d539e219defbaf360a6b1b",
+      "bytes": 5232,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-etr-ENR-financials",
+      "url": "https://stockanalysis.com/quote/etr/ENR/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-ENR-financials.txt",
+      "sha256": "d524e82565eb532b11549a838f099d3a6987d1375a25d904b0f746da5003317e",
+      "bytes": 5188,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-etr-JEN-financials",
+      "url": "https://stockanalysis.com/quote/etr/JEN/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-etr-JEN-financials.txt",
+      "sha256": "b00401900823993c5f2412001916976575add11ab6aa54fe181b95431ba98234",
+      "bytes": 5354,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-krx-000660-financials",
+      "url": "https://stockanalysis.com/quote/krx/000660/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-000660-financials.txt",
+      "sha256": "a1226a035d046dfc5c1e2a96721bd5f55374f72e2eb2fc9749b03cf1313dd2d3",
+      "bytes": 5433,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-krx-005930-financials",
+      "url": "https://stockanalysis.com/quote/krx/005930/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-krx-005930-financials.txt",
+      "sha256": "4fec3be42a0b8ff2f6a32aa5c0ce96c2339ed78afd4ae3991c83e2f85a19ec98",
+      "bytes": 5488,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-she-300308-financials",
+      "url": "https://stockanalysis.com/quote/she/300308/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300308-financials.txt",
+      "sha256": "a1a1bddf64041335d9678314b8f14cbf8bff2d4df0b1dd574adebac6162b96fa",
+      "bytes": 5139,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-she-300502-financials",
+      "url": "https://stockanalysis.com/quote/she/300502/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-she-300502-financials.txt",
+      "sha256": "d91bc0c968a062277e85ee6a204a57f806b5ccccd20a3060c8499a114a628d01",
+      "bytes": 5011,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tpe-2330-financials",
+      "url": "https://stockanalysis.com/quote/tpe/2330/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tpe-2330-financials.txt",
+      "sha256": "735171db50975f1c5ad674f62c19cf843d3a58cea30e4f11ae4c9ed16e609125",
+      "bytes": 5342,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tyo-6857-financials",
+      "url": "https://stockanalysis.com/quote/tyo/6857/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-6857-financials.txt",
+      "sha256": "cf1f5b882942634eb2795511035e09b69ef800a60e03e1ac06436f73757790b3",
+      "bytes": 5112,
+      "status": "body-candidate"
+    },
+    {
+      "key": "quote-tyo-7011-financials",
+      "url": "https://stockanalysis.com/quote/tyo/7011/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-quote-tyo-7011-financials.txt",
+      "sha256": "4f3d83fe97ab08f7fd9345147715e874acb07fc208eab96309020a98ea517dce",
+      "bytes": 5488,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-amd-financials",
+      "url": "https://stockanalysis.com/stocks/amd/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amd-financials.txt",
+      "sha256": "47f9ae2c305150dd521ae46871bdcea6bc1cda4a638a4160793618ab6e6580fa",
+      "bytes": 4975,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-amkr-financials",
+      "url": "https://stockanalysis.com/stocks/amkr/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-amkr-financials.txt",
+      "sha256": "98eaf79d0cce5ea034459fbd9e78be7cffda344c6c47705e4cf4178abe9456bd",
+      "bytes": 5256,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-asx-financials",
+      "url": "https://stockanalysis.com/stocks/asx/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-asx-financials.txt",
+      "sha256": "1c915883590b90e8ba17549f27ed1ef9067e0b92e687465f92dc1c2122d0ad43",
+      "bytes": 5379,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-avgo-financials",
+      "url": "https://stockanalysis.com/stocks/avgo/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-avgo-financials.txt",
+      "sha256": "7e84e4212ff3c9ca07d1c249c044768b9f1db5bb4e9a0ba3850e0145ecbff219",
+      "bytes": 5322,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-cohr-financials",
+      "url": "https://stockanalysis.com/stocks/cohr/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-cohr-financials.txt",
+      "sha256": "10a822c1f1f39f13a28c452fc7dc469000fb8d0ed9da8892a45de10214301f60",
+      "bytes": 4724,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-fn-financials",
+      "url": "https://stockanalysis.com/stocks/fn/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-fn-financials.txt",
+      "sha256": "674a11336ef4b4f5322940f26432c49d60d12e42798a1293c7bb3665cb586791",
+      "bytes": 4870,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-form-financials",
+      "url": "https://stockanalysis.com/stocks/form/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-form-financials.txt",
+      "sha256": "8090880e8787b2ad01b2ed05ac4f01da005fdfe139745207f8af6d9f13900308",
+      "bytes": 4961,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-gev-financials",
+      "url": "https://stockanalysis.com/stocks/gev/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-gev-financials.txt",
+      "sha256": "90bacab8f6c998ae591cdd0adf9da714c96d0c7a29b773bedcd45cca7e08565d",
+      "bytes": 5138,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-intc-financials",
+      "url": "https://stockanalysis.com/stocks/intc/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-intc-financials.txt",
+      "sha256": "c1093f9430403eb774dee821d3a2a52f31f4869a541931ef99f820dae8b6ecaf",
+      "bytes": 5384,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-mu-financials",
+      "url": "https://stockanalysis.com/stocks/mu/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-mu-financials.txt",
+      "sha256": "6aa0e606982aaa65722879259474006a38703635678336ef3b68f7707072dca3",
+      "bytes": 5592,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-nvda-financials",
+      "url": "https://stockanalysis.com/stocks/nvda/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-nvda-financials.txt",
+      "sha256": "6729bf14144408e527c12d6506cb5429b9637e9ec50a545cdd1c2cd37392ca52",
+      "bytes": 5362,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-ter-financials",
+      "url": "https://stockanalysis.com/stocks/ter/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-ter-financials.txt",
+      "sha256": "162311a68391b165d3c5d3660c3c18e213524edc3f690bb04f68d73ccd728fb9",
+      "bytes": 5237,
+      "status": "body-candidate"
+    },
+    {
+      "key": "stocks-tsm-financials",
+      "url": "https://stockanalysis.com/stocks/tsm/financials/",
+      "accessDate": "2026-10-16",
+      "backend": "agent-browser public visible body",
+      "openExit": 0,
+      "path": "/tmp/ai-chain-p13-20261015/batch38-browser-stocks-tsm-financials.txt",
+      "sha256": "94517d35e37f144719b691bfc145c18871d8fafa9ed79bdb58ad593372039091",
+      "bytes": 5460,
+      "status": "body-candidate"
+    }
+  ],
+  "primarySources": [
+    {
+      "key": "tsm-fy25",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-02/cb73d5f4e019a8f6d7a494a0f8f6c6da2dfc4ee2/FS.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-tsm-fy25.txt",
+      "sha256": "8408435f38847d863b92031d1f857474092c90df5d4a1da9631f2afe8e914bab",
+      "accessDate": "2026-10-16",
+      "readerPublishedTime": "Fri, 13 Feb 2026 01:38:15 GMT",
+      "independence": "发行人一手；同公司不同文件不计独立来源"
+    },
+    {
+      "key": "tsm-q3-financials",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/3a94d1034b9e6b22446b674f7aaf3d088a12a193/FS.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-tsm-q3-financials.txt",
+      "sha256": "c9c88661ade19786a49a17f024741a0bdf0592eb90211c9d012bbdaf118648a1",
+      "accessDate": "2026-10-16",
+      "readerPublishedTime": "Wed, 14 Oct 2026 06:16:58 GMT",
+      "independence": "发行人一手；同公司不同文件不计独立来源"
+    },
+    {
+      "key": "tsm-ads",
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000162828026025362/exhibit21.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-tsm-ads.txt",
+      "sha256": "d83ca4c27864d7aefeb0eb297e0dab488c88ca5161d698940a40a50900d2ba0e",
+      "accessDate": "2026-10-16",
+      "readerPublishedTime": "Thu, 16 Apr 2026 10:06:35 GMT",
+      "independence": "发行人一手；同公司不同文件不计独立来源"
+    },
+    {
+      "key": "asx-20f",
+      "url": "https://www.sec.gov/Archives/edgar/data/1122411/000119312526135585/d50802d20f.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-asx-20f.txt",
+      "sha256": "8d812449087952b4013dca8b8139659f4adeddf96f8058852641b409adda40e9",
+      "accessDate": "2026-10-16",
+      "readerPublishedTime": null,
+      "independence": "发行人一手；同公司不同文件不计独立来源"
+    },
+    {
+      "key": "asml-q3-financials",
+      "url": "https://ml-eu.globenewswire.com/Resource/Download/5bcb0f5c-1729-4046-baad-849ca7feb9a3",
+      "path": "/tmp/ai-chain-p13-20261015/batch38-asml-q3-financials.txt",
+      "sha256": "7fa73c9e2845dfe9952ca0eeaaad1f284e01beb17f05ddcbf85d86d0afbd06a2",
+      "accessDate": "2026-10-16",
+      "readerPublishedTime": "Thu, 15 Oct 2026 20:28:29 GMT",
+      "independence": "发行人一手；同公司不同文件不计独立来源"
+    }
+  ],
+  "calculations": {
+    "tsm": {
+      "unit": "TWD million, except EPS",
+      "annual2025ParentNI": 1717883,
+      "ytd2025ParentNI": 1212139,
+      "ytd2026ParentNI": 2042106,
+      "ttmParentNI": 2547850,
+      "quarter2025Q4ParentNI": 505744,
+      "ttmParentNIByQuarter": 2547850,
+      "annual2025DilutedEPS": 66.25,
+      "ytd2025DilutedEPS": 46.75,
+      "ytd2026DilutedEPS": 78.75,
+      "ttmEPSBridge": 98.25,
+      "ttmEPSQuarterSum": 98.25,
+      "priceTWD": 2440,
+      "peUsingRoundedEPS": 24.834605597964376,
+      "vendorAnnualNI": 1697604,
+      "vendorTTMNI": 2527571,
+      "vendorAnnualDifference": 20279,
+      "vendorTTMDifference": 20279,
+      "oldEPS98_26": "历史66.26年度输入来源本次Reader未重现；按已审计PDF66.25重建为98.25，保留旧记录并补记"
+    },
+    "asml": {
+      "unit": "EUR million, except EPS",
+      "quarterEPS": [
+        7.34,
+        7.15,
+        7.58,
+        12.93
+      ],
+      "ttmEPS": 35.0,
+      "ttmNI": 13474.3,
+      "quoteEUR": 1464.2,
+      "vendorCapEURmillion": 562330,
+      "peUsingEPS": 41.83428571428571,
+      "peUsingNI": 41.73352233511203,
+      "normalisedEPS": null
+    }
+  },
+  "scope": [
+    "C01-6",
+    "C03-6",
+    "C05-8",
+    "C11-6",
+    "C12-7",
+    "C16-5",
+    "C19-9",
+    "C30-7",
+    "C48-9"
+  ],
+  "groups": {
+    "C01-6": [
+      "stocks-nvda",
+      "stocks-amd",
+      "stocks-avgo"
+    ],
+    "C03-6": [
+      "stocks-intc",
+      "stocks-amd"
+    ],
+    "C05-8": [
+      "quote-krx-000660",
+      "quote-krx-005930",
+      "stocks-mu"
+    ],
+    "C11-6": [
+      "stocks-tsm",
+      "quote-tpe-2330",
+      "stocks-intc",
+      "quote-krx-005930"
+    ],
+    "C12-7": [
+      "stocks-tsm",
+      "stocks-asx",
+      "stocks-amkr"
+    ],
+    "C16-5": [
+      "quote-ams-ASML",
+      "quote-etr-JEN"
+    ],
+    "C19-9": [
+      "quote-tyo-6857",
+      "stocks-ter",
+      "stocks-form"
+    ],
+    "C30-7": [
+      "stocks-cohr",
+      "stocks-fn",
+      "quote-she-300308",
+      "quote-she-300502"
+    ],
+    "C48-9": [
+      "stocks-gev",
+      "quote-etr-ENR",
+      "quote-tyo-7011"
+    ]
+  },
+  "updates": {
+    "C01-6": {
+      "reading": "【数据商快照/预测】NVDA 5.26TUSD，TTM/forward 27.53/18.00；AMD 918.32BUSD，TTM/forward 145.70/51.32；AVGO 1.64TUSD，TTM/forward 44.20/19.97。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/nvda/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    },
+    "C03-6": {
+      "reading": "【数据商快照/预测】INTC 501.23BUSD，TTM/forward n/a/57.89；AMD 918.32BUSD，TTM/forward 145.70/51.32。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/intc/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    },
+    "C05-8": {
+      "reading": "【数据商快照/预测】000660 919.83TKRW，TTM/forward 5.55/3.08；005930 1,338.37TKRW，TTM/forward 10.31/3.39；MU 1.05TUSD，TTM/forward 12.30/5.18。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/quote/krx/000660/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    },
+    "C11-6": {
+      "reading": "【数据商快照/预测】TSM 1.92TUSD，TTM/forward 27.60/19.39；2330 63.27TTWD，TTM/forward 25.03/17.30；INTC 501.23BUSD，TTM/forward n/a/57.89；005930 1,338.37TKRW，TTM/forward 10.31/3.39。TSMC官方TTM归母2547850mTWD/EPS桥98.25；数据商利润差20279m未解释。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/tsm/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    },
+    "C12-7": {
+      "reading": "【数据商快照/预测】TSM 1.92TUSD，TTM/forward 27.60/19.39；ASX 86.36BUSD，TTM/forward 47.83/28.41；AMKR 10.94BUSD，TTM/forward 19.78/16.17。TSM/ASX一ADS分别5/2普通股；展示市值与股数示算不合，ASX预测页404。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/tsm/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    },
+    "C16-5": {
+      "reading": "【数据商快照/预测】ASML 562.33BEUR，TTM/forward 53.17/25.47；JEN 2.12BEUR，TTM/forward 25.66/18.00。ASML展示TTM至6月，按新Q3四季EPS35计算PE41.83，非正常化。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/quote/ams/ASML/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    },
+    "C19-9": {
+      "reading": "【数据商快照/预测】6857 24.86TJPY，TTM/forward 54.49/37.42；TER 53.67BUSD，TTM/forward 47.12/35.20；FORM 8.85BUSD，TTM/forward 78.18/32.41。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/quote/tyo/6857/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    },
+    "C30-7": {
+      "reading": "【数据商快照/预测】COHR 49.25BUSD，TTM/forward 60.74/26.57；FN 13.74BUSD，TTM/forward 29.39/21.07；300308 769.10BCNY，TTM/forward 35.82/12.80；300502 426.66BCNY，TTM/forward 32.57/14.67。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/cohr/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    },
+    "C48-9": {
+      "reading": "【数据商快照/预测】GEV 246.86BUSD，TTM/forward 26.95/44.82；ENR 113.21BEUR，TTM/forward 44.00/23.25；7011 12.10TJPY，TTM/forward 29.59/29.27。价格标示10-15，但市值时钟未锁定；财务截止/预测财年逐项见第三十八批，预测修订及完整估值仍缺。来源：https://stockanalysis.com/stocks/gev/statistics/",
+      "date": "行情2026-10-15各本地时钟；财务/预测期间分列；核验10-16",
+      "status": "部分读数",
+      "review": "核对行情、财务截止与预测币种/财年；ADS及分母差异单列，未作同步估值或EPS修订结论"
+    }
+  },
+  "summary": "第三十八批核对23个上市载体的行情、财务截止期、预测财年及ADS口径；9行应取人工复核回写。累计234行（应取223、主动补核11），234项应取仍11项待审；当前47有读数/218部分/39未取/3待发布。",
+  "manualReview": {
+    "total": 234,
+    "due": 223,
+    "extra": 11,
+    "pending": 11
+  },
+  "counts": {
+    "有读数": 47,
+    "部分读数": 218,
+    "本周未取": 39,
+    "季度待发布": 3
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "signals/_funding-quality.md": "ef4983f276ed40fc7b2762751a98a94d2e1b51f86e7251a81b1ca559dba94cd3",
+    "signals/_regional-power.md": "129dd8728a9bce2a108bee8ec37b3d30451eb6df8d912800db80d08c0e0ec782",
+    "signals/_delivery-ledger.md": "f95cefa47bdf85462ab92b491c9cb6b580a5059a63830228896a867f985c9c18",
+    "signals/2026-10-09-scan-a.md": "0dd2eb3c9e94c5206776407874fec58033f9b27fb30fe945420a3d6f7d68f331",
+    "signals/2026-10-09-scan-b.md": "9da51d1efb9929fb05d356ebf404070d032b7a5d46bf504acf87916f86deacf5",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "50c169ccfa1eeedac0b9bb74a982a206586ab3dc1015655e67d7880feadb8fbc",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "2f69c9f2a558f75a59e33c0ff51ca2dbbe4c593c1b82adba00642b1c07b4e364",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "a541ca3655a31fc7743cd0dc68af771ab00daf21d65a684b2739b6e7311c0f46",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "9d63536ac27a317a6780c727d4995a7172333e5eb4cf4faad9011b32ff9144d2",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "66e799ba2c8a9771e804b6d56bc482e72d028bd2b4bcd39c11cf279f5c6281bf",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "f05295a46b3c6c25bb7a20cebd1608fe2dab369400fd4b0553455df48472f73a",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "24af873be2283c2f65e4163bb090f7933ac18eaf2987b5e74841b8e1f9ed15cf",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "companies/TLN.md": "d3cd827b6c4b4981ed7ff6bbff180d49ff1f31034bafe422e356af55dcfc8458",
+    "companies/6920-T.md": "aa9ab0aeec19aa2a4eee668e381a84540c4227cb1cd3c764b1182c1b69cdf751",
+    "companies/6146-T.md": "8cccc9728a0edcc7e4a0b78446df325de5149d61c81ec25fd465a163785c22ce",
+    "companies/SNPS.md": "71a6d660a67674acd704baa246f91839f2bd0589f255d1fe347dc16559e5571f",
+    "companies/CDNS.md": "eb486e5c1baadb0842ddf49a58b4489eecd9617035ec0a8ead68c96d3a8378de",
+    "companies/MRVL.md": "edd40a8ed019641737225f790a110347a38d88391c652c06ec0355fe83a465ee",
+    "companies/APLD.md": "e279f1576b4dd9812ec5e8d99541538ff16483c8358608bd0f12e2461666aeb8",
+    "companies/ONTO.md": "96ae2c78edf690f147756f1d8ac58536c3cbcf64274a29e44b5a9e24e0c9e608",
+    "companies/600089-SS.md": "ff5079d4606e9e41c18cca8b3870284273f80ee0862964d977dda08139a15f33",
+    "companies/CAMT.md": "31e130ca3f893a919c88d5143a663d52656469867bb7e494248e6949580c08f5",
+    "companies/298040-KS.md": "416c93b1f08ec10d998c87d32ac940ad438ca5da1dcd1f62c20a3ff2804f3d1b",
+    "companies/267260-KS.md": "d16b9a960d218b544238bde5f3ead1617cfc7f8f2e79a950b26a196f9a8df004",
+    "companies/NRG.md": "144b546e2b7e7b53f131731065c67ad24ab6350192fe1b7eae065175bd208e0d",
+    "companies/AVGO.md": "eaee44244ab8964d88c33f878d17910530783d8af537b9230b9e0143843df06c",
+    "companies/CEG.md": "11d2e74fbd3a9a910555207107d607904aaea84763a248322e4b369940dbfede",
+    "companies/3661-TW.md": "82ca2804c4450d1fa20687aadc2ff1b8976f18a669689fcb8d1799200f8466cc",
+    "companies/WULF.md": "10b8c0e721f032c67add4c538c0ddb8c8b64b0f2bcc449a27f2c232f0675007a",
+    "companies/VST.md": "b3be74b8162dcf2106cce6f08195fb79e85b487813a4e30719ba114dd5fb1468",
+    "companies/3443-TW.md": "5c087a119c120a6831c9d0a2d3f51b85bce66774590e1c55b8213267ff3118f0",
+    "companies/BESI-AS.md": "18ee672ae0eb4690ca2ea57951dbb84e6163ec1476f59701baec97ce3205daf0"
+  },
+  "changedFiles": [
+    "signals/_scan-list.md",
+    "signals/_evidence-series.md",
+    "docs/NEXT-PHASE.md",
+    "docs/BRIEF.md",
+    "docs/PHASE.md",
+    "handoff.md",
+    "tasks/results/p13-scan-inventory.json",
+    "tasks/results/p13-source-progress.json",
+    "constraints/C01-gpu-cuda.md",
+    "constraints/C03-server-cpu.md",
+    "constraints/C05-hbm.md",
+    "constraints/C11-leading-edge-foundry.md",
+    "constraints/C12-cowos-soic.md",
+    "constraints/C16-euv-lithography.md",
+    "constraints/C19-semiconductor-test.md",
+    "constraints/C30-optical-transceivers.md",
+    "constraints/C48-gas-turbines.md",
+    "companies/2330-TW.md",
+    "companies/ASML.md"
+  ],
+  "fullCompanyAcceptance": 0,
+  "futureRechecksActualComplete": false
+}

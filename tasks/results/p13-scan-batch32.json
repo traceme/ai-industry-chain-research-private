@@ -1,0 +1,59 @@
+{
+  "asOf": "2026-10-16",
+  "updates": {
+    "D02-3": {
+      "reading": "【定义已核；生产未取】vLLM v0.31.0分列ttft/client_queue_time/e2el_including_client_queue，默认P99；SGLang非流式TTFT等于总延迟，不与流式混接。缺固定负载中位/尾部生产记录。 来源：https://docs.vllm.ai/en/stable/cli/bench/serve/；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无生产观测期",
+      "status": "本周未取",
+      "review": "核计时边界与非流式例外，定义不升级生产读数"
+    },
+    "D02-4": {
+      "reading": "【定义已核；生产未取】SGLang TPOT=(latency−ttft)/(tokens−1)，ITL为逐Token间隔；输出≤1应单列排除TPOT，失败/重试保留成本分母。缺逐请求明细。 来源：https://docs.sglang.io/docs/developer_guide/bench_serving；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无生产观测期",
+      "status": "本周未取",
+      "review": "补TPOT/ITL不可互换及短输出边界，未填性能值"
+    },
+    "D02-5": {
+      "reading": "【定义已核；生产未取】SGLang报告并发=请求耗时合计/墙钟；并发上限、request-rate、排队及调度Token批分列。vLLM限并发可使实际到达低于设置值；无生产排队/批量记录。 来源：https://docs.sglang.io/docs/developer_guide/bench_serving；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无生产观测期",
+      "status": "本周未取",
+      "review": "区分实测平均并发/配置上限/调度批次，维持未取"
+    },
+    "D02-6": {
+      "reading": "【历史配置】2025-10-09 InferenceMAX输入/输出1024/1024、1024/8192、8192/1024，输入取设定80—100%、随机序列避缓存；当前AgentX多轮另档，不能拼旧序列。生产上下文/共享前缀未取。 来源：https://inferencex.semianalysis.com/blog/inferencemax-open-source-inference-benchmarking；详见连续证据账本第三十二批。",
+      "date": "历史方法2025-10-09；新方法访问2026-10-16",
+      "status": "部分读数",
+      "review": "补摘要配置和输入分布，历史随机单轮与当前AgentX隔离"
+    },
+    "D02-7": {
+      "reading": "【规则已核；有效吞吐未取】MLPerf分Server/Interactive与Offline、质量/时延及可售状态；vLLM goodput时延目标不替代质量门槛。缺同次合格输出和全部分配GPU秒，不能用榜单Token/s替代。 来源：https://github.com/mlcommons/inference_policies/blob/master/inference_rules.adoc；详见连续证据账本第三十二批。",
+      "date": "2026-10-16规则快照；无生产观测期",
+      "status": "本周未取",
+      "review": "补质量/场景可比规则，未把基准阈值当实测吞吐"
+    },
+    "D02-8": {
+      "reading": "【报价代理】Together H100专用推理按需5.49、GPU集群按需3.99/可抢占1.99美元/GPU小时；B200对应8.99/8.19/4.09。区域/质量SLA及CPU存储网络全成本缺，由未取改部分；历史TCO非实付。 来源：https://www.together.ai/pricing；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；报价生效日未知",
+      "status": "部分读数",
+      "review": "补明确产品租价，未完成同质量任务总成本；不能把产品差当时间降价"
+    },
+    "D02-9": {
+      "reading": "【方法已核；成本未取】MLPerf E2E-RAG首版Offline分别报摄入文档/s、问答任务/s；质量/输出长度门槛不提供美元/成功任务。缺同次全链路成本和合格成功数，失败重试不能漏。 来源：https://mlcommons.org/2026/08/endtoend-inference/；详见连续证据账本第三十二批。",
+      "date": "v6.1发布2026-09-16；访问10-16；无实际成本期",
+      "status": "本周未取",
+      "review": "基准链路扩至检索/重排/多模型，实际成功任务成本缺口保留"
+    },
+    "D02-16": {
+      "reading": "【报价查新；毛利未取】Together PTU计算器按24/7约43800分钟/月与商业模型挂牌价比较，默认输出非客户实绩。无账户实收及模型/基础设施/检索/工具成本，不能推算实现毛利。 来源：https://www.together.ai/pricing；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无实现毛利期",
+      "status": "本周未取",
+      "review": "查原价目表及模拟边界，没有用报价差构造实际利润"
+    },
+    "D02-17": {
+      "reading": "【商业条款已核；收费权未取】Baseten Basic平台费0/月但计算按量，Pro/Enterprise可议价、自托管及定制SLA；Together多产品单列。无同客续约/折后价/迁移投入/扣算力贡献利润。 来源：https://www.baseten.co/pricing/；详见连续证据账本第三十二批。",
+      "date": "2026-10-16访问；无客户续约观测期",
+      "status": "本周未取",
+      "review": "区分可收费产品与收费权证据，客户标识不当续费"
+    }
+  }
+}

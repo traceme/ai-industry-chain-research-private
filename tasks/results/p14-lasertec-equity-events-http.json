@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T05:31:40.768190+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9ace675b7e14bc713d9e9ae63e9160222fff594d286b13f7485a2db8f20238bf"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "72cfffec57c26010063ef58872e5bb3582157bbc1610c45ec2fad1f73081ba70"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "d50bbd94fa0873d55c3bcaa0ac76d4c25b4c6d34320c3c40820e8d6b35265bc1"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "66607c2d3a797ed7057f066a6d883f80b72ef03dd2d7d4edb9e1425fdd0fc9cd"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b304fef308f6476540fc3f1cd1cbbc7c73783da4ac82fb80dc04e0e565015352"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "0c6211f309c0baff6dcf971a252717736c52299d34ca683a4fad0b523c1b7a6d"
+    },
+    {
+      "route": "/companies/6920-T/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "10a755eecb470644b04d31dd465d6e12518626095d856cfc285a5aff73c608fe"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-maintenance-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "bf740830b41ed7cf047a0bc3a4152a3e919e5606283f26740f5e681e65d70bda"
+    },
+    {
+      "route": "/reviews/2026-10-19-lasertec-exercise-share-pairing/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "c0c99f5184a03fd3f9c2820fbfda2adbb695d1535562d8e9b71b6d93583b6dee"
+    }
+  ],
+  "reportTables": 3,
+  "reportNumericCellsMatched": 17,
+  "additionalTextNumbersMatched": 7,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "oldOptionGrantResolved": true,
+  "actualCurrentCashClaimed": false,
+  "actualCurrentSharesClaimed": false,
+  "currentPerShareFairValueClaimed": false
+}

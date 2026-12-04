@@ -1,0 +1,951 @@
+{
+  "asOf": "2026-10-16",
+  "scope": [
+    "D01-1",
+    "D01-2",
+    "D01-3",
+    "D01-4",
+    "D01-5",
+    "D01-9"
+  ],
+  "updates": {
+    "D01-1": {
+      "reading": "【实绩/口径】FY26Q4 Capex约410亿、现金PPE358亿、融资租赁56亿，新增约1GW、Azure+43%。FY27建筑年限15→25年影响租赁分类，CY26约1750亿非基础投资下修；FY27Q1>500亿为指引，10-28才披露实际。",
+      "date": "2026-07-29；核验10-16，FY27Q1待10-28",
+      "status": "有读数",
+      "review": "电话会实绩/全年与季度展望/分类已核；不把建筑年限变化当GPU延寿"
+    },
+    "D01-2": {
+      "reading": "【指引/实绩】Q2官方电话会已取：CY26 Capex1800–1900亿→1950–2050亿，中点增150亿。Q1/Q2现金PPE356.74/449.24亿，Cloud247.68亿同比81.80%（公告82%）；原指引获取缺口解除，改有读数。",
+      "date": "2026-07-22；核验10-16",
+      "status": "有读数",
+      "review": "年度原指引、现金购置及云增长本项字段已齐；集团/Cloud及租赁另列"
+    },
+    "D01-3": {
+      "reading": "【实绩】Q2毛PPE542.08亿−回款11.32亿=净530.76亿；新增融资租赁资产5.63亿、本金3.95亿分开，AWS422.32亿。官方原PDF/音频入口已取，2200亿全年指引原音频未核，排期仍缺，保持部分。",
+      "date": "2026Q2，发布07-30；核验10-16",
+      "status": "部分读数",
+      "review": "补原现金/新增租赁表；官方音频未听验，不把旧AP转述升一手"
+    },
+    "D01-4": {
+      "reading": "【实绩/指引】Q2 Capex310.78亿=现金PPE301.16亿+融资本金9.62亿；CY26区间1300–1450亿，中点较旧增25亿。未起租2789.9亿、7月新增680亿和108亿受限资金另列，非当期投入或可用现金。",
+      "date": "2026Q2/期后7月；披露07-29；核验10-16",
+      "status": "有读数",
+      "review": "原公告/电话会/10-Q核对指引现金及本金；新增ROU/项目细拆未齐不混计"
+    },
+    "D01-5": {
+      "reading": "【实绩】FY27Q1现金Capex284.99亿+融资净偿还8.30亿−客户融资预付113.63亿=净现金179.66亿；新增融资ROU15.39亿、经营ROU49.03亿。OCI73.88亿、公司称新增850MW；全年数值指引未核，保持部分。",
+      "date": "报告期2026-08-31；公告09-10，10-Q签署09-11；核验10-16",
+      "status": "部分读数",
+      "review": "原PDF现金桥与租赁已补；多年未起租2880亿不是当期实支，年度数字区间仍缺"
+    },
+    "D01-9": {
+      "reading": "【同财年实绩】Microsoft FY26现金PPE115948百万、新融资ROU24608、新经营ROU4555、融资本金3101分列；不将CY26约175000指引与FY26相减。FY27仅同比增长及Q1>50000指引，同财年完整数字桥仍缺。",
+      "date": "FY2026截至06-30；披露07-29；核验10-16",
+      "status": "部分读数",
+      "review": "年报现金/租赁新增原字段已核，财年/自然年和口径桥缺口保留"
+    }
+  },
+  "sources": [
+    {
+      "key": "msft-call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-msft-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b45759502ca15a4225eb843f1a28755c23f4a82ad052f389c95bf26245035522",
+      "bytes": 58867,
+      "publicationDate": "2026-07-29",
+      "reportPeriod": "FY2026Q4及CY2026/FY27展望",
+      "claimNature": "公司季度实绩、指引及租赁分类说明",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "msft-ir",
+      "url": "https://www.microsoft.com/en-us/investor/default",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-msft-ir.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "453d39d514eb758748747a3649b15aefeb026c53ce194306d3f0f63c249935b3",
+      "bytes": 6496,
+      "publicationDate": null,
+      "reportPeriod": "10月16日读取，下一次财报10月28日",
+      "claimNature": "官方披露日历",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "name": "msft-fy26",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 441054,
+      "sha256": "84b7657d4486a48916528bc2aa6a4ea656e2ed92fd833a2f39efb828e21d3ea4",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-msft-fy26.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源",
+      "documentDate": "2026-07-29",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30",
+      "key": "msft-fy26",
+      "path": "/tmp/ai-chain-p13-20261015/batch10-msft-fy26.txt",
+      "publicationDate": "2026-07-29",
+      "reportPeriod": "财年截至2026-06-30；报告签署日",
+      "claimNature": "原始现金及新增租赁附注；来源10月15日取回，本批复核"
+    },
+    {
+      "key": "alphabet-call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q2-Earnings-Call-2026-GgTAq7Is0z/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-alphabet-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "961914e66a3f9029ec5c5b7791a24aa78978a4ca162286b482e71f984040316a",
+      "bytes": 56292,
+      "publicationDate": "2026-07-22",
+      "reportPeriod": "2026Q2与CY2026全年指引",
+      "claimNature": "官方电话会原文",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "alphabet-release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-alphabet-release.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f9cd10fa5a96da93f1b6622466b20ca131a4c0f8c64af76a232bf1f1f1fd89c4",
+      "bytes": 24928,
+      "publicationDate": "2026-07-22",
+      "reportPeriod": "2026Q2及H1",
+      "claimNature": "SEC原公告现金及业务表",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+      "key": "alphabet-h1",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "dd38115601744e9f32d4b56def506eb8823d823bd2b7649f6b1fbe1b0b5b7a90",
+      "bytes": 209429,
+      "name": "alphabet-h1",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-alphabet-h1.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/46bdf3f925a3e8e7-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源",
+      "documentDate": "2026-07-22",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30",
+      "path": "/tmp/ai-chain-p13-20261015/batch10-alphabet-h1.txt",
+      "publicationDate": "2026-07-22",
+      "reportPeriod": "截至2026-06-30；报告签署日",
+      "claimNature": "租赁附注；来源10月15日取回，本批复核"
+    },
+    {
+      "key": "amazon-q2",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Second-Quarter-Results/default.aspx?mode=light",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "56921623157287b108d131e8c1b89204dc6885dbc80f08c07bd437810abacd5e",
+      "bytes": 37338,
+      "publicationDate": "2026-07-30",
+      "reportPeriod": "2026Q2及H1",
+      "claimNature": "公司原公告现金/新增租赁",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "amazon-release-original",
+      "url": "https://ir.aboutamazon.com/files/doc_earnings/2026/q2/earnings-result/AMZN-Q2-2026-Earnings-Release.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-release-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ea73fa991786fdb5e6e8bcd980f94d1f3bc4ca84f2d138c77a7a99d6b961e3c4",
+      "bytes": 542687,
+      "publicationDate": "2026-07-30",
+      "reportPeriod": "2026Q2及H1；原PDF第6页",
+      "claimNature": "原始现金/租赁表",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+      "key": "amazon-h1",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "6b20efc799950519525c57dc043acf1e7ef3d7f2450ee6129005b1e4000a47eb",
+      "bytes": 199402,
+      "name": "amazon-h1",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-amazon-h1.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/3a0573943336a8eb-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源",
+      "documentDate": "2026-07-30",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30",
+      "path": "/tmp/ai-chain-p13-20261015/batch10-amazon-h1.txt",
+      "publicationDate": "2026-07-30",
+      "reportPeriod": "截至2026-06-30；报告签署日",
+      "claimNature": "季度原表；来源10月15日取回，本批复核"
+    },
+    {
+      "key": "amazon-call",
+      "url": "https://ir.aboutamazon.com/events/event-details/2026/Q2-2026-Amazoncom-Inc-Earnings-Conference-Call/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a3994c28150abb0fdd23925b388af4d6ffa72c05a5c9e271b39720361618e6d0",
+      "bytes": 6066,
+      "publicationDate": "2026-07-30",
+      "reportPeriod": "Q2电话会入口",
+      "claimNature": "官方音频/幻灯片链接；音频未转录，不作指引证据",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "amazon-slides-original",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q2/presentation/Webslides_Q226.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-slides-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "60a2b40afd1d966685fb35c9c7913c059a495ac7dc4590b82423138788d8f23c",
+      "bytes": 142692,
+      "publicationDate": "2026-07-30",
+      "reportPeriod": "2026Q2演示",
+      "claimNature": "集团指标，不含本批所需年度2200亿指引文字核验",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "meta-q2",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-meta-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a8a207c17b99dba48588c784c5e73292615bb1fb3f8b0ba46a87c14b5996563a",
+      "bytes": 20973,
+      "publicationDate": "2026-07-29",
+      "reportPeriod": "2026Q2及H1、全年展望",
+      "claimNature": "公司现金表和指引",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "meta-call-original",
+      "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/META-Q2-2026-Earnings-Call-Transcript.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-meta-call-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "e2afcb9b452656bea2706e1dedc190d31b3aafe5528af7f3c19de6ab347a34ec",
+      "bytes": 214956,
+      "publicationDate": "2026-07-29",
+      "reportPeriod": "2026Q2；PDF第5、9页",
+      "claimNature": "公司原电话会，含租赁本金的Capex口径",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "meta-h1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-meta-h1.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "519499d99f3b945da3f62657f14b0d83280f4be8f083dbbd5b2b1cb42b53cd28",
+      "bytes": 406488,
+      "publicationDate": "2026-07-29",
+      "reportPeriod": "截至2026-06-30；签署日，含7月期后租赁",
+      "claimNature": "SEC原报告；受限资金/承诺与当期实支分列",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "oracle-q1",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-oracle-q1.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "da8ab979db9372ff741e66b3e354ec897a907ed493b77273e71edc5069c2328f",
+      "bytes": 30171,
+      "publicationDate": "2026-09-10",
+      "reportPeriod": "FY2027Q1截至2026-08-31",
+      "claimNature": "公司原公告现金与非GAAP净资本现金支出",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "key": "oracle-release-original",
+      "url": "https://s23.q4cdn.com/440135859/files/content_files/1q27-pressrelease-September_FINAL.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-oracle-release-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "49cd67ba5ab0f0fd74da84d3fbe9c897d5bb8fbfcda5eb24934beeea8e203090",
+      "bytes": 263384,
+      "publicationDate": "2026-09-10",
+      "reportPeriod": "FY2027Q1；原PDF第9页、印刷5页",
+      "claimNature": "原现金桥接表",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    },
+    {
+      "name": "oracle-q1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 128573,
+      "sha256": "6a9a02062a8abc1eb3dc52c44fc9b1eed0901767992607ce0ae3cdbff50c7283",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-oracle-q1.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源",
+      "documentDate": "2026-09-11",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-08-31",
+      "key": "oracle-10q",
+      "path": "/tmp/ai-chain-p13-20261015/batch10-oracle-q1.txt",
+      "publicationDate": "2026-09-11",
+      "reportPeriod": "截至2026-08-31；报告签署日",
+      "claimNature": "原租赁附注及全年定性展望；来源10月15日取回"
+    },
+    {
+      "key": "oracle-financials",
+      "url": "https://investor.oracle.com/financials/",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-oracle-financials.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6f8c06360df8d9c5cdf3e9ca4c294a3d6b4a267811ef6158289adf262b46961b",
+      "bytes": 41266,
+      "publicationDate": null,
+      "reportPeriod": "10月16日读取；当前FY2027Q1",
+      "claimNature": "官方原PDF入口；旧quarterly路径为空壳",
+      "independence": "发行人一手；同公司公告/财报/电话会不计独立来源"
+    }
+  ],
+  "sourceDocumentCount": 18,
+  "attempts": [
+    {
+      "key": "msft-call",
+      "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-msft-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b45759502ca15a4225eb843f1a28755c23f4a82ad052f389c95bf26245035522",
+      "bytes": 58867,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "msft-ir",
+      "url": "https://www.microsoft.com/en-us/investor/default",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-msft-ir.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "453d39d514eb758748747a3649b15aefeb026c53ce194306d3f0f63c249935b3",
+      "bytes": 6496,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "meta-q2",
+      "url": "https://investor.atmeta.com/investor-news/press-release-details/2026/Meta-Reports-Second-Quarter-2026-Results/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-meta-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a8a207c17b99dba48588c784c5e73292615bb1fb3f8b0ba46a87c14b5996563a",
+      "bytes": 20973,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "alphabet-ir",
+      "url": "https://abc.xyz/investor/",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-alphabet-ir.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5abbce1a35e56a5a66df25efe59bc057baf9d260802990b98513017741255fe4",
+      "bytes": 2855,
+      "contentAssessment": "仅入口或检索线索，本批未作数字来源"
+    },
+    {
+      "key": "amazon-q2",
+      "url": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Second-Quarter-Results/default.aspx?mode=light",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "56921623157287b108d131e8c1b89204dc6885dbc80f08c07bd437810abacd5e",
+      "bytes": 37338,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "oracle-q1",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-oracle-q1.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "da8ab979db9372ff741e66b3e354ec897a907ed493b77273e71edc5069c2328f",
+      "bytes": 30171,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "alphabet-call",
+      "url": "https://abc.xyz/investor/events/event-details/2026/2026-Q2-Earnings-Call-2026-GgTAq7Is0z/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-alphabet-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "961914e66a3f9029ec5c5b7791a24aa78978a4ca162286b482e71f984040316a",
+      "bytes": 56292,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "alphabet-release",
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000066/googexhibit991q22026.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-alphabet-release.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f9cd10fa5a96da93f1b6622466b20ca131a4c0f8c64af76a232bf1f1f1fd89c4",
+      "bytes": 24928,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "meta-call-original",
+      "url": "https://s21.q4cdn.com/399680738/files/doc_financials/2026/q2/META-Q2-2026-Earnings-Call-Transcript.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-meta-call-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "e2afcb9b452656bea2706e1dedc190d31b3aafe5528af7f3c19de6ab347a34ec",
+      "bytes": 214956,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "amazon-ir",
+      "url": "https://ir.aboutamazon.com/",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-ir.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "7109b93eb08d278d077f7c248f25f486d923d549fc0728e5ab3be62612028812",
+      "bytes": 5469,
+      "contentAssessment": "仅入口或检索线索，本批未作数字来源"
+    },
+    {
+      "key": "oracle-quarterly",
+      "url": "https://investor.oracle.com/financial-reporting/quarterly-reports/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-oracle-quarterly.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b19f1e876ba6ad8d48e8cae4c1c305f4550a73133bf7aa25ee26aa1f3afe2256",
+      "bytes": 9032,
+      "contentAssessment": "旧路径返回导航与联系表单，无财务表；改用financials官方入口"
+    },
+    {
+      "key": "meta-h1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1326801/000162828026050705/meta-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-meta-h1.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "519499d99f3b945da3f62657f14b0d83280f4be8f083dbbd5b2b1cb42b53cd28",
+      "bytes": 406488,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "amazon-call",
+      "url": "https://ir.aboutamazon.com/events/event-details/2026/Q2-2026-Amazoncom-Inc-Earnings-Conference-Call/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-call.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a3994c28150abb0fdd23925b388af4d6ffa72c05a5c9e271b39720361618e6d0",
+      "bytes": 6066,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "amazon-release-original",
+      "url": "https://ir.aboutamazon.com/files/doc_earnings/2026/q2/earnings-result/AMZN-Q2-2026-Earnings-Release.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-release-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ea73fa991786fdb5e6e8bcd980f94d1f3bc4ca84f2d138c77a7a99d6b961e3c4",
+      "bytes": 542687,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "oracle-financials",
+      "url": "https://investor.oracle.com/financials/",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-oracle-financials.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6f8c06360df8d9c5cdf3e9ca4c294a3d6b4a267811ef6158289adf262b46961b",
+      "bytes": 41266,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "amazon-slides-original",
+      "url": "https://s2.q4cdn.com/299287126/files/doc_earnings/2026/q2/presentation/Webslides_Q226.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-slides-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "60a2b40afd1d966685fb35c9c7913c059a495ac7dc4590b82423138788d8f23c",
+      "bytes": 142692,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "key": "oracle-release-original",
+      "url": "https://s23.q4cdn.com/440135859/files/content_files/1q27-pressrelease-September_FINAL.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch29-oracle-release-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "49cd67ba5ab0f0fd74da84d3fbe9c897d5bb8fbfcda5eb24934beeea8e203090",
+      "bytes": 263384,
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "name": "msft-fy26",
+      "url": "https://www.sec.gov/Archives/edgar/data/789019/000119312526323660/msft-20260630.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 441054,
+      "sha256": "84b7657d4486a48916528bc2aa6a4ea656e2ed92fd833a2f39efb828e21d3ea4",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-msft-fy26.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-07-29",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30",
+      "key": "msft-fy26",
+      "path": "/tmp/ai-chain-p13-20261015/batch10-msft-fy26.txt",
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1018724/000101872426000026/amzn-20260630.htm",
+      "key": "amazon-h1",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "6b20efc799950519525c57dc043acf1e7ef3d7f2450ee6129005b1e4000a47eb",
+      "bytes": 199402,
+      "name": "amazon-h1",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-amazon-h1.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/3a0573943336a8eb-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-07-30",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30",
+      "path": "/tmp/ai-chain-p13-20261015/batch10-amazon-h1.txt",
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "name": "oracle-q1",
+      "url": "https://www.sec.gov/Archives/edgar/data/1341439/000119312526389274/orcl-20260831.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 128573,
+      "sha256": "6a9a02062a8abc1eb3dc52c44fc9b1eed0901767992607ce0ae3cdbff50c7283",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-oracle-q1.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-09-11",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-08-31",
+      "key": "oracle-10q",
+      "path": "/tmp/ai-chain-p13-20261015/batch10-oracle-q1.txt",
+      "contentAssessment": "采用；限制见metadata"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1652044/000165204426000071/goog-20260630.htm",
+      "key": "alphabet-h1",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader paced retry",
+      "status": "retrieved",
+      "httpStatus": 200,
+      "sha256": "dd38115601744e9f32d4b56def506eb8823d823bd2b7649f6b1fbe1b0b5b7a90",
+      "bytes": 209429,
+      "name": "alphabet-h1",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch10-alphabet-h1.txt",
+      "originalPath": "/tmp/ai-chain-p13-20261015/sources/46bdf3f925a3e8e7-retry.txt",
+      "contentReview": "已人工阅读本批相关表格/附注；不代表整份报告所有字段通过",
+      "independence": "发行人一手；同公司财报/公告不计独立来源",
+      "documentDate": "2026-07-22",
+      "documentDateBasis": "报告签署日（不等同精确SEC受理时点）",
+      "reportPeriodEnd": "2026-06-30",
+      "path": "/tmp/ai-chain-p13-20261015/batch10-alphabet-h1.txt",
+      "contentAssessment": "采用；限制见metadata"
+    }
+  ],
+  "raw": {
+    "msft": {
+      "unit": "百万美元，approx字段为公司舍入值",
+      "period": "FY2026Q4",
+      "reportedCapexApprox": 41000,
+      "cashPPEApprox": 35800,
+      "financeLeasesApprox": 5600,
+      "ocfApprox": 55400,
+      "azureGrowthPct": 43,
+      "capacityAddedGW": 1,
+      "cy26GuidanceApprox": 175000,
+      "fy27Q1GuidanceGreaterThan": 50000,
+      "buildingLifeBefore": 15,
+      "buildingLifeAfter": 25,
+      "fy26CashPPE": 115948,
+      "fy26NewFinanceROU": 24608,
+      "fy26NewOperatingROU": 4555,
+      "fy26LeasePrincipal": 3101,
+      "sources": [
+        "msft-call",
+        "msft-fy26"
+      ]
+    },
+    "alphabet": {
+      "unit": "百万美元",
+      "periods": [
+        "Q1 2026",
+        "Q2 2026"
+      ],
+      "cashPPE": [
+        35674,
+        44924
+      ],
+      "ocf": [
+        45790,
+        39069
+      ],
+      "reportedFCF": [
+        10116,
+        -5855
+      ],
+      "q2CloudRevenue": 24768,
+      "q2CloudRevenuePrior": 13624,
+      "cy26GuidancePrior": [
+        180000,
+        190000
+      ],
+      "cy26Guidance": [
+        195000,
+        205000
+      ],
+      "q2NewFinanceROU": 691,
+      "q2NewOperatingROU": 2664,
+      "q2FinanceLeaseCashPrincipal": 318,
+      "q2FinanceLeaseCashInterest": 18,
+      "q2NotCommencedLeasePrepayments": 201,
+      "uncommencedLeases": 85200,
+      "additionalShortTermCommitment": 5800,
+      "sources": [
+        "alphabet-call",
+        "alphabet-release",
+        "alphabet-h1"
+      ]
+    },
+    "amazon": {
+      "unit": "百万美元",
+      "periods": [
+        "Q2 2026",
+        "H1 2026"
+      ],
+      "cashPPEGross": [
+        54208,
+        98411
+      ],
+      "salesIncentiveProceeds": [
+        1132,
+        2101
+      ],
+      "newFinanceLeasePPENet": [
+        563,
+        2128
+      ],
+      "newOperatingLeaseAssets": [
+        7670,
+        13909
+      ],
+      "financeLeasePrincipal": [
+        395,
+        863
+      ],
+      "unpaidPPEChange": [
+        10700,
+        20620
+      ],
+      "q2AWS": 42232,
+      "guidancePrimaryVerified": null,
+      "secondaryHistoricalGuidance": 220000,
+      "sources": [
+        "amazon-q2",
+        "amazon-release-original",
+        "amazon-h1"
+      ]
+    },
+    "meta": {
+      "unit": "百万美元",
+      "periods": [
+        "Q2 2026",
+        "H1 2026"
+      ],
+      "cashPPE": [
+        30116,
+        49113
+      ],
+      "financeLeasePrincipal": [
+        962,
+        1805
+      ],
+      "ocf": [
+        31862,
+        64088
+      ],
+      "cy26GuidancePrior": [
+        125000,
+        145000
+      ],
+      "cy26Guidance": [
+        130000,
+        145000
+      ],
+      "uncommencedLeasesJun": 278990,
+      "newJulyUncommencedLeases": 68000,
+      "noncancelableCommitments": 349310,
+      "restrictedEscrow": 10800,
+      "sources": [
+        "meta-q2",
+        "meta-call-original",
+        "meta-h1"
+      ]
+    },
+    "oracle": {
+      "unit": "百万美元",
+      "period": "FY2027Q1",
+      "cashPPE": 28499,
+      "supplierFinancingNetRepayment": 830,
+      "financingCustomerPrepay": 11363,
+      "reportedNetOutlay": 17966,
+      "ocf": 23103,
+      "reportedFCF": -5396,
+      "newFinanceROU": 1539,
+      "newOperatingROU": 4903,
+      "financeLeaseCashUnsplit": 186,
+      "operatingLeaseCash": 950,
+      "uncommencedLeases": 288000,
+      "cloudInfrastructureRevenue": 7388,
+      "newCapacityMW": 850,
+      "annualNumericGuidance": null,
+      "annualDirection": "FY27高于FY26，10-Q定性展望",
+      "sources": [
+        "oracle-q1",
+        "oracle-release-original",
+        "oracle-10q"
+      ]
+    }
+  },
+  "calculations": {
+    "alphabet": {
+      "guidanceMidBefore": 185000.0,
+      "guidanceMidAfter": 200000.0,
+      "midChange": 15000,
+      "fcf": [
+        10116,
+        -5855
+      ],
+      "cloudGrowthPct": "81.80"
+    },
+    "amazon": {
+      "netCashPPE": [
+        53076,
+        96310
+      ]
+    },
+    "meta": {
+      "capexIncludingPrincipal": [
+        31078,
+        50918
+      ],
+      "guidanceMidBefore": 135000,
+      "guidanceMidAfter": 137500,
+      "midChange": 2500
+    },
+    "oracle": {
+      "netOutlay": 17966,
+      "fcf": -5396,
+      "ocfExcludingFinancingPrepay": 11740
+    }
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "constraints/C11-leading-edge-foundry.md": "151df94ba99325917189914777944df3a52a231733548b1e588d92fb2add11c5",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "50c169ccfa1eeedac0b9bb74a982a206586ab3dc1015655e67d7880feadb8fbc",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "2f69c9f2a558f75a59e33c0ff51ca2dbbe4c593c1b82adba00642b1c07b4e364",
+    "constraints/C48-gas-turbines.md": "ae285c79a2b58e414bbf229cb1c5d15fade4b4b789bddf7715f5ebce1bbda8be",
+    "constraints/C03-server-cpu.md": "d6bf0155f3acde9b23e62f84999fa38e196df178ccc373c78775e0dfa0febd12",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "a541ca3655a31fc7743cd0dc68af771ab00daf21d65a684b2739b6e7311c0f46",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "9d63536ac27a317a6780c727d4995a7172333e5eb4cf4faad9011b32ff9144d2",
+    "constraints/C12-cowos-soic.md": "53bdee959719edb44c034a7e82e33f75e5823b08922bd69b84013c5be64db39a",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "66e799ba2c8a9771e804b6d56bc482e72d028bd2b4bcd39c11cf279f5c6281bf",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "fe4d8db1d27cf836e2e60256d5e21f3ba9590514900fbaabaf4d0bdca5ecb8b6",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "f05295a46b3c6c25bb7a20cebd1608fe2dab369400fd4b0553455df48472f73a",
+    "constraints/C05-hbm.md": "e46c00c01ff6398e110505fbe8b2e5b54cd51ef5aab88960371489fcb3ca5db3",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "038597f25e7ddb76fba3ec35a426fe633676c4cc902f892cb731f323fef4dff2",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "15936282e6d4f00eddc3e2943ca4de06258e71899132b9ea06a397de8012a1ed",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "c27b59f45017b18546af1c1ab15b48cda3d89c94738a5f0208b2f3398bc42b24",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "eb9fc3e48ea1fa1541b6d269b79ec7a00ddff05852b2398e19097df5e8c12b5b",
+    "constraints/C01-gpu-cuda.md": "c526f8600e163545255552fb8694f7b16935404c1789ef61a8ab1b4a34fd215e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "d009cdc567d7747ac4f32115c5cc529943370ff858c1bb2096fff5963bd587a3",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "companies/TLN.md": "d3cd827b6c4b4981ed7ff6bbff180d49ff1f31034bafe422e356af55dcfc8458",
+    "companies/ASML.md": "f601b15c7e35a9877c97ae925a26f8b3592d53266ca1c4c3713648ce52f2e779",
+    "companies/6920-T.md": "aa9ab0aeec19aa2a4eee668e381a84540c4227cb1cd3c764b1182c1b69cdf751",
+    "companies/6146-T.md": "8cccc9728a0edcc7e4a0b78446df325de5149d61c81ec25fd465a163785c22ce",
+    "companies/SNPS.md": "71a6d660a67674acd704baa246f91839f2bd0589f255d1fe347dc16559e5571f",
+    "companies/CDNS.md": "eb486e5c1baadb0842ddf49a58b4489eecd9617035ec0a8ead68c96d3a8378de",
+    "companies/MRVL.md": "edd40a8ed019641737225f790a110347a38d88391c652c06ec0355fe83a465ee",
+    "companies/APLD.md": "e279f1576b4dd9812ec5e8d99541538ff16483c8358608bd0f12e2461666aeb8",
+    "companies/ONTO.md": "96ae2c78edf690f147756f1d8ac58536c3cbcf64274a29e44b5a9e24e0c9e608",
+    "companies/600089-SS.md": "ff5079d4606e9e41c18cca8b3870284273f80ee0862964d977dda08139a15f33",
+    "companies/CAMT.md": "31e130ca3f893a919c88d5143a663d52656469867bb7e494248e6949580c08f5",
+    "companies/298040-KS.md": "416c93b1f08ec10d998c87d32ac940ad438ca5da1dcd1f62c20a3ff2804f3d1b",
+    "companies/267260-KS.md": "d16b9a960d218b544238bde5f3ead1617cfc7f8f2e79a950b26a196f9a8df004",
+    "companies/NRG.md": "144b546e2b7e7b53f131731065c67ad24ab6350192fe1b7eae065175bd208e0d",
+    "companies/AVGO.md": "eaee44244ab8964d88c33f878d17910530783d8af537b9230b9e0143843df06c",
+    "companies/CEG.md": "11d2e74fbd3a9a910555207107d607904aaea84763a248322e4b369940dbfede",
+    "companies/3661-TW.md": "82ca2804c4450d1fa20687aadc2ff1b8976f18a669689fcb8d1799200f8466cc",
+    "companies/WULF.md": "10b8c0e721f032c67add4c538c0ddb8c8b64b0f2bcc449a27f2c232f0675007a",
+    "companies/VST.md": "b3be74b8162dcf2106cce6f08195fb79e85b487813a4e30719ba114dd5fb1468",
+    "companies/3443-TW.md": "5c087a119c120a6831c9d0a2d3f51b85bce66774590e1c55b8213267ff3118f0",
+    "companies/BESI-AS.md": "18ee672ae0eb4690ca2ea57951dbb84e6163ec1476f59701baec97ce3205daf0",
+    "companies/2330-TW.md": "7c146952252600bc853322266806f7ae7232091db5511c6f9e944b5b67c69c71"
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch29-amazon-cash-page6.png",
+      "sha256": "4a2428e9a390f1743782b6066e93cf87676349bd64347be5164e830d053aef08",
+      "visuallyReviewed": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch29-meta-capex-page5.png",
+      "sha256": "7a310615f697b8449185266756c5980a8a8b251bb6cd6d625261586814878dbc",
+      "visuallyReviewed": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch29-meta-guidance-page9.png",
+      "sha256": "24b212dc4c884d151913aac0d3d62e838f7db59fa0662c39c3e1926f361249ab",
+      "visuallyReviewed": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch29-oracle-outlay-page9.png",
+      "sha256": "9fcf87c2ccf487370ba9de19c6609791fa1e33a7ea9dc530d2dfd063edf3a6c3",
+      "visuallyReviewed": true
+    }
+  ],
+  "counts": {
+    "有读数": 48,
+    "部分读数": 211,
+    "本周未取": 45,
+    "季度待发布": 3
+  },
+  "summary": "第二十九批补五家云厂商资本开支、年度指引和租赁原文；6行应取人工复核回写。累计178行（应取167、主动补核11），234项应取仍67项待审；当前48有读数/211部分/45未取/3待发布。",
+  "manualReview": {
+    "total": 178,
+    "due": 167,
+    "extra": 11,
+    "pending": 67
+  },
+  "futureRechecksActualComplete": false
+}

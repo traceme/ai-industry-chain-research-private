@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-19",
+  "passed": 32,
+  "checks": [
+    "fy25 verified original PDF",
+    "q2 verified original PDF",
+    "fresh Jina matches verified half text",
+    "revenue annual and half amount columns",
+    "cost annual and half amount columns",
+    "grossProfit annual and half amount columns",
+    "marketing annual and half amount columns",
+    "admin annual and half amount columns",
+    "rd annual and half amount columns",
+    "ebit annual and half amount columns",
+    "TTM full operating cost bridge",
+    "old credit gain already outside TTM",
+    "cash tax reconciliation",
+    "nine working capital rows support1466.784",
+    "inventory and procurement consume6212.475",
+    "customer funding does not fully cover those uses",
+    "reported OCF5223.546",
+    "supplier financing1993.199",
+    "ROU addition50.310 and depreciation47.986",
+    "all depreciation includes ROU",
+    "net fixed/intangible/ROU investment795.117",
+    "historical funding distorts net investment",
+    "historical cash after cash capex and newROU4023.346",
+    "deposit net74.432 remains separate",
+    "static zero contract support OCF minus652.289",
+    "latest quarterly expenses1317.671",
+    "working EBIT7929.316",
+    "TTM source agrees original model",
+    "cash identity and extra funding",
+    "funding cost enters once at first year",
+    "terminal budget not erased by stress",
+    "unknown fair value retained"
+  ],
+  "sources": {
+    "fy25": {
+      "url": "https://www.guc-asic.com/upload/2026_01_29/8_20260129161502ryd2n2II41.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-fy25-fs.pdf",
+      "sha256": "2105370bb75e6d8cdbe0d844924682e4ed28cd56638a52316b40601672277521",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-fy25-fs-layout.txt",
+      "textSha256": "9b167ecb9128a266117fcd018773389d1dbf7e56a14d4c4d9fd4358e2de55b61",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源"
+    },
+    "q2": {
+      "url": "https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-q2-fs.pdf",
+      "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5",
+      "textPath": "/tmp/ai-chain-p13-20261015/guc-q2-fs-layout.txt",
+      "textSha256": "e43185d0c851183265ad9d13217db0b8a5ce6489ba1378259c36fda035e52a1d",
+      "originalAccess": "2026-10-15",
+      "reviewDate": "2026-10-16",
+      "claim": "实绩；同发行人各期不计独立来源",
+      "downloadReverified": {
+        "path": "/tmp/ai-chain-p13-20261015/batch56-h1.pdf",
+        "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5"
+      }
+    },
+    "freshReader": {
+      "path": "/tmp/ai-chain-p14-guc-normalization/half-jina.txt",
+      "url": "https://r.jina.ai/https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "sha256": "fd865e3fa5607ae76c27bc58a28271c9ed08c010b41f0b7e8c0fb72a12285d9f",
+      "accessDate": "2026-10-19"
+    }
+  },
+  "sourcePdfPagesViewed": {
+    "half": [
+      5,
+      7,
+      14,
+      21
+    ],
+    "annual": [
+      8
+    ]
+  },
+  "currentOfficialPdfOpened": true,
+  "currentJinaMatchesArchive": true,
+  "freshBinaryDownload": false,
+  "newReportingPeriod": false,
+  "newMarketQuote": false
+}

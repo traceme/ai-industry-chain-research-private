@@ -1,0 +1,1023 @@
+{
+  "passed": true,
+  "checks": [
+    {
+      "name": "preserved AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "preserved signals/_scan-list.md",
+      "passed": true
+    },
+    {
+      "name": "preserved signals/_funding-quality.md",
+      "passed": true
+    },
+    {
+      "name": "preserved signals/_delivery-ledger.md",
+      "passed": true
+    },
+    {
+      "name": "preserved signals/_regional-power.md",
+      "passed": true
+    },
+    {
+      "name": "preserved signals/2026-10-15-scan-a.md",
+      "passed": true
+    },
+    {
+      "name": "preserved signals/2026-10-15-scan-b.md",
+      "passed": true
+    },
+    {
+      "name": "preserved tasks/results/p13-scan-inventory.json",
+      "passed": true
+    },
+    {
+      "name": "preserved tasks/results/p13-source-progress.json",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C11-leading-edge-foundry.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C34-optical-dsp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C31-laser-chips-inp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C60-chillers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C68-eda.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C03-server-cpu.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C22-photoresist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C46-bmc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C49-power-transformers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C33-cpo.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C08-memory-interface-chips.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C28-euv-supply-chain-parts.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C40-high-end-ccl.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C17-euv-mask-inspection.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C12-cowos-soic.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C65-power-ready-campuses.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C43-rack-power-800v.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C13-abf-substrate.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C36-aec-retimer.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C45-mlcc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C77-planetary-roller-screw.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C07-nand-essd.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C37-connectors-copper-cable.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C09-hbm-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C32-silicon-photonics-tfln.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C57-liquid-cooling.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C10-hbm-materials.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C50-goes-steel.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C69-processor-interface-ip.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C56-china-power-equipment-export.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C83-nearline-hdd.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C63-electrical-contractors.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C24-abf-resin.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C20-advanced-packaging-equipment.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C05-hbm.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C21-silicon-wafers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C02-custom-asic.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C25-t-glass.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C19-semiconductor-test.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C61-diesel-generators.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C29-cmp-consumables.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C30-optical-transceivers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C18-deposition-etch.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C26-ccl-resin-fillers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C06-dram-cycle.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C55-hvdc.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C54-power-cable-copper.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C82-mass-flow-controller.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C52-power-availability-ipp.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C01-gpu-cuda.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C39-high-end-pcb.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C44-power-semis.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C16-euv-lithography.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C64-dc-reit.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C58-ups-bbu.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C53-nuclear-fuel.md",
+      "passed": true
+    },
+    {
+      "name": "source hash asml-shares",
+      "passed": true
+    },
+    {
+      "name": "source hash asml-rights",
+      "passed": true
+    },
+    {
+      "name": "source hash besi-shares",
+      "passed": true
+    },
+    {
+      "name": "source hash besiy-citi",
+      "passed": true
+    },
+    {
+      "name": "source hash disco-stock",
+      "passed": true
+    },
+    {
+      "name": "source hash dscsy-citi",
+      "passed": true
+    },
+    {
+      "name": "source hash lasertec-stock",
+      "passed": true
+    },
+    {
+      "name": "source hash lsrcy-db",
+      "passed": true
+    },
+    {
+      "name": "source hash hs-dart",
+      "passed": true
+    },
+    {
+      "name": "source hash hd-dart",
+      "passed": true
+    },
+    {
+      "name": "source hash guc-stock",
+      "passed": true
+    },
+    {
+      "name": "source hash tsm-faq",
+      "passed": true
+    },
+    {
+      "name": "source hash tsm-ads",
+      "passed": true
+    },
+    {
+      "name": "source hash apld-q1",
+      "passed": true
+    },
+    {
+      "name": "source hash avgo-q3",
+      "passed": true
+    },
+    {
+      "name": "source hash camt-20f",
+      "passed": true
+    },
+    {
+      "name": "source hash cdns-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash ceg-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash mrvl-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash nrg-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash onto-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash snps-q3",
+      "passed": true
+    },
+    {
+      "name": "source hash tln-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash vst-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash wulf-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash tbea-stock",
+      "passed": true
+    },
+    {
+      "name": "source hash alchip-citi",
+      "passed": true
+    },
+    {
+      "name": "source hash alchip-citi-pdf",
+      "passed": true
+    },
+    {
+      "name": "source hash twse-isin",
+      "passed": true
+    },
+    {
+      "name": "source hash alchip-h1",
+      "passed": true
+    },
+    {
+      "name": "source hash tbea-h1",
+      "passed": true
+    },
+    {
+      "name": "exact company scope",
+      "passed": true
+    },
+    {
+      "name": "2330-TW source accepted twse-isin",
+      "passed": true
+    },
+    {
+      "name": "2330-TW proof TW0002330008",
+      "passed": true
+    },
+    {
+      "name": "2330-TW proof 2330　台積電",
+      "passed": true
+    },
+    {
+      "name": "2330-TW source accepted tsm-faq",
+      "passed": true
+    },
+    {
+      "name": "2330-TW proof under TWSE code \"2330\"",
+      "passed": true
+    },
+    {
+      "name": "2330-TW proof ticker symbol \"TSM\"",
+      "passed": true
+    },
+    {
+      "name": "2330-TW source accepted tsm-ads",
+      "passed": true
+    },
+    {
+      "name": "2330-TW proof Each ADS represents ownership of five common shares",
+      "passed": true
+    },
+    {
+      "name": "2330-TW other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "2330-TW identity only",
+      "passed": true
+    },
+    {
+      "name": "2330-TW ratio arithmetic",
+      "passed": true
+    },
+    {
+      "name": "267260-KS source accepted hd-dart",
+      "passed": true
+    },
+    {
+      "name": "267260-KS proof HD HYUNDAI ELECTRIC CO.,LTD",
+      "passed": true
+    },
+    {
+      "name": "267260-KS proof 267260",
+      "passed": true
+    },
+    {
+      "name": "267260-KS proof KOSPI Market",
+      "passed": true
+    },
+    {
+      "name": "267260-KS other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "267260-KS identity only",
+      "passed": true
+    },
+    {
+      "name": "298040-KS source accepted hs-dart",
+      "passed": true
+    },
+    {
+      "name": "298040-KS proof Hyosung Heavy Industries Corporation",
+      "passed": true
+    },
+    {
+      "name": "298040-KS proof 298040",
+      "passed": true
+    },
+    {
+      "name": "298040-KS proof KOSPI Market",
+      "passed": true
+    },
+    {
+      "name": "298040-KS other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "298040-KS identity only",
+      "passed": true
+    },
+    {
+      "name": "3443-TW source accepted twse-isin",
+      "passed": true
+    },
+    {
+      "name": "3443-TW proof 3443　創意",
+      "passed": true
+    },
+    {
+      "name": "3443-TW proof TW0003443008",
+      "passed": true
+    },
+    {
+      "name": "3443-TW other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "3443-TW identity only",
+      "passed": true
+    },
+    {
+      "name": "3661-TW source accepted twse-isin",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof 3661　世芯-KY",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof KYG022421088",
+      "passed": true
+    },
+    {
+      "name": "3661-TW source accepted alchip-citi",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof ALCHP LX",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof 013741202",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof US0137412021",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof GDR - Reg S",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof Listing Exchange: LUX",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof Ratio (ORD:DR): 1:1",
+      "passed": true
+    },
+    {
+      "name": "3661-TW source accepted alchip-h1",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof Each GDR represents one ordinary share",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof 11,294.4 thousand units",
+      "passed": true
+    },
+    {
+      "name": "3661-TW proof 5.6 thousand shares",
+      "passed": true
+    },
+    {
+      "name": "3661-TW other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "3661-TW identity only",
+      "passed": true
+    },
+    {
+      "name": "3661-TW ratio arithmetic",
+      "passed": true
+    },
+    {
+      "name": "600089-SS source accepted tbea-stock",
+      "passed": true
+    },
+    {
+      "name": "600089-SS proof 特变电工 600089",
+      "passed": true
+    },
+    {
+      "name": "600089-SS source accepted tbea-h1",
+      "passed": true
+    },
+    {
+      "name": "600089-SS proof A股 上海证券交易所 特变电工 600089",
+      "passed": true
+    },
+    {
+      "name": "600089-SS other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "600089-SS identity only",
+      "passed": true
+    },
+    {
+      "name": "6146-T source accepted disco-stock",
+      "passed": true
+    },
+    {
+      "name": "6146-T proof Shares Exchange Listings | Tokyo Stock Exchange, Prime Market",
+      "passed": true
+    },
+    {
+      "name": "6146-T proof Securities Identification Code | 6146",
+      "passed": true
+    },
+    {
+      "name": "6146-T source accepted dscsy-citi",
+      "passed": true
+    },
+    {
+      "name": "6146-T proof Ticker Symbol | DSCSY",
+      "passed": true
+    },
+    {
+      "name": "6146-T proof Security Type | ADR",
+      "passed": true
+    },
+    {
+      "name": "6146-T proof Listing Exchange | OTC",
+      "passed": true
+    },
+    {
+      "name": "6146-T proof Ratio (ORD:DR) | 1 :10",
+      "passed": true
+    },
+    {
+      "name": "6146-T other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "6146-T identity only",
+      "passed": true
+    },
+    {
+      "name": "6146-T ratio arithmetic",
+      "passed": true
+    },
+    {
+      "name": "6920-T source accepted lasertec-stock",
+      "passed": true
+    },
+    {
+      "name": "6920-T proof 東京証券取引所プライム市場",
+      "passed": true
+    },
+    {
+      "name": "6920-T proof 6920",
+      "passed": true
+    },
+    {
+      "name": "6920-T source accepted lsrcy-db",
+      "passed": true
+    },
+    {
+      "name": "6920-T proof DR symbol:LSRCY",
+      "passed": true
+    },
+    {
+      "name": "6920-T proof Program type:ADR - Unsponsored",
+      "passed": true
+    },
+    {
+      "name": "6920-T proof Ratio (ORD:DR)1:5",
+      "passed": true
+    },
+    {
+      "name": "6920-T proof Exchange OTC",
+      "passed": true
+    },
+    {
+      "name": "6920-T proof CUSIP 51809L109",
+      "passed": true
+    },
+    {
+      "name": "6920-T other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "6920-T identity only",
+      "passed": true
+    },
+    {
+      "name": "6920-T ratio arithmetic",
+      "passed": true
+    },
+    {
+      "name": "APLD source accepted apld-q1",
+      "passed": true
+    },
+    {
+      "name": "APLD proof Common stock, par value $0.001 per share APLD Nasdaq Global Select Market",
+      "passed": true
+    },
+    {
+      "name": "APLD other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "APLD identity only",
+      "passed": true
+    },
+    {
+      "name": "ASML source accepted asml-rights",
+      "passed": true
+    },
+    {
+      "name": "ASML proof Ordinary Shares ASML The Nasdaq Stock Market LLC",
+      "passed": true
+    },
+    {
+      "name": "ASML proof registered ASML Nasdaq shares",
+      "passed": true
+    },
+    {
+      "name": "ASML proof registered ASML Euronext Amsterdam shares",
+      "passed": true
+    },
+    {
+      "name": "ASML proof New York Transfer Agent",
+      "passed": true
+    },
+    {
+      "name": "ASML other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "ASML identity only",
+      "passed": true
+    },
+    {
+      "name": "AVGO source accepted avgo-q3",
+      "passed": true
+    },
+    {
+      "name": "AVGO proof Common Stock, $0.001 par value AVGO The NASDAQ Global Select Market",
+      "passed": true
+    },
+    {
+      "name": "AVGO other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "AVGO identity only",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS source accepted besi-shares",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS proof ordinary shares are listed on Euronext Amsterdam",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS proof BESIY",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS source accepted besiy-citi",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS proof Security Type | NYRS",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS proof Ticker Symbol | BESIY",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS proof Listing Exchange | OTC",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS proof Ratio (ORD:DR) | 1 :1",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS proof 073320103 (Active)",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS identity only",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS ratio arithmetic",
+      "passed": true
+    },
+    {
+      "name": "CAMT source accepted camt-20f",
+      "passed": true
+    },
+    {
+      "name": "CAMT proof The Company’s ordinary shares are traded on the Nasdaq Global Market and on TASE under the symbol “CAMT”",
+      "passed": true
+    },
+    {
+      "name": "CAMT proof NIS 0.01 nominal (par) value per share",
+      "passed": true
+    },
+    {
+      "name": "CAMT other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "CAMT identity only",
+      "passed": true
+    },
+    {
+      "name": "CDNS source accepted cdns-q2",
+      "passed": true
+    },
+    {
+      "name": "CDNS proof Common Stock, $0.01 par value per share CDNS Nasdaq Global Select Market",
+      "passed": true
+    },
+    {
+      "name": "CDNS other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "CDNS identity only",
+      "passed": true
+    },
+    {
+      "name": "CEG source accepted ceg-q2",
+      "passed": true
+    },
+    {
+      "name": "CEG proof Common Stock, without par value CEG The Nasdaq Stock Market LLC",
+      "passed": true
+    },
+    {
+      "name": "CEG other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "CEG identity only",
+      "passed": true
+    },
+    {
+      "name": "MRVL source accepted mrvl-q2",
+      "passed": true
+    },
+    {
+      "name": "MRVL proof Common Stock, par value $0.002 per share MRVL The Nasdaq Global Select Market",
+      "passed": true
+    },
+    {
+      "name": "MRVL other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "MRVL identity only",
+      "passed": true
+    },
+    {
+      "name": "NRG source accepted nrg-q2",
+      "passed": true
+    },
+    {
+      "name": "NRG proof Common Stock, par value $0.01 NRG New York Stock Exchange",
+      "passed": true
+    },
+    {
+      "name": "NRG proof NYSE Texas",
+      "passed": true
+    },
+    {
+      "name": "NRG other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "NRG identity only",
+      "passed": true
+    },
+    {
+      "name": "ONTO source accepted onto-q2",
+      "passed": true
+    },
+    {
+      "name": "ONTO proof Common Stock, $0.001 par value per share ONTO New York Stock Exchange(NYSE)",
+      "passed": true
+    },
+    {
+      "name": "ONTO other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "ONTO identity only",
+      "passed": true
+    },
+    {
+      "name": "SNPS source accepted snps-q3",
+      "passed": true
+    },
+    {
+      "name": "SNPS proof Common Stock",
+      "passed": true
+    },
+    {
+      "name": "SNPS proof SNPS Nasdaq Global Select Market",
+      "passed": true
+    },
+    {
+      "name": "SNPS other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "SNPS identity only",
+      "passed": true
+    },
+    {
+      "name": "TLN source accepted tln-q2",
+      "passed": true
+    },
+    {
+      "name": "TLN proof Common stock, par value $0.001 per share TLN The Nasdaq Global Select Market",
+      "passed": true
+    },
+    {
+      "name": "TLN other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "TLN identity only",
+      "passed": true
+    },
+    {
+      "name": "VST source accepted vst-q2",
+      "passed": true
+    },
+    {
+      "name": "VST proof Common stock, par value $0.01 per share VST New York Stock Exchange",
+      "passed": true
+    },
+    {
+      "name": "VST proof NYSE Texas",
+      "passed": true
+    },
+    {
+      "name": "VST other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "VST identity only",
+      "passed": true
+    },
+    {
+      "name": "WULF source accepted wulf-q2",
+      "passed": true
+    },
+    {
+      "name": "WULF proof Common Stock, $0.001 par value per share WULF The Nasdaq Capital Market",
+      "passed": true
+    },
+    {
+      "name": "WULF other content including admission preserved",
+      "passed": true
+    },
+    {
+      "name": "WULF identity only",
+      "passed": true
+    },
+    {
+      "name": "ratios",
+      "passed": true
+    },
+    {
+      "name": "no overall completion",
+      "passed": true
+    },
+    {
+      "name": "audit partial",
+      "passed": true
+    },
+    {
+      "name": "BESI-AS unresolved difference",
+      "passed": true
+    },
+    {
+      "name": "3661-TW unresolved difference",
+      "passed": true
+    }
+  ],
+  "checkCount": 254,
+  "scope": "Source identities, original body/admission preservation, five ratios; not financial valuation acceptance"
+}

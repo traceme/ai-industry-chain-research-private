@@ -1,0 +1,124 @@
+{
+  "date": "2026-10-16",
+  "scope": "APLD/Polaris Forge 2项目账户、合同现金顺位与母公司循环授信；不替代全部园区估值",
+  "sources": {
+    "indenture": {
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-26-009538/0001493152-26-009538.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch86-apld-indent.pdf",
+      "sha256": "d1d4c8354c256a6cf69d3e5205f52ac2b3270d363b135d9ff9f13c930f8e46f4",
+      "publicationDate": "2026-03-10",
+      "accessDate": "2026-10-16",
+      "method": "官方原PDF直取，PyMuPDF取文及关键页目视",
+      "independence": "发行人一手；契约和季报同源，不算客户独立验证",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch86-apld-indent-direct.txt",
+      "textSha256": "046e48469a86df24661eb4e252dbcd51119f642e45c5fce6a1e9655fd05c6167",
+      "pages": 138,
+      "visualPages": [
+        2,
+        68,
+        82,
+        83
+      ],
+      "sections": [
+        "8-K Item 1.01",
+        "1.01 definitions",
+        "4.05",
+        "4.22",
+        "4.23",
+        "14.01"
+      ]
+    },
+    "quarter": {
+      "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch86-apld-q1.txt",
+      "sha256": "06c70fcb7fe9274960e0b7c981d5401b9e4cc19c6687f6a73b55e8087582b938",
+      "publicationDate": "2026-10-07",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina重新取得官方10-Q正文",
+      "independence": "发行人一手；契约和季报同源，不算客户独立验证",
+      "periodEnd": "2026-08-31"
+    }
+  },
+  "sourceImages": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch86-indent-page2.png",
+      "sha256": "e95cb7b15ceee753291f60458ac6eabcbe580de994389ce5b7b71d58b50e3d79",
+      "visuallyInspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch86-indent-page68.png",
+      "sha256": "4c6a73dced759b563ae876cd091fa083751745a22fe311d33bff9655312ed9a9",
+      "visuallyInspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch86-indent-page82.png",
+      "sha256": "966c5608650590ce658c0a1d55ead93d9f55c18b0e8ac3e64a3376305713ab0b",
+      "visuallyInspected": true
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch86-indent-page83.png",
+      "sha256": "5ef391cfb89607cdc8af6103c87b531805874abaf35ab4a040a5e4341a1a0113",
+      "visuallyInspected": true
+    }
+  ],
+  "project": {
+    "name": "Polaris Forge 2",
+    "issuer": "APLD ComputeCo 2 LLC",
+    "projects": [
+      "FAR-01",
+      "FAR-02"
+    ],
+    "tenantNamedByIssuer": "Oracle",
+    "criticalITMW": 200,
+    "issueDate": "2026-03-10",
+    "originalPrincipalUSDm": 2150,
+    "issuePricePercent": 98,
+    "issueProceedsBeforeFeesUSDm": 2107,
+    "debtServiceReserveInitialUSDm": 148,
+    "constructionInterestInitialUSDm": 121,
+    "proceedsAfterTwoInitialAccountsBeforeFeesUSDm": 1838,
+    "remainingConstructionCashUSDm": null,
+    "principalAt20260831USDm": 2150,
+    "escrowConditionSatisfiedDate": "2026-06-18",
+    "releaseCertificateDelivered": true,
+    "allCashUnrestricted": false,
+    "actualRentReceivedVerified": false,
+    "parentCompletionGuarantee": true
+  },
+  "waterfall": {
+    "order": [
+      "项目运营费用（契约定义含资本支出）",
+      "约定还本、利息及相关费用，补足必要偿债储备",
+      "契约未禁止的其他用途"
+    ],
+    "powerPassThroughException": true,
+    "terminationFeesUse": "专用账户用于租约终止费强制赎回",
+    "distribution30PercentIsOnlyOneException": true,
+    "contractNOINotGroupNOI": true,
+    "currentAccountBalancesVerified": false
+  },
+  "revolver": {
+    "asOf": "2026-08-31",
+    "committedUSDm": 430,
+    "drawnUSDm": 82.39,
+    "lettersOfCreditApproxUSDm": 241,
+    "nominalUnallocatedApproxUSDm": 106.6,
+    "uncommittedAccordionUSDm": 120,
+    "actualImmediatelyDrawableVerified": false
+  },
+  "valuationChanged": false,
+  "coreComplete": false,
+  "companyComplete": false,
+  "closedFields": [
+    "PF2发行人原文具名租户",
+    "PF2原债契约收入用途及分配例外",
+    "6月18日满足托管释放条件并递交释放指令",
+    "八月末循环授信已借款及信用证占用"
+  ],
+  "remaining": [
+    "PF2及其他园区实际租金/装修回款",
+    "全部项目剩余工程付款及实际账户余额",
+    "其他项目债条款及项目优先资本当前请求权",
+    "正常化现金流、完整EV、业务纯度及完整流动性"
+  ]
+}

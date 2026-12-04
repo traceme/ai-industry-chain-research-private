@@ -1,0 +1,160 @@
+{
+  "date": "2026-10-16",
+  "sources": [
+    {
+      "url": "https://mayafiles.tase.co.il/rpdf/1766001-1767000/P1766498-00.pdf",
+      "reportPage": "https://maya.tase.co.il/reports/details/1766498",
+      "title": "Priortech interim report June 30 2026 — Camtek Other Financial Information",
+      "reportPeriod": "2026-06-30",
+      "boardReportSigned": "2026-08-26",
+      "publicationDate": "2026-08-27",
+      "publicationDateBasis": "Globes public index links to MAYA report 1766498; PDF metadata modified August 27, board report signed August 26",
+      "publicationIndexURL": "https://www.globes.co.il/portal/instrument.aspx?instrumentid=688&mode=company",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch106-priortech-h1.pdf",
+      "sha256": "728b292c86846db417091fceeaf9e267c6ad77e74b9975566e41cfc27e5fd794",
+      "pages": 42,
+      "relevantPDFPages": [
+        35,
+        36,
+        37,
+        38
+      ],
+      "sourceNature": "主要股东法定披露所附Camtek会计调节；非独立经营或客户验证",
+      "visualReview": {
+        "pages": [
+          35,
+          36,
+          37,
+          38
+        ],
+        "verified": true
+      },
+      "textPath": "/tmp/ai-chain-p13-20261015/batch106-priortech-h1.txt",
+      "textSha256": "0414e3c7db5600c0477c2f35aa2b373c0936b935d676906f13faf631542b4d7e"
+    }
+  ],
+  "sourceDiscovery": {
+    "issuerIR": "https://priortech.com/?page_id=211",
+    "issuerIRLinksToMayaCompany": 328,
+    "globesIndexLinksToReport": 1766498,
+    "readerReportPageBody": "Title: דף הבית - מאיה – מערכת אינטרנט להודעות | הבורסה לניירות ערך\n\nURL Source: https://maya.tase.co.il/reports/details/1766498\n\nPublished Time: Mon, 05 Oct 2026 15:06:13 GMT\n\nWarning: This page maybe not yet fully loaded, consider explicitly specify a timeout.\n\nMarkdown Content:\n\n",
+    "directPDFDownloaded": true,
+    "webOpenUnavailable": true,
+    "thirdPartyFullTextUsedAsEvidence": false
+  },
+  "oldNoteConversion": {
+    "originalIssueYear": 2021,
+    "originalMaturityYear": 2026,
+    "sourcePDFPage": 38,
+    "remainingBalanceConvertedDuring": "Q1 2026",
+    "specificShareCountDisclosed": false,
+    "dailyConversionDatesDisclosed": false,
+    "Q1OutstandingShareConflictResolved": false,
+    "scope": "确认本报告对剩余旧转债全额转股的记载；不解决Q1同表560,000股冲突"
+  },
+  "accountingBridge": {
+    "unit": "USD million",
+    "columns": [
+      "field",
+      "period",
+      "USGAAP",
+      "IFRSAdjustment",
+      "IFRS"
+    ],
+    "rows": [
+      [
+        "convertibleNotes",
+        "2026-06-30",
+        "488.497",
+        "-90.236",
+        "398.261"
+      ],
+      [
+        "totalLiabilities",
+        "2026-06-30",
+        "628.889",
+        "-83.468",
+        "545.421"
+      ],
+      [
+        "totalEquity",
+        "2026-06-30",
+        "710.163",
+        "83.468",
+        "793.631"
+      ],
+      [
+        "revenue",
+        "H1 2026",
+        "254.902",
+        "0",
+        "254.902"
+      ],
+      [
+        "operatingIncome",
+        "H1 2026",
+        "54.493",
+        "-1.456",
+        "53.037"
+      ],
+      [
+        "financialIncomeNet",
+        "H1 2026",
+        "15.126",
+        "-9.063",
+        "6.063"
+      ],
+      [
+        "netIncome",
+        "H1 2026",
+        "54.950",
+        "-9.839",
+        "45.111"
+      ],
+      [
+        "netIncome",
+        "Q2 2026",
+        "23.305",
+        "-5.834",
+        "17.471"
+      ]
+    ],
+    "equationChecksPassed": true,
+    "doesNotMeasureCashPayment": true
+  },
+  "interestExpense": {
+    "unit": "USD million",
+    "sourcePDFPage": 38,
+    "H1": {
+      "USGAAP": "1.4",
+      "IFRS": "10.4"
+    },
+    "Q2": {
+      "USGAAP": "0.69",
+      "IFRS": "5.3"
+    },
+    "rounding": "source approximate precision",
+    "cashInterestPaidVerified": false,
+    "reason": "IFRS separately recognizes equity conversion option; US GAAP discount attributable solely to issuance costs per note"
+  },
+  "remainingGaps": [
+    "2026 H1 complete Camtek cash flow statement and expenditure/interest/tax/lease detail",
+    "Q1 issued minus treasury versus stated outstanding share difference 560,000",
+    "2026 H1 full equity quantity bridge",
+    "OCF and SBC historical version differences",
+    "complete normalized FCFF and EV pairing",
+    "C20 product customer acceptance and cash contribution"
+  ],
+  "boundaries": [
+    "Pages 35–38 comprise Camtek cover, balance sheet, income statement and adjustment explanation; no Camtek cash flow or share quantity movement table in this appendix",
+    "Priortech cash flow statements are not Camtek statements",
+    "382.5 million debt component described in issuance accounting is not June 30 balance of 398.261 million",
+    "IFRS debt book value cannot replace US GAAP debt in old EV to imply economic debt reduction",
+    "Right of use asset 9.968 is not lease liability",
+    "No company or core full acceptance; scan and watchlist unchanged"
+  ],
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

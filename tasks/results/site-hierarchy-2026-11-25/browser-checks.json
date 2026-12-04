@@ -1,0 +1,713 @@
+{
+  "status": "passed",
+  "responsiveCases": 48,
+  "checks": [
+    {
+      "check": "mechanism URL restores exact four component companies",
+      "result": "passed"
+    },
+    {
+      "check": "mechanism, decision and keyword intersection with empty state",
+      "result": "passed"
+    },
+    {
+      "check": "reset 152 and unclassified 135",
+      "result": "passed"
+    },
+    {
+      "check": "company deep link reveals filtered-out target",
+      "result": "passed"
+    },
+    {
+      "check": "invalid mechanism falls back to full coverage",
+      "result": "passed"
+    },
+    {
+      "check": "industry filter remains functional",
+      "result": "passed"
+    },
+    {
+      "check": "legacy framework anchor opens full rules",
+      "result": "研究主线"
+    },
+    {
+      "check": "legacy home optics bookmark redirects and expands",
+      "result": "passed"
+    },
+    {
+      "check": "archive search opens results and supports empty state",
+      "result": "passed"
+    },
+    {
+      "route": "/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/compare/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/compare/us/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/changes/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/evidence/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/framework/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/reviews/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/targets/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/atlas/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/rotation/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/research/ecosystem/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/brief/images/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "light",
+      "width": 1280
+    },
+    {
+      "route": "/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/compare/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/compare/us/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/changes/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/evidence/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/framework/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/reviews/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/targets/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/atlas/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/rotation/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/research/ecosystem/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/brief/images/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 1280,
+      "theme": "dark",
+      "width": 1280
+    },
+    {
+      "route": "/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/compare/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "localTableScroll": {
+        "client": 356,
+        "left": 371,
+        "scroll": 727
+      },
+      "theme": "light"
+    },
+    {
+      "route": "/compare/us/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/changes/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/evidence/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/framework/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/reviews/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/targets/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/atlas/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/rotation/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/research/ecosystem/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/brief/images/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "light",
+      "width": 390
+    },
+    {
+      "route": "/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/compare/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "localTableScroll": {
+        "client": 356,
+        "left": 371,
+        "scroll": 727
+      },
+      "theme": "dark"
+    },
+    {
+      "route": "/compare/us/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/changes/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/evidence/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/framework/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/reviews/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/targets/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/atlas/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/rotation/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/research/ecosystem/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "route": "/brief/images/",
+      "h1": 1,
+      "nav": [
+        "全局判断",
+        "机会比较",
+        "变化追踪",
+        "证据下钻"
+      ],
+      "scroll": 390,
+      "theme": "dark",
+      "width": 390
+    },
+    {
+      "check": "theme preference survives navigation",
+      "result": "passed"
+    },
+    {
+      "check": "built HTTP Pagefind finds mechanism comparison",
+      "result": {
+        "count": 19,
+        "urls": [
+          "/compare/",
+          "/c/C28/",
+          "/c/C57/",
+          "/map/04-半导体设备与材料/",
+          "/atlas/",
+          "/brief/slides/",
+          "/reviews/2026-11-24-tollbooth-priorities/",
+          "/rotation/",
+          "/c/C82/",
+          "/c/C03/",
+          "/targets/",
+          "/c/C48/",
+          "/brief/",
+          "/panel/",
+          "/reviews/2026-10-23-himension-holdings-bottleneck-map/",
+          "/signals/2026-11-04-scan-a/",
+          "/signals/_regional-power/",
+          "/signals/_scan-list/",
+          "/progress/"
+        ]
+      }
+    }
+  ]
+}

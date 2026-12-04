@@ -1,0 +1,166 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "925bab614c3495a700b51ff1c4abfd5279324de03e64489653c587593ca6b0ac"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "30964c7b59f4b8678e74177b2f6fed7710db0a777ff6d3116e4af4abf68768eb"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十八批更新",
+      "termFound": true,
+      "sha256": "1afc3f61d5f191ece9fd6bced421c0f40a11ebc5e877bfea39924f47e5a64c96"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "ce8ed2cd8366e0c983cef917f2e17a06d7868ffe72f7240d6740a27dc31a05e2"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "4dd78a3ebbe547b1af24de7f7e6af51e7f8ce4b4e9a101f1cea56d3da130306a"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计234行",
+      "termFound": true,
+      "sha256": "7439ec761c8914397ca34e6bceaa2a9eb225ba335707f578e61c4ed442d1190a"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十八批：估值与盈利口径",
+      "termFound": true,
+      "sha256": "c263aededf07f8444e0ef03fa487cb2003cc3b64a76938a4b24b9a5638df5b48"
+    },
+    {
+      "route": "/companies/2330-TW/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "台积电盈利桥：年度归母与ADS分开",
+      "termFound": true,
+      "sha256": "a29575ff93de12d1ee311c31472e9698432f582f9b96069956d0348c9e840a70"
+    },
+    {
+      "route": "/companies/ASML/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "ASML估值桥：新行情与旧盈利分母",
+      "termFound": true,
+      "sha256": "47e40c9c49bd82b40f6bba0e2f45446ffc0fa53190dfbcb8dfeba8fab95f660a"
+    },
+    {
+      "route": "/c/C01/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "959ca6eac5c419e95e3da4ac16cd13be21fd5c91c265ba50d733c37205c48af3"
+    },
+    {
+      "route": "/c/C03/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "96188a111518f2fcc4bad8ade1eded90a85688c1d76eb7429a71c9a014ca970c"
+    },
+    {
+      "route": "/c/C05/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "cefacf6626e98e9cd65a526f57718be9f23efe8e42eb05886fb68ee9187fdd22"
+    },
+    {
+      "route": "/c/C11/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "99e6f7eb343870db9749033d87e671c635829c95117439287ee716da0b0ef1d6"
+    },
+    {
+      "route": "/c/C12/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "de22af855346b36d4a3f0a5245e74d4e4688c432762844ccbe7218c63146692b"
+    },
+    {
+      "route": "/c/C16/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "5eb96db3813242486b0ef856c5645e92ab0db3f15f150dec7afb55a578f4f5a3"
+    },
+    {
+      "route": "/c/C19/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "ff9654df0b1cb06a63a88c2f0955d5ca62dc4796383d3b24f659e9f0769a8d01"
+    },
+    {
+      "route": "/c/C30/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "28503b045f85f9c2961ef2650d7a567cfb439135af6334fc87b5a9fd8ee16946"
+    },
+    {
+      "route": "/c/C48/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "2026-10-16 估值与盈利口径补核",
+      "termFound": true,
+      "sha256": "f505def8ee0fa2856eb9f663a76fd062d6d3632b619f8de5921ae2bbb5450ef5"
+    }
+  ]
+}

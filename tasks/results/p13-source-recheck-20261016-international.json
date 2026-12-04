@@ -1,0 +1,220 @@
+{
+  "asOf": "2026-10-16",
+  "previousGoalTurnClassification": "no_progress: 项目回顾，没有关闭验收缺口",
+  "currentGoalTurnClassification": "no_progress: 入口及现金列示补查未关闭原合同要求",
+  "consecutiveNoMaterialProgressTurnsLowerBound": 3,
+  "countBasis": [
+    "已保存TSMC/AVGO来源审计记录无进展1轮",
+    "随后项目概览答复未推进验收",
+    "本轮入口/附注复查仍未关闭必需字段"
+  ],
+  "scope": "8家国际发行人官方披露入口；Lasertec全年现金列示附注及特变电工H1会计政策变更",
+  "sources": [
+    {
+      "ticker": "267260-KS",
+      "url": "https://www.hd-hyundaielectric.com/elect/en/IR/IRdata1.jsp",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-international-267260-KS.txt",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 27200,
+      "sha256": "69059612f3173e2705374831a51785c1fffb59699cfe5c9301c0eb280e9848c8",
+      "collected": "2026-10-16",
+      "reviewed": "2026-10-16",
+      "sourceNature": "发行人一手入口；Jina与web为读取途径，不计独立来源",
+      "publicationDate": "动态目录未单列发布日期；条目日期见观察",
+      "observation": "入口列出的最新业绩为2026Q2，发布日期2026-07-28。",
+      "limitationAndNextAction": "未取得可解释受限金融资产、租赁与产品现金的新附注；现有财报分析仍可继续。",
+      "webAlsoRead": true
+    },
+    {
+      "ticker": "298040-KS",
+      "url": "https://www.hyosungheavyindustries.com/en/company/ir/archive/annual-report",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-international-298040-KS.txt",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 31336,
+      "sha256": "658ded652b22a04812cc2197f322012cb3746364a5f443f3d7bc4cdb89a2de1e",
+      "collected": "2026-10-16",
+      "reviewed": "2026-10-16",
+      "sourceNature": "发行人一手入口；Jina与web为读取途径，不计独立来源",
+      "publicationDate": "动态目录未单列发布日期；条目日期见观察",
+      "observation": "2026列表包含Q1和Q2，Q2日期2026-07-31。",
+      "limitationAndNextAction": "62.5十亿韩元调节、资产可用性和产品回款仍缺；只查IR列表不能证明其他法定渠道无新材料。",
+      "webAlsoRead": true
+    },
+    {
+      "ticker": "BESI-AS",
+      "url": "https://www.besi.com/investor-relations/press-releases/2026/",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-international-BESI-AS.txt",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 23018,
+      "sha256": "e47fca8f344f568385346299bed305224ef993d88574e5bfe0547f3809e767af",
+      "collected": "2026-10-16",
+      "reviewed": "2026-10-16",
+      "sourceNature": "发行人一手入口；Jina与web为读取途径，不计独立来源",
+      "publicationDate": "动态目录未单列发布日期；条目日期见观察",
+      "observation": "10月15日为电话会预告；公告将Q3披露安排在10月22日。",
+      "limitationAndNextAction": "实际Q3、18/15客户口径更正、产品验收及付款未取得；到期复核。",
+      "webAlsoRead": true
+    },
+    {
+      "ticker": "6920-T",
+      "url": "https://www.lasertec.co.jp/en/ir/data/result.html",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-international-6920-T.txt",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 5543,
+      "sha256": "f628f342c10a5e17d0423b4ff834c136e0af0b287e32ee9742fa18a10c643190",
+      "collected": "2026-10-16",
+      "reviewed": "2026-10-16",
+      "sourceNature": "发行人一手入口；Jina与web为读取途径，不计独立来源",
+      "publicationDate": "动态目录未单列发布日期；条目日期见观察",
+      "observation": "文本入口缺动态链接；同日保存的浏览器渲染列表含FY2026全年完整财务结果。",
+      "limitationAndNextAction": "完整结果的现金列示变更仍未解释其他融资现金-46；核心ACTIS现金未补齐。",
+      "webAlsoRead": true
+    },
+    {
+      "ticker": "3661-TW",
+      "url": "https://www.alchip.com/en/Newsroom",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-international-3661-TW.txt",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 17300,
+      "sha256": "b8bc8f4dee3c21acf2eac4f5f170acd91ba4237e6d05c0750b95035362b8f111",
+      "collected": "2026-10-16",
+      "reviewed": "2026-10-16",
+      "sourceNature": "发行人一手入口；Jina与web为读取途径，不计独立来源",
+      "publicationDate": "动态目录未单列发布日期；条目日期见观察",
+      "observation": "web读取的新闻列表首项为9月23日224G技术合作，后有9月14日活动及8月26日Q2业绩。",
+      "limitationAndNextAction": "技术新闻不是产品实收或GDR余额；按既定10月21日再核月中余额，新披露可提前。",
+      "webAlsoRead": true
+    },
+    {
+      "ticker": "6146-T",
+      "url": "https://www.disco.co.jp/eg/ir/",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-international-6146-T.txt",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 14904,
+      "sha256": "435430641314138677ced1d7aa5bf4ea00d53b2a3f338a0ff202489556b5ea90",
+      "collected": "2026-10-16",
+      "reviewed": "2026-10-16",
+      "sourceNature": "发行人一手入口；Jina与web为读取途径，不计独立来源",
+      "publicationDate": "动态目录未单列发布日期；条目日期见观察",
+      "observation": "官方首页列10月22日16:00发布Q2，已有10月6日非合并出货/销售初报。",
+      "limitationAndNextAction": "出货不等于同台验收；完整TTM现金及产品回款保持未完成。",
+      "webAlsoRead": true
+    },
+    {
+      "ticker": "600089-SS",
+      "url": "https://www.tbea.com/investor/p-0-11.html",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-international-600089-SS.txt",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 11932,
+      "sha256": "b3c787df0f242cad1186a4b38645507ef3f17f1cb60cfcf6a9355e966fa92968",
+      "collected": "2026-10-16",
+      "reviewed": "2026-10-16",
+      "sourceNature": "发行人一手入口；Jina与web为读取途径，不计独立来源",
+      "publicationDate": "动态目录未单列发布日期；条目日期见观察",
+      "observation": "发行人列表有8月22日H1及会计政策变更、8月25日股东会/减资公告。",
+      "limitationAndNextAction": "官网列表可能滞后，不能推定SSE无新申报；所读会计政策段不补租赁/产品现金。",
+      "webAlsoRead": true
+    },
+    {
+      "ticker": "3443-TW",
+      "url": "https://www.guc-asic.com/en/investor/financial",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-international-3443-TW.txt",
+      "exitCode": 0,
+      "error": "",
+      "bytes": 26419,
+      "sha256": "187135534d3059430887f549f19b6b31595efef378aa7ddc655fb99754c4d818",
+      "collected": "2026-10-16",
+      "reviewed": "2026-10-16",
+      "sourceNature": "发行人一手入口；Jina与web为读取途径，不计独立来源",
+      "publicationDate": "动态目录未单列发布日期；条目日期见观察",
+      "observation": "web读取官方日历列Q3报告2026-10-29 17:30，日期可能调整。",
+      "limitationAndNextAction": "Jina正文没有本次日历数据；日历是排期，不是实际报告、分部利润或保证金现金。",
+      "webAlsoRead": true
+    }
+  ],
+  "targetedDocuments": [
+    {
+      "issuer": "Lasertec",
+      "url": "https://ssl4.eir-parts.net/doc/6920/ir_material_for_fiscal_ym7/209786/00.pdf",
+      "published": "2026-08-06",
+      "period": "2025-07-01至2026-06-30",
+      "nature": "一手实绩及列示政策",
+      "files": [
+        {
+          "path": "/tmp/ai-chain-p13-20261015/recheck-lasertec-rendered.json",
+          "bytes": 7272,
+          "sha256": "4964d65b23b1ab7968d5d432f4ab9ae51a2a14d7438fdf951996f4ca6db43450"
+        },
+        {
+          "path": "/tmp/ai-chain-p13-20261015/recheck-lasertec-fy26-full.pdf",
+          "bytes": 497299,
+          "sha256": "078555c31752a828a285ee4c477a5bdf6f2ea4db0db36ba7c82e9acb1836495e"
+        },
+        {
+          "path": "/tmp/ai-chain-p13-20261015/recheck-lasertec-fy26-full.txt",
+          "bytes": 79696,
+          "sha256": "f771f5e1041a6c85e1f8bca19fb9e9e1397ac39a2c7543613f953969b29a4c57"
+        },
+        {
+          "path": "/tmp/ai-chain-p13-20261015/recheck-lasertec-note-page16.png",
+          "bytes": 115828,
+          "sha256": "ff466ebeaac44a68e2f1d8a9267af8708fdf5114a8443a05ae1f53466b832d86"
+        }
+      ],
+      "visualReview": "PDF第16页（印刷页13）已目视核对；第14页为权益变动表，不当作现金附注页。",
+      "result": "现期回购12,003百万日元单列，其他融资现金仍-46。附注解释回购从其他项目分拆、上年重列，未提供剩余其他融资现金构成；不能据此确认租赁付款。原现金48,540及FCF46,749与已发表公司档案一致。",
+      "accessLimit": "web直接开PDF失败；使用已直接下载且PDF文件头核验通过的本地原件。"
+    },
+    {
+      "issuer": "特变电工",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-08-22/1225493638.PDF",
+      "published": "2026-08-22",
+      "period": "2026H1",
+      "nature": "一手法定半年报",
+      "files": [
+        {
+          "path": "/tmp/ai-chain-p13-20261015/recheck-tbea-h1.pdf",
+          "bytes": 3407281,
+          "sha256": "f158db10f765f4feb97df9d4026b032417336b90c3da19d8e560d4a349089ef4"
+        },
+        {
+          "path": "/tmp/ai-chain-p13-20261015/recheck-tbea-policy-note.txt",
+          "bytes": 2465,
+          "sha256": "bf8f98215b3624aedf679aaf545febd0ae5d09579d5f51c7eb77d7fa718fdbe2"
+        },
+        {
+          "path": "/tmp/ai-chain-p13-20261015/recheck-tbea-policy-note.png",
+          "bytes": 341959,
+          "sha256": "d8574c4d7848ad24b44b13beeb304e4b0fe8d8e3b89d341fe6afef31eac2913c"
+        }
+      ],
+      "result": "报告印刷页133的两项会计政策变更均列影响项目无、金额0.00；该段不提供遗漏的租赁实付、产品现金或少数/永续索取权价值。",
+      "accessLimit": "SSE单独公告URL返回gzip压缩HTML挑战页，不记作成功读取PDF。CNINFO半年报用于核同主题附注，不声称已读取单独公告全文。"
+    }
+  ],
+  "readLimitations": [
+    "入口未显示新材料不等于所有渠道均无新披露。",
+    "Jina对创意及世芯页面的正文不完整；相关条目通过web补读，不能把Jina成功响应计作完整内容验证。",
+    "同日重复访问不生成新观测期；未来日程不算实际复评。",
+    "本文仅为执行审计，不将既有数据重发为新研究批次。"
+  ],
+  "publishedStateChanged": false,
+  "publishedManifest": "tasks/results/p13-101st-batch-final-build.json",
+  "publishedHashesAllMatch": true,
+  "publishedFilesVerified": 17,
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false,
+  "goalStatus": "active",
+  "wholeGoalBlockedProven": false,
+  "blockedAudit": "连续无实质进展不等于已证实全目标无路可走。本轮仅覆盖8个入口和2个定向附注；尚不能据此判定全部财报差额、合同原件和产品证据已穷尽。",
+  "nextAction": "停止同日重复这些入口。转向尚有明确表内差额的NRG、CEG或MRVL原始附注与交易结算：逐项核原值、报告期、分类及差额，找到新事实才回写研究；未取则保留缺口。下一轮须继续整体阻塞审计，不能用无效重复访问维持目标。",
+  "validation": "JSON读回、8个唯一ticker、源文件哈希、两PDF文件头、17份发布文件哈希均核验。新增JSON不被site/src/lib/load.ts的Markdown快照读取；网站内容未变，本轮不重建。"
+}

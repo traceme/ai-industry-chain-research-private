@@ -1,0 +1,116 @@
+{
+  "asOf": "2026-10-15",
+  "ticker": "CDNS",
+  "units": "财务金额百万美元；backlog与CAP金额十亿美元；百分比按公司取整披露",
+  "quarterRows": [
+    {
+      "period": "2025Q4",
+      "revenue": 1440.114,
+      "operatingIncome": 463.335,
+      "netIncome": 388.136,
+      "ocf": 553.495,
+      "ppe": 41.041,
+      "intangibles": null,
+      "recurringPct": 79,
+      "coreEdaPct": 69,
+      "backlog": 7.8,
+      "fcfPpe": 512.454,
+      "fcfIncludingIntangibles": null
+    },
+    {
+      "period": "2026Q1",
+      "revenue": 1474.22,
+      "operatingIncome": 431.329,
+      "netIncome": 335.66,
+      "ocf": 355.782,
+      "ppe": 48.82,
+      "intangibles": null,
+      "recurringPct": 77,
+      "coreEdaPct": 71,
+      "backlog": 8.0,
+      "fcfPpe": 306.962,
+      "fcfIncludingIntangibles": null
+    },
+    {
+      "period": "2026Q2",
+      "revenue": 1584.451,
+      "operatingIncome": 450.315,
+      "netIncome": 367.076,
+      "ocf": 634.929,
+      "ppe": 52.628,
+      "intangibles": 6.975,
+      "recurringPct": 78,
+      "coreEdaPct": 68,
+      "backlog": 8.1,
+      "fcfPpe": 582.3009999999999,
+      "fcfIncludingIntangibles": 575.3259999999999
+    }
+  ],
+  "ttm": {
+    "revenue": 5837.6230000000005,
+    "operatingIncome": 1770.3689999999997,
+    "netIncome": 1377.9939999999997,
+    "ocf": 1854.8680000000002,
+    "ppe": 176.173,
+    "eps": 5.029999999999999,
+    "fcfPpe": 1678.6950000000002,
+    "fcfIncludingIntangibles": 1671.7200000000003
+  },
+  "cap": [
+    {
+      "version": "冻结2026-10-08快照",
+      "R": 5.837623,
+      "EV": 97.19,
+      "f": 0.3048910191868628,
+      "g": 0.1351,
+      "r": 0.1,
+      "h": 0.03,
+      "N": 19.54741525857439,
+      "residual": 1.4210854715202004e-14
+    },
+    {
+      "version": "固定参数，仅更新行情EV代理",
+      "R": 5.837623,
+      "EV": 91.85,
+      "f": 0.3048910191868628,
+      "g": 0.1351,
+      "r": 0.1,
+      "h": 0.03,
+      "N": 18.429412483724885,
+      "residual": 1.4210854715202004e-14
+    },
+    {
+      "version": "当前参数复核（g与五年中位f未变）",
+      "R": 5.837623,
+      "EV": 91.85,
+      "f": 0.3048910191868628,
+      "g": 0.1351,
+      "r": 0.1,
+      "h": 0.03,
+      "N": 18.429412483724885,
+      "residual": 1.4210854715202004e-14
+    }
+  ],
+  "sources": {
+    "q1": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr-ir/2026/cadence-reports-first-quarter-2026-financial-results.html",
+    "q2": "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Second-Quarter-2026-Financial-Results/default.aspx",
+    "2025q3": "https://investor.cadence.com/news/news-details/2025/Cadence-Reports-Third-Quarter-2025-Financial-Results/default.aspx",
+    "fy2025": "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Fourth-Quarter-and-Fiscal-Year-2025-Financial-Results/default.aspx",
+    "cfoQ2": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cfocommentary07272026ex9902.htm",
+    "form10q": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+    "quote": "https://stockanalysis.com/stocks/cdns/statistics/",
+    "forecast": "https://stockanalysis.com/stocks/cdns/forecast/"
+  },
+  "quote": {
+    "date": "2026-10-14 16:00 EDT",
+    "price": 329.46,
+    "marketCapB": 90.73,
+    "vendorEvB": 91.85
+  },
+  "completed": false,
+  "gaps": [
+    "核心EDA有机经常性收入及客户同口径续约净价未公开拆分",
+    "SBC经济成本、维护资本及利息税盾正常化尚未闭环",
+    "EV数据商租赁及金融资产分类仍存在桥接限制"
+  ]
+}

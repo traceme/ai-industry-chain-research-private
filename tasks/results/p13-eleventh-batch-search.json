@@ -1,0 +1,28 @@
+{
+  "asOf": "2026-10-15",
+  "session": "p13-batch11",
+  "query": "月营收核验",
+  "destination": "/signals/_monthly-revenue/",
+  "clickedTitle": "台湾供应链月营收核验",
+  "desktop": {
+    "viewport": 1280,
+    "documentWidth": 1280
+  },
+  "mobile": {
+    "viewport": 390,
+    "documentWidth": 390,
+    "tableClientWidth": 322,
+    "tableScrollWidth": 540,
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "screenshots": [
+      "/tmp/ai-chain-p13-20261015/batch11-mobile-light.png",
+      "/tmp/ai-chain-p13-20261015/batch11-mobile-dark-table.png"
+    ]
+  },
+  "tables": 3,
+  "companyRowsPerTable": 16,
+  "note": "实际搜索结果点击进入账本；手机表格沿用横向滚动容器，已展开并检查。账本顶部日期组件仅从文件名取日期，显示日期未填；正文明确核验日期，未在本批改解析逻辑。"
+}

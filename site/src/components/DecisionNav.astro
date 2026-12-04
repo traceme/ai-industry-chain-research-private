@@ -1,0 +1,7 @@
+---
+interface Props { active: string }
+const { active } = Astro.props;
+const links = active === '/compare/' ? [['/compare/', '比较总览'], ['/compare/us/', '美股筛查'], ['/targets/', '全球载体库']] : active === '/changes/' ? [['/changes/', '判断变化'], ['/rotation/', '迁移推演'], ['/timeline/', '阶段演化'], ['/panel/', '指标周面板']] : [['/evidence/', '资料目录'], ['/framework/', '研究方法'], ['/atlas/', '产业图谱'], ['/reviews/', '历史复盘']];
+const path = Astro.url.pathname;
+---
+<nav class="section-nav" aria-label="本栏目导航">{links.map(([href, title]) => <a href={href} aria-current={path === href ? 'page' : undefined}>{title}</a>)}</nav>

@@ -1,0 +1,118 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "1f56be6e282b987e682163a33ee45bd3543323c94b75ebfaac52b500866a0c58"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "4ae332d01b843e5126e30a31be7691ad353ee40186401149e9bbafaea6ab0afd"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十七批更新",
+      "termFound": true,
+      "sha256": "e299d7fbbbd5026ffe0c686296579051399982c6dfdef636e3eccc3fbf6aa35e"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "dc98f3a971e6ea753db6624ec832815d19373f160894e44398e775f0b7fd6443"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "b6687a1391ee9423714c11e239968d526331c1b073210c2e177ca485ca3c2081"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计225行",
+      "termFound": true,
+      "sha256": "3d475c52c497425dee9ec3ee21402772d33bda7ecd809ef4d2c8c1eeea4168fd"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十七批：主权采购与电力现金",
+      "termFound": true,
+      "sha256": "1058a95058952abadb8e11c711fb1f6d12fa854bf3a8caf43a58235112b51284"
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "欧洲采购：LISA升级与新IT4LIA超算不是同一合同",
+      "termFound": true,
+      "sha256": "ae29f0e1668df7e18db09354124eb6ec481c26641af524997af3cd3e6ed97cc0"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十三批：付费采用、成本代理与融资交割",
+      "termFound": true,
+      "sha256": "d3aaf3fdb69d5df3e2aecf3f4364131e0a455c923780a9129ef1a47c79d2aa0d"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "AEP现金桥：建设出资、融资与每股现金分开",
+      "termFound": true,
+      "sha256": "7d2136163941889324d9005f8d1dafe000d4330425cd0578c556ce809f593154"
+    },
+    {
+      "route": "/signals/_regional-power/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "PJM项目首屏：容量字段与真实投运分列",
+      "termFound": true,
+      "sha256": "580ece6b8359674b1bb8d3da982a1ffd8a984c735abe4f4a169df3247e2ed14a"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

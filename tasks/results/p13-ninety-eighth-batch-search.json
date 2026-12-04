@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "query": "Ellendale",
+  "interaction": "原生搜索Ellendale，将APLD新增章节结果滚入视口后原生点击@e32，地址及章节已核",
+  "destination": {
+    "url": "http://172.16.22.239:4322/companies/APLD/#2026-10-16-%E8%A1%A5%E6%A0%B8ellendale%E4%BE%9B%E7%94%B5%E8%B4%9F%E8%BD%BD%E4%B8%8E%E6%9C%BA%E6%88%BF%E4%BA%A4%E4%BB%98",
+    "title": "Applied Digital (APLD, Nasdaq)",
+    "heading": "2026-10-16 补核：Ellendale供电负载与机房交付"
+  },
+  "limitation": "本次原生点击改变地址并定位新增章节；仅覆盖此查询及结果链接，不证明所有查询排名",
+  "automationNote": "首次未定位到目标；滚入视口后点击成功。CLI URL通配等待未返回，已终止该等待进程；随后以实际地址、锚点及截图验证，不以等待退出作为成功依据。"
+}

@@ -1,0 +1,146 @@
+{
+  "asOf": "2026-10-16",
+  "sources": {
+    "june": {
+      "url": "https://www.besi.com/fileadmin/data/Investor_Relations/Investor_Presentations/2026_Investor_Day_Presentation.pdf",
+      "presentationDate": "2026-06-18",
+      "uploadDateVerified": false,
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch82-besi-june.pdf",
+      "sha256": "20f04052ddd921f550f051c5e892af19b717f8ff3de6f0f1652c28f8620fca6f",
+      "pageCount": 64,
+      "pages": [
+        15,
+        38
+      ],
+      "textPath": "/tmp/ai-chain-p13-20261015/batch82-besi-june.txt",
+      "textSha256": "29d19dbeb7a5d430a512a8efbf9165b4e4e1a20dd6c11ddf7c1e183d3096f216",
+      "independence": "BESI发行人自报，同源不计独立客户验收"
+    },
+    "august": {
+      "url": "https://www.besi.com/fileadmin/data/Investor_Relations/Investor_Presentations/Investor_Presentation_August_2026.pdf",
+      "presentationDate": "2026-08（未标日）",
+      "uploadDateVerified": false,
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch82-besi-august.pdf",
+      "sha256": "f3a9a9e38b37ada2d1c7fb3fb609d6c5842958dcb3b5fa5734fd0f93ce1b3ad0",
+      "pageCount": 46,
+      "pages": [
+        34,
+        38
+      ],
+      "textPath": "/tmp/ai-chain-p13-20261015/batch82-besi-august.txt",
+      "textSha256": "82f10126d018bae829e44dd1067bcd6e366e149ba47aa5a95f2e9b80298b4ca3",
+      "independence": "BESI发行人自报，同源不计独立客户验收"
+    },
+    "amat": {
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-and-besi-expand-strategic-partnership-advance/",
+      "publicationDate": "2026-10-01",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch82-amat-partnership.txt",
+      "sha256": "dee6ece7308c3cea6d8a6cd8fd3176ce7b5754b0218e4e275b1b0afa2120f59d",
+      "nature": "合作公告及研发计划",
+      "independence": "合作供应商联合公告，不是终端客户验收"
+    }
+  },
+  "customerClassification": [
+    {
+      "asOf": "2024-12-31",
+      "logic": 8,
+      "memory": 3,
+      "photonics": 1,
+      "research": 3,
+      "total": 15,
+      "source": "june/august"
+    },
+    {
+      "asOf": "2025-12-31",
+      "logic": 9,
+      "memory": 3,
+      "photonics": 3,
+      "research": 3,
+      "total": 18,
+      "source": "june/august"
+    },
+    {
+      "asOf": "2026-03-31",
+      "logic": 10,
+      "memory": 3,
+      "photonics": 3,
+      "research": 4,
+      "total": 20,
+      "source": "june"
+    },
+    {
+      "asOf": "2026-06-30",
+      "logic": 11,
+      "memory": 3,
+      "photonics": 3,
+      "research": 4,
+      "total": 21,
+      "source": "august"
+    }
+  ],
+  "unit": "采用客户家数，包含R&D，不是已量产付款客户数",
+  "customerConflict": {
+    "priorEvidence": "tasks/results/p13-seventy-first-batch-besi.json",
+    "yearEnd2025Presentation": 18,
+    "yearEnd2025RetrospectiveQ2Press": 15,
+    "explanationVerified": false,
+    "nonResearch2025Arithmetic": 15,
+    "limit": "18减3等于15仅算术巧合；不能推断Q2公告采用排除R&D口径，因其当前21包含4家R&D；图表2024为15也不证明公告年份笔误"
+  },
+  "augustTextMismatch": {
+    "chartTotal": 21,
+    "textLeadingCustomers": 2,
+    "textOtherCustomers": 18,
+    "reconciled": false
+  },
+  "models": [
+    {
+      "model": "8800 CHAMEO ultra plus",
+      "accuracyNm": 200,
+      "logicBumpPitchMicrometers": "9",
+      "stage": "First HVM Hybrid Machine"
+    },
+    {
+      "model": "8800 CHAMEO ultra plus AC",
+      "accuracyNm": 100,
+      "logicBumpPitchMicrometers": "6",
+      "memoryUPH": 1500,
+      "stage": "Today’s Industry Standard"
+    },
+    {
+      "model": "3300 HYBRID N50",
+      "accuracyNm": 50,
+      "logicBumpPitchMicrometers": "3",
+      "memoryUPH": 3000,
+      "stage": "Beta test starting 2026",
+      "actualBetaStartVerified": false
+    },
+    {
+      "model": "3300 HYBRID",
+      "accuracyNm": 25,
+      "logicBumpPitchMicrometers": "<1",
+      "memoryUPH": null,
+      "stage": "In Development"
+    }
+  ],
+  "roadmapLimit": "公司路线图规格及计划；UPH不是客户实测合格产出，50nm未取得实际Beta启动/量产验收，25nm开发中；六月/八月同一路线图不算两期验收",
+  "partnership": {
+    "source": "amat",
+    "role": "EPIC Innovation Partner",
+    "scope": [
+      "新混合键合平台",
+      "TCB扩展",
+      "die-on-wafer/die-on-die/die-on-panel",
+      "光子互联"
+    ],
+    "BESIOrderOrRevenueVerified": false,
+    "EPICCapitalPlanUSD": "约50亿美元，随客户项目启动逐步投入，AMAT中心计划，不是BESI订单或已投入"
+  },
+  "coreComplete": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "nextAction": "10月22日实际披露后核客户统计定义及更正说明、N50实际Beta/客户验收和产品回款；当前不以路线图或合作代替"
+}

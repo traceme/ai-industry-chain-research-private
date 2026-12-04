@@ -1,0 +1,19 @@
+---
+import MapRow from './MapRow.astro';
+import type { KnowledgeBase } from '../lib/kb';
+import type { mapRows } from '../lib/views';
+interface Props { kb: KnowledgeBase; id: string; rows: ReturnType<typeof mapRows>[number]['rows']; talent?: boolean; primaryOutside?: boolean }
+const { kb, id, rows, talent = false, primaryOutside = false } = Astro.props;
+const map = kb.maps.find((m) => m.slug.startsWith(`${id}-`));
+const title = map?.title.replace(/^\d+\s*/, '') ?? kb.segments.find((s) => s.id === id)?.title ?? '未填';
+const primary = rows.filter((r) => r.isCurrent || r.isUpcoming);
+const rest = rows.filter((r) => !r.isCurrent && !r.isUpcoming);
+const grade = (id: string) => kb.entries.find((e) => e.id === id)?.grade ?? '未填';
+---
+<section class="map-segment" data-segment={talent ? undefined : id} data-map-segment>
+  <header class="map-segment-heading"><h3><span>{id}</span> {map ? <a href={`/map/${map.slug}/`}>{title}</a> : title}{talent && ' · 人才'}</h3><a class="map-segment-count" href={`/targets/?segment=${id}`}>卡点 档案 {rows.filter((r) => !r.registerOnly).length}／登记 {rows.length} · 当前紧张 {primary.filter((r) => r.isCurrent).length} · 接下来 {primary.filter((r) => r.isUpcoming).length} →</a></header>
+  {!primaryOutside && primary.map((row) => <MapRow row={row} grade={grade(row.id)} />)}
+  {!!rest.length && <details class="map-remainder" data-map-remainder><summary>其余 <span data-remainder-count>{rest.length}</span> 个（未证实／待定／登记假设）</summary>{rest.map((row) => <MapRow row={row} grade={grade(row.id)} />)}</details>}
+  {!rows.length && <p class="map-index-note">索引层 · {map ? <a href={`/map/${map.slug}/`}>查看结构与观察指标 →</a> : '结构文档未填'}</p>}
+  <p class="map-filter-empty" data-segment-empty hidden>本层无符合筛选的卡点。</p>
+</section>

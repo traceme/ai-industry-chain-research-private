@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "date": "2026-10-16",
+  "finalBuildExitCode": 0,
+  "unitTests": 129,
+  "pageChecks": 44,
+  "builtPages": 165,
+  "liveRoutes": 9,
+  "httpEvidence": "tasks/results/p13-fifty-eighth-batch-http.json",
+  "searchEvidence": "tasks/results/p13-fifty-eighth-batch-search.json",
+  "layoutEvidence": "tasks/results/p13-fifty-eighth-batch-layout.json",
+  "buildLog": "/tmp/ai-chain-p13-20261015/batch58-final-build.log",
+  "buildLogSha256": "e0969ca759d721b02c892bc1561de8c4c5d54a519276f71c5c53e531e3130793",
+  "files": {
+    "companies/600089-SS.md": "6a11d4b50b9dece840eaa9761ff1a75675fb975384cf0cd97324cf3e73367ace",
+    "constraints/C49-power-transformers.md": "4dc245c7facf49a222797dd4ab2940efd14fd0a7e19d08ac265e7325ea01fc72",
+    "signals/_evidence-series.md": "aeca749b9ea58d2d139a969e600332ceb13a5aa742f2324a6aa2988ce60de181",
+    "signals/_scan-list.md": "8d857ee981402de239c17dff62ccb90b4bae5db00dadbbc7d3e6a836a932bf8b",
+    "docs/NEXT-PHASE.md": "39955e04cb304763be50eb3830577cadf3ce5699a22ae84c2071a5067dcae8ed",
+    "docs/BRIEF.md": "4f4c9000a4216b7ebc596e0ab4401536a72e6f6e8c6f1ee7e2d762b8f8a1e469",
+    "docs/PHASE.md": "ecfb336b207d9c39a7670dccc761de021d4c937fca4519bb7ecd5b4144d527be",
+    "handoff.md": "61d37ddae8f590699cb6ee85f81037a7d2ba741559cee5a26ca8fe380d0c8667",
+    "tasks/results/p13-company-audit.json": "a083948c5365988b8ecb3abe62090a54626fd9188da096a364bca45d3706b5fe",
+    "tasks/results/p13-company-audit.md": "a5c95d913e69e44be1d30595e93a8dcdb1ccdd772d7bb10698bf6dfbdabc1bd4"
+  },
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

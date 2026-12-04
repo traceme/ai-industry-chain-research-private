@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/2330-TW/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "台积电资本投入与租赁现金核验",
+        "622,259.110",
+        "0.525",
+        "36,882.401"
+      ],
+      "sha256": "acfc81a4ba9f2851dd7d7d7317a238226c5c9b6a8ffacd6e8cf648f3a0515bb2"
+    },
+    {
+      "route": "/c/C11/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "台积电投入与融资现金"
+      ],
+      "sha256": "41ef1c25cdfa2e8253dc3162ab447fceb352d4d9a24211f93166d6b68c3f4385"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十四批：台积电投入与融资现金"
+      ],
+      "sha256": "463dec4446f17ff1a474c3217b5a67342c57ab409180bbff7396260b9015eb9a"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "0d60f2b997d382ad60ccde3bbd603474a3a1fe7595f0869af5155119ffb68265"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "19de90b4705472d3cf00f426c2d3b64bcf9aec1f60630de18c7fb17830830989"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "efc85baf35ed5d99ec4f8c8bea7b846f4e86817ade147fd3d9505ce6fd1d5ab5"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十四批"
+      ],
+      "sha256": "e7e9ae0c6ef27865655d895f7c0f03216ecca79a18d9d4b997138f9def04e587"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

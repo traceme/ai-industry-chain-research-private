@@ -1,0 +1,48 @@
+{
+  "asOf": "2026-10-15",
+  "updates": {
+    "C68-1": {
+      "reading": "【事实／实绩·一手】SNPS FY26Q1/Q2/Q3 Design Automation收入2001.8/1821.8/2003.0百万美元，含Ansys；Ansys前两季885.6/652.4，Q3披露622.2为同比增量，不能当季度总额。来源：https://www.sec.gov/Archives/edgar/data/883241/000088324126000014/snps-20260131.htm（2026-02-25）；https://www.sec.gov/Archives/edgar/data/883241/000088324126000018/snps-20260430.htm（2026-05-27）；https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm（2026-08-26）。CDNS三季业务占比见signals/_evidence-series.md，含并购、服务与版税。两家核心有机增速、续约净价仍未齐；原有读数降为部分，集团/分部增长不替代剔并购核心EDA。",
+      "date": "SNPS财期2026-01-31/04-30/07-31；发布02-25/05-27/08-26；补核10-15",
+      "status": "部分读数",
+      "review": "三期集团/分部与并购贡献已核；狭义EDA有机与续约净价不齐"
+    },
+    "C68-2": {
+      "reading": "【事实／合同及预测·一手】【计算】SNPS FY26Q1/Q2/Q3积压11.3/11.0/10.9十亿美元，含FSA1.9/1.8/1.9；剔FSA后未来12月预计确认47%/49%/49%，粗算4.418/4.508/4.410十亿美元。来源：https://www.sec.gov/Archives/edgar/data/883241/000088324126000014/snps-20260131.htm（2026-02-25）；https://www.sec.gov/Archives/edgar/data/883241/000088324126000018/snps-20260430.htm（2026-05-27）；https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm（2026-08-26）。CDNS Q2积压8.1、含未选产品承诺0.9，剔除后58%预计12月内确认，粗算4.176十亿美元，约4.2；来源：https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm（2026-07-29）。约数不是现金或新订单；完整同比及同起止区间未来收入分母未齐，不能确认连续两季覆盖下降。",
+      "date": "SNPS至2026-07-31；CDNS至2026-06-30；补核2026-10-15",
+      "status": "部分读数",
+      "review": "RPO/FSA及确认分母已核；同期间未来收入及完整同比缺口保留"
+    },
+    "C68-3": {
+      "reading": "【事实／行业统计·一手】2025Q3/Q4/2026Q1三期CAE收入2097.8/1887.4/2018.4百万美元、滚动增速11.6%/10.8%/13.1%；物理设计验证865.4/777.2/751.3、−1.2%/−5.1%/−0.9%；PCB/MCM466.2/484.6/419.2、8.1%/4.5%/4.3%。来源：https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.6-billion-dollars-in-revenue-in-q3-2025（2026-01-12）；https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.5-billion-dollars-in-revenue-in-q4-2025（2026-04-13）；https://www.semi.org/en/semi-press-release/esd-alliance-reports-electronic-system-design-industry-posts-5.7-billion-dollars-in-revenue-in-q1-2026（2026-07-13）。【推断】Q4三类滚动均降是历史复核线索；Q1不满足三类均降。官方档案本次最新列Q1，Q2公开稿未取得，不等于已证实未发布；见https://www.semi.org/en/products-services/market-data/electronic-design-article-archive（访问2026-10-15）。",
+      "date": "2025Q3/2025Q4/2026Q1；发布2026-01-12/04-13/07-13；补核10-15",
+      "status": "季度待发布",
+      "review": "三期分类及同比/滚动同比已核；Q2本次未取得，保留旧状态但不断言全球未发布"
+    },
+    "C68-4": {
+      "reading": "【事实／认证·一手】SNPS公告称A14数字/模拟流程认证，来源：https://investor.synopsys.com/news/news-details/2026/Synopsys-and-TSMC-Partner-to-Accelerate-AI-Systems-Innovation-with-Agentic-AI-and-Advanced-Design/default.aspx?trk=article-ssr-frontend-pulse_little-text-block（2026-09-23）。TSMC伙伴名单截至09-23，A14/A16/N2P/N3C认证表截至07-10，二者日期不同；来源：https://www.tsmc.com/schinese/dedicatedFoundry/oip/eda_alliance（认证表截至2026-07-10；伙伴名单截至2026-09-23）。提取文本缺每格认证/在研图标，原页面安全验证未通过，不能据空格判断状态或认证变化；联合公告同源，不算两份独立佐证。具名客户付费替换及本周认证变更未取。",
+      "date": "认证公告2026-09-23；认证表2026-07-10；访问2026-10-15（非新增认证日）",
+      "status": "部分读数",
+      "review": "A14总体认证里程碑已核；工具逐格状态、周变化和付费替换缺失"
+    },
+    "C68-5": {
+      "reading": "【事实／厂商公告·一手】Veloce Cloud介绍已有客户基础/峰值订阅容量，没有制造数量或同款交期，来源：https://blogs.sw.siemens.com/hardware-assisted-verification/2026/01/12/veloce-cloud-capacity/（2026-01-12）。ZeBu/HAPS公告为系统规格提升；HAPS 12 FPGA当时可用，ZeBu 12 FPGA计划Q3可用，未补到实际交付，来源：https://investor.synopsys.com/news/news-details/2026/Synopsys-Introduces-Software-Defined-Hardware-Assisted-Verification-to-Enable-AI-Proliferation/default.aspx（2026-03-11）。SNPS集团存货479.129百万美元不能当硬件合格出货，来源：https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm（2026-08-26）。本周量化扩容、交期下降与新客户数仍未取。",
+      "date": "历史公告2026-01-12/03-11；财务2026-07-31；补核10-15（非本周新交付）",
+      "status": "部分读数",
+      "review": "历史可用性、规格与集团存货已核；本周制造交期与新增交付仍缺"
+    },
+    "C68-6": {
+      "reading": "【事实／项目自述·一手】OpenROAD README列公开GF180/SKY130、预测工艺ASAP7及需授权的私有PDK，自述SKY130/GF180超过600次tapeout；GF12LP的OpenTitan展示为物理实现图，不是本次取得的芯片复测。来源：https://github.com/The-OpenROAD-Project/OpenROAD（访问2026-10-15，非成果发生日）。ASAP7不能当真实7nm量产，代码测试也不等于硅后复测；600为未给发生期的历史累计自述，未独立核实。本周新增真实流片/复测与SNPS/CDNS AI付费续约金额、单位项目账单仍未取得。",
+      "date": "项目文档访问2026-10-15；累计成果发生期未注明；非本周新增",
+      "status": "部分读数",
+      "review": "真实/预测PDK及历史自述已区分；硅后复测、付费客户账单缺失"
+    }
+  },
+  "counts": {
+    "有读数": 53,
+    "部分读数": 174,
+    "本周未取": 73,
+    "季度待发布": 7
+  },
+  "note": "六行人工复核不等于核心指标通过；历史观察与当前访问日期分开"
+}

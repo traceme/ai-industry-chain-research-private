@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/ONTO/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Onto现金税与期后投资核验",
+        "8.515",
+        "28.269",
+        "113,078,356,600"
+      ],
+      "sha256": "80299a4d867d4d3fbeb48f9d2d6ceb5e5e93f33798c6e554218928b072086629"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "Onto现金税与并购贡献"
+      ],
+      "sha256": "9eef1f1177be92c4f2b5e7b5ea7c0048d7ea5e8fa9c95168ede4657c5e269bac"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十三批：Onto现金税与期后投资"
+      ],
+      "sha256": "cd952b91b9e1e6d8b2503d8ecf41e778b971d9babc56c3d28a92316e4aec880c"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "33f33db953f52ac1871906b3f82e93dbe60c5abc2600dd6a5c4b27667014b455"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "f9a255b7a04b3c6cee50afb478ac37289e8339799be50dd58a8490df70cd4050"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "7f883ca8317477dc4faae7da8df7c476834d3952acc94aef5cf972dd77843c76"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十三批"
+      ],
+      "sha256": "e0e5cc1bcf782d3287d0944f9fb7de443a2e99c1887bc1c852a11fdb0b460bfe"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

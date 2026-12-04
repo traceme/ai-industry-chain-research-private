@@ -1,0 +1,73 @@
+{
+  "date": "2026-10-19",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "b0d306ca924e43d221827aff3165c88ce28eb793c8ccbb97c05ce1a339e9326f"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "9764e2f37b1c23c88d65f2a51d28d2c5164abcd2e7cacbb4cdd5b9f432e68dd8"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "15a34025bd5b9ce56906af4d690fcf19ea3d17224ae7d9f94535cb2612772a97"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "192de29444363e3c038dde9fbb1016fee09a5ac7e4787b8f0b05df052f6fc528"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "a298aebc9ced254f5828fe1bbc422b9ed983330752ad44f69eb769da7bc6b8b0"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "4a368c9464e8f7be3b2e121c2fe617ab75b34e8b623e9e696290422012ba6d37"
+    },
+    {
+      "route": "/companies/ASML/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "7b400b5d682d67676f9cc5d84c882b325558ebe0fd87f862d52c21a3d5d0c416"
+    },
+    {
+      "route": "/companies/2330-TW/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "226386839b2d6cb9e7bf75b744532bd8d73799974eb1b008eec47742c6be98e2"
+    },
+    {
+      "route": "/companies/AVGO/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "1f00494ce4762b9361e3a9a5474291b0529766b37637362dacd45fa7617bf230"
+    },
+    {
+      "route": "/companies/SNPS/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "158df810f972c14756c1da1a0089e10e882a5e2b2b03c1bce6cef3d93415ed0e"
+    },
+    {
+      "route": "/reviews/2026-10-19-expanded-reinvestment-valuation/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "f62f265024248234ae7f456cab63e9af9bf41d3b69350ad0297a58c411e83495"
+    }
+  ],
+  "numericCellsMatched": 100,
+  "modelRowsMatched": 20
+}

@@ -1,0 +1,74 @@
+{
+  "asOf": "2026-10-16",
+  "query": "359.3",
+  "resultCount": 6,
+  "before": {
+    "url": "http://172.16.22.239:4322/search/",
+    "query": "359.3",
+    "resultText": "找到 6 条结果",
+    "links": [
+      {
+        "text": "需求付费与交付兑现固定样本账本（试点）",
+        "href": "http://172.16.22.239:4322/signals/_delivery-ledger/"
+      },
+      {
+        "text": "Barber Lake",
+        "href": "http://172.16.22.239:4322/signals/_delivery-ledger/#barber-lake"
+      },
+      {
+        "text": "D09：合同期限、阶段交付、终止与赔偿",
+        "href": "http://172.16.22.239:4322/signals/_delivery-ledger/#d09%E5%90%88%E5%90%8C%E6%9C%9F%E9%99%90%E9%98%B6%E6%AE%B5%E4%BA%A4%E4%BB%98%E7%BB%88%E6%AD%A2%E4%B8%8E%E8%B5%94%E5%81%BF"
+      },
+      {
+        "text": "原计划、修订计划与实际交付分列",
+        "href": "http://172.16.22.239:4322/signals/_delivery-ledger/#%E5%8E%9F%E8%AE%A1%E5%88%92%E4%BF%AE%E8%AE%A2%E8%AE%A1%E5%88%92%E4%B8%8E%E5%AE%9E%E9%99%85%E4%BA%A4%E4%BB%98%E5%88%86%E5%88%97"
+      },
+      {
+        "text": "2026-10-10 候选处置：对照 semiconstocks.com 的 14 项候选与 7 项缺失标的",
+        "href": "http://172.16.22.239:4322/reviews/2026-10-10-semiconstocks-candidates/"
+      },
+      {
+        "text": "2. 缺失标的核验（7 项）",
+        "href": "http://172.16.22.239:4322/reviews/2026-10-10-semiconstocks-candidates/#2-%E7%BC%BA%E5%A4%B1%E6%A0%87%E7%9A%84%E6%A0%B8%E9%AA%8C7-%E9%A1%B9"
+      },
+      {
+        "text": "大型电力变压器",
+        "href": "http://172.16.22.239:4322/c/C49/"
+      },
+      {
+        "text": "HD Hyundai Electric",
+        "href": "http://172.16.22.239:4322/c/C49/#hd-hyundai-electric"
+      },
+      {
+        "text": "持有现成电力与土地的园区（含矿工转型）",
+        "href": "http://172.16.22.239:4322/c/C65/"
+      },
+      {
+        "text": "原计划、修订计划与实际交付分列",
+        "href": "http://172.16.22.239:4322/c/C65/#%E5%8E%9F%E8%AE%A1%E5%88%92%E4%BF%AE%E8%AE%A2%E8%AE%A1%E5%88%92%E4%B8%8E%E5%AE%9E%E9%99%85%E4%BA%A4%E4%BB%98%E5%88%86%E5%88%97"
+      },
+      {
+        "text": "现成电力与并网容量：独立发电商、核电 PPA",
+        "href": "http://172.16.22.239:4322/c/C52/"
+      },
+      {
+        "text": "辅助诊断：超额利润率 × 年数（冻结静态模型）",
+        "href": "http://172.16.22.239:4322/c/C52/#%E8%BE%85%E5%8A%A9%E8%AF%8A%E6%96%AD%E8%B6%85%E9%A2%9D%E5%88%A9%E6%B6%A6%E7%8E%87-%E5%B9%B4%E6%95%B0%E5%86%BB%E7%BB%93%E9%9D%99%E6%80%81%E6%A8%A1%E5%9E%8B"
+      }
+    ]
+  },
+  "after": {
+    "url": "http://172.16.22.239:4322/c/C65/#%E5%8E%9F%E8%AE%A1%E5%88%92%E4%BF%AE%E8%AE%A2%E8%AE%A1%E5%88%92%E4%B8%8E%E5%AE%9E%E9%99%85%E4%BA%A4%E4%BB%98%E5%88%86%E5%88%97",
+    "targetText": "原计划、修订计划与实际交付分列",
+    "targetTop": 89.90625,
+    "width": 1280,
+    "scrollWidth": 1280
+  },
+  "clicked": true,
+  "interactionNote": "Scrolled target result into view before native click; offscreen CLI clicks did not navigate.",
+  "screenshot": "/tmp/ai-chain-p13-20261015/batch25-search.png",
+  "screenshotSha256": "14f7c0e99c80db46da20db34a15d91b484ad14f72d16ad1f62639a906581df83",
+  "screenshotVisuallyReviewed": true,
+  "sessionClosed": true,
+  "limitations": "仅359.3查询与C65新锚点；数值搜索可命中部分数字，不是严格数值匹配；旧中文引号短语限制未重验，未新增手机/双主题验收"
+}

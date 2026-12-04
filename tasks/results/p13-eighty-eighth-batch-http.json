@@ -1,0 +1,116 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESIY报价与股数日期对照",
+        "76,309,749",
+        "0.537%"
+      ],
+      "sha256": "3ff7ad7db620c4a381ee47dc9ad33a8c1295f337148c7ebc10a3c2380897b503"
+    },
+    {
+      "route": "/signals/_liquidity/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESIY报价与股数日期对照"
+      ],
+      "sha256": "e424dbf145d9c15e7400f611194dec1566a39a40cf75ede62730a24f97972169"
+    },
+    {
+      "route": "/reviews/2026-10-16-p13-acceptance-gaps/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十八批"
+      ],
+      "sha256": "e95356788f3f7ee539cf3ea63ed33ca69aca2332ce203a05e6a140c3f6082681"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十八批"
+      ],
+      "sha256": "16c3ee5e33030c49bcdac27ea54311bce666470affc655ac5ac7dcd73acfadcc"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十八批"
+      ],
+      "sha256": "bc48673daa831477a615c98bb868e00d445147cf2c2110d73468c4c4bfc9cec2"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第八十八批",
+        "0／22"
+      ],
+      "sha256": "e380308b4810c949cebf5d19c2c62e4064bdd240d62bb79214de34419173b367"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "4adb2392d702d5eb169b598b22cd4830b2cffc3df02807bb166859d84d8d24ec"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究主线"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "全部美股标的"
+      ],
+      "sha256": "b111666ff024c3b7552aa725dfdbe0dd73b8461fed0eddf9a3cf2592f409bfb6"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "卡点"
+      ],
+      "sha256": "07a9751ffb819607dd2bbdfe6ed1d3f91d84bcc818f9bb8a51548ee7d242b7ec"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "先进封装"
+      ],
+      "sha256": "8af41ffd3615e082f197e618b0e11afa51a999d686976832c0051af7aaed9193"
+    }
+  ]
+}

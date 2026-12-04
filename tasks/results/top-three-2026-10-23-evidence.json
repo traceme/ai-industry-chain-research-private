@@ -1,0 +1,336 @@
+{
+  "date": "2026-10-23",
+  "baselineCommit": "3fc93fc",
+  "question": "当前阶段最主要的前三卡点及代表公司，采用钢人论证",
+  "method": {
+    "rankingType": "research judgment, not measured global shadow prices or stock-return ranking",
+    "horizon": "12–24 months",
+    "scope": "AI industry-chain constraints on incremental frontier training/high-intensity inference; demand, finance, talent, data and deployment considered as rival explanations",
+    "criteria": [
+      "binding on qualified output",
+      "scope across architectures/customers",
+      "substitutability within window",
+      "qualified supply response",
+      "separate rent-capture assessment"
+    ],
+    "notAProbability": true
+  },
+  "topThree": [
+    {
+      "rank": 1,
+      "object": "先进逻辑制程合格晶圆产出（重点N3/N2）",
+      "companies": [
+        {
+          "name": "TSMC",
+          "ticker": "TSM",
+          "market": "NYSE ADR",
+          "role": "direct foundry"
+        },
+        {
+          "name": "ASML",
+          "ticker": "ASML",
+          "market": "Nasdaq / Euronext Amsterdam",
+          "role": "upstream lithography and productivity, not foundry"
+        }
+      ],
+      "support": [
+        "S1",
+        "S2"
+      ],
+      "steelmanAgainst": [
+        "S1",
+        "S3",
+        "S4"
+      ],
+      "independentCoWoSCandidateNotMerged": true
+    },
+    {
+      "rank": 2,
+      "object": "客户认证的HBM供给",
+      "companies": [
+        {
+          "name": "SK hynix",
+          "ticker": "000660",
+          "market": "KRX",
+          "role": "HBM supplier; non-HBM operations also material"
+        },
+        {
+          "name": "Micron",
+          "ticker": "MU",
+          "market": "Nasdaq",
+          "role": "HBM supplier; non-HBM operations also material"
+        },
+        {
+          "name": "Samsung Electronics",
+          "ticker": "005930",
+          "market": "KRX",
+          "role": "supplier and competitive counterevidence"
+        }
+      ],
+      "support": [
+        "S5",
+        "S6",
+        "S7"
+      ],
+      "steelmanAgainst": [
+        "S3",
+        "S5",
+        "S7"
+      ],
+      "sameSpecPriceSeriesStillUnknown": true
+    },
+    {
+      "rank": 3,
+      "object": "指定站址可靠电力的按期交付",
+      "companies": [
+        {
+          "name": "GE Vernova",
+          "ticker": "GEV",
+          "market": "NYSE",
+          "role": "generation/grid equipment and service"
+        },
+        {
+          "name": "Siemens Energy",
+          "ticker": "ENR",
+          "market": "Xetra",
+          "role": "generation/grid equipment and service"
+        },
+        {
+          "name": "Eaton",
+          "ticker": "ETN",
+          "market": "NYSE",
+          "role": "electrical distribution/switching/power management"
+        }
+      ],
+      "support": [
+        "S8",
+        "S9",
+        "S10",
+        "S12"
+      ],
+      "steelmanAgainst": [
+        "S1",
+        "S8",
+        "S11"
+      ],
+      "regionalBoundary": "can rank first for a specific new site without reliable interconnection; not universal global ordering"
+    }
+  ],
+  "challengers": [
+    "GPU/CUDA platform",
+    "CoWoS and advanced packaging",
+    "interconnect and cooling",
+    "end-customer monetization and financing",
+    "talent/data/software deployment"
+  ],
+  "sources": [
+    {
+      "id": "S1",
+      "urls": [
+        "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf"
+      ],
+      "scope": "TSMC 2026Q3法说全文，10-15，PDF第4—5、8、12页；制造缺口、N2扩产、供电走访及封装边界。发行人托管转录，直连403后由网页阅读取得，不记“源不存在”。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S2",
+      "urls": [
+        "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+      ],
+      "scope": "ASML Q3公告，10-14；2027/28设备供给判断与增产计划，非已实现2028交付。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S3",
+      "urls": [
+        "https://news.samsung.com/global/samsung-electronics-announces-second-quarter-2026-results"
+      ],
+      "scope": "三星2026Q2公告，7-30；HBM4销售及2nm HPC设计进展，非全部客户资格清单。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S4",
+      "urls": [
+        "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intel-completes-ramp-c-program-accelerating-momentum-for-secure-enclave.html"
+      ],
+      "scope": "Intel RAMP-C完成公告，7-28；原型与生态进展，不外推外部客户的大规模替换。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S5",
+      "urls": [
+        "https://s25.q4cdn.com/621799436/files/doc_financials/2026/q4/Q4-FY26-Prepared-Remarks.pdf"
+      ],
+      "scope": "美光FY2026Q4准备发言，9-30，PDF第3—5页；2027HBM协议、相对利润率与供给计划。财季截至9-03，不能称自然Q3全季。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S6",
+      "urls": [
+        "https://news.skhynix.com/en/q2-2026-business-results/"
+      ],
+      "scope": "SK海力士2026Q2公告，7-29；HBM4批量出货与扩产。没有把10月Q3邀请当Q3实绩。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S7",
+      "urls": [
+        "https://developer.nvidia.com/blog/introducing-nvidia-bluefield-4-powered-inference-context-memory-storage-platform-for-the-next-frontier-of-ai/"
+      ],
+      "scope": "NVIDIA CMX内存层次说明，3-16；读取原正文，未采用页面AI摘要的性能概括。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S8",
+      "urls": [
+        "https://insidelines.pjm.com/pjm-ferc-focus-on-large-load-challenges-at-tech-conference/"
+      ],
+      "scope": "PJM大负荷可靠性会议说明，10-22；会议10-21，负荷切换事件7-22。运营者原始说明，与设备厂商非同一发行人。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S9",
+      "urls": [
+        "https://assets.siemens-energy.com/dam/e8ced7ab-8dcc-48e5-b0b5-b4d500fee9a5/2026-09-30---Q4-FY26-Pre-Close-Call_transcript-pdf_Original%20file.pdf"
+      ],
+      "scope": "Siemens Energy财年末预关闭电话会，9-30，PDF第3—5页；价格/供给/预留槽位性质；不是正式全年财表。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S10",
+      "urls": [
+        "https://www.gevernova.com/news/articles/ge-vernova-releases-second-quarter-2026-financial-results",
+        "https://www.gevernova.com/news/press-releases/ge-vernova-announce-third-quarter-2026-financial-results-october-28"
+      ],
+      "scope": "GEV 2026Q2结果，7-22；10-13发布的Q3日程指向10-28，故本次不冒称已读Q3结果。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S11",
+      "urls": [
+        "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4"
+      ],
+      "scope": "微软FY2026Q4电话会，7-29，财季截至6-30；供需、上线效率与工作负载效率。能力新增和效率改善均为公司口径。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S12",
+      "urls": [
+        "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-reports-record-second-quarter-2026-results.html"
+      ],
+      "scope": "Eaton 2026Q2结果，Q2截至6-30；公告页面正文未明确发布日期，本次不以日程替代。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S13",
+      "urls": [
+        "https://investor.nvidia.com/files/content_files/TRANSCRIPT_-NVIDIA-Corp-NVDA-US-Q2-2027-Earnings-Call-26-August-2026-5_00-PM-ET.pdf"
+      ],
+      "scope": "NVIDIA FY2027Q2电话会，8-26，PDF第3、8、14页；供给受限和整条供应链陈述，财季截至7-26。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S14",
+      "urls": [
+        "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial"
+      ],
+      "scope": "Broadcom FY2026Q3结果，9-02，财季截至8-02；AI半导体混合口径，不当网络独立利润。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S15",
+      "urls": [
+        "https://ir.amkor.com/news-releases/news-release-details/tsmc-and-amkor-technology-announce-long-term-partnership"
+      ],
+      "scope": "TSMC—Amkor十年合作，6-16；封装/测试采购框架，不是合格产能验收。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    },
+    {
+      "id": "S16",
+      "urls": [
+        "https://www.vertiv.com/en-anz/about/news-and-events/news-releases/2026/vertiv-targets-up-to-30-more-cumulative-ai-token-output-in-first-12-months-using-nvidia-dsx-polar-deploys-approach-at-norway-site/"
+      ],
+      "scope": "Vertiv与NVIDIA部署方案，10-21；模型目标、现场采用和已实现产出区分。",
+      "retrieved": "2026-10-23",
+      "bodyRead": true
+    }
+  ],
+  "localOriginals": [
+    {
+      "file": "mu-q4.pdf",
+      "sha256": "2821d4ccaae50b40dcd28cd4e766c69c509e73d666e4109d5907c7205a03b700",
+      "storedIn": "temporary cache, not repository"
+    },
+    {
+      "file": "enr-preclose.pdf",
+      "sha256": "e5ed559d97bb7153edafe8545f73ec0121824788eb241fa0fd64a9985ef37750",
+      "storedIn": "temporary cache, not repository"
+    },
+    {
+      "file": "tsmc-jina.txt",
+      "sha256": "77647939ce26eff960f3a32d9031e201e744293c0a5d0cb85713f9501f116628",
+      "storedIn": "temporary cache, not repository"
+    }
+  ],
+  "retrievalNotes": [
+    "Exa search backend succeeded; earlier-task quota status not assumed to persist.",
+    "TSMC direct PDF returned403; web PDF extraction and Jina Reader retrieved actual issuer-hosted transcript.",
+    "NVIDIA technical-page AI-generated summaries excluded; original body inspected.",
+    "Samsung publication date verified July30. Eaton body lacks explicit publication date; no schedule substituted.",
+    "GEV Q3 scheduled October28 and Intel Q3 October29; no future results treated as actuals."
+  ],
+  "unresolved": [
+    "No comparable global bottleneck shadow-price dataset",
+    "No complete same-customer wafer/HBM/packaging wait decomposition",
+    "No complete qualified output/net price/product cash series",
+    "Company claims not equivalent to independent customer audit",
+    "Current stock valuation and margin of safety not assessed"
+  ],
+  "report": "reviews/2026-10-23-top-three-bottlenecks-steelman.md",
+  "completionChecks": {
+    "exactlyThreeRankedObjects": true,
+    "representativeCompanyRolesSeparated": true,
+    "steelmanSupportRebuttalAdjudicationAndFalsificationForEach": true,
+    "strongAlternativeRankingsConsidered": true,
+    "currentPrimarySourcesRead": true,
+    "allOriginalConstraintStateAndModelsUntouched": true
+  },
+  "publicationValidation": {
+    "buildPageTests": {
+      "passed": 51,
+      "failed": 0
+    },
+    "http": {
+      "route": "/reviews/2026-10-23-top-three-bottlenecks-steelman/",
+      "status": 200,
+      "expectedSectionsAndCompaniesFound": true
+    },
+    "trackedChangesRelativeToBaseline": [
+      "handoff.md"
+    ],
+    "AGENTSUnchanged": true,
+    "researchStateUnchanged": true,
+    "sourceReportRequiresNoNewModelOrStageDecision": true,
+    "browserSearch": {
+      "session": "topthree-1023",
+      "query": "前三卡点",
+      "nativeClickReached": "/reviews/2026-10-23-top-three-bottlenecks-steelman/",
+      "threeRankedSectionsRendered": true
+    }
+  }
+}

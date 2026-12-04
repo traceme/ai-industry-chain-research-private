@@ -1,0 +1,51 @@
+{
+  "asOf": "2026-10-15",
+  "source": "https://www.disco.co.jp/eg/ir/library/doc/news/202610061_Preliminary_Report_on_Non-Consolidated_Sales_Figures_and_Shipment_Figures_%28Second_Quarter_of_Fiscal_Year_2026%29.pdf",
+  "publicationDate": "2026-10-06",
+  "nature": "非合并季度初报；不代替正式合并报表",
+  "periods": [
+    {
+      "period": "FY2025Q4",
+      "calendar": "2026-01/03",
+      "salesJPYbn": 104.9,
+      "shipmentJPYbn": 98.1,
+      "shipmentLessSalesJPYbn": -6.8
+    },
+    {
+      "period": "FY2026Q1",
+      "calendar": "2026-04/06",
+      "salesJPYbn": 95.0,
+      "shipmentJPYbn": 116.5,
+      "shipmentLessSalesJPYbn": 21.5
+    },
+    {
+      "period": "FY2026Q2",
+      "calendar": "2026-07/09",
+      "salesJPYbn": 118.5,
+      "shipmentJPYbn": 123.9,
+      "shipmentLessSalesJPYbn": 5.4
+    }
+  ],
+  "updates": {
+    "C20-2": {
+      "reading": "【事实／非合并初报·一手】DISCO FY2026Q2（2026年7–9月）销售1185亿日元、出货1239亿，同比分别+38.9%/+60.0%；出货环比+6.4%。【计算】出货减销售为54亿，上季215亿；FY2025Q4为−68亿。设备销售按客户检查/验收确认，但两总额之差不是逐台未验收积压。精密设备/刀片砂轮仅定性称高位，分项金额未列；正式合并财报待10月22日。（来源：https://www.disco.co.jp/eg/ir/library/doc/news/202610061_Preliminary_Report_on_Non-Consolidated_Sales_Figures_and_Shipment_Figures_%28Second_Quarter_of_Fiscal_Year_2026%29.pdf，发布2026-10-06，原PDF文本与图像核验2026-10-15）",
+      "date": "2026年7–9月；初报2026-10-06；补核2026-10-15",
+      "status": "部分读数",
+      "review": "已读原PDF并目视核表；三期非合并销售/出货齐，耗材分项未披露"
+    },
+    "C20-3": {
+      "reading": "【事实／初步预告·一手】Camtek预告Q3收入1.60–1.61亿美元；公司称年初以来订单超过8亿美元、拟2026–27交付，不是期末积压或回款。【指引】Q4约1.80亿、2027初步展望超过8亿；原Q2正式收入1.332亿继续保留，预告没有新GAAP毛利率及先进封装收入占比。（来源：https://camtek.investorroom.com/2026-10-14-CAMTEK-PRE-ANNOUNCES-RECORD-Q3-REVENUES-ABOVE-GUIDANCE-PROVIDES-RECORD-Q4-GUIDANCE-AND-INITIAL-REVENUE-OUTLOOK-FOR-2027，发布2026-10-14，核验2026-10-15；正式Q3预计11月初）",
+      "date": "Q3初步收入；公告2026-10-14；核验2026-10-15",
+      "status": "部分读数",
+      "review": "新收入预告已核，与原Q2及未披露毛利/纯度分列"
+    }
+  },
+  "pdfSha256": "3e0194731239b3593d54e2a403600b87e54719783677d1ae4bccc2be9e1ff061",
+  "verification": "pdftotext -layout与整页PNG表头、单位、比较列及脚注目视一致",
+  "gaps": [
+    "设备/耗材分项金额",
+    "先进封装专属占比",
+    "逐台验收与回款匹配",
+    "正式Q2合并报表尚未发布"
+  ]
+}

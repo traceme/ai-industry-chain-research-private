@@ -1,0 +1,100 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/6920-T/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "ACTIS三年收入与订单反证",
+        "-125.3",
+        "选配件"
+      ],
+      "sha256": "4010440f42237a072dd863c7526643264434c5c284e5370912220a2b6e5c78a5"
+    },
+    {
+      "route": "/c/C17/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "ACTIS收入与取消反证",
+        "取消额"
+      ],
+      "sha256": "2713a7824e0fefd7435cf4fc1da1e308a866161651655be0e04f4e78750bf9e8"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十批",
+        "ACTIS三年产品收入"
+      ],
+      "sha256": "b9f1a70baab1f7efcd852103a80a66dcbeba1a746bda76d110d10d5002ca75f1"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十批历史补核",
+        "第七十批产品补核"
+      ],
+      "sha256": "97ddabcc0845def09080bed840d4958d49dfe4ce1101efb94ce22830ee371320"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "ea54460ec059af83e8ca65c1eecd7214f7f23bef87c93d1bfadfafd3b8f5cca7"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "970e505c72e35b369bae530dd1e94cda81d4cbbc30dd2fb8c3a718a054b9449c"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "1ac4164b650ef6432fcc49504014b81ea524bce9eb3be18eb9a4a52f19529fd2"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十批"
+      ],
+      "sha256": "dd2d5cd2aac68e44c1737a1e0c087298cd2f8f2cf086423481767dce4ef993cd"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第七十批：ACTIS收入与订单反证"
+      ],
+      "sha256": "ae5ded2577800b9d867e254eef7ad494230e7345530a0ec4be2ab17ec2720169"
+    }
+  ]
+}

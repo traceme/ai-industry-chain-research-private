@@ -1,0 +1,48 @@
+---
+import Base from '../layouts/Base.astro';
+import type { Document } from '../lib/kb';
+interface Props { document: Document; kind: string; collapsible?: boolean }
+const { document: doc, kind, collapsible = false } = Astro.props;
+const foldSections = collapsible && doc.sections.length > 0;
+const introduction = foldSections ? doc.html.slice(0, doc.html.indexOf(doc.sections[0].html)) : '';
+---
+<Base title={doc.title} active={kind === "复盘" ? "/evidence/" : "/changes/"}>
+  <div class="breadcrumbs"><a href="/evidence/">资料目录</a><span>/</span><span>{kind}</span></div>
+  <div class="page-heading"><p class="kicker">{kind} / {doc.date ?? '日期未填'}</p><h1>{doc.title}</h1></div>
+  <slot name="fields" />
+  <div class="reading-layout"><article class="prose dossier-body" data-research-body>
+    {foldSections ? <>
+      <Fragment set:html={introduction} />
+      {doc.sections.map((section, i) => <details class="ledger-section" open={i === 0}>
+        <summary set:html={section.html.slice(0, section.html.indexOf('</h2>') + 5)} />
+        <Fragment set:html={section.html.slice(section.html.indexOf('</h2>') + 5)} />
+      </details>)}
+    </> : <Fragment set:html={doc.html || '<p>未填</p>'} />}
+  </article><aside class="dossier-sidebar"><nav class="toc" aria-label="正文目录"><h2>目录</h2><ol>{doc.sections.map((s) => <li><a href={`#${s.id}`}>{s.title}</a></li>)}</ol>{!doc.sections.length && <p>未填（暂无章节）</p>}<p><a href="/reviews/">历史复盘目录</a></p></nav></aside></div>
+  {foldSections && <script is:inline>
+    (() => {
+      function revealSection() {
+        let id;
+        try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+        const target = document.getElementById(id);
+        const section = target?.closest('details.ledger-section');
+        if (!section) return;
+        section.open = true;
+        requestAnimationFrame(() => target.scrollIntoView());
+      }
+      window.addEventListener('hashchange', revealSection);
+      window.addEventListener('click', (event) => {
+        const link = event.target.closest?.('.toc a');
+        if (link?.hash && link.hash === location.hash) revealSection();
+      });
+      revealSection();
+    })();
+  </script>}
+</Base>
+
+<style>
+  .ledger-section { margin-block: 18px; padding: 16px; border: 1px solid var(--rule); border-radius: 12px; background: var(--bg-card); }
+  .ledger-section > summary { color: var(--ink); overflow-wrap: anywhere; }
+  .ledger-section > summary :global(h2) { display: inline; margin: 0; padding: 0; border: 0; font-size: 1.15em; }
+  .ledger-section > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+</style>

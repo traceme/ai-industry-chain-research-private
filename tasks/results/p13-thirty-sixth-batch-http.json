@@ -1,0 +1,126 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "4018ae696d7d6078b85f831b97c24357b6f75bbee87c01e1034ed024c1adc808"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "df192e5ea1ee75d3c1255853a3e180f689aacd591cf4abe77e32febcbf1a0c26"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十六批更新",
+      "termFound": true,
+      "sha256": "7a90a83f2a958f243d6d1cdf08605d37f73dd588879c4db36d565b898bb9cdb8"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "88deb2343d45678fba0495771cf26392aa07485d0c000ea22cc72ab32b3e240a"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "99e990eeabdefb31ffc74efd8749c5d8529fd2f3c6a2e13db4d3cb28e3a12cd1"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计219行",
+      "termFound": true,
+      "sha256": "3c08e21567a643f48a94fad7ab874f0aa92887b22ca74a60f06d774cbac1707d"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十六批：封装与测试合同、产能口径",
+      "termFound": true,
+      "sha256": "d06cc19247527441619258ab4fd15859ddc6022477272b0351258812de4bd5fb"
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "通电、RFS、客户接受与GPU利用率逐层区分",
+      "termFound": true,
+      "sha256": "34a6ddb9d34423bb1e52c8e7d1efffbe87f61ed70cd7e6637ada4bbf7773605f"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第三十三批：付费采用、成本代理与融资交割",
+      "termFound": true,
+      "sha256": "d3aaf3fdb69d5df3e2aecf3f4364131e0a455c923780a9129ef1a47c79d2aa0d"
+    },
+    {
+      "route": "/c/C02/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "CoWoS：截至2027扩张与年末插值不是实测序列",
+      "termFound": true,
+      "sha256": "0b54578f8c5868613814e0d826d83cfd7a13dabcfe2cd0417a8cd2e7ef06d1a2"
+    },
+    {
+      "route": "/c/C09/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "合同去重：805亿是三笔历史合计，MSVP不是TC bonder",
+      "termFound": true,
+      "sha256": "12937412c8168f7974cbd11499b5b97e390a9f8899b8afc50585f30f94465f8f"
+    },
+    {
+      "route": "/c/C19/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "ISC扩产：300亿包含在1000亿计划内",
+      "termFound": true,
+      "sha256": "f9a84548f94d1ae21e806a3051ef789d9f9b3f656b2960311d0737111e945935"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

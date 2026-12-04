@@ -1,0 +1,184 @@
+Title: YieldStar 1390 – Metrology & inspection systems | ASML
+URL: https://www.asml.com/en/products/metrology-and-inspection-systems/yieldstar-1390
+Published: N/A
+Author: N/A
+Highlights:
+# YieldStar 1390
+
+The standalone optical metrology system offers increased throughput for post-etch process monitoring 
+
+#### Key features & benefits
+
+The YieldStar 1390 is the successor to the YieldStar 1385. It enables chipmakers to quickly and accurately measure in-device overlay with nanometer-level precision. 
+
+With post-etch metrology, chipmakers can monitor overlay directly on device structures, and they can do it faster than with scanning electron microscope solutions. This keeps costs down while improving overlay performance and chip yield and providing better insight into production process performance.
+
+The YieldStar 1390 offers increased throughput and accuracy thanks to a new higher-intensity light source. Additionally, advances in the system’s machine learning algorithm and signal processing extend its post-etch metrology applications to in-device tilt and critical dimension (CD).
+
+---
+
+Title: Annual General Meeting of ASML Holding NV
+URL: https://ourbrand.asml.com/asset/d5e933d7-78d0-406c-aed7-a46626e63381/2026_-AGM-_presentation.pdf
+Published: N/A
+Author: Monique Mols
+Highlights:
+Page 16
+
+##### Holistic Lithography focuses on improving accuracy and patterning yield to maximize value for our customers
+
+• Our optical metrology and e-beam inspection business has grown by ~30% in 2025, stressing the increased need for those applications 
+• We made significant progress on Multi e-beam wafer inspection, and it is now ready for High Volume Manufacturing 
+• We shipped the first YieldStar 1390 to a customer in 2025, offering increased throughput for post-etch process monitoring
+
+...
+
+Applications:
+
+• Metrology & Inspection systems sales increased 28% 2 to €825 million due to higher YieldStar and e-beam systems sales 
+• Multi e-beam Inspection adoption increasing, enabled by improved maturity & productivity
+
+---
+
+Title: ASML Optical Metrology | BizTear
+URL: https://biztear.com/products/asml-optical-metrology/
+Published: N/A
+Author: N/A
+Highlights:
+Optical Metrology is ASML's light-based measurement capability for checking patterning performance on wafers. Its YieldStar systems help manufacturers monitor alignment and related process behavior quickly enough to support production control. [S18] [S19]
+
+The purpose is not to print the pattern, but to discover whether the process is staying within the conditions needed for good output.
+
+...
+
+YieldStar sits in the observation and control layer around lithography. It complements scanners, computational models and electron-beam inspection.
+
+Pre-etch and post-etch measurement answer different questions. One can examine the result in resist before further processing; the other can examine patterns after etch has changed the physical structure. [S1]
+
+The portfolio therefore contains different systems and applications. One model's capabilities should not be assigned indiscriminately to every YieldStar product.
+
+...
+
+Manufacturing processes drift. Equipment, materials and upstream operations can change the way patterns land on the wafer.
+
+Without timely measurements, a line may continue producing wafers under conditions that have moved outside the acceptable process window. Discovering the problem only at final test can waste both materials and manufacturing time.
+
+Optical measurement offers a way to observe relevant variation earlier and with sufficient sampling speed for production use.
+
+...
+
+Models and recipes translate the response into useful measurements. Engineers or control software then use the information to identify variation and determine an appropriate correction. [S19] [S55]
+
+...
+
+The fab can detect relevant deviations earlier and apply validated corrections. That can protect yield or reduce time spent diagnosing the process.
+
+More measurements are not automatically better. Poor sampling or an inaccurate model can create false confidence or unnecessary adjustments.
+
+## Who Uses It?
+
+Lithography, metrology and process-control engineers use the results. Production managers care about their effect on yield, cycle time and excursions.
+
+The buyer is the manufacturing organization responsible for the wafer process. A measurement tool's value is realized through the decisions it improves, not through a standalone measurement count.
+
+Different users may need different information: a development team investigating a new stack has a different task from a production team monitoring a qualified line.
+
+...
+
+A pre-etch measurement observes patterns before the subsequent etch process changes them. This can help separate exposure-related behavior from downstream effects.
+
+Post-etch measurement observes a later physical state closer to the structures that matter to the finished device. It can reveal variation that would not be fully captured by examining resist alone. [S1]
+
+The two views are complementary. Choosing between them depends on the control question, measurement feasibility and acceptable delay.
+
+## What It Depends On
+
+The system needs suitable targets or measurable structures, a calibrated optical model, reliable wafer positioning and recipes appropriate to the material stack.
+
+Integration with the fab's data and control systems is also important. A correct measurement that arrives too late or cannot be connected to an action may have limited production value.
+
+Optical methods have limits in resolution and interpretability. Some questions need higher-resolution investigation using electron-beam techniques.
+
+## What Depends on It?
+
+A patterning-control strategy can use optical data to maintain overlay and other relevant process conditions. Computational models can also use observations to improve their representation of wafer behavior.
+
+That dependency is a control relationship, not proof that every production decision is fully automated. Engineers still establish recipes, validate corrections and investigate unexpected behavior.
+
+## Customer Economics
+
+Customers balance precision, repeatability, sampling density and throughput. Slower measurement may provide rich information but reduce how often the fab can sample production.
+
+ASML reported first shipment of YieldStar 1390 in 2025 for post-etch monitoring, with higher-throughput capability and recipe-related software improvements. That is a dated product milestone, not proof that every customer has deployed it. [S1] [S55]
+
+The commercial objective is a better decision soon enough to protect output. Cost per measurement matters alongside the value of the manufacturing problem avoided.
+
+## Key Milestones
+
+### Development of YieldStar
+
+Optical metrology became part of ASML's broader approach to patterning control, linking observation with scanner and software capabilities. [S18]
+
+### 2025 — YieldStar 1390 shipment
+
+The annual report establishes the first-shipment milestone for the post-etch system. [S1]
+
+### Continuing portfolio development
+
+ASML describes separate pre-etch and post-etch products. Roadmap statements for a later model must remain distinct from achieved customer qualification. [S1] [S18]
+
+## Why It Matters to ASML
+
+Measurement extends the company's role from producing an exposure to helping maintain a controllable manufacturing process. It creates another connection between customer learning and the scanner portfolio.
+
+The market remains competitive. ASML's scanner integration can be useful, but does not remove the customer's need to compare measurement performance and application fit with other process-control options.
+
+---
+
+Title: ASML Holding (AMS:ASML) FY 2026 Earnings Call Transcript & Audio
+URL: https://stockanalysis.com/quote/ams/ASML/transcripts/596189-agm-2026/
+Published: 2026-04-22T00:00:00.000Z
+Author: N/A
+Highlights:
+You see with this curve that EUV is also becoming a real workhorse of the industry for every advanced customer today, for many years to come. This year we made huge progress with one of our critical product, the TWINSCAN NXE:3800. This was a very revolutionary product with a lot of changes. It took us a bit of time basically to mature the platform, but we are there. We also, by the end of 2025, have shipped a total of eight High-NA systems. Those system are being qualified, they are being used by our customer basically to prepare their factory to use also the technology moving forward. What's very important there is that the second generation of High-NA, the EXE:5200B, is now with our customer, and this is the tool they plan to use basically in high volume manufacturing.
+
+...
+
+This is still, of course, a very important part of our business.
+
+...
+
+We started also to ship scanners that are going to be more fit for advanced packaging. Advanced packaging that is critical also basically for the 3D integration, for the collection of chips together. We see quite some traction also on this product, indicating that this also become a real opportunity for ASML. Holistic lithography remains essential. We have seen an increase of our business on lithography. I talked a lot about it. Metrology has seen a major increase also last year, more than 30%. When it comes to overlay metrology, when it comes to eBeam, we see major interest from our customer. I think one of the key things we'll see in the next couple of years is Multi-Beam becoming also a more mainstream product in our customer fabs. We've been working on that for quite some years. This is also difficult technology.
+
+ Sometimes we call it the EUV of metrology because of the complexity of what has to be done there. I think it's almost prime time for this product. We continue to work on other metrology tool such as the YieldStar 1390, which allow us to measure overlay basically after etch, opening new ways for our customer to control their process. The last thing I'd like to touch on when it comes to product is, of course, the partnership we created with Mistral. It's a bit less than a year now. It's a lot less than a year, in fact. I should say six- eight months. Of course, this is work in progress. There are three reasons we wanted to work with them. The first one was to bring AI as quickly as possible to ASML, because as you know, ASML is a very complex organization.
+
+...
+
+Returned EUR 8.5 billion to shareholders in a combination of dividend and share buybacks. As Christophe pointed out, we invested EUR 1.3 billion in Mistral AI and the strategic partnership that we have with them as Christophe just explained. Clearly, EUV was a big growth engine for us in 2025. If you look at the total sales for EUV in a ... Again, Christophe pointed out revenue recognition for the first B model. This is the first model really suited and really geared towards high volume manufacturing.
+
+ We were able to complete a site acceptance test for that system in 2025, so a good milestone having been achieved there. If we look at DUV decreased a little bit, primarily because of the dry business. The wet business, the immersion business, so the leading technology within DUV are still very strong, but it was pretty clear that our customers were really focused on getting the long lead time items in. I think 2025 also for them was a little bit of a year of how exactly is the business going to develop. A little bit slow, I would say, in the first quarters. As Christophe pointed out, really in the last quarter, I think our customers got conviction that the AI investments that are being made by their customers and by the customers of their customers were really very substantive.
+
+...
+
+If we look at the application business, again, Christophe said it there, the metrology and inspection business increased 28% to EUR 825 million, in a combination of both YieldStar and eBeam. I think particularly the development, the momentum behind Multi-Beam. We've been talking about Multi-Beam for many, many years, and I think this year is really the year 2025 that you could see a breakthrough, really the adoption of customers, the order momentum there being very, very strong. The increased maturity of the product, but also the increase of productivity, the fact that we went to 5 by 5 beams, of course, helped there quite a bit. I think that combination really manifested itself in strong adoption and really good customer attraction on that front. Finally, installed base, really running on all cylinders. You will see it in a moment also when we look at the numbers.
+
+---
+
+Title: Press conference ASML
+URL: https://ourbrand.asml.com/m/1a5a2a9d0491701c/original/2026_01_28-Presentation-ASML-Press-Conference-Q4FY2025_FINAL.pdf
+Published: N/A
+Author: Monique Mols
+Highlights:
+Page 17
+
+##### Holistic Lithography focuses on improving accuracy and patterning yield to maximize value for our customers
+
+• Our optical metrology and e-beam inspection business has grown by ~30% in 2025, stressing the increased need for those applications 
+• We made significant progress on Multi e-beam wafer inspection, and it is now ready for High Volume Manufacturing 
+• We shipped the first YieldStar 1390 to a customer in 2025, offering increased throughput for post-etch process monitoring
+
+...
+
+Applications:
+
+• Metrology & Inspection systems sales increased 28% 1 to €825 million due to higher YieldStar and e-beam systems sales 
+• Multi e-beam Inspection adoption increasing, enabled by improved maturity & productivity

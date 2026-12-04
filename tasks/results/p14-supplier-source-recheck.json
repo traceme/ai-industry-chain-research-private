@@ -1,0 +1,99 @@
+{
+  "verifiedAt": "2026-10-18T23:46:50.662240+00:00",
+  "sources": {
+    "MRVL:annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch52-annual.pdf",
+      "sha256": "f85505510d8bf15e877f08298013d088c16c7a40e0810a6dea8c87ca8a376ed8",
+      "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000011/0001835632-26-000011.pdf",
+      "publicationDate": "2026-03-11",
+      "period": "2026-01-31",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管披露；同源不算独立客户证据",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch52-annual.txt",
+      "textSha256": "2754bf727a3149beba5212db0b8df179ac6ec389c92cae1f78f06d257b62b96d",
+      "reviewDate": "2026-10-19",
+      "extractedTextSha256": "2754bf727a3149beba5212db0b8df179ac6ec389c92cae1f78f06d257b62b96d"
+    },
+    "MRVL:q2": {
+      "path": "/tmp/ai-chain-p14-mrvl-q2.txt",
+      "sha256": "72e33bd83ea224a65e8922aff3cbdf91eb50e1e88a15255603d19cd40606ae10",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
+      "publicationDate": "2026-08-28",
+      "period": "2026-08-01",
+      "accessDate": "2026-10-19",
+      "nature": "发行人监管披露；同源不算独立客户证据",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch52-q2.txt",
+      "textSha256": "c498c3232ec22c852279b3280412d999d4522dd6092eeb615577a6925a3ec25e",
+      "archivedUrl": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf",
+      "method": "agent-reach/Jina Reader; same issuer, not independent evidence",
+      "reviewDate": "2026-10-19",
+      "extractedTextSha256": "72e33bd83ea224a65e8922aff3cbdf91eb50e1e88a15255603d19cd40606ae10"
+    },
+    "ONTO:annual": {
+      "path": "/tmp/ai-chain-p13-20261015/onto-fy25-official.pdf",
+      "sha256": "34061938637049e93ed7f31a586bdf9e334ca5631463b2f77d3bd5bddb7b9497",
+      "url": "https://s24.q4cdn.com/480160064/files/doc_financials/2025/ar/onto-innovation-annual-report-25-web-IR.pdf",
+      "reportOrPublicationDate": "FY2025截至2026-01-03；原PDF发布日期未单列",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证",
+      "textPath": "/tmp/ai-chain-p13-20261015/onto-fy25-official-layout.txt",
+      "textSha256": "856e2a6747ddd602551ebfd86d4a9ea94d3fafd6ff41c8a5ef204d9be33b8ad0",
+      "captureDate": "2026-10-15；本批重新核读和渲染",
+      "reviewDate": "2026-10-19",
+      "extractedTextSha256": "856e2a6747ddd602551ebfd86d4a9ea94d3fafd6ff41c8a5ef204d9be33b8ad0"
+    },
+    "ONTO:q2": {
+      "path": "/tmp/ai-chain-p14-onto-q2.txt",
+      "sha256": "2986fb93e2fd095f4cb53d470aaa9d64bbe79db35c356e69eed07740175edad1",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
+      "reportOrPublicationDate": "2026-08-06；截至2026-06-30",
+      "accessDate": "2026-10-19",
+      "nature": "发行人监管原文/同源，不计独立客户验证",
+      "archivedUrl": "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
+      "method": "agent-reach/Jina Reader; same issuer, not independent evidence",
+      "reviewDate": "2026-10-19",
+      "extractedTextSha256": "2986fb93e2fd095f4cb53d470aaa9d64bbe79db35c356e69eed07740175edad1"
+    },
+    "ONTO:closing": {
+      "path": "/tmp/ai-chain-p13-20261015/batch53-rigaku-close-sec.txt",
+      "sha256": "5724ecd71818a6254cefe1be64bace0af5c66ef27ba03d7d3c23d8e487c9322e",
+      "url": "https://www.sec.gov/Archives/edgar/data/704532/000119312526341337/d125405d8k.htm",
+      "reportOrPublicationDate": "2026-08-10",
+      "accessDate": "2026-10-16",
+      "nature": "发行人监管原文/同源，不计独立客户验证",
+      "reviewDate": "2026-10-19",
+      "extractedTextSha256": "5724ecd71818a6254cefe1be64bace0af5c66ef27ba03d7d3c23d8e487c9322e"
+    },
+    "CAMT:q2": {
+      "url": "https://cdn.camtek.com/wp-content/uploads/Q22026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch46-q2.pdf",
+      "sha256": "95a7cd1235b39d211a488bdc26081b544cd8a6b8ecbc70e7f510d3839d7e2625",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch46-q2.txt",
+      "textSha256": "b3e1b8a136ac3edc8d9ce2a4be5544033f44173252213d0804693622f2978b40",
+      "accessDate": "2026-10-16",
+      "publicationDate": "2026-08-10",
+      "nature": "一手披露；各期及SEC/IR均同一发行人",
+      "acceptedForCalculations": true,
+      "reviewDate": "2026-10-19",
+      "extractedTextSha256": "b3e1b8a136ac3edc8d9ce2a4be5544033f44173252213d0804693622f2978b40"
+    }
+  },
+  "sourceHashesMatch": true,
+  "onlineReviewURLs": [
+    "https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm",
+    "https://www.sec.gov/Archives/edgar/data/704532/000119312526338401/onto-20260630.htm",
+    "https://www.sec.gov/Archives/edgar/data/704532/000119312526341337/d125405d8k.htm",
+    "https://cdn.camtek.com/wp-content/uploads/Q22026.pdf"
+  ],
+  "PDFImagesViewed": [
+    "/tmp/ai-chain-p14-suppliers/mrvl-annual-profit.png",
+    "/tmp/ai-chain-p14-suppliers/onto-annual-profit.png",
+    "/tmp/ai-chain-p14-suppliers/camt-balance.png",
+    "/tmp/ai-chain-p14-suppliers/camt-profit.png"
+  ],
+  "limitations": [
+    "Annual and Camtek PDF binaries are archived versions; review date is not a new disclosure date.",
+    "MRVL and ONTO Q2 SEC Reader bodies freshly retrieved October 19; issuer mirrors are not independent sources.",
+    "No market quote update, normalized base or current ordinary-equity value."
+  ]
+}

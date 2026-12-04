@@ -1,0 +1,87 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-18T23:47:48.089707+00:00",
+  "status": "progress; published; full goal remains active",
+  "validation": {
+    "modelChecks": 19,
+    "financialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 179,
+    "HTTPRoutes": 10,
+    "numericCellsMatched": 60,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "actualPagefindClick": true
+  },
+  "coverage": {
+    "companyProfiles": 22,
+    "companiesWithForwardModels": [
+      "2330-TW",
+      "3443-TW",
+      "6146-T",
+      "6920-T",
+      "ASML",
+      "AVGO",
+      "BESI-AS",
+      "CAMT",
+      "CDNS",
+      "MRVL",
+      "ONTO",
+      "SNPS"
+    ],
+    "remainingCompanies": [
+      "267260-KS",
+      "298040-KS",
+      "3661-TW",
+      "600089-SS",
+      "APLD",
+      "CEG",
+      "NRG",
+      "TLN",
+      "VST",
+      "WULF"
+    ],
+    "newPaths": 15,
+    "newAnnualCashRows": 150
+  },
+  "evidence": [
+    "p14-supplier-source-recheck.json",
+    "p14-supplier-forward-http.json",
+    "p14-supplier-forward-layout.json",
+    "p14-supplier-forward-search.json"
+  ],
+  "logs": [
+    "/tmp/ai-chain-p14-supplier-model.log",
+    "/tmp/ai-chain-p14-supplier-tests.log",
+    "/tmp/ai-chain-p14-supplier-build.log"
+  ],
+  "hashes": {
+    "tasks/p14_supplier_conditional_dcf.py": "793f19759c50872b8497b9e88cd5b1f8a1bcd3f7dff109a0e48533db1a6479e1",
+    "tasks/p14_besi_conditional_dcf.py": "acc0650efde8849161b0799058c6c2624de5a00000b77f064a83c4ec8c32ed49",
+    "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+    "reviews/2026-10-19-supplier-capital-valuation.md": "94f26d6c79c9b806fcf6605519f2e0afe07dea4a9562bad6371badd20ce38410",
+    "companies/MRVL.md": "c9322169c255033a9230db330734da636f1a57d980e81c056a8708c7325f7d05",
+    "companies/ONTO.md": "563a45e5970c24b570acf8f79a99a5982a64ba00abc7e89f441a9eabb1e66880",
+    "companies/CAMT.md": "33c4c42f2dc14912a6bea66d13965b49f8b0e137e952e0b47e542d41e6ceba9a",
+    "signals/_weekly-status.md": "c1f2ecc0c053049dfb04c5adef8e53ca4c7bd1540bd7142108a368c800354250",
+    "signals/_valuation-readiness.md": "1cab11edeb33b68472012d0f8146e90c5ecbc41eba34ab39a7de4eb6744674cd",
+    "watchlist.md": "3e3cb33bc5ea2b3421292d047885ff4ec7a72b776d4e6d9ed8f8aaaa4161e7d2",
+    "docs/BRIEF.md": "6eb82fafd58ebfb613cac48baf3c9394ab6d2dfdc7ce77c13c1181cddf7fa310",
+    "docs/PHASE.md": "4d15c25ebe4cee72743d70d5ed7ec6f7c8067f538e936079cc42d9ffd23ad207",
+    "docs/NEXT-PHASE.md": "ac0ea90312e7677e699416f7c82a5990c94956e89c03d20606541b7e73d64345"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": "Prior actual high-value closures and official dates preserved; upcoming actual results not yet available. No unnecessary repeat calendar poll counted as progress.",
+    "2_cards": "Nine six-field cards retained; regression checks pass. Product-level gaps remain explicit.",
+    "3_cashValuation": "Three further source-bound profit/reinvestment paths and capital allocation policies published. Twelve companies now modeled; normalization/current capital/ordinary-share allocation and ten further companies still incomplete.",
+    "4_sharedStatus": "Homepage, targets, progress and brief render same current Markdown status; watchlist summary aligned. Latest publication and remaining scope in handoff."
+  },
+  "previousGoalTurn": "progress: four-company publication and SNPS normalization delivered; this turn added three companies; no blocker streak",
+  "legacyFullAcceptance": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "goalComplete": false
+}

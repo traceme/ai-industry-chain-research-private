@@ -1,0 +1,76 @@
+{
+  "date": "2026-11-25",
+  "scope": "网站信息架构、收费机制导航与重复内容合并；发布前本地验收",
+  "status": "passed",
+  "automated": {
+    "unitTests": 180,
+    "builtPageTests": 63,
+    "t3": "passed",
+    "financialModelAudit": 53
+  },
+  "browser": {
+    "responsiveCases": 60,
+    "bothThemeCases": 48,
+    "extraBreakpointCases": 12,
+    "screenshots": 18,
+    "evidence": [
+      "browser-checks.json",
+      "supplemental-checks.json"
+    ],
+    "flows": [
+      "机制、处置与关键词交集",
+      "152家重置与135家未知",
+      "URL恢复与公司深链接",
+      "产业比较筛选",
+      "旧框架锚点展开",
+      "旧首页图谱跳转",
+      "历史复盘搜索",
+      "主题持久化",
+      "实际HTTP Pagefind搜索",
+      "估值表局部滚动",
+      "页内导航",
+      "键盘跳过导航"
+    ]
+  },
+  "requirements": [
+    {
+      "requirement": "四个主入口及归档分层",
+      "files": [
+        "site/src/layouts/Base.astro",
+        "site/src/pages/evidence.astro"
+      ]
+    },
+    {
+      "requirement": "季度判断与贯通示范合并",
+      "files": [
+        "site/src/pages/index.astro"
+      ]
+    },
+    {
+      "requirement": "收费机制→替换成本→现金→价格→反证",
+      "files": [
+        "docs/RESEARCH-GUIDE.md",
+        "site/src/pages/framework.astro",
+        "site/src/pages/compare.astro"
+      ]
+    },
+    {
+      "requirement": "当前七家公司情景与旧筛查明确分开",
+      "files": [
+        "site/src/components/ValuationBoard.astro",
+        "site/src/pages/compare/us.astro"
+      ]
+    }
+  ],
+  "boundaries": {
+    "mechanismMappedCompanies": 17,
+    "unclassifiedCompanies": 135,
+    "usScreenCompanies": 152,
+    "registerItems": 84,
+    "latestSevenPriceDate": "2026-11-23",
+    "originalScreenPriceDate": "2026-11-20",
+    "newMarketData": false,
+    "stageOrObservationWindowChanged": false,
+    "preexistingOutputDirectoryModified": false
+  }
+}

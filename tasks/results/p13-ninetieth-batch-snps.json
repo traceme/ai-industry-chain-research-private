@@ -1,0 +1,96 @@
+{
+  "date": "2026-10-16",
+  "scope": "SNPS Processor IP处置现金与买方对价交叉核对；实付息税取证边界",
+  "sources": {
+    "seller": {
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch90-snps-q3-reader.txt",
+      "sha256": "f92b6218c0b0acd17de9918bb3e204301f39b9285953c54cb711c9798c0ebe33",
+      "filingDate": "2026-08-26",
+      "periodEnd": "2026-07-31",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "acceptedForFinancialFields": true
+    },
+    "buyer": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1709048/000170904826000219/gfs-20260630_d2.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch90-gfs-half-reader.txt",
+      "sha256": "aeb16ab88eb22b61b7fee4c072662b3ebce0beff39d21adae142f6d6ac98d465",
+      "filingDate": "2026-08-05",
+      "periodEnd": "2026-06-30",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "acceptedForFinancialFields": true
+    },
+    "sellerIndex": {
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/0000883241-26-000025-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch90-snps-q3-index.txt",
+      "sha256": "a92ab5ccb30433138eee42a88bd2ebc8355bfefeaa60194c5c168496d78f1436",
+      "filingDate": "2026-08-26",
+      "periodEnd": "2026-07-31",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "acceptedForFinancialFields": false
+    },
+    "sellerXbrl": {
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000088324126000025/snps-20260731_htm.xml",
+      "path": "/tmp/ai-chain-p13-20261015/batch90-snps-xbrl-reader.txt",
+      "sha256": "2abd552aa9a71e206b814bc00c335270664d523a8d09a21b0ca560e86cd85f06",
+      "filingDate": "2026-08-26",
+      "periodEnd": "2026-07-31",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "acceptedForFinancialFields": false
+    }
+  },
+  "transaction": {
+    "closingDate": "2026-06-01",
+    "buyer": "GlobalFoundries",
+    "seller": "Synopsys",
+    "currency": "USD",
+    "unit": "million",
+    "buyerCash": 440,
+    "buyerContingentConsideration": 4,
+    "buyerReplacementShareAwards": 11,
+    "buyerPurchaseConsideration": 455,
+    "buyerH1AcquisitionCashNet": 440,
+    "sellerCashConsideration": 443.3,
+    "sellerCashProceedsNet": 440.022,
+    "sellerCashConsiderationPrecision": 0.1,
+    "sellerCashProceedsPrecision": 0.001,
+    "buyerPrecision": 1,
+    "netCashMatchesBuyerAtReportedPrecision": true,
+    "grossNetDifferenceArithmetic": "3.278",
+    "grossNetDifferenceIsApproximate": true,
+    "grossNetDifferenceCauseVerified": false,
+    "sellerPretaxGain": 425.406,
+    "sellerCashFlowGainAdjustment": 380.527,
+    "operatingCashOrValuationChanged": false
+  },
+  "sourceIndependence": "买卖双方为两个申报主体；可交叉核对交易现金，同一交易不构成两个客户订单，SEC/IR镜像不增加独立来源",
+  "interestTaxProbe": {
+    "rawHtmlAccess": "403",
+    "indexObtained": true,
+    "xbrlReaderObtained": true,
+    "xbrlTagsPreserved": false,
+    "currentNineMonthCashInterestObtained": false,
+    "currentNineMonthCashTaxObtained": false,
+    "absenceOfFactsInOriginalXbrlProven": false
+  },
+  "retrievalLimits": [
+    "GF官方PDF直下403；web取得PDF文本，但截图工具未向本会话返回可见图像，不宣称目视PDF。数字采用可读SEC HTML表。",
+    "SNPS Reader XBRL失去元素标签和contextRef，不据此认定现金息税为零或原始文件未披露。"
+  ],
+  "closedFields": [
+    "取得交易对手的现金/或有对价/替代股权奖励构成",
+    "卖方处置净流入与买方现金在百万美元精度下交叉匹配"
+  ],
+  "remaining": [
+    "卖方总现金对价与处置净流入约3.3百万美元差异的明确调节",
+    "完整TTM现金息税、非经营资产及正常化现金/EV",
+    "有机EDA续费与净价三期核心实绩、完整流动性和纯度"
+  ],
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false
+}

@@ -1,0 +1,96 @@
+{
+  "date": "2026-10-16",
+  "sources": [
+    {
+      "id": "rule57",
+      "url": "https://twse-regulation.twse.com.tw/TW/law/DOC01.aspx?FLCODE=FL007043&FLNO=57",
+      "path": "/tmp/ai-chain-p13-20261015/batch99-rule57.html",
+      "sha256": "7c063747d09f63b0b7aca6408d7c1162b4557e9e5aa48a96dfc3a4530705cfba",
+      "nature": "规则；整部修正日不是本条独立修正日",
+      "publicationDate": "2026-06-24",
+      "collected": "2026-10-16"
+    },
+    {
+      "id": "form42",
+      "url": "https://twse-regulation.twse.com.tw/TW/GetFile.ashx?FILEID=0000234756",
+      "path": "/tmp/ai-chain-p13-20261015/batch99-gdr-form42-mobile.pdf",
+      "sha256": "7ee5e65f11f46c70856ffa1bd536f2aa680f956b263e45ed56bb989b2640657b",
+      "nature": "空白附表；下载用同一官方站移动文件路径",
+      "publicationDate": null,
+      "collected": "2026-10-16"
+    },
+    {
+      "id": "october",
+      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t47sb25?firstin=true&step=2&TYPEK=sii&type=&co_id=3661&num=0&location_id=3&ym0=11510",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-alchip-11510.html",
+      "sha256": "f84392ef2b30744763c0d8426415d6a70e63453acfaced24617bc2eeb6f5be8f",
+      "nature": "实际查询无资料；不是余额观测",
+      "publicationDate": null,
+      "collected": "2026-10-16",
+      "method": "POST",
+      "parameters": {
+        "firstin": "true",
+        "step": "2",
+        "TYPEK": "sii",
+        "type": "",
+        "co_id": "3661",
+        "num": "0",
+        "location_id": "3",
+        "ym0": "11510"
+      }
+    },
+    {
+      "id": "july",
+      "url": "https://mopsov.twse.com.tw/mops/web/ajax_t47sb25?firstin=true&step=2&TYPEK=sii&type=&co_id=3661&num=0&location_id=3&ym0=11507",
+      "path": "/tmp/ai-chain-p13-20261015/batch99-mops-11507.html",
+      "sha256": "986b57f092502f412d49a330ad4fb50aa60ee5c07806832e714f065ef1c2f918",
+      "nature": "同一发行人历史申报复读；不是新观测",
+      "publicationDate": null,
+      "collected": "2026-10-16",
+      "method": "POST",
+      "parameters": {
+        "firstin": "true",
+        "step": "2",
+        "TYPEK": "sii",
+        "type": "",
+        "co_id": "3661",
+        "num": "0",
+        "location_id": "3",
+        "ym0": "11507"
+      }
+    }
+  ],
+  "deadline": {
+    "monthMidpointDay": 15,
+    "midpointReportDueDay": 20,
+    "monthEndDueNextMonthDay": 5,
+    "actualCheckDate": "2026-10-16",
+    "nextCheckDate": "2026-10-21"
+  },
+  "pdfVisualReview": {
+    "page": 1,
+    "passed": true,
+    "image": "/tmp/ai-chain-p13-20261015/batch99-gdr-form42.png",
+    "downloadUrl": "https://twse-regulation.twse.com.tw/m/Controls/GetFile.ashx?FID=0000234756"
+  },
+  "mapping": {
+    "templateBalance": "K=E-F+G+H+I+J",
+    "mopsBalance": "J=E-F+G+H+I",
+    "templateReissueCapacity": "L=D-K",
+    "mopsReissueCapacity": "K=D-J"
+  },
+  "ruleAndSchemaVerified": true,
+  "reportingDateConventionVerified": false,
+  "octoberBalanceObtained": false,
+  "fullCompanyAcceptance": false,
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false,
+  "nextAction": "十月月中余额于10月21日复核（若新披露提前出现则提前）；按字段含义匹配附表与MOPS，继续查07-07日期及六月/七月余额确认规则、分系列，不重复同日空查询",
+  "limits": [
+    "模板不替代实际申报，不能按字母映射或零填缺项",
+    "脚注针对海外店头市场，不直接解释卢森堡07-07日期",
+    "本批不改变现金、股数、阶段、评级、准入或估值"
+  ],
+  "downloadLimit": "桌面GetFile路径直接下载返回HTML；同站移动文件路径取得实际一页PDF，已渲染目视，不把HTML当PDF"
+}

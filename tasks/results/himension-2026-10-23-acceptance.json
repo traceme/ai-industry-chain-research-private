@@ -1,0 +1,100 @@
+{
+  "date": "2026-10-23",
+  "base_commit": "b27cfdb107939f78c536fcfcad006342484d0971",
+  "data_checks": {
+    "status": "PASS",
+    "entries": 168,
+    "stocks_or_adrs": 162,
+    "etfs": 6,
+    "total_value_usd": 1630355272,
+    "xml_fields_reconciled": 1176,
+    "full_report_rows": 168,
+    "groups": 20,
+    "weight_sum_pct": 100.0,
+    "scope": "核对完整性、原值、分组与文件；不把机械验证当作经济租实证审核"
+  },
+  "build": {
+    "command": "cd site && npm run build",
+    "exit_code": 0,
+    "built_html_files": 230,
+    "indexed_pages": 229,
+    "page_tests_passed": 51
+  },
+  "web_checks": {
+    "http": [
+      {
+        "route": "/reviews/2026-10-23-himension-holdings-bottleneck-map/",
+        "status": 200,
+        "matches_dist": true
+      },
+      {
+        "route": "/reviews/",
+        "status": 200,
+        "matches_dist": true
+      },
+      {
+        "route": "/search/",
+        "status": 200,
+        "matches_dist": true
+      }
+    ],
+    "layout": [
+      {
+        "viewport": [
+          1280,
+          900
+        ],
+        "theme": "light",
+        "source_links_checked": 23,
+        "hasEnd": true,
+        "overflow": false,
+        "tableCount": 22,
+        "title": "Himension所持证券全量抓取与AI产业链卡点分类 · AI 产业链研究",
+        "width": 1280
+      },
+      {
+        "viewport": [
+          390,
+          844
+        ],
+        "theme": "dark",
+        "source_links_checked": 23,
+        "hasEnd": true,
+        "overflow": false,
+        "tableCount": 22,
+        "title": "Himension所持证券全量抓取与AI产业链卡点分类 · AI 产业链研究",
+        "width": 390
+      }
+    ],
+    "search_query": "Himension",
+    "search_results": [
+      {
+        "title": "Himension所持证券全量抓取与AI产业链卡点分类",
+        "url": "/reviews/2026-10-23-himension-holdings-bottleneck-map/"
+      },
+      {
+        "title": "候选评估与复盘",
+        "url": "/reviews/"
+      },
+      {
+        "title": "从建账，到持续复盘。",
+        "url": "/progress/"
+      }
+    ],
+    "native_search_query": "Himension",
+    "native_search_results_present": true
+  },
+  "protected": {
+    "AGENTS_sha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+    "current_audit_26_hashes_match": true,
+    "existing_dossiers_register_scan_and_P14_unchanged": true
+  },
+  "scope": "单期持仓与卡点映射；未执行全库307查新、未改变阶段或准入；未证明基金投资意图或经济租",
+  "limitations": [
+    "WhaleWisdom访问失败，SEC经读取渠道获取",
+    "2026Q2为本次可核实最新，不是实时持仓",
+    "主分组证券权重未作业务纯度调整；ETF不穿透",
+    "Ticker为名称/CUSIP及公开资料识别字段，非SEC原表字段；未逐家重审年报"
+  ],
+  "whitespace_check": "研究及脚本无空白错误；SEC封面读取原文保留3处原有行尾空格，不为消除提示修改归档字节。"
+}

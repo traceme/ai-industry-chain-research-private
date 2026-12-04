@@ -1,0 +1,11 @@
+{
+  "passed": true,
+  "query": "SNPS 标签",
+  "interaction": "原生搜索点击Synopsys公司结果，再通过DOM点击正文目录新增章节；Pagefind API亦返回新增章节子结果",
+  "destination": {
+    "url": "http://172.16.22.239:4322/companies/SNPS/#2026-10-16-%E8%A1%A5%E6%A0%B8%E5%AE%9E%E4%BB%98%E6%81%AF%E7%A8%8E%E6%A0%87%E7%AD%BE%E8%A6%86%E7%9B%96%E8%BE%B9%E7%95%8C",
+    "title": "Synopsys (SNPS, Nasdaq)",
+    "heading": "2026-10-16 补核：实付息税标签覆盖边界"
+  },
+  "limitation": "纯中文长标题首屏未出现SNPS；错误等待已取消，CLI目录点击未移动，改用真实目录链接DOM点击。带ticker查询可定位；不宣称所有查询排名或直接点击公司搜索子标题通过"
+}

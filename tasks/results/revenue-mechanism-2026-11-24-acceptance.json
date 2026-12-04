@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-24",
+  "status": "passed",
+  "objective": "在现有卡点→公司→现金→预期比较中增加收入驱动与重复收费机制列",
+  "coverage": {
+    "industryComparisons": 7,
+    "valuationRows": 11,
+    "companyCards": 152,
+    "authoredCompanyMechanisms": 17,
+    "explicitUnknowns": 135,
+    "caseStudies": 3
+  },
+  "authoritativeSources": [
+    "docs/RESEARCH-OUTLOOK.md",
+    "docs/REVENUE-MECHANISMS.md"
+  ],
+  "requirements": [
+    {
+      "requirement": "实际新增列及一致字段名",
+      "evidence": "跨卡点Markdown第13列与网页卡片；美股估值表第2列；152卡片及三例补充区域",
+      "status": "passed"
+    },
+    {
+      "requirement": "解释驱动、重复路径与范围边界",
+      "evidence": "17个手工公司条目与来源；LRCX排除把Reliant设备全算售后，项目/合同不误作年金",
+      "status": "passed"
+    },
+    {
+      "requirement": "未知保留且不由行业推断",
+      "evidence": "revenue.test.mjs缺失/重复/精确ticker回归；outlook-pages.mjs断言135未知",
+      "status": "passed"
+    },
+    {
+      "requirement": "旧12列格式兼容，不改旧判断",
+      "evidence": "outlook.test.mjs逐行比较旧版除新字段外所有属性",
+      "status": "passed"
+    },
+    {
+      "requirement": "机制文字可以搜索",
+      "evidence": "浏览器Reliant公司搜索、端口建设产业搜索、交集及重置；Pagefind HTTP查询",
+      "status": "passed"
+    },
+    {
+      "requirement": "移动和明暗主题可读",
+      "evidence": "28组页面几何检查、横向表格滚动及5张截图；人工检查桌面浅色、手机深色估值表",
+      "status": "passed"
+    }
+  ],
+  "tests": {
+    "unitPassed": 175,
+    "builtPagePassed": 60,
+    "t3": "passed"
+  },
+  "browser": {
+    "responsiveCases": 28,
+    "flows": {
+      "flows": "passed",
+      "checks": [
+        "company mechanism search",
+        "decision intersection",
+        "reset 152",
+        "unknown 135",
+        "valuation column 11",
+        "industry mechanism search",
+        "reset 7"
+      ]
+    },
+    "search": {
+      "search": {
+        "count": 84,
+        "first": [
+          "/compare/us/",
+          "/reviews/2026-11-24-revenue-mechanism-integration/",
+          "/c/C34/",
+          "/compare/",
+          "/reviews/2026-10-10-candidate-tia-driver/",
+          "/framework/",
+          "/c/C44/",
+          "/c/C46/",
+          "/c/C82/",
+          "/c/C60/",
+          "/c/C53/",
+          "/c/C08/",
+          "/c/C69/",
+          "/c/C36/",
+          "/c/C26/"
+        ]
+      }
+    },
+    "evidence": "tasks/results/revenue-mechanism-2026-11-24-ui/checks.json"
+  },
+  "unchanged": [
+    {
+      "path": "sources/archive/2026-11-22-us-review/valuation-inputs.json",
+      "sha256": "23b9ca288ff8fc750e54dc4aa63ff1d095eb73bee6745b4a6c11c4e87f26ba97"
+    },
+    {
+      "path": "sources/archive/2026-11-22-us-review/valuation-calculations.json",
+      "sha256": "926a225f4ed3ca626bddc567573befe0e3fa837f9bcdebf40183e1b9deb46660"
+    },
+    {
+      "path": "sources/archive/2026-11-22-us-review/review-data.json",
+      "sha256": "dcc8baeba09c27944c4f99ec6243b3c55ce0795a18fd9b4995f620601b91de29"
+    },
+    {
+      "path": "reviews/2026-11-22-case-logic.md",
+      "sha256": "1835613118cb674c9687fa6dad3b12b86da8787f0d3876fe3505da44b5af324a"
+    },
+    {
+      "path": "reviews/2026-11-22-case-ecosystem.md",
+      "sha256": "3d9879e48f59d9edb14f2e22a8a76b3cd82978cc3c3ef3d4f72038bbe0fd9ab0"
+    },
+    {
+      "path": "reviews/2026-11-22-case-delivery.md",
+      "sha256": "c1ad065964cce0ce56b566f24e4e54bdf0f8129fe50499f00e4f8b548cf20a91"
+    },
+    {
+      "path": "AGENTS.md",
+      "sha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0"
+    }
+  ],
+  "limits": [
+    "135家公司尚未逐项拆解，本次是字段落地而非152家公司重做深研",
+    "价格仍2026-11-20；不声称完成新的行情/财报或307项指标扫描",
+    "分类和重复采购不证明净价、经济租或可持续现金"
+  ],
+  "publication": "提交后按章程重新构建并刷新内网服务，Git及发布核验由本轮执行记录确认"
+}

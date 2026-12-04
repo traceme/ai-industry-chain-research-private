@@ -1,0 +1,41 @@
+{
+  "asOf": "2026-10-16",
+  "updates": {
+    "C03-2": {
+      "reading": "【分部代理】Intel Q2服务器ASP同比+48%、销量+9%；ASP主要为高端组合。DCAI收入6262/利润2474百万USD，披露利润率40%；AMD DC收入6718/利润2103百万，含EPYC与Instinct，独立CPU利润缺。来源：https://www.sec.gov/Archives/edgar/data/50863/000005086326000157/intc-20260627.htm；https://ir.amd.com/news-events/press-releases/detail/1295/amd-reports-second-quarter-2026-financial-results；详见连续证据第三十五批。",
+      "date": "报告期2026Q2；发布07-24/08-04；核验10-16",
+      "status": "有读数",
+      "review": "补精确分部利润及比较期费用；ASP组合不当同款提价，保持既定代理口径"
+    },
+    "C03-3": {
+      "reading": "【更正】Intel原讲稿确认18A全节点产出环比>50%，含客户端；Xeon6+发布非验收。2026CapEx>200亿USD为指引；旧tooling同比+40%来自问答全年计划，不是已实现。H1购建固定资产现金6192百万另列。Xeon专属产出、爱尔兰验收、AMD配额仍缺。来源：https://d1io3yog0oux5.cloudfront.net/_88b01b330621eb4afbd070d5caa4f035/intel/db/887/9266/prepared_remarks/Q2+2026+Prepared+Remarks.pdf；详见C03补记。",
+      "date": "讲稿/问答2026-07-23；财报07-24；核验10-16",
+      "status": "部分读数",
+      "review": "官方讲稿替代旧下载障碍；更正设备40%为全年计划，验收缺口降部分"
+    },
+    "C03-4": {
+      "reading": "【商用公告】AWS M9g/M9gd6-10四区域，9-03新增Ireland/Singapore/Sydney/Tokyo；非实时完整地区/利用率。9-30CoreWeave Vera Rubin客户负载已披露，独立Vera仍将提供。固定区域性能/美元与迁移量未核。来源：https://aws.amazon.com/about-aws/whats-new/2026/09/ec2-m9g-m9gd-four-regions/；https://blogs.nvidia.com/blog/coreweave-agentic-ai-vera-rubin/；详见C03补记。",
+      "date": "原公告2026-06-10/09-03/09-30；核验10-16",
+      "status": "部分读数",
+      "review": "新增具名商用区域；GPU平台交付不当独立Vera实例普遍商用"
+    },
+    "C03-7": {
+      "reading": "【生产值未取】Dynamo v1.5.1主机监控提供进程显存/CPU占用，非同任务核秒；缺任务边界、工具调用与DPU前后配对。FPM采样及队列丢记录不能当任务失败。来源：https://docs.nvidia.com/dynamo/v1.5.1/reference/observability/local-resource-monitor-local.md；详见连续证据第三十五批。",
+      "date": "方法版本v1.5.1；访问2026-10-16；无生产观测期",
+      "status": "本周未取",
+      "review": "方法字段与归因边界核对；无生产遥测，不升级"
+    },
+    "C05-9": {
+      "reading": "【生产值未取】HiCache L2为节点本地/实例私有，L3须共享配置；Dynamo路由预测KV命中与响应实际cached tokens、tokenizer命中不同。缺符合缓存资格输入分母及同窗客户遥测。来源：https://docs.sglang.io/docs/advanced_features/hicache_design；https://docs.nvidia.com/dynamo/v1.5.1/reference/observability/metrics-catalog.md；详见C05补记。",
+      "date": "动态文档访问2026-10-16；Dynamo v1.5.1；无生产期",
+      "status": "本周未取",
+      "review": "厘清共享域、预测/观测与tokenizer；无生产分子分母"
+    },
+    "C05-10": {
+      "reading": "【生产值未取】进程显存GiB不等于任务KV峰值；FPM默认sampled、full亦可能丢记录。缺共享块分摊、字节参数、驻留时间及淘汰/重计算事件；示例JSON非实测。来源：https://docs.nvidia.com/dynamo/v1.5.1/reference/observability/forward-pass-metrics-traces.md；详见连续证据第三十五批。",
+      "date": "Dynamo v1.5.1；访问2026-10-16；无生产观测期",
+      "status": "本周未取",
+      "review": "驻留所需字段与采样限制核对；每有效任务生产量仍缺"
+    }
+  }
+}

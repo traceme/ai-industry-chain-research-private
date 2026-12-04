@@ -1,0 +1,57 @@
+{
+  "checkedAt": "2026-10-25",
+  "files": [
+    {
+      "file": "iren-partner-sow.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem.htm",
+      "access": "Jina正文，与web正文交叉读取；原图直连403，未目视核验",
+      "sha256": "6df3f885d14a94db5fab36c178388040aa3cedb58c4c5db5daea30aa69e5a792",
+      "bytes": 223919
+    },
+    {
+      "file": "iren-index.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/0001878848-26-000015-index.htm",
+      "access": "Jina申报目录；web确认2026-02-05申报、报告期2025-12-31",
+      "sha256": "e555baecc84e69a12889bf78b58b96ccd6c29f8a53940583366ab85d74eedfc7",
+      "bytes": 20152
+    },
+    {
+      "file": "iren-news.txt",
+      "url": "https://iren.com/investors/news",
+      "access": "Jina仅Cookie内容，不作完整目录；采用web正文另存web-retrieval.json",
+      "sha256": "8fe4a1debd0e7fecc9006f47e3358e1f498e55c98b6a6351ecdd67cff3cd9ab4",
+      "bytes": 12334
+    },
+    {
+      "file": "cdns-calendar.txt",
+      "url": "https://investor.cadence.com/events/",
+      "access": "Jina及web日程，10-26 17:00 ET电话会，仍是计划",
+      "sha256": "a0dabefcbb2a6118fa6db502c9469dab76f0e12edb10ecc96b893315bf4e0440",
+      "bytes": 18280
+    },
+    {
+      "file": "step1-exa.txt",
+      "url": null,
+      "access": "Exa查询结果；仅作来源定位",
+      "sha256": "ab554472b46a3bb067745d4635f86954e429907983640cb74e52e6d2f6ec29ee",
+      "bytes": 19367
+    },
+    {
+      "file": "web-retrieval.json",
+      "url": null,
+      "access": "web搜索、正文及定位响应；检索未得不证明不存在",
+      "sha256": "796cfd00ff80cf65d9a6a93de99db2e287a06087a966001e2e13b6410c5213f5",
+      "bytes": 168773
+    }
+  ],
+  "imageAccessFailures": {
+    "pages": [
+      4,
+      5,
+      24,
+      25
+    ],
+    "http": 403,
+    "notArchivedAsImages": true
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "verifiedAt": "2026-10-18T12:18:59.812254+00:00",
+  "previousGoalTurnClassification": "progress: project review verified current-versus-historical count mismatch and publicationPending state, changing next action",
+  "thisGoalTurnClassification": "progress",
+  "goalStatus": "active",
+  "wholeGoalComplete": false,
+  "priorBlockedAudit": "historical; not counted for resumed active work",
+  "delivery": {
+    "targetedEvidence": "CDNS official statements re-read and TTM acquisition/cash deployment reconciled",
+    "nineCards": "existing six-field cards preserved and tested",
+    "cashValuation": "historical cash pairing advanced; normalisation and current EV remain incomplete",
+    "statusEntries": "shared status updated; current scan counts separated from historical quality snapshot"
+  },
+  "checks": {
+    "cashIdentitiesAndIndependentInputs": 8,
+    "BESIFinancialTests": 7,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 174,
+    "HTTPRoutes": 14,
+    "layoutCombinations": 12,
+    "screenshotsVisuallyInspected": 7,
+    "actualSearchClicks": 2
+  },
+  "readiness": {
+    "coreComplete": 0,
+    "coreScope": 9,
+    "companyComplete": 0,
+    "companyScope": 22
+  },
+  "remaining": [
+    "Future official disclosures and product acceptance/receipt evidence",
+    "Normalised operating taxes, cash nonoperating income and reinvestment assumptions with evidence",
+    "Complete same-date capital bridges and valuation for priority companies, then remaining company scope"
+  ],
+  "changedSourceHashes": {
+    "reviews/2026-10-18-cdns-capital-cash.md": "ae7682138cd3ca99d519f55048e98392dee7f075daed9799257d4774b010fe26",
+    "companies/CDNS.md": "0bb36ebb467b850c132b1dbda4e2725fc1d74c38b050735a6b160c7dd6c75dbf",
+    "signals/_weekly-status.md": "6db2159d87224508281a6430f3b6a72a9a89dc9a31517f4b58de33d1d58a9045",
+    "signals/_valuation-readiness.md": "0c7ddf5b1b102d1581f8d6f3d16c549596647a80f12bd67af11a0433b3beae97",
+    "docs/PHASE.md": "d7c4c098ae317895330ed0f8cae4d119861e33a7675a28bfbb9ca1febb17977b",
+    "docs/BRIEF.md": "e5530fb127265f1c88ce5d4258233a2229fa5a86767743faf5a64b0ea694ce86",
+    "docs/NEXT-PHASE.md": "1d5a558b66e7f721f09f22d28644a141da39c5ec598a2e7917acb3ca61aff40b",
+    "site/src/lib/views.ts": "122ce5664c5f224e44c52b500ad890e3f6c4e7c1a717d472c8cc6a695f3613aa",
+    "site/src/pages/progress.astro": "7b0a3109bc550e658ed23741c049a119a8f479d785df963a51d458a4e0431f3c",
+    "site/tests/p14-status.test.mjs": "8199b2f70f4a770eebe607ebb007474ea12b08d123297ea1d2b00bb803d6a4b1",
+    "site/tests/p14-pages.mjs": "6e0861c6e2e4b649e1ee71e8cde3c61f6d4604b69db63e190b5cf38a6310b7bd",
+    "tasks/p14_cdns_capital_cash.py": "c9ab46c904e7794dac521c7049d1006115cc57d211fbb9d3e77d3b5bff2dc2a7",
+    "tasks/results/p14-cdns-capital-cash.json": "4566e40ee58714bd551f8baab73b33be8208164096642e2687065f6591d122b8"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "evidence": [
+    "tasks/results/p14-pairing-publication-checks.md",
+    "tasks/results/p14-pairing-http-checks.json",
+    "tasks/results/p14-pairing-layout-checks.json",
+    "tasks/results/p14-pairing-search-checks.json"
+  ]
+}

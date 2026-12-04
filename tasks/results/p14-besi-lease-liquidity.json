@@ -1,0 +1,334 @@
+{
+  "date": "2026-10-19",
+  "unit": "million EUR unless ratios",
+  "sourceFingerprints": {
+    "annual": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+    "half": "78dc23e51c10a9223c7b56217025907841161fa3cb990ddba2a97383c69da735",
+    "q2": "c7c177c4ee9bc7d9a49ee582ba0a55fb718e87b1a4ff0799494e463e52f44a44"
+  },
+  "sourceJinaSHA256": "25ac10b83c16e4d6cf7f44592f28f997bb74cb192810aaf6069bd82325cad1e9",
+  "sourcePDFPages": {
+    "annual": [
+      196,
+      219,
+      220
+    ],
+    "half": [
+      9,
+      12,
+      13
+    ],
+    "quarterly": [
+      6,
+      7
+    ]
+  },
+  "inspectedCoverage": {
+    "half": [
+      {
+        "pdfPage": 9,
+        "lines": [
+          "Right of use assets  12,395  13,700",
+          "Lease liabilities  2,384  2,921",
+          "Lease liabilities  10,545  11,316"
+        ]
+      },
+      {
+        "pdfPage": 12,
+        "lines": [
+          "Payments of lease liabilities   (1,874) (2,225)"
+        ]
+      }
+    ],
+    "quarterly": [
+      {
+        "pdfPage": 6,
+        "lines": [
+          "Right of use assets 12,395 13,178 13,700",
+          "Lease liabilities 10,545 10,976 11,316"
+        ]
+      },
+      {
+        "pdfPage": 7,
+        "lines": [
+          "Payments of lease liabilities (934) (1,111) (1,874) (2,225)"
+        ]
+      }
+    ]
+  },
+  "historicalROU": {
+    "FY2024": {
+      "open": "18.242",
+      "additions": "1.406",
+      "depreciation": "3.990",
+      "fx": "0.068",
+      "close": "15.726"
+    },
+    "FY2025": {
+      "open": "15.726",
+      "additions": "1.811",
+      "depreciation": "3.716",
+      "fx": "-0.121",
+      "close": "13.700"
+    }
+  },
+  "halfROU": {
+    "open": "13.700",
+    "close": "12.395",
+    "netChange": "-1.305",
+    "additionsH12026": null,
+    "additionsH12025": null,
+    "actualTTMNewROU": null
+  },
+  "sourceScopeConclusion": "No ROU additions/depreciation/FX roll in inspected16-page interim report or8-page quarterly supplement; not a claim that no other source can ever disclose it.",
+  "chosenLeaseBudget": {
+    "annualRevenue": "591.331",
+    "rouBookIntensity": "0.02316807338022190617437611084",
+    "premise": "Constant book ROU/revenue proxy; not physical capacity or observed renewal rate",
+    "historicalTTMNewROUIsGateForHistoricalCashReconstruction": true,
+    "historicalTTMNewROUIsGateForConditionalForwardBudget": false
+  },
+  "cashUsageDiagnostic": {
+    "workingCost": "457.540",
+    "da": "38.564",
+    "sbc": "17.720",
+    "cashCapex": "6.396",
+    "cashDevelopment": "23.750",
+    "annualBudget": "431.402",
+    "threeMonthBudget": "107.8505",
+    "fullForwardFirstYearRevenue": "715.0",
+    "fullForwardFirstYearNoncashSBCBudget": "19.492",
+    "fullForwardFirstYearFundingUsage": "633.49649588711282",
+    "fullForwardFirstYearThreeMonths": "158.374123971778205",
+    "selectedInitialCashBuffer": "160",
+    "actualMinimumCash": null,
+    "note": "TTM-adjustment diagnostic is not the reserve selector; select160 from full first-year same-path FCFF/tax/reinvestment less explicit noncash SBC budget. Excludes financing/distributions; no actual cash or new FCFF."
+  },
+  "budgetAllocation": {
+    "years": [
+      {
+        "revenueBefore": "650",
+        "revenue": "715.0",
+        "totalNetInvestment": "95.07434788711282",
+        "netLeaseCapital": "1.505924769714423901334447205",
+        "increaseInRequiredCash": "16.00000000000000000000000000",
+        "otherNetInvestment": "77.56842311739839609866555280",
+        "year": 1,
+        "nopat": 157.085852,
+        "fcff": 62.01150411288717
+      },
+      {
+        "revenueBefore": "715.0",
+        "revenue": "786.50",
+        "totalNetInvestment": "104.58178267582412",
+        "netLeaseCapital": "1.656517246685866291467891925",
+        "increaseInRequiredCash": "17.60000000000000000000000000",
+        "otherNetInvestment": "85.32526542913825370853210810",
+        "year": 2,
+        "nopat": 172.7944372,
+        "fcff": 68.21265452417589
+      },
+      {
+        "revenueBefore": "786.50",
+        "revenue": "865.150",
+        "totalNetInvestment": "115.03996094340653",
+        "netLeaseCapital": "1.822168971354452920614681118",
+        "increaseInRequiredCash": "19.36000000000000000000000000",
+        "otherNetInvestment": "93.85779197205207707938531890",
+        "year": 3,
+        "nopat": 190.07388092000002,
+        "fcff": 75.0339199765935
+      },
+      {
+        "revenueBefore": "865.150",
+        "revenue": "951.6650",
+        "totalNetInvestment": "126.54395703774719",
+        "netLeaseCapital": "2.004385868489898212676149229",
+        "increaseInRequiredCash": "21.29600000000000000000000000",
+        "otherNetInvestment": "103.2435711692572917873238508",
+        "year": 4,
+        "nopat": 209.08126901200004,
+        "fcff": 82.53731197425284
+      },
+      {
+        "revenueBefore": "951.6650",
+        "revenue": "1046.83150",
+        "totalNetInvestment": "139.19835274152192",
+        "netLeaseCapital": "2.204824455338888033943764152",
+        "increaseInRequiredCash": "23.42560000000000000000000000",
+        "otherNetInvestment": "113.5679282861830319660562358",
+        "year": 5,
+        "nopat": 229.98939591320007,
+        "fcff": 90.79104317167815
+      },
+      {
+        "revenueBefore": "1046.83150",
+        "revenue": "1136.8590090000000104683150",
+        "totalNetInvestment": "144.4507705849687",
+        "netLeaseCapital": "2.085763934750588322641490975",
+        "increaseInRequiredCash": "22.16061760000000257681600000",
+        "otherNetInvestment": "120.2043890502181091005425090",
+        "year": 6,
+        "nopat": 249.76848396173528,
+        "fcff": 105.31771337676659
+      },
+      {
+        "revenueBefore": "1136.8590090000000104683150",
+        "revenue": "1218.712857648000022590623770",
+        "totalNetInvestment": "145.84824780737216",
+        "netLeaseCapital": "1.896395971930441945501977994",
+        "increaseInRequiredCash": "20.14863966720000298395292800",
+        "otherNetInvestment": "123.8032121682417150705450940",
+        "year": 7,
+        "nopat": 267.75181480698024,
+        "fcff": 121.90356699960807
+      },
+      {
+        "revenueBefore": "1218.712857648000022590623770",
+        "revenue": "1289.398203391584023900879949",
+        "totalNetInvestment": "142.06082346748542",
+        "netLeaseCapital": "1.637643277093710321208442737",
+        "increaseInRequiredCash": "17.39946972149760032252459791",
+        "otherNetInvestment": "123.0237104688941093562669594",
+        "year": 8,
+        "nopat": 283.28142006578514,
+        "fcff": 141.22059659829972
+      },
+      {
+        "revenueBefore": "1289.398203391584023900879949",
+        "revenue": "1346.131724340813720952518667",
+        "totalNetInvestment": "131.26420088395653",
+        "netLeaseCapital": "1.314406376470110394360265970",
+        "increaseInRequiredCash": "13.96517438750269465886491520",
+        "otherNetInvestment": "115.9846201199837249467748188",
+        "year": 9,
+        "nopat": 295.74580254867965,
+        "fcff": 164.48160166472312
+      },
+      {
+        "revenueBefore": "1346.131724340813720952518667",
+        "revenue": "1386.515676071038132581094227",
+        "totalNetInvestment": "110.61992201766155",
+        "netLeaseCapital": "0.9356183570691785807128075003",
+        "increaseInRequiredCash": "9.940665041286009016264753233",
+        "otherNetInvestment": "99.74363861930636240302243927",
+        "year": 10,
+        "nopat": 304.61817662514005,
+        "fcff": 193.9982546074785
+      }
+    ],
+    "terminal": {
+      "revenueBefore": "1386.515676071038132581094227",
+      "revenue": "1428.111146353169276558527054",
+      "totalNetInvestment": "113.9385196781914",
+      "netLeaseCapital": "0.9636869077812539381341917300",
+      "increaseInRequiredCash": "10.23888499252458928675269588",
+      "otherNetInvestment": "102.7359477778855567751131124"
+    },
+    "originalTotalNetInvestmentAndFcffUnchanged": true,
+    "leaseRepaymentExtraDeduction": false,
+    "fullCashBalanceExtraDeductionEachYear": false
+  },
+  "conditionalCapital": {
+    "balanceDate": "2026-06-30",
+    "knownFinancingBridge": "134.877",
+    "requiredCashBudget": "160",
+    "knownBridgeAfterReserve": "-25.123",
+    "unchangedOperatingValue": 1714.8577700508515,
+    "numeratorBeforeHAndOtherU": "1689.7347700508515",
+    "identity": "old U_cap = 160 + U_other, at the same scope/date; no value created by relabelling",
+    "residualHedgePV": null,
+    "otherCapitalU": null,
+    "currentEquityValue": null,
+    "currentPerShareValue": null
+  },
+  "upstreamFingerprints": {
+    "tasks/results/p14-besi-normalization.json": "be68380ff84ca1bff51214271e60a28779b02757648f44248a7af580cd3210d8",
+    "tasks/results/p14-besi-tax-bridge.json": "e833cb280e1a4e621218c403610d028f891c42dd724966c9d0dcf82c33d98376"
+  },
+  "sourceAndBudgetChecks": [
+    "annual official PDF hash",
+    "half official PDF hash",
+    "q2 official PDF hash",
+    "annual revenue, raw thousands",
+    "2025 asset opening",
+    "2025 gross ROU additions",
+    "2025 ROU depreciation",
+    "2025 ROU FX",
+    "2025 asset closing",
+    "2024 gross ROU additions",
+    "2024 depreciation",
+    "2024 FX",
+    "half-year asset balances",
+    "half-year cash payments",
+    "interim scope is condensed",
+    "half-year16 pages and quarterly8 pages inspected by keyword coverage",
+    "fresh official Jina body matches lease balance and condensed scope",
+    "FY2024 ROU roll",
+    "FY2025 ROU roll",
+    "upstream amounts already in million EUR",
+    "cash-use diagnostic",
+    "forward funding includes the full same-path reinvestment and scenario tax",
+    "year1 no duplicated net investment",
+    "year1 original FCFF independently reconciled",
+    "year2 no duplicated net investment",
+    "year2 original FCFF independently reconciled",
+    "year3 no duplicated net investment",
+    "year3 original FCFF independently reconciled",
+    "year4 no duplicated net investment",
+    "year4 original FCFF independently reconciled",
+    "year5 no duplicated net investment",
+    "year5 original FCFF independently reconciled",
+    "year6 no duplicated net investment",
+    "year6 original FCFF independently reconciled",
+    "year7 no duplicated net investment",
+    "year7 original FCFF independently reconciled",
+    "year8 no duplicated net investment",
+    "year8 original FCFF independently reconciled",
+    "year9 no duplicated net investment",
+    "year9 original FCFF independently reconciled",
+    "year10 no duplicated net investment",
+    "year10 original FCFF independently reconciled",
+    "terminal allocation retained",
+    "terminal cash and growth pairing retained",
+    "initial reserve deducted exactly once",
+    "unchanged: tasks/results/p14-besi-conditional-dcf.json",
+    "unchanged: tasks/results/p14-cdns-conditional-dcf.json",
+    "unchanged: tasks/results/p14-priority-conditional-dcf.json",
+    "unchanged: tasks/results/p14-expanded-conditional-dcf.json",
+    "unchanged: tasks/results/p14-supplier-conditional-dcf.json",
+    "unchanged: tasks/results/p14-manufacturing-cash.json",
+    "unchanged: tasks/results/p14-power-cash.json",
+    "unchanged: tasks/results/p14-project-cash.json",
+    "unchanged: tasks/results/p14-besi-tax-bridge.json",
+    "unchanged: tasks/results/p13-fiftieth-batch-besi.json",
+    "unchanged: tasks/results/p14-cdns-capital-cash.json",
+    "unchanged: tasks/results/p13-forty-fourth-batch-cdns.json",
+    "unchanged: tasks/results/p13-sixty-eighth-batch-cdns.json",
+    "unchanged: tasks/results/p14-cdns-lease-tax.json",
+    "unchanged: tasks/p14_cdns_conditional_dcf.py",
+    "unchanged: tasks/p14_besi_conditional_dcf.py",
+    "unchanged: tasks/results/p13-fifty-fifth-batch-disco.json",
+    "unchanged: tasks/results/p13-fifty-sixth-batch-guc.json",
+    "unchanged: tasks/results/p13-forty-ninth-batch-lasertec.json",
+    "unchanged: tasks/p14_priority_conditional_dcf.py",
+    "unchanged: tasks/results/p13-seventy-fifth-batch-asml.json",
+    "unchanged: tasks/results/p13-fifty-fourth-batch-tsmc.json",
+    "unchanged: tasks/results/p13-fifty-first-batch-avgo.json",
+    "unchanged: tasks/results/p13-forty-fifth-batch-snps.json",
+    "unchanged: tasks/p14_expanded_conditional_dcf.py",
+    "unchanged: tasks/p14_supplier_conditional_dcf.py",
+    "unchanged: tasks/p14_manufacturing_cash.py"
+  ],
+  "checksPassed": 72,
+  "remaining": [
+    "Actual operating tax/hedge settlement and current capital",
+    "Half-year gross ROU additions if reconstructing actual TTM FCFF",
+    "Evidence that the selected cash/lease intensity and remaining investment can support the same business output"
+  ],
+  "originalModelValuesChanged": false,
+  "actualTTMFCFF": null,
+  "currentFairValue": null,
+  "companyComplete": false,
+  "goalComplete": false
+}

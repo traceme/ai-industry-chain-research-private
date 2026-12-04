@@ -1,0 +1,108 @@
+{
+  "date": "2026-11-22",
+  "status": "passed_with_explicit_research_limits",
+  "scope": "152载体全量初筛、11公司现金情景、季度层回写及网站本地验收；不是152份完整深研或307指标扫描",
+  "dataAudit": {
+    "status": "passed",
+    "sourceHashes": 928,
+    "companies": 152,
+    "currentQuotes": 147,
+    "completeWindows": 145,
+    "constraints": 84,
+    "withUsVehicle": 68,
+    "reproducedScenarios": 11,
+    "boundary": "Arithmetic, frozen coverage and provenance audit; not an independent audit of issuer claims."
+  },
+  "tests": {
+    "python": {
+      "passed": 5,
+      "command": "PYTHONPATH=tasks python3 -m unittest tasks/test_us_equity_review.py"
+    },
+    "siteUnit": {
+      "passed": 172,
+      "command": "cd site && npm test"
+    },
+    "builtPages": {
+      "passed": 59,
+      "command": "cd site && npm run build"
+    },
+    "t3Dom": {
+      "status": "passed",
+      "command": "cd site && node --experimental-strip-types scripts/check-t3.mjs"
+    }
+  },
+  "browser": {
+    "status": "passed",
+    "responsiveCases": 36,
+    "widths": [
+      1280,
+      390
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "filterChecks": {
+      "filters": "passed",
+      "checks": [
+        "candidate-three",
+        "combined-C37",
+        "empty-state",
+        "reset",
+        "missing-quote",
+        "scenario-anchor-reveals-hidden-target"
+      ]
+    },
+    "search": {
+      "search": {
+        "count": 21,
+        "first": [
+          "/c/C18/",
+          "/compare/us/",
+          "/reviews/2026-11-22-us-bottleneck-opportunities/",
+          "/reviews/2026-11-22-us-bottleneck-inventory/",
+          "/c/C37/",
+          "/",
+          "/ledger/",
+          "/changes/",
+          "/compare/",
+          "/reviews/2026-10-24-c32-c37-stage-evidence-review/"
+        ]
+      }
+    },
+    "evidence": "tasks/results/us-review-2026-11-22-ui/checks.json",
+    "screenshots": 9,
+    "visualReview": [
+      "home-1280-dark.png",
+      "us-390-light.png",
+      "us-mobile-table-dark.png"
+    ],
+    "mobileTable": {
+      "viewport": 390,
+      "container": 356,
+      "content": 628,
+      "scrollLeft": 272
+    },
+    "toolNotes": "agent-browser点击离屏链接须先滚入视口；滚入后真实点击与筛选重置正常。eval的顶层await改用async表达式。页面未出现该流程错误。"
+  },
+  "contentReview": {
+    "coverage": "84项全部保留，68项关联152个美国载体，16项无直接载体",
+    "identity": "GM市场层级、ASX交易所、ABB/施耐德拆分均有回归检查",
+    "cash": "毛投入/SBC、营运资金、并购和期后借款单列；美元/本币、ADR与股数代理公开；利息后现金不重复扣债",
+    "expectations": "正常化及增长为研究假设；负余量不是预测跌幅；保守情景不赋概率",
+    "maturity": "TSM/CDNS集团定价部分；IREN未配对；旧P14和历史严格验收不变"
+  },
+  "limits": [
+    "5个当日报价未知，另2个完整窗口缺失",
+    "134家公司取得正文但不等于逐项财务审计；另有摘录、目录、历史同期间沿用或跨工具选段",
+    "11个情景不是完整独立公允价值；部分股数为代理，正常化兑现和产品独立现金仍缺",
+    "完整307指标扫描仍2026-11-04，七条触发不因本次公司筛查而视为重新审核",
+    "未全面接续11-06至11-22 IREN同批事件，不能声称没有新披露"
+  ],
+  "preserved": [
+    "AGENTS.md",
+    "旧观察窗口与产业阶段/评级/准入",
+    "预存output/",
+    "历史图卡/PDF与P14模型"
+  ]
+}

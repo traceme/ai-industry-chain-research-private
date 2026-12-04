@@ -1,0 +1,1503 @@
+{
+  "asOf": "2026-10-15",
+  "sourceHashesPassed": [
+    "msft-fy26",
+    "amazon-h1",
+    "amazon-fy25",
+    "oracle-q1",
+    "oracle-release",
+    "alphabet-h1",
+    "coreweave-h1",
+    "coreweave-release",
+    "nebius-h1",
+    "nebius-pdf"
+  ],
+  "numericOccurrencesFound": 242,
+  "numericOccurrenceDetails": [
+    {
+      "company": "msft",
+      "field": "ocf",
+      "value": 182935,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "ocf",
+      "value": 136162,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "ocf",
+      "value": 118548,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "cashPPE",
+      "value": 115948,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "cashPPE",
+      "value": 64551,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "cashPPE",
+      "value": 44477,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "financeLeasePrincipal",
+      "value": 3101,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "financeLeasePrincipal",
+      "value": 2283,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "financeLeasePrincipal",
+      "value": 1286,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "operatingLeaseCash",
+      "value": 6443,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "operatingLeaseCash",
+      "value": 4931,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "operatingLeaseCash",
+      "value": 3550,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "financeLeaseOperatingCash",
+      "value": 2547,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "financeLeaseOperatingCash",
+      "value": 1372,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "financeLeaseOperatingCash",
+      "value": 734,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "newOperatingLeaseROU",
+      "value": 4555,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "newOperatingLeaseROU",
+      "value": 7826,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "newOperatingLeaseROU",
+      "value": 6703,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "newFinanceLeaseROU",
+      "value": 24608,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "newFinanceLeaseROU",
+      "value": 20511,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "newFinanceLeaseROU",
+      "value": 11633,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "dilutedShares",
+      "value": 7453,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "dilutedShares",
+      "value": 7465,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "dilutedShares",
+      "value": 7469,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "basicShares",
+      "value": 7429,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "basicShares",
+      "value": 7433,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "basicShares",
+      "value": 7431,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "sbc",
+      "value": 12405,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "sbc",
+      "value": 11974,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "sbc",
+      "value": 10734,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "stockRepurchaseCash",
+      "value": 22271,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "stockRepurchaseCash",
+      "value": 18420,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "stockRepurchaseCash",
+      "value": 17254,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "repurchaseProgramAmount",
+      "value": 16719,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "repurchaseProgramAmount",
+      "value": 13000,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "repurchaseProgramAmount",
+      "value": 11960,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "employeeTaxRepurchaseRounded",
+      "value": 5600,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "employeeTaxRepurchaseRounded",
+      "value": 5400,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "employeeTaxRepurchaseRounded",
+      "value": 5300,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "employeeStockProceeds",
+      "value": 2009,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "employeeStockProceeds",
+      "value": 2056,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "employeeStockProceeds",
+      "value": 2002,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "dividendCash",
+      "value": 26445,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "dividendCash",
+      "value": 24082,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "dividendCash",
+      "value": 21771,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "otherInvestingSigned",
+      "value": -19861,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "otherInvestingSigned",
+      "value": 2317,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "otherInvestingSigned",
+      "value": -1298,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "acquisitionIntangibleAndOtherCash",
+      "value": 1743,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "acquisitionIntangibleAndOtherCash",
+      "value": 5978,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "msft",
+      "field": "acquisitionIntangibleAndOtherCash",
+      "value": 69132,
+      "source": "msft-fy26"
+    },
+    {
+      "company": "amazon",
+      "field": "ocf",
+      "value": 32515,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ocf",
+      "value": 45387,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ocf",
+      "value": 49530,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ocf",
+      "value": 71419,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ocf",
+      "value": 121137,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ocf",
+      "value": 161403,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "cashPPEGross",
+      "value": 32183,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "cashPPEGross",
+      "value": 54208,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "cashPPEGross",
+      "value": 57202,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "cashPPEGross",
+      "value": 98411,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "cashPPEGross",
+      "value": 107656,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "cashPPEGross",
+      "value": 173028,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeProceedsIncentives",
+      "value": 815,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeProceedsIncentives",
+      "value": 1132,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeProceedsIncentives",
+      "value": 1579,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeProceedsIncentives",
+      "value": 2101,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeProceedsIncentives",
+      "value": 4703,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeProceedsIncentives",
+      "value": 4021,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeasePrincipal",
+      "value": 411,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeasePrincipal",
+      "value": 395,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeasePrincipal",
+      "value": 821,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeasePrincipal",
+      "value": 863,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeasePrincipal",
+      "value": 1556,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeasePrincipal",
+      "value": 1599,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationPrincipal",
+      "value": 78,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationPrincipal",
+      "value": 59,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationPrincipal",
+      "value": 194,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationPrincipal",
+      "value": 174,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationPrincipal",
+      "value": 694,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationPrincipal",
+      "value": 308,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "operatingLeaseCash",
+      "value": 3758,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "operatingLeaseCash",
+      "value": 3489,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "operatingLeaseCash",
+      "value": 7320,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "operatingLeaseCash",
+      "value": 7804,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "operatingLeaseCash",
+      "value": 13485,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "operatingLeaseCash",
+      "value": 15522,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeaseInterestCash",
+      "value": 72,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeaseInterestCash",
+      "value": 85,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeaseInterestCash",
+      "value": 143,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeaseInterestCash",
+      "value": 187,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeaseInterestCash",
+      "value": 284,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financeLeaseInterestCash",
+      "value": 339,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationInterestCash",
+      "value": 52,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationInterestCash",
+      "value": 50,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationInterestCash",
+      "value": 107,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationInterestCash",
+      "value": 126,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationInterestCash",
+      "value": 212,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "financingObligationInterestCash",
+      "value": 215,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newOperatingLeaseAssets",
+      "value": 4621,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newOperatingLeaseAssets",
+      "value": 7670,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newOperatingLeaseAssets",
+      "value": 8942,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newOperatingLeaseAssets",
+      "value": 13909,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newOperatingLeaseAssets",
+      "value": 16702,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newOperatingLeaseAssets",
+      "value": 24897,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newFinanceLeasePPENet",
+      "value": 937,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newFinanceLeasePPENet",
+      "value": 563,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newFinanceLeasePPENet",
+      "value": 991,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newFinanceLeasePPENet",
+      "value": 2128,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newFinanceLeasePPENet",
+      "value": 1622,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "newFinanceLeasePPENet",
+      "value": 4048,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeAcquiredUnpaidIncrease",
+      "value": -1600,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeAcquiredUnpaidIncrease",
+      "value": 10700,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeAcquiredUnpaidIncrease",
+      "value": 1508,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeAcquiredUnpaidIncrease",
+      "value": 20620,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeAcquiredUnpaidIncrease",
+      "value": 5376,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "amazon",
+      "field": "ppeAcquiredUnpaidIncrease",
+      "value": 29267,
+      "source": "amazon-h1"
+    },
+    {
+      "company": "oracle",
+      "field": "ocf",
+      "value": 8140,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "ocf",
+      "value": 2066,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "ocf",
+      "value": 7151,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "ocf",
+      "value": 14620,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "ocf",
+      "value": 23103,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "cashPPE",
+      "value": 8502,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "cashPPE",
+      "value": 12033,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "cashPPE",
+      "value": 18635,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "cashPPE",
+      "value": 16493,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "cashPPE",
+      "value": 28499,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "financingCustomerPrepay",
+      "value": 4592,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "financingCustomerPrepay",
+      "value": 11363,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "supplierFinancingNetInflow",
+      "value": 1958,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "supplierFinancingNetInflow",
+      "value": -760,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "supplierFinancingNetInflow",
+      "value": 1469,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "supplierFinancingNetInflow",
+      "value": 678,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "supplierFinancingNetInflow",
+      "value": -830,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "netCapexOutlay",
+      "value": 6544,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "netCapexOutlay",
+      "value": 12793,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "netCapexOutlay",
+      "value": 17166,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "netCapexOutlay",
+      "value": 11223,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "netCapexOutlay",
+      "value": 17966,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "fy26OCF",
+      "value": 31977,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "fy26PPE",
+      "value": 55663,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "q1ATMNetProceeds",
+      "value": 19909,
+      "source": "oracle-release"
+    },
+    {
+      "company": "oracle",
+      "field": "q1FinancingReceivableSales",
+      "value": 652,
+      "source": "oracle-q1"
+    },
+    {
+      "company": "oracle",
+      "field": "q1FinancingReceivableSalesPrior",
+      "value": 756,
+      "source": "oracle-q1"
+    },
+    {
+      "company": "oracle",
+      "field": "q1UnpaidCapitalExpenditures",
+      "value": 6247,
+      "source": "oracle-q1"
+    },
+    {
+      "company": "coreweave",
+      "field": "revenue",
+      "value": 2575,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "revenue",
+      "value": 1212,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "revenue",
+      "value": 4653,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "revenue",
+      "value": 2194,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "costRevenue",
+      "value": 879,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "costRevenue",
+      "value": 313,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "costRevenue",
+      "value": 1595,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "costRevenue",
+      "value": 575,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "technologyInfrastructure",
+      "value": 1507,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "technologyInfrastructure",
+      "value": 670,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "technologyInfrastructure",
+      "value": 2780,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "technologyInfrastructure",
+      "value": 1231,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "salesMarketing",
+      "value": 60,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "salesMarketing",
+      "value": 36,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "salesMarketing",
+      "value": 129,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "salesMarketing",
+      "value": 47,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "generalAdministrative",
+      "value": 178,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "generalAdministrative",
+      "value": 174,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "generalAdministrative",
+      "value": 342,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "generalAdministrative",
+      "value": 349,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "operatingIncome",
+      "value": -49,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "operatingIncome",
+      "value": 19,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "operatingIncome",
+      "value": -193,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "operatingIncome",
+      "value": -8,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1OCF",
+      "value": 3663,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1PPEIncludingSoftware",
+      "value": 14117,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1FinanceLeasePrincipal",
+      "value": 33,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1OperatingLeaseCash",
+      "value": 707,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1FinanceLeaseInterest",
+      "value": 8,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1DeferredRevenueCFChange",
+      "value": 1365,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1DebtProceedsNet",
+      "value": 16747,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1DebtRepayment",
+      "value": 5219,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "h1EquityPrivateNet",
+      "value": 2982,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "cash",
+      "value": 5524,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "restrictedCashCurrent",
+      "value": 873,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "restrictedCashNoncurrent",
+      "value": 507,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "deferredCurrent",
+      "value": 2686,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "deferredNoncurrent",
+      "value": 7006,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "deferredPriorCurrent",
+      "value": 1709,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "deferredPriorNoncurrent",
+      "value": 6476,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "ar",
+      "value": 2541,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "arPrior",
+      "value": 3169,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "arCashFlowContribution",
+      "value": 607,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "currentRecourseDebt",
+      "value": 6235,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "currentNonrecourseDebt",
+      "value": 1278,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "rpoBillion",
+      "value": 103.7,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "rpoRecognitionPct",
+      "value": 41,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "rpoRecognitionPct",
+      "value": 39,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "rpoRecognitionPct",
+      "value": 20,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "backlogBillionRounded",
+      "value": 104,
+      "source": "coreweave-release"
+    },
+    {
+      "company": "coreweave",
+      "field": "q2RevenueCustomerPct",
+      "value": 36,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "q2RevenueCustomerPct",
+      "value": 26,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "q2RevenueCustomerPct",
+      "value": 10,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "arCustomerPct",
+      "value": 32,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "arCustomerPct",
+      "value": 32,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "ddtl4Commit",
+      "value": 8500,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "ddtl4FloatOutstandingRounded",
+      "value": 1400,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "ddtl4FixedOutstandingRounded",
+      "value": 1500,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "ddtl4CarryingBeforeIssuanceCosts",
+      "value": 2837,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "coreweave",
+      "field": "ddtl5Commit",
+      "value": 3100,
+      "source": "coreweave-h1"
+    },
+    {
+      "company": "nebius",
+      "field": "revenue",
+      "value": 105.1,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "revenue",
+      "value": 582.3,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "revenue",
+      "value": 156.0,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "revenue",
+      "value": 981.3,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "costRevenue",
+      "value": 30.1,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "costRevenue",
+      "value": 133.6,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "costRevenue",
+      "value": 54.8,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "costRevenue",
+      "value": 237.4,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "depreciationAmortization",
+      "value": 75.2,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "depreciationAmortization",
+      "value": 259.7,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "depreciationAmortization",
+      "value": 124.3,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "depreciationAmortization",
+      "value": 471.7,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "productDevelopment",
+      "value": 42.8,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "productDevelopment",
+      "value": 191.0,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "productDevelopment",
+      "value": 79.3,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "productDevelopment",
+      "value": 258.4,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "sga",
+      "value": 68.2,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "sga",
+      "value": 173.9,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "sga",
+      "value": 129.1,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "sga",
+      "value": 317.7,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "totalOperatingExpense",
+      "value": 216.3,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "totalOperatingExpense",
+      "value": 758.2,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "totalOperatingExpense",
+      "value": 387.5,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "totalOperatingExpense",
+      "value": 1285.2,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "q2AIRevenue",
+      "value": 574.9,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "q2CapexApprox",
+      "value": 5700,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "fullYearPrepayGuidanceGreaterThan",
+      "value": 9000,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "nebius",
+      "field": "julySecuredDebt",
+      "value": 775,
+      "source": "nebius-pdf"
+    },
+    {
+      "company": "alphabet",
+      "field": "groupRPO",
+      "value": 519.5,
+      "source": "alphabet-h1"
+    },
+    {
+      "company": "alphabet",
+      "field": "cloudRPO",
+      "value": 513.9,
+      "source": "alphabet-h1"
+    },
+    {
+      "company": "alphabet",
+      "field": "deferredTotal",
+      "value": 10.1,
+      "source": "alphabet-h1"
+    },
+    {
+      "company": "alphabet",
+      "field": "deferredPrior",
+      "value": 8.6,
+      "source": "alphabet-h1"
+    },
+    {
+      "company": "alphabet",
+      "field": "openingDeferredRecognizedH1",
+      "value": 4.9,
+      "source": "alphabet-h1"
+    },
+    {
+      "company": "alphabet",
+      "field": "intersectPriceMillion",
+      "value": 5868,
+      "source": "alphabet-h1"
+    },
+    {
+      "company": "alphabet",
+      "field": "intersectCashAcquiredMillion",
+      "value": 410,
+      "source": "alphabet-h1"
+    },
+    {
+      "company": "alphabet",
+      "field": "intersectPPEmillion",
+      "value": 5129,
+      "source": "alphabet-h1"
+    },
+    {
+      "company": "alphabet",
+      "field": "intersectDebtMillion",
+      "value": 1214,
+      "source": "alphabet-h1"
+    }
+  ],
+  "missingNumericOccurrences": [],
+  "calculationChecks": [
+    "msft inverse share cash 0",
+    "msft cash 0",
+    "msft inverse share cash 1",
+    "msft cash 1",
+    "msft inverse share cash 2",
+    "msft cash 2",
+    "amazon uses/sources 0",
+    "amazon uses/sources 1",
+    "amazon uses/sources 2",
+    "amazon uses/sources 3",
+    "amazon uses/sources 4",
+    "amazon uses/sources 5",
+    "oracle TTM annual bridge OCF",
+    "oracle TTM annual bridge capex",
+    "oracle capex funding components 0",
+    "oracle capex funding components 1",
+    "oracle capex funding components 2",
+    "oracle capex funding components 3",
+    "oracle capex funding components 4",
+    "oracle adjusted coverage inverse",
+    "coreweave cost margin inverse 0",
+    "coreweave cost margin inverse 1",
+    "coreweave cost margin inverse 2",
+    "coreweave cost margin inverse 3",
+    "nebius cost margin inverse 0",
+    "nebius cost margin inverse 1",
+    "nebius cost margin inverse 2",
+    "nebius cost margin inverse 3"
+  ],
+  "scanAndInventoryRowsMatched": 10,
+  "note": "数值定位不替代人工核列；Nebius原PDF9—10页已目视，SEC表头/单位及附注已人工阅读。Oracle供应商融资的季度/年度列由五期等式和年度3345交叉检验。"
+}

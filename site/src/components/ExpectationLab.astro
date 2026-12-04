@@ -1,0 +1,28 @@
+---
+import { impliedGrowth } from '../lib/outlook';
+const demo = impliedGrowth(25)!;
+---
+<section class="expectation-lab" data-expectation-lab aria-labelledby="expectations-heading">
+  <p class="kicker">CONDITIONAL EXPECTATIONS</p><h2 id="expectations-heading">给定价格，现金需要怎样增长？</h2>
+  <p>研究假设：正常化FCFF为正且设为1，前10年按固定速度增长，之后进入永续期。默认25倍是演示输入，不对应任何公司的当前价格；不适用于尚无正现金基准的园区项目。</p>
+  <form data-expectation-form>
+    <label>假设EV／正常化FCFF（倍）<input name="multiple" type="number" min="5" max="100" step="1" value="25" required /></label>
+    <label>折现率（%）<input name="discount" type="number" min="5" max="20" step="0.5" value="10" required /></label>
+    <label>永续增长（%）<input name="terminal" type="number" min="0" max="5" step="0.5" value="3" required /></label>
+    <button type="submit">计算条件要求</button>
+  </form>
+  <output data-expectation-output aria-live="polite">在上述演示条件下，前10年FCFF年增长需约{(demo * 100).toFixed(1)}%。</output>
+  <details><summary>公式、使用前提与局限</summary><p>EV/FCFF₀ = Σₜ₌₁¹⁰ [(1+g)/(1+r)]ᵗ + [(1+g)/(1+r)]¹⁰ × (1+g∞)/(r−g∞)。解g，不推定竞争优势能维持多少年。</p><p>基准现金必须扣除必要投入，资本范围与现金范围一致。税、租赁、稀释及终值假设均会影响结果；没有完成这些配对时，不能解释为市场真实隐含增长或当前价格结论。脚本关闭时保留默认演示，计算需启用脚本。</p></details>
+</section>
+<script>
+  import { impliedGrowth } from '../lib/outlook';
+  const form = document.querySelector<HTMLFormElement>('[data-expectation-form]');
+  const output = document.querySelector<HTMLOutputElement>('[data-expectation-output]');
+  form?.addEventListener('submit', event => {
+    event.preventDefault();
+    if (!output || !form.reportValidity()) return;
+    const values = new FormData(form);
+    const result = impliedGrowth(Number(values.get('multiple')), Number(values.get('discount')) / 100, Number(values.get('terminal')) / 100);
+    output.textContent = result === null ? '条件无效或超出求解范围。折现率必须高于永续增长率；不能将无解填成0。' : `研究情景：前10年FCFF年增长需约${(result * 100).toFixed(1)}%。这不是当前市场预期或增长预测。`;
+  });
+</script>

@@ -1,0 +1,82 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T03:07:04.609329+00:00",
+  "status": "progress; published; goal remains active",
+  "validation": {
+    "sourceCashChecks": 25,
+    "newFinancialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 183,
+    "HTTPRoutes": 8,
+    "numericCellsMatched": 52,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "PDFPagesViewed": 2,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "operatingDCF": 15,
+    "assetCash": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "newGrowthScenarios": 0,
+    "BESIExistingGrowthScenariosRetained": 5,
+    "RAndDQuartersReconciled": 6,
+    "fullCurrentValuationComplete": 0
+  },
+  "evidence": [
+    "p14-besi-rd-source-check.json",
+    "p14-besi-rd-http.json",
+    "p14-besi-rd-layout.json",
+    "p14-besi-rd-search.json"
+  ],
+  "logs": [
+    "/tmp/ai-chain-p14-besi-rd-model.log",
+    "/tmp/ai-chain-p14-besi-rd-finance-tests.log",
+    "/tmp/ai-chain-p14-besi-rd-tests.log",
+    "/tmp/ai-chain-p14-besi-rd-build.log"
+  ],
+  "hashes": {
+    "tasks/p14_besi_rd_reconciliation.py": "3959e976c0cfa7858fa7f43413c8d1f2caf9d33e0442120806b92b26265c9ba6",
+    "tasks/test_p14_besi_rd_reconciliation.py": "e05feb25703e9f25c0340fdd0133d406a161a4f23a0a57793fe189b8db406981",
+    "tasks/results/p14-besi-rd-reconciliation.json": "d11928f5fc43bdb760f769dfdfd645c2399fbcd4abc8ecb1378d3f8a7f2299b7",
+    "reviews/2026-10-19-besi-rd-cash.md": "aa7ad1f0f28245c474cac4c6d6001247101e3c2d86be9e42e40b8d82e7e58dc8",
+    "companies/BESI-AS.md": "41e77efe80a5c7d2faf31b6897d600a7cc967cc573de50393b0e439418e86408",
+    "signals/_weekly-status.md": "67f830186252fb927e9aabc72aa8b58db97d2a441db0b4f78c21d06f7e8fa4bf",
+    "signals/_valuation-readiness.md": "90d5ce79ad679ba6eb136090d58b3ee9093a59e0ba522e8569cbb417f1a3e11c",
+    "watchlist.md": "b5b37ce403b51377a8ebe2bd1a6c01acb1fd063c966638362fe7b5ab4a10a773",
+    "docs/BRIEF.md": "0eaa8f86b07e1aa3235b98e8303804fb34c130121163c39d8b22340f4da3b919",
+    "docs/PHASE.md": "3c14c24ee623a1a0e4deecc9cb94a718d749cf44303d51fec9d9b13b7438816e",
+    "docs/NEXT-PHASE.md": "33f6a5ac02b907bba138b054acb68bdc8a5f0d03dc96fa36cc4954fa5abecb27",
+    "handoff.md": "4df4a442bb8aeda00b8d00e5e2b46dbb3c1eaceea0bd1e79673c8ec04316886e"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": {
+      "status": "Prior six official node checks and concrete GUC/BESI/DISCO closures retained; future actual report follow-ups pending",
+      "evidence": "reviews/2026-10-18-disclosure-checkpoints.md; fresh Q2 PDF matches original binary, no new period invented"
+    },
+    "2_cards": {
+      "status": "Nine cards and all54 required fields verified; underlying core factual gaps retained",
+      "evidence": "signals/_focus-cards.md"
+    },
+    "3_cashValuation": {
+      "status": "Specific BESI R&D/cash presentation and rounding/tax-basis reconciliation closed; full normalized current valuation remains incomplete",
+      "evidence": "p14-besi-rd-reconciliation.json; exact FCFF, actual operating tax, lease investment, normal WC and current fair value remain unknown"
+    },
+    "4_status": {
+      "status": "New finding published through shared status and watchlist; old date/EV language clarified",
+      "evidence": "Four main status routes show new BESI finding; eight HTTP routes match current dist; four report tables and actual search click verified"
+    }
+  },
+  "previousGoalTurn": "Progress: WULF/APLD cash frameworks and verified publication; no blocker streak",
+  "thisGoalTurn": "Progress: six-quarter original-source R&D reconciliation, cash/tax invariance and known source/bridge state corrections",
+  "nextAction": "Obtain/verify factual tax, lease and cash/capital inputs for priority companies, rather than mechanically rerunning growth DCF with restated EBIT",
+  "legacyFullAcceptance": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "goalComplete": false
+}

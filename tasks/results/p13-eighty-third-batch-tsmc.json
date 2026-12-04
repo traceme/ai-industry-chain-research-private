@@ -1,0 +1,147 @@
+{
+  "asOf": "2026-10-16",
+  "sources": {
+    "transcript": {
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch83-tsmc-q3-transcript-reader.txt",
+      "sha256": "77647939ce26eff960f3a32d9031e201e744293c0a5d0cb85713f9501f116628",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "independence": "发行人公开材料同源，Reader仅读取通道",
+      "eventDate": "2026-10-15",
+      "readerPdfMetadata": "2026-10-15T20:54:19.000Z",
+      "pagesReportedByReader": 19,
+      "pagesUsed": [
+        3,
+        4,
+        5,
+        7,
+        14,
+        18
+      ],
+      "provenance": "TSMC管理层口述；LSEG编辑转录由TSMC官方目录公开，不视为独立客户验收",
+      "binaryRetrieved": false,
+      "visualPDFInspection": false
+    },
+    "q3Index": {
+      "url": "https://investor.tsmc.com/english/quarterly-results/2026/q3",
+      "path": "/tmp/ai-chain-p13-20261015/batch83-tsmc-q3-index.txt",
+      "sha256": "11db58a1aafdf0b84e93619af4ba04961027efbaeb22ca0bf62dc97cd88477fd",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "independence": "发行人公开材料同源，Reader仅读取通道"
+    },
+    "financialIndex": {
+      "url": "https://investor.tsmc.com/english/financial-reports",
+      "path": "/tmp/ai-chain-p13-20261015/batch83-tsmc-financial-index.txt",
+      "sha256": "98531f7116c0d50050fc7705932eb91b3cda0d5f1e1203a3bc02fda3d634b2e6",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "independence": "发行人公开材料同源，Reader仅读取通道"
+    }
+  },
+  "failedBinaryProbes": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch83-tsmc-q3-transcript.pdf",
+      "sha256": "b52ead7ddea7c1a6861e9d513773606ff81d33afd9b46562d4bfa428a5abd586",
+      "url": "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+      "result": "HTML验证挑战，非PDF；不作为正文/未披露证据"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch83-tsmc-q3-transcript-en.pdf",
+      "sha256": "2d02df92cc35f657b0313c023622474df751ab012ba5560c681ab51c7b99ff12",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf",
+      "result": "HTML验证挑战，非PDF；不作为正文/未披露证据"
+    }
+  ],
+  "projects": [
+    {
+      "project": "台南既定N3新厂",
+      "actual": "继续推进；未给本期客户验收",
+      "target": "2027上半年量产",
+      "page": 5
+    },
+    {
+      "project": "台南追加N3厂",
+      "actual": "公司宣布决定追加；尚非建成",
+      "target": "2028上半年量产",
+      "page": 5
+    },
+    {
+      "project": "Arizona第二厂",
+      "actual": "建筑完成，正在设备搬入及安装",
+      "target": "2027Q3量产；公司称较原计划略提前",
+      "page": 5
+    },
+    {
+      "project": "日本第二厂",
+      "actual": "继续按N3方案推进；未给本期客户验收",
+      "target": "2028年量产",
+      "page": 5
+    }
+  ],
+  "nodePlans": {
+    "N2": {
+      "historicalHVM": "2025Q4，发行人自报",
+      "current": "新竹/高雄多期爬坡",
+      "annualCapacity2027": "预计年产能超过两倍；原段未列比较基期及绝对基数",
+      "actualQualifiedOutputVerified": false
+    },
+    "A14": {
+      "riskProduction": "2027计划",
+      "volumeProduction": "2028计划"
+    }
+  },
+  "profitability": {
+    "actualQ3GrossMarginPct": "66.4",
+    "actualSequentialChangePP": "-1.3",
+    "attribution": "主要为N2初期爬坡，公司归因",
+    "Q4GuidanceGrossMarginPct": [
+      "65",
+      "67"
+    ],
+    "Q4GuidanceMidpoint": "66",
+    "overseas2026DilutionPP": "接近2，指引",
+    "futureOverseasDilutionPP": "3—4，问答澄清为五年期后半段，未擅填明确起始年",
+    "pricing": "按市场/地点/技术战略定价，未给同规格净价或合同调价幅度"
+  },
+  "capitalBudget": {
+    "year": 2026,
+    "currency": "USD",
+    "unit": "billion",
+    "range": [
+      60,
+      64
+    ],
+    "nature": "全年计划，非实际支出",
+    "future": "2026—2028投入预期显著高于此前三年；未给2027/2028具体预算"
+  },
+  "highNA": {
+    "customer": "TSMC",
+    "planYear": 2030,
+    "sourcePage": 7,
+    "sourceNature": "客户自身计划表述",
+    "actualAcceptanceOrPaymentVerified": false
+  },
+  "financialNotes": {
+    "checkedIndex": "https://investor.tsmc.com/english/financial-reports",
+    "listed2026": [
+      "Q1",
+      "H1"
+    ],
+    "Q3CompleteNotesRetrieved": false,
+    "limit": "目录读取范围不能证明所有监管渠道均未发布；未将H1明细滚作Q3"
+  },
+  "sourcePageHashes": {
+    "3": "192eeeb84b27692366dc2f9f3569a4c4567017514d1a017e650695599b7d9dae",
+    "4": "cc46cadc6bb089931eb50eefdc1fb31e7e0ed5a65acdb781afc31b22650e9143",
+    "5": "cb95e8ef31a860d2781563d183e381876c75af8de006e7c97c31d649b1d5d3b3",
+    "7": "0b2d187e7a739e52ae80445c0d1110aded226f99ffa60dda9b25f320f8556ca0",
+    "14": "c1b6a64ddea9f15d94b8559e8c9a90a07aec6cc50cdba44bb5cba36ab59580e9",
+    "18": "1d1c8f68497f47f5f5c2f5ac94f54b012387433adde115f02052fb4870a0887a"
+  },
+  "closedAccessGap": "已取得官方Q3法说转录；旧无入口为当时取数状态",
+  "coreComplete": false,
+  "companyComplete": false,
+  "goalComplete": false
+}

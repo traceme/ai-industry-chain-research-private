@@ -1,0 +1,29 @@
+{
+  "passed": true,
+  "date": "2026-10-16",
+  "finalBuildExitCode": 0,
+  "unitTests": 129,
+  "pageChecks": 44,
+  "builtPages": 166,
+  "liveRoutes": 9,
+  "httpEvidence": "tasks/results/p13-sixty-eighth-batch-http.json",
+  "searchEvidence": "tasks/results/p13-sixty-eighth-batch-search.json",
+  "layoutEvidence": "tasks/results/p13-sixty-eighth-batch-layout.json",
+  "buildLog": "/tmp/ai-chain-p13-20261015/batch68-final-build.log",
+  "buildLogSha256": "955db7e319247788469cae42d2ea5f5930677b43578a892f16c1aac121d9b756",
+  "files": {
+    "companies/CDNS.md": "1e92d6797faf3201b23dc03b14e4913b7310bf4fdb50edd54850bc67d79f7b9f",
+    "constraints/C68-eda.md": "eb1ab465c6f04523ec764a0253fdcde270acbf040c98364c678bc62b4df4b364",
+    "signals/_evidence-series.md": "a44f478b9efa706cf3ad9123a7bd7e132bb4238b7766a8511f1c2c8119d18724",
+    "reviews/2026-10-15-next-phase-review.md": "dd459da934035e853f15fe34a5204c6d89cfeb14076acd03fa4cc2a3fea44cff",
+    "tasks/results/p13-company-audit.json": "8f8cfc06f360d19ab626eeca3fc1c90bc9fe99d724f4553f0328858b07a8c16f",
+    "tasks/results/p13-company-audit.md": "9807822c08cc2b9acfbfbda06e7cdda6a340fd911e1f59ba579f1a295e56fd34",
+    "docs/NEXT-PHASE.md": "23823db802af0bbdf0cb9154cb63980f44907c4413faff0871f24007133ff931",
+    "docs/BRIEF.md": "1f313d54e05aa2e61c5f4a15cce75f8007498609c7f5df36873e472172a51deb",
+    "docs/PHASE.md": "454e96ac3bc7875f4b2ebc30ec6281b79da375f3c18bd7b778bb02371d01ebd6",
+    "handoff.md": "c2578bf0cbed81cd3d92807a9064f0b3a5825d307f9f47d5beb8514388585d81"
+  },
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

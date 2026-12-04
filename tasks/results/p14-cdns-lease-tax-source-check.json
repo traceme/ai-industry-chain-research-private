@@ -1,0 +1,36 @@
+{
+  "date": "2026-10-19",
+  "sources": [
+    {
+      "key": "annual",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      "path": "/tmp/ai-chain-p14-cdns-lease-tax/annual.txt",
+      "sha256": "6cb9403175c3f83c8f711c9e7738b2a342f74ca336343013a24b9024122a9fb1",
+      "periodEnd": "2025-12-31",
+      "publicationDate": "2026-02-19",
+      "reviewDate": "2026-10-19",
+      "method": "Fresh agent-reach/Jina HTTP200; official SEC page crosscheck",
+      "independence": "发行人一手；跨期/镜像不计独立来源",
+      "freshHTTP": 200
+    },
+    {
+      "key": "half",
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "path": "/tmp/ai-chain-p14-cdns-lease-tax/half.txt",
+      "sha256": "8e9109fa170b4a3c90deee6d14206125fbe36bf71a7f57e6e71227d1b942a4bc",
+      "periodEnd": "2026-06-30",
+      "publicationDate": "2026-07-29",
+      "reviewDate": "2026-10-19",
+      "method": "Fresh agent-reach/Jina HTTP200; official SEC page crosscheck",
+      "independence": "发行人一手；跨期/镜像不计独立来源",
+      "freshHTTP": 200
+    }
+  ],
+  "officialSECPagesAndDebtFairValuesCrosschecked": true,
+  "sourceChecks": 24,
+  "modelChecks": 10,
+  "newReportingPeriod": false,
+  "newMarketQuote": false,
+  "currentLeaseScope": "Fresh report body did not yield standalone H1 current lease amount; prior tag audit retained, no universal nondisclosure claim",
+  "normalTaxAndCashInterestReceivedRemainUnknown": true
+}

@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "changedExistingFiles": [
+    "companies/APLD.md",
+    "constraints/C65-power-ready-campuses.md",
+    "docs/BRIEF.md",
+    "docs/NEXT-PHASE.md",
+    "docs/PHASE.md",
+    "handoff.md",
+    "reviews/2026-10-15-next-phase-review.md",
+    "reviews/2026-10-16-p13-acceptance-gaps.md",
+    "signals/_evidence-series.md",
+    "tasks/results/p13-acceptance-gaps.json",
+    "tasks/results/p13-company-audit.json",
+    "tasks/results/p13-company-audit.md"
+  ],
+  "historicalCompanyAndConstraintTextPreservedExceptLatestVerificationSummary": true,
+  "untouched": [
+    "AGENTS.md",
+    "watchlist.md",
+    "signals/_scan-list.md",
+    "other constraints and companies",
+    "site source and tests"
+  ],
+  "scanStatus": {
+    "有读数": 49,
+    "部分读数": 219,
+    "本周未取": 37,
+    "季度待发布": 2
+  },
+  "sourceHashesVerified": 14,
+  "publicPdfVisualPagesVerified": 10,
+  "depositArithmeticVerified": true,
+  "historicalResponseClauseVerified": true,
+  "noNewActualLoadOrCashClaimed": true,
+  "termConflictRetained": true,
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

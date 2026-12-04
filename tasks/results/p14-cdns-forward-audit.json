@@ -1,0 +1,73 @@
+{
+  "verifiedAt": "2026-10-18T12:30:51.543745+00:00",
+  "previousGoalTurnClassification": "progress: CDNS capital cash reconciliation and current/historical status distinction published",
+  "thisGoalTurnClassification": "progress: CDNS six forward reinvestment paths, source-consistent EBIT/DA, capital claims and failure conditions published",
+  "goalStatus": "active",
+  "goalComplete": false,
+  "publicationPending": false,
+  "tests": {
+    "modelChecks": 8,
+    "sharedFinancialUnitTests": 7,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 175,
+    "httpRoutes": 8,
+    "layoutCombinations": 4,
+    "screenshotsInspected": 4,
+    "actualFinalSearchNavigation": true,
+    "numericTableMatched": true
+  },
+  "goalAudit": {
+    "targetedEvidence": "Previously verified nodes and high-value closures retained; no future release claimed",
+    "nineCards": "Nine six-field cards remain present, site regression checks pass",
+    "cashValuation": "BESI and CDNS conditional forward pairing implemented; remaining priorities and normalised/current capital inputs incomplete",
+    "statusEntries": "Four routes share current status; company summary and report agree"
+  },
+  "remaining": [
+    "DISCO/GUC/Lasertec forward cash and investment pairing",
+    "Evidence-supported normalised earnings/tax/reinvestment and same-date equity/EV bridges",
+    "Remaining company scope, future actual disclosures and product-level evidence"
+  ],
+  "legacyAcceptanceUnchanged": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "sources": {
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      "publicationDate": "2026-02-19",
+      "accessDate": "2026-10-18",
+      "path": "/tmp/ai-chain-p14-cdns-annual-recheck.txt",
+      "sha256": "3060736330276bdaacf379e11359ea811870502978f187b5e24d4fd462b21172"
+    },
+    "halfyear": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "publicationDate": "2026-07-29",
+      "accessDate": "2026-10-18",
+      "path": "/tmp/ai-chain-p14-cdns-q2-recheck.txt",
+      "sha256": "8fcc83e9255b33188a08b84aae9933117d5fbf4a61012545935a1392c8de9fda"
+    }
+  },
+  "modelCodeHashes": {
+    "tasks/p14_cdns_conditional_dcf.py": "5e63d83e9c6866e9c1a01448c92de79bf61a2768ee5e4c573029dbf697f9689d",
+    "tasks/p14_besi_conditional_dcf.py": "acc0650efde8849161b0799058c6c2624de5a00000b77f064a83c4ec8c32ed49"
+  },
+  "changedFileHashes": {
+    "tasks/p14_cdns_conditional_dcf.py": "5e63d83e9c6866e9c1a01448c92de79bf61a2768ee5e4c573029dbf697f9689d",
+    "tasks/results/p14-cdns-conditional-dcf.json": "7e655e519f6e5f6b7ad3ec2683b1747ea1d0a32afc92838a6900a2e90b3ef3c1",
+    "reviews/2026-10-18-cdns-reinvestment-valuation.md": "ba72e93b6e3643607d7ab2111867afd799c25a7dd236222c7914136d291a0f81",
+    "companies/CDNS.md": "62fb1623fc2635797f1cf583a2e52ce7a751190d968ed7ed81a91cb599d28b99",
+    "signals/_valuation-readiness.md": "e08f6e0cb41bb6775d41a5f66d4f1af5d5d463ec520180dc4d79970afac0d82c",
+    "signals/_weekly-status.md": "aaa54cbc7053293bf09f6a0629ffa16d404824bba18283ccf2d4393bc69a927f",
+    "docs/PHASE.md": "7f735d617eee1488f8d7a08d109a2e5f8da89734f822aadfb9e86d88ba2dbc39",
+    "docs/BRIEF.md": "cb9a425fbf50293b05f8ab3864a96db1cc712e1b567f14d31cd7b7ca817248d9",
+    "docs/NEXT-PHASE.md": "323a9630968b755b7bca071135daaf18bc64fe1d56160c4bd9673550b3e53a69"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "evidence": [
+    "tasks/results/p14-cdns-forward-checks.md",
+    "tasks/results/p14-cdns-forward-http.json",
+    "tasks/results/p14-cdns-forward-layout.json",
+    "tasks/results/p14-cdns-forward-search.json"
+  ]
+}

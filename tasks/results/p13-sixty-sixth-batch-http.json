@@ -1,0 +1,111 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/2330-TW/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "2330台股实际成交金额复核",
+        "63,055.59"
+      ],
+      "sha256": "7b61d1f1a0ac09f8a6e3b84b37f186136cc472caf8411b32e3ffdcdcda918860"
+    },
+    {
+      "route": "/companies/3443-TW/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "3443台股实际成交金额复核",
+        "11,869.97"
+      ],
+      "sha256": "8f46f207140e9917ac790184cf133857e3fd32ee987d4f3f513159b5e315a891"
+    },
+    {
+      "route": "/companies/3661-TW/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "3661台股实际成交金额复核",
+        "10,768.06"
+      ],
+      "sha256": "6f4ace7816f9c2fd07e2c1202412b0ea7e40a86cb66c6575651f6cbabbb34910"
+    },
+    {
+      "route": "/signals/_liquidity/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "台湾本地股实际成交量值",
+        "60行",
+        "63,055.59",
+        "11,869.97",
+        "10,768.06"
+      ],
+      "sha256": "2fb8c81cb68aa57973f1f591138ca0933011afabe55c3deaf8fbb0e520c9b904"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "4062d7acd53ea3fb7b44011b54561a5019276c4be31c69ec634ef5ac50ae976a"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "公司每股现金"
+      ],
+      "sha256": "1caebe199b767a505df74b92e16c41a48486b446ed00d44562b466a2a71adda1"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "8f245cafe59b04a5d9e5446ab0680ba3cf435a04e7371661107aab70d686b22b"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十六批"
+      ],
+      "sha256": "3473410bf96a5202dbe907ea23ac11c413b6d2d86353e526fc4cfb5c1240664f"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十六批：台股实际成交金额"
+      ],
+      "sha256": "bd5da2b4f134589c4880f4fa0a84149230a7d89149303c4c8c7ff5c8cd03ddd2"
+    }
+  ]
+}

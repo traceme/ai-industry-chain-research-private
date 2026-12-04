@@ -1,0 +1,354 @@
+{
+  "asOf": "2026-10-15",
+  "scope": [
+    "C83-1",
+    "C83-2",
+    "C07-3",
+    "C07-4",
+    "C08-1",
+    "C13-6"
+  ],
+  "sources": [
+    {
+      "name": "simo-q2",
+      "url": "https://www.sec.gov/Archives/edgar/data/1329394/000119312526324391/d114913dex991.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-simo-q2.txt",
+      "sha256": "810ea11111c310098b141ed7b7755a4ecca9755c5eca0125e245e81461eceeed",
+      "bytes": 23662,
+      "status": "selected_fields_verified",
+      "documentDate": "2026-07-30"
+    },
+    {
+      "name": "ever-q2",
+      "url": "https://investor.everpuredata.com/news-and-events/press-releases/press-release-details/2026/Everpure-Announces-Second-Quarter-Fiscal-2027-Financial-Results/default.aspx",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-ever-q2.txt",
+      "sha256": "b15307dd598486ce689b6ad69e64b48057e94fd8c9d988fd5f6e1ae9b028dd8d",
+      "bytes": 30022,
+      "status": "selected_fields_verified",
+      "documentDate": "2026-08-26"
+    },
+    {
+      "name": "rambus-mrdimm",
+      "url": "https://www.rambus.com/memory-interface-chips/ddr5-dimm-chipset/ddr5-mrcd-and-mdb/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-rambus-mrdimm.txt",
+      "sha256": "01ffc8ff2511cb990fc503149c8bb991e90c6b9d061445426f959185c7d8a996",
+      "bytes": 24195,
+      "status": "selected_fields_verified",
+      "documentDate": null
+    },
+    {
+      "name": "intel-glass-reader",
+      "url": "https://cdrdv2.intel.com/v1/dl/getContent/925802?explicitVersion=true",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-intel-glass-reader.txt",
+      "sha256": "7b35053d30e35a930bed74de79144fbb7e4a8b1ebd454ac724ec99c0f06d4d45",
+      "bytes": 4159,
+      "status": "selected_fields_verified",
+      "documentDate": "2026-05-26",
+      "scope": "仅公开摘要及会议元数据；未取得全文，不采用Introduction"
+    },
+    {
+      "name": "ever-q2-slides",
+      "url": "https://s21.q4cdn.com/687136699/files/doc_financials/2027/q2/Q2FY27-Earnings-Slides.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "官方PDF直读",
+      "httpStatus": 200,
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-ever-q2-slides.pdf",
+      "sha256": "bbad8fd73ad6f953c39cbe1451648d589dcc173509d8c9281bbe9a24221e338e",
+      "bytes": 1445246,
+      "status": "selected_fields_verified",
+      "documentDate": "2026-08-26"
+    },
+    {
+      "name": "stx-q4-supp",
+      "url": "https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/v2/STX-FQ4-26-Supplemental.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "发行人公开托管PDF直读",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-stx-q4-supp.pdf",
+      "bytes": 1126768,
+      "sha256": "057294671cdfe86d577510bd0e0ae0b75581d5b1d066ce32e36d4573892c2014",
+      "documentDate": "2026-07-28"
+    },
+    {
+      "name": "stx-q4-release",
+      "url": "https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/STX-FQ4-26-Press-Release.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "发行人公开托管PDF直读",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-stx-q4-release.pdf",
+      "bytes": 222567,
+      "sha256": "66c22df1d719117b0bc79fcbdbc553976954a7c5425714391fe75eb409a3a881",
+      "documentDate": "2026-07-28"
+    },
+    {
+      "name": "stx-q4-transcript",
+      "url": "https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/STX-US-CORRECTED-TRANSCRIPT-Seagate-Technology-Holdings-PlcSTXUS-Q4-2026-Earnings-Call-28-ET-PM-27-07-2026-2026-07-27-0.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "发行人公开托管PDF直读",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-stx-q4-transcript.pdf",
+      "bytes": 317378,
+      "sha256": "4c2e46e1b34cf174d48ac4a54a687073babba0dd57893b0a4a6f67d972ac3059",
+      "documentDate": "2026-07-28"
+    },
+    {
+      "name": "wd-slides-reader",
+      "url": "https://investor.wdc.com/static-files/e1f02f77-4432-42c3-8bd4-024371f40e54",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-wd-slides-reader.txt",
+      "sha256": "066360533d866167d0bd451311e55d67eadce4c9ed064f38f8b967c04cd9acef",
+      "status": "selected_fields_verified",
+      "bytes": 19519,
+      "documentDate": "2026-08-05",
+      "scope": "仅文本提取；原PDF403，容量图未完成原图目视复核"
+    },
+    {
+      "name": "wd-q2-release-reader",
+      "url": "https://investor.wdc.com/static-files/62ff5153-94c5-479d-9611-6cf7ada99099",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "selected_fields_verified",
+      "localPath": "/tmp/ai-chain-p13-20261015/batch14-wd-q2-release-reader.txt",
+      "sha256": "ea8886f541601e5db4f4743ba0be49095b319c3067972b4a7cd3de2d55825849",
+      "bytes": 29188,
+      "documentDate": "2026-01-29"
+    },
+    {
+      "name": "ever-pricing",
+      "url": "https://www.everpuredata.com/company/newsroom/letters/everpure-statement-pricing-increase.html",
+      "documentDate": "2026-03-30",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/5c2b874c2c682559-retry.txt",
+      "sha256": "baa38fd8d38ac5d9b093939f798759a21f49126c842d3a184294cae2bbeea2b1",
+      "backend": "agent-reach/Jina Reader 同日缓存复核",
+      "status": "selected_fields_verified"
+    },
+    {
+      "name": "simo-product",
+      "url": "https://www.siliconmotion.com/products/enterprise/detail",
+      "documentDate": null,
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/13bc0267969255c7-retry.txt",
+      "sha256": "ef827aae84b709fa61c79f75fa9d01a22a1316d23c856703e92a2014e363893b",
+      "backend": "agent-reach/Jina Reader 同日缓存复核",
+      "status": "selected_fields_verified"
+    },
+    {
+      "name": "rambus-q2",
+      "url": "https://www.rambus.com/second-quarter-2026-financial-results/",
+      "documentDate": "2026-07-27",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/52f9fbdd42a24115-retry.txt",
+      "sha256": "7c44768b911aeb438f356190753495aedd361050ad6424f72e53bc2322b97144",
+      "backend": "agent-reach/Jina Reader 同日缓存复核",
+      "status": "selected_fields_verified"
+    },
+    {
+      "name": "wd-q4-release",
+      "url": "https://investor.wdc.com/node/28586",
+      "documentDate": "2026-08-05",
+      "accessDate": "2026-10-15",
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/d657f7e7f9b41c1f-retry.txt",
+      "sha256": "e11e529007b9afdee2aaf4a19d14a0c06f1cb826350fe5ad17f041f9d7c570cd",
+      "backend": "agent-reach/Jina Reader 同日缓存复核",
+      "status": "selected_fields_verified"
+    }
+  ],
+  "updates": {
+    "C83-1": {
+      "status": "部分读数",
+      "reading": "【合同口径／管理层自述】Seagate称大部分近线EB已分配到2028自然年，配置及价格条款覆盖2027全年；Mozaic 3主要云客户认证/生产、Mozaic 4两家客户爬坡，Mozaic 5送样仍计划2027年末。来源：[stx-q4-transcript](https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/STX-US-CORRECTED-TRANSCRIPT-Seagate-Technology-Holdings-PlcSTXUS-Q4-2026-Earnings-Call-28-ET-PM-27-07-2026-2026-07-27-0.pdf)（2026-07-28；核验2026-10-15）。逐规格净价、保修、数量绑定细则及延期条款仍缺；容量协议不当交付。",
+      "date": "披露2026-07-28；核验2026-10-15",
+      "review": "新增配置/价格条款和认证层级；固定SKU净价/延期条款缺"
+    },
+    "C83-2": {
+      "status": "部分读数",
+      "reading": "【实绩／一手】FY26Q2/Q3/Q4：STX近线165/175/195EB、GAAP毛利率41.6/46.5/52.3%、集团经营现金723/1114/1305百万美元；WDC近线192/199/209EB、GAAP毛利率45.7/50.2/54.1%、集团经营现金745/1123/1389百万美元。来源：[stx-q4-supp](https://s24.q4cdn.com/101481333/files/doc_financials/2026/q4/v2/STX-FQ4-26-Supplemental.pdf)（2026-07-28；核验2026-10-15）；[wd-slides-reader](https://investor.wdc.com/static-files/e1f02f77-4432-42c3-8bd4-024371f40e54)（2026-08-05；核验2026-10-15）；[wd-q2-release-reader](https://investor.wdc.com/static-files/62ff5153-94c5-479d-9611-6cf7ada99099)（2026-01-29；核验2026-10-15）；[wd-q4-release](https://investor.wdc.com/node/28586)（2026-08-05；核验2026-10-15）。WDC容量图仅文本复核，原PDF403；现金流仅取分拆后季度，集团指标不当近线分部利润。",
+      "date": "期末2026-01-02/04-03/07-03；核验2026-10-15",
+      "review": "两家三期容量与集团财务分列；WDC容量图待目视，合同触发条件未齐"
+    },
+    "C07-3": {
+      "status": "部分读数",
+      "reading": "【事实／调价及财报·一手】Everpure确认3月30日组合ASP约+40%、Evergreen//One长约约+10%已实施。FY27Q2产品GAAP毛利65.3%、集团经营现金−136.348/资本支出101.254/自由现金−237.602百万美元。来源：[ever-pricing](https://www.everpuredata.com/company/newsroom/letters/everpure-statement-pricing-increase.html)（2026-03-30；核验2026-10-15）；[ever-q2](https://investor.everpuredata.com/news-and-events/press-releases/press-release-details/2026/Everpure-Announces-Second-Quarter-Fiscal-2027-Financial-Results/default.aspx)（2026-08-26；核验2026-10-15）。同客户同配置续约净价、迁移耗时及产品回报缺；调价不证明收费权，负现金不直接证明流失。",
+      "date": "调价2026-03-30；期末2026-08-02；核验2026-10-15",
+      "review": "已实施调价与财报现金分列；同客户续约及产品回报仍缺"
+    },
+    "C07-4": {
+      "status": "本周未取",
+      "reading": "【规格／一手】SIMO页面介绍SM8366/SM8308生产就绪，标题却列SM8366/SM8388，型号差异保留。Q2 SSD控制器收入环比+5%—10%、同比+50%—55%涵盖企业与边缘，不是企业客户合格量产。来源：[simo-product](https://www.siliconmotion.com/products/enterprise/detail)（动态产品页，无统一发布日期；核验2026-10-15）；[simo-q2](https://www.sec.gov/Archives/edgar/data/1329394/000119312526324391/d114913dex991.htm)（2026-07-30；核验2026-10-15）。同耐久等级/固件版本的具名客户量产认证、续单及每颗净价未取。",
+      "date": "财报2026-07-30；产品页核验2026-10-15；目标字段未取",
+      "review": "产品规格和总类收入已审；目标认证/续单/净价仍未取"
+    },
+    "C08-1": {
+      "status": "部分读数",
+      "reading": "【规格／实绩·一手】MRDIMM 12800每模组1颗MRCD+10颗MDB，D5MRCD2Gxx/D5MDB2XGxx；不外推LPDDR/SOCAMM。RMBS Q2集团收入207.4、产品99.2百万美元不当该型号短缺。来源：[rambus-mrdimm](https://www.rambus.com/memory-interface-chips/ddr5-dimm-chipset/ddr5-mrcd-and-mdb/)（动态产品页，无统一发布日期；核验2026-10-15）；[rambus-q2](https://www.rambus.com/second-quarter-2026-financial-results/)（2026-07-27；核验2026-10-15）。平台认证版本、合格产出及缺货仍缺。",
+      "date": "2026Q2；动态规格核验2026-10-15",
+      "review": "具体拓扑BOM已核；客户认证版本/合格产出/缺货仍缺"
+    },
+    "C13-6": {
+      "status": "本周未取",
+      "reading": "【研究／公开摘要·一手】Intel玻璃芯基板论文会议2026-05-26至29、IEEE收录06-17，描述玻璃芯/TGV/桥的制造试验。来源：[intel-glass-reader](https://cdrdv2.intel.com/v1/dl/getContent/925802?explicitVersion=true)（2026-05-26；核验2026-10-15）。仅用公开摘要，未取全文；没有具名客户量产BOM删除独立基板/ABF的证据，保持未取。",
+      "date": "会议2026-05-26至29；核验2026-10-15；目标字段未取",
+      "review": "公开研究摘要已审；具名客户量产结构仍未取"
+    }
+  },
+  "periods": [
+    "FY26Q2",
+    "FY26Q3",
+    "FY26Q4"
+  ],
+  "periodEnds": [
+    "2026-01-02",
+    "2026-04-03",
+    "2026-07-03"
+  ],
+  "series": {
+    "STX": {
+      "nearlineEB": [
+        165,
+        175,
+        195
+      ],
+      "totalEB": [
+        190,
+        199,
+        218
+      ],
+      "revenueMillionUSD": [
+        2825,
+        3112,
+        3629
+      ],
+      "gaapGrossMarginPct": [
+        41.6,
+        46.5,
+        52.3
+      ],
+      "operatingCashMillionUSD": [
+        723,
+        1114,
+        1305
+      ],
+      "capexMillionUSD": [
+        116,
+        161,
+        187
+      ],
+      "freeCashMillionUSD": [
+        607,
+        953,
+        1118
+      ]
+    },
+    "WDC": {
+      "nearlineEB": [
+        192,
+        199,
+        209
+      ],
+      "totalEB": [
+        215,
+        222,
+        231
+      ],
+      "revenueMillionUSD": [
+        3017,
+        3337,
+        3747
+      ],
+      "gaapGrossMarginPct": [
+        45.7,
+        50.2,
+        54.1
+      ],
+      "operatingCashMillionUSD": [
+        745,
+        1123,
+        1389
+      ],
+      "capexMillionUSD": [
+        92,
+        145,
+        108
+      ],
+      "freeCashMillionUSD": [
+        653,
+        978,
+        1281
+      ]
+    }
+  },
+  "everpure": {
+    "operatingCashMillionUSD": -136.348,
+    "capexMillionUSD": 101.254,
+    "freeCashMillionUSD": -237.602
+  },
+  "preservedFields": {
+    "constraints/C07-nand-essd.md": {
+      "阶段": "| 阶段 | S2（假设，2026-10-09）：AI 存储需求已进入供应商扩产叙事，但现价重估与短缺持续性未核实 |",
+      "供需状态": "| 供需状态 | 未证实；2026-10-09（据档内已有证据回填）；范围：NAND 与认证后的高容量企业级 SSD，地区及客户差异未核实；据「机制：为什么卡」，实际月产能、企业盘交期及售罄期限均未核实，产品规格与投产信息不能证明全球短缺。 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-09（据档内已有证据回填）；租金来源：短缺、认证（候选）；据「机制：为什么卡」与「投资结论」，认证可能限制替换，但短缺位置及合同价能否覆盖扩产折旧仍待验证（推断）。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |"
+    },
+    "constraints/C08-memory-interface-chips.md": {
+      "阶段": "| 阶段 | S2（假设，2026-10-09）：高速服务器内存模组已有明确配套芯片产品，但实际供给紧张与估值重估未核实 |",
+      "供需状态": "| 供需状态 | 未证实；2026-10-09（据档内已有证据回填）；范围：服务器内存模组 RCD、MRCD/MDB、SPD 等子市场，按客户平台区分，地区差异未核实；据「机制：为什么卡」，代工配额、封测产能及实际交期未核实，技术规格与单模组颗数不能证明缺货。 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-09（据档内已有证据回填）；租金来源：认证、生态（候选）；据「机制：为什么卡」与「投资结论」，平台联合验证可能形成切换成本，但各子市场认证周期、ASP 与议价能力尚待验证（推断）。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |"
+    },
+    "constraints/C13-abf-substrate.md": {
+      "阶段": "| 阶段 | 【推断】S3，标注日期 2026-10-09；推翻登记表 S2：扩产从讨论转为资金承诺，核心公司估值明显重估；依据见供给与估值。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：日、台及马来西亚居林供应链的大尺寸、多层细线路 AI／高端服务器基板，面向全球相关客户，不外推普通 ABF；日期：2026-10-09；依据：「机制：为什么卡」的 Ibiden 供不应求与涨价披露，其他厂商同规格紧张程度未逐一核实。 |",
+      "优势状态": "| 优势状态 | 【推断】增强；租金来源：短缺、认证、交付权；范围：以日本 Ibiden 面向全球 AI／高端服务器客户的大尺寸多层基板为证据核心，不外推全部台厂或居林新线；日期：2026-10-09；依据：「机制：为什么卡」确认成品 ASP 上升且材料成本可传导，「谁拿租」有电子分部利润实绩。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |"
+    },
+    "constraints/C83-nearline-hdd.md": {
+      "阶段": "| 阶段 | S2（假设，2026-10-10）：管理层明确近线容量分配，经营兑现提供交叉检验，仍缺同规格交期 |",
+      "供需状态": "| 供需状态 | 局部紧张；2026-10-10；范围：云客户近线容量协议，地区未拆分；同规格净价与交期未核实，不推广至消费盘或所有供应商 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-10；租金来源：局部短缺及认证候选；产品组合、成本下降与同规格提价贡献未拆分 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |"
+    }
+  },
+  "visualChecks": {
+    "stx-q4-supp": [
+      4,
+      6,
+      11,
+      13
+    ],
+    "stx-q4-transcript": [
+      4,
+      6
+    ],
+    "ever-q2-slides": [
+      11,
+      13,
+      27
+    ]
+  },
+  "limitations": [
+    "WDC容量图仅文本复核，原PDF403，未完成目视验收",
+    "Intel仅用公开摘要和元数据，不采用受限正文",
+    "集团毛利和现金流不当近线分部利润",
+    "同规格净价/延期条款、具名认证/续单、产品回报仍缺"
+  ],
+  "summary": "第十四批补近线HDD三期容量/集团现金、存储平台调价、控制器认证及MRDIMM物料口径；六行人工复核回写。累计78行（应取69、主动补核9），234项应取仍165项待审；当前54有读数/185部分/63未取/5待发布。"
+}

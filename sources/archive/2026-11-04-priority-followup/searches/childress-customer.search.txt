@@ -1,0 +1,171 @@
+Title: Aterio Identifies Potential Horizon 4 Delivery Risk - Aterio
+URL: https://www.aterio.io/blog/aterio-identifies-potential-horizon-4-delivery-risk
+Published: 2026-11-02T23:03:05.000Z
+Author: Data Center Research Team
+Highlights:
+IREN is building GPU capacity for Microsoft at its Childress campus in the Texas Panhandle, under a five-year, $9.7 billion contract. The work is split into four phases, called Horizon 1 to Horizon 4. Each Horizon is a block of three liquid-cooled data halls with its own cooling plant, and carries 50 MW of IT load. Microsoft accepted Horizon 1 in August, and IREN is targeting delivery of the other three in the fourth quarter of 2026.
+
+...
+
+Based on construction progress visible in aerial and satellite imagery through 21 October 2026, Aterio estimates that Horizon 4 faces an elevated risk of delivery extending into Q1 2027. This is an independent construction-based assessment rather than confirmation of a delay to IREN's stated schedule.
+
+Our flyover shows Horizon 4 at roughly the visible construction stage Horizon 3 had reached at the end of July, with most data hall generators still absent from their pads and liquid cooling pipes visible at only one hall. Repeating the observed construction intervals points to a risk of delivery extending into Q1 2027. Based on observed construction progress and historical phase comparisons, meeting the year-end target would appear to require a material acceleration in remaining visible construction activities, with a substantially faster completion pace than that observed for Horizon 3 between July and October. The comparison is indicative and does not account for potential parallel workstreams or schedule acceleration.
+
+Horizon 2 appears on track for Q4 2026. Horizon 3 remains within reach of year-end: comparison with Horizon 1 points to delivery by December, subject to the remaining work and internal fit-out.
+
+This is a construction-based estimate. It assumes timely power and equipment availability; imagery cannot establish the readiness of GPUs, internal systems or customer acceptance testing.
+
+...
+
+Our 21 October thermal imagery adds a snapshot of operating activity. Large parts of Horizon 1’s cooling block show a strong heat signature, consistent with heat rejection from the data halls. Horizon 2's cooling block exhibited a lower apparent thermal signature than Horizon 1 during the 21 October aerial survey. This difference may be consistent with lower cooling activity at the time of observation, but the imagery alone cannot establish whether Horizon 2 is operational, undergoing testing, or carrying customer workloads.
+
+...
+
+Year-end remains within reach for Horizon 3, with limited room for slippage. The forecast depends on closing the visible gaps and completing GPU installation, system testing and customer acceptance inside the halls.
+
+...
+
+Our 21 October flyover shows Horizon 4 with its heat-rejection block visually complete and its liquid cooling pipe racks up, but pipes installed in only one of its three data halls and no connection yet from the halls to its cooling plant, which is still under construction. This is about where Horizon 3 was on 30 July, and Horizon 3 still isn’t finished. Electrical rooms put it at the same point: 17 of Horizon 4’s 24 are in place, the same as Horizon 3 at the end of July, but only 6 are finished, against about 11 for Horizon 3. On backup generators, Horizon 4 is even further back: 5 on their pads and none finished, against 10 for Horizon 3 at the end of July.
+
+Horizon 4 construction progress, 21 October 2026. Source: Aterio aerial survey.
+
+Nineteen of Horizon 4’s 24 data-hall generators are not yet visible on their pads. Across the whole campus, 62 generators went onto their pads between 23 May and 21 October, about three a week on average. If that pace continues and every generator added from now on goes to Horizon 4, its last one would go in around early-to-mid December. Even if IREN sets them faster than that, generators are only part of what is left. Horizon 4 still needs liquid cooling pipes in two of its data halls, all of its pipes insulated and its cooling plant finished, plus commissioning and Microsoft’s acceptance testing.
+
+At Horizon 3’s pace, Horizon 4 would reach the stage Horizon 3 is at today around mid-January. After that, it would still need commissioning and Microsoft’s acceptance testing. Crews freed up as Horizons 2 and 3 finish could speed up the work, but to be ready by year-end, Horizon 4 would need to move about twice as fast as Horizon 3 did between July and October.
+
+## What a slip would mean
+
+If Horizon 4 delivery extends into 2027, the timing of associated commercial milestones could be affected, depending on contractual terms. Aterio has not independently verified the relevant billing, customer-acceptance, or revenue-recognition provisions and cannot determine whether a delay would have a material financial impact. The imagery does not establish the billing start date or quantify the financial effect; those depend on contract terms and customer acceptance. The Horizon buildout also provides a useful test of IREN’s delivery pace as it pursues further capacity at Childress and its other sites in 2027.
+
+## What to watch next
+
+IREN reports its results on 5 November. We will be looking for any update on whether Microsoft has accepted Horizon 2, any change to the delivery targets for Horizons 3 and 4, and any detail on GPU installation, commissioning or customer testing.
+
+## About the dates in this report
+
+The dates in this report are Aterio’s estimates, based on imagery, IREN’s disclosures and comparisons between Horizons. They are not commitments by IREN or Microsoft. Stage matching is approximate. Construction overlap, equipment availability, power, commissioning and testing could move delivery earlier or later.
+
+---
+
+Title: Press Release: IREN Reports FY26 Results - Tiger Brokers
+URL: https://www.itiger.com/news/2662038190
+Published: 2026-08-27T00:00:00.000Z
+Author: tigerbrokers
+Highlights:
+-- Horizon 1 delivered to Microsoft 
+ 
+          -- First of four 50MW (IT) liquid-cooled deployments at Childress 
+ 
+          -- NVIDIA Exemplar Cloud status achieved on GB300 NVL72 
+ 
+          -- Horizon 2 commissioning underway and Horizon 3-4 in late-stage 
+             construction, targeting delivery in Q4 2026
+
+...
+
+Our 2026 capacity is largely sold out. This includes Horizon 1, the first of four leading-edge liquid cooled GPU deployments that we successfully delivered to Microsoft this month.
+
+...
+
+2. Operating ARR of $1bn is calculated as of August 26, 2026. $4bn of ARR 
+      targeted to be operational by December 31, 2026 is based on internal 
+      company assumptions regarding utilization and pricing, with revenue 
+      expected to ramp upon, and being subject to, commissioning, testing and 
+      customer acceptance in the months following each data center's delivery. 
+      ARR is not derived from or an adjustment to GAAP revenue, and excludes 
+      GAAP recognition and measurement effects. ARR is an operating metric, not 
+      a U.S. GAAP measure, and differs from, and is not a substitute for, GAAP 
+      revenue; recognized revenue may be materially lower.
+
+---
+
+Title: Childress - The Analysis - jain.com
+URL: https://www.jain.com/analysis/projects/iren-childress/
+Published: N/A
+Author: N/A
+Highlights:
+IREN's Childress, Texas campus has 750MW of planned gross capacity; Horizon 1 (50MW IT, liquid-cooled) was delivered to and accepted by Microsoft in August 2026, triggering first billing. Horizons 2-4 (three more 50MW IT deployments) were in late-stage construction as of October 2026 and targeted for Q4 2026, with early site works under way for Horizons 5-6. Legacy (former Bitcoin-mining, air-cooled) capacity at Childress is also operating and being transitioned to AI Cloud, but its MW is not stated, so operating_mw counts only Horizon 1's IT load.
+
+50 MW in service · 150 MW under construction · 750 MW planned
+
+| Phase | MW | Status | Date | Source |
+| --- | --- | --- | --- | --- |
+| Horizon 1 | 50 | operational | | Delivered Horizon 1 to, and received acceptance from, Microsoft in August 2026. Horizon 1 is the first of four 50MW (IT) liquid-cooled deployments at Childress. 2026-10-12 View cached copy (2026-10-14) Live source ↗ |
+| Horizons 2-4 | 150 | under construction | | Horizon 2-4 is targeted for delivery in phases in calendar Q4 2026, with grace periods under the Microsoft Agreement for delivery extending from mid-Q4 of calendar 2026 to the beginning of Q2 of calendar 2027. 2026-08-26 View cached copy (2026-08-30) Live source ↗ |
+| Horizons 5-6 | | planned | | including late-stage construction of Horizons 1–4 and early site works for Horizons 5–6 at Childress 2026-10-12 View cached copy (2026-10-14) Live source ↗ |
+
+...
+
+Five-year $9.7bn cloud services contract with Microsoft 9700000000.0 USD.
+
+Horizons 2-4 scheduled for delivery in 2026 3.0 units. Promised by 2026-12-31.
+
+2026-08-12 - stated Microsoft receives Horizon 1 delivery.
+
+2026-08-12 - stated Microsoft accepted delivery of Horizon 1.
+
+Four 50MW deployments to Microsoft at Childress, Texas in 2026 4.0 units. Promised by 2026-12-31.
+
+2026-08-13 - verified Horizon 1 delivered to Microsoft.
+
+50MW AI cloud deployment 'Horizon 1' delivered to Microsoft 50.0 MW.
+
+2026-08-13 - stated Horizons 2-4 delivery in 2026. Promised by 2026-12-31.
+
+2026-08-13 - stated Horizon 1 data center acceptance by Microsoft.
+
+...
+
+2026-08-13 - stated Horizons 2-4 delivery in 2026 150.0 MW.
+
+...
+
+2026-08-17 - stated Horizons 2-4 deployment schedule. Promised by 2026-12-31.
+
+2026-08-17 - stated Horizons 2-4 scheduled for 2026.
+
+...
+
+Horizons 2-4 deployments for
+
+---
+
+Title: IREN Stock After the Selloff: Under 1% Interest on $6.7 Billion of Debt, and One Microsoft Delivery Left
+URL: https://datacenterindex.ai/insights/iren-stock-after-the-selloff-under-1-interest-on-6-7-billion-of-debt
+Published: 2026-10-27T12:43:40.000Z
+Author: Tyler Kirwan
+Highlights:
+## The Microsoft delivery IREN stock rides on
+
+IREN signed a five-year, $9.7 billion contract with Microsoft last November. It covers four 50 MW buildings, called Horizons 1 through 4, at the Childress campus, a former Bitcoin mining site that IREN owns. Each building is filled with Nvidia GB300 racks. Microsoft accepted Horizon 1 in August, and Horizons 2 through 4 are targeted for delivery in phases in the fourth quarter.
+
+You can see why those three buildings matter in IREN's own targets. The company had about $1 billion of annual revenue running in late August and wants $4 billion of contracted revenue live by December 31. By my math Horizons 2 through 4 are worth about $1.46 billion a year, a bit more than a third of that target. So those three buildings decide IREN's AI cloud revenue, because Microsoft starts paying its monthly fee on each one only after it signs off.
+
+The schedule has some slack. The 10-K says the contract's grace periods run from the middle of this quarter to the start of the second quarter of 2027. But it also lists delay credits and Microsoft's right to cut capacity or terminate, and this week an investor claimed Horizon 2 faces a delay of up to 45 days over a networking redesign. Neither IREN nor Microsoft has confirmed that. (A 45-day slip would still land inside the grace period, so I'd wait for November 5 before panicking.)
+
+---
+
+Title: IREN's $9.7 Billion Microsoft Build Faces a Scheduling Question Mark Ahead of November 5
+URL: https://www.ad-hoc-news.de/boerse/news/unternehmensnachrichten/iren-s-9-7-billion-microsoft-build-faces-a-scheduling-question-mark-ahead-of-november-5/70448367
+Published: 2026-11-03T02:31:09.000Z
+Author: Rafael Müller
+Highlights:
+Aterio, which based its conclusions on aerial and satellite imagery dated through October 21, flagged an elevated risk that the final construction phase at the Childress campus in Texas — designated Horizon 4 — might not be delivered until the first quarter of 2027. That is a risk assessment, not a confirmed delay, and IREN's own stated target for the remaining phases is delivery in the fourth quarter of 2026.
+
+## Not All Phases Draw the Same Verdict
+
+The analysis is more nuanced than a blanket warning. Aterio regards Horizon 2 as tracking to schedule and sees Horizon 3 potentially completing by December 2026. The concern is concentrated in the last section, which matters because it means the report questions a slice of the timeline rather than the entire program.
+
+The stakes are concrete. IREN is building at Childress under a five-year contract with Microsoft worth $9.7 billion, spanning four phases. Horizon 1 was accepted by Microsoft in August 2026, a milestone that demonstrates real execution but says nothing definitive about whether the later phases will land on time.
+
+...
+
+That distinction between construction progress and customer acceptance is the one investors should hold onto. Contracted revenue and capacity that is actually operational are different quantities: media reports put annualized revenue contracted for 2026 capacity at $4 billion, of which $1 billion was tied to capacity already in service at the end of August.
+
+...
+
+The next hard datapoint is scheduled for November 5, 2026, when IREN reports results for the first quarter of fiscal 2027, followed by a conference call. Aterio expects updates on acceptances and delivery targets, so the numbers alone will not settle the timing question — concrete commentary on progress at Childress will carry at least as much weight.
+
+...
+
+Confirmed acceptances would dial down uncertainty about execution. A slip, by contrast, would signal that the planned handover is running late.

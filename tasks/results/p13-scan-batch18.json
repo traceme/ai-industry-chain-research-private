@@ -1,0 +1,59 @@
+{
+  "asOf": "2026-10-15",
+  "updates": {
+    "C35-1": {
+      "status": "部分读数",
+      "reading": "【实绩／合同】Q1→Q2库存$2,380.0m→$2,535.3m（+6.53%）、递延$6,198.7m→$6,865.9m（+10.76%）；不可取消采购$8.9b→$9.7b（+8.99%），属供应商义务。递延含服务与产品验收，另列可取消合同预收$278.4m；不得统称预付款。产品专属递延与芯片交期仍缺。来源：https://www.sec.gov/Archives/edgar/data/1596532/000159653226000078/anet-20260331.htm，2026-05-06，核验2026-10-15；https://www.sec.gov/Archives/edgar/data/1596532/000159653226000175/anet-20260630.htm，2026-08-05，核验2026-10-15。",
+      "date": "2026Q1/Q2期末；核验2026-10-15",
+      "review": "原10-Q补采购承诺与Q1基数，合同负债和混合递延分列；目标芯片交期缺"
+    },
+    "C35-2": {
+      "status": "部分读数",
+      "reading": "【送样／生产／计划】Davisson2025公告Availability限早期送样，纠正旧“出货”遗漏；2026年3月Tomahawk6系列量产不直接证明Davisson CPO验收。Marvell T1006月公告为当季送样计划；Arista10月机架架构/演示非客户投产。来源：https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-tomahawkr-6-davisson-industrys-first-1024，2025-10-08，核验2026-10-15；https://investors.broadcom.com/news-releases/news-release-details/broadcom-now-shipping-worlds-first-1024-tbps-switch-production，2026-03-12，核验2026-10-15；https://www.marvell.com/company/newsroom/marvell-announces-102-4-tbps-ai-cloud-data-center-switch.html，2026-06-01，核验2026-10-15；https://www.arista.com/en/company/news/press-release/24818-pr-20261007，2026-10-07，核验2026-10-15。具名型号批量验收仍缺。",
+      "date": "公告2025-10-08／2026-03-12／06-01／10-07；核验2026-10-15",
+      "review": "逐型号状态核对；系列量产与客户型号验收分列"
+    },
+    "C35-3": {
+      "status": "部分读数",
+      "reading": "【实绩】Celestica6月末净PP&E$1,026.3m（去年末586.0m），增量非现金投入；H1经营现金767.2m、毛Capex493.3m、处置11.1m，公司FCF285.0m（扣毛Capex代理273.9m）。未付设备180.0m不重复计现金。CCS Q2收入3,810m、利润率8.7%，非纯交换业务；逐厂客户验收季度缺。来源：https://corporate.celestica.com/news-releases/news-release-details/celestica-announces-second-quarter-2026-financial-results，2026-07-27，核验2026-10-15。",
+      "date": "2026Q2/H1，公告2026-07-27；核验2026-10-15",
+      "review": "PP&E及现金勾稽已补；分部与专属产能边界保留"
+    },
+    "C35-4": {
+      "status": "部分读数",
+      "reading": "【实绩／计算】智邦5—7、6—8、7—9月滚动合并营收同比63.57%／63.86%／65.52%，未连续两次下降；九月与交易所申报相符，九月累计与逐月和差0。非重叠Q1/Q2/Q3同比64.02%／57.64%／65.52%；均未剔汇率与非交换业务，不代表客户部署。来源：https://www.accton.com.tw/monthly-merge/，发布日期未单列核实，核验2026-10-15；https://www.accton.com.tw/accton-sep-2026-sales-revenue-report/，2026-10-06，核验2026-10-15；https://openapi.twse.com.tw/v1/opendata/t187ap05_L，2026-10-14，核验2026-10-15。",
+      "date": "2026年1—9月；9月公告2026-10-06；核验2026-10-15",
+      "review": "九个月原表、滚动与季度重算；发行人与交易所同源"
+    },
+    "C35-5": {
+      "status": "部分读数",
+      "reading": "【指引／实绩】Arista原Q2稿第16页FY26 AI Fabrics≥$3.50b目标，非实绩；第9页GAAP毛利率65.2%→62.9%同比−2.3个百分点，客户组合影响未剔除。NVIDIA FY27Q2第27页改按市场/客户平台并重述，不拼接旧网络收入。AI兑现缺，原有读数降部分。来源：https://s21.q4cdn.com/861911615/files/doc_financials/2026/q2/ANET_Earnings_Presentation_Q226.pdf，2026-08-04，核验2026-10-15；https://investor.nvidia.com/files/doc_financials/2027/NVDA-2027-Q2-10Q-Final-including-exhibits.pdf，发布日期未单列核实，核验2026-10-15。",
+      "date": "Arista2026Q2/全年目标，公告2026-08-04；NVDA截至2026-07-26；核验2026-10-15",
+      "review": "公司原稿替代第三方；实际/目标和分类变更核对，缺口导致状态纠正"
+    },
+    "C35-6": {
+      "status": "本周未取",
+      "reading": "目标集群验收未取。UALink4月7日规范已发布，互操作/合规项目仍为计划；3.0/400G是范围规划。具名跨供应商量产客户、规模及验收日期缺，Ethernet/UEC演示不当UALink。来源：https://ualinkconsortium.org/wp-content/uploads/2026/04/UALink-2.0-Specification-PR_FINAL.pdf，2026-04-07，核验2026-10-15；https://ualinkconsortium.org/blog/whats-next-for-ualink-400g-data-rate-optical-interconnects-end-to-end-resiliency-and-richer-management-features-1563/，发布日期未单列核实，核验2026-10-15。",
+      "date": "规范2026-04-07；客户实绩未取；核验2026-10-15",
+      "review": "原规范两页与路线图已核；没有目标客户验收，不升状态"
+    },
+    "C35-7": {
+      "status": "本周未取",
+      "reading": "同任务跨节点字节/尾延迟/有效吞吐实测未取。Dynamo v1.5.1有TensorRT-LLM KV字节/秒/GBps直方图与decode端计数；Qwen3-32B两节点16H200的vLLM对照配方未提供数值表，不把示例或固定输入吞吐当链路实测，不混后端。来源：https://docs.nvidia.com/dynamo/v1.5.1/knowledge-base/modular-components/backends/tensor-rt-llm/observability.md，发布日期未单列核实，核验2026-10-15；https://docs.nvidia.com/dynamo/v1.5.1/recipes/benchmarks/qwen3-32b-kv-routing.md，发布日期未单列核实，核验2026-10-15。",
+      "date": "v1.5.1文档；实测未取；核验2026-10-15",
+      "review": "目标字段与同负载方法已定位；本次未运行GPU集群，不创造实测"
+    },
+    "C38-5": {
+      "status": "本周未取",
+      "reading": "认证新增与单位带宽物料读数未取。US Conec给培训/认证机制及多厂互操作定性描述，无日期化变更名单；NVIDIA生产/首批采用者声明无客户验收配置数、铜/CPO比例及光纤耗用。来源：https://www.usconec.com/featured-products/mmc-connector-solutions/robust-ecosystem，发布日期未单列核实，核验2026-10-15；https://www.nvidia.com/en-in/networking/products/silicon-photonics/，发布日期未单列核实，核验2026-10-15。",
+      "date": "动态网页无发布日期；目标实绩未取；核验2026-10-15",
+      "review": "认证机制/生产声明与名录变化、实际物料分开"
+    },
+    "C38-6": {
+      "status": "本周未取",
+      "reading": "同插损等级/芯数的客户认证批次良率及批量周交期未取。US Conec MT目录仅给Standard/Elite/Low Loss/Super Elite、单/多模、芯数及APC/PC规格；MMC互操作不当FAU整体良率。来源：https://www.usconec.com/ferrules/mt，发布日期未单列核实，核验2026-10-15。",
+      "date": "产品目录无发布日期；批次实绩未取；核验2026-10-15",
+      "review": "规格口径已核；无目标良率/交期数据，保留缺口"
+    }
+  }
+}

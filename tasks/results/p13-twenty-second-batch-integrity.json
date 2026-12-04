@@ -1,0 +1,1317 @@
+{
+  "asOf": "2026-10-16",
+  "checkCount": 327,
+  "passed": true,
+  "sourceRecords": 16,
+  "checks": [
+    {
+      "name": "source hash gev-q1-call",
+      "passed": true
+    },
+    {
+      "name": "source size gev-q1-call",
+      "passed": true
+    },
+    {
+      "name": "metadata gev-q1-call",
+      "passed": true
+    },
+    {
+      "name": "source hash gev-q2",
+      "passed": true
+    },
+    {
+      "name": "source size gev-q2",
+      "passed": true
+    },
+    {
+      "name": "metadata gev-q2",
+      "passed": true
+    },
+    {
+      "name": "source hash gev-q2-call",
+      "passed": true
+    },
+    {
+      "name": "source size gev-q2-call",
+      "passed": true
+    },
+    {
+      "name": "metadata gev-q2-call",
+      "passed": true
+    },
+    {
+      "name": "source hash gev-september",
+      "passed": true
+    },
+    {
+      "name": "source size gev-september",
+      "passed": true
+    },
+    {
+      "name": "metadata gev-september",
+      "passed": true
+    },
+    {
+      "name": "source hash gev-10q-original",
+      "passed": true
+    },
+    {
+      "name": "source size gev-10q-original",
+      "passed": true
+    },
+    {
+      "name": "metadata gev-10q-original",
+      "passed": true
+    },
+    {
+      "name": "source hash gev-q3-calendar",
+      "passed": true
+    },
+    {
+      "name": "source size gev-q3-calendar",
+      "passed": true
+    },
+    {
+      "name": "metadata gev-q3-calendar",
+      "passed": true
+    },
+    {
+      "name": "source hash siemens-q3-original",
+      "passed": true
+    },
+    {
+      "name": "source size siemens-q3-original",
+      "passed": true
+    },
+    {
+      "name": "metadata siemens-q3-original",
+      "passed": true
+    },
+    {
+      "name": "source hash mhi-q1-original",
+      "passed": true
+    },
+    {
+      "name": "source size mhi-q1-original",
+      "passed": true
+    },
+    {
+      "name": "metadata mhi-q1-original",
+      "passed": true
+    },
+    {
+      "name": "source hash mhi-q1-deck",
+      "passed": true
+    },
+    {
+      "name": "source size mhi-q1-deck",
+      "passed": true
+    },
+    {
+      "name": "metadata mhi-q1-deck",
+      "passed": true
+    },
+    {
+      "name": "source hash mhi-q1-qa",
+      "passed": true
+    },
+    {
+      "name": "source size mhi-q1-qa",
+      "passed": true
+    },
+    {
+      "name": "metadata mhi-q1-qa",
+      "passed": true
+    },
+    {
+      "name": "source hash ls-press",
+      "passed": true
+    },
+    {
+      "name": "source size ls-press",
+      "passed": true
+    },
+    {
+      "name": "metadata ls-press",
+      "passed": true
+    },
+    {
+      "name": "source hash ls-busan-city",
+      "passed": true
+    },
+    {
+      "name": "source size ls-busan-city",
+      "passed": true
+    },
+    {
+      "name": "metadata ls-busan-city",
+      "passed": true
+    },
+    {
+      "name": "source hash hyosung-contract",
+      "passed": true
+    },
+    {
+      "name": "source size hyosung-contract",
+      "passed": true
+    },
+    {
+      "name": "metadata hyosung-contract",
+      "passed": true
+    },
+    {
+      "name": "source hash gev-prolec",
+      "passed": true
+    },
+    {
+      "name": "source size gev-prolec",
+      "passed": true
+    },
+    {
+      "name": "metadata gev-prolec",
+      "passed": true
+    },
+    {
+      "name": "source hash woodmac-lead",
+      "passed": true
+    },
+    {
+      "name": "source size woodmac-lead",
+      "passed": true
+    },
+    {
+      "name": "metadata woodmac-lead",
+      "passed": true
+    },
+    {
+      "name": "source hash eaton-faq",
+      "passed": true
+    },
+    {
+      "name": "source size eaton-faq",
+      "passed": true
+    },
+    {
+      "name": "metadata eaton-faq",
+      "passed": true
+    },
+    {
+      "name": "distinct source docs",
+      "passed": true
+    },
+    {
+      "name": "preserved AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "preserved docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C48-gas-turbines.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C48-gas-turbines.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C48-gas-turbines.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C48-gas-turbines.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C48-gas-turbines.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C48-gas-turbines.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "name": "dated change constraints/C48-gas-turbines.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C49-power-transformers.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C49-power-transformers.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C49-power-transformers.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C49-power-transformers.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C49-power-transformers.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C49-power-transformers.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C49-power-transformers.md",
+      "passed": true
+    },
+    {
+      "name": "dated change constraints/C49-power-transformers.md",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C51-switchgear.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C51-switchgear.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C51-switchgear.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C51-switchgear.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C51-switchgear.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved field constraints/C51-switchgear.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "single appendix constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "name": "dated change constraints/C51-switchgear.md",
+      "passed": true
+    },
+    {
+      "name": "scope",
+      "passed": true
+    },
+    {
+      "name": "eight due",
+      "passed": true
+    },
+    {
+      "name": "review counters",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedItems",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedDueItems",
+      "passed": true
+    },
+    {
+      "name": "progress manuallyReviewedNonDueItems",
+      "passed": true
+    },
+    {
+      "name": "progress dueItemsAwaitingManualReview",
+      "passed": true
+    },
+    {
+      "name": "307 scan rows",
+      "passed": true
+    },
+    {
+      "name": "status counts",
+      "passed": true
+    },
+    {
+      "name": "inventory status counts",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C01-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C01-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C02-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C02-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C02-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C02-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C03-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C05-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C05-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C05-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C09-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C09-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C11-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C12-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C12-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C12-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C12-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C13-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C13-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C13-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C16-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C16-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C16-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C16-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C17-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C19-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C19-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C20-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C24-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C24-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C24-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C24-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C25-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C25-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C25-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C25-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C33-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C33-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C33-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C38-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C38-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C38-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C39-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C40-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C40-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C40-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C48-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C48-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C48-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C52-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C52-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-5",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C68-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D05-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D05-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D08-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D09-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D14-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C07-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C08-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C35-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C36-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C48-10",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C51-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C52-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C65-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C65-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D08-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D08-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D08-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D09-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D11-3",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D12-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement D14-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C83-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C83-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C07-4",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C40-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C38-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C43-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C29-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C23-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C23-2",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C32-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C14-1",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C33-6",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C49-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-7",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C06-8",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-9",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-10",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-11",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-12",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-13",
+      "passed": true
+    },
+    {
+      "name": "inventory/scan agreement C31-14",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C48-1",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C48-3",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C48-8",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C48-10",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C49-4",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C49-5",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C49-7",
+      "passed": true
+    },
+    {
+      "name": "all updated remain partial C51-1",
+      "passed": true
+    },
+    {
+      "name": "render hash batch22-mhi-cash.png",
+      "passed": true
+    },
+    {
+      "name": "render hash batch22-mhi-investing.png",
+      "passed": true
+    },
+    {
+      "name": "render hash batch22-siemens-cash.png",
+      "passed": true
+    },
+    {
+      "name": "render hash batch22-siemens-gas.png",
+      "passed": true
+    },
+    {
+      "name": "render hash batch22-gev-cash.png",
+      "passed": true
+    },
+    {
+      "name": "original gev-q1-call Backlog grew from 40 to 44 gigawatts",
+      "passed": true
+    },
+    {
+      "name": "original gev-q1-call 43 to 56 gigawatts",
+      "passed": true
+    },
+    {
+      "name": "original gev-q1-call three-year cycle time",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2 18 GW of slot reservation agreements and 2 GW of orders",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2 Converted 10 GW",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2 shipped 3 GW",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2 44 to 53 GW",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2 56 to 63 GW",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2 $5 billion from Prolec",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2-call more than 20% above 4Q",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2-call higher mix of aeroderivatives",
+      "passed": true
+    },
+    {
+      "name": "original gev-q2-call incremental combined cycle equipment",
+      "passed": true
+    },
+    {
+      "name": "original gev-september September 16, 2026",
+      "passed": true
+    },
+    {
+      "name": "original gev-september 12 incremental gigawatts",
+      "passed": true
+    },
+    {
+      "name": "original gev-september all 12 gigawatts is in some form of contracting",
+      "passed": true
+    },
+    {
+      "name": "original gev-september single-digit gigawatts",
+      "passed": true
+    },
+    {
+      "name": "original gev-september installed over 350 new machines",
+      "passed": true
+    },
+    {
+      "name": "original gev-september five-gigawatt run rate",
+      "passed": true
+    },
+    {
+      "name": "original gev-september six gigawatts a quarter",
+      "passed": true
+    },
+    {
+      "name": "original gev-september seven gigawatts a quarter",
+      "passed": true
+    },
+    {
+      "name": "original gev-10q-original 10,680",
+      "passed": true
+    },
+    {
+      "name": "original gev-10q-original 13,695",
+      "passed": true
+    },
+    {
+      "name": "original gev-10q-original (783)",
+      "passed": true
+    },
+    {
+      "name": "original gev-10q-original 12,692",
+      "passed": true
+    },
+    {
+      "name": "original gev-10q-original 11,099",
+      "passed": true
+    },
+    {
+      "name": "original gev-10q-original Six months ended June 30",
+      "passed": true
+    },
+    {
+      "name": "original gev-q3-calendar October 13, 2026",
+      "passed": true
+    },
+    {
+      "name": "original gev-q3-calendar October 28, 2026",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original Orders 9,967 6,180",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original Revenue 3,756 3,118",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original Profit 645 402",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original Profit before SI 648 406",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original 17.3% 13.0% 4.2 p.p.",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original Contract liabilities 881 452 5,359 3,269",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original Cash flows from operating activities 2,525 718 7,759 3,979",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original (414) (451)",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original Interest paid (87)",
+      "passed": true
+    },
+    {
+      "name": "original siemens-q3-original production capacities",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original Contract liabilities 2,161,881 2,483,221",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original contract liabilities 126,515 307,187",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original Net cash provided by operating activities 89,661 284,598",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original (42,108) (32,459)",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original 4,574 146,166",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original (25,309) 106,913",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original (118,991) (178,616)",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original 123,822 299,498",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original Interest paid (2,802) (1,882)",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-original discontinued operations",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-deck 391",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-deck Free Cash Flow",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-qa does not mean that we are immediately seeking to book twice as many",
+      "passed": true
+    },
+    {
+      "name": "original mhi-q1-qa confirming the extent",
+      "passed": true
+    },
+    {
+      "name": "original ls-press Jul 23, 2026",
+      "passed": true
+    },
+    {
+      "name": "original ls-press stable production phase",
+      "passed": true
+    },
+    {
+      "name": "original ls-press 91.2%",
+      "passed": true
+    },
+    {
+      "name": "original ls-press Oct 01, 2026",
+      "passed": true
+    },
+    {
+      "name": "original ls-press USD 133.41 million",
+      "passed": true
+    },
+    {
+      "name": "original ls-press KRW 181.2 billion",
+      "passed": true
+    },
+    {
+      "name": "original ls-press nine substations through 2030",
+      "passed": true
+    },
+    {
+      "name": "original ls-busan-city Dec 4, 2025",
+      "passed": true
+    },
+    {
+      "name": "original ls-busan-city newly completed second production building",
+      "passed": true
+    },
+    {
+      "name": "original hyosung-contract $287 million",
+      "passed": true
+    },
+    {
+      "name": "original hyosung-contract $163 million",
+      "passed": true
+    },
+    {
+      "name": "original hyosung-contract $124 million",
+      "passed": true
+    },
+    {
+      "name": "original hyosung-contract Once the ongoing expansion",
+      "passed": true
+    },
+    {
+      "name": "original gev-prolec February 2, 2026",
+      "passed": true
+    },
+    {
+      "name": "original gev-prolec remaining 50% stake",
+      "passed": true
+    },
+    {
+      "name": "original gev-prolec former unconsolidated joint venture",
+      "passed": true
+    },
+    {
+      "name": "original woodmac-lead 15 October 2025",
+      "passed": true
+    },
+    {
+      "name": "original woodmac-lead 128 weeks",
+      "passed": true
+    },
+    {
+      "name": "original woodmac-lead 143 weeks",
+      "passed": true
+    },
+    {
+      "name": "original woodmac-lead 44 weeks",
+      "passed": true
+    },
+    {
+      "name": "original eaton-faq between 12 and 28 weeks",
+      "passed": true
+    },
+    {
+      "name": "original eaton-faq Logistics CPT or FCA",
+      "passed": true
+    },
+    {
+      "name": "original eaton-faq Hengelo (NL) or Ankara (TR)",
+      "passed": true
+    },
+    {
+      "name": "original eaton-faq Factory Acceptance Testing",
+      "passed": true
+    },
+    {
+      "name": "formal backlog bridge",
+      "passed": true
+    },
+    {
+      "name": "SRA residual retained",
+      "passed": true
+    },
+    {
+      "name": "combined residual retained",
+      "passed": true
+    },
+    {
+      "name": "OCF less capex GEV",
+      "passed": true
+    },
+    {
+      "name": "contract sensitivity GEV",
+      "passed": true
+    },
+    {
+      "name": "OCF less capex Siemens",
+      "passed": true
+    },
+    {
+      "name": "contract sensitivity Siemens",
+      "passed": true
+    },
+    {
+      "name": "OCF less capex MHI",
+      "passed": true
+    },
+    {
+      "name": "contract sensitivity MHI",
+      "passed": true
+    },
+    {
+      "name": "MHI FCF scope",
+      "passed": true
+    },
+    {
+      "name": "Hyosung contract split",
+      "passed": true
+    },
+    {
+      "name": "current docs docs/NEXT-PHASE.md",
+      "passed": true
+    },
+    {
+      "name": "current docs handoff.md",
+      "passed": true
+    },
+    {
+      "name": "current docs docs/BRIEF.md",
+      "passed": true
+    },
+    {
+      "name": "phase current",
+      "passed": true
+    },
+    {
+      "name": "future incomplete",
+      "passed": true
+    }
+  ],
+  "limitations": "核对来源、数学、状态与保留字段；不证明实际项目验收或完整现金估值齐备"
+}

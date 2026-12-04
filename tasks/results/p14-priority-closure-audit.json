@@ -1,0 +1,157 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T08:21:22.111851+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "GUC reserve/payment pairing and publication QA completed; substantive progress.",
+  "thisGoalTurn": "New CDNS dated cash/capital distribution plan paired with H1 actuals; five-company method-specific closure audit and shorter shared brief published.",
+  "validation": {
+    "sourcePlanCashScopeFingerprintChecks": 138,
+    "newFinancialTests": 6,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 199,
+    "indexedPages": 198,
+    "httpRoutes": 10,
+    "planNumericCells": 8,
+    "priorityMethodRows": 5,
+    "classificationAndInputCells": 66,
+    "cards": 9,
+    "nonemptyCardFields": 54,
+    "visuallyInspectedReportLayouts": 4,
+    "extraMobileScreenshots": 2,
+    "actualSearchClickVerified": true
+  },
+  "completionAudit": [
+    {
+      "requirement": 1,
+      "state": "completed for available disclosures; follow-up tracked",
+      "evidence": "reviews/2026-10-18-disclosure-checkpoints.md; GUC business mix, BESI cash attribution, DISCO scope comparison and newly paired CDNS dated cash allocation guidance",
+      "remaining": "Future actual disclosures remain dated follow-up tasks; not all are prerequisites for the requested limited evidence batch"
+    },
+    {
+      "requirement": 2,
+      "state": "complete as requested",
+      "evidence": "signals/_focus-cards.md;9 cards x6 nonempty fields",
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": 3,
+      "state": "incomplete",
+      "evidence": "five working cash/allocation identities;22 classified methods",
+      "remaining": "Evidence-backed cash/growth budgets, residual claims/assets and a dated market-capital comparison"
+    },
+    {
+      "requirement": 4,
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-priority-closure-http.json",
+        "tasks/results/p14-priority-closure-search.json"
+      ],
+      "remaining": []
+    }
+  ],
+  "source": {
+    "freshOfficialHtmlReaders": true,
+    "urls": [
+      "https://www.sec.gov/Archives/edgar/data/813672/000081367226000089/cfocommentary07272026ex9902.htm",
+      "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Second-Quarter-2026-Financial-Results/default.aspx"
+    ],
+    "disclosureDate": "2026-07-27",
+    "financialPeriod": "FY2026 plan and H1 actual",
+    "sameIssuerNotIndependentEvidence": true,
+    "planConfirmedUnchangedOrExecuted": false,
+    "newFinancialPeriod": false,
+    "newQuote": false,
+    "newCalendarCheck": false
+  },
+  "financialScope": {
+    "referencePlanOnly": true,
+    "remainingBeforeOtherUses": "390.743",
+    "sourceApproximationHasThreeDecimalPrecision": false,
+    "actualRemainingCash": null,
+    "normalizedFcff": null,
+    "actualQ3Buybacks": null,
+    "currentFairValue": null,
+    "plannedBuybacksDeductedFromOperatingDcf": false,
+    "halfEmployeeRemittanceCountedAsPublicRepurchases": false,
+    "calendarYearMappedToOriginalFirstModelYear": false
+  },
+  "originalModelsUnchanged": 8,
+  "originalInputAndCodeFingerprintsUnchanged": 19,
+  "priorityInputsObservedHashes": {
+    "p14-besi-lease-liquidity.json": "5f9acf3e6cd6d1c3d4d14f17a528dd59c54c3efd53b564ba1a43dd026d74b9c1",
+    "p14-disco-liquidity.json": "af55219b0bf015a3cbc9b3a1aafb708620e4fde2b9d8128402691febeaef9b4e",
+    "p14-cdns-liquidity.json": "5d608ed4f88c3acf9837a91e49e3540077876b8c7b816dbf3ad4b11781f73659",
+    "p14-guc-liquidity.json": "889cc249a86efa9121ab6e2353af0a4953ab7b1da5051557b0dc1b985eb0e8d3",
+    "p14-lasertec-liquidity.json": "2ca085f98ef53c812a3bfa9460587c9232f156e9e3587377adcedd190c81e352"
+  },
+  "fourPriorLiquidityJsonHashesMatched": {
+    "tasks/results/p14-disco-liquidity.json": "af55219b0bf015a3cbc9b3a1aafb708620e4fde2b9d8128402691febeaef9b4e",
+    "tasks/results/p14-cdns-liquidity.json": "5d608ed4f88c3acf9837a91e49e3540077876b8c7b816dbf3ad4b11781f73659",
+    "tasks/results/p14-guc-liquidity.json": "889cc249a86efa9121ab6e2353af0a4953ab7b1da5051557b0dc1b985eb0e8d3",
+    "tasks/results/p14-lasertec-liquidity.json": "2ca085f98ef53c812a3bfa9460587c9232f156e9e3587377adcedd190c81e352"
+  },
+  "besiPriorJsonBaselineAvailable": false,
+  "besiOriginalCodeAndReportUnchanged": true,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_priority_closure.py": "9070eb81cec12cf6f453fbb06b150dbb1919b4b77cc9d3e0fb477a65f9447a74",
+    "tasks/test_p14_priority_closure.py": "bdbfca73068b41201feb78f4634c64aa3f70a0c3a8ab24fd3cfc79878f54c813",
+    "reviews/2026-10-19-priority-cash-equity-audit.md": "9dddee56b0d574ee8b433ea63a412e32359a72ae0ff4b063440b28963e1c5c4d",
+    "companies/CDNS.md": "73c19ff105292431852d48ae59129fdf9d9fb3f33e9232a56040e894948bf08d",
+    "signals/_focus-cards.md": "69d38c64999105c13ddd3707147722c250bb17564bb172bcc47433cad5e1b3aa",
+    "signals/_weekly-status.md": "1279ac01e2e5e356962df249805bd078e0c8f7b15dbd1b2293df3573cda45959",
+    "signals/_valuation-readiness.md": "76567c7d20b073c7319715634d69990f7212ff1743a7aec1709282ae82993fa2",
+    "watchlist.md": "0cdc55d1b3b16f33241451e62330d0059621738adc39761fdc5188db1f2a2b5f",
+    "docs/BRIEF.md": "5a3830e12de9ba8f0b65efba2c5512c998b1db26426eb1c0116ceb4e4a34fc5a",
+    "docs/NEXT-PHASE.md": "8e3f365d4f832f89519610d14ab3affb3238f1e3f52db642ccc11f04a7ffd66a",
+    "docs/PHASE.md": "395b82f4c4c54a74e3362cd2f2ba5c40f8289cfb90e40cb1df7bd5f3fbf683bf",
+    "handoff.md": "82b108665294e0985487b2b9de659ca87cdcb91cb29b0da477f2bfa02a543ee0",
+    "docs/archive/BRIEF-through-2026-10-19-before-priority-closure.md": "bcd15ccf1a084834c9a27e1acde45320e5a0aa2b36611f16f4b30a635e046005",
+    "tasks/results/p14-priority-closure-checks.md": "82ec8c97b22d265111de5230c1dcc54229d35f3178c320706bf13560fe0674d0"
+  },
+  "evidenceHashes": {
+    "p14-priority-closure.json": "2e45cba48769b22b5cc28630066fc074c6bb4d2d449aeb2e360660f0ca37d3c0",
+    "p14-priority-closure-http.json": "56ba4d505bae8586a2e68ac8f850286301121bcbcc502572483ed3b028f26203",
+    "p14-priority-closure-layout.json": "fe96945b694f8f4e7cf37f4cf9dec40900b39f744d1fb99bc97339e82c4bc165",
+    "p14-priority-closure-extra-layout.json": "dfc8219208ffa1b1337f30a461cac95427dcf4f4484a6fdb588265f6375b9672",
+    "p14-priority-closure-search.json": "2fd1b1917ba88dfac63d1919263831269c8e4b7180adb6beaf30883afdc17ec6"
+  },
+  "freshReaderHashes": {
+    "cdns-q2-cfo.txt": "c2de66d8e4b1dee5e0622e5147f4c88af879636c93dbdf5853ba0138b873228b",
+    "cdns-q2-release.txt": "e929cb717c0fd59811fe7c91652be348e76b6eb5585e761a76e119df6d5cde89",
+    "cdns-official-search.txt": "72452916f0e57f70ada38ece2327c420f2ed9e0cefac5d9501fad623c8c9feb3"
+  },
+  "screenshotHashes": {
+    "/tmp/ai-chain-p14-priority-closure/report-1440-light.png": "c25ba9073a9a1c113313fa74e2572157f9e946ea4f261e7a811e2f801f88507c",
+    "/tmp/ai-chain-p14-priority-closure/report-1440-dark.png": "853621dd0594a750be6f4ea0108517abcef4f508c37c31d7a0c99b2c8194d2ea",
+    "/tmp/ai-chain-p14-priority-closure/report-390-light.png": "8df9514b4339ae72ca9a1c348431b5f776f953bf9a5203396289bedcda5ca796",
+    "/tmp/ai-chain-p14-priority-closure/report-390-dark.png": "3e54e25157fa5bab7e7981c259c37f38b34327529b1d296938ff33072db8173c",
+    "/tmp/ai-chain-p14-priority-closure/brief-390-light.png": "22182f2d8448cb42c716fe98315ab9fc3536f0526f92566bb4a08b7c48afc647",
+    "/tmp/ai-chain-p14-priority-closure/methods-390-light.png": "a7fa6da1eaa2885ffe741d3f903be88d8b8039681e2e1d6f04083e23b2a090b2"
+  },
+  "validationLogHashes": {
+    "/tmp/ai-chain-p14-priority-closure/site-test.log": "859089ddd48c7b027ad189ceb3b63af6c87b0daba94153bd25fda92c34a53e4a",
+    "/tmp/ai-chain-p14-priority-closure/site-build.log": "3bb054a5e4c879e1a5e623998dc9534bb3a11f11e31b788f238147322bcb2cfe"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "briefArchiveMatchesPriorPublishedSource": true,
+  "browserSession": "p14-priority-closure closed after native input/observed hit-tested pointer search result click",
+  "remaining": {
+    "BESI": "Operating hedge budget/settlement and tax applicability; itemized remaining capital assets/claims and dated market comparison",
+    "DISCO": "Half-year consolidated cash and project-payment scope; remaining claims and dated market comparison",
+    "CDNS": "Comparable organic/renewal and investment support; actual delivery against dated cash/repurchase plan, residual assets/claims and dated market comparison",
+    "GUC": "Customer receipts and contract/payment overlap affecting investment adequacy; residual assets/claims and dated market comparison",
+    "Lasertec": "Acceptance/receipts and award/tax matching; remaining claims and dated market comparison"
+  },
+  "nextAction": "Close material residual capital assets/claims and a dated market comparison; match actual cash/plan execution at scheduled disclosures; no additional reserve assumptions or growth grids.",
+  "companyComplete": false,
+  "goalComplete": false,
+  "stagesRatingsAccessChanged": false,
+  "consecutiveExternalBlockerTurns": 0
+}

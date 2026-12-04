@@ -1,0 +1,6 @@
+---
+import { loadGuide } from '../lib/load-guide';
+const { detailed = false } = Astro.props;
+const guide = loadGuide();
+---
+{detailed ? <div class="method-questions">{guide.steps.map(step => <article id={`question-${step.id}`}><h2>{step.title}</h2><p>{step.check}</p><p class="method-trap">{step.trap}</p></article>)}</div> : <ol class="reading-path" aria-label="从收费到反证的阅读路径">{guide.steps.map(step => <li><a href={`/framework/#question-${step.id}`}>{step.title}</a></li>)}</ol>}

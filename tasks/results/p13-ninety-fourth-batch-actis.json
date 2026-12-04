@@ -1,0 +1,75 @@
+{
+  "asOf": "2026-10-16",
+  "ticker": "6920-T",
+  "core": "C17",
+  "sources": {
+    "report": {
+      "url": "https://pcojapan-online.com/uploads/PMJ2024_report.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch94-pmj2024-report.pdf",
+      "sha256": "f7d2da4c772242ddc9971a0b7455c11911cfdb6d91ca9aee9e9e42d953998c56",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "representation": "official public PDF"
+    },
+    "reportText": {
+      "url": "https://pcojapan-online.com/uploads/PMJ2024_report.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch94-pmj2024-report.txt",
+      "sha256": "0d134c8b3e5aa4614a852827f8e20a22442a576a694a13c0b6786274b2ef0eda",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "representation": "pdftotext layout of same PDF"
+    },
+    "officialLink": {
+      "url": "https://smartconf.jp/content/pmj/",
+      "path": "/tmp/ai-chain-p13-20261015/batch94-pmj-home.txt",
+      "sha256": "81378f1f9b841e546c076fe5b6523362d8868d084ad961beec9541018fccee60",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader of official conference page"
+    }
+  },
+  "conferenceDates": [
+    "2024-04-16",
+    "2024-04-18"
+  ],
+  "reportAuthor": "PMJ2024論文委員長 大日本印刷株式会社 仲田宏",
+  "reportPublicationDate": null,
+  "pdfCreationDateMetadata": "2024-05-15 (not proof of public release)",
+  "visuallyCheckedPdfPages": [
+    1,
+    9
+  ],
+  "sourceLevel": "Primary official event report, secondary summary of customer technical results; raw measurement and original customer manuscripts not obtained",
+  "observations": [
+    {
+      "customer": "Samsung Semiconductor",
+      "speaker": "Cheolki Min",
+      "model": "ACTIS A150",
+      "result": "logic/memory pattern inspection compared with DUV; phase defects, pellicle and curvilinear evaluation",
+      "sampleSize": null
+    },
+    {
+      "customer": "TSMC",
+      "speaker": "Hao-Ming Chang",
+      "model": null,
+      "result": "deep-learning classification reportedly suppresses false/nuisance defects about 25-fold without reducing sensitivity",
+      "sampleSize": null,
+      "productionYieldOrCapacityImprovementVerified": false
+    },
+    {
+      "customer": "Intel",
+      "speaker": "Safak Sayan",
+      "model": null,
+      "result": "programmed-defect mask comparison reportedly finds better sensitivity for new tool",
+      "sampleSize": null
+    }
+  ],
+  "originalCustomerMeasurementObtained": false,
+  "commercialAcceptanceOrPaymentVerified": false,
+  "currentA200HiTSiteEvaluationVerified": false,
+  "threeComparableCorePeriods": false,
+  "coreComplete": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "nextAction": "按三星A150及台积电/Intel具名发言核原始测试条件和型号，再查商业验收/实收；10月30日实际季报继续，会议摘要不替代当前现场评价"
+}

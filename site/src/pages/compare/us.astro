@@ -1,0 +1,99 @@
+---
+import { readFileSync } from 'node:fs';
+import { join } from 'node:path';
+import Base from '../../layouts/Base.astro';
+import DecisionNav from '../../components/DecisionNav.astro';
+import { KB_ROOT } from '../../lib/load';
+import { loadRevenueMechanisms } from '../../lib/load-outlook';
+import { revenueFor } from '../../lib/revenue';
+import { loadGuide } from '../../lib/load-guide';
+import { familiesFor } from '../../lib/guide';
+const archive = join(KB_ROOT, 'sources/archive/2026-11-22-us-review');
+const review = JSON.parse(readFileSync(join(archive, 'review-data.json'), 'utf8'));
+const valuation = JSON.parse(readFileSync(join(archive, 'valuation-calculations.json'), 'utf8'));
+const revenue = loadRevenueMechanisms();
+const guide = loadGuide();
+const latestFor = (ticker: string) => guide.values.find(c => c.ticker === ticker);
+const noteFor = (ticker: string) => guide.companies.find(c => c.ticker === ticker);
+const decisionFor = (c: any) => latestFor(c.ticker) ? '价格等待' : c.decision;
+const mechanismFor = (ticker: string) => revenueFor(revenue.companies, ticker);
+const decisions = ['价值候选', '价格等待', '条件观察', '周期比较', '事件观察', '暂不入选'];
+const percent = (value: number | null) => value == null ? '未知' : `${(value * 100).toFixed(1)}%`;
+const price = (value: number | null) => value == null ? '未知' : value.toFixed(2);
+---
+<Base title="美股卡点公司：价格与现金比较" active="/compare/" wide>
+<div class="decision">
+  <header><p class="kicker">US EQUITIES / {review.priceDate}</p><h1>美股研究库，逐项筛查。</h1><p>覆盖{review.summary.companies}个美国上市与OTC载体、{review.summary.constraintsWithUsVehicle}项卡点。产业强弱、公司现金与当前价格分别判断；全量初筛不等于每家公司已完成深研。</p></header>
+  <DecisionNav active="/compare/" />
+  <div class="support-links"><a href="/compare/#company-values">最近7家公司现金与价格</a><a href="/reviews/2026-11-22-us-bottleneck-opportunities/">11-22完整筛查依据</a><a href="/reviews/2026-11-22-us-bottleneck-inventory/">84项卡点覆盖审计</a><a href="/compare/">返回跨卡点比较</a></div>
+  <p class="decision-note">完整筛查价格为{review.priceDate}，{guide.values.length}家定向复核采用{guide.priceDates.join('、')}收盘并单独标注。较新的复核优先展示，其余沿用原日期；没有把局部更新当作全库刷新。<a href="/compare/#company-values">完整情景统一在机会比较页查看</a>。</p>
+  <section class="decision-section" id="company-screen"><h2>152家公司：按机制、理由与反证筛选</h2>
+    <p>收入机制更新于{revenue.date ?? '未知'}，完整价格快照截至{review.priceDate}，定向复核另标日期。{revenue.companies.length}家公司已有机制拆解，其余明确保留未知；重复采购、合同收入与实收分别看。<a href="/reviews/2026-11-24-revenue-mechanism-integration/">字段规则、证据范围与公司对照 →</a></p>
+    <form class="decision-filters" data-us-filters role="search"><label>收费机制<select name="family"><option value="">全部机制</option>{guide.families.map(f => <option value={f.id}>{f.title}</option>)}<option value="unknown">尚未归组</option></select></label><label>研究处置<select name="decision"><option value="">全部处置</option>{decisions.map(d => <option>{d}</option>)}</select></label><label>公司或卡点<input name="query" type="search" placeholder="例如：TEL、C37、连接器" /></label><button type="reset">重置</button><output aria-live="polite" data-us-count>152 / 152家公司</output></form>
+    <noscript><p>以下完整展示152家公司；筛选需要启用脚本。</p></noscript>
+    <div class="comparison-grid">{review.companies.map((c: any) => <article class="comparison-card" id={`company-${c.ticker}`} data-us-company data-decision={decisionFor(c)} data-families={familiesFor(guide, c.ticker).map(f => f.id).join(",")} data-query={[c.ticker,c.name,...c.constraints,c.rationale,c.counterevidence,noteFor(c.ticker)?.thesis,mechanismFor(c.ticker).mechanism].join(' ').toLowerCase()}>
+      <span class="priority">{latestFor(c.ticker) ? `11-24复核 · ${noteFor(c.ticker)?.status}` : `11-22筛查 · ${c.decision}`}</span><h3>{c.ticker} · {c.name}</h3>
+      <p>{c.vehicle} · 准入：{c.admission}</p><dl><dt>收盘与日期</dt><dd>{latestFor(c.ticker) ? `${price(latestFor(c.ticker)!.price)}美元 · ${latestFor(c.ticker)!.priceDate}` : `${price(c.price)}美元 · ${review.priceDate}`}</dd><dt>收入驱动与重复收费机制</dt><dd data-revenue-mechanism>{mechanismFor(c.ticker).mechanism}</dd><dt>当前阅读判断</dt><dd>{noteFor(c.ticker)?.thesis ?? c.rationale}</dd><dt>反证与主要缺项</dt><dd>{noteFor(c.ticker)?.reversal ?? c.counterevidence}</dd></dl>
+      {latestFor(c.ticker) && <p class="source-note"><a href={`/compare/#value-${c.ticker}`}>查看最新定向情景与价格要求</a> · 该复核尚未进入建议价格区间</p>}
+      <details><summary>资料边界与历史筛查</summary><dl><dt>收费机制证据边界</dt><dd>{mechanismFor(c.ticker).boundary}{mechanismFor(c.ticker).source && <a href={mechanismFor(c.ticker).source!}> 核对依据</a>}</dd><dt>11-20收盘／原窗口涨跌</dt><dd>{price(c.price)}美元 / {percent(c.priceReturn)}</dd><dt>11-22原处置与理由</dt><dd>{c.decision} · {c.rationale}</dd><dt>资料边界</dt><dd>{c.evidenceStatus}</dd></dl></details>
+      <div class="card-foot">{c.constraints.map((id: string) => <a href={`/c/${id}/`}>{id}</a>)}{c.sourceUrl && <a href={c.sourceUrl}>披露来源 ↗</a>}{c.price != null && <a href={c.priceUrl}>价格来源 ↗</a>}</div>
+    </article>)}</div><p data-us-empty hidden>没有匹配公司。请调整处置或搜索内容。</p>
+  </section>
+  <details class="decision-section fold-section" id="old-scenarios"><summary>历史快照：11-20价格与11家公司情景</summary><h2 id="scenario-heading">11家公司：11-20历史价格与现金情景</h2><p>单位：美元/股。十年股东现金DCF，付息后现金不再重复减债务、不另加超额现金；增长与正常化均为假设。余量＝1−现价／基准价值，负值不是预测跌幅。各情景不赋概率。新增机制列为研究解释，不代表产品级收费权已确认。</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="11家公司估值比较，可横向滚动"><table><thead><tr><th>公司</th><th>收入驱动与重复收费机制</th><th>收盘</th><th>保守／基准／积极</th><th>基准余量</th><th>现价要求十年增长</th><th>基准增长／折现／终值</th></tr></thead><tbody>{valuation.companies.map((c: any) => <tr><th scope="row"><a href={`#company-${c.ticker}`}>{c.ticker}</a></th><td class="revenue-cell" data-revenue-cell>{mechanismFor(c.ticker).mechanism}</td><td>{price(c.price)}</td><td>{['保守','基准','积极'].map(s => c.scenarios[s].valuePerShare.toFixed(0)).join(' / ')}</td><td>{percent(c.scenarios['基准'].marginToValue)}</td><td>{percent(c.requiredGrowth)}</td><td>{[c.scenarios['基准'].growth,c.scenarios['基准'].discount,c.scenarios['基准'].terminal].map(percent).join(' / ')}</td></tr>)}</tbody></table></div>
+    <p class="source-note">市场要求是固定现金与折现参数的数学解，不是共识预测。部分基准现金尚待改善，股数有期末实绩、稀释代理和市值反推之别。<a href="/reviews/2026-11-22-us-bottleneck-opportunities/">逐家公司核对资本口径与来源 →</a></p>
+  </details>
+</div></Base>
+<script>
+  import { companyMatches } from '../../lib/guide';
+  const form = document.querySelector<HTMLFormElement>('[data-us-filters]')!;
+  const cards = [...document.querySelectorAll<HTMLElement>('[data-us-company]')];
+  function apply(sync = true) {
+    const data = new FormData(form);
+    const filters = { decision: String(data.get('decision') || ''), family: String(data.get('family') || ''), query: String(data.get('query') || '') };
+    let count = 0;
+    for (const card of cards) {
+      card.hidden = !companyMatches({ decision: card.dataset.decision || '', families: (card.dataset.families || '').split(',').filter(Boolean), query: card.dataset.query || '' }, filters);
+      if (!card.hidden) count++;
+    }
+    document.querySelector('[data-us-count]')!.textContent = `${count} / ${cards.length}家公司`;
+    document.querySelector<HTMLElement>('[data-us-empty]')!.hidden = count !== 0;
+    if (sync) {
+      const url = new URL(location.href);
+      for (const [key, value] of Object.entries(filters)) value ? url.searchParams.set(key, value) : url.searchParams.delete(key);
+      history.replaceState(null, '', url);
+    }
+  }
+  function restore() {
+    const params = new URLSearchParams(location.search);
+    for (const select of form.querySelectorAll('select')) {
+      const value = params.get(select.name) || '';
+      select.value = [...select.options].some(option => option.value === value) ? value : '';
+    }
+    form.querySelector<HTMLInputElement>('[name="query"]')!.value = params.get('query') || '';
+    apply(false);
+  }
+  function revealCompany() {
+    let id; try { id = decodeURIComponent(location.hash.slice(1)); } catch { return; }
+    if (!id.startsWith('company-')) return;
+    const target = cards.find(card => card.id === id);
+    if (!target) return;
+    if (target.hidden) { form.reset(); apply(); }
+    requestAnimationFrame(() => target.scrollIntoView());
+  }
+  form.addEventListener('input', () => apply());
+  form.addEventListener('change', () => apply());
+  form.addEventListener('submit', event => event.preventDefault());
+  form.addEventListener('reset', () => setTimeout(() => apply()));
+  addEventListener('hashchange', revealCompany);
+  addEventListener('popstate', () => { restore(); revealCompany(); });
+  document.querySelectorAll<HTMLAnchorElement>('a[href^="#company-"]').forEach(link => link.addEventListener('click', () => { form.reset(); apply(); }));
+  restore(); revealCompany();
+</script>
+<style>
+  [data-us-company] { scroll-margin-top: 5rem; }
+  [data-us-company][hidden] { display: none; }
+  table { width: 100%; border-collapse: collapse; }
+  .revenue-cell { min-width: 17rem; max-width: 25rem; white-space: normal; overflow-wrap: anywhere; }
+  th, td { text-align: left; padding: .8rem; border-bottom: 1px solid var(--rule); white-space: nowrap; }
+</style>

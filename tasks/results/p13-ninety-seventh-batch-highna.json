@@ -1,0 +1,98 @@
+{
+  "date": "2026-10-16",
+  "company": "ASML",
+  "core": "C16",
+  "sources": {
+    "july": {
+      "url": "https://www.investor.asml.com/news-releases/news-release-details/high-na-euv-reaches-new-readiness-milestone",
+      "path": "/tmp/ai-chain-p13-20261015/batch97-asml-highna-july.txt",
+      "sha256": "ee8a2345c781062e5d97c2329f10659ac622a414a8b49984554d9bc37f72ede7",
+      "publicationDate": "2026-07-15",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "Intel/ASML合作披露链；官网镜像、目录及供应商复述不另算独立实绩"
+    },
+    "intel": {
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intel-foundry-asml-accelerate-industry-readiness-for-high-na-euv.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch97-intel-highna.txt",
+      "sha256": "c7fc10aa9704093bf5f065a110c216176295e32516727602f3fef183d4334a6c",
+      "publicationDate": "2026-09-07",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "Intel/ASML合作披露链；官网镜像、目录及供应商复述不另算独立实绩"
+    },
+    "resist": {
+      "url": "https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/how-intel-researchers-are-advancing-chemistry-behind-high-na-euv-tools.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch97-intel-resist.txt",
+      "sha256": "f5df0ebbeebf9c078d97dff48826c2c2e110327a44f21426392ff7a98098197b",
+      "publicationDate": "2026-09-17",
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "Intel/ASML合作披露链；官网镜像、目录及供应商复述不另算独立实绩"
+    },
+    "asmlIndex": {
+      "url": "https://investor.asml.com/news/press-releases-and-announcements",
+      "path": "/tmp/ai-chain-p13-20261015/batch97-asml-index.txt",
+      "sha256": "4f0b5c31f203c77ccb519ba954fd7b2d9e6c7e8545e3a3098cd18ac8d09dcd59",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "Intel/ASML合作披露链；官网镜像、目录及供应商复述不另算独立实绩"
+    },
+    "intelIndex": {
+      "url": "https://www.intel.com/content/www/us/en/newsroom/home.html?filters=%5B-7300596454%2C2661798488%5D",
+      "path": "/tmp/ai-chain-p13-20261015/batch97-intel-index.txt",
+      "sha256": "b56f6a678a4266da55dee5b036d616e971a33093e7a8b12e84b5fa695d370d6d",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "representation": "Jina Reader text",
+      "independence": "Intel/ASML合作披露链；官网镜像、目录及供应商复述不另算独立实绩"
+    }
+  },
+  "scope": {
+    "customer": "Intel",
+    "location": "Oregon",
+    "process": "Intel 18A",
+    "product": "subset of Panther Lake/Core Ultra Series 3",
+    "layers": "select layers, count undisclosed",
+    "customerProductionDeclared": true,
+    "dualQualified": true,
+    "yieldComparison": "matched to NXE, numerical yield and test conditions not supplied",
+    "cumulativeWafers": "more than 1 million; certification/testing, R&D and production combined",
+    "currentMaskFormatInches": 6,
+    "futureMaskFormatInches": [
+      6,
+      12
+    ],
+    "newPhotoresistProductionVerified": false
+  },
+  "sourceDateCaveats": [
+    "ASML正文Reader元数据07-23与官方目录公告日07-15分列，不作两期",
+    "Intel正文及目录09-07；ASML同联合稿09-08，不作两项独立事件",
+    "Intel材料文日期09-17取自官方目录"
+  ],
+  "nodeChange": {
+    "before": "| 合格量产 | 已发生 | 截至 2026-09-08：Intel 已将 High-NA 用于部分产品层量产；仅为客户有效曝光能力，不代表所有客户或常规 EUV 全面缓解。 | 实绩 | [Intel／ASML 联合公告](https://investor.asml.com/news-releases/news-release-details/intel-foundry-and-asml-collaborate-accelerate-industry-readiness-high-na-euv)，2026-09-08；同一联合公告，非独立两源，见「技术替代风险」。 |",
+    "after": "| 合格量产 | 已发生 | 截至2026-07-15已披露：Intel Oregon部分18A层双重资格、部分Panther Lake产品出货；精确起始日未知，不代表全客户/全层或交付全面缓解。 | 实绩 | [ASML量产公告](https://www.investor.asml.com/news-releases/news-release-details/high-na-euv-reaches-new-readiness-milestone)及公司目录07-15；[Intel联合公告](https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intel-foundry-asml-accelerate-industry-readiness-for-high-na-euv.html)09-07补确认。同一合作披露链，不计独立两源，见本次补核。 |",
+    "reason": "仅前移最迟已披露时点并细化范围；原状态已发生保持"
+  },
+  "scanRowChange": {
+    "before": "| C16-3 | C16 | ASML 公告与客户技术进展：区分 Intel／TSMC 的实验、工艺合格与量产，记录采用层数、良率及吞吐是否披露 | [来源1](https://investor.asml.com/news/press-releases-and-announcements)；[来源2](https://investor.asml.com/news-releases/news-release-details/intel-foundry-and-asml-collaborate-accelerate-industry-readiness-high-na-euv)；[来源3](https://www.investor.asml.com/news-releases/news-release-details/asml-and-tsmc-announce-initiative-pioneer-industry-transition-large-format-photomasks-high-na-euv) | 周 | High-NA 从实验转工艺合格并进入具名客户量产层 → 新技术收入确认候选 | 【事实／供应商陈述】ASML称Intel继续High-NA量产并增层；转述Samsung计划2028量产、TSMC约2030。具名采用层数、良率、吞吐的可比验收实绩仍未取；客户原文尚待交叉验证，不算三份独立证据（来源：https://www.investor.asml.com/static-files/7ec38683-352c-4cc9-923e-c2af8199e876，2026-10-14） 【第六十九批历史节点补核2026-10-16】ASML 2026-01-28电话会明确Intel上月EXE:5200B认证验收，同日演示稿列首台SAT后确认收入；节点限定2025年12月，精确日未知，不当本周新增或三期验收。客户12-15文章只有验收测试里程碑，当前Jina404限制保留。来源：https://ourbrand.asml.com/m/285dcba22c2bf203/original/2026_01_28-ASML-Transcript-investor-call-Q4-2025.pdf第4页、https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/a2026_01x28xpresentation.htm第7页；同公司材料不作独立事件。 【第八十三批补核2026-10-16】TSMC自身Q3法说第7页确认2030使用High-NA计划，补该客户原文；不再仅依赖ASML转述。不含具体机型、量产层数、良率/吞吐、验收或回款，Intel/Samsung遗留另核。来源：https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf；官方公开、Reader读取，同发行人不重复算独立证据。 | 发布 2026-10-14；核验 2026-10-15；TSMC客户计划10-15，补核10-16 | 合格产能 | 部分读数 |",
+    "after": "| C16-3 | C16 | ASML 公告与客户技术进展：区分 Intel／TSMC 的实验、工艺合格与量产，记录采用层数、良率及吞吐是否披露 | [来源1](https://investor.asml.com/news/press-releases-and-announcements)；[来源2](https://investor.asml.com/news-releases/news-release-details/intel-foundry-and-asml-collaborate-accelerate-industry-readiness-high-na-euv)；[来源3](https://www.investor.asml.com/news-releases/news-release-details/asml-and-tsmc-announce-initiative-pioneer-industry-transition-large-format-photomasks-high-na-euv) | 周 | High-NA 从实验转工艺合格并进入具名客户量产层 → 新技术收入确认候选 | 【事实／供应商陈述】ASML称Intel继续High-NA量产并增层；转述Samsung计划2028量产、TSMC约2030。具名采用层数、良率、吞吐的可比验收实绩仍未取；客户原文尚待交叉验证，不算三份独立证据（来源：https://www.investor.asml.com/static-files/7ec38683-352c-4cc9-923e-c2af8199e876，2026-10-14） 【第六十九批历史节点补核2026-10-16】ASML 2026-01-28电话会明确Intel上月EXE:5200B认证验收，同日演示稿列首台SAT后确认收入；节点限定2025年12月，精确日未知，不当本周新增或三期验收。客户12-15文章只有验收测试里程碑，当前Jina404限制保留。来源：https://ourbrand.asml.com/m/285dcba22c2bf203/original/2026_01_28-ASML-Transcript-investor-call-Q4-2025.pdf第4页、https://www.sec.gov/Archives/edgar/data/937966/000162828026003701/a2026_01x28xpresentation.htm第7页；同公司材料不作独立事件。 【第八十三批补核2026-10-16】TSMC自身Q3法说第7页确认2030使用High-NA计划，补该客户原文；不再仅依赖ASML转述。不含具体机型、量产层数、良率/吞吐、验收或回款，Intel/Samsung遗留另核。来源：https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/eba4fac72873bf546b669bd2b5d973df5c93215d/TSMC%203Q26%20Transcript.pdf；官方公开、Reader读取，同发行人不重复算独立证据。  【第九十七批补核10-16】07-15公告已披露Intel Oregon部分18A层双重资格、Panther Lake部分产品出货且良率匹配NXE；09-07客户联合稿确认百万片累计混合认证/研发/生产及现有6英寸掩膜路径，不当量产独立产出或两项独立验收。采用层数、定量良率/吞吐及实付仍缺。来源：https://www.investor.asml.com/news-releases/news-release-details/high-na-euv-reaches-new-readiness-milestone；https://www.intel.com/content/www/us/en/newsroom/news/intel-foundry/intel-foundry-asml-accelerate-industry-readiness-for-high-na-euv.html。 | 发布 2026-10-14；核验 2026-10-15；TSMC客户计划10-15，补核10-16 ；Intel原文09-07、量产公告07-15补核10-16 | 合格产能 | 部分读数 |"
+  },
+  "ledgerRowChange": {
+    "before": "| C16 EUV | 系统验收、服务升级、预收与现金兑现；当期逐台与回款待补 | 三年NXE／EXE确认、Intel单机SAT及TSMC自身2030计划已补；当期逐台验收／产品回款仍缺 | 客户计划不当验收；收入、交付与SAT分别核对，下一客户公告及实际季报 |",
+    "after": "| C16 EUV | 系统验收、服务升级、预收与现金兑现；当期逐台与回款待补 | 三年机型收入、单机SAT及Intel部分18A层出货/双重资格已补；量产独立产出及产品回款仍缺 | 核同机型固定工况与实付；百万片累计含研发，现有掩膜路径不依赖未来大掩膜；TSMC计划分列 |"
+  },
+  "threeComparableCorePeriods": false,
+  "actualEquipmentPaymentVerified": false,
+  "fullCompanyAcceptance": false,
+  "goalComplete": false,
+  "limits": [
+    "联合披露有商业利益，不是独立第三方测量",
+    "产出、资格、单机SAT、收入与付款分别记录",
+    "百万片累计不作量产独立产出，不推算ACTIS检测收入",
+    "双重资格不证明High-NA单位成本更低或收费权排他性",
+    "材料研发文不证明该配方用于已出货产品"
+  ]
+}

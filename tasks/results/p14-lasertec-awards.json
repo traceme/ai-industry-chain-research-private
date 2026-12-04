@@ -1,0 +1,392 @@
+{
+  "date": "2026-10-19",
+  "units": "million JPY unless shares/date/price explicitly stated",
+  "sources": {
+    "annual": {
+      "path": "/tmp/ai-chain-p13-20261015/batch49-lt-annual-edinet.pdf",
+      "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf",
+      "publicationDate": "2026-09-24",
+      "accessDate": "2026-10-16",
+      "sha256": "268c272e297aea328cab7fe708fa27ae2afd353cc195566d83ba149673af662e",
+      "nature": "发行人/监管原始披露，同发行人不计独立经营证据",
+      "reviewDate": "2026-10-19",
+      "jina": {
+        "path": "/tmp/ai-chain-p14-lasertec-equity-events/annual-jina.txt",
+        "sha256": "e4b16cad3af54818a929d305c1f1543b68be7ba07b89e6ce9aee2e5092e25c8d",
+        "retrieval": "same-day earlier batch reused"
+      }
+    },
+    "agm": {
+      "path": "/tmp/ai-chain-p13-20261015/batch49-lt-agm.pdf",
+      "url": "https://ssl4.eir-parts.net/doc/6920/ir_material/286369/00.pdf",
+      "publicationDate": "2026-09-28",
+      "accessDate": "2026-10-16",
+      "sha256": "659ca6fc553461f35ef94b2eefa53128fec13bd18ce706aec7dea59068492ae3",
+      "nature": "发行人/监管原始披露，同发行人不计独立经营证据",
+      "reviewDate": "2026-10-19",
+      "jina": {
+        "path": "/tmp/ai-chain-p14-lasertec-awards/agm-jina.txt",
+        "sha256": "a8361dd3b73794bb198b70fb44401fef45acd62fac99c6ec5b88f87aca6ffd47",
+        "retrieval": "fresh this batch"
+      }
+    },
+    "rs": {
+      "path": "/tmp/ai-chain-p14-lasertec-awards/rs.pdf",
+      "url": "https://www.lasertec.co.jp/ir/stock/pdf/koukoku.pdf",
+      "publicationDate": "2026-10-01",
+      "reviewDate": "2026-10-19",
+      "sha256": "15d373f86e05727a2ac72ac6e18decfbbb1c498e67d717cac0bcd053e77e54ef",
+      "jina": {
+        "path": "/tmp/ai-chain-p14-lasertec-awards/rs-jina.txt",
+        "sha256": "98850ac251fbe190954cb2b39c1d3674fd4ccd04196788437f0cdec6de969430",
+        "retrieval": "fresh this batch"
+      }
+    }
+  },
+  "sourceBindings": {
+    "group employee provision": {
+      "source": "annual",
+      "pdfPage": 60,
+      "pattern": "株式給付引当金6872,467",
+      "matchedText": "株式給付引当金6872,467"
+    },
+    "group director provision": {
+      "source": "annual",
+      "pdfPage": 60,
+      "pattern": "役員株式給付引当金[−-]84",
+      "matchedText": "役員株式給付引当金−84"
+    },
+    "book bonus818": {
+      "source": "annual",
+      "pdfPage": 60,
+      "pattern": "役員賞与引当金907818",
+      "matchedText": "役員賞与引当金907818"
+    },
+    "employee CF adjustment1742": {
+      "source": "annual",
+      "pdfPage": 65,
+      "pattern": "株式給付引当金の増減額.*?△1671,742",
+      "matchedText": "株式給付引当金の増減額(△は減少)△1671,742"
+    },
+    "director CF adjustment84": {
+      "source": "annual",
+      "pdfPage": 65,
+      "pattern": "役員株式給付引当金の増減額.*?[−-]84",
+      "matchedText": "役員株式給付引当金の増減額(△は減少)−84"
+    },
+    "employee provision scope": {
+      "source": "annual",
+      "pdfPage": 67,
+      "pattern": "当社従業員及びグループ会社の役員または従業員",
+      "matchedText": "当社従業員及びグループ会社の役員または従業員"
+    },
+    "delivered RS1104 inside treasury roll": {
+      "source": "annual",
+      "pdfPage": 73,
+      "pattern": "普通株式\\(注\\)4,096,042560,7961,1044,655,734",
+      "matchedText": "普通株式(注)4,096,042560,7961,1044,655,734"
+    },
+    "RS disposition reason": {
+      "source": "annual",
+      "pdfPage": 73,
+      "pattern": "減少1,104株は、譲渡制限付株式報酬としての処分",
+      "matchedText": "減少1,104株は、譲渡制限付株式報酬としての処分"
+    },
+    "tax asset table692 not expense": {
+      "source": "annual",
+      "pdfPage": 83,
+      "pattern": "繰延税金資産連結会社間内部利益消去.*?株式報酬費用234692",
+      "matchedText": "繰延税金資産連結会社間内部利益消去5,300百万円4,826百万円棚卸資産評価損1,8873,534未払事業税1,228620減価償却限度超過額603860株式報酬費用234692"
+    },
+    "parent employee roll": {
+      "source": "annual",
+      "pdfPage": 103,
+      "pattern": "株式給付引当金39391981,304",
+      "matchedText": "株式給付引当金39391981,304"
+    },
+    "parent director roll with dashes": {
+      "source": "annual",
+      "pdfPage": 103,
+      "pattern": "役員株式給付引当金[−-]84[−-]84",
+      "matchedText": "役員株式給付引当金−84−84"
+    },
+    "authorization300 and30000": {
+      "source": "annual",
+      "pdfPage": 52,
+      "pattern": "年額300百万円以内.*?数の上限を30,000株",
+      "matchedText": "年額300百万円以内、各事業年度において割り当てる譲渡制限付株式及び譲渡制限付株式ユニットの数の上限を30,000株"
+    },
+    "director remuneration RS35 RSU84": {
+      "source": "annual",
+      "pdfPage": 52,
+      "pattern": "1,14520781835844",
+      "matchedText": "1,14520781835844"
+    },
+    "approved exact bonus": {
+      "source": "agm",
+      "pdfPage": 1,
+      "pattern": "総額818,295,969円支給すること.*?承認可決",
+      "matchedText": "総額818,295,969円支給することにつき、原案どおり承認可決"
+    },
+    "RSU amendment cash or ordinary shares": {
+      "source": "agm",
+      "pdfPage": 1,
+      "pattern": "金銭の支給または当社普通株式の交付から選択",
+      "matchedText": "金銭の支給または当社普通株式の交付から選択"
+    },
+    "RSU limits unchanged": {
+      "source": "agm",
+      "pdfPage": 1,
+      "pattern": "上限に変更はございません",
+      "matchedText": "上限に変更はございません"
+    },
+    "new announcement date": {
+      "source": "rs",
+      "pdfPage": 1,
+      "pattern": "2026年10月1日",
+      "matchedText": "2026年10月1日"
+    },
+    "new374 actual announced count": {
+      "source": "rs",
+      "pdfPage": 1,
+      "pattern": "普通株式374株",
+      "matchedText": "普通株式374株"
+    },
+    "new contribution price39780": {
+      "source": "rs",
+      "pdfPage": 1,
+      "pattern": "金39,780円",
+      "matchedText": "金39,780円"
+    },
+    "new contribution total14877720": {
+      "source": "rs",
+      "pdfPage": 1,
+      "pattern": "金14,877,720円",
+      "matchedText": "金14,877,720円"
+    },
+    "noncash remuneration contribution": {
+      "source": "rs",
+      "pdfPage": 1,
+      "pattern": "金銭報酬債権.*?を出資の目的とする",
+      "matchedText": "金銭報酬債権合計金14,877,720円(処分株式1株につき出資される金銭報酬債権の額は金39,780円)を出資の目的とする"
+    },
+    "planned October22 not delivered": {
+      "source": "rs",
+      "pdfPage": 1,
+      "pattern": "給付期日2026年10月22日",
+      "matchedText": "給付期日2026年10月22日"
+    }
+  },
+  "checks": [
+    "annual original fingerprint",
+    "agm original fingerprint",
+    "rs original fingerprint",
+    "annual official Jina URL",
+    "agm official Jina URL",
+    "rs official Jina URL",
+    "group employee provision",
+    "group director provision",
+    "book bonus818",
+    "employee CF adjustment1742",
+    "director CF adjustment84",
+    "employee provision scope",
+    "delivered RS1104 inside treasury roll",
+    "RS disposition reason",
+    "tax asset table692 not expense",
+    "parent employee roll",
+    "parent director roll with dashes",
+    "authorization300 and30000",
+    "director remuneration RS35 RSU84",
+    "approved exact bonus",
+    "RSU amendment cash or ordinary shares",
+    "RSU limits unchanged",
+    "new announcement date",
+    "new374 actual announced count",
+    "new contribution price39780",
+    "new contribution total14877720",
+    "noncash remuneration contribution",
+    "planned October22 not delivered",
+    "annual Jina positive body matches",
+    "agm Jina positive body matches",
+    "rs Jina positive body matches",
+    "normalization prior audited fingerprint",
+    "previous share event JSON unchanged",
+    "preserved tasks/results/p14-besi-conditional-dcf.json",
+    "preserved tasks/results/p14-cdns-conditional-dcf.json",
+    "preserved tasks/results/p14-priority-conditional-dcf.json",
+    "preserved tasks/results/p14-expanded-conditional-dcf.json",
+    "preserved tasks/results/p14-supplier-conditional-dcf.json",
+    "preserved tasks/results/p14-manufacturing-cash.json",
+    "preserved tasks/results/p14-power-cash.json",
+    "preserved tasks/results/p14-project-cash.json",
+    "preserved tasks/results/p14-besi-tax-bridge.json",
+    "preserved tasks/results/p13-fiftieth-batch-besi.json",
+    "preserved tasks/results/p14-cdns-capital-cash.json",
+    "preserved tasks/results/p13-forty-fourth-batch-cdns.json",
+    "preserved tasks/results/p13-sixty-eighth-batch-cdns.json",
+    "preserved tasks/results/p14-cdns-lease-tax.json",
+    "preserved tasks/p14_cdns_conditional_dcf.py",
+    "preserved tasks/p14_besi_conditional_dcf.py",
+    "preserved tasks/results/p13-fifty-fifth-batch-disco.json",
+    "preserved tasks/results/p13-fifty-sixth-batch-guc.json",
+    "preserved tasks/results/p13-forty-ninth-batch-lasertec.json",
+    "preserved tasks/p14_priority_conditional_dcf.py",
+    "preserved tasks/results/p13-seventy-fifth-batch-asml.json",
+    "preserved tasks/results/p13-fifty-fourth-batch-tsmc.json",
+    "preserved tasks/results/p13-fifty-first-batch-avgo.json",
+    "preserved tasks/results/p13-forty-fifth-batch-snps.json",
+    "preserved tasks/p14_expanded_conditional_dcf.py",
+    "preserved tasks/p14_supplier_conditional_dcf.py",
+    "preserved tasks/p14_manufacturing_cash.py",
+    "AGENTS preserved",
+    "bonus counted once paid or payable",
+    "retained-cost diagnostic not reported cash",
+    "parent employee roll reconciles",
+    "group provision total2551",
+    "unallocated balance CF difference38",
+    "announced RS in-kind14.877720",
+    "planned delivery is future at review date",
+    "unknown award adjustment not zero",
+    "operating value unchanged"
+  ],
+  "checksPassed": 70,
+  "provisions": {
+    "groupEmployeePrior": 687,
+    "groupEmployeeCurrent": 2467,
+    "groupDirectorPrior": null,
+    "groupDirectorCurrent": 84,
+    "groupCurrentTotal": 2551,
+    "parentEmployeePrior": 393,
+    "parentEmployeeIncrease": 919,
+    "parentEmployeeDecrease": 8,
+    "parentEmployeeCurrent": 1304,
+    "parentDirectorPrior": null,
+    "parentDirectorIncrease": 84,
+    "parentDirectorDecrease": null,
+    "parentDirectorCurrent": 84,
+    "parentCurrentTotal": 1388,
+    "groupLessParentEmployee": 1163,
+    "decreaseIsVerifiedCash": false
+  },
+  "cf": {
+    "employeeAddback": 1742,
+    "directorAddback": 84,
+    "sumAddbacks": 1826,
+    "employeeBalanceMovement": 1780,
+    "unallocatedDifference": 38,
+    "priorDiagnosticBase": 89952,
+    "costRetentionDiagnostic": "88126",
+    "diagnosticIsActualFCFF": false,
+    "actualAwardCashPaid": null
+  },
+  "tax": {
+    "stockCompensationDeferredTaxAsset": 692,
+    "isAnnualCompensationExpense": false,
+    "isTaxCashRefund": false,
+    "realizedAwardTaxBenefit": null
+  },
+  "shares": {
+    "deliveredRSAlreadyInJuneOrdinary": 1104,
+    "juneOrdinary": 89630666,
+    "augustOrdinary": 89706615,
+    "snapshotDate": "2026-08-31",
+    "deliveredRSAddedAgain": false,
+    "actualCurrentOrdinary": null,
+    "newRS": {
+      "shares": 374,
+      "priceJPY": "39780",
+      "contributionMillionJPY": "14.87772",
+      "bankCashIncreaseForThisInKindLeg": "0"
+    },
+    "boardDate": "2026-09-25",
+    "announcementDate": "2026-10-01",
+    "plannedDeliveryDate": "2026-10-22",
+    "actualDeliveryVerified": false,
+    "futureOrdinaryIfDeliveredWithoutOtherChanges": 89706989,
+    "futureCountIsCurrentFact": false,
+    "rsPlusRsuAnnualAuthorizationMillionJPY": 300,
+    "rsPlusRsuAnnualAuthorizationUnits": 30000,
+    "authorizationIsOutstandingCount": false
+  },
+  "bonus": {
+    "approvedGrossAmount": "818.295969",
+    "bookProvision": 818,
+    "actualPayment": null,
+    "taxBenefit": null,
+    "illustrativePaymentCases": [
+      {
+        "partialAssets": "73697.076",
+        "bonusPayable": "818.295969",
+        "partialBridge": "72878.780031",
+        "paymentIsIllustrative": true
+      },
+      {
+        "partialAssets": "72878.780031",
+        "bonusPayable": "0",
+        "partialBridge": "72878.780031",
+        "paymentIsIllustrative": true
+      }
+    ]
+  },
+  "capital": {
+    "previousPartialBridge": "73697.076",
+    "afterApprovedBonus": "72878.780031",
+    "operatingValueUnchanged": "1129116.012798435",
+    "numeratorBeforeAwardsAndOtherU": "1201994.792829435",
+    "bonusUnitSensitivityJPY": "9.121913350537192825746462510",
+    "expression": "(1201994.792829435 - A_award - U_remaining)*1000000/89706615",
+    "awardNetAdjustment": null,
+    "remainingOtherCapital": null,
+    "actualCurrentCash": null,
+    "actualCurrentPerShare": null,
+    "identity": "U_old_other = approved_bonus + A_award + U_remaining"
+  },
+  "awardPolicy": "After-tax fair PV of same unsettled grant claim minus after-tax PV of that same claim already embedded in FCFF; no blanket credit for future new grants.",
+  "originalFingerprints": {
+    "artifactFingerprints": {
+      "tasks/results/p14-besi-conditional-dcf.json": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+      "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+      "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+      "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+      "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+      "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+      "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+      "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431"
+    },
+    "checkedInputAndCodeFingerprints": {
+      "tasks/results/p14-besi-tax-bridge.json": "e833cb280e1a4e621218c403610d028f891c42dd724966c9d0dcf82c33d98376",
+      "tasks/results/p13-fiftieth-batch-besi.json": "bece39b48985273bfab411c87d2ed3598de6510626d9f0a015ba6d7eeb37729d",
+      "tasks/results/p14-cdns-capital-cash.json": "4566e40ee58714bd551f8baab73b33be8208164096642e2687065f6591d122b8",
+      "tasks/results/p13-forty-fourth-batch-cdns.json": "c02da4d0281e0ea7d392eb0b8447e2d7b2864afdc63a7f598b2166304dd24837",
+      "tasks/results/p13-sixty-eighth-batch-cdns.json": "6bb5042e8fb32751d77f876ce3c4da34c80c4ea0e82fe1b9b20d411ffcd27563",
+      "tasks/results/p14-cdns-lease-tax.json": "8ac5c826eec4635a43a08e3d1c142e86adf661ae6ea73d2ce60eac7721e12aec",
+      "tasks/p14_cdns_conditional_dcf.py": "6d18ee42d0d6c5b9664c3961850e250b2f05ca27e6e772fddd69648bbaf29333",
+      "tasks/p14_besi_conditional_dcf.py": "acc0650efde8849161b0799058c6c2624de5a00000b77f064a83c4ec8c32ed49",
+      "tasks/results/p13-fifty-fifth-batch-disco.json": "42330c000abf3e792c7497c8e97c83068109eb68b944d006a7283286054077c3",
+      "tasks/results/p13-fifty-sixth-batch-guc.json": "dcbf83cc44139d362222db961ef923d01081269aae142c41e3c6b4c0b8eb426d",
+      "tasks/results/p13-forty-ninth-batch-lasertec.json": "1a3061bb04e9a871c103efe97ff653ffecd3ddfd1942a6e5b26066a1d885fc35",
+      "tasks/p14_priority_conditional_dcf.py": "43910746cc135bd904383c40f0ae8c84842c5f2d2292c3cd11a176a4030c4106",
+      "tasks/results/p13-seventy-fifth-batch-asml.json": "fb38138202e6376a99d2a12f7739c78da2dc2be9ca8af8d27f917d6aa34ecdb7",
+      "tasks/results/p13-fifty-fourth-batch-tsmc.json": "f6aa55ab4ed0130b54e7b713096a8b189398bea6e58c23fa71181a97ba1c5265",
+      "tasks/results/p13-fifty-first-batch-avgo.json": "4c612c5a29e8c5960f488616edbf6d413168562841cdd77ec5de31bfca6e6c00",
+      "tasks/results/p13-forty-fifth-batch-snps.json": "5dc0264953a30797503c6dd3fd2f7d559479af49074eb5c56e618c374be57273",
+      "tasks/p14_expanded_conditional_dcf.py": "338a60ec7ac2b0c42f152f0ccd6e7284feb02327e306aee77598f65fd9511644",
+      "tasks/p14_supplier_conditional_dcf.py": "793f19759c50872b8497b9e88cd5b1f8a1bcd3f7dff109a0e48533db1a6479e1",
+      "tasks/p14_manufacturing_cash.py": "389a717d49c27a64989c095ca5f936cfe18985c34de9362fbab5571b5e53941e"
+    }
+  },
+  "evidenceHashes": {
+    "tasks/results/p14-lasertec-normalization.json": "8d573ec5fc7be0013a904aa001e42af7a70eb9905e98535101bdb0a0cc0f52bd",
+    "tasks/results/p14-lasertec-equity-events.json": "e8249a7ffde8e3e57d25124625dbc360bdfec57a9dc5c85c177759616aa89cef"
+  },
+  "currentFairValue": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limits": [
+    "RS374 planned delivery is not current issued-in-circulation shares or fresh bank cash.",
+    "Book2551, DTA692, CF1826 and authorization30000 are not interchangeable measurements.",
+    "No simultaneous cash claim deduction and share dilution for the same economic award.",
+    "Approved bonus removes one identified item from oldU; reclassification creates no value.",
+    "Exact bonus does not remove the rounding limits of other million-JPY source lines."
+  ]
+}

@@ -1,0 +1,211 @@
+{
+  "asOf": "2026-10-16",
+  "checkedAtUTC": "2026-10-16T14:55:18.893918+00:00",
+  "scope": "BESI、DISCO、Lasertec及NHanced具名客户证据/实际季报定向复核；原四项范围不变",
+  "previousGoalTurn": "no_progress: 八个入口未提供关闭验收缺口的新财务或产品实绩",
+  "currentGoalTurn": "no_progress: 七个官方入口未补齐三期产品/客户验收、现金或正式新季报",
+  "consecutiveNoMaterialProgressTurns": 2,
+  "previousAudit": "tasks/results/p13-source-dependency-recheck-after114-1.json",
+  "previousAuditSha256": "a2f35bbb9182eb102af148b47750e9f90dea38d1d2caf0c2736cd515204bafd0",
+  "goalStatus": "active",
+  "goalComplete": false,
+  "wholeGoalBlockedDeclared": false,
+  "blocker": "核心产品/客户/项目三期实绩、实际结算与完整报表字段仍未取得；未来复评尚未到期",
+  "sources": [
+    {
+      "name": "besi",
+      "url": "https://www.besi.com/investor-relations/financial-reports-and-publications/financial-reports/",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-2-besi.txt",
+      "sha256": "9e8510a8c694243bd60d282959e7cca12a318a407f12316fbcac04463ba6d5bb",
+      "accessDate": "2026-10-16",
+      "publishedDate": null,
+      "method": "agent-reach/Jina official source",
+      "result": "年度/半年完整报告目录仍列2025年报、2026半年报；未补18/15客户定义差异及逐台验收回款。"
+    },
+    {
+      "name": "nhanced",
+      "url": "https://nhanced-semi.com/",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-2-nhanced.txt",
+      "sha256": "c65881b81984b71098a6a8154fec01d3ceef8af221a8bb360e9a0c706e6f3e82",
+      "accessDate": "2026-10-16",
+      "publishedDate": null,
+      "method": "agent-reach/Jina official source",
+      "result": "首页最新新闻10月5日指向技术访谈；既有12月8800生产声明没有新三期验收/付款读数。"
+    },
+    {
+      "name": "disco",
+      "url": "https://www-hq.disco.co.jp/eg/ir/calendar/index.html",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-2-disco.txt",
+      "sha256": "3fcf65bdd80b9bf7687c9330561a0ad6879f662a2a382518f590f9ca8e73fdea",
+      "accessDate": "2026-10-16",
+      "publishedDate": null,
+      "method": "agent-reach/Jina official source",
+      "result": "日历仍将2026Q2正式报告列10月22日计划；10月6日非合并初报已入库，不算新增现金流。"
+    },
+    {
+      "name": "lasertec-calendar",
+      "url": "https://www.lasertec.co.jp/en/ir/calendar.html",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-2-lasertec-calendar.txt",
+      "sha256": "d855379047f6d3d67131df50c3563a98381a9d347a2246d0ecde8e02016593bb",
+      "accessDate": "2026-10-16",
+      "publishedDate": null,
+      "method": "agent-reach/Jina official source",
+      "result": "日历仍将FY2027Q1结果列10月30日计划；8月6日年度结果/FAQ为既有资料。"
+    },
+    {
+      "name": "lasertec-report",
+      "url": "https://www.lasertec.co.jp/en/ir/plan/message.html",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-2-lasertec-report.txt",
+      "sha256": "0e74b41f46fbb1801c74889d6b3227bead054540ee8f8f6fd6ef0f5fc5eb0b26",
+      "accessDate": "2026-10-16",
+      "publishedDate": "2026-09",
+      "method": "agent-reach/Jina official source",
+      "result": "9月业务报告重述既有年度业绩及A200HiT标称三倍性能；没有逐台客户现场验收或现金序列。"
+    },
+    {
+      "name": "nhanced-scaling",
+      "url": "https://nhanced-semi.com/2026/10/05/beyond-the-limits-of-scaling/",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-2-nhanced-scaling.txt",
+      "sha256": "30fe56eb761324c325958da8e42d265d3ceabc0ae85a94de5bbc9837968f8a41",
+      "accessDate": "2026-10-16",
+      "publishedDate": "2026-10-05",
+      "method": "agent-reach/Jina official source",
+      "result": "10月5日文章为9月17日Siemens技术文章的引介，不是新设备交付公告；未取得三期可比客户实绩。"
+    },
+    {
+      "name": "siemens",
+      "url": "https://blogs.sw.siemens.com/semiconductor-packaging/2026/09/17/beyond-the-limits-of-silicon-why-3d-ic-is-the-next-frontier-of-innovation/",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after114-2-siemens.txt",
+      "sha256": "88feaea07a484723ac8c02814e86a786391165dd9a8a75eaf8046383cd2d9233",
+      "accessDate": "2026-10-16",
+      "publishedDate": "2026-09-17",
+      "method": "agent-reach/Jina official source",
+      "result": "可读正文为3D IC技术趋势/访谈摘要，未提供8800三期验收及付款。嵌入信息图和音频本轮未逐项核读，不声称全媒体内容无数据。"
+    }
+  ],
+  "requirements": [
+    {
+      "id": "S1",
+      "requirement": "307项执行范围逐条判断",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S2",
+      "requirement": "234项应取尝试、证据及口径判定",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S3",
+      "requirement": "两份扫描、十类合并面板及七条触发",
+      "status": "verified",
+      "evidence": "signals/2026-10-15-scan-a.md; signals/2026-10-15-scan-b.md"
+    },
+    {
+      "id": "S4",
+      "requirement": "未知不当未触发",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "E1",
+      "requirement": "九项指标定义和三期可比核心读数",
+      "status": "incomplete",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "E2",
+      "requirement": "验证、反证处置和复核日期",
+      "status": "partial",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "F1",
+      "requirement": "22家公司最新披露/原始现金逐项核验",
+      "status": "partial",
+      "evidence": "tasks/results/p13-company-audit.json"
+    },
+    {
+      "id": "F2",
+      "requirement": "完整现金流/估值配对及适用CAP",
+      "status": "incomplete",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "F3",
+      "requirement": "ADR/载体身份、比例、流动性与纯度缺口",
+      "status": "partial",
+      "evidence": "tasks/results/p13-adr-audit.json"
+    },
+    {
+      "id": "F4",
+      "requirement": "三项既定实际复评",
+      "status": "waiting_actual_disclosure",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "P1",
+      "requirement": "T2/T5/T6旧任务关闭",
+      "status": "verified",
+      "evidence": "handoff.md"
+    },
+    {
+      "id": "P2",
+      "requirement": "状态文档与当前数据一致",
+      "status": "verified_for_current_batch",
+      "evidence": "tasks/results/p13-114th-batch-final-build.json",
+      "limit": "仅本批发布验证，不代表全部研究最终验收"
+    },
+    {
+      "id": "P3",
+      "requirement": "测试、构建、内网及搜索验收",
+      "status": "verified_for_current_batch",
+      "evidence": "tasks/results/p13-114th-batch-final-build.json",
+      "limit": "仅本批发布验证，不代表全部研究最终验收"
+    }
+  ],
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "externalPrerequisites": [
+    {
+      "id": "Aixtron",
+      "dates": [
+        "2026-10-29"
+      ],
+      "state": "preliminary_disclosed_full_review_incomplete",
+      "preliminaryDate": "2026-10-15",
+      "evidence": "reviews/2026-10-16-recheck-aixtron-preliminary.md"
+    },
+    {
+      "id": "WF6",
+      "dates": [
+        "2026-11-10",
+        "2026-11-12"
+      ],
+      "state": "waiting_actual_disclosure"
+    },
+    {
+      "id": "Soitec",
+      "dates": [
+        "2026-11-18"
+      ],
+      "state": "waiting_actual_disclosure",
+      "baselineEvidence": "tasks/results/p13-114th-batch-soitec.json",
+      "nextAction": "11月18日实际披露后对照FY26基线，核新CRA签约/修改、承诺量及净价、保证金应付/实收/退款与可罚没条件，并拆分光子SOI和集团范围；历史余额变化不代替现金流"
+    }
+  ],
+  "publishedDataUnchanged": true,
+  "publicationManifestVerified": {
+    "path": "tasks/results/p13-114th-batch-final-build.json",
+    "sha256": "ac12556099bb0b97cf07c86ee4f8e86c666e678d3e997e9aa2b7426cf9d0d00e",
+    "files": 18
+  },
+  "allFetchHandlesTerminal": true,
+  "limits": [
+    "当前未取得不等于公开资料不存在；目录和阅读通道不是独立证据。",
+    "发布日期/转载日期不充第三个实际观测期。",
+    "缺口和到期计划保留；没有修改研究状态或重复构建。"
+  ],
+  "nextAction": "按四项原合同审阅所有剩余依赖与可执行动作；如同一证据阻塞第三轮仍持续且无可独立推进的实质工作，再判定blocked，不以局部目录检查代表全目标。"
+}

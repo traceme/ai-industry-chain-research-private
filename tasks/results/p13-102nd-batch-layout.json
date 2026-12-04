@@ -1,0 +1,37 @@
+{
+  "screenshots": [
+    {
+      "width": 1280,
+      "scrollWidth": 1280,
+      "theme": "light",
+      "heading": "2026-10-16 五年现金率原件复核",
+      "path": "/tmp/ai-chain-p13-20261015/batch102-hd-1280-light.png",
+      "sha256": "fea30497c9339ecb472e58feb068295f02467d10b43307929c88240067ef43b0"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "theme": "light",
+      "heading": "2026-10-16 五年现金率原件复核",
+      "path": "/tmp/ai-chain-p13-20261015/batch102-hd-390-light.png",
+      "sha256": "9123d1e168786470cf7003d1455e3a2bf3c45206e7d2ecf25326cb90f941bf16"
+    },
+    {
+      "width": 390,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "heading": "2026-10-16 五年现金率原件复核",
+      "path": "/tmp/ai-chain-p13-20261015/batch102-hd-390-dark.png",
+      "sha256": "77ced0f998b7e5df92056c00635dd4e51957fcf8b3dda1c436218d58aa5e3719"
+    }
+  ],
+  "visualReview": "三张截图已目视：桌面表格完整，390宽明暗主题文字可读、正文不溢出；移动宽表局部横向滚动。",
+  "passed": true,
+  "mobileTableScroll": {
+    "overflowX": "auto",
+    "clientWidth": 356,
+    "scrollWidth": 616,
+    "scrollLeftReached": 260,
+    "lastCell": "76.588053"
+  }
+}

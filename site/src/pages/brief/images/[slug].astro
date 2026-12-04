@@ -1,0 +1,31 @@
+---
+import Base from '../../../layouts/Base.astro';
+import { loadImageBrief, KB_ROOT } from '../../../lib/load';
+export function getStaticPaths() {
+  return ([5, 4, 3] as const).flatMap(version => {
+  const brief = loadImageBrief(KB_ROOT, version);
+  return brief.pages.map(page => {
+    const group = brief.pages.filter(p => p.mobile === page.mobile);
+    const i = group.findIndex(p => p.slug === page.slug);
+    const alternatives = brief.pages.filter(p => p.page === page.page && p.mobile !== page.mobile);
+    return { params:{ slug:page.slug },props:{page,previous:group[i-1],next:group[i+1],alternatives,date:brief.date,version} };
+  });
+  });
+}
+const { page, previous, next, alternatives, date, version } = Astro.props;
+const src = `/brief-assets/v${version}/${page.image}`;
+---
+<Base title={`${page.title} · 图片V${version}`} active="/brief/" wide indexable={false}>
+  <header class="page-heading"><p class="kicker">V{version} · {date} · {page.mobile ? '手机大字版' : '三栏总览'}</p><h1>{page.title}</h1>
+    <p class="source-note">图内日期、适用范围与待验证标记保留。图片较长，可纵向滚动或打开原图放大。</p>
+  </header>
+  <nav class="picture-nav" aria-label="图片阅读导航"><a href={`/brief/images/${version === 5 ? '' : `v${version}/`}?view=${page.mobile ? 'mobile' : 'boards'}`}>← 图片目录</a><a href={src} target="_blank" rel="noopener">打开原图</a><a href={src} download>保存PNG</a>{alternatives.map(p => <a href={`/brief/images/${p.slug}/`}>{p.mobile ? `手机${p.slug.endsWith('-a') ? 'A' : 'B'}` : '三栏总览'}</a>)}</nav>
+  <figure style={`max-width:${page.width}px`}><img src={src} width={page.width} height={page.height} alt={`${page.title}，${page.ids.length ? '含'+page.ids.join('、') : '研究正文'}；完整来源见复核记录。`} loading="eager" /></figure>
+  <nav class="picture-nav" aria-label="图片翻页">{previous && <a href={`/brief/images/${previous.slug}/`}>← 上一张</a>}{next && <a href={`/brief/images/${next.slug}/`}>下一张 →</a>}<a href={version === 5 ? '/reviews/2026-10-27-image-brief-v5-concise/' : version === 4 ? '/reviews/2026-10-27-image-brief-project-global/' : '/reviews/2026-10-26-image-brief-v3-review/'}>复核与证据入口</a>{page.ids.map(id => <a href={`/c/${id}/`}>{id}原档</a>)}</nav>
+</Base>
+<style>
+  .picture-nav { display:flex;flex-wrap:wrap;gap:12px 20px;margin:18px 0; }
+  .picture-nav a { padding:6px 0; }
+  figure { margin:0 auto;max-width:1680px; } figure img { display:block;width:100%;height:auto; }
+  h1 { overflow-wrap:anywhere; }
+</style>

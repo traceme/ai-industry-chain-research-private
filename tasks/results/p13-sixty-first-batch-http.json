@@ -1,0 +1,117 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/TLN/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "TLN实付息税与容量收入转让核验",
+        "26,281",
+        "实付所得税净额",
+        "2,800"
+      ],
+      "sha256": "f40cff877369c6675d474cabfaf3a0336a25ea0a25fdd84823087d43d902dacb"
+    },
+    {
+      "route": "/c/C52/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "TLN实付息税与容量收入转让"
+      ],
+      "sha256": "7c0c6c9f8058caabb563ba2eebab949438ee49aa6a4e37955410b7465ed1e480"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十一批：TLN实付息税与容量收入转让"
+      ],
+      "sha256": "26dc495a955cedca4fbb2c29e9762def6327d57450c8d8f3a72d31b9183c93bc"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "a42a0eb94d6941ab1540afbde4877a6d5d5f25715818b7ef9de6f04269f27645"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "TLN已转让约1,500",
+        "不新增T7触发判定"
+      ],
+      "sha256": "f39c6cb76bd4099665ca7cb3727fa964d461696bdf7b2845a27a020412104a99"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "e038b3bbfdc11253c333e38cedc7886b107cba7a515b8d398c6eaaef99828126"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十一批"
+      ],
+      "sha256": "6d7025260dfaea636ec85bbf6871db60d35d38492db9bec0952c6e066cd91f15"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/signals/2026-10-15-scan-a/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "TLN已转让约1,500"
+      ],
+      "sha256": "3b08b38e7b1522853100481adc5b9fbaeb269091e2f592237fd8528431eb71ac"
+    },
+    {
+      "route": "/signals/2026-10-15-scan-b/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "TLN已转让约1,500"
+      ],
+      "sha256": "d81b458d9bd454f60b76c803d6115e22cccd6e0a1824e6aec274306984afc048"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第六十一批：TLN现金归属复核"
+      ],
+      "sha256": "0fbc4932e4748e0bb5210b20d84b4783f685f1c45df476bb122c373925ea7588"
+    }
+  ]
+}

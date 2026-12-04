@@ -1,0 +1,81 @@
+{
+  "asOf": "2026-10-16",
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/ASML/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "ASML短债与租赁",
+        "3,861.8",
+        "8,679.6",
+        "-1,290.9"
+      ],
+      "sha256": "c926c5a0cf0f465e8a20cce47ecdac98e006f2154120abc26b80bebafeca1893"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十三批：ASML短债与现金分类"
+      ],
+      "sha256": "91910a611b1782f06e431c390b2b41ee8a7a4c22c0a63872389a751b1b88baaa"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "e9d78e24ef1aaa5df23a39bf264a754ecca6d14f9e5e31b3a5054af51bab39e6"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "6bc7597f9877dd305b1bc9f37446dcdbdf9dec676b70f25a1eca77c2f5353670"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "456127b4462ccc5931b5cda49f9e2fa1282ce1c8a03cd6c7a3a177827fa003b1"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第四十三批"
+      ],
+      "sha256": "8aea3aba035553517319a82a0000650758532b172925b34299e62e6286d45c36"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

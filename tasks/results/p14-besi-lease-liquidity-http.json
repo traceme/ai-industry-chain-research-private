@@ -1,0 +1,75 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T06:21:21.335139+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "be82dbe56f236bafd1c7560ca0d304f2b128a6853e737cc2c50bdec7d9285252"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "72d9e935054a025aa394e8ab7128648183185cca1053afd5be207804d795c7bc"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "d41605a237a94acb473e3090f81478daa9beb029bec6e02e465544f9f3d6ef8d"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "f81afcf32195634d2420135f243a596210172c885245972d51e282b47ed372d5"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "f183107a9dfb5d8df1a167fec1853e549ffc21f8dc6a0e9295fb3dbc67c86e9e"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9e6f177e36c7642a08ec4a58297f9bdadf287c9f3d04b7cad228e35630ed7791"
+    },
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b1fca68fca7e2d32656b2a28088426a74ef3948cdf8bee06836a453a4f6147df"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-normalized-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2bab56d5cf08e72391ea932f1c0aa3905283fe4a033cf141848b39855e6ea81a"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-hedge-cash-capital/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "c82a9e029269d73b4e0f9d64f75457fb268ca4dafed0348f4f467aa3db5bbbe3"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-lease-liquidity-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "db22290a6c1a89bcf212377ed2de1b9797b8180b7fca827ae1c01c08e6e62fd2"
+    }
+  ],
+  "tables": 4,
+  "numericCellsMatched": 31,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "actualTTMNewROUClaimed": false,
+  "actualMinimumCashClaimed": false,
+  "actualCurrentFairValueClaimed": false
+}

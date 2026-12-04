@@ -1,0 +1,905 @@
+
+> ai-industry-chain-research-site@0.1.0 build
+> astro build && python3 ../artifacts/brief-images-v5/source/package.py && node --experimental-strip-types scripts/copy-image-brief.mjs && pagefind --site dist && node --experimental-strip-types scripts/check-dist.mjs && node --experimental-strip-types --test tests/t4-pages.mjs tests/t9-pages.mjs tests/t10-pages.mjs tests/t11-pages.mjs tests/t12-pages.mjs tests/p5-pages.mjs tests/p11-pages.mjs tests/p14-pages.mjs tests/p16-pages.mjs tests/supply-relations-pages.mjs tests/image-brief-pages.mjs
+
+08:13:18 [types] Generated 14ms
+08:13:18 [build] output: "static"
+08:13:18 [build] mode: "static"
+08:13:18 [build] directory: site/dist/
+08:13:18 [build] Collecting build info...
+08:13:18 [build] ✓ Completed in 27ms.
+08:13:18 [build] Building static entrypoints...
+08:13:19 [vite] ✓ built in 705ms
+08:13:19 [vite] ✓ built in 17ms
+08:13:19 [build] Rearranging server assets...
+
+ generating static routes 
+08:13:23   ├─ /brief/images/v3/index.html (+23ms) 
+08:13:23   ├─ /brief/images/v4/index.html (+12ms) 
+08:13:23   ├─ /brief/images/01-v5-overview/index.html (+2ms) 
+08:13:23   ├─ /brief/images/01-v5-overview-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/01-v5-overview-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/02-v5-technology/index.html (+1ms) 
+08:13:23   ├─ /brief/images/02-v5-technology-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/02-v5-technology-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/03-v5-delivery/index.html (+2ms) 
+08:13:23   ├─ /brief/images/03-v5-delivery-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/03-v5-delivery-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/04-v5-clocks-profit/index.html (+1ms) 
+08:13:23   ├─ /brief/images/04-v5-clocks-profit-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/04-v5-clocks-profit-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/05-v5-migration/index.html (+1ms) 
+08:13:23   ├─ /brief/images/05-v5-migration-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/05-v5-migration-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/06-v5-childress/index.html (+1ms) 
+08:13:23   ├─ /brief/images/06-v5-childress-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/06-v5-childress-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/07-v5-products/index.html (+1ms) 
+08:13:23   ├─ /brief/images/07-v5-products-a/index.html (+2ms) 
+08:13:23   ├─ /brief/images/07-v5-products-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/08-v5-progress/index.html (+1ms) 
+08:13:23   ├─ /brief/images/08-v5-progress-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/08-v5-progress-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/09-v5-constraints-01/index.html (+1ms) 
+08:13:23   ├─ /brief/images/09-v5-constraints-01-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/09-v5-constraints-01-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/10-v5-constraints-02/index.html (+1ms) 
+08:13:23   ├─ /brief/images/10-v5-constraints-02-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/10-v5-constraints-02-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/11-v5-constraints-03/index.html (+1ms) 
+08:13:23   ├─ /brief/images/11-v5-constraints-03-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/11-v5-constraints-03-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/12-v5-constraints-04/index.html (+1ms) 
+08:13:23   ├─ /brief/images/12-v5-constraints-04-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/12-v5-constraints-04-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/13-v5-constraints-05/index.html (+1ms) 
+08:13:23   ├─ /brief/images/13-v5-constraints-05-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/13-v5-constraints-05-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/14-v5-constraints-06/index.html (+1ms) 
+08:13:23   ├─ /brief/images/14-v5-constraints-06-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/14-v5-constraints-06-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/15-v5-constraints-07/index.html (+1ms) 
+08:13:23   ├─ /brief/images/15-v5-constraints-07-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/15-v5-constraints-07-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/16-v5-constraints-08/index.html (+1ms) 
+08:13:23   ├─ /brief/images/16-v5-constraints-08-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/16-v5-constraints-08-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/17-v5-constraints-09/index.html (+1ms) 
+08:13:23   ├─ /brief/images/17-v5-constraints-09-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/17-v5-constraints-09-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/18-v5-constraints-10/index.html (+2ms) 
+08:13:23   ├─ /brief/images/18-v5-constraints-10-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/18-v5-constraints-10-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/19-v5-constraints-11/index.html (+1ms) 
+08:13:23   ├─ /brief/images/19-v5-constraints-11-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/19-v5-constraints-11-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/20-v5-constraints-12/index.html (+1ms) 
+08:13:23   ├─ /brief/images/20-v5-constraints-12-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/20-v5-constraints-12-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/21-v5-constraints-13/index.html (+1ms) 
+08:13:23   ├─ /brief/images/21-v5-constraints-13-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/21-v5-constraints-13-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/22-v5-constraints-14/index.html (+1ms) 
+08:13:23   ├─ /brief/images/22-v5-constraints-14-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/22-v5-constraints-14-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/01-argument-map/index.html (+0ms) 
+08:13:23   ├─ /brief/images/01-argument-map-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/01-argument-map-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/02-financing-and-rent/index.html (+0ms) 
+08:13:23   ├─ /brief/images/02-financing-and-rent-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/02-financing-and-rent-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/03-hidden-supply/index.html (+0ms) 
+08:13:23   ├─ /brief/images/03-hidden-supply-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/03-hidden-supply-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/04-optics-and-power/index.html (+0ms) 
+08:13:23   ├─ /brief/images/04-optics-and-power-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/04-optics-and-power-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/05-profit-and-cycle/index.html (+0ms) 
+08:13:23   ├─ /brief/images/05-profit-and-cycle-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/05-profit-and-cycle-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/06-competition-and-moat/index.html (+1ms) 
+08:13:23   ├─ /brief/images/06-competition-and-moat-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/06-competition-and-moat-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/07-demand-and-bubble-test/index.html (+2ms) 
+08:13:23   ├─ /brief/images/07-demand-and-bubble-test-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/07-demand-and-bubble-test-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/08-four-clocks/index.html (+0ms) 
+08:13:23   ├─ /brief/images/08-four-clocks-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/08-four-clocks-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/09-migration-tests/index.html (+0ms) 
+08:13:23   ├─ /brief/images/09-migration-tests-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/09-migration-tests-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/10-childress-window/index.html (+0ms) 
+08:13:23   ├─ /brief/images/10-childress-window-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/10-childress-window-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/11-product-evidence/index.html (+0ms) 
+08:13:23   ├─ /brief/images/11-product-evidence-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/11-product-evidence-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/12-next-evidence/index.html (+0ms) 
+08:13:23   ├─ /brief/images/12-next-evidence-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/12-next-evidence-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/13-constraints-01/index.html (+0ms) 
+08:13:23   ├─ /brief/images/13-constraints-01-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/13-constraints-01-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/14-constraints-02/index.html (+1ms) 
+08:13:23   ├─ /brief/images/14-constraints-02-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/14-constraints-02-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/15-constraints-03/index.html (+0ms) 
+08:13:23   ├─ /brief/images/15-constraints-03-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/15-constraints-03-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/16-constraints-04/index.html (+0ms) 
+08:13:23   ├─ /brief/images/16-constraints-04-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/16-constraints-04-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/17-constraints-05/index.html (+1ms) 
+08:13:23   ├─ /brief/images/17-constraints-05-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/17-constraints-05-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/18-constraints-06/index.html (+1ms) 
+08:13:23   ├─ /brief/images/18-constraints-06-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/18-constraints-06-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/19-constraints-07/index.html (+0ms) 
+08:13:23   ├─ /brief/images/19-constraints-07-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/19-constraints-07-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/20-constraints-08/index.html (+1ms) 
+08:13:23   ├─ /brief/images/20-constraints-08-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/20-constraints-08-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/21-constraints-09/index.html (+1ms) 
+08:13:23   ├─ /brief/images/21-constraints-09-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/21-constraints-09-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/22-constraints-10/index.html (+1ms) 
+08:13:23   ├─ /brief/images/22-constraints-10-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/22-constraints-10-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/23-constraints-11/index.html (+1ms) 
+08:13:23   ├─ /brief/images/23-constraints-11-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/23-constraints-11-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/24-constraints-12/index.html (+1ms) 
+08:13:23   ├─ /brief/images/24-constraints-12-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/24-constraints-12-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/25-constraints-13/index.html (+0ms) 
+08:13:23   ├─ /brief/images/25-constraints-13-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/25-constraints-13-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/26-constraints-14/index.html (+0ms) 
+08:13:23   ├─ /brief/images/26-constraints-14-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/26-constraints-14-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/01-panorama/index.html (+0ms) 
+08:13:23   ├─ /brief/images/01-panorama-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/01-panorama-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/02-compute-manufacturing/index.html (+1ms) 
+08:13:23   ├─ /brief/images/02-compute-manufacturing-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/02-compute-manufacturing-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/03-network-delivery/index.html (+1ms) 
+08:13:23   ├─ /brief/images/03-network-delivery-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/03-network-delivery-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/04-clocks-scenarios/index.html (+0ms) 
+08:13:23   ├─ /brief/images/04-clocks-scenarios-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/04-clocks-scenarios-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/05-conditional-migration/index.html (+0ms) 
+08:13:23   ├─ /brief/images/05-conditional-migration-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/05-conditional-migration-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/06-childress-baseline/index.html (+0ms) 
+08:13:23   ├─ /brief/images/06-childress-baseline-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/06-childress-baseline-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/07-new-research/index.html (+1ms) 
+08:13:23   ├─ /brief/images/07-new-research-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/07-new-research-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/08-progress-next/index.html (+1ms) 
+08:13:23   ├─ /brief/images/08-progress-next-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/08-progress-next-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/09-supply-dependencies/index.html (+0ms) 
+08:13:23   ├─ /brief/images/09-supply-dependencies-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/09-supply-dependencies-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/10-cash-and-substitution/index.html (+0ms) 
+08:13:23   ├─ /brief/images/10-cash-and-substitution-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/10-cash-and-substitution-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/11-constraints-01/index.html (+1ms) 
+08:13:23   ├─ /brief/images/11-constraints-01-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/11-constraints-01-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/12-constraints-02/index.html (+1ms) 
+08:13:23   ├─ /brief/images/12-constraints-02-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/12-constraints-02-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/13-constraints-03/index.html (+1ms) 
+08:13:23   ├─ /brief/images/13-constraints-03-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/13-constraints-03-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/14-constraints-04/index.html (+1ms) 
+08:13:23   ├─ /brief/images/14-constraints-04-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/14-constraints-04-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/15-constraints-05/index.html (+1ms) 
+08:13:23   ├─ /brief/images/15-constraints-05-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/15-constraints-05-b/index.html (+1ms) 
+08:13:23   ├─ /brief/images/16-constraints-06/index.html (+0ms) 
+08:13:23   ├─ /brief/images/16-constraints-06-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/16-constraints-06-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/17-constraints-07/index.html (+1ms) 
+08:13:23   ├─ /brief/images/17-constraints-07-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/17-constraints-07-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/18-constraints-08/index.html (+0ms) 
+08:13:23   ├─ /brief/images/18-constraints-08-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/18-constraints-08-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/19-constraints-09/index.html (+1ms) 
+08:13:23   ├─ /brief/images/19-constraints-09-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/19-constraints-09-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/20-constraints-10/index.html (+0ms) 
+08:13:23   ├─ /brief/images/20-constraints-10-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/20-constraints-10-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/21-constraints-11/index.html (+0ms) 
+08:13:23   ├─ /brief/images/21-constraints-11-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/21-constraints-11-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/22-constraints-12/index.html (+0ms) 
+08:13:23   ├─ /brief/images/22-constraints-12-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/22-constraints-12-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/23-constraints-13/index.html (+0ms) 
+08:13:23   ├─ /brief/images/23-constraints-13-a/index.html (+0ms) 
+08:13:23   ├─ /brief/images/23-constraints-13-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/24-constraints-14/index.html (+0ms) 
+08:13:23   ├─ /brief/images/24-constraints-14-a/index.html (+1ms) 
+08:13:23   ├─ /brief/images/24-constraints-14-b/index.html (+0ms) 
+08:13:23   ├─ /brief/images/index.html (+4ms) 
+08:13:23   ├─ /brief/slides/index.html (+760ms) 
+08:13:24   ├─ /brief/index.html (+691ms) 
+08:13:25   ├─ /c/C01/index.html (+5ms) 
+08:13:25   ├─ /c/C02/index.html (+5ms) 
+08:13:25   ├─ /c/C03/index.html (+3ms) 
+08:13:25   ├─ /c/C04/index.html (+1ms) 
+08:13:25   ├─ /c/C05/index.html (+4ms) 
+08:13:25   ├─ /c/C06/index.html (+3ms) 
+08:13:25   ├─ /c/C07/index.html (+3ms) 
+08:13:25   ├─ /c/C08/index.html (+2ms) 
+08:13:25   ├─ /c/C09/index.html (+3ms) 
+08:13:25   ├─ /c/C10/index.html (+2ms) 
+08:13:25   ├─ /c/C83/index.html (+2ms) 
+08:13:25   ├─ /c/C84/index.html (+1ms) 
+08:13:25   ├─ /c/C11/index.html (+3ms) 
+08:13:25   ├─ /c/C12/index.html (+3ms) 
+08:13:25   ├─ /c/C13/index.html (+4ms) 
+08:13:25   ├─ /c/C14/index.html (+1ms) 
+08:13:25   ├─ /c/C15/index.html (+1ms) 
+08:13:25   ├─ /c/C16/index.html (+4ms) 
+08:13:25   ├─ /c/C17/index.html (+3ms) 
+08:13:25   ├─ /c/C18/index.html (+3ms) 
+08:13:25   ├─ /c/C19/index.html (+3ms) 
+08:13:25   ├─ /c/C20/index.html (+5ms) 
+08:13:25   ├─ /c/C21/index.html (+3ms) 
+08:13:25   ├─ /c/C22/index.html (+2ms) 
+08:13:25   ├─ /c/C23/index.html (+1ms) 
+08:13:25   ├─ /c/C24/index.html (+3ms) 
+08:13:25   ├─ /c/C25/index.html (+2ms) 
+08:13:25   ├─ /c/C26/index.html (+2ms) 
+08:13:25   ├─ /c/C27/index.html (+2ms) 
+08:13:25   ├─ /c/C28/index.html (+2ms) 
+08:13:25   ├─ /c/C29/index.html (+2ms) 
+08:13:25   ├─ /c/C82/index.html (+2ms) 
+08:13:25   ├─ /c/C30/index.html (+4ms) 
+08:13:25   ├─ /c/C31/index.html (+4ms) 
+08:13:25   ├─ /c/C32/index.html (+2ms) 
+08:13:25   ├─ /c/C33/index.html (+3ms) 
+08:13:25   ├─ /c/C34/index.html (+2ms) 
+08:13:25   ├─ /c/C35/index.html (+3ms) 
+08:13:25   ├─ /c/C36/index.html (+2ms) 
+08:13:25   ├─ /c/C37/index.html (+2ms) 
+08:13:25   ├─ /c/C38/index.html (+3ms) 
+08:13:25   ├─ /c/C39/index.html (+3ms) 
+08:13:25   ├─ /c/C40/index.html (+3ms) 
+08:13:25   ├─ /c/C41/index.html (+1ms) 
+08:13:25   ├─ /c/C42/index.html (+1ms) 
+08:13:25   ├─ /c/C43/index.html (+2ms) 
+08:13:25   ├─ /c/C44/index.html (+2ms) 
+08:13:25   ├─ /c/C45/index.html (+3ms) 
+08:13:25   ├─ /c/C46/index.html (+2ms) 
+08:13:25   ├─ /c/C47/index.html (+1ms) 
+08:13:25   ├─ /c/C48/index.html (+4ms) 
+08:13:25   ├─ /c/C49/index.html (+5ms) 
+08:13:25   ├─ /c/C50/index.html (+2ms) 
+08:13:25   ├─ /c/C51/index.html (+2ms) 
+08:13:25   ├─ /c/C52/index.html (+6ms) 
+08:13:25   ├─ /c/C53/index.html (+2ms) 
+08:13:25   ├─ /c/C54/index.html (+2ms) 
+08:13:25   ├─ /c/C55/index.html (+2ms) 
+08:13:25   ├─ /c/C56/index.html (+2ms) 
+08:13:25   ├─ /c/C57/index.html (+3ms) 
+08:13:25   ├─ /c/C58/index.html (+2ms) 
+08:13:25   ├─ /c/C59/index.html (+1ms) 
+08:13:25   ├─ /c/C60/index.html (+2ms) 
+08:13:25   ├─ /c/C61/index.html (+2ms) 
+08:13:25   ├─ /c/C62/index.html (+1ms) 
+08:13:25   ├─ /c/C63/index.html (+3ms) 
+08:13:25   ├─ /c/C64/index.html (+2ms) 
+08:13:25   ├─ /c/C65/index.html (+6ms) 
+08:13:25   ├─ /c/C66/index.html (+1ms) 
+08:13:25   ├─ /c/C67/index.html (+1ms) 
+08:13:25   ├─ /c/C68/index.html (+3ms) 
+08:13:25   ├─ /c/C69/index.html (+2ms) 
+08:13:25   ├─ /c/C70/index.html (+1ms) 
+08:13:25   ├─ /c/C71/index.html (+1ms) 
+08:13:25   ├─ /c/C72/index.html (+1ms) 
+08:13:25   ├─ /c/C73/index.html (+1ms) 
+08:13:25   ├─ /c/C74/index.html (+1ms) 
+08:13:25   ├─ /c/C75/index.html (+1ms) 
+08:13:25   ├─ /c/C76/index.html (+1ms) 
+08:13:25   ├─ /c/C77/index.html (+2ms) 
+08:13:25   ├─ /c/C78/index.html (+1ms) 
+08:13:25   ├─ /c/C79/index.html (+1ms) 
+08:13:25   ├─ /c/C80/index.html (+1ms) 
+08:13:25   ├─ /c/C81/index.html (+1ms) 
+08:13:25   ├─ /companies/2330-TW/index.html (+3ms) 
+08:13:25   ├─ /companies/267260-KS/index.html (+2ms) 
+08:13:25   ├─ /companies/298040-KS/index.html (+2ms) 
+08:13:25   ├─ /companies/3443-TW/index.html (+2ms) 
+08:13:25   ├─ /companies/3661-TW/index.html (+2ms) 
+08:13:25   ├─ /companies/600089-SS/index.html (+2ms) 
+08:13:25   ├─ /companies/6146-T/index.html (+2ms) 
+08:13:25   ├─ /companies/6920-T/index.html (+2ms) 
+08:13:25   ├─ /companies/APLD/index.html (+2ms) 
+08:13:25   ├─ /companies/ASML/index.html (+2ms) 
+08:13:25   ├─ /companies/AVGO/index.html (+2ms) 
+08:13:25   ├─ /companies/BESI-AS/index.html (+2ms) 
+08:13:25   ├─ /companies/CAMT/index.html (+2ms) 
+08:13:25   ├─ /companies/CDNS/index.html (+2ms) 
+08:13:25   ├─ /companies/CEG/index.html (+2ms) 
+08:13:25   ├─ /companies/MRVL/index.html (+2ms) 
+08:13:25   ├─ /companies/NRG/index.html (+2ms) 
+08:13:25   ├─ /companies/ONTO/index.html (+2ms) 
+08:13:25   ├─ /companies/SNPS/index.html (+2ms) 
+08:13:25   ├─ /companies/TLN/index.html (+2ms) 
+08:13:25   ├─ /companies/VST/index.html (+2ms) 
+08:13:25   ├─ /companies/WULF/index.html (+2ms) 
+08:13:25   ├─ /framework/index.html (+681ms) 
+08:13:26   ├─ /ledger/index.html (+693ms) 
+08:13:27   ├─ /map/01-算力芯片/index.html (+1ms) 
+08:13:27   ├─ /map/02-存储/index.html (+1ms) 
+08:13:27   ├─ /map/03-先进制程与封装/index.html (+1ms) 
+08:13:27   ├─ /map/04-半导体设备与材料/index.html (+3ms) 
+08:13:27   ├─ /map/05-互联与网络/index.html (+1ms) 
+08:13:27   ├─ /map/06-服务器与整机/index.html (+1ms) 
+08:13:27   ├─ /map/07-电力/index.html (+1ms) 
+08:13:27   ├─ /map/08-散热与数据中心基础设施/index.html (+1ms) 
+08:13:27   ├─ /map/09-数据中心建设与运营/index.html (+1ms) 
+08:13:27   ├─ /map/10-EDA与IP/index.html (+1ms) 
+08:13:27   ├─ /map/11-模型与应用-需求侧指标/index.html (+1ms) 
+08:13:27   ├─ /map/12-中国国产替代链/index.html (+1ms) 
+08:13:27   ├─ /map/13-具身智能延伸链/index.html (+1ms) 
+08:13:27   ├─ /map/14-AI运行软件/index.html (+1ms) 
+08:13:27   ├─ /map/15-数据层/index.html (+1ms) 
+08:13:27   ├─ /map/16-端侧AI/index.html (+1ms) 
+08:13:27   ├─ /map/17-资金合同与交付/index.html (+1ms) 
+08:13:27   ├─ /migration/index.html (+0ms) (file not created, response body was empty)
+08:13:27   ├─ /panel/index.html (+735ms) 
+08:13:27   ├─ /progress/index.html (+700ms) 
+08:13:28   ├─ /purity/index.html (+0ms) (file not created, response body was empty)
+08:13:28   ├─ /reviews/_candidates/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-09-candidate-compute-delivery/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-09-candidate-demand-funding/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-09-candidate-inference-datapath/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-09-candidate-MFC/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-09-candidate-regional-power/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-09-phase1/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-09-phase2/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-candidate-cpo-coupling-equipment/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-candidate-hollow-core-fiber/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-candidate-tia-driver/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-free-source-memory/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-free-source-optics/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-free-source-pcb-eda/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-free-source-power-cpu/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-10-goal-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-panorama-audit/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-10-phase4/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-10-semiconstocks-candidates/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-15-next-phase-review/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-16-p13-acceptance-gaps/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-16-recheck-aixtron-preliminary/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-18-besi-reinvestment-valuation/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-18-cdns-capital-cash/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-18-cdns-reinvestment-valuation/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-18-disclosure-checkpoints/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-18-priority-reinvestment-valuation/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-besi-hedge-cash-capital/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-besi-lease-liquidity-budget/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-besi-normalized-budget/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-besi-rd-cash/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-besi-tax-duration/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-cdns-lease-tax-capital/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-cdns-liquidity-budget/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-cdns-normalized-maintenance/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-disco-cash-budget/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-disco-liquidity-budget/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-expanded-reinvestment-valuation/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-four-capital-market/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-guc-capital-market/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-guc-liquidity-budget/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-guc-normalized-funding/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-lasertec-awards-bonus-capital/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-lasertec-exercise-share-pairing/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-lasertec-liquidity-budget/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-lasertec-maintenance-capital/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-manufacturing-working-capital/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-p15-brief-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-power-asset-cash/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-priority-cash-equity-audit/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-project-delivery-cash/index.html (+2ms) 
+08:13:28   ├─ /reviews/2026-10-19-snps-normalization/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-19-supplier-capital-valuation/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-20-p16-slide-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-21-audit-source-link-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-21-coverage-rotation-science-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-21-project-status-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-21-weekly-evidence-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-22-front-end-process-control/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-22-ultrapure-filtration/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-axti-inp-moat-valuation/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-besi-q3-formal-followup/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-bloom-energy-onsite-power-moat-valuation/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-current-dossier-audit/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-disco-besi-disclosure-check/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-himension-holdings-bottleneck-map/index.html (+4ms) 
+08:13:28   ├─ /reviews/2026-10-23-market-context-fix/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-priority-execution-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-priority-research-followthrough/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-project-review-and-next-actions/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-spm-filtration-product-card/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-top-three-bottlenecks-steelman/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-23-yieldstar1390-product-card/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-24-c32-c37-stage-evidence-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-24-earnings-childress-evidence-followup/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-24-eight-dossier-revisions/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-24-ercot-event-identity-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-24-priority-execution-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-24-product-qualification-economics-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-24-scan-source-findings/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-25-childress-acceptance-contract-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-26-caspa-insights-integration/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-26-image-brief-v3-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-26-image-brief-v4-review/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-27-image-brief-project-global/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-10-27-image-brief-v5-concise/index.html (+1ms) 
+08:13:28   ├─ /reviews/2026-11-02-bottleneck-verdict/index.html (+1ms) 
+08:13:28   ├─ /reviews/index.html (+685ms) 
+08:13:29   ├─ /rotation/index.html (+692ms) 
+08:13:29   ├─ /search/index.html (+1ms) 
+08:13:29   ├─ /signals/2026-10-09-scan-a/index.html (+2ms) 
+08:13:29   ├─ /signals/2026-10-09-scan-b/index.html (+1ms) 
+08:13:29   ├─ /signals/2026-10-09-seed-zhihu-consensus/index.html (+1ms) 
+08:13:29   ├─ /signals/2026-10-15-scan-a/index.html (+5ms) 
+08:13:29   ├─ /signals/2026-10-15-scan-b/index.html (+2ms) 
+08:13:29   ├─ /signals/2026-10-21-scan-a/index.html (+2ms) 
+08:13:29   ├─ /signals/2026-10-21-scan-b/index.html (+1ms) 
+08:13:29   ├─ /signals/2026-10-22-mh02-childress-baseline/index.html (+1ms) 
+08:13:29   ├─ /signals/2026-10-23-mh02-childress-followup/index.html (+1ms) 
+08:13:29   ├─ /signals/2026-10-23-scan-a/index.html (+2ms) 
+08:13:29   ├─ /signals/2026-10-23-scan-b/index.html (+1ms) 
+08:13:29   ├─ /signals/2026-10-24-scan-a/index.html (+4ms) 
+08:13:29   ├─ /signals/2026-10-24-scan-b/index.html (+1ms) 
+08:13:29   ├─ /signals/_delivery-ledger/index.html (+4ms) 
+08:13:29   ├─ /signals/_evidence-series/index.html (+10ms) 
+08:13:29   ├─ /signals/_focus-cards/index.html (+1ms) 
+08:13:29   ├─ /signals/_funding-quality/index.html (+7ms) 
+08:13:29   ├─ /signals/_liquidity/index.html (+1ms) 
+08:13:29   ├─ /signals/_migration-hypotheses/index.html (+1ms) 
+08:13:29   ├─ /signals/_monthly-revenue/index.html (+1ms) 
+08:13:29   ├─ /signals/_regional-power/index.html (+3ms) 
+08:13:29   ├─ /signals/_scan-list/index.html (+13ms) 
+08:13:29   ├─ /signals/_supply-dependencies/index.html (+1ms) 
+08:13:29   ├─ /signals/_valuation-readiness/index.html (+2ms) 
+08:13:29   ├─ /signals/_weekly-status/index.html (+1ms) 
+08:13:29   ├─ /targets/index.html (+962ms) 
+08:13:30   ├─ /timeline/index.html (+682ms) 
+08:13:31   ├─ /index.html (+1.01s) 
+08:13:32 ✓ Completed in 12.97s.
+
+08:13:32 [build] ✓ Completed in 13.73s.
+08:13:32 [build] 466 page(s) built in 13.84s
+08:13:32 [build] Complete!
+[
+  {
+    "path": "ai-industry-brief-v5.zip",
+    "images": 22,
+    "bytes": 17536812,
+    "sha256": "0f1b13ed537a01f24293a84929b9c83c57dc6daf0d821c6cd142710ba8323888",
+    "crc": "passed",
+    "allMembersEqualSources": true,
+    "galleryLinks": "passed"
+  },
+  {
+    "path": "ai-industry-brief-v5-mobile.zip",
+    "images": 44,
+    "bytes": 25121054,
+    "sha256": "ae005049cae1a3fa59babd58f5b7ffe762fe21b8794fb5ed0deb19d5bc4b5c57",
+    "crc": "passed",
+    "allMembersEqualSources": true,
+    "galleryLinks": "passed"
+  }
+]
+图片V3：72张PNG与两份离线包已核验并发布。
+图片V4：78张PNG与两份离线包已核验并发布。
+图片V5：66张PNG与两份离线包已核验并发布。
+
+Running Pagefind v1.5.2 (Extended)
+Running from: "site"
+Source:       "dist"
+Output:       "dist/pagefind"
+
+[Walking source directory]
+Found 466 files matching **/*.{html}
+
+[Parsing files]
+Found a data-pagefind-body element on the site.
+↳ Ignoring pages without this tag.
+
+[Reading languages]
+Discovered 1 language: zh-cn
+
+[Building search indexes]
+Total: 
+  Indexed 1 language
+  Indexed 249 pages
+  Indexed 21574 words
+  Indexed 0 filters
+  Indexed 0 sorts
+Note: Pagefind doesn't support stemming for the language zh-cn. 
+Search will still work, but will not match across root words.
+Note: Pagefind doesn't support stemming for the language zh-cn. 
+Search will still work, but will not match across root words.
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  Pagefind found references to the Default UI (pagefind-ui.js)           │
+│  on your site. The Default UI is supported and will continue            │
+│  to work.                                                               │
+│                                                                         │
+│  As of 1.5.0, if you are setting up a new integration, use the          │
+│  Component UI instead. It includes a search modal, better               │
+│  accessibility and customization: https://pagefind.app/docs/search-ui/  │
+└─────────────────────────────────────────────────────────────────────────┘
+
+Finished in 1.743 seconds
+check-dist：页面 466/466；禁词 0；内部术语 0；当前 22/22；逐字来源 10/10；链接 {"anchors":255,"segments":18,"companies":166}；导航/术语/风险 通过。
+TAP version 13
+# Subtest: 图片目录和66个阅读页均含正确图片、尺寸、下载与配对入口
+ok 1 - 图片目录和66个阅读页均含正确图片、尺寸、下载与配对入口
+  ---
+  duration_ms: 165.3095
+  type: 'test'
+  ...
+# Subtest: 两份ZIP与核验包逐字节一致，首页及汇报页提供新版入口
+ok 2 - 两份ZIP与核验包逐字节一致，首页及汇报页提供新版入口
+  ---
+  duration_ms: 144.976667
+  type: 'test'
+  ...
+# Subtest: V3/V4归档目录、原阅读页与图片保留
+ok 3 - V3/V4归档目录、原阅读页与图片保留
+  ---
+  duration_ms: 115.803209
+  type: 'test'
+  ...
+# Subtest: P11：三个入口与新增框架页存在，原有编号不因光链重复
+ok 4 - P11：三个入口与新增框架页存在，原有编号不因光链重复
+  ---
+  duration_ms: 557.222459
+  type: 'test'
+  ...
+# Subtest: P11：实际构建脚本恢复主题、搜索和市场，未知主题安全退回
+ok 5 - P11：实际构建脚本恢复主题、搜索和市场，未知主题安全退回
+  ---
+  duration_ms: 1484.854667
+  type: 'test'
+  ...
+# Subtest: P14：进度页同时显示当前清单计数与明确标识的历史快照
+ok 6 - P14：进度页同时显示当前清单计数与明确标识的历史快照
+  ---
+  duration_ms: 53.262416
+  type: 'test'
+  ...
+# Subtest: P14：首页、汇报观察清单、进度和标的共用相同状态与真实链接
+ok 7 - P14：首页、汇报观察清单、进度和标的共用相同状态与真实链接
+  ---
+  duration_ms: 252.289625
+  type: 'test'
+  ...
+# Subtest: P14：新证据卡和现金核验页面可访问、保留边界说明
+ok 8 - P14：新证据卡和现金核验页面可访问、保留边界说明
+  ---
+  duration_ms: 1.361083
+  type: 'test'
+  ...
+# Subtest: P16页面：2027研究在前，原全景及全部卡点完整，无需脚本也可顺序阅读
+ok 9 - P16页面：2027研究在前，原全景及全部卡点完整，无需脚本也可顺序阅读
+  ---
+  duration_ms: 30.320084
+  type: 'test'
+  ...
+# Subtest: P16页面：每个卡点机制、公司与阶段精确来自现有Markdown
+ok 10 - P16页面：每个卡点机制、公司与阶段精确来自现有Markdown
+  ---
+  duration_ms: 29.762375
+  type: 'test'
+  ...
+# Subtest: P16页面：目录可搜索全部公司，原文/入口/脚本均存在
+ok 11 - P16页面：目录可搜索全部公司，原文/入口/脚本均存在
+  ---
+  duration_ms: 27.599167
+  type: 'test'
+  ...
+# Subtest: 2027专题页正文、来源及目录来自Markdown，原卡点目录数不变
+ok 12 - 2027专题页正文、来源及目录来自Markdown，原卡点目录数不变
+  ---
+  duration_ms: 10.419042
+  type: 'test'
+  ...
+# Subtest: P5 dist：实际脚本读取环节参数、旧矩阵视图与隐藏载体锚点
+ok 13 - P5 dist：实际脚本读取环节参数、旧矩阵视图与隐藏载体锚点
+  ---
+  duration_ms: 1272.197709
+  type: 'test'
+  ...
+# Subtest: P5 dist：风险块位置与三页术语行来自真实正文布局
+ok 14 - P5 dist：风险块位置与三页术语行来自真实正文布局
+  ---
+  duration_ms: 364.468375
+  type: 'test'
+  ...
+# Subtest: 所有卡点页只展示明确关联关系；无关系页不出现空面板
+ok 15 - 所有卡点页只展示明确关联关系；无关系页不出现空面板
+  ---
+  duration_ms: 339.332
+  type: 'test'
+  ...
+# Subtest: 首页、框架、轮动与账本可达，关系有可键盘展开的证据和有效卡点链接
+ok 16 - 首页、框架、轮动与账本可达，关系有可键盘展开的证据和有效卡点链接
+  ---
+  duration_ms: 15.697833
+  type: 'test'
+  ...
+# P2 pages passed: default 138 / total 290; company routes 22.
+# Subtest: tests/t10-pages.mjs
+ok 7 - tests/t10-pages.mjs
+  ---
+  duration_ms: 196.534625
+  type: 'test'
+  ...
+# Subtest: P3 五卡：成员、计数、颜色、研究触发和下一站与视图一致
+ok 18 - P3 五卡：成员、计数、颜色、研究触发和下一站与视图一致
+  ---
+  duration_ms: 1.861416
+  type: 'test'
+  ...
+# Subtest: P3 当前标签总数等于共识顶加确认中，不再混同产业汇报事实
+ok 19 - P3 当前标签总数等于共识顶加确认中，不再混同产业汇报事实
+  ---
+  duration_ms: 26.1745
+  type: 'test'
+  ...
+# Subtest: P3 候选：账本全部行加 C 级附录、无代码、评估链接和脚注
+ok 20 - P3 候选：账本全部行加 C 级附录、无代码、评估链接和脚注
+  ---
+  duration_ms: 1.428167
+  type: 'test'
+  ...
+# Subtest: P3 层级矩阵：六行位置句、三组条目、回溯起点与迁移原文
+ok 21 - P3 层级矩阵：六行位置句、三组条目、回溯起点与迁移原文
+  ---
+  duration_ms: 18.315709
+  type: 'test'
+  ...
+# Subtest: P3 缓解时间轴：档案行数和 2026Q4—2032Q4 季度轴
+ok 22 - P3 缓解时间轴：档案行数和 2026Q4—2032Q4 季度轴
+  ---
+  duration_ms: 0.643417
+  type: 'test'
+  ...
+# Subtest: P3 文案禁词与迁移路由
+ok 23 - P3 文案禁词与迁移路由
+  ---
+  duration_ms: 1.367125
+  type: 'test'
+  ...
+# Subtest: P4 dist：变化流默认至多 10 条，其余可展开且没有丢记录
+ok 24 - P4 dist：变化流默认至多 10 条，其余可展开且没有丢记录
+  ---
+  duration_ms: 180.095542
+  type: 'test'
+  ...
+# Subtest: P4 dist：五类预测与实际同列、空节点提示、原文条件及质量冲突数
+ok 25 - P4 dist：五类预测与实际同列、空节点提示、原文条件及质量冲突数
+  ---
+  duration_ms: 32.5305
+  type: 'test'
+  ...
+# Subtest: P4 dist：两页风险块五句与设计展示措辞一致；术语来自知识库
+ok 26 - P4 dist：两页风险块五句与设计展示措辞一致；术语来自知识库
+  ---
+  duration_ms: 119.620542
+  type: 'test'
+  ...
+# Subtest: P4 dist：新标记只在有效上次访问之后显示，受限存储不阻断；静态过期提示可更新
+ok 27 - P4 dist：新标记只在有效上次访问之后显示，受限存储不阻断；静态过期提示可更新
+  ---
+  duration_ms: 31.552709
+  type: 'test'
+  ...
+# Subtest: P4 dist：页面无交易指令词、价格表现徽章或确信用词
+ok 28 - P4 dist：页面无交易指令词、价格表现徽章或确信用词
+  ---
+  duration_ms: 58.491084
+  type: 'test'
+  ...
+# Subtest: P15 dist：汇报标题、覆盖统计与导航吻合真实知识库
+ok 29 - P15 dist：汇报标题、覆盖统计与导航吻合真实知识库
+  ---
+  duration_ms: 43.428042
+  type: 'test'
+  ...
+# Subtest: P15 dist：十节正文逐字保留、目录锚点完整且唯一
+ok 30 - P15 dist：十节正文逐字保留、目录锚点完整且唯一
+  ---
+  duration_ms: 25.838417
+  type: 'test'
+  ...
+# Subtest: P15 dist：全景全部17层，数量与地图链接来自对应原文
+ok 31 - P15 dist：全景全部17层，数量与地图链接来自对应原文
+  ---
+  duration_ms: 5.02125
+  type: 'test'
+  ...
+# Subtest: P15 dist：84项附录逐一可追溯，未建档不伪造档案或已核事实
+ok 32 - P15 dist：84项附录逐一可追溯，未建档不伪造档案或已核事实
+  ---
+  duration_ms: 39.228583
+  type: 'test'
+  ...
+# Subtest: P15 dist：来源有日期/性质/限度，时间线与条件迁移保留反证
+ok 33 - P15 dist：来源有日期/性质/限度，时间线与条件迁移保留反证
+  ---
+  duration_ms: 3.981625
+  type: 'test'
+  ...
+# Subtest: P15 dist：所有正文表格有字段标签与表头语义，页面保留打印布局
+ok 34 - P15 dist：所有正文表格有字段标签与表头语义，页面保留打印布局
+  ---
+  duration_ms: 19.242875
+  type: 'test'
+  ...
+# Subtest: P15 dist：打印按钮实际调用，打印展开附录并恢复原状态
+ok 35 - P15 dist：打印按钮实际调用，打印展开附录并恢复原状态
+  ---
+  duration_ms: 3.151792
+  type: 'test'
+  ...
+# Subtest: P15 dist：手机目录折叠，切换桌面宽度时重新展开
+ok 36 - P15 dist：手机目录折叠，切换桌面宽度时重新展开
+  ---
+  duration_ms: 2.545125
+  type: 'test'
+  ...
+# Subtest: T5 dist：演化页和档案截至线使用对应季度网格列
+ok 37 - T5 dist：演化页和档案截至线使用对应季度网格列
+  ---
+  duration_ms: 199.195375
+  type: 'test'
+  ...
+# Subtest: T5 dist：演化 KPI、三栏标题、44 季度与全部登记演化行、双端导航
+ok 38 - T5 dist：演化 KPI、三栏标题、44 季度与全部登记演化行、双端导航
+  ---
+  duration_ms: 13.81575
+  type: 'test'
+  ...
+# Subtest: T5 dist：三栏卡片吻合规则，长期停留单列，登记附录不混入卡片
+ok 39 - T5 dist：三栏卡片吻合规则，长期停留单列，登记附录不混入卡片
+  ---
+  duration_ms: 8.392333
+  type: 'test'
+  ...
+# Subtest: T5 dist：全部档案小图与四字段，缺历程提示跟随数据
+ok 40 - T5 dist：全部档案小图与四字段，缺历程提示跟随数据
+  ---
+  duration_ms: 124.821958
+  type: 'test'
+  ...
+# Subtest: T5 dist：实际演化筛选脚本组合层级/级别/阶段/两开关，空态与重置
+ok 41 - T5 dist：实际演化筛选脚本组合层级/级别/阶段/两开关，空态与重置
+  ---
+  duration_ms: 5.2885
+  type: 'test'
+  ...
+# Subtest: P1 dist：七格、17 层与全部档案直链，旧首页演化条移除
+ok 42 - P1 dist：七格、17 层与全部档案直链，旧首页演化条移除
+  ---
+  duration_ms: 48.399417
+  type: 'test'
+  ...
+# Subtest: T4 dist：台账新列、筛选器、状态与准入标记对应数据
+ok 43 - T4 dist：台账新列、筛选器、状态与准入标记对应数据
+  ---
+  duration_ms: 10.700084
+  type: 'test'
+  ...
+# Subtest: T4 dist：所有档案三徽章；节点仅在有记录时展示，顺序与状态准确
+ok 44 - T4 dist：所有档案三徽章；节点仅在有记录时展示，顺序与状态准确
+  ---
+  duration_ms: 133.579917
+  type: 'test'
+  ...
+# Subtest: T4 dist：实际台账脚本组合新筛选、搜索、重置与排序
+ok 45 - T4 dist：实际台账脚本组合新筛选、搜索、重置与排序
+  ---
+  duration_ms: 9.590084
+  type: 'test'
+  ...
+# Subtest: T4 dist：面板十卡、状态分布、未知、阶段候选与原文链接
+ok 46 - T4 dist：面板十卡、状态分布、未知、阶段候选与原文链接
+  ---
+  duration_ms: 50.028333
+  type: 'test'
+  ...
+# Subtest: T4 dist：研究质量、被否定假说、独立账本入口与信号流
+ok 47 - T4 dist：研究质量、被否定假说、独立账本入口与信号流
+  ---
+  duration_ms: 40.858084
+  type: 'test'
+  ...
+# Subtest: T4 dist：桌面面板导航、移动五项与 viewport 在五类变更页齐全
+ok 48 - T4 dist：桌面面板导航、移动五项与 viewport 在五类变更页齐全
+  ---
+  duration_ms: 140.881833
+  type: 'test'
+  ...
+# Subtest: Phase 4 dist：C65 评级、阶段原文和三维徽章与当前档案一致
+ok 49 - Phase 4 dist：C65 评级、阶段原文和三维徽章与当前档案一致
+  ---
+  duration_ms: 12.700042
+  type: 'test'
+  ...
+# Subtest: Phase 4 dist：新账本存在，折叠保留全部正文、表格、唯一目录锚点
+ok 50 - Phase 4 dist：新账本存在，折叠保留全部正文、表格、唯一目录锚点
+  ---
+  duration_ms: 279.2665
+  type: 'test'
+  ...
+# Subtest: Phase 4 dist：账本目录与深链接自动展开目标节，非法锚点不报错
+ok 51 - Phase 4 dist：账本目录与深链接自动展开目标节，非法锚点不报错
+  ---
+  duration_ms: 6.468666
+  type: 'test'
+  ...
+# Subtest: P1：七格计数与代表代码完全来自构建数据
+ok 52 - P1：七格计数与代表代码完全来自构建数据
+  ---
+  duration_ms: 2.514584
+  type: 'test'
+  ...
+# Subtest: P1：17 层、全部唯一卡点，默认展开 = 当前紧张 + 接下来
+ok 53 - P1：17 层、全部唯一卡点，默认展开 = 当前紧张 + 接下来
+  ---
+  duration_ms: 2.819542
+  type: 'test'
+  ...
+# Subtest: P1：行字段、阶段、子行、代码纯度、登记标注及高亮吻合数据
+ok 54 - P1：行字段、阶段、子行、代码纯度、登记标注及高亮吻合数据
+  ---
+  duration_ms: 7.159083
+  type: 'test'
+  ...
+# Subtest: P1：横幅、变化流、KPI 三个日期及过期提示
+ok 55 - P1：横幅、变化流、KPI 三个日期及过期提示
+  ---
+  duration_ms: 6.788042
+  type: 'test'
+  ...
+# Subtest: P1：十条一句话逐字命中 Markdown，全部判断直接取视图数据
+ok 56 - P1：十条一句话逐字命中 Markdown，全部判断直接取视图数据
+  ---
+  duration_ms: 138.911167
+  type: 'test'
+  ...
+# Subtest: P1：下一站按起点排序前三，边界保留 BRIEF 原句且无禁词
+ok 57 - P1：下一站按起点排序前三，边界保留 BRIEF 原句且无禁词
+  ---
+  duration_ms: 4.066083
+  type: 'test'
+  ...
+1..57
+# tests 57
+# suites 0
+# pass 57
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 3401.30375

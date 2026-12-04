@@ -1,0 +1,219 @@
+Title: YieldStar 1390 – Metrology & inspection systems | ASML
+URL: https://www.asml.com/en/products/metrology-and-inspection-systems/yieldstar-1390
+Published: N/A
+Author: N/A
+Highlights:
+# YieldStar 1390
+
+The standalone optical metrology system offers increased throughput for post-etch process monitoring 
+
+#### Key features & benefits
+
+The YieldStar 1390 is the successor to the YieldStar 1385. It enables chipmakers to quickly and accurately measure in-device overlay with nanometer-level precision. 
+
+With post-etch metrology, chipmakers can monitor overlay directly on device structures, and they can do it faster than with scanning electron microscope solutions. This keeps costs down while improving overlay performance and chip yield and providing better insight into production process performance.
+
+The YieldStar 1390 offers increased throughput and accuracy thanks to a new higher-intensity light source. Additionally, advances in the system’s machine learning algorithm and signal processing extend its post-etch metrology applications to in-device tilt and critical dimension (CD).
+
+---
+
+Title: ASML 2025 Annual Report
+URL: https://www.asml.com/en/investors/annual-report/2025
+Published: N/A
+Author: N/A
+Highlights:
+## Product highlights
+
+Item 1
+
+### First full-specification TWINSCAN EXE:5200B system delivered to a customer 
+
+Item 3
+
+### TWINSCAN XT:260 system combines high throughput with imaging accuracy to support 3D integration 
+
+Item 4
+
+### YieldStar 1390 increases throughput, delivering cost-effective after-etch overlay control
+
+---
+
+Title: オーバーレイ計測、現像後ならやり直し可能｜エッチング後の値は露光補正に返す | SemiMap
+URL: https://semimap.ai/systems/overlay-remeasure-adi-vs-aei/
+Published: 2026-10-18T02:58:55.000Z
+Author: SemiMap編集部
+Highlights:
+オーバーレイ計測、現像後ならやり直し可能｜エッチング後の値は露光補正に返す | SemiMap
+
+# オーバーレイ計測、現像後ならやり直し可能｜エッチング後の値は露光補正に返す
+
+公開日 2026年10月18日・最終更新日 2026年10月27日
+
+露光した層で重ね合わせのずれが出たとき、先に決めるのは装置の会社ではなく、現像後とエッチング後のどちらで測り直すかだ。重ね合わせ誤差とは、上の層のパターンが下の層からどれだけずれたかを指す。現像後に測れば、その値でリワークの要否と露光機の補正を決められ、規格外のウェーハはレジストを除いて露光からやり直せる。エッチング後に素子の上で測った値は、目印の値との差として光学の値に足され、露光の補正に返る。
+
+しかし時点を決めても、会社は1つに絞れない。ASMLは製品ページで、YieldStar 380Gを現像後、375Fを露光後・エッチング前、1390をエッチング後の重ね合わせ計測装置としている。KLAはArcher 800を露光機の高次補正に向けた重ね合わせ計測装置と説明し、KLAの特許は重ね合わせを現像後に測る方法を書く。この2つから、この記事ではArcherも現像後の計測でYieldStarと競うと推定する。
+
+現像後の値は、そのウェーハのやり直しと露光機の補正に使える。エッチング後の値は、目印と素子の差として露光の補正に返る。Archerの位置は、この記事の推定だ。
+
+...
+
+現像後の計測（ADI、after-develop inspection）は、レジストのパターンと下の層の目印の位置を比べる。この時点では、ずれたパターンはまだレジストの中にしかない。レジストを除けばウェーハは露光の手前に戻り、リワークでもう一度露光できる。
+
+KLAの特許は、重ね合わせ誤差を現像の後にリソグラフィのセルの中で測り、その値でリワークが要るかと露光機の補正項を決める 1 と書く。同じ特許は、リワークが時間を食い、ダイの歩留まりを下げると指摘する。現像後の計測値は、やり直しの判断と、露光機へ返す補正値の両方に使われる。
+
+## 現像後の光学計測では、ASMLはYieldStarを挙げ、KLAのArcherも同じ用途とみられる
+
+ASMLのYieldStar 375Fは 2 、露光後・エッチング前の重ね合わせとフォーカスを回折光で測る。塗布現像装置に組み込む型と単体の型があり、1ロットで数千点を測れるとASMLは説明する。後継のYieldStar 380Gは 3 、現像後の重ね合わせとフォーカスを測り、ロットの処理時間を375Fより50%以上縮めたという。ASMLは、露光機が全ウェーハで測る位置データとYieldStarの値を組み合わせる計算計測で、重ね合わせの性能を10〜20%改善できるとする。
+
+...
+
+## エッチング後は、目印ではなく素子の上でずれを測る
+
+エッチング後の計測（AEI、after-etch inspection）では、素子のパターンそのものの上で重ね合わせを測る。ASMLのYieldStar 1390は 5 、エッチング後に素子の上の重ね合わせを光学で測り、走査電子顕微鏡より速いとASMLは説明する。同じ装置で、素子の上の傾きとCDも測れる。電子ビームでは、 2023年のSPIE論文を読んだ解説のとおり、エッチング後に高加速SEMで素子の上の重ね合わせを測る使い方が量産で広く採られている。AMATは2025年10月の発表で、電子ビーム計測装置のPROVision 1 0 6 が素子の上の重ね合わせを直接測れるとし、用途にEUVの層の重ね合わせを挙げた。電子ビームの装置が欠陥検査とどう違うかは、検査・計測装置の比較で整理した。
+
+エッチング後に測る値は、現像後の目印の値と素子の上の値の差を知るために使う。量産では、この差を光学の値に足して露光機へ返す補正が使われている。その組み方と、電子ビームが光学の値の基準になる理由も、同じ解説にまとめた。
+
+## 測る時点で、値をやり直しに使うか補正に使うかが決まる
+
+現像後の値は、KLAの特許が書くとおり、リワークの要否と露光機の補正項の両方に使われる。エッチング後には、ずれたパターンがすでに下の膜に写っているので、レジストを除いてやり直す使い方はできないとこの記事では見る。その時点の素子の上の値は、目印と素子の差を補う補正に回る。現像後にはASMLのYieldStar 380G・375Fが、エッチング後の素子の上にはASMLのYieldStar 1390と高加速の電子ビーム計測が使われる。
+
+---
+
+Title: YieldStar 1390 (ASML) specifications and contact information | Overlay metrology systems | SemiMap
+URL: https://semimap.ai/en/semiconductor-equipment/overlay-metrology/asml-yieldstar-1390/
+Published: N/A
+Author: N/A
+Highlights:
+YieldStar 1390 (ASML) specifications and contact information | Overlay metrology systems | SemiMap
+
+# YieldStar 1390
+
+Standalone optical metrology system that measures post-etch overlay directly on device structures
+
+Main application: Post-etch process monitoring
+
+Manufacturer
+
+ASML
+
+Equipment type
+
+Overlay metrology system
+
+Category
+
+Front-end equipment › Metrology equipment
+
+Date official materials were checked
+
+## Specifications
+
+These values are from the manufacturer's product page. For values that vary by configuration or options, please confirm with the manufacturer.
+
+Measurement method
+
+Standalone optical metrology
+
+Source ↗
+
+Measurement items
+
+In-device tilt and CD
+
+Source ↗
+
+Measurement target
+
+Overlay on device structures
+
+Source ↗
+
+Measurement accuracy
+
+Nanometer level (in-device overlay)
+
+Source ↗
+
+Light source
+
+New high-brightness light source
+
+Source ↗
+
+Measurement speed
+
+Faster than SEM method
+
+Source ↗
+
+...
+
+| Item | YieldStar 1390 ASML | YieldStar 1385 ASML | YieldStar 500 ASML | ATL100™ KLA |
+| --- | --- | --- | --- | --- |
+| Measurement method | Standalone optical metrology | Standalone optical wafer metrology | Diffraction method | Scatterometry-based overlay metrology |
+| Measurement items | In-device tilt and CD | Post-etch in-device overlay | Overlay and focus performance | — |
+| Measurement accuracy | Nanometer level (in-device overlay) | Nanometer level (in-device overlay) | Nanometer level | — |
+| Measurement target | Overlay on device structures | In-device patterns or small dedicated metrology targets within chip design | — | — |
+| Light source | New high-brightness light source | — | — | Tunable laser technology (resolution 1nm) |
+| Measurement speed | Faster than SEM method | Significantly faster than SEM method | — | — |
+
+---
+
+Title: YieldStar — Edgepedia
+URL: https://www.edgechat.ai/yieldstar
+Published: 2026-10-15T20:17:28.000Z
+Author: N/A
+Highlights:
+YieldStar is a family of diffraction-based optical metrology systems made by ASML that measures how accurately chip patterns are printed on a silicon wafer, principally the overlay (how well two layers of a chip are aligned) and focus (how sharp the printed image is). The name reflects its purpose: helping chipmakers increase yield, the proportion of functioning chips on a wafer. 1 Systems are usually integrated into the production line, or track, so metrology data can be fed back to the lithography system for real-time corrections to the manufacturing process. 1 
+
+| Key fact | Detail |
+| --- | --- |
+| Maker and type | ASML's optical metrology system, diffraction-based (scatterometry), integrated in the lithography cell 1 |
+| What it measures | Overlay, focus, and optical critical dimension (OCD), using an angle-resolved scatterometer 1 • 2 |
+| Measurement principle | Light diffracted from repeating grating targets; the asymmetry between +1 and −1 diffraction orders encodes the overlay between two layers 3 |
+| Installed base | More than 1,000 systems by the first half of 2024 4 |
+| Wavelength range | YieldStar 375F offers continuous wavelength selection between 425 and 885 nm 5 |
+| Process-control gain | ASML states its computational metrology option, combining TWINSCAN wafer mapping with YieldStar data, can improve overlay performance by 10–20% 5 |
+| Latest generations | YieldStar 550 (pre-etch, 60% productivity improvement) and YieldStar 1390 (post-etch, first shipped in 2025) 6 • 7 |
+
+...
+
+In overlay measurement, the target consists of two sets of gratings patterned in two different layers of the fabrication process with an intentional offset, called bias. When illuminated, the gratings form a diffraction pattern captured by the measurement sensor. The zero-order intensity is independent of the overlay between the gratings, while the +1 and −1 order intensities change asymmetrically depending on the overlay; this asymmetry is a function of overlay and is linear when overlay errors are small relative to the bias. 3 A full overlay target combines four gratings, two for the x direction and two for the y direction. 3
+
+...
+
+YieldStar targets post-exposure, pre-etch metrology for process monitoring and control as well as lithography system stability and matching. 5 Measurements are made at marked locations across the wafer on repeating patterns called metrology targets, and the data are analyzed by control software and fed back to the lithography system in real time so the process can be tuned for optimal yield. 1 The 375F can measure thousands of data points per lot, faster than previous solutions, with throughput matching ASML's fastest lithography systems. 5 
+
+A computational metrology option combines the high-density pre-exposure wafer mapping already carried out on every wafer by ASML's TWINSCAN lithography systems with YieldStar metrology data, producing dense focus and overlay maps for every production wafer without increasing metrology capacity; ASML states this wafer-level process control can improve overlay performance by 10–20%. 5 At an investor presentation in November 2024, ASML said the YieldStar platform enables an increase in sampling of 80% while cost effectiveness improves by 30–45% every four years, with demand driven by requirements above 2,000 measured points per wafer. 4 
+
+YieldStar is also used for after-etch metrology, inspecting actual device structures with more accuracy and higher measuring speeds than competing scanning electron microscope (SEM) solutions. 1 In this in-device mode, known as In-Device Metrology (IDM), it has enabled device overlay metrology targeting DRAM, 3D NAND, and logic applications. 10 A published example is Samsung's D1y DRAM node, for which the YieldStar 375 was evaluated and adopted in 2019; the paper credits the 375F's continuous wavelength source and dual-wavelength operation with the accuracy and robustness required as input to the overlay control loop.
+
+...
+
+The YieldStar 500 is a standalone system for pre-etch overlay and the first YieldStar to leverage the TWINSCAN stage technology, customized for metrology to improve wafer overhead and move time, with a new sensor design that increases optical transmission and reduces acquisition time. 13 The YieldStar 550, the latest generation as of 2026, improves accuracy further and, according to ASML CEO Christophe Fouquet, increases productivity by 60% and is ready for the 14 angstrom node in logic and 1d DRAM. 6 Early-access packages for the 550 were delivered for initial qualification on next-generation nodes, with phase 1 of the product scheduled for release in 2026. 14 
+
+On the post-etch side, the YieldStar 1385 is a standalone system for post-etch overlay measurement whose in-device capability allows very high sampling densities for advanced post-etch process control loops. 15 Its successor, the YieldStar 1390, was first shipped in 2025 with a higher-intensity light source for increased throughput and accuracy, and machine learning and signal-processing advances extending post-etch applications to in-device tilt and critical dimension. 7 • 14
+
+...
+
+ASML's process-control portfolio pairs YieldStar with its HMI e-beam inspection systems, which locate and analyze individual chip defects. E-beam achieves higher resolution than YieldStar, about 1 nanometer, but measures more slowly, so it is typically used after the pattern is etched onto the wafer. 1 The two approaches are complementary: diffraction examines how light reflects from the wafer, while e-beam observes how electrons scatter on contact with it. 1
+
+...
+
+1. Measuring accuracy – Lithography principles, ASML
+2. Sharma, S. (2019). Improve the IDM recipe creation flow by integrating and benchmarking a new solver. TU Eindhoven
+3. Overlay Metrology Performance of Dry Photoresist Towards High Accuracy (imec)
+4. ASML investor presentation exhibit, SEC EDGAR, November 14, 2024
+5. YieldStar 375F – Metrology & inspection systems, ASML
+6. Earnings call transcript: ASML Q3 2026, Investing.com
+7. YieldStar 1390 – Metrology & inspection systems, ASML
+8. The future of metrology is powered by algorithms, ASML Stories (2020)
+9. Know what you're printing: the story of YieldStar, ASML on Medium
+10. Advances in machine learning and signal processing enabling expansion of after-etch metrology applications, SPIE 13426 (2025)
+11. Optical overlay metrology study, Applied Optics 53(12) 2562
+12. YieldStar 380G – Metrology & inspection systems, ASML
+13. YieldStar 500 – Metrology & inspection systems, ASML
+14. ASML 2025 Annual Report, SEC EDGAR
+15. YieldStar 1385 – Metrology & inspection systems, ASML
+16. Metrology and Inspection, Chip Supply Chain
+17. ASML 2025 business summary presentation

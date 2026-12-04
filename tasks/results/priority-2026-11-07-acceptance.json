@@ -1,0 +1,457 @@
+{
+  "status": "passed",
+  "verifiedAt": "2026-11-07T09:03:10.214898+00:00",
+  "scope": "four ordered evidence tasks, targeted maintenance and exact historical document snapshots",
+  "industryGoalComplete": false,
+  "checks": [
+    {
+      "check": "tracked changes confined to declared scope",
+      "passed": true,
+      "evidence": [
+        "constraints/C11-leading-edge-foundry.md",
+        "constraints/C20-advanced-packaging-equipment.md",
+        "constraints/C52-power-availability-ipp.md",
+        "constraints/C65-power-ready-campuses.md",
+        "docs/DATABASE-PILOT.md",
+        "docs/NEXT-PHASE.md",
+        "docs/PHASE.md",
+        "docs/PROJECT-OVERVIEW.md",
+        "handoff.md",
+        "research_data/pilot.json",
+        "signals/_delivery-ledger.md",
+        "signals/_evidence-series.md",
+        "signals/_focus-cards.md",
+        "signals/_funding-quality.md",
+        "signals/_regional-power.md",
+        "signals/_weekly-status.md",
+        "site/tests/kb.test.mjs",
+        "tasks/test_research_increment.py"
+      ]
+    },
+    {
+      "check": "AGENTS, companies, prior protocols, scans, audits, P14 and historical images byte-identical",
+      "passed": true,
+      "evidence": {
+        "unchangedTrackedFiles": 3463,
+        "AGENTS": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0"
+      }
+    },
+    {
+      "check": "exact historical snapshot docs/PROJECT-OVERVIEW.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "exact historical snapshot docs/NEXT-PHASE.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "exact historical snapshot handoff.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "all 127 prior input hashes retained",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "constraints/C11-leading-edge-foundry.md stage/admission/valuation fields unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "constraints/C20-advanced-packaging-equipment.md stage/admission/valuation fields unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "constraints/C52-power-availability-ipp.md stage/admission/valuation fields unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "constraints/C65-power-ready-campuses.md stage/admission/valuation fields unchanged",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset amd-2025-silicon-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset amd-2026-packaging-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset tsmc-financial-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset tsmc-quarterly-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset amd-venice-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset iren-call-earningsapi-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset iren-call-fool-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset iren-submissions-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset iren-10q-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset ros-meeting-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset nogrr289-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset besi-q2-pdf-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "adopted asset besi-q4-pdf-20261107",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "all 18 fetch attempts retain response bytes and hash",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "all 3 supplementary files retain hashes",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "129 inputs, 13 new assets",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "database integrity and no input drift",
+      "passed": true,
+      "evidence": {
+        "integrity": "ok",
+        "foreignKeys": "ok",
+        "logicalSha256": "438518865dec0feda92453eb85f42748ebee38d0f08dfcf813cb0ccf6c6468de",
+        "counts": {
+          "indicators": 307,
+          "scan_runs": 3,
+          "scan_reviews": 921,
+          "reading_versions": 389,
+          "sources": 847,
+          "fetch_attempts": 734,
+          "protocols": 2,
+          "tranches": 8,
+          "audits": 26,
+          "source_assets": 75,
+          "observations": 72
+        },
+        "latestScan": "2026-11-04",
+        "latestStatuses": [
+          {
+            "status_raw": "有读数",
+            "count": 21
+          },
+          {
+            "status_raw": "本周未取",
+            "count": 37
+          },
+          {
+            "status_raw": "部分读数",
+            "count": 249
+          }
+        ],
+        "boundary": "数据库为派生查询层；扫描日不是观测日，来源链接数不是独立证据数，文本变化不是新实绩。"
+      }
+    },
+    {
+      "check": "as-of retains old 53; current 72; no future backfill",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "all previous observations preserve original content",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "frozen lower bound and exact total distinct",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "H2-H4 acceptance and all cash remain unknown",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "E1 original window and evidence cutoff retained",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "latest scan and all audited hashes retained",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "future H4 delivery is guidance only",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "work package does not assert industry closure or independent confirmation",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "cash bridge reconciles and T6 remains unknown",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "research-tests.log",
+      "passed": true,
+      "evidence": 32
+    },
+    {
+      "check": "site-tests.log",
+      "passed": true,
+      "evidence": 165
+    },
+    {
+      "check": "site-build.log",
+      "passed": true,
+      "evidence": 57
+    }
+  ],
+  "limitations": [
+    "Full transcript acquired from a third-party transcriber; original audio not verified; no independent customer confirmation",
+    "No NOGRR289 new postmeeting decision obtained; directory links checked without redownloading yesterday XLS files",
+    "Qualified output/net prices/project cash remain unknown",
+    "No PDF slide visual verification",
+    "No fresh browser layout/theme check; no UI code changed",
+    "Pre-existing output/ not modified or included"
+  ],
+  "publication": {
+    "base": "http://172.16.22.239:4322",
+    "verifiedAt": "2026-11-07T09:04:21.387915+00:00",
+    "checks": [
+      {
+        "route": "/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "0e38ed270cfa40c40403b0d76a841345434b57de6a0e0de365bbbe3dcd02bc42",
+        "contentAssertions": [
+          "2026-11-07",
+          "不恢复估值任务"
+        ]
+      },
+      {
+        "route": "/panel/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "a3946944c5351e2de7946d77ea091c804ac147cd107220fad666215443f70739",
+        "contentAssertions": [
+          "2026-11-07",
+          "2026-11-04"
+        ]
+      },
+      {
+        "route": "/progress/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "450a59d57f513de481a307aa093eecbc1f031bdca44e28b0460749f6141c3ef5",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/framework/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "f4058584c96d885746d6b6ae37ce6d1c9a4751233a43df20f8c8800f89c4f2fe",
+        "contentAssertions": [
+          "研究"
+        ]
+      },
+      {
+        "route": "/signals/_weekly-status/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "b3059cc4547bf005d747b975e62098e28e3184d4fcd99f01e8cf3d82f9f66508",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/signals/_focus-cards/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "d46c7db102def3cbc1adf8d6bf2cbd81eeb31f7552517168d5c0179e60455876",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/signals/_delivery-ledger/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "b610cbf0ef07a561f6d82a92f5be48946101258fe0e81b05960acb06d11f1808",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/signals/_funding-quality/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "821d3b6c03f45386dca81593750029f0e7e532ccd20dbc58bb797be8b17e6cdc",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/signals/_regional-power/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "98e32f33eaecc581a00daf99a27804d630cb9039cae57a3ce2f73a3442660133",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/signals/_evidence-series/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "63e3a3a7078ed7d914b64e023b7720952c7844f89d8fc24f3c2a99c298c25dd5",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/c/C11/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "59efbd4cf36f3724a151ee1e61ae88032311a343e94fb3bbde0fbda953da8101",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/c/C20/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "629723f6ee1d0da81acdfcd6119c706b464201a4d68c852f856ea2b9bd02213c",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/c/C52/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "2f2f90fb942263ee55af1c4611f46bd0720e77f978e3984b555b4a175b78dbcf",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/c/C65/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "7709521816d22c2dc302cf05cf2aa2224c7b37c4bf233d2f55d71c24ce529338",
+        "contentAssertions": [
+          "2026-11-07"
+        ]
+      },
+      {
+        "route": "/reviews/2026-11-07-iren-delivery-funding-bridge/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "371421643f807210f88a7e07f361884d3f996d435d596028139188e99dc9d9d3",
+        "contentAssertions": [
+          "未来数周"
+        ]
+      },
+      {
+        "route": "/reviews/2026-11-07-c11-c20-evidence-boundaries/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "27ee5cf186e313686fdcb00a4c4984cefe7ac78443b4ffc5295d4c9b78b96b20",
+        "contentAssertions": [
+          "18／15"
+        ]
+      },
+      {
+        "route": "/reviews/2026-11-07-ercot-postmeeting-check/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "001063cb10d29f4c485f2b376db36966cf42a2700fa6841983c300e2f408c184",
+        "contentAssertions": [
+          "Pending"
+        ]
+      },
+      {
+        "route": "/reviews/2026-11-07-priority-execution-review/",
+        "status": 200,
+        "matchesDist": true,
+        "sha256": "94a876c25cb9f99a41e4aa5a33b8d385cb22bdd6c3a573198cdd2e6ad2f75fbd",
+        "contentAssertions": [
+          "T6"
+        ]
+      }
+    ],
+    "searchChecks": [
+      {
+        "query": "资金期限",
+        "expected": "/reviews/2026-11-07-iren-delivery-funding-bridge/",
+        "passed": true,
+        "count": 142
+      },
+      {
+        "query": "未来数周",
+        "expected": "/reviews/2026-11-07-iren-delivery-funding-bridge/",
+        "passed": true,
+        "count": 132
+      },
+      {
+        "query": "客户基数",
+        "expected": "/reviews/2026-11-07-c11-c20-evidence-boundaries/",
+        "passed": true,
+        "count": 216
+      }
+    ]
+  },
+  "testRepair": "Updated stale real-repository test: latest populated quality review is 2026-11-06; historical rejected review remains 2026-10-21. No application code changed."
+}

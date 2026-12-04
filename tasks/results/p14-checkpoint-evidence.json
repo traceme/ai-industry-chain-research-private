@@ -1,0 +1,190 @@
+{
+  "asOf": "2026-10-18",
+  "sources": [
+    {
+      "id": "disco",
+      "url": "https://www.disco.co.jp/eg/ir/calendar/index.html",
+      "accessDate": "2026-10-18",
+      "method": "agent-reach/Jina",
+      "path": "/tmp/ai-chain-p14-20261018/disco-calendar.txt",
+      "sha256": "b7a66e07cf1eff52882890400f5dc768846095f4505f6df2f45742129dccb5fd",
+      "exitCode": 0,
+      "error": "",
+      "evidence": [
+        "2026 / October 22 / Financial Report for 2Q Ended September 30, 2026 (16:00 Scheduled)",
+        "October 23 / 2Q Earning Results Meeting"
+      ]
+    },
+    {
+      "id": "besi",
+      "url": "https://www.besi.com/investor-relations/financial-calendar/",
+      "accessDate": "2026-10-18",
+      "method": "agent-reach/Jina",
+      "path": "/tmp/ai-chain-p14-20261018/besi-calendar.txt",
+      "sha256": "f7fa5d1e9f1a45c6aedfadd891fe847dabe2fb55c16c859732c1cf86b77fcc42",
+      "exitCode": 0,
+      "error": "",
+      "evidence": [
+        "Besi will release its 2026 third quarter results on October 22, 2026, at 07.00 am CET and will host a conference call/audio webcast on the same day at…"
+      ]
+    },
+    {
+      "id": "cdns",
+      "url": "https://investor.cadence.com/news/news-details/2026/Cadence-Announces-Third-Quarter-2026-Financial-Results-Webcast/default.aspx",
+      "accessDate": "2026-10-18",
+      "method": "agent-reach/Jina",
+      "path": "/tmp/ai-chain-p14-20261018/cdns-calendar.txt",
+      "sha256": "98f27183d2f67c580ede449d4c8d9c4a775bcdafc620db081f6721f5fa8b9cbf",
+      "exitCode": 0,
+      "error": "",
+      "evidence": [
+        "Title: Cadence Announces Third Quarter 2026 Financial Results Webcast",
+        "Published Time: 2026-10-05T15:15:00Z",
+        "### Cadence Announces Third Quarter 2026 Financial Results Webcast",
+        "October 5, 2026",
+        "SAN JOSE, Calif.--(BUSINESS WIRE)-- Cadence (Nasdaq: CDNS) will hold its third quarter 2026 financial results webcast on **Monday, October 26, 2026**.",
+        "The webcast will begin on Monday, October 26, 2026, at 2:00 p.m. Pacific Time. A recording of the webcast will be available online for replay at [investor.cadence.com](https://cts.businesswire.com/ct/CT?id=smartlink&url=https%3A%2F%2Fwww.cadence.com%2Fcadence%2Finvestor_relations&esheet=54616254&newsitemid=20261005190514&lan=en-US&anchor=investor.cadence.com&index=1&md5=b75fbb19486db778d09767756dfd8d34)."
+      ]
+    },
+    {
+      "id": "aixtron",
+      "url": "https://www.aixtron.com/en/investors",
+      "accessDate": "2026-10-18",
+      "method": "agent-reach/Jina",
+      "path": "/tmp/ai-chain-p14-20261018/aixtron-calendar.txt",
+      "sha256": "78b414c039cfbe0b010e0db02adb544172aabfff116dee21d09146c4b5b4ff39",
+      "exitCode": 0,
+      "error": "",
+      "evidence": [
+        "| [Publication of Quarterly Group Statement Q3/2026](https://www.aixtron.com/en/investors/Publication%20of%20Quarterly%20Group%20Statement%20Q3/2026_gm13849) | Date October 29, 2026 | Reminder [Erinnerung](https://www.aixtron.com/EventCalendarIcsFiles/13849/PublicationofQuarterlyGroupStatementQ32026_en.ics) |"
+      ]
+    },
+    {
+      "id": "guc",
+      "url": "https://www.guc-asic.com/en/investor/financial",
+      "accessDate": "2026-10-18",
+      "method": "agent-reach/Jina",
+      "path": "/tmp/ai-chain-p14-20261018/guc-calendar.txt",
+      "sha256": "187135534d3059430887f549f19b6b31595efef378aa7ddc655fb99754c4d818",
+      "exitCode": 0,
+      "error": "",
+      "evidence": [],
+      "verification": "Reader shell; browser calendar confirmed",
+      "browserPath": "/tmp/ai-chain-p14-20261018/guc-calendar-browser.txt",
+      "browserSha256": "df3e2ff4e023f89a8d90173439770e85f7c99e023760fd208f2cfb37aa4a7b61",
+      "canonicalCalendar": "https://www.guc-asic.com/en/investor/financial?financial-tab=option7"
+    },
+    {
+      "id": "lasertec",
+      "url": "https://www.lasertec.co.jp/en/ir/calendar.html",
+      "accessDate": "2026-10-18",
+      "method": "agent-reach/Jina",
+      "path": "/tmp/ai-chain-p14-20261018/lasertec-calendar.txt",
+      "sha256": "d855379047f6d3d67131df50c3563a98381a9d347a2246d0ecde8e02016593bb",
+      "exitCode": 0,
+      "error": "",
+      "evidence": [
+        "Agenda / 2026.10.30 / 1st Quarter of FY2027 financial results announcement 15:45"
+      ]
+    }
+  ],
+  "pdfs": [
+    {
+      "id": "besi-q2",
+      "sha256": "c7c177c4ee9bc7d9a49ee582ba0a55fb718e87b1a4ff0799494e463e52f44a44",
+      "path": "/tmp/ai-chain-p14-20261018/besi-q2.pdf",
+      "verifiedPage": 7,
+      "textAndImageVerified": true,
+      "accessDate": "2026-10-18",
+      "url": "https://www.besi.com/fileadmin/user_upload/PR_Q2-2026.pdf"
+    },
+    {
+      "id": "disco-q2-prelim",
+      "sha256": "3e0194731239b3593d54e2a403600b87e54719783677d1ae4bccc2be9e1ff061",
+      "path": "/tmp/ai-chain-p14-20261018/disco-q2-prelim.pdf",
+      "verifiedPage": 1,
+      "textAndImageVerified": true,
+      "accessDate": "2026-10-18",
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/news/202610061_Preliminary_Report_on_Non-Consolidated_Sales_Figures_and_Shipment_Figures_%28Second_Quarter_of_Fiscal_Year_2026%29.pdf"
+    }
+  ],
+  "scope": "targeted recheck, not weekly scan",
+  "besiCashBridge": {
+    "unit": "million EUR",
+    "periodEnd": "2026-06-30",
+    "source": "https://www.besi.com/fileadmin/user_upload/PR_Q2-2026.pdf",
+    "published": "2026-07-23",
+    "q1": {
+      "pretax": "58.728",
+      "addbacks": "19.942",
+      "wc": "20.430",
+      "netInterest": "-5.931",
+      "tax": "-0.154",
+      "ocf": "93.015",
+      "capex": "1.080",
+      "development": "5.679",
+      "leasePrincipal": "0.940",
+      "cashAfterInvestmentAndLease": "85.316"
+    },
+    "q2": {
+      "pretax": "102.466",
+      "addbacks": "21.309",
+      "wc": "-64.395",
+      "netInterest": "0.292",
+      "tax": "-11.948",
+      "ocf": "47.724",
+      "capex": "3.018",
+      "development": "6.134",
+      "leasePrincipal": "0.934",
+      "cashAfterInvestmentAndLease": "37.638"
+    },
+    "h1": {
+      "pretax": "161.194",
+      "addbacks": "41.251",
+      "wc": "-43.965",
+      "netInterest": "-5.639",
+      "tax": "-12.102",
+      "ocf": "140.739",
+      "capex": "4.098",
+      "development": "11.813",
+      "leasePrincipal": "1.874",
+      "cashAfterInvestmentAndLease": "122.954"
+    },
+    "delta": {
+      "pretax": "43.738",
+      "addbacks": "1.367",
+      "wc": "-84.825",
+      "netInterest": "6.223",
+      "tax": "-11.794",
+      "ocf": "-45.291",
+      "capex": "1.938",
+      "development": "0.455",
+      "leasePrincipal": "-0.006",
+      "cashAfterInvestmentAndLease": "-47.678"
+    },
+    "reconciliationResidual": "0",
+    "normalisedFCFF": false
+  },
+  "cdnsShanghaiWebcast": "2026-10-27T05:00:00+08:00",
+  "discoForecastScope": {
+    "sales": 213.6,
+    "forecast": 201.1,
+    "unit": "billion JPY",
+    "scope": "non-consolidated first-half FY2026",
+    "calculatedAttainmentPercent": 106.21581302834412,
+    "reportedAttainmentPercent": 106.2
+  },
+  "closed": [
+    "six official calendar checkpoints, with time-zone limits",
+    "BESI quarter operating-cash arithmetic attribution",
+    "DISCO preliminary sales and forecast comparison scope"
+  ],
+  "unresolved": [
+    "future actual results",
+    "BESI customer count 18/15 discrepancy",
+    "product-level acceptance and cash",
+    "complete normalised cash flow and valuation"
+  ],
+  "stageChanges": false,
+  "accountAccessChanges": false
+}

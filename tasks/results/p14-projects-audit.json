@@ -1,0 +1,86 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T02:50:46.946246+00:00",
+  "status": "progress; published; goal remains active",
+  "validation": {
+    "sourceModelChecks": 23,
+    "newFinancialTests": 9,
+    "sharedFinancialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 182,
+    "HTTPRoutes": 9,
+    "numericCellsMatched": 85,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "operatingDCF": 15,
+    "assetCashConditional": 4,
+    "groupCashBudget": 1,
+    "projectCashFramework": 2,
+    "disjointProfilesMatched": 22,
+    "actualCurrentValuationComplete": 0,
+    "newContractPaymentWindows": 12,
+    "unitCashBudgets": 5
+  },
+  "evidence": [
+    "p14-projects-source-recheck.json",
+    "p14-projects-http.json",
+    "p14-projects-layout.json",
+    "p14-projects-search.json"
+  ],
+  "logs": [
+    "/tmp/ai-chain-p14-projects-model.log",
+    "/tmp/ai-chain-p14-projects-tests.log",
+    "/tmp/ai-chain-p14-projects-build.log"
+  ],
+  "financialCommands": {
+    "new": "python3 -I -m unittest discover -s tasks -p test_p14_project_cash.py: 9/9 passed",
+    "shared": "python3 -I -m unittest discover -s tasks -p test_p14_besi_conditional_dcf.py: 7/7 passed"
+  },
+  "hashes": {
+    "tasks/p14_project_cash.py": "210082044b6679c59fb58714efbf7c9718e8d03a8b9bb1e347abc504be11f7d8",
+    "tasks/test_p14_project_cash.py": "e2648daed7541e638774ad7e6ed812f8d1eb49a1652bd1c17f70e204b731d31b",
+    "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431",
+    "reviews/2026-10-19-project-delivery-cash.md": "b8bac50ba5539ea3744860ff2768282b2af9988f3559017e15361bec21b18206",
+    "companies/WULF.md": "7ca845be34339e4e36ee08023ae36016acfd196f2b97f95a2d2e96abef906129",
+    "companies/APLD.md": "565415f312a3e4353de450f78e47c8958741a961c3c398a20f67b31cdff29bb3",
+    "signals/_weekly-status.md": "b8212d56ec17733ed704c1407e3c768e6f1716808335258798669b1b22a148d7",
+    "signals/_valuation-readiness.md": "ec1a98459929575c81b699a4277bf2134d4738a1b7ef5260c56ff2d602403560",
+    "watchlist.md": "4a804bb2ffd03e27462650cf9b6ebd1ae8567373fc4b4dd5313a7f8432eb7559",
+    "docs/BRIEF.md": "181835467902a3f08e39e71836773fc31887562fa7c902dc9cda324ff3f034b2",
+    "docs/PHASE.md": "d08b932bd6df1f9394d50022d38ce5c5c47ac07d07bc619f21abf80c132f3a3e",
+    "docs/NEXT-PHASE.md": "262ca4a13dbaf2b5091326f6294f3afb77a8f63f07ad5e0bf579cb8ae2879baf",
+    "handoff.md": "47966b710e3aacbcddedc979050540f349eeaa25d1db40eb550cd77b3ac7e0ef"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": {
+      "status": "Prior node checks and high-value evidence closures retained; future actual report follow-ups pending",
+      "evidence": "reviews/2026-10-18-disclosure-checkpoints.md; this batch reobtained existing official WULF H1/APLD Q1 and distinguished commenced vs future contractual scope, not a new period"
+    },
+    "2_cards": {
+      "status": "Nine cards each six required fields verified; core factual gaps retained",
+      "evidence": "signals/_focus-cards.md; all 54 required fields checked"
+    },
+    "3_cashValuation": {
+      "status": "Methods extended to all22; complete normalized/current valuation remains incomplete",
+      "evidence": "signals/_valuation-readiness.md and p14-project-cash.json; actual rent, complete remaining construction, distributable sponsor cash, tail PV and current equity value remain null; models not supplied as point fair values"
+    },
+    "4_status": {
+      "status": "Shared current status published and watchlist aligned",
+      "evidence": "Four shared routes match dist and new 15+4+1+2 classification; nine routes and all five report tables verified"
+    }
+  },
+  "previousGoalTurn": "No authoritative research change during project review; independent work available; no genuine blocker streak",
+  "thisGoalTurn": "Progress: two company cash frameworks, fresh original sources, shared status and verified publication",
+  "nextAction": "Validate priority five normalizations/current capital bridges from obtainable factual inputs; then actual releases and campus receipts/project costs, rather than adding uncalibrated scenarios",
+  "legacyFullAcceptance": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "goalComplete": false
+}

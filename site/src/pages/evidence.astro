@@ -1,0 +1,17 @@
+---
+import Base from '../layouts/Base.astro';
+import DecisionNav from '../components/DecisionNav.astro';
+import { loadOutlook } from '../lib/load-outlook';
+const outlook = loadOutlook();
+---
+<Base title="证据下钻" active="/evidence/" wide><div class="decision"><header><p class="kicker">EVIDENCE / RESEARCH MATURITY</p><h1>从方法到证据，逐层核验。</h1><p>按方法、产业、公司与变化查找资料，再核对证据和缺项。历史汇报保留各自日期。</p></header><DecisionNav active="/evidence/" />
+<section class="resource-groups" aria-label="分层资料目录">
+<article class="resource-group"><h2>方法与完整示范</h2><p>先理解判断顺序，再看实际对象。</p><ul><li><a href="/framework/">收费、优势、现金、价格与反证</a><small>五个问题与完整研究规则</small></li><li><a href="/research/logic/">台积电：合格产出</a></li><li><a href="/research/ecosystem/">Cadence：软件生态</a></li><li><a href="/research/delivery/">IREN：容量履约</a></li></ul></article>
+<article class="resource-group"><h2>产业与卡点</h2><p>图谱看关系，台账查范围，档案核事实。</p><ul><li><a href="/atlas/">产业图谱</a><small>17层结构与卡点关系</small></li><li><a href="/ledger/">完整约束台账</a><small>84项登记与逐项档案入口</small></li><li><a href="/rotation/#supply-relations">迁移与替代关系</a><small>约束缓解后，下一处压力在哪里</small></li></ul></article>
+<article class="resource-group"><h2>公司与估值</h2><p>定向判断、完整筛查和证券载体分别使用。</p><ul><li><a href="/compare/#company-values">最近定向公司比较</a><small>现金、价格与反证</small></li><li><a href="/compare/us/">152家美股筛查</a><small>保留逐项日期、缺项和原始快照</small></li><li><a href="/targets/">全球证券载体库</a><small>市场、纯度、准入与公司档案</small></li></ul></article>
+<article class="resource-group"><h2>变化与原始记录</h2><p>新事实、价格变化与研究整理分开记录。</p><ul><li><a href="/changes/">判断变化与指标入口</a></li><li><a href="/signals/_funding-quality/">资金质量</a></li><li><a href="/signals/_delivery-ledger/">合同与交付</a></li><li><a href="/signals/_supply-dependencies/">依赖与替代账本</a></li><li><a href="/signals/_valuation-readiness/">历史现金核验</a></li></ul></article>
+</section>
+<section id="maturity" class="decision-section"><div class="decision-heading"><h2>三条示范的分层成熟度</h2><a href="/framework/">原研究规则 →</a></div><p>覆盖、事实、机制、现金、定价与反证分别验收；六层状态不求和，不代表回报排序。</p><div class="maturity-grid">{outlook.maturity.map(row => <article class="maturity-card" data-maturity={row.id}><h3>{row.title}</h3><ul class="maturity-list">{row.layers.map(layer => <li><span>{layer.label}</span><strong>{layer.state}</strong></li>)}</ul><dl><dt>现在能回答</dt><dd>{row.can}</dd><dt>仍不能回答</dt><dd>{row.cannot}</dd></dl>{outlook.cases.some(c => c.id === row.id) && <a class="decision-link" href={`/research/${row.id}/`}>逐层检查来源与判断 →</a>}</article>)}</div></section>
+<details class="decision-section fold-section"><summary>成熟度状态与历史验收口径</summary><dl><dt>覆盖已建立</dt><dd>对象和来源入口明确，不代表全市场无遗漏。</dd><dt>事实／现金部分</dt><dd>已有可核对信息，同时保留范围与缺项；集团现金不替代产品现金。</dd><dt>机制可检验／待验证</dt><dd>能够提出条件路径不等于因果已确认；缺基线的关系保持待验证。</dd><dt>定价部分</dt><dd>已有集团现金情景与同日价格；正常化、产品独立现金及精确股数仍须验证。可比较不等于已证明低估。</dd><dt>定价未配对</dt><dd>当前资本与正常化现金未配齐；条件运算不等于当前公允价值。</dd><dt>反证已定义</dt><dd>已说明什么会改变判断，实际反证是否出现仍需原件。</dd></dl>
+<p class="decision-note">原九卡核心0/9、历史完整现金—估值配对0/22、26份有保留审核属于各自严格验收口径，与这里的分层状态不互相换算。新增分析路径不会自动提高这些计数。</p></details>
+<section class="decision-section" id="archives"><h2>历史汇报与项目记录</h2><p>图卡、幻灯片和文字汇报保留各自日期，用于回顾与分享；当前判断以首页和最新复核为准。</p><div class="support-links"><a href="/reviews/">历史复盘目录</a><a href="/brief/images/">图片与PDF汇报</a><a href="/brief/slides/">幻灯片汇报</a><a href="/brief/">文字汇报</a><a href="/progress/">项目进展与审核</a><a href="/search/">全文搜索</a></div></section></div></Base>

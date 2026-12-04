@@ -1,0 +1,503 @@
+NOGRR Number
+289
+NOGRR Title
+Extension for LCL Cooling Load Ride-Through Compliance
+Date
+September 25, 2026
+Submitter’s Information
+Name
+Patrick Gravois
+E-mail Address
+Patrick.Gravois@ercot.com
+Company
+ERCOT
+Phone Number
+Cell
+ 
+Number
+512-413-7489
+Market Segment
+N
+ot applicable
+Comments
+ERCOT submits these comments 
+to Nodal Operating Guide Revision Request (
+NOGRR
+) 
+289, which was submitted by SB Energy on July 21, 2026.
+ERCOT has several concerns with the additional exemptions proposed in NOGRR289 and 
+proposes further discussion with 
+developers
+ 
+of Large Computational Load (LCL) projects 
+and 
+original equipment manufacturers (
+OEMs
+)
+ before this NOGRR is permitted to proceed
+.  In recent months, ERCOT has identified 
+multiple
+ new 
+potential 
+Interconnection Reliability Operating Limits (IROLs) driven by the addition of new LCLs on the system.  
+These IROLs are driven by the reality that 
+many operational LCLs
+ are 
+exempt from the ride-through req
+uirements introduced in NOGRR282
+, 
+Board Priority - Large 
+Computational Load
+ Ride-Through Requirements
+,
+ and 
+may 
+significantly 
+reduce consumption during 
+normal system 
+disturbance events.  
+As more of these LCLs energize or reach their full approved levels of peak Demand
+ in the coming months
+, 
+ERCOT expects that these IROLs will need to be managed in 
+R
+eal-
+T
+ime using Mitigation Plans that will involve 
+maintaining
+ 
+con
+sumption
+ levels
+ 
+of 
+identified 
+NOGRR282-
+exempt
+ LCLs 
+below the IROL
+’
+s 3
+,
+200
+ 
+MW
+ limit
+.
+ 
+These 
+Mitigation Plans
+ will be
+ 
+implemented
+ by the applicable Transmission Operators (TOs)
+ for stand
+alone projects and
+ Qualified Scheduling Entities (
+QSEs
+)
+ for projects co-located with Generation Resources
+.
+  The proposal in NOGRR289 to exempt additional 
+L
+oad from the ride-through requirements, even on a temporary basis, 
+compounds this problem.  By introducing additional MWs that cannot ride through
+ as part of
+ this NOGRR
+,
+ 
+the
+se IROL areas will 
+need to be managed sooner, more frequently, and with more MWs being 
+curtailed
+ to maintain system reliability. 
+ 
+It is also possible this 
+NOGRR would lead to the establishment of additional IROLs that would otherwise 
+not be needed.
+ERCOT has performed a preliminary 
+assessment
+ of the impact of NOGRR28
+9 on the 
+impending 
+IROLs in the 
+North Central and West Texas 
+regions
+.  Using a base assumption that cooling load 
+accounts for 20% 
+to 30% 
+of the overall approved 
+L
+oad amount
+ with a voltage tripping threshold of 0.7 p
+.
+u
+.
+ based on the Information 
+Technology Industry Council (ITIC) curve
+, 
+the 
+assessment
+ 
+showed that NOGRR289 would 
+potentially 
+increase the amount of 
+L
+oad
+ unable to ride through
+ within the IROL 
+area
+ by the amounts shown in the table below. 
+ This increase would 
+almost certainly require 
+R
+eal-
+T
+ime management of the IROL sooner, with more MWs needing to be curtailed.
+ 
+ 
+ Summary
+ 
+Base 
+Case
+Base + 17GW LL
+Cooling
+20%
+Cooling
+25%
+Cooling
+30%
+Cooling
+20%
+Cooling
+25%
+Cooling
+30%
+# of buses with Large Load loss > 3200 MW
+29
+36
+37
+43
+124%
+128%
+148%
+Largest LL loss in NCTX_Group (MW)
+4851
+6629
+7206
+7784
+137%
+149%
+160%
+Largest LL loss in WTX_Group (MW)
+4087
+5048
+5288
+5529
+124%
+129%
+135%
+Additionally, ERCOT has operational concerns about how the exempted cooling 
+L
+oad would be integrated into the Mitigation Plans for managing 
+current and future
+ IROLs. 
+ 
+Currently, there is no mechanism for a
+n 
+LCL to 
+telemeter to ERCOT in 
+R
+eal-
+T
+ime the portion of the operational 
+L
+oad that is computational and the portion that is cooling.  
+As a result, ERCOT would be forced to 
+assume a static percentage based on the amount of cooling 
+L
+oad provided in the LCL’s dynamic model and DWG Large Load survey
+, which may lead to
+ 
+unnecessary curtailments or insufficient curtailments depending on conditions.
+ 
+Further, i
+t would fall to the entities implementing the Mitigation Plans (TOs and QSEs
+) to ensure 
+L
+oad 
+without ride-through cap
+a
+bility
+ is the 
+L
+oad that is curtailed at these sites
+.
+ 
+ERCOT 
+questions whether
+ LCLs 
+can operate 
+with cooling 
+L
+oad being 
+significantly 
+curtailed
+, and, accordingly, whether 
+additional load at NOGRR282-exempt sites 
+would need to be
+ curtailed 
+instead
+ 
+to account for the cooling load exempted by this NOGRR
+.
+ 
+With these operational realities in mind, ERCOT would need to account
+ 
+for the exempted 
+cooling 
+L
+oad from sites 
+that would otherwise be required to comply with the ride-through requirements approved in NOGRR282
+ in the event NOGRR289 is approved
+.
+ To do so, ERCOT Operations would do the following:
+Include all cooling 
+L
+oad 
+that has requested temporary 
+exempt
+ion
+ 
+by this NOGRR when 
+evaluating the need for current and future IROLs in the quarterly stability assessment (QSA). As noted above, the additional exempted 
+L
+oad may lead to the identification and management of new IROLs that
+ 
+might otherwise no
+t have been needed to maintain re
+liability. 
+Sites 
+with exempted cooling 
+L
+oad may be subject to curtailment as described below
+.
+ERCOT would 
+add the
+ 
+exempted cooling 
+L
+oad 
+to the 
+total 
+L
+oad
+ 
+in each
+ IROL group 
+when monitoring and managing the IROLs in 
+R
+eal-
+T
+ime
+. As noted above, this value is not telemetered to ERCOT, so
+ ERCOT would 
+need to 
+assume a static percentage of the telemetered LCL consumption is cooling 
+L
+oad
+.
+As an
+ example, 
+suppose
+ an IROL group has 
+12
+ 
+L
+oads 
+without
+ any
+ 
+ride-through 
+capability
+.
+ In 
+R
+eal-
+T
+ime
+ these 
+L
+oads show an aggregate consumption of 
+2,850 MW. 
+Because these 
+L
+oads do
+ not have ride-th
+ro
+ugh cap
+a
+bility
+, ERCOT considers the entire 2,850 MW at risk of 
+reducing during a disturbance.
+ 
+If 3 new 
+L
+oads
+ that woul
+d otherwise have been required to comply with NOGRR282 requirements 
+energize, they would need to be added 
+to the IROL 
+group,
+ and a portion of their consumption would need to be assumed 
+as
+ at risk of not riding through. 
+So, if these 
+L
+oads 
+totaled 1,200 MW consumption and 
+ERCOT assumed 20% was exempted cooling 
+L
+oad, this would add 
+240
+ MW to the t
+otal monitored by the IROL. So, instead of 2,850 MW
+, ERCOT would now show 3,0
+9
+0 MW at risk of not riding through for this IROL group. This example illustrates both the difficulty in accounting for the exempted cooling 
+L
+oad and the way in which that 
+L
+oad will lead to the IROLs reaching monitored limits sooner.
+Once consumption within an IROL group reaches identified limits, ER
+CO
+T will 
+instruct the applicable T
+O
+s and QSEs to 
+execute the documented Mitigation Plan
+. In curtailing these
+ LCLs to reduce 
+or maintain 
+consumption below the limit, ERCOT expects T
+O
+s and QSEs will 
+have the following options:
+Include the 
+LCLs with exempted cooling 
+L
+oad in the 
+pool of 
+L
+oads that 
+are
+ curtailed within their area in response to the Mitigation Plan
+.
+ The TO or QSE would need to ensure that the cooling 
+L
+oad is the 
+L
+oad that is 
+reduced
+ (since 
+reducing co
+nsumption of
+ the computational 
+L
+oad would provide no benefit if it 
+were
+ capable of riding
+ through). As noted above, ERCOT questions whether LCLs can operate with cooling 
+L
+oad being significantly curtailed. 
+So, this approach may require the computational 
+L
+oad also be curtailed
+;
+ 
+o
+r
+Curtail only 
+L
+oads 
+wit
+hout any
+ 
+ride
+-
+through 
+capability
+ 
+in response to the Mitigation Plan
+, while allowing the 
+LCLs 
+without ride-through capability fo
+r cooling 
+L
+oad only 
+t
+o continue to consume
+ at 
+approved capacity
+. Since there is now more exempted 
+L
+oad within the IROL area, 
+the TO or QSE would need to curtail more 
+L
+oad from these sites than would otherwise have been required without NOGRR289
+.
+Finally, 
+if 
+ERCOT were eventually to 
+conclude
+ that 
+some sort of
+ 
+cooling 
+L
+oad 
+exemption 
+should be available to LCL developers
+, 
+ERCOT disagrees that the exemption should be available indefinitely. L
+CL developers and OEMs now 
+have 
+clear 
+notice 
+of 
+the 
+ride-through requirement
+s and should be able to incorporate 
+them 
+into their 
+design and 
+procurement decisions.  
+ERCOT submits that any 
+exemption 
+that may be found acceptable 
+would need to end no 
+later than June 30, 2027, after which all non-grandfathered LCL
+s
+, including cooling 
+L
+oad, would need to 
+comply
+ with the ride-through requirements.   
+At this time
+, ERCOT defers 
+proposing 
+revisions to 
+N
+OG
+RR 
+language in favor of further discussion
+s
+ with LCL developers and OEMs regarding the above 
+concerns
+.
+Revised Cover Page Language
+None.
+Revised Proposed 
+Guide 
+Language
+None.

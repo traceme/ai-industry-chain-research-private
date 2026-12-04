@@ -1,0 +1,10 @@
+---
+import ResearchDocument from '../../components/ResearchDocument.astro';
+import { loadKnowledgeBase } from '../../lib/load';
+export function getStaticPaths() {
+  const kb = loadKnowledgeBase();
+  return [...kb.signals, ...kb.ledgers].map((document) => ({ params: { slug: document.slug }, props: { document } }));
+}
+const { document } = Astro.props;
+---
+<ResearchDocument document={document} kind={document.slug.startsWith('_') ? '清单与账本' : '信号'} collapsible={document.slug.startsWith('_')} />

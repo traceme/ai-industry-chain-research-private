@@ -1,0 +1,633 @@
+{
+  "asOf": "2026-10-16",
+  "periodEnd": "2026-06-30",
+  "unit": "million TWD unless stated",
+  "sources": {
+    "alchip-fy25-fs": {
+      "url": "https://www.alchip.com/upload/2026_03_13/3_20260313132602g9r1x7xce0.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/alchip-fy25-fs.pdf",
+      "sha256": "b0784b2648da8c5e4f2ec416ec29c486c4b57f65df0d6e3dcc440aaa94266875",
+      "textPath": "/tmp/ai-chain-p13-20261015/alchip-fy25-fs-layout.txt",
+      "textSha256": "0614c57196043120800053b9d837f17c9ca92f152f359b03cdbbe0066a4dc3ea",
+      "reviewDate": "2026-10-16",
+      "originalAccess": "2026-10-15",
+      "independence": "同一发行人多期，不增加独立来源数"
+    },
+    "alchip-9m25-fs": {
+      "url": "https://www.alchip.com/upload/2025_12_23/3_20251223161833b0e3c3lQH0.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/alchip-9m25-fs.pdf",
+      "sha256": "42fcf33f94162d8ac87eb7e775c07b93b7ac0c7de4bb7f9f87f2474db4ee8c6b",
+      "textPath": "/tmp/ai-chain-p13-20261015/alchip-9m25-fs-layout.txt",
+      "textSha256": "ab61894f52c217802b7a3fbeb850e43530004b5ba2eb16931b5eee401e743fa1",
+      "reviewDate": "2026-10-16",
+      "originalAccess": "2026-10-15",
+      "independence": "同一发行人多期，不增加独立来源数"
+    },
+    "alchip-q1-fs": {
+      "url": "https://www.alchip.com/upload/2026_05_11/3_20260511103050qb9wdhpSC1.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/alchip-q1-fs.pdf",
+      "sha256": "dbaa46196cac7e10909259a562f7eb28d09e1fb6825d1700a712c0df9d09a7a6",
+      "textPath": "/tmp/ai-chain-p13-20261015/alchip-q1-fs-layout.txt",
+      "textSha256": "2d30fbc286bc7263484f4be4ad4671f774ffcb6bb86e0c7156cef269b25ae29f",
+      "reviewDate": "2026-10-16",
+      "originalAccess": "2026-10-15",
+      "independence": "同一发行人多期，不增加独立来源数"
+    },
+    "alchip-q2-current-fs": {
+      "url": "https://www.alchip.com/upload/2026_10_14/3_20261014163104otro1wfvN0.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/alchip-q2-current-fs.pdf",
+      "sha256": "e3ecd813ac05c363da66c4ad1adf38b3478cd8955e239f59562e3c87fd253cc7",
+      "textPath": "/tmp/ai-chain-p13-20261015/alchip-q2-current-fs-layout.txt",
+      "textSha256": "9e51d236e4b76fef0dbce31916cad5c093bca39a7c0390a3b6be07c281cad015",
+      "reviewDate": "2026-10-16",
+      "originalAccess": "2026-10-15",
+      "independence": "同一发行人多期，不增加独立来源数"
+    },
+    "gdrNews": {
+      "url": "https://www.alchip.com/en/Newsroom/Alchip_Successfully_Completes_US510MM_GDS_Offering",
+      "path": "/tmp/ai-chain-p13-20261015/batch57-gdr-news.txt",
+      "sha256": "039872dd8b640c83b00185a7d3e9cd7e224743fd8417ddfdaa7caff09a1de3c4",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina"
+    },
+    "citi": {
+      "url": "https://depositaryreceipts.citi.com/adr/guides/pgm_d.aspx?cusip=013741202&pageId=15&subpageid=105&typeDisplay=C",
+      "path": "/tmp/ai-chain-p13-20261015/batch57-citi-capital.txt",
+      "sha256": "8628146ae97fc912a8cca98d609d9a427748f37a6c6fd6a61784226cc1531119",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina"
+    }
+  },
+  "rawInputsThousandTWD": {
+    "FY25": {
+      "taxPaid": 1506161,
+      "leasePrincipal": 40240,
+      "depositsPaid": 18368,
+      "depositsRefunded": 7464
+    },
+    "9M25": {
+      "taxPaid": 1507655,
+      "leasePrincipal": 29790,
+      "depositsPaid": 17325,
+      "depositsRefunded": 7011
+    },
+    "Q126": {
+      "taxPaid": 26037,
+      "leasePrincipal": 12162,
+      "depositsPaid": 33,
+      "depositsRefunded": 350
+    },
+    "H126": {
+      "taxPaid": 779711,
+      "leasePrincipal": 69790,
+      "depositsPaid": 336,
+      "depositsRefunded": 74
+    },
+    "H125": {
+      "taxPaid": 858131,
+      "leasePrincipal": 26348,
+      "depositsPaid": 8546,
+      "depositsRefunded": 293
+    }
+  },
+  "sourceBindings": {
+    "FY25": {
+      "taxPaid": {
+        "rawThousandTWD": 1506161,
+        "matchingSourceLines": [
+          "A33500     支付之所得稅                    (        48,305 )    (     1,506,161 )     (        38,696 )   (     1,242,624 )"
+        ]
+      },
+      "leasePrincipal": {
+        "rawThousandTWD": 40240,
+        "matchingSourceLines": [
+          "C04600      租賃負債本金償還       (          1,291 )   (         40,240 )   (         3,038 )   (     97,571 )"
+        ]
+      },
+      "depositsPaid": {
+        "rawThousandTWD": 18368,
+        "matchingSourceLines": [
+          "B03700      支付存出保證金         (           589 )   (         18,368 )   (           165 )   (          5,283 )"
+        ]
+      },
+      "depositsRefunded": {
+        "rawThousandTWD": 7464,
+        "matchingSourceLines": [
+          "B03800      收回存出保證金                     239                7,464                 108                3,484"
+        ]
+      }
+    },
+    "9M25": {
+      "taxPaid": {
+        "rawThousandTWD": 1507655,
+        "matchingSourceLines": [
+          "Income tax paid                                     (48,288)     (1,507,655)      (38,528)    (1,234,231)"
+        ]
+      },
+      "leasePrincipal": {
+        "rawThousandTWD": 29790,
+        "matchingSourceLines": [
+          "liabilities                                           (954)         (29,790)          (2,704)       (86,609)"
+        ]
+      },
+      "depositsPaid": {
+        "rawThousandTWD": 17325,
+        "matchingSourceLines": [
+          "Payments for refundable deposits                       (555)         (17,325)            (155)        (4,972)"
+        ]
+      },
+      "depositsRefunded": {
+        "rawThousandTWD": 7011,
+        "matchingSourceLines": [
+          "Inward of refundable deposits                           225            7,011              105          3,353"
+        ]
+      }
+    },
+    "Q126": {
+      "taxPaid": {
+        "rawThousandTWD": 26037,
+        "matchingSourceLines": [
+          "Income tax paid                                     (823)          (26,037)        (1,232)          (40,527)"
+        ]
+      },
+      "leasePrincipal": {
+        "rawThousandTWD": 12162,
+        "matchingSourceLines": [
+          "lease liabilities                                  (385)          (12,162)              (459)          (15,089)"
+        ]
+      },
+      "depositsPaid": {
+        "rawThousandTWD": 33,
+        "matchingSourceLines": [
+          "PROFIT FROM OPERATIONS                                     43,237         1,367,609     33           45,431        1,494,460          14",
+          "Payments for refundable deposits                      (1)              (33)               (88)           (2,901)",
+          "- 33 -"
+        ]
+      },
+      "depositsRefunded": {
+        "rawThousandTWD": 350,
+        "matchingSourceLines": [
+          "Inward of refundable deposits                         11               350                  9               301"
+        ]
+      }
+    },
+    "H126": {
+      "taxPaid": {
+        "rawThousandTWD": 779711,
+        "matchingSourceLines": [
+          "Income tax paid                                  (24,664)             (779,711)       (26,936)          (858,131)"
+        ]
+      },
+      "leasePrincipal": {
+        "rawThousandTWD": 69790,
+        "matchingSourceLines": [
+          "lease liabilities                                (2,207)             (69,790)           (827)          (26,348)"
+        ]
+      },
+      "depositsPaid": {
+        "rawThousandTWD": 336,
+        "matchingSourceLines": [
+          "Payments for refundable deposits                     (11)                (336)            (268)           (8,546)"
+        ]
+      },
+      "depositsRefunded": {
+        "rawThousandTWD": 74,
+        "matchingSourceLines": [
+          "Increase in refundable deposits                        2                   74                9               293"
+        ]
+      }
+    },
+    "H125": {
+      "taxPaid": {
+        "rawThousandTWD": 858131,
+        "matchingSourceLines": [
+          "Income tax paid                                  (24,664)             (779,711)       (26,936)          (858,131)"
+        ]
+      },
+      "leasePrincipal": {
+        "rawThousandTWD": 26348,
+        "matchingSourceLines": [
+          "lease liabilities                                (2,207)             (69,790)           (827)          (26,348)"
+        ]
+      },
+      "depositsPaid": {
+        "rawThousandTWD": 8546,
+        "matchingSourceLines": [
+          "Payments for refundable deposits                     (11)                (336)            (268)           (8,546)"
+        ]
+      },
+      "depositsRefunded": {
+        "rawThousandTWD": 293,
+        "matchingSourceLines": [
+          "Increase in refundable deposits                        2                   74                9               293"
+        ]
+      }
+    }
+  },
+  "periods": {
+    "FY25": {
+      "revenue": 30926.092,
+      "operatingIncome": 5016.848,
+      "ocf": 15271.709,
+      "ppeCash": 2287.05,
+      "intangibleCash": 367.25,
+      "contractLiabilityCashChange": 6110.642,
+      "interestReceived": 1467.388,
+      "interestPaid": 8.952,
+      "taxPaid": 1506.161,
+      "leasePrincipal": 40.24,
+      "depositsPaid": 18.368,
+      "depositsRefunded": 7.464,
+      "afterInvestment": 12617.409,
+      "afterLeaseCash": 12577.169,
+      "netDeposits": 10.904,
+      "afterNetDeposits": 12566.265
+    },
+    "9M25": {
+      "revenue": 26198.712,
+      "operatingIncome": 3801.796,
+      "ocf": 16628.809,
+      "ppeCash": 2083.425,
+      "intangibleCash": 256.347,
+      "contractLiabilityCashChange": 3903.676,
+      "interestReceived": 1147.111,
+      "interestPaid": 5.542,
+      "taxPaid": 1507.655,
+      "leasePrincipal": 29.79,
+      "depositsPaid": 17.325,
+      "depositsRefunded": 7.011,
+      "afterInvestment": 14289.037,
+      "afterLeaseCash": 14259.247,
+      "netDeposits": 10.314,
+      "afterNetDeposits": 14248.933
+    },
+    "Q126": {
+      "revenue": 4186.855,
+      "operatingIncome": 1367.609,
+      "ocf": 249.48,
+      "ppeCash": 377.922,
+      "intangibleCash": 20.284,
+      "contractLiabilityCashChange": 12.368,
+      "interestReceived": 415.511,
+      "interestPaid": 3.153,
+      "taxPaid": 26.037,
+      "leasePrincipal": 12.162,
+      "depositsPaid": 0.033,
+      "depositsRefunded": 0.35,
+      "afterInvestment": -148.726,
+      "afterLeaseCash": -160.888,
+      "netDeposits": -0.317,
+      "afterNetDeposits": -160.571
+    },
+    "H126": {
+      "revenue": 11826.622,
+      "operatingIncome": 3014.29,
+      "ocf": -3863.029,
+      "ppeCash": 961.052,
+      "intangibleCash": 187.987,
+      "contractLiabilityCashChange": 3092.165,
+      "interestReceived": 732.187,
+      "interestPaid": 5.981,
+      "taxPaid": 779.711,
+      "leasePrincipal": 69.79,
+      "depositsPaid": 0.336,
+      "depositsRefunded": 0.074,
+      "afterInvestment": -5012.068,
+      "afterLeaseCash": -5081.858,
+      "netDeposits": 0.262,
+      "afterNetDeposits": -5082.12
+    },
+    "H125": {
+      "revenue": 19628.852,
+      "operatingIncome": 2644.556,
+      "ocf": 11770.666,
+      "ppeCash": 1533.754,
+      "intangibleCash": 212.738,
+      "contractLiabilityCashChange": 1835.97,
+      "interestReceived": 722.11,
+      "interestPaid": 3.691,
+      "taxPaid": 858.131,
+      "leasePrincipal": 26.348,
+      "depositsPaid": 8.546,
+      "depositsRefunded": 0.293,
+      "afterInvestment": 10024.174,
+      "afterLeaseCash": 9997.826,
+      "netDeposits": 8.253,
+      "afterNetDeposits": 9989.573
+    },
+    "Q425": {
+      "revenue": 4727.38,
+      "operatingIncome": 1215.052,
+      "ocf": -1357.1,
+      "ppeCash": 203.625,
+      "intangibleCash": 110.903,
+      "contractLiabilityCashChange": 2206.966,
+      "interestReceived": 320.277,
+      "interestPaid": 3.41,
+      "taxPaid": -1.494,
+      "leasePrincipal": 10.45,
+      "depositsPaid": 1.043,
+      "depositsRefunded": 0.453,
+      "afterInvestment": -1671.628,
+      "afterLeaseCash": -1682.078,
+      "netDeposits": 0.59,
+      "afterNetDeposits": -1682.668
+    },
+    "Q226": {
+      "revenue": 7639.767,
+      "operatingIncome": 1646.681,
+      "ocf": -4112.509,
+      "ppeCash": 583.13,
+      "intangibleCash": 167.703,
+      "contractLiabilityCashChange": 3079.797,
+      "interestReceived": 316.676,
+      "interestPaid": 2.828,
+      "taxPaid": 753.674,
+      "leasePrincipal": 57.628,
+      "depositsPaid": 0.303,
+      "depositsRefunded": -0.276,
+      "afterInvestment": -4863.342,
+      "afterLeaseCash": -4920.97,
+      "netDeposits": 0.579,
+      "afterNetDeposits": -4921.549
+    },
+    "TTM": {
+      "revenue": 23123.862,
+      "operatingIncome": 5386.582,
+      "ocf": -361.986,
+      "ppeCash": 1714.348,
+      "intangibleCash": 342.499,
+      "contractLiabilityCashChange": 7366.837,
+      "interestReceived": 1477.465,
+      "interestPaid": 11.242,
+      "taxPaid": 1427.741,
+      "leasePrincipal": 83.682,
+      "depositsPaid": 10.158,
+      "depositsRefunded": 7.245,
+      "afterInvestment": -2418.833,
+      "afterLeaseCash": -2502.515,
+      "netDeposits": 2.913,
+      "afterNetDeposits": -2505.428
+    }
+  },
+  "cashBridge": {
+    "cash": 39405.227,
+    "currentAmortized": 13471.211,
+    "noncurrentAmortized": 467.633,
+    "currentFVTOCI": 210.519,
+    "unpledgedTermDeposits": 2760.833,
+    "pledgedTermDeposits": 11178.011,
+    "leaseCurrent": 100.36,
+    "leaseNoncurrent": 189.432,
+    "minorityBook": 17.69,
+    "marketCapFrozen": 320680,
+    "leaseDebt": 289.792,
+    "cashAndUnpledged": 42166.06,
+    "oldNetCashReproduced": 52797.165,
+    "capitalizedEV": 278821.422,
+    "operatingLeaseEV": 278531.63,
+    "cashOnlyOperatingLeaseEV": 281292.463
+  },
+  "scenarios": [
+    {
+      "name": "旧净现金冻结桥",
+      "EV": 267883,
+      "F": 605.1386849852797,
+      "R": 23123.862,
+      "f": 0.026169447170428524,
+      "r": 0.08,
+      "g": 0.5312,
+      "h": 0.03,
+      "N": 8.372313909214835,
+      "completeValuation": false,
+      "interpretation": "冻结历史正现金率，仅隔离净现金桥影响；非当前正常化估值"
+    },
+    {
+      "name": "旧净现金冻结桥",
+      "EV": 267883,
+      "F": 605.1386849852797,
+      "R": 23123.862,
+      "f": 0.026169447170428524,
+      "r": 0.1,
+      "g": 0.5312,
+      "h": 0.03,
+      "N": 9.662632445011386,
+      "completeValuation": false,
+      "interpretation": "冻结历史正现金率，仅隔离净现金桥影响；非当前正常化估值"
+    },
+    {
+      "name": "不扣质押定存及证券",
+      "EV": 278531.63,
+      "F": 605.1386849852797,
+      "R": 23123.862,
+      "f": 0.026169447170428524,
+      "r": 0.08,
+      "g": 0.5312,
+      "h": 0.03,
+      "N": 8.483145882525143,
+      "completeValuation": false,
+      "interpretation": "冻结历史正现金率，仅隔离净现金桥影响；非当前正常化估值"
+    },
+    {
+      "name": "不扣质押定存及证券",
+      "EV": 278531.63,
+      "F": 605.1386849852797,
+      "R": 23123.862,
+      "f": 0.026169447170428524,
+      "r": 0.1,
+      "g": 0.5312,
+      "h": 0.03,
+      "N": 9.779572765144088,
+      "completeValuation": false,
+      "interpretation": "冻结历史正现金率，仅隔离净现金桥影响；非当前正常化估值"
+    },
+    {
+      "name": "仅扣现金等价物",
+      "EV": 281292.463,
+      "F": 605.1386849852797,
+      "R": 23123.862,
+      "f": 0.026169447170428524,
+      "r": 0.08,
+      "g": 0.5312,
+      "h": 0.03,
+      "N": 8.511194348549955,
+      "completeValuation": false,
+      "interpretation": "冻结历史正现金率，仅隔离净现金桥影响；非当前正常化估值"
+    },
+    {
+      "name": "仅扣现金等价物",
+      "EV": 281292.463,
+      "F": 605.1386849852797,
+      "R": 23123.862,
+      "f": 0.026169447170428524,
+      "r": 0.1,
+      "g": 0.5312,
+      "h": 0.03,
+      "N": 9.809167328366328,
+      "completeValuation": false,
+      "interpretation": "冻结历史正现金率，仅隔离净现金桥影响；非当前正常化估值"
+    }
+  ],
+  "market": {
+    "frozenDate": "2026-10-15 13:30 CST",
+    "priceTWD": 3705,
+    "marketCapTWDm": 320680,
+    "g": 0.5312,
+    "sourceArtifact": "tasks/results/p13-ninth-batch-financials.json",
+    "sourceHash": "34da76d5e80be290efae64e2a6f90afc33b04e7403131f0c191f70079f0482b5",
+    "notFreshQuote": true
+  },
+  "lease": {
+    "h1TotalCash": 187.668,
+    "h1Principal": 69.79,
+    "h1InterestAlreadyInOCF": 5.981,
+    "h1OtherCash": 111.897,
+    "futureCommitmentsTWDm": 312.989
+  },
+  "commitments": {
+    "standbyCreditUSDm": 700,
+    "licenseUSDm": 8.333,
+    "cloudMinimumAnnualUSDm": 8,
+    "cloudStart": "2026-01-01",
+    "cloudEnd": "2030-12-31"
+  },
+  "financing": {
+    "h1GdrNetTWDm": 16055.553,
+    "h1PrivateTWDm": 2362.5,
+    "h1OptionsTWDm": 166.4,
+    "h1NetFinancingTWDm": 18514.663,
+    "h1InvestmentCash": -8302.424,
+    "h1FX": 428.712,
+    "h1BeginningCash": 32627.305,
+    "h1EndingCash": 39405.227
+  },
+  "gdr": {
+    "newIssueUnits": 4000000,
+    "newGrossUSD": 510040000,
+    "newPriceUSD": 127.51,
+    "ratio": 1,
+    "unresolvedOutstanding": true,
+    "oldAuthorizationUnits": 7600000,
+    "citiInitialRegSUnits": 5608000
+  },
+  "companyComplete": false,
+  "coreComplete": false,
+  "goalComplete": false,
+  "publicationVerified": true,
+  "visualSources": {
+    "batch57-h1-p6.png": "8ed5bdac7837e2a4d016311e3a0aa7d321ac466a0ad5c85ee843a1888dfb205a",
+    "batch57-h1-p14.png": "61dfbcd9dc649a97fa10e9320517c1876f651a2007f4979d8419618e26f3d616",
+    "batch57-h1-p15.png": "e1eca5278be8409ae7a914d07fc88ff60411692f25b3f9b996a395e638e5f224",
+    "batch57-h1-p23.png": "402e55845abe4d4f49329d63af1c8ef4038b1f330ee5b030301f8e96faa43e48",
+    "batch57-h1-p32.png": "ec665d4e115967a2ee9fa533050f3797939ed82225c8e5b40e413c8c17272773",
+    "batch57-h1-p35.png": "b6fa3a0e707df60567076ad0b666e5b047a78bd495e32e7da0216832aa9955bd",
+    "batch57-h1-p59.png": "429b6e2ee1d1efa1e7d62c88b2dd21df67e615e5db3655fcd2a6e4a5d0e7d231",
+    "batch57-h1-p60.png": "e9aa9f7d4741f25f7b426c023183b3eccccf2f806638004e233380556ff95e93"
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "companies/TLN.md": "55b233e44b2a156025dcdebdfeef2841d877dc612527fc8fb78a94e9fcd845fd",
+    "companies/ASML.md": "54678dcde320e9601b69ae6e6f677d31a699c952575dc0f3a588122798fdce93",
+    "companies/6920-T.md": "f6047ad3a8518cb319e3f64ce489dc0b7df3e0ce32775624df7907b8e1fc9b82",
+    "companies/6146-T.md": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336",
+    "companies/SNPS.md": "65e884b0cafdd8eee550c78e8be64c7460a9e0566f914e964dc3b18e6d943b71",
+    "companies/CDNS.md": "320da915d20582ec68797c68e8922af8877fc64e7d598c0d5e24005b2941c1cb",
+    "companies/MRVL.md": "ed3cfaa6d1ad01df2fd3ac722292b8f015f88d407d102b17af6996241cb927c3",
+    "companies/APLD.md": "6318327c61feb50013c299a9aa9435558544a1950cb0309708ec2093db1930e4",
+    "companies/ONTO.md": "030c1bafdc2f5273c9f795d26cfd7e293436d8682f8304746b8e512a73dd0860",
+    "companies/600089-SS.md": "098216759bd55a38eee8a3a14fe46984c497078d20fb60de0f3f35c3a2928fbe",
+    "companies/CAMT.md": "5686ab3aaad56b5d993dc618d5f9848efa369a5b1d29faa1dd083cafa7e00a5c",
+    "companies/298040-KS.md": "a1c94ad0896dc8b275b2d9df685c19a050394f7c11ffe977f4a1ed4a386efff5",
+    "companies/267260-KS.md": "4f2f697ec7fb3858ddd413ee60836535f7014010deb9a926b9bcd03f94a80c7a",
+    "companies/NRG.md": "c855553fa2bcae35721ac97dfb82cec2d86f40348be5876855cbabd18798ceea",
+    "companies/AVGO.md": "e067c44f9198390badff1ddd94ae5e0666beda3c1fc324aae7376e85b34a0d49",
+    "companies/CEG.md": "fc63282996e2f5410c6a346f9910fae34d946d3a74a35c00cd4ab483765bf262",
+    "companies/WULF.md": "8ebac5003fe4069ed1ac9d90161103b95a6524a6016408ff54b2e36cc9866f8f",
+    "companies/VST.md": "57c67396d072c4809febdcd2a15c5d879ed57539e962225c3625b90e1d2b2d77",
+    "companies/3443-TW.md": "eb6e2cb65731acb8954c4d7a77c44ff4f9ff79219073b882a081423910147df4",
+    "companies/BESI-AS.md": "d6829bf79cd5aedbba1043cf2b22032025881443be12172ecf568e2469dee16e",
+    "companies/2330-TW.md": "ae0eb9113a49add0143dd56f5bae00c651ea5624c9cad03ac4e539ddc3b041b6",
+    "constraints/C11-leading-edge-foundry.md": "2d4b8fc4bc9984c3e979e2034b965a817c334d96983ed7bf71f955ead0f62332",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "387d08dc0a396ddfc944db5bbe8c69654be0ca681cabb8cf81b8d4edd29a1e82",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "6ee86819c82b691768c9f84dca8ed696fc83c80d367337942bbc43142f9e0923",
+    "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+    "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "5941cd77c12fe8907852fde61b87c2cb4a1f2f1270466d6e527f4d55aa1d54ac",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "15fed8b103a6909eb04e2a01fead851f36d77a66fba6bda9b437f3689cdf7c20",
+    "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "d7e8d6a5c77f15d3bb8e52287116ed545fc627fd8d0eb3fff7bf4d675de5524e",
+    "constraints/_status.md": "7fe96e914e4b5924f5a13c92c1a46210481688a35391effc471d19d30f161968",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "368e95391d7a801c3a1b0640bddf56d21f2961c7cbb0f9c6875623193b6ba719",
+    "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "70fa1375031c7b79f35903c3730cce96d7b85bf64a0985ebaa5c807603104be1",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6"
+  },
+  "scanUpdates": {
+    "C02-7": {
+      "previousReading": "【事实／报价·数据商】2026-10-14美东收盘：AVGO346.25美元、市值1.65万亿美元/TTM PE44.20；MRVL245.28美元、市值2150.9亿美元/82.41。来源：https://stockanalysis.com/stocks/avgo/statistics/、https://stockanalysis.com/stocks/mrvl/statistics/；核验2026-10-15。世芯同日行情尚未补核，旧10月8日值不混列；盈利分母及跨交易所时区须分别核对，单次报价不能判定连续上升或阶段。",
+      "reading": "【第五十七批估值分母补核2026-10-16】世芯半年质押定存11,178.011百万新台币，旧净现金桥不等于可用现金；本批固定10月15日行情，不增加新报价期次，TTM租赁后现金−2,502.515，来源：https://www.alchip.com/upload/2026_10_14/3_20261014163104otro1wfvN0.pdf附注8/28及现金表。",
+      "status": "部分读数"
+    }
+  },
+  "engineeringFix": {
+    "problem": "390px长负数拆成两行",
+    "cause": "prose overflow-wrap:anywhere继承到数字单元格",
+    "fix": "Markdown仅标记纯数字单元格，CSS保持单行，描述继续换行",
+    "files": [
+      "site/src/lib/kb.ts",
+      "site/src/styles/global.css",
+      "site/tests/p13-numeric-tables.test.mjs"
+    ],
+    "initialFailureEvidence": "/tmp/ai-chain-p13-20261015/batch57-layout-before-fix.json",
+    "redTestLog": "/tmp/ai-chain-p13-20261015/batch57-numeric-red.log",
+    "verifiedTests": 129
+  }
+}

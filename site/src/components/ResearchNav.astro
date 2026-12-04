@@ -1,0 +1,6 @@
+---
+interface Props { active: 'map' | 'targets' | 'rotation' }
+const { active } = Astro.props;
+const tabs = [['map', '/atlas/', '产业图谱'], ['targets', '/targets/', '公司载体库'], ['rotation', '/rotation/', '迁移推演']];
+---
+<nav class="section-nav" aria-label="三个研究模块">{tabs.map(([key, href, title]) => <a href={href} aria-current={key === active ? 'page' : undefined}>{title}</a>)}</nav>

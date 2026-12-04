@@ -1,0 +1,21 @@
+---
+import type { Entry } from '../lib/kb';
+import { reliefWindow } from '../lib/views';
+interface Props { entry: Entry; relief?: boolean }
+const { entry, relief = false } = Astro.props;
+const c = entry.dossier;
+const window = c?.next.window;
+const label = window ? window[0] === window[1] ? window[0] : window.join('—') : '未知';
+const fallback = !relief && !window && c ? reliefWindow(c) : null;
+const summary = c?.summary[0] ?? '摘要：未填';
+const windowLabel = `观察窗：${label} · 推断${fallback ? ` · 缓解窗口：${fallback.label} · 推断` : ''}`;
+---
+<article class="evolution-card" data-card-id={entry.id} title={summary}>
+  <div class="evolution-card-heading">
+    <h3><a href={`/c/${entry.id}/`} title={`${entry.id} ${entry.name}`}>{entry.id} {entry.name}</a></h3>
+    <span class="pill" data-stage={entry.stage}>{entry.stage}</span>
+    <span class="evolution-supply" title={`供需：${c?.supply ?? '未填'}`}>供需：{c?.supply ?? '未填'}</span>
+  </div>
+  <p class="evolution-window" title={[windowLabel, c?.next.windowText].filter(Boolean).join(' · ')}>{windowLabel}</p>
+  <span class="sr-only">{summary}</span>
+</article>

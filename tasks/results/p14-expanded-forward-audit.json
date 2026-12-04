@@ -1,0 +1,55 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-18T23:24:35.529928+00:00",
+  "status": "published; full research objective incomplete",
+  "validation": {
+    "modelChecks": 19,
+    "financialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 177,
+    "HTTPRoutes": 11,
+    "numericCellsMatched": 100,
+    "layoutCombinations": 4,
+    "screenshotsVisuallyInspected": 4,
+    "actualPagefindClick": true
+  },
+  "evidence": [
+    "p14-expanded-forward-http.json",
+    "p14-expanded-forward-layout.json",
+    "p14-expanded-forward-search.json",
+    "p14-expanded-source-recheck.json"
+  ],
+  "logs": [
+    "/tmp/ai-chain-project-review-tests.log",
+    "/tmp/ai-chain-p14-expanded-build.log"
+  ],
+  "hashes": {
+    "tasks/p14_expanded_conditional_dcf.py": "338a60ec7ac2b0c42f152f0ccd6e7284feb02327e306aee77598f65fd9511644",
+    "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+    "reviews/2026-10-19-expanded-reinvestment-valuation.md": "ca45e52b11a1a8eaef578672f731689d62888b9606232afe28efbc0502151339",
+    "companies/ASML.md": "6d28759656edcb4a3e15059056daa0022ba7c1ad8fe946c92bfa01043b42618b",
+    "companies/2330-TW.md": "510877a8cc25c07ddd22d31df2b411a6eba2e373b33e9adad5563d679d468ebd",
+    "companies/AVGO.md": "ac2ee57a85bf595be76bf36162c922933b9aa3f4b1593307b0900d861f25c4ab",
+    "companies/SNPS.md": "8d70f21139a4a7a7bfecb13ee0aeeab1ce8cafcc15a2dd096ada0db2e6a840a8",
+    "signals/_valuation-readiness.md": "e873ae668229af68643785f083b0497112cc068d7bb71d71f30705f39b5637a1",
+    "signals/_weekly-status.md": "85cf6d6f10d9308cc27acc4cb978723ad0d1abb80fe76aad43f103cb0304580b",
+    "docs/PHASE.md": "daf6d672c6dda749856828901e75716a8e343598d05280e6262dc6e344b9d74d",
+    "docs/BRIEF.md": "83a7cbb6277f628450dd4e467b58a35a812ed53a27fc109f3943a3d5e721d256",
+    "docs/NEXT-PHASE.md": "ac6a54b3adbf51801b6ca15a2e029ee264827d0f545cfcca429fcea432d83a59",
+    "watchlist.md": "ef9f4f6089f755970e71cadc900ac3ef2f9467128c2bd4c23ff9eff9e10fee1b"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosureCheckpoints": "Recent official calendar review and high-value partial closures retained; future actual disclosures pending. No new comprehensive scan or quotes in this publication.",
+    "2_nineCards": "Nine six-field cards preserved; full product evidence incomplete.",
+    "3_cashValuation": "Nine of 22 company forward models now published. Normalization, unknown capital adjustments, current market pairing and remaining 13 companies incomplete.",
+    "4_sharedStatus": "11 actual HTTP routes match current dist; homepage/targets/progress/brief share current research source. Latest four-company report searchable and readable."
+  },
+  "legacyFullAcceptance": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "previousTurnClassification": "progress: review established missing publication via actual 404 and stale handoff, determining next action; no external blocker streak",
+  "goalComplete": false
+}

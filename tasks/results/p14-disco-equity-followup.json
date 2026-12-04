@@ -1,0 +1,137 @@
+{
+  "verifiedAt": "2026-10-19T09:31:51.928575+00:00",
+  "date": "2026-10-19",
+  "baselineResultSha256": "ad56e559144a577c0e9a9d51898547bddf3493332d52775102c4614f95a479c0",
+  "sources": {
+    "rs-aug": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/news/202608072_Notice%20Concerning%20Completion%20of%20Payment%20for%20Issuance%20of%20New%20Shares%20as%20Restricted%20Stock-Based%20Remuneration.pdf",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/disco-rs-aug.pdf",
+      "sha256": "d5c36294fc5c77aa553c8d76d00a34cc0c18d744513c41ed16e5cb9b815ebdb1",
+      "pdfPages": 1,
+      "actuallyViewedPages": [
+        1
+      ]
+    },
+    "options-aug": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/news/202608071_Notice%20Concerning%20Finalization%20of%20Details%20Regarding%20Issuance%20of%20Stock%20Options%20%28Share%20Acquisition%20Rights%29%20to%20the%20Company%E2%80%99s%20Executive%20Officers.pdf",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/disco-options-aug.pdf",
+      "sha256": "93eebf25d390b2a7f02b22a13d69bd5e939be74393ba46809c4d5df2b74b7fe2",
+      "pdfPages": 1,
+      "actuallyViewedPages": [
+        1
+      ]
+    },
+    "rs-july": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/news/202607231_Notice%20Concerning%20Issuance%20of%20New%20Shares%20as%20Restricted%20Stock-Based%20Remuneration.pdf",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/disco-rs-july.pdf",
+      "sha256": "644dd812198e0262b61a6f1645a662f533db14755d45d2b28dc821f8cf654d3f",
+      "pdfPages": 3,
+      "actuallyViewedPages": [
+        2
+      ]
+    },
+    "options-july": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/news/202607232_Notice%20Concerning%20Offering%20Terms%20of%20Stock%20Options%20%28Share%20Acquisition%20Rights%29%20to%20the%20Company%E2%80%99s%20Executive%20Officers.pdf",
+      "path": "/tmp/ai-chain-p14-remaining-source-1/disco-options-july.pdf",
+      "sha256": "f3fd73280ed850985d0852708706752ff9f1c16945e5cf77f2bade15064db11e",
+      "pdfPages": 4,
+      "actuallyViewedPages": [
+        2,
+        3
+      ]
+    }
+  },
+  "restrictedShares": {
+    "actualIssuedIncrement": 3000,
+    "issuancePriceJPY": "68590",
+    "issuanceAmountMillionJPY": "205.77",
+    "settlement": "remuneration claims contributed in kind",
+    "externalCashReceiptFromThisContribution": 0
+  },
+  "options": {
+    "rights": 36,
+    "sharesPerRight": 100,
+    "contingentShares": 3600,
+    "grantDateAmountMillionJPY": "74.0376",
+    "issueSettlement": "terms permit remuneration-claim offset; actual cash settlement not separately verified",
+    "actualIssueCashReceipt": null,
+    "exercisePriceJPY": "71426",
+    "exerciseStart": "2028-08-08",
+    "exerciseEnd": "2034-08-07",
+    "hypotheticalFutureFullExerciseMillionJPY": "257.1336",
+    "actualFutureExerciseCash": null,
+    "currentClaimFairValue": null,
+    "actualPeriodExpenseAndTax": null
+  },
+  "comparison": {
+    "closeDate": "2026-10-16",
+    "priceJPY": "53850.00",
+    "juneNetShares": 108467725,
+    "referenceSharesAfterOnlyKnownRS": 108470725,
+    "referenceMillionJPY": "5841148.54125",
+    "referenceChangeMillionJPY": "161.55000",
+    "unchangedWorkingEquityIntercept": "2075675.4761896273",
+    "comparisonGapIntercept": "3765473.0650603727",
+    "residual": "U_D remains unknown, including subsequent award/expense/tax and claim net differences",
+    "currentNetShares": null,
+    "currentMarketCapitalization": null,
+    "currentFairValue": null
+  },
+  "limits": [
+    "June treasury is retained only as a dated baseline; other changes remain unknown.",
+    "RS issuance amount is not cash or an extra capital deduction on top of issued-share dilution.",
+    "Option grant-date amount is not its October fair value or a confirmed current expense.",
+    "Old June option-rights proxy1197 is not deducted again; later claim/expense/tax net differences remain in U_D.",
+    "Future possible exercise cash is not current cash, not a forecast, and not added to capital.",
+    "No new normalised cash evidence; decisive cash/valuation gaps remain open."
+  ],
+  "checks": [
+    "RS August completion date",
+    "RS issuance amount reconciles",
+    "RS monetary claims contributed in kind",
+    "options represent contingent shares only",
+    "option terms permit claim offset; no cash receipt inferred",
+    "option exercise is a future period",
+    "option grant and exercise amounts differ",
+    "June net-share baseline, not EPS average",
+    "known RS increment only; options excluded",
+    "reference scale reconciles",
+    "reference delta is price times actual issued increment",
+    "conditional expression retains operating and capital assumptions",
+    "gap reconciles without inventing U",
+    "grant-date amount and hypothetical future exercise receipt reconciled",
+    "artifactFingerprints count",
+    "unchanged tasks/results/p14-besi-conditional-dcf.json",
+    "unchanged tasks/results/p14-cdns-conditional-dcf.json",
+    "unchanged tasks/results/p14-priority-conditional-dcf.json",
+    "unchanged tasks/results/p14-expanded-conditional-dcf.json",
+    "unchanged tasks/results/p14-supplier-conditional-dcf.json",
+    "unchanged tasks/results/p14-manufacturing-cash.json",
+    "unchanged tasks/results/p14-power-cash.json",
+    "unchanged tasks/results/p14-project-cash.json",
+    "checkedInputAndCodeFingerprints count",
+    "unchanged tasks/results/p14-besi-tax-bridge.json",
+    "unchanged tasks/results/p13-fiftieth-batch-besi.json",
+    "unchanged tasks/results/p14-cdns-capital-cash.json",
+    "unchanged tasks/results/p13-forty-fourth-batch-cdns.json",
+    "unchanged tasks/results/p13-sixty-eighth-batch-cdns.json",
+    "unchanged tasks/results/p14-cdns-lease-tax.json",
+    "unchanged tasks/p14_cdns_conditional_dcf.py",
+    "unchanged tasks/p14_besi_conditional_dcf.py",
+    "unchanged tasks/results/p13-fifty-fifth-batch-disco.json",
+    "unchanged tasks/results/p13-fifty-sixth-batch-guc.json",
+    "unchanged tasks/results/p13-forty-ninth-batch-lasertec.json",
+    "unchanged tasks/p14_priority_conditional_dcf.py",
+    "unchanged tasks/results/p13-seventy-fifth-batch-asml.json",
+    "unchanged tasks/results/p13-fifty-fourth-batch-tsmc.json",
+    "unchanged tasks/results/p13-fifty-first-batch-avgo.json",
+    "unchanged tasks/results/p13-forty-fifth-batch-snps.json",
+    "unchanged tasks/p14_expanded_conditional_dcf.py",
+    "unchanged tasks/p14_supplier_conditional_dcf.py",
+    "unchanged tasks/p14_manufacturing_cash.py",
+    "AGENTS unchanged"
+  ],
+  "checksPassed": 44,
+  "fullValuationComplete": false,
+  "goalComplete": false
+}

@@ -1,0 +1,42 @@
+<!doctype html><html lang="zh-CN"><head><meta charset="utf-8"><title>卡点迁移 · 五条有条件的路径</title><style>
+:root { color-scheme: dark; --bg:#0e1827; --panel:#132034; --dark:#0b1625; --head:#1b304a; --ink:#dce6f5; --muted:#afbed0; --rule:#2b4766; --blue:#4a98df; --green:#48bd79; --amber:#ecb02f; --orange:#ff7a4d; }
+* { box-sizing:border-box; }
+html,body { margin:0; padding:0; background:var(--bg); color:var(--ink); font-family:Arial,'PingFang SC','Microsoft YaHei',sans-serif; -webkit-font-smoothing:antialiased; }
+a { color:inherit; text-decoration:none; }
+.sheet { width:1680px; padding:22px; }
+.top { border:2px solid var(--rule); border-radius:10px; background:#15253a; display:grid; grid-template-columns:1fr 160px; }
+.top-main { padding:19px 22px 17px; }
+h1 { font-size:38px; line-height:1.22; margin:0 0 13px; letter-spacing:.2px; }
+.sub { font-size:21px; color:var(--muted); line-height:1.45; }
+.folio { border-left:2px solid var(--rule); display:flex; flex-direction:column; align-items:center; justify-content:center; gap:8px; font-size:32px; font-weight:700; }
+.folio small {font-size:18px; font-weight:400; color:var(--muted);}
+.lead { padding:17px 3px 18px; font-size:24px; line-height:1.5; font-weight:600; }
+.grid { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:16px; align-items:stretch; }
+.card { --accent:var(--blue); background:var(--panel); border:2px solid var(--rule); border-radius:10px; padding:12px; display:flex; flex-direction:column; min-width:0; }
+.card.green {--accent:var(--green)} .card.amber {--accent:var(--amber)} .card.orange {--accent:var(--orange)}
+.card h2 { margin:0 0 10px; border:2px solid var(--accent); background:var(--head); border-radius:7px; padding:11px 12px; font-size:27px; line-height:1.4; display:flex; gap:10px; align-items:flex-start; }
+.dot { background:var(--accent); border-radius:50%; width:20px; height:20px; flex:0 0 20px; margin-top:8px; }
+.summary,.status {background:var(--dark); border-radius:6px; padding:12px 13px; font-size:24px; line-height:1.55; margin-bottom:12px;}
+.rows { display:grid; gap:12px; margin:0 12px 16px; }
+.row {font-size:23px; line-height:1.55; }
+.row b {color:var(--muted); font-weight:700; margin-right:8px;}
+.callout { margin-top:auto; border:2px solid var(--accent); border-radius:7px; background:var(--dark); padding:12px 13px; font-size:23px; line-height:1.55; }
+.source { color:var(--muted); font-size:18px; line-height:1.45; margin:12px 2px 0; }
+.band { border:2px solid var(--rule); border-radius:10px; background:var(--panel); margin-top:16px; padding:16px 18px; }
+.band h3 {font-size:25px; margin:0 0 9px; color:var(--blue);}
+.band p {margin:0; font-size:23px; line-height:1.55;}
+.footer { padding:16px 3px 0; font-size:18px; line-height:1.5; color:var(--muted); display:grid; grid-template-columns:1fr auto; gap:20px; }
+.appendix .card h2 {font-size:25px; min-height:101px;}
+.appendix .status {font-size:21px; line-height:1.45;}
+.appendix .status strong {display:block; color:var(--accent); margin-bottom:5px;}
+.appendix .row {font-size:22px; line-height:1.5;}
+.appendix .rows {gap:12px; margin:0 9px 12px;}
+.companies {font-size:20px; line-height:1.55; padding:11px 12px; background:var(--dark); border-radius:6px; margin-bottom:14px; overflow-wrap:anywhere;}
+.companies b {color:var(--muted); display:block; margin-bottom:4px;}
+.company {display:inline;}
+.appendix .callout {font-size:21px; line-height:1.5;}
+.appendix .callout .reverse {margin-top:10px; border-top:1px solid var(--rule); padding-top:10px;}
+.appendix .callout b {color:var(--accent);}
+.appendix .source {font-size:17px;}
+@media print { @page{size:1680px 2240px;margin:0} body{-webkit-print-color-adjust:exact;print-color-adjust:exact;} }
+</style></head><body><main class="sheet editorial"><header class="top"><div class="top-main"><h1>卡点迁移 · 五条有条件的路径</h1><div class="sub">全部是待检验推演｜不预设概率，不设固定接力顺序｜方法更新 2026-10-22</div></div><div class="folio">05 / 22<small>产业研究 · V1</small></div></header><div class="lead">先确认原约束缓解与真实需求仍在，再检查同一对象的新约束；多个接口可能共同限制产出。</div><section class="grid"><article class="card amber"><h2><i class="dot"></i><span>MH01 · 芯片/HBM → 配套</span></h2><div class="summary">触发：芯片与HBM的客户认可交付增加，整机需求仍有效。</div><div class="rows"><div class="row"><b>可能转移</b>封装、基板、测试或互联限制整机合格交付。</div><div class="row"><b>支持需要</b>同批芯片配套、逐客户资格、机柜交付和可定位延误。</div><div class="row"><b>不能替代</b>只见晶圆扩产、HBM收入增长，不足以证明下游被卡。</div></div><div class="callout">否定/其他解释：下游已有余量，或整机需求下降。</div><div class="source">依据：BRIEF 五路径；迁移账本 MH01</div></article><article class="card amber"><h2><i class="dot"></i><span>MH02 · 机柜 → 站址上线</span></h2><div class="summary">触发：机柜具备交付条件，客户需求与资金已经落实。</div><div class="rows"><div class="row"><b>可能转移</b>并网、配电、液冷、工程或调试限制客户接受。</div><div class="row"><b>支持需要</b>同站址、同批次的设备就绪日与接口完成日，及延误原因。</div><div class="row"><b>实施样本</b>Childress已固定Horizon 1—4；交付目标与因果迁移分开检验。</div></div><div class="callout">否定/其他解释：设备仍未齐、融资失效、客户取消，或可换址分期。</div><div class="source">依据：BRIEF；迁移账本 MH02；CH01</div></article><article class="card amber"><h2><i class="dot"></i><span>MH03 · 推理负载 → 搬运资源</span></h2><div class="summary">触发：已付费的长上下文、高并发任务实际增长。</div><div class="rows"><div class="row"><b>可能转移</b>显存、带宽、缓存搬运、网络或存储成为限制。</div><div class="row"><b>支持需要</b>固定模型、质量、时延与并发，量测成功任务和资源消耗。</div><div class="row"><b>必须同步看</b>量化、缓存、路由与软件优化是否降低单位任务需求。</div></div><div class="callout">否定/其他解释：任务未付费，或效率改善抵消负载增长。</div><div class="source">依据：BRIEF；迁移账本 MH03；S06机制</div></article><article class="card amber"><h2><i class="dot"></i><span>MH04 · CPO → 工序重分配</span></h2><div class="summary">触发：CPO获得重复量产、客户验收与持续部署。</div><div class="rows"><div class="row"><b>可能转移</b>光源、耦合和测试增加；部分旧器件可能被替代。</div><div class="row"><b>支持需要</b>初单、认证、验收、复购和可靠性连续匹配，并拆材料清单。</div><div class="row"><b>仍然未知</b>全行业迁移日期及各工序最终增减量。</div></div><div class="callout">否定/其他解释：成本、维修或可靠性拖慢导入，旧路线继续共存。</div><div class="source">依据：BRIEF；迁移账本 MH04；S09</div></article><article class="card orange"><h2><i class="dot"></i><span>MH05 · 新供给 → 需求与资金</span></h2><div class="summary">触发：供给已经投入，但真实收费、续用或回款落后。</div><div class="rows"><div class="row"><b>可能转移</b>问题转到负载吸收、利用率、融资和最终付款。</div><div class="row"><b>支持需要</b>同项目设备与负载时间差、非关联净付款与可用资金。</div><div class="row"><b>先排除</b>短期爬坡、季节、迁移或收入确认时点差异。</div></div><div class="callout">反证：客户上线补齐、真实付款兑现；不能由暂时闲置推断需求崩塌。</div><div class="source">依据：BRIEF；迁移账本 MH05</div></article><article class="card blue"><h2><i class="dot"></i><span>判定纪律 · 不把标签当回测</span></h2><div class="summary">当前五条父路径：完整迁移因果均未达到可评分条件。</div><div class="rows"><div class="row"><b>先登记</b>固定对象、产出口径、支持/否定条件、事件窗与资料截止。</div><div class="row"><b>再判断</b>原件按事实、计划、推断分别记录；同一主体复述不算独立佐证。</div><div class="row"><b>共同绑定</b>只放松一道接口而产出未增，若其他必要接口未齐，仍不可判定。</div></div><div class="callout">当前状态：1项子样本交付目标观察中；不能计成迁移已验证或股票轮动命中。</div><div class="source">依据：ROTATION-METHOD；迁移账本；CH01 v1.1</div></article></section><section class="band"><h3>阶段标签的边界</h3><p>S0潜伏 → S1显现 → S2确认 → S3共识顶 → S4供给响应 → S5解除/过剩，只记录原研究周期位置。不是估值评级；历史标签不构成事前预测样本，不能用其统计股票收益命中率。</p></section><footer class="footer"><span>BRIEF.md 五条条件路径；ROTATION-METHOD.md；signals/_migration-hypotheses.md（10-22）</span><span>AI产业链研究 · 2026-10-22</span></footer></main></body></html>

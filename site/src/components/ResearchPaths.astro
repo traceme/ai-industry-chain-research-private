@@ -1,0 +1,42 @@
+---
+import type { KnowledgeBase } from '../lib/kb';
+import { targets, targetCard } from '../lib/views';
+interface Props { kb: KnowledgeBase; mode?: 'map' | 'rotation' }
+const { kb, mode = 'map' } = Astro.props;
+const companies = mode === 'map' ? targets(kb).map((c) => targetCard(c, kb)) : [];
+const { themes, optics, horizons } = kb.research;
+---
+{mode === 'map' ? <>
+  <section class="research-section" aria-labelledby="research-themes"><div class="research-section-head"><div><p class="kicker">RESEARCH DIRECTIONS</p><h2 id="research-themes">从一条主线开始</h2></div><a href="/framework/">研究框架与证据入口 ↗</a></div>
+    <div class="research-themes">{themes.map((theme, i) => <a class="research-theme" href={`/targets/?theme=${theme.id}`} data-research-theme={theme.id}><span class="research-number">0{i + 1}</span><h3>{theme.title}</h3><p>{theme.question}</p><small>{theme.scope}</small><span class="research-theme-footer">{theme.ids.length} 个登记项 <b>对应公司 →</b></span></a>)}</div>
+  </section>
+  <section class="research-section optics-section" aria-labelledby="optics-path"><div class="research-section-head"><div><p class="kicker">SPOTLIGHT / OPTICAL INTERCONNECT</p><h2 id="optics-path">光互联：沿交付链拆解瓶颈</h2><p class="source-note">从上游材料到规模交付。节点表示依赖关系；判断均为研究推断，状态以关联档案为准。</p></div><a href="/targets/?theme=optics">光互联公司 →</a></div>
+    <ol class="research-chain">{optics.map((step, i) => {
+      const related = step.tickers.flatMap((ticker) => companies.filter((c) => c.key === ticker && !c.registerOnly && c.tickers.some((t) => t.ticker === ticker && t.market === '美国' && t.vehicle !== 'OTC') && c.constraints.some((r) => step.ids.includes(r.id))));
+      return <li data-optics-step={step.id}><span class="chain-index">{String(i + 1).padStart(2, '0')}</span><div class="chain-body"><h3>{step.title}</h3><p>{step.thesis}</p><details><summary>下一项验证</summary><p>{step.check}</p></details></div><div class="chain-evidence"><div class="research-tickers">{related.map((c) => <a href={`/targets/#${encodeURIComponent(c.key)}`}><code>{c.key}</code></a>)}</div><div class="research-links">{step.ids.map((id) => <a href={`/c/${id}/`}>{id} ↗</a>)}</div><small>{related.length ? '子环节业务关联 · 非纯度排名' : '本子环节暂不列直接美股载体'}</small></div></li>;
+    })}</ol>
+    <a class="research-next" href="/rotation/#research-scenarios"><span>如果这一环缓解，下一处约束在哪里？</span><strong>进入轮动框架 →</strong></a>
+  </section>
+</> : <>
+  <section class="research-section" aria-labelledby="rotation-questions"><div class="research-section-head"><div><p class="kicker">FOLLOW THE CONSTRAINT</p><h2 id="rotation-questions">沿供给变化，追踪下一处约束</h2></div><a href="/framework/">阅读推演口径 ↗</a></div><div class="research-horizons">{horizons.map((h, i) => <article><span class="research-number">0{i + 1}</span><h3>{h.title}</h3><p>{h.description}</p></article>)}</div></section>
+  <section class="research-section" aria-labelledby="research-scenarios"><div class="research-section-head"><div><p class="kicker">CONDITIONAL PATHWAYS</p><h2 id="research-scenarios">主线的验证与反证</h2><p class="source-note">条件推演【推断】。逐条验证后启动复核；各主线可同时成立，不预设轮动顺序。</p></div></div>
+    <div class="research-pills" role="group" aria-label="轮动主题"><button type="button" data-scenario-theme="" aria-pressed="true">全部主线</button>{themes.map((t) => <button type="button" data-scenario-theme={t.id} aria-pressed="false">{t.title}</button>)}</div>
+    <div class="research-scenarios">{themes.map((theme) => <article data-scenario={theme.id}><p class="kicker">{theme.scope}</p><h3>{theme.title}</h3><p class="scenario-question">{theme.question}</p><dl><dt>继续验证</dt><dd>{theme.trigger}</dd><dt>什么会推翻判断</dt><dd>{theme.refutation}</dd></dl><div class="research-links">{theme.ids.map((id) => <a href={`/c/${id}/`}>{id}</a>)}</div><a class="scenario-company" href={`/targets/?theme=${theme.id}`}>查看对应公司 →</a></article>)}</div>
+  </section>
+</>}
+<script>
+  const buttons = [...document.querySelectorAll<HTMLButtonElement>('[data-scenario-theme]')];
+  function selectTheme(theme: string) {
+    if (!buttons.some((b) => b.dataset.scenarioTheme === theme)) theme = '';
+    buttons.forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.scenarioTheme === theme)));
+    document.querySelectorAll<HTMLElement>('[data-scenario]').forEach((card) => { card.hidden = Boolean(theme && card.dataset.scenario !== theme); });
+  }
+  buttons.forEach((button) => button.addEventListener('click', () => {
+    const theme = button.dataset.scenarioTheme!; selectTheme(theme);
+    const url = new URL(location.href); if (theme) url.searchParams.set('theme', theme); else url.searchParams.delete('theme'); history.replaceState(null, '', url);
+  }));
+  if (buttons.length) {
+    selectTheme(new URLSearchParams(location.search).get('theme') || '');
+    window.addEventListener('popstate', () => selectTheme(new URLSearchParams(location.search).get('theme') || ''));
+  }
+</script>

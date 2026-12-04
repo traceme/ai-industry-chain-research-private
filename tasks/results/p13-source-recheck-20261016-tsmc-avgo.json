@@ -1,0 +1,106 @@
+{
+  "asOf": "2026-10-16",
+  "previousGoalTurnClassification": "progress: batch101 published new SNPS/VST/WULF capital contract evidence",
+  "currentGoalTurnClassification": "no_progress",
+  "consecutiveNoMaterialProgressTurns": 1,
+  "scope": "TSMC remaining September 6-Ks, quarter-end shares/dividend pages; Broadcom September earnings 8-K and exhibit",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000660/tsm-monthend6kx20260924.htm",
+      "publicationDate": "2026-09-24",
+      "period": "2026-08",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-20261016-tsmc-monthend.txt",
+      "sha256": "5a9b786c3042563eb149cebb7a437374af8073e54ff00b97245b1aa864bd72d2",
+      "nature": "issuer first party; Jina reading route; issuer/SEC mirrors not independent"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000552/tsm-dividendadjustmentx202.htm",
+      "publicationDate": "2026-09-01",
+      "period": "2026Q1 distribution scheduled 2026-10-08",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-20261016-tsmc-dividend.txt",
+      "sha256": "2ebf4ab0e6bee780381d84fee1bb3fcaf1ab50da93149a134b22558321c9930d",
+      "nature": "issuer first party; Jina reading route; issuer/SEC mirrors not independent"
+    },
+    {
+      "url": "https://investor.tsmc.com/english/fundamentals",
+      "publicationDate": "dynamic; publication date not stated",
+      "period": "2026-09-30 shares",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-20261016-tsmc-fundamentals.txt",
+      "sha256": "c101cb5728deb8e6252dc74c8348da18dd5cde4947519d0e9ba32b6f1cb53d5b",
+      "nature": "issuer first party; Jina reading route; issuer/SEC mirrors not independent"
+    },
+    {
+      "url": "https://investor.tsmc.com/english/dividends/1q26",
+      "publicationDate": "dynamic; publication date not stated",
+      "period": "2026Q1 dividend; distribution date 2026-10-08",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-20261016-tsmc-dividend-page.txt",
+      "sha256": "5fb1999a804a221038920dc9f593b05235c0c13f8ef50549300f3a2f017fc2ea",
+      "nature": "issuer first party; Jina reading route; issuer/SEC mirrors not independent"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-20260902.htm",
+      "publicationDate": "2026-09-02",
+      "period": "quarter ended 2026-08-02",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-20261016-avgo-8k.txt",
+      "sha256": "250bedd293cb18da8a85a7fb8e037cf5ab1d5808561c29d08006d708ca37d64b",
+      "nature": "issuer first party; Jina reading route; issuer/SEC mirrors not independent"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-08022026x8kxex99.htm",
+      "publicationDate": "2026-09-02",
+      "period": "quarter ended 2026-08-02",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-20261016-avgo-ex99.txt",
+      "sha256": "f67944a3e4e4870a46ce6766f178b51428113d299da43e55e2f56d187be9ecd3",
+      "nature": "issuer first party; Jina reading route; issuer/SEC mirrors not independent"
+    }
+  ],
+  "findings": [
+    {
+      "topic": "TSMC monthly 6-K",
+      "result": "August approved capital appropriations by category, not actual Q3 cash investment; no current Q3 intangible/lease cash or node-specific earnings. The no-assets/no-bonds/no-cancellations entries apply to August and must not be generalized to September/October."
+    },
+    {
+      "topic": "TSMC dividend adjustment",
+      "result": "First-quarter dividend per share changed following reclaimed restricted shares; scheduled distribution date and per-ADS gross/net amounts are not a reconciled post-quarter issuer cash balance or personal account receipt."
+    },
+    {
+      "topic": "TSMC official quarter-end shares",
+      "result": "Issuer fundamentals lists 25,932 million common shares as of September30. Rounded quarter-end share count is not a dated October15 current-share rollforward; it does not explain the data-provider market-cap discrepancy or justify silently carrying shares forward."
+    },
+    {
+      "topic": "TSMC attribution check",
+      "result": "Q3 condensed PDF distinguishes total net income 763,341 and parent income 763,064 NTD million. Nine-month parent income is 2,042,106; this is the value already used in company profile. No correction to current attribution bridge warranted."
+    },
+    {
+      "topic": "Broadcom 8-K/ex99",
+      "result": "Quarter ended August2 earnings announcement previously covered via IR. Revenue29,591, OCF14,197 and FCF13,665 million USD match existing profile. AI semiconductor revenue combines custom accelerators and networking; no custom standalone profit/cash gap closed."
+    }
+  ],
+  "readLimitations": [
+    "Only identified sources were read; does not prove the required fields are undisclosed everywhere.",
+    "TSMC Q3 PDF text was read through web; direct PDF download returned HTTP403. No new local PDF image review is claimed.",
+    "Rounded shares, dividend schedules and investment approvals are retained here as source observations; not published as new full valuation evidence."
+  ],
+  "additionalWebSource": "https://investor.tsmc.com/chinese/encrypt/files/encrypt_file/reports/2026-10/3a94d1034b9e6b22446b674f7aaf3d088a12a193/FS.pdf",
+  "requiredEvidenceStillMissing": [
+    "TSMC Q3 full intangible/lease investment and normal maintenance capital",
+    "TSMC node-specific net price/cost/profit and cash",
+    "TSMC current valuation-date carrier shares/FX/cash pairing",
+    "Broadcom XPU independent profit/cash and complete normalized valuation"
+  ],
+  "nextAction": "Continue other unresolved company/core prerequisites; revisit these TSMC topics on complete Q3 notes or a dated capital/cash rollforward. Do not reread the September budget/dividend notices as evidence of actual Q3 investment or current cash.",
+  "publishedStateChanged": false,
+  "publishedManifest": "tasks/results/p13-101st-batch-final-build.json",
+  "publishedHashesAllMatch": true,
+  "publishedFilesVerified": 17,
+  "goalComplete": false,
+  "goalStatus": "active",
+  "wholeGoalBlockedProven": false,
+  "note": "This source audit closes no required core/financial field and is not counted as a substantive batch. No website rebuild: published research files unchanged."
+}

@@ -1,0 +1,707 @@
+{
+  "asOf": "2026-10-16",
+  "scope": [
+    "C48-7",
+    "C52-6",
+    "C52-9",
+    "C61-1"
+  ],
+  "sources": [
+    {
+      "key": "bloom-q2",
+      "url": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Record-Second-Quarter-2026-Financial-Results-and-Raises-Full-Year-2026-Guidance/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-bloom-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5cc346ac534f4aaded5f85c46f71d4cf069f5deb3ff0f6afb38e38db8a97830d",
+      "bytes": 40200,
+      "publicationDate": "2026-07-28",
+      "reportPeriod": "2026Q2/Q1及2025Q2；季度表",
+      "claimNature": "US GAAP集团实绩",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "bloom-q425",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-reports-fourth-quarter-and-full-year-2025-financial-results-with-record-full-year-revenues/",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-q425.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "854bcd7ca874d5cd7b07d346651ec2ec032d83754d895a822528136ff24ffbc8",
+      "bytes": 48461,
+      "publicationDate": "2026-02-05",
+      "reportPeriod": "2025Q4，单季度",
+      "claimNature": "US GAAP集团实绩",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "bloom-10qa",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050325/be-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-10qa.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ae0e08357abc81b9fff704b30af214aeaae6d3d5f4eb6cd3c8029a6a53b14c51",
+      "bytes": 117799,
+      "publicationDate": "2026-07-29",
+      "reportPeriod": "2026Q2及H1；更正客户集中度期间",
+      "claimNature": "SEC原始申报，修正版本；不是SEC背书",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "bloom-oracle",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-bloom-oracle.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1fc99b9c5592e8de729d50bffd3ee698f4bf14447ffcdbaf7336a41d13134420",
+      "bytes": 6023,
+      "publicationDate": "2026-04-13",
+      "reportPeriod": "首批1.2GW/上限2.8GW；历史55日",
+      "claimNature": "合同/计划/公司验收主张",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "bloom-connect",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-introduces-power-connect/",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-connect.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "270c0eb57cc0b113096bce52c985703bdbbf4425e6a30bb05b5781491c74c51c",
+      "bytes": 5518,
+      "publicationDate": "2026-08-19",
+      "reportPeriod": "Power Connect安装缩时主张",
+      "claimNature": "公司产品预期，不是逐站验收实绩",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "bloom-mitac",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-continues-to-set-the-standard-for-ai-onsite-power-with-expanded-mitac-partnership/",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-mitac.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0952a608d46d38bdd9747ecaeb2837255ba00d342c0e8787822f374089b415fc",
+      "bytes": 8807,
+      "publicationDate": "2026-08-06",
+      "reportPeriod": "Fremont计划与San Jose既有安装",
+      "claimNature": "合作公告；容量口径与验收未配对",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "bkr-q2",
+      "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Second-Quarter-2026-Results/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bkr-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f0da793c45a74f619ffd9e03ab87f2db569acfdc2d68c0d6224f0f1c9ed685ab",
+      "bytes": 35800,
+      "publicationDate": "2026-07-26",
+      "reportPeriod": "2026Q2合同订单",
+      "claimNature": "订单与框架容量分开",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "cat-q2",
+      "url": "https://www.prnewswire.com/news-releases/caterpillar-reports-second-quarter-2026-results-302841940.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cat-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9d13b5f4415f911432e5173221f3c6040a7375add3b978c96c238ec7f5bee5d5",
+      "bytes": 57472,
+      "publicationDate": "2026-08-04",
+      "reportPeriod": "2026Q2 Power Generation销售",
+      "claimNature": "公司委托PRNewswire发布；非独立验证",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "nuscale-q2",
+      "url": "https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-second-quarter-2026-results",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-nuscale-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1bb17f4b13345f19b2600cd9a12ad69ea3aeb6b32205e4dee713b48279c82d85",
+      "bytes": 10356,
+      "publicationDate": "2026-08-05",
+      "reportPeriod": "2026Q2项目进度",
+      "claimNature": "最终PPA谈判/附条件推进",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "nrc-us460",
+      "url": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/past-licensing-activities/nuscale-us460/application-documents",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-nrc-us460.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ebc5c81b833e42578b0987266ada003afcfaee99cef444ff4168c0dc32ceda7f",
+      "bytes": 32447,
+      "publicationDate": "2025-05-29",
+      "reportPeriod": "US460标准设计批准发出日",
+      "claimNature": "监管机构实际设计批准，非站址COL",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "nrc-nuscale",
+      "url": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/pre-application-activities/nuscale",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-nrc-nuscale.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6a607ba0f65374c217c24efcfde5dad4220328007ab2708746b3a040ea9d4e00",
+      "bytes": 32061,
+      "publicationDate": "2026-09-15",
+      "reportPeriod": "页面更新日；未来COL申请前沟通",
+      "claimNature": "监管机构状态页，非项目商运",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "oklo-pdsa",
+      "url": "https://oklo.com/newsroom/u-s-department-of-energy-approves-preliminary-documented-safety-analysis-for-aurora-powerhouse-a",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-pdsa.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5e9564e3f56dd5d254381f45005a1d09a27cece749f827f9d64ee62a52aba680",
+      "bytes": 3696,
+      "publicationDate": "2026-06-11",
+      "reportPeriod": "Aurora-INL PDSA批准",
+      "claimNature": "公司对DOE批准的一手陈述",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "oklo-pdc",
+      "url": "https://oklo.com/newsroom/news-details/2026/Oklos-NRC-Principal-Design-Criteria-Topical-Report-Approved-for-Aurora-Powerhouse-in-Idaho/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-pdc.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "d299107ba392fd906b15c29bbf199af08e0aafc3869c8094ae1c7a449baf8cf2",
+      "bytes": 2930,
+      "publicationDate": "2026-05-06",
+      "reportPeriod": "NRC PDC专题报告批准",
+      "claimNature": "公司对专题报告批准的一手陈述",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "oklo-idaho",
+      "url": "https://oklo.com/projects-and-deployments/idaho",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-idaho.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "bf1de8a48c39144000d8fe60c0355f36668f18e6f613b9192e5fb4aa2c81c084",
+      "bytes": 9303,
+      "publicationDate": null,
+      "reportPeriod": "访问时项目页；2028商业部署目标",
+      "claimNature": "不同设施分别核验；无页面发布日期",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "oklo-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026054571/oklo-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-10q.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c182ca5f9b8f680cbae9c81eec2a31cf347bda69b16b94839b3ed349e0ad31c0",
+      "bytes": 136058,
+      "publicationDate": "2026-08-07",
+      "reportPeriod": "2026Q2/H1；Meta与Centrus条款",
+      "claimNature": "SEC原始申报；不是SEC背书",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "cummins-india",
+      "url": "https://www.cummins.com/sites/default/files/india/Legal/cumminsindia-earnings-may29-2026_final_2026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-india.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "47a0c2c33fc4a58d733e21f3aad5ab55249854528d6253a9d7d559d6c190e0c6",
+      "bytes": 50847,
+      "publicationDate": "2026-05-29",
+      "reportPeriod": "FY26Q4法说",
+      "claimNature": "管理层定性交期及价格说明",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    },
+    {
+      "key": "cummins-aug-original",
+      "url": "https://www.cummins.com/sites/default/files/india/Legal/q1-fy27-earnings-conference-call_cil-aug06-2026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-aug-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5007ec3fad6ec1336a64ee0f64b841e7f11db6e95407017bcad3a060f9b97f17",
+      "bytes": 240325,
+      "publicationDate": "2026-08-06",
+      "reportPeriod": "FY27Q1：2026年4—6月及期后定价",
+      "claimNature": "公司原始PDF，管理层陈述",
+      "independence": "原始发布方；同发行人材料/联合公告/转载不能当独立客户验收"
+    }
+  ],
+  "sourceDocumentCount": 17,
+  "attempts": [
+    {
+      "key": "bloom-sec",
+      "url": "https://investor.bloomenergy.com/financials/sec-filings/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-sec.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "a09c7eed64714570e798adb3737f0cb16389329a7d07a8e1cc7a31675174184d",
+      "bytes": 8926,
+      "contentAssessment": "navigation or supplemental text only; not counted as verified field"
+    },
+    {
+      "key": "nrc-nuscale",
+      "url": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/pre-application-activities/nuscale",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-nrc-nuscale.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6a607ba0f65374c217c24efcfde5dad4220328007ab2708746b3a040ea9d4e00",
+      "bytes": 32061,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "nrc-us460",
+      "url": "https://www.nrc.gov/facilities-safety/new-reactors/advanced-reactors/who-were-working-with/past-licensing-activities/nuscale-us460/application-documents",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-nrc-us460.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ebc5c81b833e42578b0987266ada003afcfaee99cef444ff4168c0dc32ceda7f",
+      "bytes": 32447,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "oklo-pdsa",
+      "url": "https://oklo.com/newsroom/u-s-department-of-energy-approves-preliminary-documented-safety-analysis-for-aurora-powerhouse-a",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-pdsa.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5e9564e3f56dd5d254381f45005a1d09a27cece749f827f9d64ee62a52aba680",
+      "bytes": 3696,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "oklo-idaho",
+      "url": "https://oklo.com/projects-and-deployments/idaho",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-idaho.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "bf1de8a48c39144000d8fe60c0355f36668f18e6f613b9192e5fb4aa2c81c084",
+      "bytes": 9303,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "nuscale-q2",
+      "url": "https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-second-quarter-2026-results",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-nuscale-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1bb17f4b13345f19b2600cd9a12ad69ea3aeb6b32205e4dee713b48279c82d85",
+      "bytes": 10356,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "bkr-q2",
+      "url": "https://investors.bakerhughes.com/news/press-releases/news-details/2026/Baker-Hughes-Announces-Second-Quarter-2026-Results/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bkr-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "f0da793c45a74f619ffd9e03ab87f2db569acfdc2d68c0d6224f0f1c9ed685ab",
+      "bytes": 35800,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "cummins-india",
+      "url": "https://www.cummins.com/sites/default/files/india/Legal/cumminsindia-earnings-may29-2026_final_2026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-india.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "47a0c2c33fc4a58d733e21f3aad5ab55249854528d6253a9d7d559d6c190e0c6",
+      "bytes": 50847,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "bloom-10qa",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050325/be-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-10qa.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "ae0e08357abc81b9fff704b30af214aeaae6d3d5f4eb6cd3c8029a6a53b14c51",
+      "bytes": 117799,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "bloom-10qa-index",
+      "url": "https://www.sec.gov/Archives/edgar/data/1664703/000162828026050325/0001628280-26-050325-index.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-10qa-index.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "d21ebc2d1baff4aaa98caf1c70ad6294d6c0e55660616ab580506a3032a219e2",
+      "bytes": 3199,
+      "contentAssessment": "navigation or supplemental text only; not counted as verified field"
+    },
+    {
+      "key": "oklo-pdc",
+      "url": "https://oklo.com/newsroom/news-details/2026/Oklos-NRC-Principal-Design-Criteria-Topical-Report-Approved-for-Aurora-Powerhouse-in-Idaho/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-pdc.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "d299107ba392fd906b15c29bbf199af08e0aafc3869c8094ae1c7a449baf8cf2",
+      "bytes": 2930,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "nric-oklo",
+      "url": "https://nric.inl.gov/developer/oklo/page/3/",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-nric-oklo.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "72e212b934278d664c586f38a66c3dff41ac23ee8df86ad7159a3bfb1c5dbd1e",
+      "bytes": 7319,
+      "contentAssessment": "index/republication; not independent DOE approval instrument"
+    },
+    {
+      "key": "bloom-news",
+      "url": "https://www.bloomenergy.com/newsroom/",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-news.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "52af16cbdba9b85559f40ff83060aca82380679132dc0ff628c8587dc68b3fbf",
+      "bytes": 25155,
+      "contentAssessment": "navigation or supplemental text only; not counted as verified field"
+    },
+    {
+      "key": "cat-q2",
+      "url": "https://www.prnewswire.com/news-releases/caterpillar-reports-second-quarter-2026-results-302841940.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cat-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9d13b5f4415f911432e5173221f3c6040a7375add3b978c96c238ec7f5bee5d5",
+      "bytes": 57472,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "cummins-aug",
+      "url": "https://www.cummins.com/sites/default/files/india/Legal/q1-fy27-earnings-conference-call_cil-aug06-2026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-aug.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5b131a5ec4bb3adda537331282f9bf61150f7aad19ab189818a488e2d9dc0743",
+      "bytes": 43532,
+      "contentAssessment": "navigation or supplemental text only; not counted as verified field"
+    },
+    {
+      "key": "bloom-q425",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-reports-fourth-quarter-and-full-year-2025-financial-results-with-record-full-year-revenues/",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-q425.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "854bcd7ca874d5cd7b07d346651ec2ec032d83754d895a822528136ff24ffbc8",
+      "bytes": 48461,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "bloom-connect",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-introduces-power-connect/",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-connect.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "270c0eb57cc0b113096bce52c985703bdbbf4425e6a30bb05b5781491c74c51c",
+      "bytes": 5518,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "bloom-mitac",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-continues-to-set-the-standard-for-ai-onsite-power-with-expanded-mitac-partnership/",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-bloom-mitac.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0952a608d46d38bdd9747ecaeb2837255ba00d342c0e8787822f374089b415fc",
+      "bytes": 8807,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "oklo-q2",
+      "url": "https://oklo.com/newsroom",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "e31dc6d958ad7d0b6fc3fc841f1f732382b31cf5dee505185c9450d2e865761c",
+      "bytes": 10352,
+      "contentAssessment": "navigation or supplemental text only; not counted as verified field"
+    },
+    {
+      "key": "cummins-index",
+      "url": "https://www.cummins.com/en-ame/en/in/investors/india-investor-analyst",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-index.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "12450d3ae71ff1a1ca3f7106b779747b931998bf641749fd86614be568fa1809",
+      "bytes": 37432,
+      "contentAssessment": "navigation or supplemental text only; not counted as verified field"
+    },
+    {
+      "key": "oklo-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1849056/000162828026054571/oklo-20260630.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-oklo-10q.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c182ca5f9b8f680cbae9c81eec2a31cf347bda69b16b94839b3ed349e0ad31c0",
+      "bytes": 136058,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "cummins-aug-original",
+      "url": "https://www.cummins.com/sites/default/files/india/Legal/q1-fy27-earnings-conference-call_cil-aug06-2026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-aug-original.pdf",
+      "accessDate": "2026-10-16",
+      "backend": "official original PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5007ec3fad6ec1336a64ee0f64b841e7f11db6e95407017bcad3a060f9b97f17",
+      "bytes": 240325,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "bloom-q2",
+      "url": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Record-Second-Quarter-2026-Financial-Results-and-Raises-Full-Year-2026-Guidance/default.aspx",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-bloom-q2.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "5cc346ac534f4aaded5f85c46f71d4cf069f5deb3ff0f6afb38e38db8a97830d",
+      "bytes": 40200,
+      "contentAssessment": "used with explicit scope limits"
+    },
+    {
+      "key": "bloom-oracle",
+      "url": "https://www.bloomenergy.com/news/bloom-energy-and-oracle-expand-strategic-partnership-to-deploy-up-to-2-8-gw-to-accelerate-ai-infrastructure-build-out/",
+      "path": "/tmp/ai-chain-p13-20261015/batch22-bloom-oracle.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "1fc99b9c5592e8de729d50bffd3ee698f4bf14447ffcdbaf7336a41d13134420",
+      "bytes": 6023,
+      "contentAssessment": "used with explicit scope limits"
+    }
+  ],
+  "updates": {
+    "C48-7": {
+      "reading": "【事实/合同】Bloom首批1.2GW与上限2.8GW分开；BKR新增Kodiak首批1GW/框架1.8GW，Dynamis约1.3GW/76台保留；CAT Power Generation收入3098百万USD含发动机/涡轮/服务，不折MW。逐站许可/商运缺，见C48本批补记",
+      "date": "Bloom2026-04-13/08-06；BKR07-26；CAT08-04；核验10-16",
+      "review": "合同与框架边界已核；实际商运MW及许可缺",
+      "status": "部分读数"
+    },
+    "C52-6": {
+      "reading": "【事实/实绩及许可】Bloom Q425/Q126/Q226服务毛利10402/8215/12875千USD，集团现金拆预收款；旧待发布纠正为部分。NuScale最终PPA仍讨论；Oklo PDC/PDSA不当商业许可，2028为电站目标，2026试点为同位素实验室；最终PPA/验收MW缺，见C52",
+      "date": "财报2026-02-05/07-28/07-29；核电05-06/06-11/08-05/08-07及NRC09-15；核验10-16",
+      "review": "三季服务与现金/许可层级已核；实际产能/站点回款/最终PPA缺",
+      "status": "部分读数"
+    },
+    "C52-9": {
+      "reading": "【事实/公司主张及申报】Oracle旧55天案例未披露具名MW；MiTAC Fremont将部署、San Jose既有安装；Power Connect缩时逾40%为预期。Oracle股权对价总公允价值324.4百万USD随交付冲收入，非现金回款；逐站净价/替换成本/可用MW缺，见C52",
+      "date": "Oracle2026-04-13；申报07-29；MiTAC08-06；Power Connect08-19；核验10-16",
+      "review": "具名项目及非现金客户激励已核；同规格验收/净复购价缺",
+      "status": "部分读数"
+    },
+    "C61-1": {
+      "reading": "【事实/管理层陈述】Cummins India8-06称高功率需求超供给；FY27Q1没有提价，数据中心逐单议价，期后涨价兑现至少滞后一季且不足覆盖全部商品涨幅。原PDF3/8/10页已核；具体同规格周数/净价缺，印度公司不当美股母公司全球口径，见C61",
+      "date": "历史2026-05-29；更新08-06（FY27Q1及期后）；核验10-16",
+      "review": "新法说及定价期间已核；同燃料/等级供期净价缺",
+      "status": "部分读数"
+    }
+  },
+  "preservedFields": {
+    "constraints/C48-gas-turbines.md": {
+      "阶段": "| 阶段 | 【推断】**S2（确认，后段）**，标注日期 **2026-10-09**。保留登记表假设：远期交付槽位已商业化、订单价格仍强，满足确认期；扩产密集与估值偏高构成 S3 风险，但本次未核实同口径历史估值分位，不能确认“共识顶”。扩产兑现不自动等于 S4，尚缺订单价格企稳或下降、交期缩短的证据。具体依据见供给、估值及投资结论。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：大型固定式燃机，北美与亚洲公用事业、工业及数据中心项目，证据限核心 OEM 已接／在谈项目；日期：2026-10-09；依据：「供给响应与距缓解时间」三菱远期交付窗口及 Siemens 大机型供给受限，不外推全机型统一交期。 |",
+      "优势状态": "| 优势状态 | 【推断】增强；租金来源：短缺、交付权、生态；范围：核心 OEM 大型燃机设备与维护服务，北美及亚洲项目客户；日期：2026-10-09；依据：「机制：为什么卡」GEV 新订单价格上升及「谁拿租」三菱美国新机项目利润改善支持设备优势增强，服务租须单独验证。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【假设】**4/5**（本档案研究评分，非外部统计）：铸锻件、热端制造、工程验证与服务网络限制快速供给；但现有厂商扩产、模块化发电替代和需求延期能够压缩设备稀缺租，不能按永久垄断计价。 |",
+      "对象属性": "| 对象属性 | 【推断】主：物理短缺——「供给响应与距缓解时间」记录三菱已接大型燃机远期交付窗口及 Siemens 大机型供给受限，证明可靠可交付槽位受约束，而非仅凭寡头结构判断。 |"
+    },
+    "constraints/C52-power-availability-ipp.md": {
+      "阶段": "| 阶段 | 【推断】S2，标注日期 2026-10-09；保留登记表阶段。长协和容量紧张已确认；扩产密集，但尚无同口径估值处于周期高位的证据，不标 S3。 |",
+      "供需状态": "| 供需状态 | 【推断】局部紧张；范围：美国PJM区域经可靠性折算的容量及数据中心等负荷客户，不能外推全国电力或所有IPP资产；日期：2026-10-09；依据：「机制：为什么卡」的容量拍卖触顶及可靠容量缺口，且「供给响应与距缓解时间」注明德州新增电力不能直接填补PJM。 |",
+      "优势状态": "| 优势状态 | 【推断】稳定；租金来源：交付权、短缺；范围：美国PJM现有核电及可交付可靠容量、已签长协的云厂客户；日期：2026-10-09；依据：「供给响应与距缓解时间」的长协与慢供给响应支持现有站址价值，但「可交付MW：资产与权利分列」的接入费用与净价缺口限制净租金判断。 |",
+      "定价与证据状态": "| 定价与证据状态 | 【推断】【假设】市场隐含预期：现有估值要求长期增长或现金率恢复，主分歧为所需增长年限超过证据；研究情景：沿用估值深研的冻结与有限调整FCFF双版，逐项区分VST中性格点、其余增长要求及CEG和NRG的现值上限不足，并以实际起供和净现金验证；置信度：低（完整EV、分部经济利润及PPA净价未核实）；最新核验日：2026-10-09（沿用档案证据）。 |",
+      "持久性评分": "| 持久性评分 | 【推断】【假设】4/5；现有接入点难复制，新增稳定电源建设慢；灵活负荷、自备电源及电价干预限制租金。 |",
+      "对象属性": "| 对象属性 | 【推断】主：区域交付权——「机制：为什么卡」要求节点、可靠容量及负荷接入同时成立，「可交付MW：资产与权利分列」进一步区分PPA、资产与接入权；次：物理短缺——「机制：为什么卡」的PJM可靠容量拍卖触顶且仍有缺口，构成区域可靠供给不足证据。 |"
+    },
+    "constraints/C61-diesel-generators.md": {
+      "阶段": "| 阶段 | S1 到 S2（假设；2026-10-09）：数据中心需求已触发发动机及机组扩产公告，但当前交期和价格传导尚未核实。 |",
+      "供需状态": "| 供需状态 | 未证实；范围：数据中心大功率备用柴油机组，按机型、地区与客户验收口径核实，美国扩产计划不代表全球供需；2026-10-09；据「机制：为什么卡」，扩产计划兑现与当前统一交期未核实，不能仅由计划确认供不应求。 |",
+      "优势状态": "| 优势状态 | 验证中；潜在租金来源：短缺、认证；2026-10-09；据「机制：为什么卡」及「投资结论」，可靠性认证与生命周期服务可能留住租金，但柴油专属利润及制造商与经销服务间的租金归属待核。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 未核实；暂不评分，可靠性与服务网络能否转成超额利润待核。 |",
+      "对象属性": "| 对象属性 | 主：物理短缺。【推断】据「机制：为什么卡」，大功率柴油发动机、发电机、控制保护与负载测试共同决定机组交付，发动机与整机的实际限产环节尚待验证。 |"
+    }
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5"
+  },
+  "counts": {
+    "有读数": 50,
+    "部分读数": 202,
+    "本周未取": 52,
+    "季度待发布": 3
+  },
+  "summary": "第二十三批补现场电源合同、Bloom三季服务/现金及股权对价、核电许可层级与往复式机组定价；四行应取人工复核回写。累计139行（应取128、主动补核11），234项应取仍106项待审；当前50有读数/202部分/52未取/3待发布。",
+  "manualReview": {
+    "total": 139,
+    "due": 128,
+    "extra": 11,
+    "pending": 106
+  },
+  "calculations": {
+    "bloomSeries": [
+      {
+        "period": "2025Q4",
+        "source": "bloom-q425",
+        "serviceRevenue": 61691,
+        "serviceCost": 51289,
+        "ocf": 418073,
+        "capex": 22954,
+        "depositContribution": 55495,
+        "serviceGP": 10402,
+        "ocfLessCapex": 395119,
+        "sensitivity": 339624,
+        "serviceGM": 16.9
+      },
+      {
+        "period": "2026Q1",
+        "source": "bloom-q2",
+        "serviceRevenue": 61879,
+        "serviceCost": 53664,
+        "ocf": 73610,
+        "capex": 26182,
+        "depositContribution": 89539,
+        "serviceGP": 8215,
+        "ocfLessCapex": 47428,
+        "sensitivity": -42111,
+        "serviceGM": 13.3
+      },
+      {
+        "period": "2026Q2",
+        "source": "bloom-q2",
+        "serviceRevenue": 69023,
+        "serviceCost": 56148,
+        "ocf": 226432,
+        "capex": 51641,
+        "depositContribution": 211693,
+        "serviceGP": 12875,
+        "ocfLessCapex": 174791,
+        "sensitivity": -36902,
+        "serviceGM": 18.7
+      }
+    ],
+    "units": "USDthousand",
+    "oracleShares": [
+      1905433,
+      248798,
+      2154231
+    ],
+    "customerConsiderationAsset": [
+      90967,
+      215533,
+      306500
+    ],
+    "okloRevenue": [
+      800,
+      168,
+      242,
+      1210
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-demand.png",
+      "sha256": "9cc7b614fd266960f008ec12986a9def22bc5179efa046f6cd82eda5c08c66ee"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-price-lag.png",
+      "sha256": "3fa1e70cdd9b2468a64a6eedd0e1ff9ee672a7ad00856593d884a4a9fbc60226"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch23-cummins-custom-price.png",
+      "sha256": "65b8c4327907d3ced514a79799fa002c6e37104c2f043af44bf72acc901fbb02"
+    }
+  ],
+  "limitations": [
+    "三期服务/现金是集团代理，不是电站验收MW",
+    "PDC/SDA/PDSA与项目许可/最终PPA/商运分开",
+    "本批仍四项部分读数；九核心与22家公司完整验收未关闭"
+  ],
+  "futureRechecksActualComplete": false
+}

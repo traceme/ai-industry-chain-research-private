@@ -1,0 +1,94 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "518d5047c378654201e932d47140fe4b1b17b9650e510f6eea08e0112731320b"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "56e53fcd0d4fdf40f614a136532c329a46d64f01762f0f96c1fc85176f1aed80"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第四十批更新",
+      "termFound": true,
+      "sha256": "846f9f897ad3ae33c304895585835e97257252164ae02aa54b5dc3ac7c61d157"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "2bdff9611eacd82e7d0904f769a3637ec646aaefe2c8d1e813cde08929563198"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "b63cb9f8c2edb51fef92ed2df633a6c60d539624a28572f195aff070bc7d1622"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计245行",
+      "termFound": true,
+      "sha256": "d949ab3b5b0b5b0019fa21c6231703b1259ea85d258bf34f68ea4e01cdd91d87"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "韩国存储出口：固定税号与工作日拆分",
+      "termFound": true,
+      "sha256": "67af91298de4e3826eeff9eef3e8939ec0e296e8b5226a7cfaffdf6de35b3153"
+    },
+    {
+      "route": "/signals/_funding-quality/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "微软估值输入：债务、租赁与现金税核对",
+      "termFound": true,
+      "sha256": "4806603922344758e7aafc9e5093dd9556855120ef458e88458fcdbfe971d17b"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

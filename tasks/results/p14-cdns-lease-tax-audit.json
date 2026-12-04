@@ -1,0 +1,94 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T03:26:59.199569+00:00",
+  "status": "progress; published; goal remains active",
+  "validation": {
+    "sourceCashCapitalChecks": 24,
+    "existingModelChecks": 10,
+    "newFinancialTests": 8,
+    "sharedFinancialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 184,
+    "HTTPRoutes": 10,
+    "numericCellsMatched": 57,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "operatingDCF": 15,
+    "assetCash": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "newGrowthPaths": 0,
+    "originalCDNSOperatingPathsUnchanged": 6,
+    "annualRowsUnchanged": 60,
+    "fullCurrentValuationComplete": 0
+  },
+  "operatingPathDigests": {
+    "before": "114d210f6baa84cde91877298a2e913664cc305dd18f96c1df94c0c86299d203",
+    "after": "114d210f6baa84cde91877298a2e913664cc305dd18f96c1df94c0c86299d203",
+    "excludesOnlyKnownEquityPrefix": true
+  },
+  "evidence": [
+    "p14-cdns-lease-tax-source-check.json",
+    "p14-cdns-lease-tax-http.json",
+    "p14-cdns-lease-tax-layout.json",
+    "p14-cdns-lease-tax-search.json"
+  ],
+  "logs": [
+    "/tmp/ai-chain-p14-cdns-lease-tax-model.log",
+    "/tmp/ai-chain-p14-cdns-lease-tax-dcf.log",
+    "/tmp/ai-chain-p14-cdns-lease-tax-finance-tests.log",
+    "/tmp/ai-chain-p14-cdns-lease-tax-shared-tests.log",
+    "/tmp/ai-chain-p14-cdns-lease-tax-tests.log",
+    "/tmp/ai-chain-p14-cdns-lease-tax-build.log"
+  ],
+  "hashes": {
+    "tasks/p14_cdns_lease_tax.py": "a7ce2bcb4412d8d10aab5416cc4fb1601ed41e3337a870a91a2f1e8d9d886fdc",
+    "tasks/test_p14_cdns_lease_tax.py": "c0f3bb18fe6c3b1bcab04029f67e424e53791f1f77391cb4fee1f08aaf53edcc",
+    "tasks/p14_cdns_conditional_dcf.py": "6d18ee42d0d6c5b9664c3961850e250b2f05ca27e6e772fddd69648bbaf29333",
+    "tasks/results/p14-cdns-lease-tax.json": "8ac5c826eec4635a43a08e3d1c142e86adf661ae6ea73d2ce60eac7721e12aec",
+    "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+    "reviews/2026-10-19-cdns-lease-tax-capital.md": "a6d27c5036a8eea6c5e85201a18ad2dee1fcd2f519e3757a16ca7f5fc6c0ee2c",
+    "reviews/2026-10-18-cdns-reinvestment-valuation.md": "520bb317bed00c5ff1165a28c66e5da32eb12b8ed912692f622e0c1ea43e0427",
+    "reviews/2026-10-18-cdns-capital-cash.md": "ebb6df5260e8e7d0951ebbf5214a1a06b0ca6a5d87100f447159abf83e20660a",
+    "companies/CDNS.md": "674a9ce1af042a816db6d50e91e5a263d25c3661969da04cb52999f606985e04",
+    "signals/_weekly-status.md": "6473d3b5d6befa216d476fed70d793fe695fe4732577b68d0b3278718defee30",
+    "signals/_valuation-readiness.md": "bb5e50666a149512d94f67946b18920e12b5cdd4047f434d8a2870dbb2950f8b",
+    "watchlist.md": "ca664d9f9464ef4d091351ce6771a2f2f72ea17fd866e74543f40b552b88c2e2",
+    "docs/BRIEF.md": "585a2f0d80ca94c23806b3c6f45bd00e3ea130e9e79282d368b560b09235ebd6",
+    "docs/PHASE.md": "36a8d8a90dee2964cecbe5e8fb79d954b0c040147a46c9c3f6d8dfa7582e206e",
+    "docs/NEXT-PHASE.md": "d25576968e78d801ef70b5a524ce62b74ae260de68d1a5c535bed3993f265074",
+    "handoff.md": "78eb8b4e1ec7094a3940a35366c412cf3d0adbc08853fcfbfbff77c0a08448fe"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": {
+      "status": "Prior six official checkpoints retained; CDNS disclosed June debt fair-value gap closed, no new reporting period claimed; future actual reports pending",
+      "evidence": "reviews/2026-10-18-disclosure-checkpoints.md and p14-cdns-lease-tax-source-check.json"
+    },
+    "2_cards": {
+      "status": "All nine cards and54 required fields verified; product-level core evidence not fabricated",
+      "evidence": "signals/_focus-cards.md"
+    },
+    "3_cashValuation": {
+      "status": "June fair debt moved from unknown U into known bridge; OCF/lease/tax diagnostics reconciled. Complete normal/current valuation remains incomplete",
+      "evidence": "p14-cdns-lease-tax.json and p14-cdns-conditional-dcf.json; current equity, actual cash interest received, normal operating tax, lease adjustment and remaining U remain unknown; fair-value allocation creates no new economic value"
+    },
+    "4_status": {
+      "status": "Shared current status, watchlist, company and prior reports synchronized and verified live",
+      "evidence": "10 routes match dist, four shared pages show CDNS update, four report tables match source JSON and search click reaches correct report"
+    }
+  },
+  "previousGoalTurn": "Progress: BESI R&D/cash/tax-base reconciliation and publication; no blocker streak",
+  "thisGoalTurn": "Progress: new source-bound debt fair values entered original model, lease flow/OCF and tax diagnostics reconciled, artificial expense-method lease-stock gate removed without deleting risk gap",
+  "nextAction": "Audit necessary remaining inputs and source coverage under selected methods; close obtainable facts and retain genuinely future/report-dependent gaps without repeating exhausted sources",
+  "legacyFullAcceptance": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "goalComplete": false
+}

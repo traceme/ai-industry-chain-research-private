@@ -1,0 +1,660 @@
+{
+  "date": "2026-10-19",
+  "unit": "million USD",
+  "sources": {
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      "sha256": "3060736330276bdaacf379e11359ea811870502978f187b5e24d4fd462b21172",
+      "period": "FY2025",
+      "freshDownload": false
+    },
+    "half": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "sha256": "8fcc83e9255b33188a08b84aae9933117d5fbf4a61012545935a1392c8de9fda",
+      "period": "H12026/H12025",
+      "freshJinaDownload": true,
+      "publicationDate": "2026-07-29"
+    }
+  },
+  "sourceAndAccountingChecks": [
+    "annual verified original",
+    "fresh official half matches verified original",
+    "revenue source periods",
+    "productCost source periods",
+    "serviceCost source periods",
+    "marketing source periods",
+    "rd source periods",
+    "ga source periods",
+    "separateAmort source periods",
+    "restructuring source periods",
+    "ebit source periods",
+    "two captions sum to total TTM amort",
+    "all acquired amort187.084",
+    "amort schedule sums to carrying value",
+    "future accounting amort294.805",
+    "future schedule not cash obligation",
+    "D&E acquisition date",
+    "pro forma not future results",
+    "equity consideration is economic cost",
+    "cash penalty and charge are different periods",
+    "continuing compliance obligations retained",
+    "work EBITA1807.681",
+    "GAAP presentation1512.876",
+    "original EBIT agrees TTM within floating precision",
+    "settlement expense already outside TTM",
+    "full TTM operating cost bridge",
+    "quarter expense proxy source",
+    "quarter expense proxy1054.214"
+  ],
+  "checksPassed": 28,
+  "bindings": {
+    "revenue": {
+      "annual": {
+        "label": "Total revenue",
+        "rawLine": "Total revenue\t5,296,759 \t\t\t4,641,264 \t\t\t4,089,986 \t",
+        "tokens": [
+          "5,296,759",
+          "4,641,264",
+          "4,089,986"
+        ]
+      },
+      "half": {
+        "label": "Total revenue",
+        "rawLine": "Total revenue 1,584,451 1,275,441 3,058,671 2,517,807",
+        "tokens": [
+          "1,584,451",
+          "1,275,441",
+          "3,058,671",
+          "2,517,807"
+        ]
+      }
+    },
+    "productCost": {
+      "annual": {
+        "label": "Cost of product and maintenance",
+        "rawLine": "Cost of product and maintenance\t518,673 \t\t\t436,600 \t\t\t331,760 \t",
+        "tokens": [
+          "518,673",
+          "436,600",
+          "331,760"
+        ]
+      },
+      "half": {
+        "label": "Cost of product and maintenance",
+        "rawLine": "Cost of product and maintenance 175,183 139,298 328,495 255,970",
+        "tokens": [
+          "175,183",
+          "139,298",
+          "328,495",
+          "255,970"
+        ]
+      }
+    },
+    "serviceCost": {
+      "annual": {
+        "label": "Cost of services",
+        "rawLine": "Cost of services\t203,576 \t\t\t210,902 \t\t\t103,281 \t",
+        "tokens": [
+          "203,576",
+          "210,902",
+          "103,281"
+        ]
+      },
+      "half": {
+        "label": "Cost of services",
+        "rawLine": "Cost of services 64,135 44,869 125,370 95,330",
+        "tokens": [
+          "64,135",
+          "44,869",
+          "125,370",
+          "95,330"
+        ]
+      }
+    },
+    "marketing": {
+      "annual": {
+        "label": "Marketing and sales",
+        "rawLine": "Marketing and sales\t802,633 \t\t\t757,483 \t\t\t690,319 \t",
+        "tokens": [
+          "802,633",
+          "757,483",
+          "690,319"
+        ]
+      },
+      "half": {
+        "label": "Marketing and sales",
+        "rawLine": "Marketing and sales 241,034 200,595 452,519 403,295",
+        "tokens": [
+          "241,034",
+          "200,595",
+          "452,519",
+          "403,295"
+        ]
+      }
+    },
+    "rd": {
+      "annual": {
+        "label": "Research and development",
+        "rawLine": "Research and development\t1,768,772 \t\t\t1,549,093 \t\t\t1,441,796 \t",
+        "tokens": [
+          "1,768,772",
+          "1,549,093",
+          "1,441,796"
+        ]
+      },
+      "half": {
+        "label": "Research and development",
+        "rawLine": "Research and development 531,273 442,057 1,039,710 881,159",
+        "tokens": [
+          "531,273",
+          "442,057",
+          "1,039,710",
+          "881,159"
+        ]
+      }
+    },
+    "ga": {
+      "annual": {
+        "label": "General and administrative",
+        "rawLine": "General and administrative\t313,387 \t\t\t273,961 \t\t\t242,430 \t",
+        "tokens": [
+          "313,387",
+          "273,961",
+          "242,430"
+        ]
+      },
+      "half": {
+        "label": "General and administrative",
+        "rawLine": "General and administrative 88,548 69,029 176,765 132,127",
+        "tokens": [
+          "88,548",
+          "69,029",
+          "176,765",
+          "132,127"
+        ]
+      }
+    },
+    "separateAmort": {
+      "annual": {
+        "label": "Amortization of acquired intangibles",
+        "rawLine": "Amortization of acquired intangibles\t39,937 \t\t\t30,375 \t\t\t18,162 \t",
+        "tokens": [
+          "39,937",
+          "30,375",
+          "18,162"
+        ]
+      },
+      "half": {
+        "label": "Amortization of acquired intangibles",
+        "rawLine": "Amortization of acquired intangibles 34,315 9,204 54,525 18,126",
+        "tokens": [
+          "34,315",
+          "9,204",
+          "54,525",
+          "18,126"
+        ]
+      }
+    },
+    "restructuring": {
+      "annual": {
+        "label": "Restructuring",
+        "rawLine": "Restructuring\t29,194 \t\t\t23,765 \t\t\t11,013 \t",
+        "tokens": [
+          "29,194",
+          "23,765",
+          "11,013"
+        ]
+      },
+      "half": {
+        "label": "Restructuring",
+        "rawLine": "Restructuring(352)47(357)(62)",
+        "tokens": [
+          "(352)",
+          "47",
+          "(357)",
+          "(62)"
+        ]
+      }
+    },
+    "ebit": {
+      "annual": {
+        "label": "Income from operations",
+        "rawLine": "Income from operations\t1,492,042 \t\t\t1,350,763 \t\t\t1,251,225 \t",
+        "tokens": [
+          "1,492,042",
+          "1,350,763",
+          "1,251,225"
+        ]
+      },
+      "half": {
+        "label": "Income from operations",
+        "rawLine": "Income from operations 450,315 241,797 881,644 603,317",
+        "tokens": [
+          "450,315",
+          "241,797",
+          "881,644",
+          "603,317"
+        ]
+      }
+    },
+    "amort:technology": {
+      "annual": {
+        "label": "Cost of product and maintenance",
+        "rawLine": "Cost of product and maintenance\t$\t65,395 \t\t\t$\t60,074 \t\t\t$\t43,808 \t",
+        "tokens": [
+          "65,395",
+          "60,074",
+          "43,808"
+        ]
+      },
+      "half": {
+        "label": "Cost of product and maintenance",
+        "rawLine": "Cost of product and maintenance$45,607$14,499$76,346$30,993",
+        "tokens": [
+          "45,607",
+          "14,499",
+          "76,346",
+          "30,993"
+        ]
+      }
+    },
+    "amort:separate": {
+      "annual": {
+        "label": "Amortization of acquired intangibles",
+        "rawLine": "Amortization of acquired intangibles\t39,937 \t\t\t30,375 \t\t\t18,162 \t",
+        "tokens": [
+          "39,937",
+          "30,375",
+          "18,162"
+        ]
+      },
+      "half": {
+        "label": "Amortization of acquired intangibles",
+        "rawLine": "Amortization of acquired intangibles 34,315 9,204 54,525 18,126",
+        "tokens": [
+          "34,315",
+          "9,204",
+          "54,525",
+          "18,126"
+        ]
+      }
+    },
+    "amort:total": {
+      "annual": {
+        "label": "Total amortization of acquired intangibles",
+        "rawLine": "Total amortization of acquired intangibles\t$\t105,332 \t\t\t$\t90,449 \t\t\t$\t61,970 \t",
+        "tokens": [
+          "105,332",
+          "90,449",
+          "61,970"
+        ]
+      },
+      "half": {
+        "label": "Total amortization of acquired intangibles",
+        "rawLine": "Total amortization of acquired intangibles$79,922$23,703$130,871$49,119",
+        "tokens": [
+          "79,922",
+          "23,703",
+          "130,871",
+          "49,119"
+        ]
+      }
+    },
+    "schedule:2026 - remaining period": {
+      "label": "2026 - remaining period",
+      "rawLine": "2026 - remaining period$158,144",
+      "tokens": [
+        "158,144"
+      ]
+    },
+    "schedule:2027": {
+      "label": "2027",
+      "rawLine": "2027 294,805",
+      "tokens": [
+        "294,805"
+      ]
+    },
+    "schedule:2028": {
+      "label": "2028",
+      "rawLine": "2028 287,452",
+      "tokens": [
+        "287,452"
+      ]
+    },
+    "schedule:2029": {
+      "label": "2029",
+      "rawLine": "2029 261,824",
+      "tokens": [
+        "261,824"
+      ]
+    },
+    "schedule:2030": {
+      "label": "2030",
+      "rawLine": "2030 217,050",
+      "tokens": [
+        "217,050"
+      ]
+    },
+    "schedule:2031": {
+      "label": "2031",
+      "rawLine": "2031 194,213",
+      "tokens": [
+        "194,213"
+      ]
+    },
+    "schedule:Thereafter": {
+      "label": "Thereafter",
+      "rawLine": "Thereafter 460,967",
+      "tokens": [
+        "460,967"
+      ]
+    },
+    "schedule:Total estimated amortization expense": {
+      "label": "Total estimated amortization expense",
+      "rawLine": "Total estimated amortization expense$1,874,455",
+      "tokens": [
+        "1,874,455"
+      ]
+    },
+    "halfLegal": {
+      "label": "Loss related to contingent liability (Note 14)",
+      "rawLine": "Loss related to contingent liability (Note 14)—128,545—128,545",
+      "tokens": [
+        "—",
+        "128,545",
+        "—",
+        "128,545"
+      ]
+    }
+  },
+  "income": {
+    "revenue": {
+      "FY2025": "5296.759",
+      "Q22026": "1584.451",
+      "H12026": "3058.671",
+      "H12025": "2517.807",
+      "TTM": "5837.623"
+    },
+    "productCost": {
+      "FY2025": "518.673",
+      "Q22026": "175.183",
+      "H12026": "328.495",
+      "H12025": "255.97",
+      "TTM": "591.198"
+    },
+    "serviceCost": {
+      "FY2025": "203.576",
+      "Q22026": "64.135",
+      "H12026": "125.37",
+      "H12025": "95.33",
+      "TTM": "233.616"
+    },
+    "marketing": {
+      "FY2025": "802.633",
+      "Q22026": "241.034",
+      "H12026": "452.519",
+      "H12025": "403.295",
+      "TTM": "851.857"
+    },
+    "rd": {
+      "FY2025": "1768.772",
+      "Q22026": "531.273",
+      "H12026": "1039.71",
+      "H12025": "881.159",
+      "TTM": "1927.323"
+    },
+    "ga": {
+      "FY2025": "313.387",
+      "Q22026": "88.548",
+      "H12026": "176.765",
+      "H12025": "132.127",
+      "TTM": "358.025"
+    },
+    "separateAmort": {
+      "FY2025": "39.937",
+      "Q22026": "34.315",
+      "H12026": "54.525",
+      "H12025": "18.126",
+      "TTM": "76.336"
+    },
+    "restructuring": {
+      "FY2025": "29.194",
+      "Q22026": "-0.352",
+      "H12026": "-0.357",
+      "H12025": "-0.062",
+      "TTM": "28.899"
+    },
+    "ebit": {
+      "FY2025": "1492.042",
+      "Q22026": "450.315",
+      "H12026": "881.644",
+      "H12025": "603.317",
+      "TTM": "1770.369"
+    }
+  },
+  "amortization": {
+    "technology": {
+      "FY2025": "65.395",
+      "H12026": "76.346",
+      "H12025": "30.993",
+      "TTM": "110.748"
+    },
+    "separate": {
+      "FY2025": "39.937",
+      "H12026": "54.525",
+      "H12025": "18.126",
+      "TTM": "76.336"
+    },
+    "total": {
+      "FY2025": "105.332",
+      "H12026": "130.871",
+      "H12025": "49.119",
+      "TTM": "187.084"
+    }
+  },
+  "remainingBookSchedule": {
+    "2026 - remaining period": "158.144",
+    "2027": "294.805",
+    "2028": "287.452",
+    "2029": "261.824",
+    "2030": "217.05",
+    "2031": "194.213",
+    "Thereafter": "460.967",
+    "Total estimated amortization expense": "1874.455"
+  },
+  "chosenWorkingBase": {
+    "revenue": "6000",
+    "grossMarginBeforeAcquiredAmort": "0.88",
+    "annualizedQuarterExpenses": {
+      "marketing": "964.136",
+      "rd": "2125.092",
+      "ga": "354.192"
+    },
+    "restructuringAllowance": "28.899",
+    "ebita": "1807.681",
+    "gaapEbitReference": "1512.876"
+  },
+  "formula": "cash = EBITA - assumed cash tax - scaled original net investment - scaled reference acquired amort; preserve original gross-budget equivalence",
+  "taxPolicy": {
+    "rate": 0.21,
+    "assumedBase": "EBITA before acquired amort; no pre-claimed book-amort cash deduction",
+    "assumedAcquiredAmortTaxDeduction": 0,
+    "actualOperatingCashTax": null,
+    "actualTaxDeductibility": null
+  },
+  "acquiredAmortBudgetPolicy": "Reference amort is a gross/net budget bridge already implicit in the original model, not new actual maintenance cash or a new acquisition bill. Actual incremental maintenance beyond expensed R&D is unverified.",
+  "sourceCase": "B 旧共识增长切片",
+  "sourceCaseAssumptions": {
+    "name": "B 旧共识增长切片",
+    "growth": 0.1351,
+    "tax": 0.21,
+    "wacc": 0.1,
+    "incremental_return": 0.25,
+    "terminal_return": 0.12,
+    "terminal_growth": 0.03,
+    "first_growth": null
+  },
+  "revenueScale": 1.0278156023436251,
+  "result": {
+    "years": [
+      {
+        "year": 1,
+        "growth": 0.1351,
+        "businessScale": 1.1351,
+        "ebita": 2051.8987031,
+        "assumedTaxBase": 2051.8987031,
+        "taxBudget": 430.898727651,
+        "originalNetInvestmentScaled": 881.7704845719638,
+        "acquiredAmortBudgetBridge": 218.26594324436505,
+        "fcff": 520.9635476326713,
+        "presentValue": 473.6032251206102
+      },
+      {
+        "year": 2,
+        "growth": 0.1351,
+        "businessScale": 1.28845201,
+        "ebita": 2329.1102178888104,
+        "assumedTaxBase": 2329.1102178888104,
+        "taxBudget": 489.11314575665017,
+        "originalNetInvestmentScaled": 1000.8976770376361,
+        "acquiredAmortBudgetBridge": 247.75367217667878,
+        "fcff": 591.3457229178453,
+        "presentValue": 488.71547348582243
+      },
+      {
+        "year": 3,
+        "growth": 0.1351,
+        "businessScale": 1.462521876551,
+        "ebita": 2643.7730083255883,
+        "assumedTaxBase": 2643.7730083255883,
+        "taxBudget": 555.1923317483735,
+        "originalNetInvestmentScaled": 1136.118953205421,
+        "acquiredAmortBudgetBridge": 281.2251932877481,
+        "fcff": 671.236530084046,
+        "presentValue": 504.30993995796075
+      },
+      {
+        "year": 4,
+        "growth": 0.1351,
+        "businessScale": 1.66010858207304,
+        "ebita": 3000.9467417503747,
+        "assumedTaxBase": 3000.9467417503747,
+        "taxBudget": 630.1988157675787,
+        "originalNetInvestmentScaled": 1289.6086237834731,
+        "acquiredAmortBudgetBridge": 319.2187169009228,
+        "fcff": 761.9205852984,
+        "presentValue": 520.4020116784371
+      },
+      {
+        "year": 5,
+        "growth": 0.1351,
+        "businessScale": 1.8843892515111076,
+        "ebita": 3406.3746465608506,
+        "assumedTaxBase": 3406.3746465608506,
+        "taxBudget": 715.3386757777786,
+        "originalNetInvestmentScaled": 1463.8347488566203,
+        "acquiredAmortBudgetBridge": 362.34516555423744,
+        "fcff": 864.8560563722144,
+        "presentValue": 537.0075667783585
+      },
+      {
+        "year": 6,
+        "growth": 0.11408,
+        "businessScale": 2.099360377323495,
+        "ebita": 3794.973866240513,
+        "assumedTaxBase": 3794.973866240513,
+        "taxBudget": 796.9445119105077,
+        "originalNetInvestmentScaled": 1536.9317557436407,
+        "acquiredAmortBudgetBridge": 403.6815020406649,
+        "fcff": 1057.4160965457,
+        "presentValue": 596.8838197192755
+      },
+      {
+        "year": 7,
+        "growth": 0.09306,
+        "businessScale": 2.294726854037219,
+        "ebita": 4148.134134232854,
+        "assumedTaxBase": 4148.134134232854,
+        "taxBudget": 871.1081681888993,
+        "originalNetInvestmentScaled": 1550.368548676029,
+        "acquiredAmortBudgetBridge": 441.2481026205691,
+        "fcff": 1285.409314747357,
+        "presentValue": 659.6182251119756
+      },
+      {
+        "year": 8,
+        "growth": 0.07204,
+        "businessScale": 2.4600389766020605,
+        "ebita": 4446.9657172629895,
+        "assumedTaxBase": 4446.9657172629895,
+        "taxBudget": 933.8628006252278,
+        "originalNetInvestmentScaled": 1481.1305468380472,
+        "acquiredAmortBudgetBridge": 473.03561593335496,
+        "fcff": 1558.9367538663596,
+        "presentValue": 727.2555009588609
+      },
+      {
+        "year": 9,
+        "growth": 0.051019999999999996,
+        "businessScale": 2.5855501651882977,
+        "ebita": 4673.849908157747,
+        "assumedTaxBase": 4673.849908157747,
+        "taxBudget": 981.5084807131269,
+        "originalNetInvestmentScaled": 1298.8131005921898,
+        "acquiredAmortBudgetBridge": 497.16989305827474,
+        "fcff": 1896.358433794156,
+        "presentValue": 804.2410953526766
+      },
+      {
+        "year": 10,
+        "growth": 0.03,
+        "businessScale": 2.6631166701439466,
+        "ebita": 4814.06540540248,
+        "assumedTaxBase": 4814.06540540248,
+        "taxBudget": 1010.9537351345207,
+        "originalNetInvestmentScaled": 957.0536753579651,
+        "acquiredAmortBudgetBridge": 512.0849898500229,
+        "fcff": 2333.9730050599715,
+        "presentValue": 899.8476298105497
+      }
+    ],
+    "terminalEBITA": 4958.487367564554,
+    "terminalTaxBudget": 1041.2823471885563,
+    "terminalNetInvestmentScaled": 985.7652856187041,
+    "terminalAcquiredAmortBudgetBridge": 527.4475395455237,
+    "terminalFCFF": 2403.9921952117697,
+    "terminalValue": 34342.74564588242,
+    "terminalPresentValue": 13240.615124355227,
+    "conditionalOperatingValue": 19452.499612329753,
+    "currentFairValue": null
+  },
+  "capital": {
+    "balanceDate": "2026-06-30",
+    "knownNetAssetBridge": "-1027.557",
+    "quarterExpenseProxy": "1054.214",
+    "assumedCashBuffer": "1100",
+    "interceptAfterBuffer": "-2127.557",
+    "remainingU": null,
+    "currentFairValue": null,
+    "identity": "Old U=1100+remainingU; buffer is a research assumption, not reported legal restriction or minimum cash"
+  },
+  "originalModelSHA256": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+  "originalModelsChanged": false,
+  "workingBaseSelected": true,
+  "actualNormalizedEarningsVerified": false,
+  "historicalCashAcquisitions": "-2407.684",
+  "historicalCashAcquisitionDoubleDeduction": false,
+  "historicalPenaltyCash": "140.6",
+  "TTMSettlementChargeDatedOutsideWindow": true,
+  "settlementChargeAddedBackToTTM": false,
+  "currentFairValue": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limits": [
+    "Do not call quarterly expense annualization a disclosed full post-acquisition pro forma.",
+    "SBC, expensed R&D and operating rent remain expenses; only acquired amort is reclassified.",
+    "2027 book amortization is a reference presentation, not a maintenance-cash forecast.",
+    "Historical acquisitions and stock consideration are not charged again after already entering balances/shares.",
+    "Future acquisitions and any cash maintenance must fit the total budget; repeated historical deal size would require new funding."
+  ]
+}

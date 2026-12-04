@@ -1,0 +1,157 @@
+{
+  "research_date": "2026-10-23",
+  "baseline_commit": "f488355",
+  "report": "reviews/2026-10-23-axti-inp-moat-valuation.md",
+  "source_register": "report section 来源与可复核边界, S1–S12",
+  "primary_financial_sources": [
+    "https://www.sec.gov/Archives/edgar/data/1051627/000143774926027677/axti20260630_10q.htm",
+    "https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm"
+  ],
+  "inputs": {
+    "price_usd": 51.56,
+    "price_asof": "2026-10-22 16:00 America/New_York",
+    "shares_m": 65.573212,
+    "shares_asof": "2026-08-03",
+    "balance_sheet_asof": "2026-06-30",
+    "cash_m": 412.167,
+    "short_term_securities_m": 5.031,
+    "long_term_securities_m": 298.6,
+    "excluded_restricted_cash_m": 33.05,
+    "short_term_debt_m": 84.233,
+    "long_term_debt_m_rounded": 15.5,
+    "nci_book_m": 24.839,
+    "redeemable_nci_book_m": 39.735,
+    "preferred_liquidation_m": 8.317,
+    "q2_revenue_m": 47.589,
+    "q2_operating_income_m": 10.423,
+    "q2_parent_net_income_m": 11.128,
+    "q2_net_interest_m": 4.728,
+    "q2_pretax_m": 15.132,
+    "h1_ocf_m": -0.9,
+    "h1_cash_capex_m": 8.598,
+    "h1_non_cash_capex_via_notes_m": 6.401,
+    "h1_consolidated_net_income_m": 11.545,
+    "q3_oral_revenue_guidance_m": 66
+  },
+  "calculations": {
+    "market_cap_m": 3380.95481072,
+    "financial_assets_m": 715.798,
+    "net_financial_assets_m_before_other_claims": 616.065,
+    "ev_book_claims_proxy_m": 2837.78081072,
+    "ttm_revenue_m": 125.509,
+    "ps_q2_annualized": 17.761220086154363,
+    "ev_sales_q2_annualized": 14.90775605034777,
+    "ev_ebit_q2_annualized": 68.06535572100162,
+    "market_cap_parent_net_income_q2_annualized": 75.95603007548526,
+    "ev_sales_q3_oral_guide_annualized": 10.749169737575757,
+    "h1_cash_fcf_proxy_m": -9.498000000000001,
+    "h1_ocf_to_consolidated_ni": -0.0779558250324816
+  },
+  "assumptions": {
+    "net_financial_asset_credit_m": 500,
+    "discount_rate": 0.12,
+    "cash_tax_rate": 0.2,
+    "attribution_proxy": 0.855,
+    "t1_years": 1.1882272416153319,
+    "t2_years": 2.190280629705681,
+    "remaining_2026_cash_flow_m": 0,
+    "probabilities": null,
+    "formal_intrinsic_value": false,
+    "cash_flow_formula": "revenue * EBIT margin * (1 - tax) * attribution - net reinvestment; excludes financial-asset interest",
+    "value_formula": "(financial_asset_credit + fcf2027/(1+r)^t1 + fcf2028*(1+terminal_multiple)/(1+r)^t2)/shares",
+    "limitations": [
+      "85.5% is Tongmei ownership proxy, not exact consolidated cash attribution",
+      "InP product cash flow and maintenance/growth capex bridge unavailable",
+      "No future dilution modeled",
+      "Future reinvestment includes capex above depreciation and working capital",
+      "Not a P14 update; no target price or trade instruction"
+    ]
+  },
+  "scenarios": [
+    {
+      "name": "expansion_stress",
+      "revenue2028_m": 300,
+      "ebit_margin": 0.2,
+      "net_reinvestment2028_m": 12,
+      "fcf2027_m": 10,
+      "fcf2028_m": 29.04,
+      "terminal_multiple": 18,
+      "conditional_value_usd": 14.323167760367182
+    },
+    {
+      "name": "growth_normalized_rent",
+      "revenue2028_m": 450,
+      "ebit_margin": 0.3,
+      "net_reinvestment2028_m": 22,
+      "fcf2027_m": 35,
+      "fcf2028_m": 70.34,
+      "terminal_multiple": 22,
+      "conditional_value_usd": 27.34032010957794
+    },
+    {
+      "name": "strong_execution",
+      "revenue2028_m": 650,
+      "ebit_margin": 0.38,
+      "net_reinvestment2028_m": 30,
+      "fcf2027_m": 60,
+      "fcf2028_m": 138.948,
+      "terminal_multiple": 28,
+      "conditional_value_usd": 56.36750122902029
+    }
+  ],
+  "reverse_conditions": [
+    {
+      "terminal_multiple": 20,
+      "required2028_fcf_m": 173.9732058282883,
+      "required2028_revenue_if20pct_attributable_cash_margin_m": 869.8660291414413
+    },
+    {
+      "terminal_multiple": 25,
+      "required2028_fcf_m": 140.516820092079,
+      "required2028_revenue_if20pct_attributable_cash_margin_m": 702.584100460395
+    },
+    {
+      "terminal_multiple": 30,
+      "required2028_fcf_m": 117.85281685142111,
+      "required2028_revenue_if20pct_attributable_cash_margin_m": 589.2640842571055
+    }
+  ],
+  "temporary_source_hashes": {
+    "q2.txt": {
+      "sha256": "396dd3a4939e3397b9c94963d74a3662388f5cb6f2047f3f7ba5d38e2f3818c8",
+      "bytes": 373497
+    },
+    "k.txt": {
+      "sha256": "8b7afc972752f100f4ea909cbd9754374cc1946e13b3e4fcbd34c0dda399e550",
+      "bytes": 494599
+    },
+    "contract.txt": {
+      "sha256": "5ee4f89c1a8e7dd01388f6c5f14807116956d078cfb2ce17305e1ce8d2e681b6",
+      "bytes": 5139
+    },
+    "submissions.json": {
+      "sha256": "913137af69c34be4456837e1a8ba5436c76c79ab32e433b4d809817ff5b87101",
+      "bytes": 160304
+    }
+  },
+  "data_conflicts": [
+    "Aggregator 64.20m shares differs from SEC 65.573212m as of Aug 3; use SEC date-specific denominator",
+    "Long-term marketable securities 298.6m must not be omitted",
+    "Call transcript advance-payment narrative is not Jun 30 receipt evidence; 10-Q says 12.7m received versus 47.7m contracted",
+    "2027 exit-quarter 130m revenue capacity is not FY2027 revenue guidance"
+  ],
+  "validation": {
+    "status": "passed",
+    "build": "npm --prefix site run build",
+    "built_pages": 223,
+    "built_page_checks_passed": 51,
+    "built_page_checks_failed": 0,
+    "http_status": 200,
+    "native_search_query": "AXT",
+    "native_search_result_clicked": true,
+    "route": "/reviews/2026-10-23-axti-inp-moat-valuation/",
+    "arithmetic_checked": true,
+    "AGENTS_sha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+    "scope": "research Markdown and calculation record only; no UI/parser changes; no new unit tests"
+  }
+}

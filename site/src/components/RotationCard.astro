@@ -1,0 +1,75 @@
+---
+import type { KnowledgeBase } from '../lib/kb';
+import type { rotationCards } from '../lib/views';
+import { rotationName, rotationWording as wording } from '../lib/rotation';
+interface Props { card: ReturnType<typeof rotationCards>[number]; index: number; kb: KnowledgeBase }
+const { card, index, kb } = Astro.props;
+const longIds = new Set(card.longStay.map((row) => row.id));
+const groups = card.label === '候选' ? [] : [
+  { title: '', entries: card.entries.filter((row) => 'supply' in row && !longIds.has(row.id)) },
+  ...(card.label === '确认中' ? [{ title: card.longStayLabel, entries: card.longStay }] : []),
+];
+const source = (id: string) => {
+  const dossier = kb.constraints.find((c) => c.id === id);
+  return dossier ? `constraints/${dossier.slug}.md` : 'constraints/_register.md';
+};
+// Keep a verbatim source excerpt separate from the UI translation of internal terms.
+// The full qualifier still appears immediately after it; no research condition is dropped.
+const quoteParts = (value: string) => {
+  const index = value.search(/研究观察窗|观察窗|拿租者|回溯推断/);
+  return index < 0 ? [value, ''] : [value.slice(0, index), value.slice(index)];
+};
+---
+<section class="rotation-card" data-rotation-card={card.label} style={`--card-color: var(--s${4 - index})`} aria-labelledby={`rotation-card-${index}`}>
+  <header><h2 id={`rotation-card-${index}`}>{card.label}</h2><strong data-member-count aria-label={`${card.count} 个登记卡点`}>{card.count}</strong></header>
+  {card.label === '候选' && <p class="source-note">登记假设 {card.count} · 候选评估 {card.evaluationCount}</p>}
+  <div class="rotation-members" tabindex="0" role="region" aria-label={`${card.label}全部条目，可纵向滚动`}>
+    {groups.map((group) => <section class:list={{ 'rotation-long-stay': Boolean(group.title) }}>
+      {group.title && <h3>{group.title}</h3>}
+      <ul>{group.entries.map((row) => 'supply' in row && <li data-rotation-member={row.id}>
+        <a class="rotation-name" href={`/c/${row.id}/`} title={wording(row.name)}>{row.id} {rotationName(row)}</a>
+        <p>{row.level} · 进入本阶段 {row.entered}</p>
+        <p>{row.tickers.length ? row.tickers.map((t) => <code>{t.ticker} </code>) : '无美股代码'} · {row.supply}</p>
+        {['共识顶', '确认中', '接下来'].includes(card.label) && <p data-entry-window>预计下一阶段窗口：{wording(row.windowText)} <span data-claim="推断">【推断】</span></p>}
+      </li>)}</ul>
+      {group.title && !group.entries.length && <p class="source-note">暂无符合项</p>}
+    </section>)}
+    {card.label === '候选' && <ul>{[...card.entries, ...card.evaluations].map((row) => 'status' in row && <li data-candidate-entry data-rotation-member={'id' in row ? row.id : undefined}>
+      <strong>{row.name}</strong><p>{row.level} · {row.layer}</p><p>{row.status}</p>
+      {row.href ? <a href={row.href} title={row.file}>评估文件 ↗</a> : <span>评估文件未填</span>}
+    </li>)}</ul>}
+    {!card.count && card.label !== '候选' && <p class="empty-state">暂无符合项</p>}
+  </div>
+  <footer>
+    <section class="rotation-next" data-claim="推断"><h3>下一站 <span>【推断】</span></h3><p>{wording(card.nextStop.text)}</p>
+      <ul>{card.nextStop.entries.map((row) => <li data-next-entry={row.id}>
+        <a href={`/c/${row.id}/`}>{row.id} {rotationName(row)}</a> · <span data-source-quote data-source-file={source(row.id)}>{quoteParts(row.windowText)[0]}</span>{wording(quoteParts(row.windowText)[1])}
+        {card.label === '确认中' && <p data-source-quote data-source-file={source(row.id)}>{wording(row.trigger)}</p>}
+        <small>来源：<a href={`/c/${row.id}/`}>{source(row.id)}</a></small>
+      </li>)}</ul>
+      {card.label === '共识顶' && <p>窗口未知：{card.nextStop.unknown} 个</p>}
+      {!card.nextStop.entries.length && <small>来源：{card.label === '候选' ? <a href="/reviews/_candidates/">reviews/_candidates.md</a> : 'docs/RESEARCH-CHARTER.md §3.1、§5'}；分组规则见章程。</small>}
+    </section>
+    <p class="rotation-trigger" data-research-trigger>{card.trigger}<small>来源：docs/RESEARCH-CHARTER.md {card.label === '候选' ? '§5' : '§3.1'}</small></p>
+  </footer>
+</section>
+<style>
+  .rotation-card { min-width: 0; border: 1px solid var(--card-color); border-top-width: 4px; border-radius: 7px; background: var(--bg-card); padding: 14px; display: flex; flex-direction: column; font-size: 13px; line-height: 1.7; }
+  header { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+  header h2 { font-size: 20px; margin: 0; }
+  header strong { font: 600 27px var(--font-serif); }
+  h3 { font-size: 14px; margin: 0 0 8px; }
+  h3 span, small { color: var(--muted); font-weight: 400; }
+  ul { padding: 0; margin: 0; list-style: none; }
+  li { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  li:last-child { border-bottom: 0; }
+  p { margin: 5px 0; }
+  small { display: block; font-size: 11px; overflow-wrap: anywhere; }
+  .rotation-name { font-weight: 650; font-size: 14px; }
+  .rotation-members { margin-top: 10px; max-height: 640px; overflow-y: auto; scrollbar-width: thin; scrollbar-gutter: stable; }
+  .rotation-long-stay { border-top: 2px solid var(--rule); padding-top: 14px; margin-top: 10px; }
+  footer { margin-top: auto; padding-top: 20px; }
+  .rotation-next { border-top: 1px solid var(--rule); padding-top: 14px; }
+  .rotation-trigger { background: var(--bg-soft); padding: 10px; border-radius: 5px; margin-top: 14px; }
+  @media (max-width: 700px) { .rotation-card { font-size: 15px; padding: 18px; } small { font-size: 12px; } }
+</style>

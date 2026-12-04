@@ -1,0 +1,37 @@
+{
+  "date": "2026-10-21",
+  "events": [
+    {
+      "company": "Lasertec",
+      "source": "https://www.lasertec.co.jp/en/ir/calendar.html",
+      "method": "agent-browser rendered official calendar",
+      "localDateTime": "2026-10-30 15:45",
+      "localZone": "Asia/Tokyo",
+      "shanghaiDateTime": "2026-10-30 14:45",
+      "shortEvidence": "2026.10.30 1st Quarter of FY2027 financial results announcement 15:45"
+    },
+    {
+      "company": "GUC",
+      "source": "https://www.guc-asic.com/en/investor/financial?financial-tab=option7",
+      "method": "agent-browser rendered official calendar",
+      "originalClock": "2026/10/29(Thu) 17:30",
+      "timezoneNote": "Calendar does not separately label timezone; preserve original clock",
+      "shortEvidence": "2026/10/29(Thu) 17:30 Quarterly Results & Business Report - Q3 2026"
+    },
+    {
+      "company": "Aehr",
+      "source": "https://www.aehr.com/2026/10/aehr-test-systems-to-announce-first-quarter-fiscal-2027-financial-results-on-november-2-2026/",
+      "published": "2026-10-08",
+      "plan": "2026-11-02 after market close; 17:00 US Eastern call",
+      "reportPeriod": "2026-06-27 to 2026-09-25; fiscal year end changed from May to June"
+    },
+    {
+      "company": "SK hynix",
+      "source": "https://news.skhynix.com/en/q3-2026-earnings-conference-call-invitation/",
+      "published": "2026-10-21",
+      "plan": "2026-10-28 before 09:00 Asia/Seoul press release; 09:00 call",
+      "shanghaiCall": "2026-10-28 08:00"
+    }
+  ],
+  "scope": "Scheduled events, not released financial results"
+}

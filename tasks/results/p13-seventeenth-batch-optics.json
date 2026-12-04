@@ -1,0 +1,427 @@
+{
+  "asOf": "2026-10-15",
+  "scope": [
+    "C31-3",
+    "C31-9",
+    "C31-10",
+    "C31-11",
+    "C31-12",
+    "C31-13",
+    "C31-14",
+    "C32-1"
+  ],
+  "sources": [
+    {
+      "key": "iqe-h1",
+      "url": "https://www.iqep.com/media/press-releases/2026/2026-interim-results/",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-iqe-h1.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "c166cbbd383fdc2eb9521f205cd7db73b0a387e5fd064ccb3ec574823258b5c0",
+      "bytes": 10768,
+      "publicationDate": "2026-09-07",
+      "reportPeriod": "2026H1",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "iqe-funding",
+      "url": "https://www.iqep.com/media/press-releases/2026/completion-of-fundraising/",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-iqe-funding.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "3d1778d4caa4e3a59ace9dc37dd567b325756e27a5fc91dd48ffc27452fe5553",
+      "bytes": 7146,
+      "publicationDate": "2026-05-28",
+      "reportPeriod": "融资交割",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "iqe-strategic",
+      "url": "https://www.iqep.com/media/press-releases/2026/conclusion-of-strategic-review/",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-iqe-strategic.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "6d73e85f4a5ded80f5dcb7b0cfb37a89fef956cc9572c52ca332a4e51ea6246a",
+      "bytes": 11020,
+      "publicationDate": "2026-04-27",
+      "reportPeriod": "战略评估公告",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "sivers-q2",
+      "url": "https://mb.cision.com/Main/11695/4388331/4236264.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-sivers-q2.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "original official PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "7dd6d1aae9444bc8a98a276a1039df94cc16e2996770154c55f1c3a2a69285c3",
+      "bytes": 1366582,
+      "publicationDate": "2026-08-27",
+      "reportPeriod": "2026Q2及H1",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "soitec-q1",
+      "url": "https://www.soitec.com/docs/default-source/financial-documents/2026-2027/en/soitec---cp-q1'27---en.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-soitec-q1.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "original official PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9eeb3e3e58d52688de5a8bf6f8f24962711a566a2ec8d420a52543569169a609",
+      "bytes": 248504,
+      "publicationDate": "2026-07-22",
+      "reportPeriod": "FY2027Q1，2026年4—6月",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "aixtron-h1",
+      "url": "https://www.aixtron.com/investoren/publikationen/2026/englisch/Half-Year%20Group%20Financial%20Report_2026.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-aixtron-h1.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "original official PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "0cf6be6b8ee9e5e92493296d2a23be2f329f8f0bddc9be076452e56995bead26",
+      "bytes": 1551139,
+      "publicationDate": "2026-07-30",
+      "reportPeriod": "2026H1及Q2",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "aixtron-q2-news",
+      "url": "https://www.aixtron.com/en/investors/Strong%20momentum%20in%20optoelectronics%20continues_n14146",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-aixtron-q2-news.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "e511c885ed71106861ab8e0b1338ca7e49ab84a8ec883fc2c872230bf9ddc273",
+      "bytes": 16465,
+      "publicationDate": "2026-07-30",
+      "reportPeriod": "2026H1及Q2",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "iqe-h1-full",
+      "url": "https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-iqe-h1-full.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "original official PDF",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "120bf5c1729686ee42d7c4eae7bce194501838d915520078672b7e13cbfe8535",
+      "bytes": 663097,
+      "publicationDate": "2026-09-07",
+      "reportPeriod": "2026H1，未审计；比较期2025H1/FY2025",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "soitec-sept",
+      "url": "https://www.globenewswire.com/fr/news-release/2026/09/02/3355388/0/en/soitec-trading-update.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-soitec-sept.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "df98eea8bbbdca5d57143514669276693865e801beb034b338e6624f7edb869e",
+      "bytes": 6584,
+      "publicationDate": "2026-09-02",
+      "reportPeriod": "FY2027Q2/H1/FY指引",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "macom-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1493594/000149359426000038/mtsi-20260703.htm",
+      "path": "/tmp/ai-chain-p13-20261015/sources/88ede4d485350da6-retry.txt",
+      "publicationDate": null,
+      "reportPeriod": "截至2026-07-03；交易自2026-05-28起",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 113979,
+      "sha256": "040783351180da114aff74ff987e8d7deab253bd222c4fed745407747d0e2c0d",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "tower-lta",
+      "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm",
+      "path": "/tmp/ai-chain-p13-20261015/sources/a4609a5f167ec8ed-retry.txt",
+      "publicationDate": "2026-06-15",
+      "reportPeriod": "签约公告，实际执行期未分列",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 7354,
+      "sha256": "517a23cb88bf0fdd06c4831e8f23e1aaa329eb25830edb244e7f475240ec3692",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "sivers-glasgow",
+      "url": "https://www.sivers-semiconductors.com/press/sivers-semiconductors-invests-usd-30-million-to-expand-european-photonics-manufacturing-for-ai-datacenters/",
+      "path": "/tmp/ai-chain-p13-20261015/sources/2dbb18576f81fe86-retry.txt",
+      "publicationDate": "2026-09-03",
+      "reportPeriod": "投运计划2027Q4",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 4732,
+      "sha256": "d9094d42be660d01184e2ddf037d62b56d35d7231abef2c42555406b329ffb45",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "coherent-sherman",
+      "url": "https://www.globenewswire.com/news-release/2026/06/16/3312664/11543/en/coherent-announces-a-chips-letter-of-intent-for-50-million-to-expand-world-leading-manufacturing-facility-for-ai-infrastructure.html",
+      "path": "/tmp/ai-chain-p13-20261015/sources/d781cb285ef1ecab-retry.txt",
+      "publicationDate": "2026-06-16",
+      "reportPeriod": "扩产与资助意向公告",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 6819,
+      "sha256": "0c310abe6365d846e124e60c005376cdca656454e809ab3ce22cc680ddc77134",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "jx-inp",
+      "url": "https://www.jx-nmm.com/newsrelease/2026/20260616_01.html",
+      "path": "/tmp/ai-chain-p13-20261015/sources/4a2cf61fdcea8f93-retry.txt",
+      "publicationDate": "2026-06-16",
+      "reportPeriod": "未来四年计划，产能基期FY2025",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 5755,
+      "sha256": "1e582b1aecd7df89cc9124ca29f917700a3b176199c5cc0dd15ccc35fd71574a",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "oe-product",
+      "url": "https://oesolutions.com/blog/oe-solutions-announces-23dbm-ultra-high-power-cooled-elsfp-sampling-begins-q3-2026/",
+      "path": "/tmp/ai-chain-p13-20261015/sources/6ae0feb66fe706dc-retry.txt",
+      "publicationDate": "2026-03-13",
+      "reportPeriod": "Q3送样计划",
+      "accessDate": "2026-10-15",
+      "backend": "same-day cached agent-reach/Jina Reader",
+      "status": "retrieved",
+      "bytes": 2868,
+      "sha256": "59cd40bcee81312652d3c7799a150ceb20fd8a09ba5f92b3392e2d20d1035700",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    },
+    {
+      "key": "oe-news-rendered",
+      "url": "https://oesolutions.com/news/",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-oe-news-visible.txt",
+      "publicationDate": null,
+      "reportPeriod": "2026-10-15所见新闻首页",
+      "accessDate": "2026-10-15",
+      "backend": "agent-browser rendered official page",
+      "status": "retrieved",
+      "bytes": 1676,
+      "sha256": "53075ef1d7646f5591ab1292fbceec5a8a0ab17ee612770f34cf5c55ca47e5e5",
+      "independence": "公司或监管一手；同一公司多份材料不算独立验证。IQE/MACOM为不同申报主体但属于关联交易，不能当独立第三方终端需求。"
+    }
+  ],
+  "excludedAttempts": [
+    {
+      "key": "oe-news",
+      "url": "https://oesolutions.com/news/",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-oe-news.txt",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b8ed8d0fb8344c4202613eb6aea5b90186da4145a26f66e4c8807073e463adb6",
+      "bytes": 1863,
+      "reason": "Jina仅取得隐私条款，没有新闻列表；使用浏览器正文补核"
+    },
+    {
+      "key": "coherent-8k",
+      "url": "https://ir.coherent.com/static-files/3caca490-4286-410a-aa7e-91e9051e4695",
+      "path": "/tmp/ai-chain-p13-20261015/batch17-coherent-8k.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "original official PDF",
+      "status": "failed",
+      "error": "HTTP Error 403: Forbidden"
+    }
+  ],
+  "updates": {
+    "C31-3": {
+      "status": "部分读数",
+      "reading": "【计划／公司一手】Sivers一期启动、2027Q4运营；Coherent最高5,000万美元CHIPS意向与扩产目标，非已收资助或新增验收；JX追加最多1,200亿日元、含此前总额约1,500亿及FY25的7—10倍目标，调价请求非净价。实际装机/认证/合格交付仍缺。来源：https://mb.cision.com/Main/11695/4388331/4236264.pdf，2026-08-27，核验2026-10-15；https://www.globenewswire.com/news-release/2026/06/16/3312664/11543/en/coherent-announces-a-chips-letter-of-intent-for-50-million-to-expand-world-leading-manufacturing-facility-for-ai-infrastructure.html，2026-06-16，核验2026-10-15；https://www.jx-nmm.com/newsrelease/2026/20260616_01.html，2026-06-16，核验2026-10-15。",
+      "date": "公告2026-06-16／08-27／09-03；核验2026-10-15",
+      "review": "三家扩产原文及Sivers季报已核；资金、计划能力和验收分开"
+    },
+    "C31-9": {
+      "status": "部分读数",
+      "reading": "【指引】Sivers—Jabil Q4 Beta→客户认证→2027H1预期量产PO→H2爬坡；其他客户光源送样不能当Jabil资格，非约束性管线不是订单。未取得该项目实际PO、取消权、交货与回款。来源：https://mb.cision.com/Main/11695/4388331/4236264.pdf，2026-08-27，核验2026-10-15，第3页。",
+      "date": "2026Q2报告，公告2026-08-27；核验2026-10-15",
+      "review": "原报告排期及客户范围已核；真实PO/认证/回款仍缺"
+    },
+    "C31-10": {
+      "status": "部分读数",
+      "reading": "【公司披露／计划】Q2报告称Glasgow一期已启动，9月3日明确3,000万美元扩建、2027Q4运营及>1亿颗年能力目标；1:2内部/代工为长期模式，不当新增现货能力。设备到厂/调试/认证/合格出货仍缺。来源：https://mb.cision.com/Main/11695/4388331/4236264.pdf，2026-08-27，核验2026-10-15；https://www.sivers-semiconductors.com/press/sivers-semiconductors-invests-usd-30-million-to-expand-european-photonics-manufacturing-for-ai-datacenters/，2026-09-03，核验2026-10-15。",
+      "date": "公告2026-08-27／09-03；核验2026-10-15",
+      "review": "一期启动披露与未来投运窗口分列，未确认合格产出"
+    },
+    "C31-11": {
+      "status": "本周未取",
+      "reading": "送样实绩未取。3月13日23dBm每通道200mW、8通道ELSFP仅计划Q3送样；10月15日新闻首页9月新条为另一100G ZR产品，不能替代该型号进展。具名客户资格/合同/收入均缺，不推断项目失败。来源：https://oesolutions.com/blog/oe-solutions-announces-23dbm-ultra-high-power-cooled-elsfp-sampling-begins-q3-2026/，2026-03-13，核验2026-10-15；https://oesolutions.com/news/，发布日期未单列核实，核验2026-10-15。",
+      "date": "计划公告2026-03-13；送样实绩未取；核验2026-10-15",
+      "review": "旧送样计划与当前官方新闻列表已核；无目标型号实绩，保留未取"
+    },
+    "C31-12": {
+      "status": "部分读数",
+      "reading": "【关联交易实绩】IQE融资交割后对MACOM销售£2.165m、6月末应收£1.195m；MACOM同起点至7月3日采购$2.9m、应付$1.6m。币种/日期不同且未分InP，不推算实收。股权£30m和债£15m单列；IQE H1真实经营净现金−£6.435m，非摘要利税前+£1.195m。最低采购/净价/取消权仍缺。来源：https://www.iqep.com/media/eogbyirx/iqe-h1-2026-rns-final.pdf，2026-09-07，核验2026-10-15；https://www.sec.gov/Archives/edgar/data/1493594/000149359426000038/mtsi-20260703.htm，发布日期未单列核实，核验2026-10-15。",
+      "date": "IQE2026H1；MACOM截至2026-07-03；IQE公告2026-09-07；核验2026-10-15",
+      "review": "两方关联交易与融资、现金流表已核；合同产品和货款实收仍缺"
+    },
+    "C31-13": {
+      "status": "部分读数",
+      "reading": "【合同】6月15日Tower 6-K明确首年最低采购/对等供货、后续最低量，未披露数额、定价或执行量；多孔硅全球免版税许可为另份和解。联合公告不计两份独立证据，集团现金不当Tower客户回款。来源：https://www.sec.gov/Archives/edgar/data/928876/000117891326003180/zk2635540.htm，2026-06-15，核验2026-10-15。",
+      "date": "合同公告2026-06-15；执行量未取；核验2026-10-15",
+      "review": "最低承诺结构及专利和解已核；合格交付/开票/回款缺"
+    },
+    "C31-14": {
+      "status": "季度待发布",
+      "reading": "Q3计划2026-10-29发布，实际复评待完成。【历史基线】H1集团订单€386.0m、Q2€214.5m；Q2光电占设备订单约75%不套集团分母。设备积压€456.9m、集团预收€197.5m，43.2%仅跨范围代理，非同批预付比例。Q3光电新单/取消/专属预收未取。来源：https://www.aixtron.com/investoren/publikationen/2026/englisch/Half-Year%20Group%20Financial%20Report_2026.pdf，2026-07-30，核验2026-10-15，第2/3/16/24页。",
+      "date": "历史2026H1；Q3未来发布2026-10-29；核验2026-10-15",
+      "review": "Q3尚未发布，纠正状态；原H1表与未来日历已核，不以基线替代Q3"
+    },
+    "C32-1": {
+      "status": "部分读数",
+      "reading": "【资格／合同定性】Soitec Q1称新加坡300mm Photonics-SOI首批客户资格、多年承诺及相关保证金；无逐客户实收/罚没明细。9月2日仍预计未来数周约十家中八家CRA签妥，非已签八家。H1FY27计划11月18日公布，实际复评未完成。来源：https://www.soitec.com/docs/default-source/financial-documents/2026-2027/en/soitec---cp-q1'27---en.pdf，2026-07-22，核验2026-10-15；https://www.globenewswire.com/fr/news-release/2026/09/02/3355388/0/en/soitec-trading-update.html，2026-09-02，核验2026-10-15。",
+      "date": "Q1FY27，公告2026-07-22；更新2026-09-02；核验2026-10-15",
+      "review": "原报客户资格和CRA未来措辞已核；固定价/量/实收及未来H1未闭环"
+    }
+  },
+  "preservedFields": {
+    "constraints/C31-laser-chips-inp.md": {
+      "阶段": "| 阶段 | 【推断】S3，标注日期 2026-10-09。推翻登记表 S2：下文多家扩产、盈利兑现与估值重估共同支持；尚无同规格价格普遍回落证据，不标 S4。 |",
+      "供需状态": "| 供需状态 | InP 衬底：普遍紧张（候选）（2–6 英寸，中国／台湾／美欧客户，2026-10-10）。【推断】依据下文满载与积压的管理层转述、客户锁产合同及云南锗业均价上升，跨尺寸与地区为候选观察范围，非逐项短缺已证实，同规格净报价仍未核实；高速 EML：局部紧张（规格：Lumentum 高速 EML，CW 须另核；地区：该厂商所服务市场（未分地区）；客户：其高速光通信客户，未覆盖全部供应商；日期：2026-10-09。【推断】「供给响应与距缓解时间」明确出货仍落后需求，但当前同规格芯片交期和绝对良品产能未核实） |",
+      "优势状态": "| 优势状态 | 验证中；租金来源：短缺、认证；规格：高速 EML、高功率 CW 与合格 InP 衬底；地区：档案所列供应商市场（未分终端地区）；客户：通过光源及模块可靠性验证的客户；日期：2026-10-09。【推断】「机制：为什么卡」记载批量验证壁垒和衬底调价要求，但「谁拿租」未核实产品利润拆分，调价要求不等于实际涨价。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 【推断】【假设】3/5；合格工艺壁垒持续，但扩产、芯片面积优化和光源路线切换能削弱单位收入租金。 |",
+      "对象属性": "| 对象属性 | 【推断】主：物理短缺；「供给响应与距缓解时间」与「技术替代风险」记录 Lumentum 的 EML 出货指引仍落后需求、需求未获满足，支持特定合格光源约束，不能把全部 InP 产品一概视为短缺。次：政策管制；【事实｜实绩】中国自 2025-02-04 起对 InP 晶片出口实行许可（来源：https://www.mofcom.gov.cn/zwgk/zcfb/art/2025/art_e623090907fc4e1092f0a4db72f57b95.html，2025-02-04，独立）；AXT 10-K 称 InP 出口许可是当前最大单一挑战（一手公司披露）（来源：https://www.sec.gov/Archives/edgar/data/1051627/000143774926008612/axti20251231_10k.htm，2026-03-17，独立）。 |"
+    },
+    "constraints/C32-silicon-photonics-tfln.md": {
+      "阶段": "| 阶段 | S3 共识顶（假设，标注 2026-10-10）；按章程 §3.1、复盘 §0 第 5 行及 §1.5 与本次 R4 指令写入，依据和反证见「阶段历程」与变更日志；仅代表硅光代工周期位置，不以股价推阶段，不外推 TFLN。 |",
+      "供需状态": "| 供需状态 | 局部紧张（硅光代工合格产能，Tower Fab 7 满载；2026-10-10）；【推断】范围限定日本鱼津厂及 Tower 已认证客户，厂级利用率不等于硅光专线缺口，不外推全行业，不含 TFLN（来源：https://ir.towersemi.com/static-files/da25365d-20d1-4c75-83d9-93b39badcb42，2026-08-04，实绩，非独立：公司发布电话会稿）；TFLN：未证实（合格产能与交期未核实；2026-10-10）。 |",
+      "优势状态": "| 优势状态 | 验证中；2026-10-09（据档内已有证据回填）；租金来源：认证、生态（候选）；据「机制：为什么卡」与「技术替代风险」，专用工艺与客户认证可能形成壁垒，但 TFLN 量产可靠性及性能优势能否转成租金尚待验证（推断）。 |",
+      "定价与证据状态": "| 定价与证据状态 | 未评估 |",
+      "持久性评分": "| 持久性评分 | 简档阶段未填，升级为 A 级时补 |",
+      "对象属性": "| 对象属性 | 主：技术-生态收费权——【事实｜合同／实绩】Tower SiPho 客户池 >50 家活跃客户、主要客户合同延续至 2028（来源：https://www.sec.gov/Archives/edgar/data/928876/000117891326002609/zk2635309.htm，2026-05-13，非独立：公司一手披露，非转述）；【推断】客户认证与 PH18DA 的 PDK／设计生态构成切换成本，持续超额回报仍待验证（PDK 来源：https://ir.towersemi.com/news-releases/news-release-details/openlight-and-tower-semiconductor-expand-ph18da-photonics，2026-08-11，实绩，非独立：联合一手披露）。次：物理短缺——候选（同规格交期与净报价缺失）；新路线观察——TFLN 的客户量产采用、良率与经济性未核实。 |"
+    }
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5"
+  },
+  "summary": "第十七批补光互联扩产、客户验证、IQE关联交易与现金桥、Soitec预留合同及Aixtron历史基线；八行人工复核回写。累计99行（应取90、主动补核9），234项应取仍144项待审；当前54有读数/195部分/52未取/6待发布。",
+  "counts": {
+    "有读数": 54,
+    "部分读数": 195,
+    "本周未取": 52,
+    "季度待发布": 6
+  },
+  "calculations": {
+    "iqeUnit": "GBP thousand",
+    "iqeOCF": -6435,
+    "iqeFCFProxy": -8327,
+    "iqeAfterLease": -10642,
+    "iqeH125FCFProxy": -1444,
+    "iqeH125AfterLease": -4863,
+    "iqeCashChange": 25884,
+    "iqeEndingCash": 41596,
+    "iqeNetDebt": 12343,
+    "iqeLeaseLiabilities": 42528,
+    "iqeAdjustedNetCash": 30185,
+    "iqeGrossFundraising": 80772,
+    "iqeRestrictedCash": 3655,
+    "iqeSalesGBPThousand": 2165,
+    "iqeReceivableGBPThousand": 1195,
+    "macomPurchasesUSDmillion": 2.9,
+    "macomPayableUSDmillion": 1.6,
+    "aixtronQ1OrdersEURmillion": 171.5,
+    "aixtronQ2QoQPercent": 25.072886297376094,
+    "aixtronAdvanceToBacklogProxyPercent": 43.22608885970672
+  },
+  "visualChecks": {
+    "iqe-h1-full": [
+      11,
+      24,
+      27,
+      28
+    ],
+    "sivers-q2": [
+      3
+    ],
+    "soitec-q1": [
+      3
+    ],
+    "aixtron-h1": [
+      2,
+      3,
+      16
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-iqe-h1-full-p11.png",
+      "sha256": "95f38113684e831464323dac836423b15025fd10729b2fd0a40c82a54cccc340"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-iqe-h1-full-p24.png",
+      "sha256": "20a94396b10bad642fc5eadbe87f491b1382a1c1acad40bf3d4810a91bb3a52a"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-iqe-h1-full-p27.png",
+      "sha256": "f71caa4f6753b8d9471b28089e7d20398405e06135391fee6eead62b7c2be168"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-iqe-h1-full-p28.png",
+      "sha256": "3b814097c83b480e5895cd03e7d7ca64863d697475c314ffad7e6c2b362ef1d5"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-sivers-q2-p3.png",
+      "sha256": "59eb41cefdc7d48aedc5a29c6132d77f9e6931e38ae84583eead1b14e83ba76f"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-soitec-q1-p3.png",
+      "sha256": "45f9705687a756033b88f7bfa4fd2a1eb2de6a998da15166da2687cab3b5f497"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-aixtron-h1-p2.png",
+      "sha256": "db6c238cc9a43c4f67efa5489ac50051b17ceaaa3a6724482f3986c4dcaa6be2"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-aixtron-h1-p3.png",
+      "sha256": "9e2b6048deaba6eddc188e42dd0c248a5426b5d37e4ed919531278b2f7e93da3"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch17-aixtron-h1-p16.png",
+      "sha256": "6c9329f19a8c7b921a1ebcbb16c3292dbd198632a66d31813e8fcb4f660a0da5"
+    }
+  ],
+  "limitations": [
+    "IQE关联交易无产品拆分/实收，非独立终端需求",
+    "Sivers/Coherent/JX新增合格产出缺",
+    "OE实际送样未取",
+    "Tower数量/净价/回款未取",
+    "SoitecCRA实收与罚没条件未核",
+    "Aixtron10-29及Soitec11-18实际复评待完成"
+  ],
+  "futureRechecks": {
+    "aixtron": "2026-10-29",
+    "soitec": "2026-11-18",
+    "actualComplete": false
+  }
+}

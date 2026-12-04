@@ -1,0 +1,25 @@
+{
+  "gucReader": {
+    "path": "/tmp/ai-chain-p14-guc-reread.txt",
+    "url": "https://r.jina.ai/https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+    "sha256": "fd865e3fa5607ae76c27bc58a28271c9ed08c010b41f0b7e8c0fb72a12285d9f",
+    "accessDate": "2026-10-18",
+    "bytes": 82761
+  },
+  "lasertecOriginal": {
+    "path": "/tmp/ai-chain-p14-lt-reread.pdf",
+    "url": "https://ssl4.eir-parts.net/doc/6920/tdnet/2865490/00.pdf",
+    "sha256": "078555c31752a828a285ee4c477a5bdf6f2ea4db0db36ba7c82e9acb1836495e",
+    "accessDate": "2026-10-18",
+    "bytes": 497299
+  },
+  "discoWeb": {
+    "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260723.pdf",
+    "accessDate": "2026-10-18",
+    "status": "Web PDF opened; quarterly profit and capital claims matched original cached PDF."
+  },
+  "fallbacks": {
+    "gucWeb": "Internal Error; Jina Reader succeeded and rows checked",
+    "lasertecWeb": "Internal Error; direct official PDF download succeeded and hash matched archived original"
+  }
+}

@@ -1,0 +1,499 @@
+{
+  "date": "2026-10-19",
+  "unit": "million JPY unless rates",
+  "sources": {
+    "fy25": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260422.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fy25.pdf",
+      "sha256": "b8d341336c13662b079a16e5d3459b5e3e5a764f1f8eeafdfc016061dc83bcea",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fy25.txt",
+      "textSha256": "78b7b46309f71aa9e8d1fe3c9f73d8711aa9ee20da2468ca91cbf5844ee69804",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2026-04-22",
+      "periodEnd": "2026-03-31",
+      "reviewDate": "2026-10-19",
+      "freshBinaryDownload": false
+    },
+    "fy23": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20240425.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fy23.pdf",
+      "sha256": "3de0415ae9f123b46a8280dba7125f07dfdf5ddd12fbc9d66d2d34f94333e5cd",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fy23.txt",
+      "textSha256": "2e7bdd1c4ded371797d54c73738b43bb6a4b89fe82fbdb5149c6242a511a7d21",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2024-04-25",
+      "periodEnd": "2024-03-31",
+      "reviewDate": "2026-10-19",
+      "freshBinaryDownload": false
+    },
+    "q126": {
+      "url": "https://www.disco.co.jp/eg/ir/library/doc/fr/fr20260723.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-q126.pdf",
+      "sha256": "1a309924444b0569f8dbc99eb2c19df8768bc0ce788e4f252a7ce90b222e280d",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-q126.txt",
+      "textSha256": "653b9dfd0a19341323786d6061fef0e9c1f93f742a8de967d14463cd33a95cae",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "published": "2026-07-23",
+      "periodEnd": "2026-06-30",
+      "reviewDate": "2026-10-19",
+      "freshBinaryDownload": false
+    },
+    "fs87": {
+      "url": "https://www.disco.co.jp/jp/ir/library/doc/fs/fs87.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch55-fs87.pdf",
+      "sha256": "28a92dc73e79c8763726bc1cfca65644873145361df0920fa91466afd169e9c2",
+      "textPath": "/tmp/ai-chain-p13-20261015/batch55-fs87.txt",
+      "textSha256": "a1e66efc8c150289b98cdc495bcf3b60c38b519e5b3260dd36fecbd58642363c",
+      "accessDate": "2026-10-16",
+      "claim": "实绩",
+      "independence": "同发行人，不计独立证据",
+      "filed": "2026-06-16",
+      "periodEnd": "2026-03-31",
+      "reviewDate": "2026-10-19",
+      "freshBinaryDownload": false
+    }
+  },
+  "bindings": {
+    "fy25:7:Net sales": {
+      "pdfPage": 7,
+      "label": "Net sales",
+      "line": "Net sales                                                              393,313                436,889",
+      "tokens": [
+        "393,313",
+        "436,889"
+      ],
+      "scale": 1
+    },
+    "q126:4:Net sales": {
+      "pdfPage": 4,
+      "label": "Net sales",
+      "line": "Net sales                                                                89,914              114,308",
+      "tokens": [
+        "89,914",
+        "114,308"
+      ],
+      "scale": 1
+    },
+    "fy25:7:Selling, general and administrative expenses": {
+      "pdfPage": 7,
+      "label": "Selling, general and administrative expenses",
+      "line": "Selling, general and administrative expenses                           110,736                121,487",
+      "tokens": [
+        "110,736",
+        "121,487"
+      ],
+      "scale": 1
+    },
+    "q126:4:Selling, general and administrative expenses": {
+      "pdfPage": 4,
+      "label": "Selling, general and administrative expenses",
+      "line": "Selling, general and administrative expenses                             26,780                32,509",
+      "tokens": [
+        "26,780",
+        "32,509"
+      ],
+      "scale": 1
+    },
+    "fy25:7:Gross profit": {
+      "pdfPage": 7,
+      "label": "Gross profit",
+      "line": "Gross profit                                                           277,570                306,477",
+      "tokens": [
+        "277,570",
+        "306,477"
+      ],
+      "scale": 1
+    },
+    "q126:4:Gross profit": {
+      "pdfPage": 4,
+      "label": "Gross profit",
+      "line": "Gross profit                                                             61,261                81,543",
+      "tokens": [
+        "61,261",
+        "81,543"
+      ],
+      "scale": 1
+    },
+    "fy25:7:Operating profit": {
+      "pdfPage": 7,
+      "label": "Operating profit",
+      "line": "Operating profit                                                       166,834                184,989",
+      "tokens": [
+        "166,834",
+        "184,989"
+      ],
+      "scale": 1
+    },
+    "q126:4:Operating income": {
+      "pdfPage": 4,
+      "label": "Operating income",
+      "line": "Operating income                                                         34,480                49,033",
+      "tokens": [
+        "34,480",
+        "49,033"
+      ],
+      "scale": 1
+    },
+    "fy25:8:Net cash provided by (used in) operating activities": {
+      "pdfPage": 8,
+      "label": "Net cash provided by (used in) operating activities",
+      "line": "Net cash provided by (used in) operating activities                        120,364                 133,543",
+      "tokens": [
+        "120,364",
+        "133,543"
+      ],
+      "scale": 1
+    },
+    "fy25:8:Subtotal": {
+      "pdfPage": 8,
+      "label": "Subtotal",
+      "line": "Subtotal                                                                   157,227                 187,676",
+      "tokens": [
+        "157,227",
+        "187,676"
+      ],
+      "scale": 1
+    },
+    "fy25:8:Subsidies received": {
+      "pdfPage": 8,
+      "label": "Subsidies received",
+      "line": "Subsidies received                                                              782                     886",
+      "tokens": [
+        "782",
+        "886"
+      ],
+      "scale": 1
+    },
+    "fy25:8:Interest and dividends received": {
+      "pdfPage": 8,
+      "label": "Interest and dividends received",
+      "line": "Interest and dividends received                                                   93                     91",
+      "tokens": [
+        "93",
+        "91"
+      ],
+      "scale": 1
+    },
+    "fy25:8:Income taxes refund (paid)": {
+      "pdfPage": 8,
+      "label": "Income taxes refund (paid)",
+      "line": "Income taxes refund (paid)                                                 (37,738)                (55,110)",
+      "tokens": [
+        "(37,738)",
+        "(55,110)"
+      ],
+      "scale": 1
+    },
+    "fy25:8:Purchase of property, plant and equipment": {
+      "pdfPage": 8,
+      "label": "Purchase of property, plant and equipment",
+      "line": "Purchase of property, plant and equipment                                  (66,861)                (35,143)",
+      "tokens": [
+        "(66,861)",
+        "(35,143)"
+      ],
+      "scale": 1
+    },
+    "fy25:8:Payments for demolition of non-current assets": {
+      "pdfPage": 8,
+      "label": "Payments for demolition of non-current assets",
+      "line": "Payments for demolition of non-current assets                               (1,091)                   (571)",
+      "tokens": [
+        "(1,091)",
+        "(571)"
+      ],
+      "scale": 1
+    },
+    "fy25:8:Purchase of intangible assets": {
+      "pdfPage": 8,
+      "label": "Purchase of intangible assets",
+      "line": "Purchase of intangible assets                                                  (69)                    (84)",
+      "tokens": [
+        "(69)",
+        "(84)"
+      ],
+      "scale": 1
+    }
+  },
+  "sourceAndAccountingChecks": [
+    "fy25 archived official original fingerprint",
+    "fy23 archived official original fingerprint",
+    "q126 archived official original fingerprint",
+    "fs87 archived official original fingerprint",
+    "reported TTM EBIT, not table-forced profit",
+    "TTM revenue",
+    "TTM SG&A retained",
+    "cash subtotal to OCF",
+    "identified annual cash97.745bn",
+    "cash tax replacement basis151.878bn",
+    "operating funds original page",
+    "expansion funds original page",
+    "technology reserve original page",
+    "tax and dividend funds original page",
+    "Haneda plan original page",
+    "Gohara plan original page",
+    "business continuity purpose original page",
+    "cash/deposit reconciliation original page",
+    "term deposits over3months original page",
+    "annual maturity within1year original page",
+    "research costs within SG&A original page",
+    "no legal-lock inference from cash-equivalent boundary",
+    "one-year maturity column inspected",
+    "investment basis not cash acquisition amount",
+    "planned remaining31.312bn",
+    "management funding156.1bn",
+    "working earnings152.784bn",
+    "capital decomposition217.343bn"
+  ],
+  "checksPassed": 28,
+  "acquisition": {
+    "directDownload": "curl exit28; incomplete file not used",
+    "jina": "curl exit28; empty body not used",
+    "fallback": "Official PDF opened successfully by web tool; online funding,project and maturity paragraphs match archived original",
+    "archivedFingerprintVerified": true,
+    "currentOnlinePrimaryTextRead": true,
+    "newReportingPeriod": false,
+    "newMarketQuote": false
+  },
+  "rawIncome": {
+    "revenue": {
+      "FY2024": "393313.0",
+      "FY2025": "436889.0",
+      "H1": "not used",
+      "Q1Prior": "89914.0",
+      "Q1Current": "114308.0",
+      "TTM": "461283.0"
+    },
+    "sga": {
+      "FY2024": "110736.0",
+      "FY2025": "121487.0",
+      "H1": "not used",
+      "Q1Prior": "26780.0",
+      "Q1Current": "32509.0",
+      "TTM": "127216.0"
+    },
+    "grossProfit": {
+      "FY2024": "277570.0",
+      "FY2025": "306477.0",
+      "H1": "not used",
+      "Q1Prior": "61261.0",
+      "Q1Current": "81543.0",
+      "TTM": "326759.0"
+    },
+    "ebit": {
+      "FY2024": "166834.0",
+      "FY2025": "184989.0",
+      "Q1Prior": "34480.0",
+      "Q1Current": "49033.0",
+      "TTM": "199542.0"
+    }
+  },
+  "sourceIncomeResidualMillion": "-1.0",
+  "annualCash": {
+    "ocf": "133543.0",
+    "subtotal": "187676.0",
+    "subsidies": "886.0",
+    "financialReceipts": "91.0",
+    "taxPaid": "55110.0",
+    "ppe": "35143.0",
+    "demolition": "571.0",
+    "intangibles": "84.0",
+    "allIdentifiedInvestment": "35798.0",
+    "afterIdentifiedInvestment": "97745.0",
+    "beforeOperatingTaxAndOtherAdjustment": "151878.0"
+  },
+  "annualCashScope": "FY2025 ended2026-03-31; not JuneTTM. Subsidy exclusion is a research convention. Operating tax and other adjustments not fabricated.",
+  "cashOperatingTax": null,
+  "cashOtherAdjustment": null,
+  "actualFCFF": null,
+  "managementFundsAsOf": "2026-03-31",
+  "managementFunds": {
+    "operating": "72800",
+    "expansion": "16400",
+    "technology": "32000",
+    "taxAndDividends": "34900"
+  },
+  "managementFundsTotal": "156100",
+  "projectsAsOf": "2026-03-31",
+  "projects": [
+    {
+      "name": "Haneda R&D",
+      "total": 12800,
+      "paid": 4515,
+      "remaining": "8285",
+      "plannedCompletion": "2027-12"
+    },
+    {
+      "name": "Gohara factory",
+      "total": 35900,
+      "paid": 12873,
+      "remaining": "23027",
+      "plannedCompletion": "2028-04"
+    }
+  ],
+  "remainingProjectTotal": "31312",
+  "projectAnnualPaymentSchedule": null,
+  "depositsAsOf": "2026-03-31",
+  "cashAndDepositsMarch": "284575",
+  "depositsOverThreeMonths": "100000",
+  "cashEquivalentsMarch": "184575",
+  "annualMaturitySchedule": "Cash/deposits284575 shown within1year; term exclusion is not legal restriction",
+  "juneDepositSplit": null,
+  "chosenWorkingBase": {
+    "revenue": "400000",
+    "grossMargin": "0.70",
+    "sga": "127216.0",
+    "ebit": "152784.00"
+  },
+  "sourceCase": "B 持续增长",
+  "sourceCaseAssumptions": {
+    "name": "B 持续增长",
+    "growth": 0.15,
+    "tax": 0.3,
+    "wacc": 0.1,
+    "incremental_return": 0.3,
+    "terminal_return": 0.12,
+    "terminal_growth": 0.03,
+    "first_growth": null
+  },
+  "originalModelSHA256": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+  "scale": {
+    "profit": 0.7656733920678354,
+    "revenue": 0.86714663232766
+  },
+  "paired": {
+    "years": [
+      {
+        "year": 1,
+        "growth": 0.15,
+        "nopat": 122991.11999999998,
+        "netReinvestment": 69645.44975644017,
+        "fcff": 53345.67024355981,
+        "impliedIncrementalReturn": 0.26489408948492044,
+        "presentValue": 48496.06385778164
+      },
+      {
+        "year": 2,
+        "growth": 0.15,
+        "nopat": 141439.78799999997,
+        "netReinvestment": 80092.26721990619,
+        "fcff": 61347.52078009378,
+        "impliedIncrementalReturn": 0.26489408948492044,
+        "presentValue": 50700.43039677171
+      },
+      {
+        "year": 3,
+        "growth": 0.15,
+        "nopat": 162655.75619999995,
+        "netReinvestment": 92106.10730289211,
+        "fcff": 70549.64889710784,
+        "impliedIncrementalReturn": 0.26489408948492044,
+        "presentValue": 53004.99541480677
+      },
+      {
+        "year": 4,
+        "growth": 0.15,
+        "nopat": 187054.1196299999,
+        "netReinvestment": 105922.02339832592,
+        "fcff": 81132.09623167399,
+        "impliedIncrementalReturn": 0.26489408948492044,
+        "presentValue": 55414.31338820707
+      },
+      {
+        "year": 5,
+        "growth": 0.15,
+        "nopat": 215112.2375744999,
+        "netReinvestment": 121810.32690807479,
+        "fcff": 93301.9106664251,
+        "impliedIncrementalReturn": 0.26489408948492044,
+        "presentValue": 57933.14581494375
+      },
+      {
+        "year": 6,
+        "growth": 0.126,
+        "nopat": 242216.37950888684,
+        "netReinvestment": 130923.95409401527,
+        "fcff": 111292.42541487157,
+        "impliedIncrementalReturn": 0.23310679874673004,
+        "presentValue": 62821.67275914943
+      },
+      {
+        "year": 7,
+        "growth": 0.102,
+        "nopat": 266922.4502187933,
+        "netReinvestment": 135238.2101051133,
+        "fcff": 131684.24011368,
+        "impliedIncrementalReturn": 0.20131950800853954,
+        "presentValue": 67574.83685737653
+      },
+      {
+        "year": 8,
+        "growth": 0.078,
+        "nopat": 287742.4013358592,
+        "netReinvestment": 132387.2693082651,
+        "fcff": 155355.1320275941,
+        "impliedIncrementalReturn": 0.16953221727034912,
+        "presentValue": 72474.31564433013
+      },
+      {
+        "year": 9,
+        "growth": 0.05399999999999999,
+        "nopat": 303280.4910079956,
+        "netReinvestment": 118894.73483154581,
+        "fcff": 184385.75617644982,
+        "impliedIncrementalReturn": 0.13774492653215867,
+        "presentValue": 78197.56005624201
+      },
+      {
+        "year": 10,
+        "growth": 0.03,
+        "nopat": 312378.9057382355,
+        "netReinvestment": 88444.4721885777,
+        "fcff": 223934.4335496578,
+        "impliedIncrementalReturn": 0.10595763579396819,
+        "presentValue": 86336.4181272739
+      }
+    ],
+    "terminalNextNopat": 321750.2729103826,
+    "terminalNetReinvestment": 91097.80635423503,
+    "terminalValue": 3295035.2365163933,
+    "terminalPresentValue": 1270378.7238727442,
+    "impliedTerminalReturn": 0.10595763579396819,
+    "conditionalOperatingValue": 1903332.4761896273,
+    "currentFairValue": null
+  },
+  "capital": {
+    "knownBridge": "282343.0",
+    "assumedOperatingCashBuffer": "65000",
+    "interceptAfterBuffer": "217343.0",
+    "remainingU": null,
+    "conditionalNetAssets": null,
+    "operatingExpenseQuarterProxy": "62975.0",
+    "balanceDate": "2026-06-30",
+    "caveat": "65bn is a chosen initial liquidity buffer, not a legally restricted or company-declared cash amount. Old U=65000+remainingU. Future buffer growth belongs in investment budget."
+  },
+  "conditionalEquityBeforeRemainingU": 2120675.4761896273,
+  "originalModelValuesChanged": false,
+  "workingBaseSelected": true,
+  "actualNormalizedEbitVerified": false,
+  "currentFairValue": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "codeHashes": {
+    "tasks/p14_disco_normalization.py": "fa8f7331b5a0f2f189538cb7f916b7a322c5dc66e2245e7701bd1d79626c7e55",
+    "tasks/p14_besi_normalization.py": "76a293ac7acc892c9019f5b1a947999bf25721671c7a9ac67b36e98cd1c5d809"
+  },
+  "boundaries": [
+    "Management funding uses are not all legal debt or minimum cash.",
+    "Do not deduct projects/tax/dividends both in DCF and again as capital reserves.",
+    "Project plan/paid amounts are March snapshots, not October completion or unconditional commitments.",
+    "Operating rents stay expensed; do not add operating lease commitments as debt without changing cash model.",
+    "Product/tool revenue proportions do not identify independent profit or cash."
+  ]
+}

@@ -1,0 +1,1205 @@
+{
+  "asOf": "2026-10-15",
+  "sourceCount": 20,
+  "checkCount": 299,
+  "passed": true,
+  "checks": [
+    {
+      "name": "source SHA arista-q2",
+      "passed": true
+    },
+    {
+      "name": "source bytes arista-q2",
+      "passed": true
+    },
+    {
+      "name": "source metadata arista-q2",
+      "passed": true
+    },
+    {
+      "name": "source SHA arista-rack",
+      "passed": true
+    },
+    {
+      "name": "source bytes arista-rack",
+      "passed": true
+    },
+    {
+      "name": "source metadata arista-rack",
+      "passed": true
+    },
+    {
+      "name": "source SHA marvell-t100",
+      "passed": true
+    },
+    {
+      "name": "source bytes marvell-t100",
+      "passed": true
+    },
+    {
+      "name": "source metadata marvell-t100",
+      "passed": true
+    },
+    {
+      "name": "source SHA ualink-next",
+      "passed": true
+    },
+    {
+      "name": "source bytes ualink-next",
+      "passed": true
+    },
+    {
+      "name": "source metadata ualink-next",
+      "passed": true
+    },
+    {
+      "name": "source SHA accton-sept",
+      "passed": true
+    },
+    {
+      "name": "source bytes accton-sept",
+      "passed": true
+    },
+    {
+      "name": "source metadata accton-sept",
+      "passed": true
+    },
+    {
+      "name": "source SHA celestica-q2",
+      "passed": true
+    },
+    {
+      "name": "source bytes celestica-q2",
+      "passed": true
+    },
+    {
+      "name": "source metadata celestica-q2",
+      "passed": true
+    },
+    {
+      "name": "source SHA arista-q2-deck",
+      "passed": true
+    },
+    {
+      "name": "source bytes arista-q2-deck",
+      "passed": true
+    },
+    {
+      "name": "source metadata arista-q2-deck",
+      "passed": true
+    },
+    {
+      "name": "source SHA arista-10q",
+      "passed": true
+    },
+    {
+      "name": "source bytes arista-10q",
+      "passed": true
+    },
+    {
+      "name": "source metadata arista-10q",
+      "passed": true
+    },
+    {
+      "name": "source SHA dynamo-metrics",
+      "passed": true
+    },
+    {
+      "name": "source bytes dynamo-metrics",
+      "passed": true
+    },
+    {
+      "name": "source metadata dynamo-metrics",
+      "passed": true
+    },
+    {
+      "name": "source SHA ualink-spec",
+      "passed": true
+    },
+    {
+      "name": "source bytes ualink-spec",
+      "passed": true
+    },
+    {
+      "name": "source metadata ualink-spec",
+      "passed": true
+    },
+    {
+      "name": "source SHA arista-q1-10q",
+      "passed": true
+    },
+    {
+      "name": "source bytes arista-q1-10q",
+      "passed": true
+    },
+    {
+      "name": "source metadata arista-q1-10q",
+      "passed": true
+    },
+    {
+      "name": "source SHA dynamo-qwen",
+      "passed": true
+    },
+    {
+      "name": "source bytes dynamo-qwen",
+      "passed": true
+    },
+    {
+      "name": "source metadata dynamo-qwen",
+      "passed": true
+    },
+    {
+      "name": "source SHA nvidia-q2",
+      "passed": true
+    },
+    {
+      "name": "source bytes nvidia-q2",
+      "passed": true
+    },
+    {
+      "name": "source metadata nvidia-q2",
+      "passed": true
+    },
+    {
+      "name": "source SHA broadcom-family",
+      "passed": true
+    },
+    {
+      "name": "source bytes broadcom-family",
+      "passed": true
+    },
+    {
+      "name": "source metadata broadcom-family",
+      "passed": true
+    },
+    {
+      "name": "source SHA broadcom-davisson",
+      "passed": true
+    },
+    {
+      "name": "source bytes broadcom-davisson",
+      "passed": true
+    },
+    {
+      "name": "source metadata broadcom-davisson",
+      "passed": true
+    },
+    {
+      "name": "source SHA accton-monthly",
+      "passed": true
+    },
+    {
+      "name": "source bytes accton-monthly",
+      "passed": true
+    },
+    {
+      "name": "source metadata accton-monthly",
+      "passed": true
+    },
+    {
+      "name": "source SHA twse-monthly",
+      "passed": true
+    },
+    {
+      "name": "source bytes twse-monthly",
+      "passed": true
+    },
+    {
+      "name": "source metadata twse-monthly",
+      "passed": true
+    },
+    {
+      "name": "source SHA conec-ecosystem",
+      "passed": true
+    },
+    {
+      "name": "source bytes conec-ecosystem",
+      "passed": true
+    },
+    {
+      "name": "source metadata conec-ecosystem",
+      "passed": true
+    },
+    {
+      "name": "source SHA nvidia-photonics",
+      "passed": true
+    },
+    {
+      "name": "source bytes nvidia-photonics",
+      "passed": true
+    },
+    {
+      "name": "source metadata nvidia-photonics",
+      "passed": true
+    },
+    {
+      "name": "source SHA conec-mt",
+      "passed": true
+    },
+    {
+      "name": "source bytes conec-mt",
+      "passed": true
+    },
+    {
+      "name": "source metadata conec-mt",
+      "passed": true
+    },
+    {
+      "name": "visual SHA batch18-arista-deck-p6.png",
+      "passed": true
+    },
+    {
+      "name": "visual SHA batch18-arista-deck-p9.png",
+      "passed": true
+    },
+    {
+      "name": "visual SHA batch18-arista-deck-p16.png",
+      "passed": true
+    },
+    {
+      "name": "visual SHA batch18-nvidia-q2-p27.png",
+      "passed": true
+    },
+    {
+      "name": "visual SHA batch18-ualink-1.png",
+      "passed": true
+    },
+    {
+      "name": "visual SHA batch18-ualink-2.png",
+      "passed": true
+    },
+    {
+      "name": "preserved AGENTS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved watchlist.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/_register.md",
+      "passed": true
+    },
+    {
+      "name": "preserved docs/MARKETS.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C35-ethernet-switch-scaleup.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "appendix constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "name": "changelog constraints/C35-ethernet-switch-scaleup.md",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md 阶段",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md 供需状态",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md 优势状态",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md 定价与证据状态",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md 持久性评分",
+      "passed": true
+    },
+    {
+      "name": "preserved constraints/C38-datacenter-fiber.md 对象属性",
+      "passed": true
+    },
+    {
+      "name": "appendix constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "name": "changelog constraints/C38-datacenter-fiber.md",
+      "passed": true
+    },
+    {
+      "name": "inventory scope",
+      "passed": true
+    },
+    {
+      "name": "nine batch indicators",
+      "passed": true
+    },
+    {
+      "name": "seven due and two extra",
+      "passed": true
+    },
+    {
+      "name": "review counts",
+      "passed": true
+    },
+    {
+      "name": "307 rows",
+      "passed": true
+    },
+    {
+      "name": "scan counts",
+      "passed": true
+    },
+    {
+      "name": "inventory counts",
+      "passed": true
+    },
+    {
+      "name": "scan C35-1",
+      "passed": true
+    },
+    {
+      "name": "inventory C35-1",
+      "passed": true
+    },
+    {
+      "name": "scan C35-2",
+      "passed": true
+    },
+    {
+      "name": "inventory C35-2",
+      "passed": true
+    },
+    {
+      "name": "scan C35-3",
+      "passed": true
+    },
+    {
+      "name": "inventory C35-3",
+      "passed": true
+    },
+    {
+      "name": "scan C35-4",
+      "passed": true
+    },
+    {
+      "name": "inventory C35-4",
+      "passed": true
+    },
+    {
+      "name": "scan C35-5",
+      "passed": true
+    },
+    {
+      "name": "inventory C35-5",
+      "passed": true
+    },
+    {
+      "name": "scan C35-6",
+      "passed": true
+    },
+    {
+      "name": "inventory C35-6",
+      "passed": true
+    },
+    {
+      "name": "scan C35-7",
+      "passed": true
+    },
+    {
+      "name": "inventory C35-7",
+      "passed": true
+    },
+    {
+      "name": "scan C38-5",
+      "passed": true
+    },
+    {
+      "name": "inventory C38-5",
+      "passed": true
+    },
+    {
+      "name": "scan C38-6",
+      "passed": true
+    },
+    {
+      "name": "inventory C38-6",
+      "passed": true
+    },
+    {
+      "name": "no invented results C35-6",
+      "passed": true
+    },
+    {
+      "name": "no invented results C35-7",
+      "passed": true
+    },
+    {
+      "name": "no invented results C38-5",
+      "passed": true
+    },
+    {
+      "name": "no invented results C38-6",
+      "passed": true
+    },
+    {
+      "name": "AI target partial",
+      "passed": true
+    },
+    {
+      "name": "future actual incomplete",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-01",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-02",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-03",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-04",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-05",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-06",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-07",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-08",
+      "passed": true
+    },
+    {
+      "name": "month raw 2026-09",
+      "passed": true
+    },
+    {
+      "name": "rolling sums 2026-05—2026-07",
+      "passed": true
+    },
+    {
+      "name": "rolling yoy 2026-05—2026-07",
+      "passed": true
+    },
+    {
+      "name": "rolling sums 2026-06—2026-08",
+      "passed": true
+    },
+    {
+      "name": "rolling yoy 2026-06—2026-08",
+      "passed": true
+    },
+    {
+      "name": "rolling sums 2026-07—2026-09",
+      "passed": true
+    },
+    {
+      "name": "rolling yoy 2026-07—2026-09",
+      "passed": true
+    },
+    {
+      "name": "quarter sums 2026Q1",
+      "passed": true
+    },
+    {
+      "name": "quarter yoy 2026Q1",
+      "passed": true
+    },
+    {
+      "name": "quarter sums 2026Q2",
+      "passed": true
+    },
+    {
+      "name": "quarter yoy 2026Q2",
+      "passed": true
+    },
+    {
+      "name": "quarter sums 2026Q3",
+      "passed": true
+    },
+    {
+      "name": "quarter yoy 2026Q3",
+      "passed": true
+    },
+    {
+      "name": "monthly YTD reconciled",
+      "passed": true
+    },
+    {
+      "name": "twse raw row",
+      "passed": true
+    },
+    {
+      "name": "issuer TWSE",
+      "passed": true
+    },
+    {
+      "name": "math aristaInventoryQ2QoQ",
+      "passed": true
+    },
+    {
+      "name": "math aristaDeferredQ2QoQ",
+      "passed": true
+    },
+    {
+      "name": "math aristaCommitmentsQ2QoQ",
+      "passed": true
+    },
+    {
+      "name": "math aristaGAAPGrossMarginChangePP",
+      "passed": true
+    },
+    {
+      "name": "math celesticaH1NetCapex",
+      "passed": true
+    },
+    {
+      "name": "math celesticaH1GrossCapexFCF",
+      "passed": true
+    },
+    {
+      "name": "math celesticaH1CompanyFCF",
+      "passed": true
+    },
+    {
+      "name": "math celesticaQ2FCF",
+      "passed": true
+    },
+    {
+      "name": "math celesticaPPENetDelta",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 6,198.7",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 6,865.9",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 278.4",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 427.8",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 875.1",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 2,535.3",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 9.7 billion",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 9.4 billion",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt 0.3 billion",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt cancellable contract",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-10q.txt acceptance clauses",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-q1-10q.txt 2,380.0",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-q1-10q.txt 8.9 billion",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-q1-10q.txt 7.6 billion",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-q1-10q.txt 1.3 billion",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-q2-deck.txt 65.2%",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-q2-deck.txt 62.9%",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-q2-deck.txt $3.50B+",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-nvidia-q2.txt reclassified",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-nvidia-q2.txt Hyperscale",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-nvidia-q2.txt recast",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 1,026.3",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 586.0",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 410.9",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 767.2",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 263.8",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 493.3",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 11.1",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 180.0",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt $3.81 billion",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-celestica-q2.txt 8.7%",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-broadcom-davisson.txt early access customers",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-broadcom-davisson.txt currently sampling",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-broadcom-family.txt family switch series is now shipping in production volume",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-marvell-t100.txt will start sampling",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-rack.txt October 7, 2026",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-rack.txt SU-144",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-arista-rack.txt demonstrations",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-ualink-spec.txt plans to introduce interoperability",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-ualink-spec.txt Specification 2.0",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-dynamo-qwen.txt rather than a numeric table",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-dynamo-qwen.txt vLLM",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-dynamo-qwen.txt 16x H200",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-dynamo-metrics.txt trtllm_kv_transfer_bytes",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-dynamo-metrics.txt trtllm_kv_transfer_latency_seconds",
+      "passed": true
+    },
+    {
+      "name": "raw anchor batch18-dynamo-metrics.txt trtllm_kv_transfer_speed_gb_s",
+      "passed": true
+    },
+    {
+      "name": "state docs/BRIEF.md",
+      "passed": true
+    },
+    {
+      "name": "state docs/NEXT-PHASE.md",
+      "passed": true
+    },
+    {
+      "name": "state handoff.md",
+      "passed": true
+    },
+    {
+      "name": "phase",
+      "passed": true
+    },
+    {
+      "name": "prior current C01-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C01-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C02-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C02-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C02-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C02-7",
+      "passed": true
+    },
+    {
+      "name": "prior current C03-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C05-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C05-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C05-7",
+      "passed": true
+    },
+    {
+      "name": "prior current C06-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C06-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C06-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C09-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C09-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C11-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C11-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C12-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C12-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C12-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C12-6",
+      "passed": true
+    },
+    {
+      "name": "prior current C13-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C13-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C13-6",
+      "passed": true
+    },
+    {
+      "name": "prior current C16-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C16-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C16-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C17-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C17-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C17-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C19-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C19-8",
+      "passed": true
+    },
+    {
+      "name": "prior current C20-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C20-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C20-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C20-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C24-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C24-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C24-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C24-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C25-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C25-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C25-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C25-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C31-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C33-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C33-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C33-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C39-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C39-6",
+      "passed": true
+    },
+    {
+      "name": "prior current C40-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C40-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C40-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C49-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C49-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C49-6",
+      "passed": true
+    },
+    {
+      "name": "prior current C52-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C52-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C68-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C68-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C68-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C68-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C68-5",
+      "passed": true
+    },
+    {
+      "name": "prior current C68-6",
+      "passed": true
+    },
+    {
+      "name": "prior current D05-1",
+      "passed": true
+    },
+    {
+      "name": "prior current D05-2",
+      "passed": true
+    },
+    {
+      "name": "prior current D08-1",
+      "passed": true
+    },
+    {
+      "name": "prior current D09-1",
+      "passed": true
+    },
+    {
+      "name": "prior current D14-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C07-3",
+      "passed": true
+    },
+    {
+      "name": "prior current C08-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C52-8",
+      "passed": true
+    },
+    {
+      "name": "prior current C65-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C65-3",
+      "passed": true
+    },
+    {
+      "name": "prior current D08-2",
+      "passed": true
+    },
+    {
+      "name": "prior current D08-3",
+      "passed": true
+    },
+    {
+      "name": "prior current D08-4",
+      "passed": true
+    },
+    {
+      "name": "prior current D09-3",
+      "passed": true
+    },
+    {
+      "name": "prior current D11-3",
+      "passed": true
+    },
+    {
+      "name": "prior current D12-2",
+      "passed": true
+    },
+    {
+      "name": "prior current D14-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C83-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C83-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C07-4",
+      "passed": true
+    },
+    {
+      "name": "prior current C29-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C23-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C23-2",
+      "passed": true
+    },
+    {
+      "name": "prior current C32-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C14-1",
+      "passed": true
+    },
+    {
+      "name": "prior current C33-6",
+      "passed": true
+    },
+    {
+      "name": "prior current C49-8",
+      "passed": true
+    },
+    {
+      "name": "prior current C06-7",
+      "passed": true
+    },
+    {
+      "name": "prior current C06-8",
+      "passed": true
+    },
+    {
+      "name": "prior current C31-9",
+      "passed": true
+    },
+    {
+      "name": "prior current C31-10",
+      "passed": true
+    },
+    {
+      "name": "prior current C31-11",
+      "passed": true
+    },
+    {
+      "name": "prior current C31-12",
+      "passed": true
+    },
+    {
+      "name": "prior current C31-13",
+      "passed": true
+    },
+    {
+      "name": "prior current C31-14",
+      "passed": true
+    }
+  ],
+  "limitations": "校验来源、算术、状态和保留字段；不证明实测/验收缺口已补齐或四项整体完成"
+}

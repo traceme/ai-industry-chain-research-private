@@ -1,0 +1,102 @@
+{
+  "asOf": "2026-10-15",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "518e02431b9095cc38ddbc9e58967f9561116bf7e0ff4b7c9202e59f985afe7f"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "2a374ce169c0a1f2afdc04376f106316ec63c3aad61488f144f8dba6f35b731a"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "12aa200baa160fddfa697e451fafdaee66883762a046497c9d2879b1850534ea"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第十六批更新",
+      "termFound": true,
+      "sha256": "553a6548933adb6489aa696ba0ccc9260c551ba6c97a8373ea5194a9f2afba9d"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "234d108693a37897605e9846b6e84e2f63506165acd12c06eaee98a97a4e2fe4"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "f955d5ee0ea373eb6fa351eeb5ee2f9f773012d77e9297a4674b9f3f4e36859f"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计91行",
+      "termFound": true,
+      "sha256": "70d6034565b05dbe36fc1de8bc9075f769c0b824cc5e0e69de39699fd06a617b"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "WF6独立税号与出口均价缺口",
+      "termFound": true,
+      "sha256": "ee6f82a89d88e9ff0032cbeb1da3d3809e3cd42c6c28f87e0573f53bc0837d9f"
+    },
+    {
+      "route": "/c/C25/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "玻璃基板仍处客户验证阶段",
+      "termFound": true,
+      "sha256": "d759c97b457e480bcc48145238f661073e14b773d6c5b34f9f5a80120fd6348f"
+    },
+    {
+      "route": "/c/C29/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "CMP配方收费权的证据边界",
+      "termFound": true,
+      "sha256": "c8a79a147faae39581cec5d3dc2f3a31a5a398f0759594962c77449a9c41d28f"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C23",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

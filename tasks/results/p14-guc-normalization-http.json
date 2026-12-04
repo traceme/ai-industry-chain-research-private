@@ -1,0 +1,74 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:57:03.356236+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9776c91e2f02218e3e45e9cc0ace425e41e8619aec3be5843c66ae163e2d0f45"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "3ee9a7ab874b0791035ad87e5e1d1d7cc8e08c5d6efb55c24cedfb370a5b76b6"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "d82c95abbbb2fcc7b42285dfdf679aa2fc27b7e864f3976c35d86104264e5a7e"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "4a46515a5d681a4e4f65ea65a1e5bad07855875739e7cde34239599f2a42df24"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "f89f7ff6110a97707c37e3ead3bc64309086176b04c8479b4449846ddf304e64"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "7de33ff6bec5bbca4e3ea89b4b4ce03ba3385e06ea1767a4ae8b67946ba607a0"
+    },
+    {
+      "route": "/companies/3443-TW/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "74e8b4958980aef7133ddd3e977eaf1aca31fecef804477b8657209d0ad3ab7d"
+    },
+    {
+      "route": "/reviews/2026-10-18-priority-reinvestment-valuation/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "9180c0087ef8adc11967f690215a69b96cc280d1480eb6c17332ce93118b5693"
+    },
+    {
+      "route": "/reviews/2026-10-19-guc-normalized-funding/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "93f9d8fee6958198f791fd0571ea64cc7ce756a76da2df148b4d23e4da19611e"
+    }
+  ],
+  "reportTables": 4,
+  "reportNumericCellsMatched": 32,
+  "additionalTextNumbersMatched": 7,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalCompanies": 19,
+  "missingValuationFacts": 3,
+  "workingBases": [
+    "BESI",
+    "DISCO",
+    "CDNS",
+    "GUC"
+  ],
+  "currentFairValueClaimed": false
+}

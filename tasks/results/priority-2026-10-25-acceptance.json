@@ -1,0 +1,151 @@
+{
+  "date": "2026-10-25",
+  "baseCommit": "cf645fc64993ebc38f7903391f9f883b8b2e4d08",
+  "scope": "本次专题增量的文件、来源及网站检查；此前完整扫描验收不覆盖新文件。",
+  "checks": [
+    {
+      "name": "existing files only change the three continuation entries",
+      "passed": true,
+      "detail": [
+        "docs/NEXT-PHASE.md",
+        "handoff.md",
+        "signals/_delivery-ledger.md"
+      ]
+    },
+    {
+      "name": "scan, original window, past acceptance and audit snapshots unchanged",
+      "passed": true,
+      "detail": [
+        "AGENTS.md",
+        "RESEARCH-CHARTER.md",
+        "signals/_scan-list.md",
+        "signals/2026-10-22-mh02-childress-baseline.md",
+        "tasks/results/research-2026-10-22-childress-protocol-v1.json",
+        "tasks/results/research-2026-10-22-childress-protocol-v1-1.json",
+        "tasks/results/priority-2026-10-24-acceptance.json",
+        "tasks/results/current-audit-2026-10-24-priority.json",
+        "tasks/review-index.md"
+      ]
+    },
+    {
+      "name": "26 current dossier hashes match",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "six retrieved responses retain archived bytes",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "exact units and redacted exhibits visible in retrieved original",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "no new capacity or cash inferred",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "goal incomplete and full scan not repeated",
+      "passed": true,
+      "detail": null
+    },
+    {
+      "name": "local Markdown links resolve",
+      "passed": true,
+      "detail": []
+    }
+  ],
+  "researchRecordsPassed": true,
+  "overallObjectiveSatisfied": false,
+  "siteStatus": "passed",
+  "browser": {
+    "route": "/reviews/2026-10-25-childress-acceptance-contract-review/",
+    "cases": [
+      {
+        "pageWidth": 390,
+        "text": true,
+        "theme": "light",
+        "width": 390
+      },
+      {
+        "pageWidth": 390,
+        "text": true,
+        "theme": "dark",
+        "width": 390
+      },
+      {
+        "pageWidth": 1440,
+        "text": true,
+        "theme": "light",
+        "width": 1440
+      },
+      {
+        "pageWidth": 1440,
+        "text": true,
+        "theme": "dark",
+        "width": 1440
+      }
+    ],
+    "search": {
+      "query": "视为接受",
+      "nativeInputAndClick": true,
+      "target": "/reviews/2026-10-25-childress-acceptance-contract-review/",
+      "targetContainsRedactionBoundary": true,
+      "passed": true
+    },
+    "visualReview": [
+      "review-mobile-light.png",
+      "review-mobile-dark.png"
+    ]
+  },
+  "build": {
+    "command": "cd site && npm run build",
+    "passed": true,
+    "pageTests": 51,
+    "indexedPages": 239,
+    "log": "artifacts/acceptance-2026-10-25/build.txt",
+    "finalDocumentationRebuild": true
+  },
+  "HTTP": [
+    {
+      "route": "/reviews/2026-10-25-childress-acceptance-contract-review/",
+      "http": 200,
+      "sha256": "b7a20acbf0ed256b39cf258ef9afb848536377462715bfbe0e4158900f97bc03",
+      "matchesBuild": true
+    },
+    {
+      "route": "/panel/",
+      "http": 200,
+      "sha256": "6acfa954112615efecdb99be401ab063011c317c61e8e915f78fa38eae72a01f",
+      "matchesBuild": true
+    },
+    {
+      "route": "/progress/",
+      "http": 200,
+      "sha256": "a9bfa884c105201516c110f2910259c106cb5c48d064b557e27448007c9d7101",
+      "matchesBuild": true
+    },
+    {
+      "route": "/search/",
+      "http": 200,
+      "sha256": "debfe7ee279b495dabb5cbe4eb89b33a881c8781da5423777340ed98909eadb9",
+      "matchesBuild": true
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "http": 200,
+      "sha256": "4aa36adabf12b68a306efffd2e3a2dd0d2f3132a7d6a2e622956a201f3594ca8",
+      "matchesBuild": true
+    }
+  ],
+  "unitTests": "本次未修改站点代码；156项完整单元测试沿用10-24记录，不冒充本日重跑。",
+  "status": "delivery-quality-accepted",
+  "limitations": [
+    "同一代理执行与审核，非独立第三方验真",
+    "本次8项记录检查和单页4组浏览器检查，不冒充全站重验",
+    "未取得新批次接受、产品现金或逐站工程闭环；整体目标未完成"
+  ]
+}

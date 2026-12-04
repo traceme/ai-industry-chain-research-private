@@ -1,0 +1,348 @@
+{
+  "asOf": "2026-10-16",
+  "checkedAtUTC": "2026-10-16T14:38:09.921048+00:00",
+  "scope": "TSMC/ASML完整附注及VST/WULF期后结算披露定向重核；原四项合同范围不变",
+  "previousGoalTurn": "no_progress: Camtek/Talen未取得新增完整财务或结算数据",
+  "currentGoalTurn": "no_progress: 四家公司官方目录/新闻仍未补齐目标字段",
+  "consecutiveNoMaterialProgressTurns": 2,
+  "previousAudit": "tasks/results/p13-source-dependency-recheck-after113-1.json",
+  "previousAuditSha256": "f1a021fa6ffcd8702a450c38c264b1d83f9e2821406eee72e1a83d27485d925b",
+  "goalStatus": "active",
+  "goalComplete": false,
+  "wholeGoalBlockedDeclared": false,
+  "blocker": "核心产品/客户/项目三期实绩、实际结算与完整报表字段仍未取得；未来复评尚未到期",
+  "sources": [
+    {
+      "url": "https://investor.tsmc.com/english/financial-reports",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-2-tsmc.txt",
+      "sha256": "3a5df1abc1a36178a2bd77126a91cb2c7bd6bed67bf8bda31eeb49c7c904b1e5",
+      "accessDate": "2026-10-16",
+      "result": "2026完整报表目录仅Q1、Six Months；已发布Q3简表不能填完整附注缺口。",
+      "method": "agent-reach/Jina official source"
+    },
+    {
+      "url": "https://data.sec.gov/submissions/CIK0000937966.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-2-asml.txt",
+      "sha256": "8fe6d1e77c47d86af463ee2374d4fa099f0610a274bdbac0474c1d209bc965c1",
+      "accessDate": "2026-10-16",
+      "result": "最新财务6-K仍10-14；10-15为S-8 POS，不能当新财务附注。",
+      "method": "agent-reach/Jina official source"
+    },
+    {
+      "url": "https://data.sec.gov/submissions/CIK0001692819.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-2-vst.txt",
+      "sha256": "631ab2124072c7f49ab9134b3262b3e618019ff5ef6e0d03506d5048376562e1",
+      "accessDate": "2026-10-16",
+      "result": "最新8-K为10-05，最新10-Q仍半年；未取得新结算表。",
+      "method": "agent-reach/Jina official source"
+    },
+    {
+      "url": "https://data.sec.gov/submissions/CIK0001083301.json",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-2-wulf.txt",
+      "sha256": "0119f2c05018b896d926dbbf85cc0399db5c02e4bf31114e6f072d74e0ca9d3f",
+      "accessDate": "2026-10-16",
+      "result": "最新8-K为10-05，最新10-Q仍半年；未取得新增融资实际交割披露。",
+      "method": "agent-reach/Jina official source"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/0001628280-26-065813-index.html",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-2-asml-index.txt",
+      "sha256": "18c978108844f08bc57efdecc1c1fbefac9821e744ccecee90a1c2161a03ed31",
+      "accessDate": "2026-10-16",
+      "result": "目录仍是业绩、演示、季度财务及图像；与既有材料对应，未取得新的完整附注。",
+      "method": "agent-reach/Jina official source"
+    },
+    {
+      "url": "https://investor.vistracorp.com/news",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-2-vst-news.txt",
+      "sha256": "8af9e9edc16277ba73e6fba34cab9d18ff4705b70e9e03af75ad1176e21844d5",
+      "accessDate": "2026-10-16",
+      "result": "最新列10-15 A系列赎回公告及09-29财报日历，均已写回；未取得精确合并现金结算。",
+      "method": "agent-reach/Jina official source"
+    },
+    {
+      "url": "https://investors.terawulf.com/news-events/press-releases",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-after113-2-wulf-news.txt",
+      "sha256": "4bd079b95e947df084977220c4e191a0bde4fa9c3766eeacf5b920b635968327",
+      "accessDate": "2026-10-16",
+      "result": "最新10-12为财报电话会安排、之前10-05为既有公告；未取得实际新融资交割或尾款收款。",
+      "method": "agent-reach/Jina official source"
+    }
+  ],
+  "latestRelevantFilings": {
+    "asml": [
+      {
+        "form": "6-K",
+        "filingDate": "2026-10-14",
+        "accession": "0001628280-26-065813",
+        "document": "form6-kquarterlyfilings.htm"
+      },
+      {
+        "form": "6-K",
+        "filingDate": "2026-07-15",
+        "accession": "0001628280-26-048235",
+        "document": "form6-kquarterlyfilings.htm"
+      },
+      {
+        "form": "6-K",
+        "filingDate": "2026-04-23",
+        "accession": "0001628280-26-026703",
+        "document": "form6-kagmdisclosureofagmr.htm"
+      },
+      {
+        "form": "6-K",
+        "filingDate": "2026-04-15",
+        "accession": "0001628280-26-025147",
+        "document": "form6-kquarterlyfilings.htm"
+      },
+      {
+        "form": "6-K",
+        "filingDate": "2026-03-11",
+        "accession": "0001628280-26-016671",
+        "document": "form6-kagm.htm"
+      },
+      {
+        "form": "20-F",
+        "filingDate": "2026-02-25",
+        "accession": "0001628280-26-011378",
+        "document": "asml-20251231.htm"
+      },
+      {
+        "form": "6-K",
+        "filingDate": "2026-02-25",
+        "accession": "0001628280-26-011377",
+        "document": "form6-kannualreportbasedon.htm"
+      },
+      {
+        "form": "6-K",
+        "filingDate": "2026-01-28",
+        "accession": "0001628280-26-003701",
+        "document": "form6-kquarterlyfilings.htm"
+      }
+    ],
+    "vst": [
+      {
+        "form": "8-K",
+        "filingDate": "2026-10-05",
+        "accession": "0001140361-26-038468",
+        "document": "ef20083016_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-09-24",
+        "accession": "0001140361-26-037577",
+        "document": "ef20082680_8k.htm"
+      },
+      {
+        "form": "10-Q",
+        "filingDate": "2026-08-10",
+        "accession": "0001692819-26-000019",
+        "document": "vistra-20260630.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-08-07",
+        "accession": "0001692819-26-000017",
+        "document": "vistra-20260807.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-07-16",
+        "accession": "0001140361-26-028619",
+        "document": "ef20077984_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-07-14",
+        "accession": "0001140361-26-028454",
+        "document": "ef20077988_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-06-30",
+        "accession": "0001140361-26-026944",
+        "document": "ef20077059_8k.htm"
+      },
+      {
+        "form": "10-Q",
+        "filingDate": "2026-05-08",
+        "accession": "0001692819-26-000014",
+        "document": "vistra-20260331.htm"
+      }
+    ],
+    "wulf": [
+      {
+        "form": "8-K",
+        "filingDate": "2026-10-05",
+        "accession": "0001628280-26-064757",
+        "document": "wulf-20261001.htm"
+      },
+      {
+        "form": "10-Q",
+        "filingDate": "2026-08-05",
+        "accession": "0001083301-26-000166",
+        "document": "wulf-20260630.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-08-05",
+        "accession": "0001083301-26-000162",
+        "document": "wulf-20260805.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-07-06",
+        "accession": "0001104659-26-080583",
+        "document": "tm2619468d1_8k.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-06-10",
+        "accession": "0001083301-26-000115",
+        "document": "wulf-20260609.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-05-26",
+        "accession": "0001083301-26-000109",
+        "document": "wulf-20260522.htm"
+      },
+      {
+        "form": "10-Q",
+        "filingDate": "2026-05-08",
+        "accession": "0001083301-26-000092",
+        "document": "wulf-20260331.htm"
+      },
+      {
+        "form": "8-K",
+        "filingDate": "2026-05-08",
+        "accession": "0001083301-26-000083",
+        "document": "wulf-20260508.htm"
+      }
+    ]
+  },
+  "requirements": [
+    {
+      "id": "S1",
+      "requirement": "307项执行范围逐条判断",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S2",
+      "requirement": "234项应取尝试、证据及口径判定",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S3",
+      "requirement": "两份扫描、十类合并面板及七条触发",
+      "status": "verified",
+      "evidence": "signals/2026-10-15-scan-a.md; signals/2026-10-15-scan-b.md"
+    },
+    {
+      "id": "S4",
+      "requirement": "未知不当未触发",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "E1",
+      "requirement": "九项指标定义和三期可比核心读数",
+      "status": "incomplete",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "E2",
+      "requirement": "验证、反证处置和复核日期",
+      "status": "partial",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "F1",
+      "requirement": "22家公司最新披露/原始现金逐项核验",
+      "status": "partial",
+      "evidence": "tasks/results/p13-company-audit.json"
+    },
+    {
+      "id": "F2",
+      "requirement": "完整现金流/估值配对及适用CAP",
+      "status": "incomplete",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "F3",
+      "requirement": "ADR/载体身份、比例、流动性与纯度缺口",
+      "status": "partial",
+      "evidence": "tasks/results/p13-adr-audit.json"
+    },
+    {
+      "id": "F4",
+      "requirement": "三项既定实际复评",
+      "status": "waiting_actual_disclosure",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "P1",
+      "requirement": "T2/T5/T6旧任务关闭",
+      "status": "verified",
+      "evidence": "handoff.md"
+    },
+    {
+      "id": "P2",
+      "requirement": "状态文档与当前数据一致",
+      "status": "verified_for_current_batch",
+      "evidence": "tasks/results/p13-113th-batch-final-build.json",
+      "limit": "仅本批发布验证，不代表全部研究最终验收"
+    },
+    {
+      "id": "P3",
+      "requirement": "测试、构建、内网及搜索验收",
+      "status": "verified_for_current_batch",
+      "evidence": "tasks/results/p13-113th-batch-final-build.json",
+      "limit": "仅本批发布验证，不代表全部研究最终验收"
+    }
+  ],
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "externalPrerequisites": [
+    {
+      "id": "Aixtron",
+      "dates": [
+        "2026-10-29"
+      ],
+      "state": "preliminary_disclosed_full_review_incomplete",
+      "preliminaryDate": "2026-10-15",
+      "evidence": "reviews/2026-10-16-recheck-aixtron-preliminary.md"
+    },
+    {
+      "id": "WF6",
+      "dates": [
+        "2026-11-10",
+        "2026-11-12"
+      ],
+      "state": "waiting_actual_disclosure"
+    },
+    {
+      "id": "Soitec",
+      "dates": [
+        "2026-11-18"
+      ],
+      "state": "waiting_actual_disclosure"
+    }
+  ],
+  "publishedDataUnchanged": true,
+  "publicationManifestVerified": {
+    "path": "tasks/results/p13-113th-batch-final-build.json",
+    "sha256": "a89a9938d4463176df7b08326257c0e2d7d4fa0f68af9f36404557499f9fd778",
+    "files": 18
+  },
+  "allFetchHandlesTerminal": true,
+  "limits": [
+    "未将读取成功计为指标通过；Reader缓存/目录不证明所有公开渠道均无资料。",
+    "搜索命中的TSMC Q3 FS为已发布简表，同一季度不同语言镜像不增加观测期。",
+    "没有逐张重读ASML既有图像，不把这次目录读取称为新财报逐字段验收。",
+    "本轮没有新增可核实实绩或财务输入，不运行无变化的网站构建，不改验收标准。"
+  ],
+  "nextAction": "继续检查剩余关键来源是否有实际披露；如同一外部证据阻塞持续且已无可独立推进工作，按连续轮次规则审计是否标记blocked。"
+}

@@ -1,0 +1,32 @@
+{
+  "asOf": "2026-10-16",
+  "passed": true,
+  "domChecks": [
+    {
+      "view": "desktop",
+      "viewport": 1280,
+      "noDocumentOverflow": true,
+      "allTenCardTextsUnclipped": true
+    },
+    {
+      "view": "mobile-dark",
+      "viewport": 390,
+      "noDocumentOverflow": true,
+      "allTenCardTextsUnclipped": true
+    },
+    {
+      "view": "mobile-light",
+      "viewport": 390,
+      "noDocumentOverflow": true,
+      "allTenCardTextsUnclipped": true
+    }
+  ],
+  "visuallyInspected": [
+    "scan41-panel-desktop.png",
+    "scan41-panel-desktop-dark.png",
+    "scan41-panel-mobile-light.png",
+    "scan41-panel-mobile-dark.png"
+  ],
+  "screenshotDirectory": "/tmp/ai-chain-p13-20261015",
+  "scope": "十类本周面板，桌面1280及移动390；浅色和深色截图已检查"
+}

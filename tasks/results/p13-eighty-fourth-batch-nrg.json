@@ -1,0 +1,167 @@
+{
+  "asOf": "2026-10-16",
+  "unit": "USD million",
+  "sources": {
+    "q1": {
+      "url": "https://investors.nrg.com/node/45616/pdf",
+      "path": "/tmp/ai-chain-p13-20261015/batch84-nrg-q1-pdf-reader.txt",
+      "sha256": "932f39bf988526609154f0e6e141d260703d2bea3bea1ab643381117ebb8a481",
+      "publicationDate": "2026-05-06",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader；Q1/Q2另经web打开官方PDF核对",
+      "independence": "同发行人/同申报，读取通道不是独立来源",
+      "readerMetadataDate": "2026-06-06",
+      "metadataIsEarningsDate": false,
+      "table": "Appendix A-3",
+      "physicalPage": 9
+    },
+    "q2": {
+      "url": "https://investors.nrg.com/static-files/e31451ad-ed80-4702-a3a1-4906debec5ee",
+      "path": "/tmp/ai-chain-p13-20261015/batch84-nrg-q2-pdf-reader.txt",
+      "sha256": "26a058b532029c5b349ed14313ff8b05d54c1bab5f655437862fe8b8b74b4cbf",
+      "publicationDate": "2026-08-04",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader；Q1/Q2另经web打开官方PDF核对",
+      "independence": "同发行人/同申报，读取通道不是独立来源",
+      "metadataTitle": "NRG Q1 2026 EX 99.1",
+      "bodyTitle": "NRG Energy Reports Second Quarter 2026 Results and Reaffirms 2026 Financial Guidance",
+      "metadataTitleIncorrect": true,
+      "tables": {
+        "Q2": "A-5，物理页19",
+        "H1": "A-6，物理页20"
+      }
+    },
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/1013871/000101387126000004/nrg-20251231.htm",
+      "path": "/tmp/ai-chain-p13-20261015/batch62-nrg-fy25.txt",
+      "sha256": "f9bbf903f7273618780eebaaae909490e9686eb28e9a5b6e91929b1dace9a54b",
+      "publicationDate": "2026-02-24",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader；Q1/Q2另经web打开官方PDF核对",
+      "independence": "同发行人/同申报，读取通道不是独立来源"
+    },
+    "annualRelease": {
+      "url": "https://investors.nrg.com/news-releases/news-release-details/nrg-energy-inc-reports-full-year-2025-financial-results",
+      "path": "/tmp/ai-chain-p13-20261015/nrg-fy25-release.txt",
+      "sha256": "5bd02fa3ce2cf4df7fa0d89c630334f69241fe90713bcc9ed69b5296c33cbd96",
+      "publicationDate": "2026-02-24",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader；Q1/Q2另经web打开官方PDF核对",
+      "independence": "同发行人/同申报，读取通道不是独立来源"
+    },
+    "taxNet": {
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001013871/us-gaap/IncomeTaxesPaidNet.json",
+      "path": "/tmp/ai-chain-p13-20261015/batch84-nrg-tax-net-reader.txt",
+      "sha256": "be1a6e2687e0ce2663d7e17363ea7b1ccecf91af38b8e9a0ce749f5ecad09acc",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader；Q1/Q2另经web打开官方PDF核对",
+      "independence": "同发行人/同申报，读取通道不是独立来源"
+    },
+    "taxPaid": {
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0001013871/us-gaap/IncomeTaxesPaid.json",
+      "path": "/tmp/ai-chain-p13-20261015/batch84-nrg-tax-paid-reader.txt",
+      "sha256": "49fa8ca3771dfa6e68b0ead36456143bc8eda941da1146d965917c87cb4cd777",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader；Q1/Q2另经web打开官方PDF核对",
+      "independence": "同发行人/同申报，读取通道不是独立来源"
+    }
+  },
+  "bridge": [
+    {
+      "key": "adjustedEBITDA",
+      "label": "调整后EBITDA",
+      "Q1": 1080,
+      "Q2": 1217,
+      "H1": 2297,
+      "quarterSumLessH1": 0
+    },
+    {
+      "key": "netInterestPayments",
+      "label": "净利息支付",
+      "Q1": -182,
+      "Q2": -221,
+      "H1": -403,
+      "quarterSumLessH1": 0
+    },
+    {
+      "key": "incomeTaxPayments",
+      "label": "所得税支付",
+      "Q1": -29,
+      "Q2": -44,
+      "H1": -73,
+      "quarterSumLessH1": 0
+    },
+    {
+      "key": "grossCapitalizedContractCosts",
+      "label": "资本化合同成本",
+      "Q1": -205,
+      "Q2": -387,
+      "H1": -587,
+      "quarterSumLessH1": -5
+    },
+    {
+      "key": "collateralWorkingCapitalOther",
+      "label": "抵押品／营运资本／其他资产负债",
+      "Q1": -833,
+      "Q2": 552,
+      "H1": -286,
+      "quarterSumLessH1": 5
+    },
+    {
+      "key": "operatingCash",
+      "label": "经营现金流",
+      "Q1": -169,
+      "Q2": 1117,
+      "H1": 948,
+      "quarterSumLessH1": 0
+    }
+  ],
+  "periods": {
+    "Q1": "2026-01-01/2026-03-31",
+    "Q2": "2026-04-01/2026-06-30",
+    "H1": "2026-01-01/2026-06-30"
+  },
+  "classification": "管理层调整后EBITDA至GAAP经营现金流调节，不把单行当作已独立验证银行流水",
+  "quarterCashReconciles": true,
+  "additionalOCFCorrection": 0,
+  "classificationReasonVerified": false,
+  "threeIndependentPeriods": false,
+  "annualTax": {
+    "years": [
+      2025,
+      2024
+    ],
+    "netPaid": [
+      67,
+      182
+    ],
+    "managementBridgePaid": [
+      70,
+      184
+    ],
+    "differences": [
+      3,
+      2
+    ],
+    "differenceReasonVerified": false,
+    "interestExpenseNotCash": [
+      1,
+      2
+    ],
+    "taxNetLatestPeriod": "2025-12-31",
+    "taxPaidTagLatestPeriod": "2017-12-31",
+    "quarterCashTaxVerifiedFromTags": false
+  },
+  "valuationChanged": false,
+  "coreComplete": false,
+  "companyComplete": false,
+  "remaining": [
+    "合同成本与营运等项分类差的原始定义/更正",
+    "年度现金税差3/2",
+    "并购净现金差、融资租赁本金与完整正常化FCFF/EV",
+    "具名PPA实际起供及净现金"
+  ],
+  "sourcePDFVisuallyInspected": false
+}

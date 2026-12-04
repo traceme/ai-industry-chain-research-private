@@ -1,0 +1,3065 @@
+{
+  "date": "2026-10-24",
+  "groupSearches": [
+    {
+      "cid": "C01",
+      "name": "GPU 与 CUDA 生态",
+      "attempts": [
+        0,
+        6
+      ],
+      "finding": "查新主要返回既有NVIDIA供应链计划、AMD旧季度及产品平台信息；无可采用新季财务或固定型号合格交付。新行情未建立同收盘／财务分母配对，原报价日保留。"
+    },
+    {
+      "cid": "C02",
+      "name": "定制 ASIC 设计服务与 IP 整合",
+      "attempts": [
+        0,
+        6
+      ],
+      "finding": "Marvell／世芯结果多为旧季度或设计合作；GUC日历已在第一项核实10-29，未到完整季报窗口。项目流片、客户资格与现金不由合作公告补齐。"
+    },
+    {
+      "cid": "C03",
+      "name": "服务器 CPU",
+      "attempts": [
+        0,
+        6
+      ],
+      "finding": "服务器公开行情报道不满足固定Xeon／EPYC篮子；Intel／AMD原财季保持，架构声明不替代净价、颗数或同任务CPU遥测。"
+    },
+    {
+      "cid": "C05",
+      "name": "HBM",
+      "attempts": [
+        0,
+        6
+      ],
+      "finding": "检索返回HBM资格摘要及旧季度，未取得同客户同代净价和合格产出；SK hynix下一财报仍为10-28计划，旧合同覆盖不升级新实绩。KV遥测仍缺。"
+    },
+    {
+      "cid": "C06",
+      "name": "通用 DRAM 周期",
+      "attempts": [
+        1,
+        7
+      ],
+      "finding": "TrendForce目录复核：10-22为机器人文章，Radar最新006为10-19且未补DRAM新周读数；月报与季度位元／ASP未得可替代原值的新资料。"
+    },
+    {
+      "cid": "C07",
+      "name": "NAND 与企业级 SSD",
+      "attempts": [
+        1,
+        7
+      ],
+      "finding": "企业盘价格报道及NAND摘要没有固定容量／耐久／固件的净成交、客户合格交付或控制器复购；原产品资格与平台收费缺口保留。"
+    },
+    {
+      "cid": "C08",
+      "name": "存储接口与配套芯片",
+      "attempts": [
+        1,
+        7
+      ],
+      "finding": "聚辰10-24原季报新增匿名模组客户VPD测试与终端送样，限该产品，不替代MRDIMM、LPDDR总线资格、合格量或净价。"
+    },
+    {
+      "cid": "C09",
+      "name": "HBM 制造设备：TC bonder、混合键合、压缩成型",
+      "attempts": [
+        1,
+        7
+      ],
+      "finding": "BESI10-22正式Q3已被前轮吸收；Hanmi／ASMPT／TOWA未获新的可采用同机型客户交付原件，逻辑键合与HBM分开。"
+    },
+    {
+      "cid": "C11",
+      "name": "先进制程 N3 与 N2 代工",
+      "attempts": [
+        2,
+        8
+      ],
+      "finding": "TSMC10-15正式Q3与问答均已有记录；返回的旧年份转录和客户预测不混为新季，节点量价、客户接受与同时点估值仍按原边界。"
+    },
+    {
+      "cid": "C12",
+      "name": "CoWoS 与 SoIC 先进封装产能",
+      "attempts": [
+        2,
+        8
+      ],
+      "finding": "TSMC与NVIDIA供应链扩产计划已记录；长电新季报非ASE／Amkor同主体，未填入两家公司指标。CoWoS规格净价、合格面积仍缺。"
+    },
+    {
+      "cid": "C13",
+      "name": "ABF 封装基板",
+      "attempts": [
+        2,
+        8
+      ],
+      "finding": "NVIDIA对Ibiden等预留／扩产公告属既有10-21计划；未取得同规格ABF新净价、合格产出或客户实际付款，月营收保留九月。"
+    },
+    {
+      "cid": "C14",
+      "name": "玻璃基板与面板级封装",
+      "attempts": [
+        2,
+        8
+      ],
+      "finding": "LPKF检索仍是9-23亚洲客户LIDE意向，不能将LOI当PO；新量产验收、专属预付款与独立产品利润未取得。"
+    },
+    {
+      "cid": "C16",
+      "name": "EUV 与 High-NA 光刻",
+      "attempts": [
+        3,
+        13
+      ],
+      "finding": "ASML原Q3及High-NA演示未补新的同机型客户产出；YieldStar专项归独立产品对象，不能替换本组EUV指标。"
+    },
+    {
+      "cid": "C17",
+      "name": "EUV 掩膜检测与计量",
+      "attempts": [
+        3,
+        13
+      ],
+      "finding": "Lasertec日历10-30已复核；ACTIS产品和旧年度资料不提前计新季，客户吞吐／验收及同日估值仍不足。"
+    },
+    {
+      "cid": "C19",
+      "name": "测试：测试机、探针卡、测试座、老化",
+      "attempts": [
+        3,
+        13
+      ],
+      "finding": "FormFactor10-22开业已在前轮记录；联讯新公告只补相邻测试路线，不能填Advantest或FORM产出／财务。Aehr仍待11-02财报。"
+    },
+    {
+      "cid": "C20",
+      "name": "先进封装设备：切割研磨、键合、检测",
+      "attempts": [
+        3,
+        13
+      ],
+      "finding": "BESI／DISCO10-22结果在前轮已吸收；本轮未得Camtek、ASMPT、SUSS／Onto或EVG新的同产品资格／交付原件，不重复计一季。"
+    },
+    {
+      "cid": "C23",
+      "name": "特种气体",
+      "attempts": [
+        4,
+        14
+      ],
+      "finding": "日厂产品入口及旧资料未补WF6固定纯度／客户配给或专属海关编码序列；十一月决算观察窗保持，金额不能代量。"
+    },
+    {
+      "cid": "C24",
+      "name": "ABF 树脂",
+      "attempts": [
+        4,
+        14
+      ],
+      "finding": "味之素返回旧年度清漆扩建信息；未得本轮客户认证、合格产出或同规格净提价。积水替代与InFO路线不能由宣传页判定解除。"
+    },
+    {
+      "cid": "C25",
+      "name": "T-glass 低介电玻纤布",
+      "attempts": [
+        4,
+        14
+      ],
+      "finding": "Nittobo产品及旧综合报告不提供当周T布配额／交期；宏和、台玻原投产和九月营收保留，玻璃核心路线资格不混布种。"
+    },
+    {
+      "cid": "C29",
+      "name": "CMP 耗材",
+      "attempts": [
+        4,
+        14
+      ],
+      "finding": "Toyota Tsusho10-21投资ChEmpower为融资／开发路线，并非具名晶圆厂同配方复购或净价；耗材核心字段仍缺。"
+    },
+    {
+      "cid": "C30",
+      "name": "高速光模块 800G 与 1.6T",
+      "attempts": [
+        5,
+        15
+      ],
+      "finding": "中际／新易盛10-23经营公告已读：订单覆盖、产品放量属发行人声明，未取得逐规格净价、独立接受、季度销量与回款；原财务属期保留。"
+    },
+    {
+      "cid": "C31",
+      "name": "光芯片：EML、CW 激光器、InP 衬底",
+      "attempts": [
+        5,
+        15
+      ],
+      "finding": "源杰10-23补二期建设进度和未来形成产能计划；AXTI／Aixtron正式财报未到原窗。Sivers、IQE等不同合同不由行业公告补量产／现金。"
+    },
+    {
+      "cid": "C32",
+      "name": "硅光与薄膜铌酸锂",
+      "attempts": [
+        5,
+        15
+      ],
+      "finding": "专项v3补独立行业观点、扩产计划与第三方估值线索，但历史S3未获确认；本组Soitec CRA签约／实收要求仍缺，11-18原窗保留。"
+    },
+    {
+      "cid": "C33",
+      "name": "CPO 共封装光学",
+      "attempts": [
+        5,
+        15
+      ],
+      "finding": "天孚10-23称CPO配套FAU／ELS稳定量产交付，采纳为产品声明；不外推NPO、客户资格、良率或CPO独立利润。NVIDIA原公告不重复计。"
+    },
+    {
+      "cid": "C35",
+      "name": "以太网交换芯片与 Scale-up 互联",
+      "attempts": [
+        16
+      ],
+      "finding": "OCP交换机与协议发布为既有平台信息，未得同任务KV实测、具名客户接受或新增同季度财务；TSMC／NVIDIA不构成独立采购证据。"
+    },
+    {
+      "cid": "C36",
+      "name": "AEC 有源铜缆与 Retimer",
+      "attempts": [
+        16
+      ],
+      "finding": "Credo SRMO与Astera PCIe7为既有规格／演示路径；认证列表不补按客户逐型号净价、复购和迁移工时，铜缆与芯片租金分开。"
+    },
+    {
+      "cid": "C38",
+      "name": "数据中心光纤、光缆、MPO 连接",
+      "attempts": [
+        16
+      ],
+      "finding": "古河目录核实Hakusan新厂消息实际06-02，排除摘要误配10-20。天孚FAU／ELS声明新增，但固定插损／芯数的客户批次良率和交期仍缺。"
+    },
+    {
+      "cid": "C39",
+      "name": "高端 PCB（高层数、HDI、背板）",
+      "attempts": [
+        16
+      ],
+      "finding": "搜索未返回足以替代本组固定PCB层数／地区交期、客户合格面积或季度现金的新原件；月营收保持原属月，光互联方案不当PCB量产变更。"
+    },
+    {
+      "cid": "C40",
+      "name": "高端 CCL（M8、M9 级）",
+      "attempts": [
+        17
+      ],
+      "finding": "本轮公开查新未取得固定CCL牌号／厚度／铜箔的净价交期或新季现金；台厂月报仍原九月，平台架构计划不能换算高端料需求实绩。"
+    },
+    {
+      "cid": "C43",
+      "name": "机架电源与 48V 到 800V 直流架构",
+      "attempts": [
+        17
+      ],
+      "finding": "Liteon OCP与800V架构说明不补逐客户验证／验收；Vicor前轮Q3已录，实物与授权收入分开。未得到同料号货架新篮子，保留旧日。"
+    },
+    {
+      "cid": "C45",
+      "name": "MLCC 高容值",
+      "attempts": [
+        17
+      ],
+      "finding": "太诱CEATEC及行业摘要不提供固定MLCC料号的本次成交／交期或高容值客户资格；标准货架和高端篮子继续分开。"
+    },
+    {
+      "cid": "C48",
+      "name": "重型燃气轮机",
+      "attempts": [
+        17
+      ],
+      "finding": "EIA九月原表对照取得GREC转OP及多个项目计划延后；GEV完整Q3仍拟10-28，不能把机组登记或工厂设备数当其燃机出货。BE专项三行原变更保留。"
+    },
+    {
+      "cid": "C49",
+      "name": "大型电力变压器",
+      "attempts": [
+        18
+      ],
+      "finding": "HPS10-23公告新增10-29盘后财报日程，原Q2不提前改Q3；Eaton奥地利扩建及统计代理不替代大型主变同规格FAT／SAT与净价。"
+    },
+    {
+      "cid": "C51",
+      "name": "中压开关与配电设备",
+      "attempts": [
+        18
+      ],
+      "finding": "Eaton扩厂与开关产品目录未给本行固定电压／短路等级／成套范围的净成交与取消记录；厂房面积不当合格供给。"
+    },
+    {
+      "cid": "C52",
+      "name": "现成电力与并网容量：独立发电商、核电 PPA",
+      "attempts": [
+        18
+      ],
+      "finding": "九月EIA七表更新统计与逐机组状态，PJM资格／AI接电边界不变；保留BE专项新季现金和具名站点计划，不把C52所有公司刷新为新季度。"
+    },
+    {
+      "cid": "C53",
+      "name": "核燃料与浓缩",
+      "attempts": [
+        18
+      ],
+      "finding": "Urenco10-08六条级联节点属既有计划进度，未补同客户／浓缩等级的实现净价和现金；现货与订单簿不当已交付服务收益。"
+    },
+    {
+      "cid": "C57",
+      "name": "液冷：CDU、冷板、快接头、冷却液",
+      "attempts": [
+        19
+      ],
+      "finding": "Vertiv／Polar最多30%Token目标、CoolIT／Stäubli合作均不证明同客户CDU产出／净价或实测付费效率；集团订单和液冷产品拆分保留。"
+    },
+    {
+      "cid": "C58",
+      "name": "UPS、配电与机架备电 BBU",
+      "attempts": [
+        19
+      ],
+      "finding": "UPS／BBU与800V展示不能替代同功率／寿命／故障隔离要求的合格交付或净价；按原产品拆分留未知。"
+    },
+    {
+      "cid": "C61",
+      "name": "数据中心柴油发电机",
+      "attempts": [
+        19
+      ],
+      "finding": "公开展示及目录未补同燃料／连续等级／排放许可的柴油机组净价交期；燃气主供与备用发电分开，场景不外推。"
+    },
+    {
+      "cid": "C62",
+      "name": "负载平滑储能与超级电容",
+      "attempts": [
+        19
+      ],
+      "finding": "ERCOT两事件日期与损失已补D07；没有站址、控制版本、整改复测，无法证明某储能方案解决故障或带来同站现金，短时平滑与长时储能分开。"
+    },
+    {
+      "cid": "C63",
+      "name": "电气与机械承包商、电工劳动力",
+      "attempts": [
+        20
+      ],
+      "finding": "FIX10-22Q3已纳入前轮；新招聘与旧项目描述不补已验收模块数量／返工率。EMCOR日程不提前当季RPO，原主体分开。"
+    },
+    {
+      "cid": "C65",
+      "name": "持有现成电力与土地的园区（含矿工转型）",
+      "attempts": [
+        20
+      ],
+      "finding": "Childress融资主体／保证条件在第一项补核，仍无H2—4新接受／实收；APLD等集团租赁与预付款不替代逐厅等价净租金和满产现金负担。"
+    },
+    {
+      "cid": "C68",
+      "name": "EDA",
+      "attempts": [
+        20
+      ],
+      "finding": "CDNS正式结果拟10-27北京时间；SNPS投资者日长期模型不算新季有机增速。认证／AI工具展示不当付费续约与项目账单。"
+    },
+    {
+      "cid": "C83",
+      "name": "近线 HDD 合格容量与长约交付",
+      "attempts": [
+        20
+      ],
+      "finding": "WDC10-23新10-Q补同一FY27Q1现金及最终客户归属方法，未新增第二季度或独立近线现金；TrendForceRadar仍006，STX保留原期。"
+    },
+    {
+      "cid": "D01",
+      "name": "超大规模云与模型公司 Capex 指引",
+      "attempts": [
+        21
+      ],
+      "finding": "Oracle10-23新增10-28投资者日日程；其他云／模型公司计划、采购承诺与已付资本仍分列，未补同期间完整新财务。"
+    },
+    {
+      "cid": "D02",
+      "name": "Token 消耗量与推理单价",
+      "attempts": [
+        21
+      ],
+      "finding": "OpenRouter固定原版本三模型窗口更新至10-23，1017新版本单列；固定提供商端点价重核，flex不混标准档。任务质量、付费标记和产品毛利仍缺。"
+    },
+    {
+      "cid": "D03",
+      "name": "GPU 租金现货价",
+      "attempts": [
+        21
+      ],
+      "finding": "Vast H100SXM混合挂牌10-24为2.13起／2.46中位；Nebius／Lambda固定配置挂牌复读。无同地区SLA四周实付与成本，不判断T5。"
+    },
+    {
+      "cid": "D04",
+      "name": "主权 AI 订单",
+      "attempts": [
+        21
+      ],
+      "finding": "G42希腊10-22签MoU、网页10-23，仅探索AI工厂，未有可采验收MW／GPU／付款；不挪作HUMAIN或EuroHPC实绩。"
+    },
+    {
+      "cid": "D05",
+      "name": "台湾供应链月度营收",
+      "attempts": [
+        22
+      ],
+      "finding": "台湾供应链仍九月月报，页面访问日期与数据属月分开；各公司原币／合并范围不加总，不将季度指引当十月营收。"
+    },
+    {
+      "cid": "D06",
+      "name": "韩国半导体出口",
+      "attempts": [
+        22
+      ],
+      "finding": "韩国九月ICT新闻摘要不是固定HS半导体金额／净重的新完整序列；不以ICT金额代存储bit，原数据及修订边界保留。"
+    },
+    {
+      "cid": "D07",
+      "name": "合同电力与投运电力",
+      "attempts": [
+        22
+      ],
+      "finding": "ERCOT09-20／09-23分别155／137MW损失补入；站址／根因仍缺。EIA发电侧不当负荷客户接受，Childress50ITMW下界及两个原窗口保持。"
+    },
+    {
+      "cid": "D08",
+      "name": "资本投入与租赁桥",
+      "attempts": [
+        22
+      ],
+      "finding": "WDC现金补核只挂其集团指标；云厂商现金购建、租赁新增、租赁本金仍原期，融资承诺不计实际Capex，P14不恢复。"
+    },
+    {
+      "cid": "D09",
+      "name": "云 RPO/backlog 与履约条件",
+      "attempts": [
+        23
+      ],
+      "finding": "CoreWeave旧提价声明不补取消赔偿／同合同实收；WDC客户归属变化不是Cloud RPO范围或T7定义事件，原合同数据不混。"
+    },
+    {
+      "cid": "D10",
+      "name": "非关联客户付费",
+      "attempts": [
+        23
+      ],
+      "finding": "新合作、模型平台Token和股东信没有同群非关联付费／留存及实际收款；新厂上线与终端付费仍分列。"
+    },
+    {
+      "cid": "D11",
+      "name": "推理后毛利",
+      "attempts": [
+        23
+      ],
+      "finding": "无新同产品收入和实际推理交付全成本；新季度WDC或光模块利润不补模型毛利。Nebius历史折旧政策不误称再次延长。"
+    },
+    {
+      "cid": "D12",
+      "name": "资金承诺到实际支出",
+      "attempts": [
+        23
+      ],
+      "finding": "补IREN6月底SPV历史融资提款／未提款和托管释放边界，不能把票据发行等同已可用现金；Nebius／Crusoe额度前轮已录，不拼可比利差。"
+    },
+    {
+      "cid": "D13",
+      "name": "验收到可计费利用率",
+      "attempts": [
+        24
+      ],
+      "finding": "固定Childress批次仍无付费GPU小时分子分母；厂商Token产能目标、RFS和主权MoU不替代同群可计费利用率。"
+    },
+    {
+      "cid": "D14",
+      "name": "收入与回款兑现",
+      "attempts": [
+        24
+      ],
+      "finding": "未取得同合同服务实收、应收账龄与预付抵扣的新闭环；已发债／合同电力／集团收入均不填客户付款。"
+    }
+  ],
+  "attempts": [
+    {
+      "attempt": 0,
+      "groups": [
+        "C01",
+        "C02",
+        "C03",
+        "C05"
+      ],
+      "queries": [
+        "(site:investor.nvidia.com OR site:nvidianews.nvidia.com OR site:ir.amd.com) GPU 与 CUDA 生态 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:investor.marvell.com OR site:www.alchip.com OR site:investors.broadcom.com) 定制 ASIC 设计服务与 IP 整合 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:info.fusionww.com OR site:uk.marketscreener.com OR site:www.intc.com) 服务器 CPU latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:investors.micron.com OR site:news.skhynix.com OR site:s25.q4cdn.com) HBM latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25"
+      ],
+      "checkedAt": "2026-10-24T12:59:07.824Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "d94bdd90036ec1000ec280f46a7b00d7ffd3c1bdd6452a6380747be4671e5c1b",
+      "discoveredLinks": [
+        {
+          "title": "Solidigm to Discontinue Review of Potential IPO, Reaffirming Commitment to Long-Term Growth and Shareholder Value – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/fact-12/"
+        },
+        {
+          "title": "Home | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/"
+        },
+        {
+          "title": "NVIDIA and Semiconductor Leaders Advance AI Across Chip Design and Manufacturing for AI-Defined Fabs | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-semiconductor-leaders-advance-ai-across-chip-design-and-manufacturing-for-ai-defined-labs?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "All – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/all/"
+        },
+        {
+          "title": "Latest News | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/latest?page=12"
+        },
+        {
+          "title": "IR – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/category/ir/"
+        },
+        {
+          "title": "PRESS – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/category/press/"
+        },
+        {
+          "title": "Q3 2026 Earnings Conference Call Invitation – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/q3-2026-earnings-conference-call-invitation/"
+        },
+        {
+          "title": "“Memory-Centric Server Systems Are the Future”: SK hynix Presents Its Next-Generation AI Infrastructure Vision at OCP Global Summit 2026 – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/ocp-global-summit-2026/"
+        },
+        {
+          "title": "",
+          "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=1&q=intelligent+data+platform"
+        },
+        {
+          "title": "",
+          "url": "https://nvidianews.nvidia.com/helper-search-news?ct=releases&page=1&q=ai+hardware+companies"
+        },
+        {
+          "title": "SK hynix Announces 2Q26 Financial Results – SK hynix Newsroom",
+          "url": "https://news.skhynix.com/en/q2-2026-business-results/"
+        }
+      ]
+    },
+    {
+      "attempt": 1,
+      "groups": [
+        "C06",
+        "C07",
+        "C08",
+        "C09"
+      ],
+      "queries": [
+        "(site:insights.trendforce.com OR site:substack-post-media.s3.amazonaws.com OR site:www.trendforce.cn) 通用 DRAM 周期 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.trendforce.com OR site:insights.trendforce.com OR site:investors.micron.com) NAND 与企业级 SSD latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.rambus.com) 存储接口与配套芯片 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:kind.krx.co.kr OR site:dart.fss.or.kr OR site:www.asmpt.com) HBM 制造设备：TC bonder、混合键合、压缩成型 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25"
+      ],
+      "checkedAt": "2026-10-24T12:59:24.112Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "e7afe955618da8ac4105a56ed3d1d30a7787426fd6ad6eeef68ee8f8ea63f277",
+      "discoveredLinks": [
+        {
+          "title": "News - Rambus",
+          "url": "https://www.rambus.com/news/"
+        },
+        {
+          "title": "RMBS Press Releases Rambus",
+          "url": "https://marketchameleon.com/Overview/RMBS/PressReleases/"
+        },
+        {
+          "title": "Rambus Inc. - Press Releases",
+          "url": "https://investor.rambus.com/press-releases/"
+        },
+        {
+          "title": "II — Federal Register / Vol. 91, No. 204 / Friday, October 23, 2026 / Contents",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/FR-2026-10-23-FrontMatter.pdf"
+        },
+        {
+          "title": "",
+          "url": "https://www.rambus.com/?p=0"
+        },
+        {
+          "title": "Blog - Rambus",
+          "url": "https://www.rambus.com/blog/"
+        },
+        {
+          "title": "User | thepilotnews.com - Latest News about Rambus, Inc. - Common Stock (Nasdaq:RMBS) | Rambus, Inc. - Common Stock (Nasdaq:RMBS) News",
+          "url": "https://markets.chroniclejournal.com/thepilotnews/quote/news?ChannelType=PRESSRELEASES&Symbol=537%3A644116"
+        },
+        {
+          "title": "Search - Rambus",
+          "url": "https://www.rambus.com/search/"
+        },
+        {
+          "title": "Rambus Inc (RMBS) News",
+          "url": "https://uk.advfn.com/p.php?btn=&last_ts=1790207999&old_sources=RN&old_symbol=N%5ERMBS&p_count=0&p_n=2&p_ts=1778184681&pid=news&symbol=N%5ERMBS"
+        },
+        {
+          "title": "Rambus Inc. - Rambus Advances Power-Efficient AI Infrastructure with Industry-Leading PMIC Designed for LPDDR6 SOCAMM2",
+          "url": "https://investor.rambus.com/press-releases/press-release-details/2026/Rambus-Advances-Power-Efficient-AI-Infrastructure-with-Industry-Leading-PMIC-Designed-for-LPDDR6-SOCAMM2/default.aspx"
+        },
+        {
+          "title": "Semiconductor IP | IP Cores | ChipEstimate.com - Chip Planning Portal and IP Catalog",
+          "url": "https://www.chipestimate.com/Rambus/news"
+        },
+        {
+          "title": "Rambus, Inc. (NASDAQ:RMBS) News: Latest News Releases | 6ix",
+          "url": "https://6ix.com/company/rambus-inc/news"
+        },
+        {
+          "title": "苏州联讯仪器股份有限公司关于公司近期生产经营情况的公告.docx",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617694.PDF"
+        },
+        {
+          "title": "Rambus, Inc. (NASDAQ:RMBS) News in 2026 | 6ix",
+          "url": "https://6ix.com/company/rambus-inc/news?year=2026"
+        },
+        {
+          "title": "产能建设方面：公司产能扩充正按业务需求推进，光电通讯半导体芯片和器件研发生产基地二期项目的土建工程、部分洁净室及相关配套设施已完成建设，首批生产设备预计近期开始进厂，后续将进行设备调试，预计 2026 年底至 2027 年初开始形成产能，整体项目进展符合预期。",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617693.PDF"
+        },
+        {
+          "title": "聚辰半导体股份有限公司　　　　　　　　　　　　　　　　　　　　　　　　　2026 年第三季度报告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620951.PDF"
+        },
+        {
+          "title": "江苏长电科技股份有限公司2026年第三季度报告",
+          "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF"
+        },
+        {
+          "title": "Federal Register / Vol. 91, No. 204 / Friday, October 23, 2026 / Notices 66951",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/FR-2026-10-23.pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 2,
+      "groups": [
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "queries": [
+        "(site:investor.tsmc.com OR site:investor.cld.tsmc.com OR site:www.fool.com) 先进制程 N3 与 N2 代工 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:investor.tsmc.com OR site:www.trendforce.com OR site:epoch.ai) CoWoS 与 SoIC 先进封装产能 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:insights.trendforce.com OR site:substack-post-media.s3.amazonaws.com OR site:www.nanyapcb.com.tw) ABF 封装基板 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.lpkf.com) 玻璃基板与面板级封装 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25"
+      ],
+      "checkedAt": "2026-10-24T12:59:45.124Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "d7117c4a3450059f8e92834b03ddcf66ce47734aab161ed2557ad19cc0db9d7e",
+      "discoveredLinks": [
+        {
+          "title": "News & Press - LPKF Laser & Electronics",
+          "url": "https://www.lpkf.com/en/news-press/press-releases"
+        },
+        {
+          "title": "新闻栏目",
+          "url": "https://www.lpkf.cn/news-press/press-releases"
+        },
+        {
+          "title": "News & Press | LPKF",
+          "url": "https://www.lpkf.com/de/news-presse/pressemitteilungen"
+        },
+        {
+          "title": "Foundry Market Bulletin - Oct. 5, 2026 | TrendForce",
+          "url": "https://www.trendforce.com/research/download/RP261005QL3"
+        },
+        {
+          "title": "LPKF Laser & Electronics SE: Company Profile & Updates | European Tech Equities",
+          "url": "https://europeantechequities.com/en/companies/lpkf"
+        },
+        {
+          "title": "AI Chip Packaging Pushes Beyond Reticle Limits, with CoWoS-L Set to Remain the Mainstream Advanced Packaging Solution Through 2028, Says TrendForce",
+          "url": "https://www.trendforce.com/presscenter/news/20260918-13241.html"
+        },
+        {
+          "title": "玻璃基板 ；iTGV玻璃通孔技术创新与应用论坛 - 未来半导体",
+          "url": "https://www.fsemi.tech/cms/TGVzixun.html"
+        },
+        {
+          "title": "LPKF Laser & Electronics (LPK) Investor presentation Summary | Quartr",
+          "url": "https://quartr.com/events/lpkf-laser-electronics-ag-lpk-investor-presentation_oCWOYE9x"
+        },
+        {
+          "title": "LPKF Laser & Electronics AG (ETR:LPK) | Finanzwire",
+          "url": "https://www.finanzwire.com/company/lpkf-laser-electronics-ag?page=1"
+        },
+        {
+          "title": "LPKF Laser & Electronics AG 米蘭股市新聞(1LPK) - Investing.com",
+          "url": "https://hk.investing.com/equities/lpkf-laser---electronics-ag-news?cid=1209986"
+        },
+        {
+          "title": "华西证券-玻璃基板行业专题研究：先进封装升级，玻璃基板产业进展不断-260929-研报-行业分析-慧博投研资讯",
+          "url": "https://m.hibor.com.cn/wap_detail.aspx?id=92c07922d042f262f51995019b702448"
+        },
+        {
+          "title": "LPKF Laser & Electronics (LPK) Investor presentation Summary | Quartr",
+          "url": "https://quartr.com/events/lpkf-laser-electronics-ag-lpk-investor-presentation_oCWOYJQL"
+        },
+        {
+          "title": "Black sea bass trip limit adjustment 10/22/26",
+          "url": "https://www.mass.gov/doc/102226-in-season-adjustment-to-increase-commercial-black-sea-bass-trip-limit/download"
+        },
+        {
+          "title": "Asia Asset Finance PLC",
+          "url": "https://cdn.cse.lk/cmt/announcement_portal_prod/CSE%20-%20Announcement%20-Issuing%20of%20listed%20dibentures_15516327411132303.pdf"
+        },
+        {
+          "title": "CS_2027_DOC_Chef_Reading_List",
+          "url": "https://www.mass.gov/doc/2027-department-of-correction-chef-reading-list/download"
+        },
+        {
+          "title": "CAAP-23-0000450",
+          "url": "https://www.courts.state.hi.us/wp-content/uploads/2026/10/CAAP-23-0000450.pdf"
+        },
+        {
+          "title": "广州市鸿利光电股份有限公司2015年年度报告全文",
+          "url": "https://static.cninfo.com.cn/finalpage/2016-04-19/1202194451.PDF"
+        }
+      ]
+    },
+    {
+      "attempt": 3,
+      "groups": [
+        "C16",
+        "C17",
+        "C19",
+        "C20"
+      ],
+      "queries": [
+        "(site:www.investor.asml.com OR site:ourbrand.asml.com OR site:investor.asml.com) EUV 与 High-NA 光刻 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.lasertec.co.jp OR site:www.marketscreener.com OR site:ssl4.eir-parts.net) EUV 掩膜检测与计量 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.advantest.com OR site:investors.formfactor.com OR site:www.formfactor.com) 测试：测试机、探针卡、测试座、老化 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.besi.com OR site:earningscall.biz OR site:live.euronext.com) 先进封装设备：切割研磨、键合、检测 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25"
+      ],
+      "checkedAt": "2026-10-24T12:59:44.178Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "9b1979155d40bbe6caf2d7f7b857112d88334fe4b88db0fcee04d5d750f13691",
+      "discoveredLinks": [
+        {
+          "title": "Press Releases | FormFactor, Inc.",
+          "url": "https://investors.formfactor.com/press-releases/?page=2"
+        },
+        {
+          "title": "Latest news about Lasertec Corporation - MarketScreener",
+          "url": "https://www.marketscreener.com/quote/stock/LASERTEC-CORPORATION-11551536/news/"
+        },
+        {
+          "title": "EarningsCall · Earnings Calendar",
+          "url": "https://earningscall.biz/calendar"
+        },
+        {
+          "title": "SEC Filings | FormFactor, Inc.",
+          "url": "https://investors.formfactor.com/sec-filings?items_per_page=10&order=field_nir_sec_form&page=2&sort=asc"
+        },
+        {
+          "title": "ASML and TSMC Announce Initiative to Pioneer Industry Transition to Large-Format Photomasks for High NA EUV | MarketScreener",
+          "url": "https://www.marketscreener.com/news/asml-and-tsmc-announce-initiative-to-pioneer-industry-transition-to-large-format-photomasks-for-high-ce785bd8d880f120"
+        },
+        {
+          "title": "Lasertec : Presentation Material - First Half of Fiscal Year ending June 2026 Financial Results (Script Including Q&A) | MarketScreener",
+          "url": "https://www.marketscreener.com/news/lasertec-presentation-material-first-half-of-fiscal-year-ending-june-2026-financial-results-scr-ce7e5bddda81f326"
+        },
+        {
+          "title": "EarningsCall · CRS Q1 2027",
+          "url": "https://earningscall.biz/e/nyse/s/crs/y/2027/q/q1"
+        },
+        {
+          "title": "EarningsCall · IIIN Q4 2026",
+          "url": "https://earningscall.biz/e/nyse/s/iiin/y/2026/q/q4"
+        },
+        {
+          "title": "ASML to work with major chipmakers to use latest tools for larger chips | MarketScreener",
+          "url": "https://www.marketscreener.com/news/asml-to-work-with-major-chipmakers-to-use-latest-tools-for-larger-chips-ce785bd8db89f62d"
+        },
+        {
+          "title": "Lenzing AG launches fully underwritten capital increase with subscription rights | MarketScreener",
+          "url": "https://www.marketscreener.com/news/lenzing-ag-launches-fully-underwritten-capital-increase-with-subscription-rights-ce785ad3dc88f121"
+        },
+        {
+          "title": "Mapfre S A : Folleto de emisión y OPV No registro oficial 11440 (MAPFRE, S.A. PROGRAMA RENTA FIJA) | MarketScreener",
+          "url": "https://www.marketscreener.com/news/mapfre-s-a-folleto-de-emisi-n-y-opv-no-registro-oficial-11440-mapfre-s-a-programa-renta-fija-ce785cdedb81f02d"
+        },
+        {
+          "title": "Lumentum to Demonstrate DWDM ELSFP Laser Module for OCI MSA Applications at ECOC 2026 | MarketScreener",
+          "url": "https://www.marketscreener.com/news/lumentum-to-demonstrate-dwdm-elsfp-laser-module-for-oci-msa-applications-at-ecoc-2026-ce785adbda88f527"
+        }
+      ]
+    },
+    {
+      "attempt": 4,
+      "groups": [
+        "C23",
+        "C24",
+        "C25",
+        "C29"
+      ],
+      "queries": [
+        "(site:www2.jpx.co.jp OR site:www.kantodenka.co.jp OR site:www.cgco.co.jp) 特种气体 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.ajinomoto.co.jp OR site:insights.trendforce.com OR site:www.ibiden.com) ABF 树脂 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:info.fusionww.com OR site:www.nittobo.co.jp OR site:ssl4.eir-parts.net) T-glass 低介电玻纤布 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.toyota-tsusho.com) CMP 耗材 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25"
+      ],
+      "checkedAt": "2026-10-24T12:59:44.034Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "9fab70cb8026a822543989a551b843d45b27edbd4938a3af316c5fc3eabcd07a",
+      "discoveredLinks": [
+        {
+          "title": "Toyota Tsusho Invests in U.S. Semiconductor Materials Startup ChEmpower | Toyota Tsusho",
+          "url": "https://www.toyota-tsusho.com/english/press/detail/261021_006948.html"
+        },
+        {
+          "title": "プレスルーム | 豊田通商株式会社",
+          "url": "https://www.toyota-tsusho.com/press/"
+        },
+        {
+          "title": "News | Toyota Tsusho",
+          "url": "https://www.toyota-tsusho.com/english/press/news/"
+        },
+        {
+          "title": "Newsroom（2026） | CMP (CHUGOKU MARINE PAINTS, LTD.)",
+          "url": "https://www.cmp.co.jp/en/news_all/2026/"
+        },
+        {
+          "title": "Topics | Toyota Tsusho",
+          "url": "https://www.toyota-tsusho.com/english/press/info/"
+        },
+        {
+          "title": "豊田通商、米ChEmpowerに出資し半導体製造の廃液再生を推進 - VOIX biz",
+          "url": "https://voix.jp/biz/news-analysis/180180/"
+        },
+        {
+          "title": "Latest News｜News Release｜TOYOTANSO Co., Ltd (Global site)",
+          "url": "https://www.toyotanso.com/News/"
+        },
+        {
+          "title": "News & topics | 株式会社トーショー",
+          "url": "https://www.tosho.cc/news-topics/"
+        },
+        {
+          "title": "II — Federal Register / Vol. 91, No. 204 / Friday, October 23, 2026 / Contents",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/FR-2026-10-23-FrontMatter.pdf"
+        },
+        {
+          "title": "豊田通商がChEmpowerに出資｜砥粒レスCMPと半導体廃液の資源回収 | Banseog Global",
+          "url": "https://banseog.com/ja/insights/toyota-tsusho-chempower-abrasive-free-cmp-resource-recovery-2026"
+        },
+        {
+          "title": "News（2026） | CMP (CHUGOKU MARINE PAINTS, LTD.)",
+          "url": "https://www.cmp.co.jp/en/news_all/news/2026.html"
+        },
+        {
+          "title": "Tokuyama",
+          "url": "https://www.tokuyama.co.jp/news/"
+        },
+        {
+          "title": "Toyota Tsusho Corporation (via Public) / Integrated Report 2026",
+          "url": "https://ebs.publicnow.com/view/A663C5125F50B7C8E5A565C439CB7125DE5D4A60"
+        },
+        {
+          "title": "Notice in Lieu",
+          "url": "https://www.dmo.gov.uk/media/b0qiepx0/prosp221026.pdf"
+        },
+        {
+          "title": "NWSRA Water Ski Races regulated area from 6 A.M. to 6 P.M. on October 23, 2026, to October 25, 2026. This action is being taken to provide for the safety of life on navigable waterways during this event. Our regulation for Annual Marine Events on the Colorado River, between Davis Dam (Bullhead City, Arizona) and Headgate Dam (Parker, Arizona), § 100.1102, specifies the location of the regulated area for the Blue Water Resort and Casino Parker Enduro and NWSRA Water Ski Races which is between river miles 179 and 185. During the enforcement periods, as reflected in § 100.100(c), if you are the operator of a vessel in the regulated area you must comply with directions from the Patrol Commander or any Official Patrol displaying a Coast Guard ensign.",
+          "url": "https://public-inspection.federalregister.gov/2026-21160.pdf"
+        },
+        {
+          "title": "Agora Estates p.l.c.",
+          "url": "https://cdn.borzamalta.com.mt/download/announcements/AES29.pdf"
+        },
+        {
+          "title": "Federal Register / Vol. 91, No. 204 / Friday, October 23, 2026 / Notices — 66839",
+          "url": "https://www.govinfo.gov/content/pkg/FR-2026-10-23/pdf/FR-2026-10-23.pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 5,
+      "groups": [
+        "C30",
+        "C31",
+        "C32",
+        "C33"
+      ],
+      "queries": [
+        "(site:www.cninfo.com.cn OR site:lightcounting.com OR site:mopsov.twse.com.tw) 高速光模块 800G 与 1.6T latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:investor.lumentum.com OR site:investors.axt.com OR site:www.sivers-semiconductors.com) 光芯片：EML、CW 激光器、InP 衬底 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:www.soitec.com OR site:www.globenewswire.com) 硅光与薄膜铌酸锂 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25",
+        "(site:nvidianews.nvidia.com OR site:investors.broadcom.com OR site:lambda.ai) CPO 共封装光学 latest official announcement October 23 October 24 2026 after:2026-10-22 before:2026-10-25"
+      ],
+      "checkedAt": "2026-10-24T12:59:44.132Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "37ffc328b58638cf877e2254cdd8f1da61c578dd253a414b0e08e895d47d5bea",
+      "discoveredLinks": [
+        {
+          "title": "AXT, Inc., AXT, Inc. Schedules Third Quarter 2026 Earnings Release for October 29, 2026",
+          "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Schedules-Third-Quarter-2026-Earnings-Release-for-October-29-2026/default.aspx"
+        },
+        {
+          "title": "AXT, Inc., AXT, Inc. Announces Long-Term Supplier Agreement with Lumentum",
+          "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Long-Term-Supplier-Agreement-with-Lumentum/default.aspx"
+        },
+        {
+          "title": "Broadcom Launches Arcot Scam Defense to Block Social Engineering Fraud",
+          "url": "https://investors.broadcom.com/node/64781/pdf"
+        },
+        {
+          "title": "Broadcom Inc. SEC Filings | Broadcom Inc.",
+          "url": "https://investors.broadcom.com/financial-information/broadcom-inc-sec-filings?c=203541&field_nir_sec_cik_target_id=0001730168&field_nir_sec_date_filed_value=&items_per_page=10&items_per_page_toggle=0&mobile=1&order=field_nir_sec_description&p=irol-sec&page=62&sort=desc"
+        },
+        {
+          "title": "Broadcom Inc. SEC Filings | Broadcom Inc.",
+          "url": "https://investors.broadcom.com/financial-information/broadcom-inc-sec-filings?c=203541&field_nir_sec_cik_target_id=0001730168&field_nir_sec_date_filed_value=&items_per_page=10&items_per_page_toggle=0&mobile=1&order=field_nir_sec_form&p=irol-sec&page=86&sort=asc"
+        },
+        {
+          "title": "AXT, Inc., Investor Relations",
+          "url": "https://investors.axt.com/Investors/Overview/"
+        },
+        {
+          "title": "AXT, Inc., AXT, Inc. Announces Second Quarter 2026 Financial Results",
+          "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Second-Quarter-2026-Financial-Results/default.aspx"
+        },
+        {
+          "title": "AXT, Inc., AXT, Inc. Announces Financial Conference Participation for the Third Quarter 2026",
+          "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Financial-Conference-Participation-for-the-Third-Quarter-2026/default.aspx"
+        },
+        {
+          "title": "AXT, Inc., AXT Announces Closing of Public Offering of Common Stock",
+          "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Announces-Closing-of-Public-Offering-of-Common-Stock/default.aspx"
+        },
+        {
+          "title": "AXT, Inc., AXT Announces Tracy Liu Appointed to AXT, Inc. Board of Directors",
+          "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Announces-Tracy-Liu-Appointed-to-AXT-Inc--Board-of-Directors/default.aspx"
+        },
+        {
+          "title": "AXT, Inc., AXT Announces Adjournment of 2026 Annual Meeting of Stockholders",
+          "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Announces-Adjournment-of-2026-Annual-Meeting-of-Stockholders/default.aspx"
+        },
+        {
+          "title": "Financial | Broadcom Inc.",
+          "url": "https://investors.broadcom.com/taxonomy/term/3961"
+        },
+        {
+          "title": "AXT, Inc., Investors - Stock Info",
+          "url": "https://investors.axt.com/Investors/stock-info/default.aspx"
+        }
+      ]
+    },
+    {
+      "attempt": 6,
+      "groups": [
+        "C01",
+        "C02",
+        "C03",
+        "C05"
+      ],
+      "queries": [
+        "NVIDIA AMD October 2026 results GPU production",
+        "Marvell Alchip Broadcom October 2026 ASIC production",
+        "Intel AMD October 2026 earnings Xeon EPYC",
+        "SK hynix Micron October 2026 HBM qualification"
+      ],
+      "checkedAt": "2026-10-24T13:00:33.254Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "925a104c5ee734c471ed468150c9895901ec3d76e2cf6b6a5c3cb865b96b6876",
+      "discoveredLinks": [
+        {
+          "title": "Why PC hardware costs more than ever, why it's all AI's fault, and what's being done about it",
+          "url": "https://www.pcgamer.com/hardware/memory/ram-and-storage-is-ridiculously-expensive-right-now-because-of-drumroll-ai-of-course-and-theres-little-reason-to-think-prices-will-drop-any-time-soon/"
+        },
+        {
+          "title": "Micron's Taiwan union will launch a one-day strike this week, threatening memory production",
+          "url": "https://www.tomshardware.com/pc-components/dram/microns-taiwan-union-will-launch-a-one-day-strike-this-week-threatening-round-the-clock-fab-operations-workers-demand-concrete-terms-for-2026-bonus-and-clearer-profit-sharing-arrangements"
+        },
+        {
+          "title": "HBM Qualification Tracker — Who Passed Whose Qual (SK Hynix, Samsung, Micron)",
+          "url": "https://app.siliconanalysts.com/tools/hbm-qualification"
+        },
+        {
+          "title": "AMD Financial Results Second Quarter 2026 August 4, 2026",
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000121/attachments/AMD%20Q2%202026%20Earnings%20Slides%20FINAL.pdf?utm_source+="
+        },
+        {
+          "title": "Advanced Micro Devices, Inc. (AMD)",
+          "url": "https://ir.amd.com/"
+        },
+        {
+          "title": "HBM Market Bulletin - Jun. 23, 2026 | TrendForce",
+          "url": "https://www.trendforce.com/research/download/RP260623IP3"
+        },
+        {
+          "title": "Who Makes Custom AI Chips? AI ASIC Partners (2026)",
+          "url": "https://www.sotkn.com/explained/who-makes-custom-ai-chips/"
+        },
+        {
+          "title": "get_hbm_qualification - Silicon Analysts | Glama",
+          "url": "https://glama.ai/mcp/connectors/io.github.SiliconAnalysts/silicon-analysts/tools/get_hbm_qualification"
+        },
+        {
+          "title": "August 5, 2026 - 10-Q: Quarterly report [Sections 13 or 15(d)] | Advanced Micro Devices, Inc. (AMD)",
+          "url": "https://ir.amd.com/financial-information/sec-filings/content/0000002488-26-000123/amd-20260627.htm"
+        },
+        {
+          "title": "Korea HBM: SK hynix, Samsung and the AI Memory Trade",
+          "url": "https://www.sotkn.com/markets/korea/"
+        },
+        {
+          "title": "HBM4 Validation Expected in 2Q26; Three Major Suppliers Poised to Shape NVIDIA Supply Landscape, Says TrendForce",
+          "url": "https://www.trendforce.com/presscenter/news/20260213-12929.html"
+        },
+        {
+          "title": "2026 Q3 10-Q",
+          "url": "https://investors.micron.com/static-files/e18b3c93-8b84-411b-94eb-517b018d9dab"
+        },
+        {
+          "title": "Investor Relations | Marvell Technology, Inc. (MRVL)",
+          "url": "https://investor.marvell.com/?src=responsive-sub"
+        },
+        {
+          "title": "",
+          "url": "https://www.sec.gov/Archives/edgar/data/2488/000000248826000121/amdq22026earningsslidesf.htm"
+        },
+        {
+          "title": "10-Q - 08/28/2026 - Marvell Technology, Inc.",
+          "url": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000025/0001835632-26-000025.pdf"
+        },
+        {
+          "title": "SK hynix accelerates 1c DRAM shift to lead HBM4E race in South Korea - CHOSUNBIZ",
+          "url": "https://biz.chosun.com/en/en-it/2026/09/07/WFX7FZBXHJAVZFO4IDBZPNFIP4/?outputType=amp"
+        },
+        {
+          "title": "Server CPU Supply and Pricing in 2026",
+          "url": "https://www.fusionww.com/insights/server-cpu-shortage-2026?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Procurement Spectrum Research Report",
+          "url": "https://procurement-spectrum.com/reports/2026_Memory_Crunch_Report.pdf"
+        },
+        {
+          "title": "NVIDIA Announces Financial Results for Second Quarter Fiscal 2026",
+          "url": "https://nvidianews.nvidia.com/_gallery/download_pdf/68af69043d6332f1d02dec91/"
+        },
+        {
+          "title": "Microsoft Word - Earnings QA Marketing Q4'25",
+          "url": "https://s29.q4cdn.com/619069826/files/doc_financials/2025/q4/Fab-Tracker-February-2026.pdf"
+        },
+        {
+          "title": "Desktop graphics card shipments hit four-year high of 12.5 million despite increasing prices - Nvidia takes 90% share as gamers rush to beat looming price spikes",
+          "url": "https://www.tomshardware.com/pc-components/gpus/desktop-graphics-card-shipments-hit-four-year-high-of-12-5-million-despite-increasing-prices-nvidia-takes-90-percent-share-as-gamers-rush-to-beat-looming-price-spikes"
+        },
+        {
+          "title": "The latest market data shows GPU shipments are holding up for now but AMD isn't making any inroads on Nvidia",
+          "url": "https://www.pcgamer.com/hardware/graphics-cards/the-latest-market-data-shows-gpu-shipments-are-holding-up-for-now-but-amd-isnt-making-any-inroads-on-nvidia/"
+        },
+        {
+          "title": "Nvidia Earnings: Updates and Commentary August 2026",
+          "url": "https://www.kiplinger.com/investing/live/nvidia-earnings-live-updates-and-commentary-august-2026"
+        },
+        {
+          "title": "AMD's Helios beats Nvidia on memory at rack level and on compute - only if you count it at the GPU level",
+          "url": "https://www.techradar.com/pro/amds-helios-beats-nvidia-on-memory-at-rack-level-and-on-compute-only-if-you-count-it-at-the-gpu-level"
+        },
+        {
+          "title": "Nvidia is unbeatable 3: AMD gpu projection cut by 43%",
+          "url": "https://www.reddit.com/r/NVDA_Stock/comments/1x988m3/nvidia_is_unbeatable_3_amd_gpu_projection_cut_by/"
+        },
+        {
+          "title": "Daily Discussion Tuesday 2026-10-13",
+          "url": "https://www.reddit.com/r/AMD_Stock/comments/1x4mrz0/daily_discussion_tuesday_20261013/"
+        },
+        {
+          "title": "Epyc",
+          "url": "https://en.wikipedia.org/wiki/Epyc"
+        },
+        {
+          "title": "Can AMD match NVIDIA in 2025 or 2026? - YouTube",
+          "url": "https://www.youtube.com/watch?v=4iZPPypUa9w"
+        }
+      ]
+    },
+    {
+      "attempt": 7,
+      "groups": [
+        "C06",
+        "C07",
+        "C08",
+        "C09"
+      ],
+      "queries": [
+        "TrendForce October 2026 DRAM price lead time",
+        "TrendForce October 2026 NAND enterprise SSD",
+        "Rambus October 2026 memory chipset",
+        "Hanmi ASMPT October 2026 TCB order"
+      ],
+      "checkedAt": "2026-10-24T13:00:33.011Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "22f6055ec9e55f21904af4c87bcbb1607ae7df947f1095628d43867f3b0bacd1",
+      "discoveredLinks": [
+        {
+          "title": "Why PC hardware costs more than ever, why it's all AI's fault, and what's being done about it",
+          "url": "https://www.pcgamer.com/hardware/memory/ram-and-storage-is-ridiculously-expensive-right-now-because-of-drumroll-ai-of-course-and-theres-little-reason-to-think-prices-will-drop-any-time-soon/"
+        },
+        {
+          "title": "Rambus Inc. - Rambus Advances Power-Efficient AI Infrastructure with Industry-Leading PMIC Designed for LPDDR6 SOCAMM2",
+          "url": "https://investor.rambus.com/press-releases/press-release-details/2026/Rambus-Advances-Power-Efficient-AI-Infrastructure-with-Industry-Leading-PMIC-Designed-for-LPDDR6-SOCAMM2/default.aspx"
+        },
+        {
+          "title": "Blog - Rambus",
+          "url": "https://www.rambus.com/blog/"
+        },
+        {
+          "title": "Weekly Radar 005: AI Demand Pulls DRAM Supply Toward Servers",
+          "url": "https://insights.trendforce.com/p/weekly-radar-005"
+        },
+        {
+          "title": "2027 NAND雙軌化：Enterprise SSD漲勢確立，消費級承壓 | TrendForce",
+          "url": "https://www.trendforce.com.tw/research/download/RP260915GV"
+        },
+        {
+          "title": "Rambus Inc. - Press Releases",
+          "url": "https://investor.rambus.com/press-releases/"
+        },
+        {
+          "title": "Archive - TrendForce",
+          "url": "https://insights.trendforce.com/archive"
+        },
+        {
+          "title": "AI Agent Boom Triggers Enterprise SSD Supply Crunch; Top Five Enterprise SSD Brands Post Record US$18.46 Billion Revenue in 1Q26, Says TrendForce",
+          "url": "https://www.trendforce.com/presscenter/news/20260611-13092.html"
+        },
+        {
+          "title": "SSD Prices Today — NVMe $/TB Tracker, Updated 2x Daily",
+          "url": "https://memoryindex.io/ssd-prices"
+        },
+        {
+          "title": "Supply Chain Brief: Market Conditions in 2026 | VersaLogic",
+          "url": "https://www.versalogic.com/blog/supply-chain-brief-memory-market-conditions-in-2026/"
+        },
+        {
+          "title": "ASMPT (0522.HK) 深度研报｜AI 深度研报｜Antares 历元 · 自选股跟踪与研究系统",
+          "url": "https://stock888.app/reports/0522HK-20260920.html"
+        },
+        {
+          "title": "ASMPT(00522)_新闻资讯_新浪港股免费实时行情_新浪财经",
+          "url": "https://stock.finance.sina.com.cn/hkstock/news/0522.html"
+        },
+        {
+          "title": "2026 Electronic Component Supply Chain Risk Tracker | NextPCB",
+          "url": "https://www.nextpcb.com/electronic-component-shortage-tracker-2026"
+        },
+        {
+          "title": "PRICE & LEAD TIME OVERVIEW - SUPPLIER SPECIFICS",
+          "url": "https://my.avnet.com/wcm/connect/234d1dae-a96a-4d29-a2df-e7a6bb657dda/AVS-2026-Q1-Trendliner.pdf?MOD=AJPERES"
+        },
+        {
+          "title": "Rambus Memory Interface Chips",
+          "url": "https://s202.q4cdn.com/680194126/files/doc_presentations/2025/Q325-Rambus-Investor-Presentation.pdf"
+        },
+        {
+          "title": "Leading Fabless for Next Generation of Datacenter : Made Great Start from Datacenter SSD",
+          "url": "https://kind.krx.co.kr/external/dst/irReference/17689/3Q25%20IR%20Book_ENG.pdf"
+        },
+        {
+          "title": "PowerPoint-presentation",
+          "url": "https://csv-storage.forexpros.com/slides/7f5c77a3438c3cc6b53e5773d4f32948e112202dae48451e41095d71ac232e40.pdf"
+        },
+        {
+          "title": "Rambus First Quarter",
+          "url": "https://static2.finnhub.io/file/privatedatany/slides/016731cbe58df460eb7a89cd546ac553f7e2b539928e7b63b2d4a0497187e758.pdf?Authorization=3_20260507123150_8e0502cb566d300294531a8e_4a53dd46a649047d802599709e765d397d77db3c_002_20260508123150_0007_dnld"
+        },
+        {
+          "title": "rmbs-20241231",
+          "url": "https://wikirate-production-storage.fra1.cdn.digitaloceanspaces.com/files/22202566/51947425.pdf"
+        },
+        {
+          "title": "TrendForce's latest data is bullish for SNDK's guide",
+          "url": "https://www.reddit.com/r/SNDK_Stock/comments/1x0b4zm/trendforces_latest_data_is_bullish_for_sndks_guide/"
+        },
+        {
+          "title": "2nd Gen MRDIMM  - 12,800 MT/s - double what is currently deployed in moat data centers...",
+          "url": "https://www.reddit.com/r/Netlist_/comments/1xc7z9l/2nd_gen_mrdimm_12800_mts_double_what_is_currently/"
+        },
+        {
+          "title": "Trendforce: Stronger North American Demand to Keep Enterprise SSD Prices on an Upward Trend in 4Q26",
+          "url": "https://www.reddit.com/r/SKHynix/comments/1wn4uw8/trendforce_stronger_north_american_demand_to_keep/"
+        },
+        {
+          "title": "Rambus",
+          "url": "https://en.wikipedia.org/wiki/Rambus"
+        },
+        {
+          "title": "The future of 3D NAND flash technology",
+          "url": "https://arxiv.org/abs/2610.06363"
+        },
+        {
+          "title": "Trendforce: Stronger North American Demand to Keep Enterprise SSD Prices on an Upward Trend in 4Q26",
+          "url": "https://www.reddit.com/r/SNDK_Stock/comments/1wn5xnq/trendforce_stronger_north_american_demand_to_keep/"
+        },
+        {
+          "title": "Enterprise SSDs cost 18.6 times more than HDDs as 30TB drives hit $22,600 - hard drive supply is sold out through 2027",
+          "url": "https://www.tomshardware.com/pc-components/ssds/enterprise-ssds-now-cost-18-times-more-than-hard-drives-per-terabyte"
+        },
+        {
+          "title": "SMI's PCIe 6.0 SSD controller for consumer SSDs coming next year, but severe NAND shortages will get even worse in 2027 as AI data centers swallow supply - An interview with Silicon Motion's SVP Nelson Duann",
+          "url": "https://www.tomshardware.com/pc-components/ssds/smis-pcie-6-0-ssd-controller-for-consumer-ssds-coming-next-year-but-severe-nand-shortages-will-get-even-worse-in-2027-as-ai-data-centers-swallow-supply-an-interview-with-silicon-motions-svp-nelson-duann"
+        },
+        {
+          "title": "SSD price increases might be with us for the long haul, as Phison's CEO says NAND supply won't catch up with demand for four years",
+          "url": "https://www.pcgamer.com/hardware/ssds/ssd-price-increases-might-be-with-us-for-the-long-haul-as-phisons-ceo-says-nand-supply-wont-catch-up-with-demand-for-four-years/"
+        },
+        {
+          "title": "New DapuStor SSD pairs high-capacity QLC with a permanent pSLC region",
+          "url": "https://www.tomshardware.com/pc-components/ssds/dapustor-splits-qlc-ssd-to-create-a-fast-pslc-region-in-dual-mode-drive-trades-6-percent-to-20-percent-of-its-qlc-capacity-for-more-than-7x-faster-random-writes"
+        },
+        {
+          "title": "Trendforce 4Q26 Memory Price Forecast",
+          "url": "https://www.reddit.com/r/MU_Stock/comments/1wq35eq/trendforce_4q26_memory_price_forecast/"
+        },
+        {
+          "title": "How enterprise storage vendors are responding to the memory crunch",
+          "url": "https://www.itpro.com/hardware/how-enterprise-storage-vendors-are-responding-to-the-memory-crunch"
+        },
+        {
+          "title": "MRDIMM complexity is expected to drive greater chip content per module, positioning the company for a potential increase in average dollar content. Rambus news!",
+          "url": "https://www.reddit.com/r/Netlist_/comments/1ok6lkm"
+        },
+        {
+          "title": "Dell p4 rambus based board",
+          "url": "https://www.reddit.com/r/vintagecomputing/comments/1wqnncx/dell_p4_rambus_based_board/"
+        },
+        {
+          "title": "Higher Prices and Shipments Drive Top Five Enterprise SSD Vendors’ Revenue to Nearly US$37.59 Billion in 2Q26",
+          "url": "https://www.reddit.com/r/SKHynix/comments/1w4ehzs/higher_prices_and_shipments_drive_top_five/"
+        },
+        {
+          "title": "Trendforce: Combined Revenue of Top Five NAND Flash Brands Rises 77% QoQ in 2Q26 (August 2026)",
+          "url": "https://www.reddit.com/r/SKHynix/comments/1vsjrqu/trendforce_combined_revenue_of_top_five_nand/"
+        },
+        {
+          "title": "Computer-related Mandela Effect: RAMBUS memory",
+          "url": "https://www.reddit.com/r/MandelaEffectSociety/comments/1vtw9fe/computerrelated_mandela_effect_rambus_memory/"
+        }
+      ]
+    },
+    {
+      "attempt": 8,
+      "groups": [
+        "C11",
+        "C12",
+        "C13",
+        "C14"
+      ],
+      "queries": [
+        "TSMC October 2026 Q3 results N2",
+        "TSMC Amkor ASE October 2026 CoWoS capacity",
+        "Ibiden Nanya PCB October 2026 ABF capacity",
+        "LPKF October 2026 LIDE orders"
+      ],
+      "checkedAt": "2026-10-24T13:00:33.335Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "818abd3220f4dad6c476501ff348a41d99d69bfd0c4e0d6608692f7cd40ab35a",
+      "discoveredLinks": [
+        {
+          "title": "TSMC Reports Third Quarter EPS of NT$29.43",
+          "url": "https://pr.tsmc.com/english/news/3346"
+        },
+        {
+          "title": "TSMC 2026 Q3 Quarterly Results - Taiwan Semiconductor Manufacturing Company Limited",
+          "url": "https://investor.tsmc.com/english/quarterly-results/2026/q3"
+        },
+        {
+          "title": "Financial Calendar - Taiwan Semiconductor Manufacturing Company Limited",
+          "url": "https://investor.cld.tsmc.com/english/financial-calendar"
+        },
+        {
+          "title": "News & Press - LPKF Laser & Electronics",
+          "url": "https://www.lpkf.com/en/news-press/press-releases"
+        },
+        {
+          "title": "TSMC's third quarter of 2026: monthly revenue and the 15…",
+          "url": "https://stackpath.ie/radar/story/tsmc-q3-2026"
+        },
+        {
+          "title": "均華(6640) 2026Q3法說會簡報PDF下載 | 8月12日法人說明會",
+          "url": "https://finmoconf.diveinvest.net/presentation/6a7c8117a16a75b81397b1f0"
+        },
+        {
+          "title": "亚洲头部先进封装厂商选定 LPKF 玻璃加工设备，助力产线扩产",
+          "url": "https://www.lpkf.cn/news-press/2026-09-30-1"
+        },
+        {
+          "title": "TSMC (2330.TW) Q3 2026 Results: Key Numbers | ChipCorridor",
+          "url": "https://chipcorridor.com/earnings/tsmc/2026-q3/"
+        },
+        {
+          "title": "Prognose-Schock bei LPKF: Aktie stürzt ab",
+          "url": "https://www.finanzen.net/nachricht/aktien/prognose-gesenkt-lpkf-aktie-bricht-ein-laserspezialist-senkt-wegen-auftragslage-prognose-fuer-2026-15960001"
+        },
+        {
+          "title": "TSMC 2nm hits 8% of wafer revenue. Demand still above supply | Wire",
+          "url": "https://www.sotkn.com/wire/tsmc-q3-2026-2nm-8-percent-demand-above-supply-wire/"
+        },
+        {
+          "title": "LPKF Laser Aktie: Kaufabsicht für LIDE-Anlagen bleibt unverbindlich - Börse Global",
+          "url": "https://www.boerse-global.de/lpkf-laser-aktie-kaufabsicht-fuer-lide-anlagen-bleibt-unverbindlich/832280"
+        },
+        {
+          "title": "News & Press | LPKF",
+          "url": "https://www.lpkf.com/de/news-presse/pressemitteilungen"
+        },
+        {
+          "title": "TSMC 3DFabric® – TSMC Advanced 3D Silicon Stacking and Packaging Solutions",
+          "url": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20Annual%20Report.E.pdf"
+        },
+        {
+          "title": "PowerPoint 프레젠테이션",
+          "url": "https://stock12.mk.co.kr/uploads/20260224/1771909457_c78c1649674d1481d961.pdf"
+        },
+        {
+          "title": "Q3 2025 Taiwan Semiconductor Manufacturing Co Ltd Earnings Call (Chinese, English) on October 16, 2025 / 6:00AM",
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2025-10/6860312f04fd291d0f26b46c1234f84e6332717e/TSMC%2B3Q25%2BTranscript.pdf"
+        },
+        {
+          "title": "PowerPoint 簡報",
+          "url": "https://www.fsitc.com.tw/Files/EDM/%E7%B6%93%E7%90%86%E4%BA%BA%E5%A0%B1%E5%91%8A-%E5%89%B5%E6%96%B0%E8%B6%A8%E5%8B%A2%E8%88%87%E4%B8%AD%E6%A6%82%E5%B9%B3%E8%A1%A1%E5%9F%BA%E9%87%91%E5%B8%82%E5%A0%B4%E5%A0%B1%E5%91%8A-20260113_20260116045657146963.pdf"
+        },
+        {
+          "title": "TSMC 2026 Q3 Quarterly Results - Taiwan Semiconductor Manufacturing Company Limited",
+          "url": "https://www.reddit.com/r/amd_fundamentals/comments/1x6ebsz/tsmc_2026_q3_quarterly_results_taiwan/"
+        },
+        {
+          "title": "GlobalFoundries to produce silicon interposers for TSMC's CoWoS in the US",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/globalfoundries-to-produce-silicon-interposers-for-tsmcs-cowos-in-the-us-five-year-agreement-valued-at-usd2-billion"
+        },
+        {
+          "title": "TSMC Eats the Pie but Refuses to Draw One",
+          "url": "https://www.reddit.com/r/ChinaStocks/comments/1x6im2r/tsmc_eats_the_pie_but_refuses_to_draw_one/"
+        },
+        {
+          "title": "TSMC (TSM): The Good, the Bad, and the Ugly from TSM's Earnings Call",
+          "url": "https://www.reddit.com/r/EarningsCalls/comments/1x80kqw/tsmc_tsm_the_good_the_bad_and_the_ugly_from_tsms/"
+        },
+        {
+          "title": "TSMC unveils process technology roadmap through 2029 - A12, A13, N2U announced, A16 slips to 2027",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-unveils-process-technology-roadmap-through-2029-a12-a13-n2u-announced-a16-slips-to-2027"
+        },
+        {
+          "title": "TSMC brings its most advanced chipmaking node to the US yet, to begin equipment installation for 3mn months ahead of schedule - Arizona fab slated for production in 2027",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-brings-its-most-advanced-chipmaking-node-to-the-us-yet-to-begin-equipment-installation-for-3mn-months-ahead-of-schedule-arizona-fab-slated-for-production-in-2027"
+        },
+        {
+          "title": "TSMC begins quietly volume production of 2nm-class chips - first GAA transistor for TSMC claims up to 15% improvement at ISO power",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-begins-quietly-volume-production-of-2nm-class-chips-first-gaa-transistor-for-tsmc-claims-up-to-15-percent-improvement-at-iso-power"
+        },
+        {
+          "title": "TSMC ups revenue guidance and CapEx, buoyed by 'multiyear AI megatrend' - warns Middle East conflict may impact profitability as costs increase",
+          "url": "https://www.tomshardware.com/tech-industry/semiconductors/tsmc-ups-revenue-guidance-and-capex-buoyed-by-multiyear-ai-megatrend-warns-middle-east-conflict-may-impact-profitability-as-costs-increase"
+        },
+        {
+          "title": "TSM (NYSE:TSM) | August revenue vs. Q3 margin guide, daily levels | October 5, 2026",
+          "url": "https://www.reddit.com/r/HollowPointTrading/comments/1wy6dgq/tsm_nysetsm_august_revenue_vs_q3_margin_guide/"
+        },
+        {
+          "title": "This week's earnings lineup is pretty stacked",
+          "url": "https://www.reddit.com/r/stocks/comments/1x3wzmx/this_weeks_earnings_lineup_is_pretty_stacked/"
+        },
+        {
+          "title": "Daily Discussion Thursday 2026-10-08",
+          "url": "https://www.reddit.com/r/AMD_Stock/comments/1x0h5cs/daily_discussion_thursday_20261008/"
+        },
+        {
+          "title": "TSMC: Q3 Earnings Snapshot",
+          "url": "https://apnews.com/article/8f1f8897bcdda4b3ea6e15e40ff297ad"
+        },
+        {
+          "title": "TSM (Taiwan Semiconductor): Revenue Can Rise While Margin Guidance Falls | October 4, 2026",
+          "url": "https://www.reddit.com/r/HollowPointTrading/comments/1wxutan/tsm_taiwan_semiconductor_revenue_can_rise_while/"
+        },
+        {
+          "title": "Taiwan Semiconductor Manufacturing Co (TSMC) Q3 2026 Earnings Review",
+          "url": "https://www.reddit.com/r/musaffa_fintech/comments/1x7ge8t/taiwan_semiconductor_manufacturing_co_tsmc_q3/"
+        },
+        {
+          "title": "TSMC profit soars 69% & posted record Q3 revenue",
+          "url": "https://www.reddit.com/r/TSMC/comments/1x6eet4/tsmc_profit_soars_69_posted_record_q3_revenue/"
+        },
+        {
+          "title": "TSMC",
+          "url": "https://en.wikipedia.org/wiki/TSMC"
+        },
+        {
+          "title": "TSMC 3Q25 Earnings: AI Chip Demand Drives 39% Profit Surge & $33.1B Revenue | N2 Expansion Update - YouTube",
+          "url": "https://www.youtube.com/watch?v=AS8Q0qWnZR8"
+        }
+      ]
+    },
+    {
+      "attempt": 9,
+      "groups": [
+        "C16",
+        "C17",
+        "C19",
+        "C20"
+      ],
+      "queries": [
+        "ASML October 2026 Q3 High NA",
+        "Lasertec October 2026 ACTIS results",
+        "Advantest FormFactor October 2026 probe card factory",
+        "BESI DISCO October 2026 Q3 results"
+      ],
+      "checkedAt": "2026-10-24T13:00:46.082Z",
+      "usableSearchResult": false,
+      "limitation": "empty domains filter; invalid, excluded; retried",
+      "resultSHA256": "16ec7624db2ae01bffc621a7f02bf7da483925d597e602db957bc70f171833f1",
+      "discoveredLinks": []
+    },
+    {
+      "attempt": 10,
+      "groups": [
+        "C23",
+        "C24",
+        "C25",
+        "C29"
+      ],
+      "queries": [
+        "Kanto Denka Central Glass October 2026 semiconductor gas",
+        "Ajinomoto October 2026 ABF capacity",
+        "Nittobo October 2026 T glass capacity",
+        "Toyota Tsusho October 2026 ChEmpower CMP"
+      ],
+      "checkedAt": "2026-10-24T13:00:45.938Z",
+      "usableSearchResult": false,
+      "limitation": "empty domains filter; invalid, excluded; retried",
+      "resultSHA256": "16ec7624db2ae01bffc621a7f02bf7da483925d597e602db957bc70f171833f1",
+      "discoveredLinks": []
+    },
+    {
+      "attempt": 11,
+      "groups": [
+        "C30",
+        "C31",
+        "C32",
+        "C33"
+      ],
+      "queries": [
+        "中际旭创 新易盛 2026 第三季度 报告",
+        "Lumentum AXT Sivers October 2026 InP orders",
+        "Soitec October 2026 photonics CRA",
+        "NVIDIA Broadcom October 2026 CPO"
+      ],
+      "checkedAt": "2026-10-24T13:00:45.958Z",
+      "usableSearchResult": false,
+      "limitation": "empty domains filter; invalid, excluded; retried",
+      "resultSHA256": "16ec7624db2ae01bffc621a7f02bf7da483925d597e602db957bc70f171833f1",
+      "discoveredLinks": []
+    },
+    {
+      "attempt": 12,
+      "groups": [
+        "C35",
+        "C36",
+        "C38",
+        "C39"
+      ],
+      "queries": [
+        "Arista Broadcom October 2026 switching orders",
+        "Credo Astera October 2026 AEC retimer",
+        "Fujikura Furukawa October 2026 data center fiber",
+        "沪电 胜宏 深南 2026 第三季度 报告"
+      ],
+      "checkedAt": "2026-10-24T13:00:46.728Z",
+      "usableSearchResult": false,
+      "limitation": "empty domains filter; invalid, excluded; retried",
+      "resultSHA256": "16ec7624db2ae01bffc621a7f02bf7da483925d597e602db957bc70f171833f1",
+      "discoveredLinks": []
+    },
+    {
+      "attempt": 13,
+      "groups": [
+        "C16",
+        "C17",
+        "C19",
+        "C20"
+      ],
+      "queries": [
+        {
+          "q": "ASML October 2026 Q3 High NA",
+          "domains": [
+            "www.investor.asml.com",
+            "ourbrand.asml.com",
+            "investor.asml.com"
+          ]
+        },
+        {
+          "q": "Lasertec October 2026 ACTIS results",
+          "domains": [
+            "www.lasertec.co.jp",
+            "ssl4.eir-parts.net"
+          ]
+        },
+        {
+          "q": "Advantest FormFactor October 2026 probe card factory",
+          "domains": [
+            "www.advantest.com",
+            "investors.formfactor.com",
+            "www.formfactor.com"
+          ]
+        },
+        {
+          "q": "BESI DISCO October 2026 Q3 results",
+          "domains": [
+            "www.besi.com",
+            "earningscall.biz",
+            "live.euronext.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:02.004Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "63b741f2fdc1df7e2c19d7e7ee3b80be63a3a8d043cb7469564c30fc8e262453",
+      "discoveredLinks": [
+        {
+          "title": "CONFERENCE CALL / AUDIO WEBCAST DETAILS: Besi's 2026 Third Quarter Results | Besi",
+          "url": "https://www.besi.com/investor-relations/financial-calendar/details/besis-2026-third-quarter-results/"
+        },
+        {
+          "title": "BE Semiconductor Industries N.V. Announces Q3-2026 Results | Besi",
+          "url": "https://www.besi.com/investor-relations/press-releases/2025/details-1/be-semiconductor-industries-nv-announces-q3-2026-results/"
+        },
+        {
+          "title": "BE Semiconductor Industries N.V. Announces 2026 Third Quarter Conference Call and Audio Webcast Details | Besi",
+          "url": "https://www.besi.com/investor-relations/press-releases/details/be-semiconductor-industries-nv-announces-2026-third-quarter-conference-call-and-audio-webcast-details/"
+        },
+        {
+          "title": "Homepage | Besi",
+          "url": "https://www.besi.com/"
+        },
+        {
+          "title": "ASML reports €11.7 billion total net sales and €5.0 billion net income in Q3 2026 | Wed, 10/14/2026 - 07:00",
+          "url": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026"
+        },
+        {
+          "title": "Quarterly results | ASML - Supplying the semiconductor industry",
+          "url": "https://www.investor.asml.com/quarterly-results"
+        },
+        {
+          "title": "Press Releases | FormFactor, Inc.",
+          "url": "https://www.formfactor.com/company/news-events/press-releases/"
+        },
+        {
+          "title": "Besi's quarterly orders beat expectations as AI data centre demand stays strong | live",
+          "url": "https://live.euronext.com/en/financial-news/besis-quarterly-orders-beat-expectations-ai-data-centre-demand-stays-strong"
+        },
+        {
+          "title": "Capital return & financing | ASML - Supplying the semiconductor industry",
+          "url": "https://investor.asml.com/investor-resources/capital-return-and-financing"
+        },
+        {
+          "title": "Business Report | Lasertec Corporation",
+          "url": "https://www.lasertec.co.jp/en/ir/plan/message.html"
+        },
+        {
+          "title": "Event Calendar｜ADVANTEST CORPORATION",
+          "url": "https://www.advantest.com/en/event-calendar/"
+        },
+        {
+          "title": "Strategic Partnership Agreement",
+          "url": "https://www.advantest.com/document/en/investors/ir-library/result/E_BIZ_250129_slide.pdf"
+        },
+        {
+          "title": "Presentation Investor Relations Q2 2026",
+          "url": "https://ourbrand.asml.com/asset/9078cf4d-91fd-4dd9-a5d5-d1caab6dc046/2026_07_15_Presentation-Investor-Relations-Q2-2026.pdf"
+        },
+        {
+          "title": "Exhibitions | Lasertec Corporation",
+          "url": "https://www.lasertec.co.jp/en/products/event_calender/"
+        },
+        {
+          "title": "ADVANTEST Integrated Annual Report 2025",
+          "url": "https://www.advantest.com/document/en/investors/ir-library/annual/E_all_IAR2025.pdf"
+        },
+        {
+          "title": "asml-2026-AGM-presentation",
+          "url": "https://ourbrand.asml.com/asset/d5e933d7-78d0-406c-aed7-a46626e63381/2026_-AGM-_presentation.pdf"
+        },
+        {
+          "title": "Transcript ASML Investor call",
+          "url": "https://ourbrand.asml.com/m/285dcba22c2bf203/original/2026_01_28-ASML-Transcript-investor-call-Q4-2025.pdf"
+        },
+        {
+          "title": "Table of Contents",
+          "url": "https://investors.formfactor.com/static-files/eba9310d-dac7-4768-b5aa-7ce2d91707c3"
+        }
+      ]
+    },
+    {
+      "attempt": 14,
+      "groups": [
+        "C23",
+        "C24",
+        "C25",
+        "C29"
+      ],
+      "queries": [
+        {
+          "q": "Kanto Denka Central Glass October 2026 semiconductor gas",
+          "domains": [
+            "www2.jpx.co.jp",
+            "www.kantodenka.co.jp",
+            "www.cgco.co.jp"
+          ]
+        },
+        {
+          "q": "Ajinomoto October 2026 ABF capacity",
+          "domains": [
+            "www.ajinomoto.co.jp",
+            "insights.trendforce.com",
+            "www.ibiden.com"
+          ]
+        },
+        {
+          "q": "Nittobo October 2026 T glass capacity",
+          "domains": [
+            "info.fusionww.com",
+            "www.nittobo.co.jp",
+            "ssl4.eir-parts.net"
+          ]
+        },
+        {
+          "q": "Toyota Tsusho October 2026 ChEmpower CMP",
+          "domains": [
+            "www.toyota-tsusho.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:01.996Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "1c6f4fc9df888384d22989ac74038b050a412e2cc6bf6c09d58cd3ef056f26c9",
+      "discoveredLinks": [
+        {
+          "title": "Toyota Tsusho Invests in U.S. Semiconductor Materials Startup ChEmpower | Toyota Tsusho",
+          "url": "https://www.toyota-tsusho.com/english/press/detail/261021_006948.html"
+        },
+        {
+          "title": "プレスルーム | 豊田通商株式会社",
+          "url": "https://www.toyota-tsusho.com/press/"
+        },
+        {
+          "title": "T-glass | Electronic Materials Business | Business and Products | Nittobo",
+          "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/t-glass.htm"
+        },
+        {
+          "title": "Topics | Toyota Tsusho",
+          "url": "https://www.toyota-tsusho.com/english/press/info/"
+        },
+        {
+          "title": "Specialty Gases | Kanto Denka Kogyo Co., Ltd.",
+          "url": "https://www.kantodenka.co.jp/english/product/gas/"
+        },
+        {
+          "title": "Toyota Tsusho Corporation",
+          "url": "https://www.toyota-tsusho.com/english/"
+        },
+        {
+          "title": "IR Calendar | Toyota Tsusho",
+          "url": "https://www.toyota-tsusho.com/english/ir/calendar/"
+        },
+        {
+          "title": "特殊ガス製品 | 関東電化工業",
+          "url": "https://www.kantodenka.co.jp/product/gas/"
+        },
+        {
+          "title": "関東電化工業",
+          "url": "https://www.kantodenka.co.jp/"
+        },
+        {
+          "title": "Electronic Materials Business | Business and Products | Nittobo",
+          "url": "https://www.nittobo.co.jp/eng/business/electronicmaterials/index.htm"
+        },
+        {
+          "title": "電子材料事業｜事業・製品｜日東紡績株式会社",
+          "url": "https://www.nittobo.co.jp/business/electronicmaterials/index.htm"
+        },
+        {
+          "title": "Kanto Denka Kogyo Co., Ltd.",
+          "url": "https://www.kantodenka.co.jp/english/"
+        },
+        {
+          "title": "Microsoft PowerPoint - \u0010¹¯ê×ÈØM(\u0011FY24Q4_Presentation_E_0508_ºı_0602BPSîc.pptx",
+          "url": "https://www.ajinomoto.co.jp/company/en/ir/event/presentation/main/011111110/teaserItems1/01/linkList/03/link/FY24Q4_Presentation_E_with%20script.pdf"
+        },
+        {
+          "title": "Glass Fiber Division",
+          "url": "https://www.nittobo.co.jp/eng/ir/pdf/Nittobo_Integrated-Report_2021.pdf"
+        },
+        {
+          "title": "Message from the CEO",
+          "url": "https://www.nittobo.co.jp/eng/ir/pdf/Nittobo_Integrated-Report_2022.pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 15,
+      "groups": [
+        "C30",
+        "C31",
+        "C32",
+        "C33"
+      ],
+      "queries": [
+        {
+          "q": "中际旭创 新易盛 2026 第三季度 报告",
+          "domains": [
+            "www.cninfo.com.cn",
+            "lightcounting.com",
+            "mopsov.twse.com.tw"
+          ]
+        },
+        {
+          "q": "Lumentum AXT Sivers October 2026 InP orders",
+          "domains": [
+            "investor.lumentum.com",
+            "investors.axt.com",
+            "www.sivers-semiconductors.com"
+          ]
+        },
+        {
+          "q": "Soitec October 2026 photonics CRA",
+          "domains": [
+            "www.soitec.com",
+            "www.globenewswire.com"
+          ]
+        },
+        {
+          "q": "NVIDIA Broadcom October 2026 CPO",
+          "domains": [
+            "nvidianews.nvidia.com",
+            "investors.broadcom.com",
+            "lambda.ai"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:03.300Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "63544dff76f22defb9c872b8ed85a0d0b88be7525243fd140df12d013c098377",
+      "discoveredLinks": [
+        {
+          "title": "Broadcom Redefines AI Infrastructure with Industry-Leading Networking Innovations at 2026 OCP Global Summit | Broadcom Inc.",
+          "url": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking"
+        },
+        {
+          "title": "AXT, Inc., AXT, Inc. Announces Long-Term Supplier Agreement with Lumentum",
+          "url": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Long-Term-Supplier-Agreement-with-Lumentum/default.aspx"
+        },
+        {
+          "title": "Events | Soitec",
+          "url": "https://www.soitec.com/home/group/corporate/newsroom/events/2"
+        },
+        {
+          "title": "NVIDIA and Supply Chain Partners Expand Capacity to Accelerate AI Infrastructure Buildout | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-supply-chain-partners-expand-capacity-to-accelerate-ai-infrastructure-buildout"
+        },
+        {
+          "title": "Vickram Vathulya's letter to shareholders, Interim Report Q2 2026 - Sivers Semiconductors",
+          "url": "https://www.sivers-semiconductors.com/2026/08/27/vickram-vathulyas-letter-to-shareholders-interim-report-q2-2026/"
+        },
+        {
+          "title": "Soitec Trading Update",
+          "url": "https://www.soitec.com/home/group/corporate/newsroom/press-releases/content/2026/09/02/soitec-trading-update"
+        },
+        {
+          "title": "Lumentum - News Releases",
+          "url": "https://investor.lumentum.com/financial-news-releases/default.aspx"
+        },
+        {
+          "title": "NVIDIA and Semiconductor Leaders Advance AI Across Chip Design and Manufacturing for AI-Defined Fabs | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/nvidia-and-semiconductor-leaders-advance-ai-across-chip-design-and-manufacturing-for-ai-defined-labs"
+        },
+        {
+          "title": "NVIDIA Vera Rubin Ramps Into Full Production to Power Agentic AI Factories Worldwide | NVIDIA Newsroom",
+          "url": "https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory"
+        },
+        {
+          "title": "Point sur l’activité de Soitec",
+          "url": "https://www.soitec.com/fr/home/groupe/corporate/nouvelles/communiques-de-presse/contenu/2026/09/02/point-sur-l-activite-de-soitec"
+        },
+        {
+          "title": "Newsroom | Soitec",
+          "url": "https://www.soitec.com/home/group/corporate/newsroom"
+        },
+        {
+          "title": "Resource Content",
+          "url": "https://www.soitec.com/home/group/resource-library/content"
+        },
+        {
+          "title": "Form 8-K for Broadcom INC filed 04/06/2026",
+          "url": "https://investors.broadcom.com/static-files/c906d370-921b-4bc2-bb7b-57877dfcf1ae"
+        },
+        {
+          "title": "SOITEC_2026_BDC_EN",
+          "url": "https://www.soitec.com/docs/default-source/agm-documents/2026/en/soitec_-2026-shareholder-s-notice-of-meeting.pdf?sfvrsn=c35d1dfa_1"
+        },
+        {
+          "title": "2025 Annual Report",
+          "url": "https://www.sivers-semiconductors.com/wp-content/uploads/2026/05/Sivers_annualreport_2025_2.pdf"
+        },
+        {
+          "title": "Broadcom Showcases Industry-Leading Solutions for Scaling AI Infrastructure at OFC 2026",
+          "url": "https://investors.broadcom.com/node/64036/pdf"
+        },
+        {
+          "title": "CEO’S STATEMENT",
+          "url": "https://www.sivers-semiconductors.com/wp-content/uploads/2026/02/Sivers-Interim-report-Q425_Final.pdf"
+        },
+        {
+          "title": "Soitec 2026",
+          "url": "https://www.soitec.com/docs/default-source/financial-reports/2025-2026/en/soitec---enabling-ai-with-engineered-substrates-2026-01-06.pdf?sfvrsn=bfd1f78a_1"
+        }
+      ]
+    },
+    {
+      "attempt": 16,
+      "groups": [
+        "C35",
+        "C36",
+        "C38",
+        "C39"
+      ],
+      "queries": [
+        {
+          "q": "Arista Broadcom October 2026 switching orders",
+          "domains": [
+            "investors.arista.com",
+            "investors.broadcom.com"
+          ]
+        },
+        {
+          "q": "Credo Astera October 2026 AEC retimer",
+          "domains": [
+            "credosemi.com",
+            "investors.credosemi.com",
+            "ir.asteralabs.com"
+          ]
+        },
+        {
+          "q": "Fujikura Furukawa October 2026 data center fiber",
+          "domains": [
+            "www.datacenterfrontier.com",
+            "www.fujikura.co.jp",
+            "www.furukawaelectric.com"
+          ]
+        },
+        {
+          "q": "沪电 胜宏 深南 2026 第三季度 报告",
+          "domains": [
+            "www.cninfo.com.cn",
+            "www.petasys.com",
+            "www.gce.com.tw"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:02.324Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "3db8f28e40c1a0e507ec8cf9d7c7fc184c408d11b10beabf890a384aedc79d96",
+      "discoveredLinks": [
+        {
+          "title": "2026｜News Release｜Furukawa Electric Co., Ltd.",
+          "url": "https://www.furukawaelectric.com/en/release/2026/"
+        },
+        {
+          "title": "Arista Networks - Arista Announces Rack-Scale Architectures for Scale-Up and Scale-Out AI Fabrics",
+          "url": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Announces-Rack-Scale-Architectures-for-Scale-Up-and-Scale-Out-AI-Fabrics/default.aspx"
+        },
+        {
+          "title": "Announcement of the Publication of the \"Fujikura Group Integrated Report 2026\" | Press Release | News | Fujikura Ltd.",
+          "url": "https://www.fujikura.co.jp/en/news/pressrelease/202609302026_2.html"
+        },
+        {
+          "title": "Astera Labs Announces Aries 7: Industry’s First PCIe 7 Signal Conditioning Portfolio Across Copper and Optical Interconnects - Astera Labs",
+          "url": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-announces-aries-7-industrys-first-pcie-7-signal"
+        },
+        {
+          "title": "Credo Technology Group Holding Ltd - News & Events - News Releases",
+          "url": "https://investors.credosemi.com/news-events/news/default.aspx"
+        },
+        {
+          "title": "Credo Technology Group Holding Ltd - Credo Launches Short-Reach Micro-Emitter Optics (SRMO) Standardization for AI Data Center Scale-Up and Scale-Out Applications",
+          "url": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Launches-Short-Reach-Micro-Emitter-Optics-SRMO-Standardization-for-AI-Data-Center-Scale-Up-and-Scale-Out-Applications/default.aspx"
+        },
+        {
+          "title": "Fujikura News September Issue (No. 513) Published | Press Release | News | Fujikura Ltd.",
+          "url": "https://www.fujikura.co.jp/en/news/pressrelease/20260910fujikura_news7no_512.html"
+        },
+        {
+          "title": "Start of mass production of 13824 count optical fiber cable featuring one of the world's highest fiber densities｜2026｜News Release｜Furukawa Electric Co., Ltd.",
+          "url": "https://www.furukawaelectric.com/en/release/2026/comm_20260312.html"
+        },
+        {
+          "title": "2026｜ニュースリリース｜古河電気工業株式会社",
+          "url": "https://www.furukawaelectric.com/release/2026/index.html"
+        },
+        {
+          "title": "Press Release | News | Fujikura Ltd.",
+          "url": "https://www.fujikura.co.jp/en/news/pressrelease/2026.html"
+        },
+        {
+          "title": "Product lineup for data center of Furukawa Electric",
+          "url": "https://www.furukawaelectric.com/en/solution/datacenter/product.html"
+        },
+        {
+          "title": "Data Center Solutions | Solution | Furukawa Electric Co., Ltd.",
+          "url": "https://www.furukawaelectric.com/en/solution/datacenter/index.html"
+        },
+        {
+          "title": "Presentation Materials for the Fiscal Year Ended March 31, 2026",
+          "url": "https://www.furukawaelectric.com/en/ir/library/finalreport/pdf/2026/20260512_pre.pdf"
+        },
+        {
+          "title": "Progress of the Medium-term Management Plan 2022-2025 (25 Mid-term Plan)",
+          "url": "https://www.furukawaelectric.com/en/ir/library/mid_briefing/pdf/2025/20250521_mid-briefing_pre.pdf"
+        },
+        {
+          "title": "Briefing Material of Furukawa Electric",
+          "url": "https://www.furukawaelectric.com/en/ir/library/briefing-materials/pdf/2025/20251204.pdf"
+        },
+        {
+          "title": "Broadcom Redefines AI Infrastructure with Industry-Leading Networking Innovations at 2026 OCP Global Summit",
+          "url": "https://investors.broadcom.com/node/64756/pdf"
+        },
+        {
+          "title": "Progress on 2025 Mid-term Management Plan",
+          "url": "https://www.fujikura.co.jp/eng/resource/pdf/20241107_2.pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 17,
+      "groups": [
+        "C40",
+        "C43",
+        "C45",
+        "C48"
+      ],
+      "queries": [
+        {
+          "q": "台光电 台燿 Panasonic 2026 October laminate capacity",
+          "domains": [
+            "industrial.panasonic.com",
+            "mops.twse.com.tw",
+            "wwwc.twse.com.tw"
+          ]
+        },
+        {
+          "q": "Delta Liteon October 2026 800 VDC power",
+          "domains": [
+            "www.deltaww.com",
+            "www.liteon.com"
+          ]
+        },
+        {
+          "q": "Murata Taiyo Yuden October 2026 MLCC capacity",
+          "domains": [
+            "corporate.murata.com",
+            "www.yuden.co.jp"
+          ]
+        },
+        {
+          "q": "GE Vernova Siemens Energy October 2026 turbine orders",
+          "domains": [
+            "www.gevernova.com",
+            "www.siemensenergy.com",
+            "assets.siemens-energy.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:18.602Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "58e6902163b0777d93f98a006491418880e6f3a03f1496dd35daef457863ac59",
+      "discoveredLinks": [
+        {
+          "title": "Press Center | LITEON",
+          "url": "https://www.liteon.com/en/news/press-center/content/liteon-ocp-2026"
+        },
+        {
+          "title": "TAIYO YUDEN Product Data Now Available as Standard Content in the Cadence® OrCAD® Platform｜News｜TAIYO YUDEN CO., LTD.",
+          "url": "https://www.yuden.co.jp/en/news/category/taiyo_yuden_product_data_now_available_as_standard_content_in_the_cadence_orcad_platform.html"
+        },
+        {
+          "title": "Press Center | LITEON",
+          "url": "https://www.liteon.com/en/news/press-center/content/liteon-computex-2026"
+        },
+        {
+          "title": "Investor Updates - Investor Relations | GE Vernova | The Energy of Change",
+          "url": "https://www.gevernova.com/investors/updates"
+        },
+        {
+          "title": "Press Center | LITEON",
+          "url": "https://www.liteon.com/en/news/press-center/index/0/events"
+        },
+        {
+          "title": "Products - Data Center - Delta",
+          "url": "https://www.deltaww.com/en-US/products/data-center?trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Press Center | LITEON",
+          "url": "https://www.liteon.com/en/news/press-center/content/liteon-nvidia-gtc-2026"
+        },
+        {
+          "title": "Press Center | LITEON",
+          "url": "https://www.liteon.com/en/news/press-center/content/ai-data-center-power-architecture"
+        },
+        {
+          "title": "TAIYO YUDEN to Appear at CEATEC 2026｜News｜TAIYO YUDEN CO., LTD.",
+          "url": "https://www.yuden.co.jp/en/news/category/ceatec_2026.html"
+        },
+        {
+          "title": "Press Center | LITEON",
+          "url": "https://www.liteon.com/en/news/press-center/content/rack-level-power-delivery"
+        },
+        {
+          "title": "Press Center | LITEON",
+          "url": "https://www.liteon.com/en/news/press-center/content/liteon-qct-computex-2026"
+        },
+        {
+          "title": "Press Center | LITEON",
+          "url": "https://www.liteon.com/en/news/press-center/content/evolution-integrated-cooling-infrastructure"
+        },
+        {
+          "title": "GE Vernova 1Q'25 Earnings Press Release",
+          "url": "https://www.gevernova.com/sites/default/files/gev_webcast_pressrelease_04222026.pdf"
+        },
+        {
+          "title": "Shareholder Letter Q1 FY2026",
+          "url": "https://assets.siemens-energy.com/dam/1e35c7ae-5ebc-4418-863c-b3fe00f2f626/2026-02-11-Shareholder-Letter-Q1-FY2026-EN-pdf_Original%20file.pdf"
+        },
+        {
+          "title": "GE Vernova announces onshore wind turbine order  with Prokon in Germany",
+          "url": "https://www.gevernova.com/news/print/pdf/node/143922"
+        },
+        {
+          "title": "Siemens Energy Shareholder Letter Q4 FY2025",
+          "url": "https://assets.siemens-energy.com/dam/9478ef65-c3f9-49de-97b0-b3aa00d5712d/2025-11-14--Shareholder-Letter-Q4-FY2025-EN_final-pdf_Original%20file.pdf"
+        },
+        {
+          "title": "MLCC_A1_E_1127",
+          "url": "https://www.yuden.co.jp/en/product/support/useful/download/upload/ty2025_b_mlcc_e_2512.pdf"
+        },
+        {
+          "title": "Murata value report 2024_all・for viewing-e",
+          "url": "https://corporate.murata.com/-/media/corporate/ir/library/murata-value-report/2024_e/murata-value-report-2024-all-for-viewing-e.ashx?cvid=20241205030412000000&la=en"
+        }
+      ]
+    },
+    {
+      "attempt": 18,
+      "groups": [
+        "C49",
+        "C51",
+        "C52",
+        "C53"
+      ],
+      "queries": [
+        {
+          "q": "transformer PPI September 2026 shipments",
+          "domains": [
+            "fred.stlouisfed.org",
+            "www.census.gov",
+            "www.siemens-energy.com"
+          ]
+        },
+        {
+          "q": "Eaton October 2026 switchgear capacity",
+          "domains": [
+            "www.eaton.com"
+          ]
+        },
+        {
+          "q": "EIA September 2026 generator October 23 release",
+          "domains": [
+            "www.pjm.com",
+            "www.eia.gov",
+            "www.constellationenergy.com"
+          ]
+        },
+        {
+          "q": "Urenco October 2026 enrichment capacity",
+          "domains": [
+            "www.urenco.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:18.928Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "6fe13ba892832962b0cccca477abfcddc560755223b322603a774cb0114a0225",
+      "discoveredLinks": [
+        {
+          "title": "UUSA Completes 75% of Uranium Enrichment Capacity Project",
+          "url": "https://www.urenco.com/news/usa/2026/urenco-usa-completes-75-percent-of-current-us-uranium-enrichment-capacity-project"
+        },
+        {
+          "title": "Urenco",
+          "url": "https://www.urenco.com/news/uusa/2026/urenco-usa-completes-75-of-current-us-uranium-enrichment-capacity-project"
+        },
+        {
+          "title": "News | Urenco",
+          "url": "https://www.urenco.com/news/usa/2026"
+        },
+        {
+          "title": "News | Urenco",
+          "url": "https://www.urenco.com/news/2026"
+        },
+        {
+          "title": "Electricity Data - U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/electricity/data.php"
+        },
+        {
+          "title": "Urenco Global",
+          "url": "https://www.urenco.com/"
+        },
+        {
+          "title": "Preliminary Monthly Electric Generator Inventory (based on Form EIA-860M as a supplement to Form EIA-860) - U.S. Energy Information Administration (EIA)",
+          "url": "https://www.eia.gov/electricity/data/eia860m/index.php"
+        },
+        {
+          "title": "Eaton strengthens European manufacturing with expanded production facility in Austria",
+          "url": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-strengthens-european-manufacturing-facility-in-austria.html"
+        },
+        {
+          "title": "Enrichment | Urenco",
+          "url": "https://www.urenco.com/services/enrichment"
+        },
+        {
+          "title": "Producer Price Index by Commodity: Machinery and Equipment: Transformers and Power Regulators (WPU1174) | FRED | St. Louis Fed",
+          "url": "https://fred.stlouisfed.org/series/WPU1174"
+        },
+        {
+          "title": "Urenco announces 2026 half year results",
+          "url": "https://www.urenco.com/news/global/2026/half-year-2026-unaudited-financial-results"
+        },
+        {
+          "title": "USA | Urenco",
+          "url": "https://www.urenco.com/about/global-locations/usa"
+        },
+        {
+          "title": "Eaton switchgear price list oct",
+          "url": "https://www.eaton.com/content/dam/eaton/resources/price/eaton-switchgear-price-list-oct.pdf"
+        },
+        {
+          "title": "01 | Strategic report",
+          "url": "https://www.urenco.com/cdn/uploads/supporting-files/Urenco_2025_annual_report.pdf"
+        },
+        {
+          "title": "Moody's Ratings                                                                 Corporates",
+          "url": "https://www.urenco.com/cdn/uploads/supporting-files/Credit_Opinion-Urenco-Ltd-Update-to-credit-25Oct2024-PBC_1425847.pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 19,
+      "groups": [
+        "C57",
+        "C58",
+        "C61",
+        "C62"
+      ],
+      "queries": [
+        {
+          "q": "Vertiv CoolIT October 2026 liquid cooling results",
+          "domains": [
+            "nautilusdt.com",
+            "www.coolitsystems.com",
+            "investors.vertiv.com"
+          ]
+        },
+        {
+          "q": "Delta October 2026 UPS BBU",
+          "domains": [
+            "www.deltaww.com"
+          ]
+        },
+        {
+          "q": "Cummins October 2026 data center generator",
+          "domains": [
+            "www.cummins.com"
+          ]
+        },
+        {
+          "q": "Musashi October 2026 HSC supercapacitor",
+          "domains": [
+            "www.musashi.co.jp",
+            "x.ai",
+            "ir.tesla.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:18.696Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "8660931ecb30a3cd05278c40f0acd05020b77d3c6cd4e69ca8bb0380ae9e73ad",
+      "discoveredLinks": [
+        {
+          "title": "Vertiv Holdings Co. - Events & Presentations - Events & Presentations",
+          "url": "https://investors.vertiv.com/events-presentations/events-presentations/default.aspx"
+        },
+        {
+          "title": "Vertiv Holdings Co. - Vertiv Targets Up to 30% More Cumulative AI Token Output in First 12 Months Using NVIDIA DSX, Polar Deploys Approach at Norway Site",
+          "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Targets-Up-to-30-More-Cumulative-AI-Token-Output-in-First-12-Months-Using-NVIDIA-DSX-Polar-Deploys-Approach-at-Norway-Site/default.aspx"
+        },
+        {
+          "title": "Vertiv Holdings Co. - Vertiv Reports Strong Second Quarter 2026 with Diluted EPS Growth of 53% (Adjusted Diluted EPS Growth of +60%); Raises Full Year 2026 Guidance Across All Key Metrics",
+          "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Second-Quarter-2026-with-Diluted-EPS-Growth-of-53-Adjusted-Diluted-EPS-Growth-of-60-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx"
+        },
+        {
+          "title": "CoolIT and Stäubli Advance Direct-to-Plug Liquid Cooling with Next-Generation Optics - CoolIT Systems",
+          "url": "https://www.coolitsystems.com/resources/news/coolit-and-staubli/"
+        },
+        {
+          "title": "Vertiv Holdings Co. - News",
+          "url": "https://investors.vertiv.com/news/"
+        },
+        {
+          "title": "インフォメーション | 武蔵精密工業株式会社",
+          "url": "https://www.musashi.co.jp/newsrelease/"
+        },
+        {
+          "title": "Musashi Integrated Report 2025",
+          "url": "https://www.musashi.co.jp/assets/pdf/musashi_integrated_report_2025_eng.pdf"
+        },
+        {
+          "title": "CoolIT Systems Company News and Press Releases",
+          "url": "https://www.coolitsystems.com/resources/news/"
+        },
+        {
+          "title": "Vertiv Holdings Co. - Vertiv Announces Agreement to Acquire UtilityInnovation Group to Accelerate Time to Power for AI Data Centers",
+          "url": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Announces-Agreement-to-Acquire-UtilityInnovation-Group-to-Accelerate-Time-to-Power-for-AI-Data-Centers/default.aspx"
+        },
+        {
+          "title": "蓄電池の運用最適化に向けたエネルギーマネジメント実証を開始 | ニュース | 武蔵精密工業株式会社",
+          "url": "https://www.musashi.co.jp/newsrelease/post_84.html"
+        },
+        {
+          "title": "DCF Tours: Inside CoolIT, Where AI Liquid Cooling Goes to Scale - CoolIT Systems",
+          "url": "https://www.coolitsystems.com/resources/news/scientific-computing-world-coldplate-innovation-raising-the-bar-and-the-thermal-ceiling/"
+        },
+        {
+          "title": "Generators | KTA50 | Cummins Inc.",
+          "url": "https://www.cummins.com/en-na/generators/products/kta50?application=Data+Centers&v=2811"
+        },
+        {
+          "title": "News Release | Musashi Seimitsu Industry Co., Ltd.",
+          "url": "https://www.musashi.co.jp/en/newsrelease/y2026.html"
+        },
+        {
+          "title": "musashi_report2023_CC2021_1106.indd",
+          "url": "https://www.musashi.co.jp/assets/pdf/integrated_report2023.pdf"
+        },
+        {
+          "title": "Hybrid Super Capacitor",
+          "url": "https://www.musashi.co.jp/assets/pdf/musashi_integrated_report_2025.pdf"
+        },
+        {
+          "title": "PowerPoint Presentation",
+          "url": "https://www.cummins.com/sites/default/files/2026-04/2024-jul-data-center-design-challenges.pdf"
+        },
+        {
+          "title": "Musashi Sustainability",
+          "url": "https://www.musashi.co.jp/assets/pdf/2023_Musashi_Integrated_Report_ENG.pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 20,
+      "groups": [
+        "C63",
+        "C65",
+        "C68",
+        "C83"
+      ],
+      "queries": [
+        {
+          "q": "Comfort Systems EMCOR IES October 2026 results",
+          "domains": [
+            "investors.comfortsystemsusa.com",
+            "emcorgroup.com",
+            "investors.ies-corporate.com"
+          ]
+        },
+        {
+          "q": "Applied Digital TeraWulf Cipher October 2026 acceptance",
+          "domains": [
+            "ir.applieddigital.com",
+            "investors.terawulf.com",
+            "investors.cipherdigital.com"
+          ]
+        },
+        {
+          "q": "Synopsys Cadence October 2026 earnings",
+          "domains": [
+            "investor.synopsys.com",
+            "investor.cadence.com",
+            "news.synopsys.com"
+          ]
+        },
+        {
+          "q": "Western Digital Seagate October 2026 quarterly results",
+          "domains": [
+            "investor.wdc.com",
+            "insights.trendforce.com",
+            "investors.seagate.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:18.579Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "e2e487846319794b73e6ef539026d36106a80ad5c551f10f4cd54dd0a7e5b25d",
+      "discoveredLinks": [
+        {
+          "title": "0001628280-26-066933 | 10-Q | Western Digital Corporation",
+          "url": "https://investor.wdc.com/sec-filings/sec-filing/10-q/0001628280-26-066933"
+        },
+        {
+          "title": "Comfort Systems USA Reports Third Quarter 2026 Results | Comfort Systems USA",
+          "url": "https://investors.comfortsystemsusa.com/news-releases/news-release-details/comfort-systems-usa-reports-third-quarter-2026-results"
+        },
+        {
+          "title": "SEC Filings | Western Digital Corporation",
+          "url": "https://investor.wdc.com/financial-information/sec-filings?field_nir_sec_cik_target_id=&field_nir_sec_date_filed_value=&filter_type=limit_year&items_per_page=10&items_per_page_toggle=0&mobile=1&order=field_nir_sec_date_filed&page=0&sh_email=yes&sort=desc"
+        },
+        {
+          "title": "EMCOR Group, Inc. Sets Third Quarter 2026 Earnings Release Date And Webcast :: EMCOR Group, Inc.",
+          "url": "https://emcorgroup.com/investor-relations/press-releases/2026-news/emcor-group-inc-sets-third-quarter-2026-earnings-release-date-and-webcast"
+        },
+        {
+          "title": "Presentations | Western Digital Corporation",
+          "url": "https://investor.wdc.com/investor-events/presentations"
+        },
+        {
+          "title": "Synopsys, Inc. | Synopsys Details Growth Strategy and Long-term Financial Model at 2026 Investor Day",
+          "url": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Details-Growth-Strategy-and-Long-term-Financial-Model-at-2026-Investor-Day/"
+        },
+        {
+          "title": "Cadence Investor Relations | CDNS Financials & Investor News",
+          "url": "https://investor.cadence.com/overview/default.aspx?lid=investor_relations"
+        },
+        {
+          "title": "Earnings Documents | Western Digital Corporation",
+          "url": "https://investor.wdc.com/financial-information/earnings-documents"
+        },
+        {
+          "title": "Synopsys, Inc. | Investor Relations Events & Presentations",
+          "url": "https://investor.synopsys.com/events-and-presentations/"
+        },
+        {
+          "title": "Seagate - Seagate Technology Reports Fiscal Fourth Quarter and Fiscal Year 2026 Financial Results",
+          "url": "https://investors.seagate.com/news/news-details/2026/Seagate-Technology-Reports-Fiscal-Fourth-Quarter-and-Fiscal-Year-2026-Financial-Results/"
+        },
+        {
+          "title": "Form 10-Q for Western Digital Corp filed 10/23/2026",
+          "url": "https://investor.wdc.com/static-files/3d436529-f9fb-4ab0-8d2a-cdee0e84e703"
+        },
+        {
+          "title": "Financial and Investor Information | Western Digital Corporation",
+          "url": "https://investor.wdc.com/index.php/"
+        },
+        {
+          "title": "Synopsys, Inc. | Investor Relations Quarterly Results",
+          "url": "https://investor.synopsys.com/financials/quarterly-results/default.aspx"
+        },
+        {
+          "title": "Western Digital Reports Fiscal First Quarter 2026 Financial Results",
+          "url": "https://investor.wdc.com/node/27411/pdf"
+        },
+        {
+          "title": "Form DEF 14A for Comfort Systems USA INC filed 04/09/2026",
+          "url": "https://investors.comfortsystemsusa.com/static-files/d1273669-4953-441d-a200-bf1bdf264f8a"
+        },
+        {
+          "title": "Synopsys Posts Financial Results for First Quarter Fiscal Year 2026 - Feb 25, 2026",
+          "url": "https://news.synopsys.com/2026-02-25-Synopsys-Posts-Financial-Results-for-First-Quarter-Fiscal-Year-2026?asPDF=1"
+        },
+        {
+          "title": "Cipher 2026 Proxy (DEF14A)",
+          "url": "https://investors.cipherdigital.com/static-files/90dfb437-fd5a-4acf-8da1-f6e4b9c4d9a4"
+        },
+        {
+          "title": "Western Digital Reports Fiscal Second Quarter 2026 Financial Results",
+          "url": "https://investor.wdc.com/node/27801/pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 21,
+      "groups": [
+        "D01",
+        "D02",
+        "D03",
+        "D04"
+      ],
+      "queries": [
+        {
+          "q": "Microsoft Amazon Alphabet October 2026 capital expenditure earnings",
+          "domains": [
+            "www.microsoft.com",
+            "abc.xyz",
+            "ir.aboutamazon.com"
+          ]
+        },
+        {
+          "q": "OpenRouter October 2026 token usage pricing",
+          "domains": [
+            "openrouter.ai",
+            "docs.vllm.ai",
+            "docs.sglang.io"
+          ]
+        },
+        {
+          "q": "Nebius October 2026 GPU cloud pricing",
+          "domains": [
+            "vast.ai",
+            "www.trendforce.com",
+            "nebius.com"
+          ]
+        },
+        {
+          "q": "NVIDIA AMD G42 October 2026 sovereign AI agreement",
+          "domains": [
+            "nvidianews.nvidia.com",
+            "ir.amd.com",
+            "www.g42.ai"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:32.952Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "269ff620b8cce3da1f2123d6028a2615d7301021aacdc5e15fe4765007b679bc",
+      "discoveredLinks": [
+        {
+          "title": "NVIDIA GPU Pricing | Nebius AI Cloud",
+          "url": "https://nebius.com/prices"
+        },
+        {
+          "title": "Pricing | OpenRouter",
+          "url": "https://openrouter.ai/pricing"
+        },
+        {
+          "title": "Microsoft Fiscal Year 2026 Fourth Quarter Earnings Conference Call",
+          "url": "https://www.microsoft.com/en-us/investor/events/fy-2026/earnings-fy-2026-q4"
+        },
+        {
+          "title": "Support | OpenRouter",
+          "url": "https://openrouter.ai/support"
+        },
+        {
+          "title": "Microsoft Fiscal Year 2026 Third Quarter Earnings Conference Call",
+          "url": "https://www.microsoft.com/en-us/Investor/events/fy-2026/earnings-fy-2026-q3"
+        },
+        {
+          "title": "Microsoft 2026 Annual Report",
+          "url": "https://www.microsoft.com/investor/reports/ar26/"
+        },
+        {
+          "title": "Microsoft 2026 Annual Report",
+          "url": "https://www.microsoft.com/investor/reports/ar26/index.html"
+        },
+        {
+          "title": "G42 Signs Strategic Agreements to Explore AI Infrastructure and Applications in Greece",
+          "url": "https://www.g42.ai/resources/news/g42-signs-strategic-agreement-explore-ai-infrastructure-applications-greece"
+        },
+        {
+          "title": "Cache is Crucial - Inferred | OpenRouter",
+          "url": "https://openrouter.ai/data/newsletter/cache-is-crucial"
+        },
+        {
+          "title": "News",
+          "url": "https://www.g42.ai/resources/news"
+        },
+        {
+          "title": "Nebius AI Cloud: Q3 2026 updates",
+          "url": "https://nebius.com/blog/posts/compute-cloud-platform-q3-2026"
+        },
+        {
+          "title": "Data - Authoritative AI Usage Data for Research | OpenRouter",
+          "url": "https://openrouter.ai/data"
+        },
+        {
+          "title": "Nebius B.V.,",
+          "url": "https://assets.nebius.com/assets/d0797814-a645-4417-89ee-f937b44c1889/20260105%C2%A0Nebius%C2%A0to%20offer%20NVIDIA%20Vera%20Rubin%20NVL72%20in%20US%20and%20Europe%20from%20H2%202026.pdf?cache-buster=2026-01-05T18%3A24%3A16.232Z"
+        },
+        {
+          "title": "May 13, 2026",
+          "url": "https://assets.nebius.com/assets/6aba98d1-946c-4891-a420-d2f0aa60da95/Nebius%20SHL_Q1%202026.pdf?cache-buster=2026-05-13T12%3A54%3A12.130Z"
+        },
+        {
+          "title": "Nebius brings NVIDIA Blackwell to Israel with one of the country’s first AI infrastructure deployments",
+          "url": "https://assets.nebius.com/assets/2390271d-7d70-493a-b810-80eaef6140c7/20251020%20Nebius%20brings%20NVIDIA%20Blackwell%20to%20Israel%20with%20one%20of%20the%20country%E2%80%99s%20first%20AI%20Infrastructure%20deployments.pdf?cache-buster=2025-10-20T11%3A35%3A20.081Z"
+        },
+        {
+          "title": "“We evaluated several cloud providers, and Nebius offered the best combination of GPU availability, price-performance, and hands-on engineering support for our physical AI and VLM training workloads,” said **Edward Mauser, Director of Hafnia at Milestone Systems.** “We chose Nebius not just for their tech, but also for their commitment to data sovereignty — guaranteeing that European customers' data can remain within Europe.”",
+          "url": "https://assets.nebius.com/assets/9362deff-2e0e-4db2-9d6d-87b41052ee4b/20260316%C2%A0Nebius%20teams%20with%20NVIDIA%20to%20build%20cloud%20for%20robotics%20and%20physical%20AI.pdf?cache-buster=2026-03-15T19%3A57%3A14.345Z"
+        },
+        {
+          "title": "Nebius and Saturn Cloud launch first-in-class AI MLOps cloud with support for NVIDIA AI Enterprise",
+          "url": "https://assets.nebius.com/assets/f8c1e3a4-2c84-4c8c-80dc-04d52502ee77/Nebius%20and%20Saturn%20Cloud%20launch%20first_in_class%20AI%20MLOps%20cloud.pdf?cache-buster=2025-06-11T16%3A43%3A24.338Z"
+        }
+      ]
+    },
+    {
+      "attempt": 22,
+      "groups": [
+        "D05",
+        "D06",
+        "D07",
+        "D08"
+      ],
+      "queries": [
+        {
+          "q": "TSMC Taiwan September 2026 monthly revenue",
+          "domains": [
+            "investor.tsmc.com",
+            "mops.twse.com.tw",
+            "wwwc.twse.com.tw"
+          ]
+        },
+        {
+          "q": "Korea September 2026 semiconductor exports",
+          "domains": [
+            "www.tradedata.go.kr",
+            "english.motir.go.kr"
+          ]
+        },
+        {
+          "q": "ERCOT October 2026 large load September events",
+          "domains": [
+            "investors.coreweave.com",
+            "www.mlgw.com",
+            "www.ercot.com"
+          ]
+        },
+        {
+          "q": "Microsoft Amazon Oracle October 2026 lease cash flow",
+          "domains": [
+            "www.microsoft.com",
+            "ir.aboutamazon.com",
+            "investor.oracle.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:32.879Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "7b22b56fc6f408231421b0275c999d1020e798555556be39278d87c629894010",
+      "discoveredLinks": [
+        {
+          "title": "TSMC 2026 monthly revenue - Taiwan Semiconductor Manufacturing Company Limited",
+          "url": "https://investor.tsmc.com/english/monthly-revenue/2026"
+        },
+        {
+          "title": "September Exports Reach Record $120.9 Billion, Trade Surplus Hits Record $49.9 Billion < Press Releases < PRESS CENTER < Ministry of Trade, Industry and Resources",
+          "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2743/view"
+        },
+        {
+          "title": "September ICT Exports Top $70 Billion and Trade Surplus Exceeds $50 Billion, Setting New Records < Press Releases < PRESS CENTER < Ministry of Trade, Industry and Resources",
+          "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2753/view?bbsCdN=2&pageIndex=1"
+        },
+        {
+          "title": "August Exports Exceed USD 90 Billion for Third Consecutive Month < Press Releases < PRESS CENTER < Ministry of Trade, Industry and Resources",
+          "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2719/view?bbsCdN=2&pageIndex=3"
+        },
+        {
+          "title": "Market Notice Details",
+          "url": "https://www.ercot.com/services/comm/mkt_notices/M-A090226-01"
+        },
+        {
+          "title": "Investors - Taiwan Semiconductor Manufacturing Company Limited",
+          "url": "https://investor.tsmc.com/english"
+        },
+        {
+          "title": "Workshops",
+          "url": "https://www.ercot.com/committees/workshops"
+        },
+        {
+          "title": "Production Load Schedule",
+          "url": "https://www.ercot.com/gridinfo/transmission/opsys-change-schedule"
+        },
+        {
+          "title": "Meeting Calendar",
+          "url": "https://www.ercot.com/calendar/"
+        },
+        {
+          "title": "Large Load Working Group (LLWG)",
+          "url": "https://www.ercot.com/committees/tac/llwg"
+        },
+        {
+          "title": "Korea’s ICT Exports Reach Record $253.9 Billion in First Half of 2026 < Press Releases < PRESS CENTER < Ministry of Trade, Industry and Resources",
+          "url": "https://english.motir.go.kr/eng/article/EATCLdfa319ada/2688/view"
+        },
+        {
+          "title": "IRカレンダー - 台湾セミコンダクター・マニュファクチャリング・カンパニー (TSMC)",
+          "url": "https://investor.tsmc.com/japanese/financial-calendar"
+        },
+        {
+          "title": "TSMC Reports Second Quarter",
+          "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-07/a80d7933be643644081584087731f73b22ea5a2c/2Q26%20EarningsRelease.pdf"
+        },
+        {
+          "title": "NERC Large Loads Action Plan: 2026-2027 Timeline",
+          "url": "https://www.ercot.com/files/docs/2026/04/23/260424-NERC-Update-for-ERCOT-LLWG.pdf"
+        },
+        {
+          "title": "ERCOT Planning Guide",
+          "url": "https://www.ercot.com/files/docs/2026/05/29/June-1-2026-Plannng-Guide.pdf"
+        },
+        {
+          "title": "Q1 FY27 Earnings Press Release - FINAL",
+          "url": "https://investor.oracle.com/files/content_files/1q27-pressrelease-September_FINAL.pdf"
+        },
+        {
+          "title": "PowerPoint Presentation",
+          "url": "https://www.ercot.com/files/docs/2026/04/01/ERCOT_LargeLoad_Update_April2026_B-C_-Hearing.pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 23,
+      "groups": [
+        "D09",
+        "D10",
+        "D11",
+        "D12"
+      ],
+      "queries": [
+        {
+          "q": "CoreWeave Oracle October 2026 contracts cancellation backlog",
+          "domains": [
+            "investors.coreweave.com",
+            "investor.oracle.com",
+            "ciphermining.gcs-web.com"
+          ]
+        },
+        {
+          "q": "Anthropic Microsoft October 2026 paid customer revenue",
+          "domains": [
+            "www.anthropic.com",
+            "www.microsoft.com"
+          ]
+        },
+        {
+          "q": "Nebius Anthropic October 2026 inference gross margin",
+          "domains": [
+            "nebius.com",
+            "www.anthropic.com",
+            "assets.nebius.com"
+          ]
+        },
+        {
+          "q": "CoreWeave Crusoe Applied Digital October 2026 financing",
+          "domains": [
+            "investors.coreweave.com",
+            "www.crusoe.ai",
+            "ir.applieddigital.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:32.540Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "6e7a5e032d2a5e86efb4b4837948a12bc9af9f4b94917a3ca44cfa8cf519e255",
+      "discoveredLinks": [
+        {
+          "title": "CoreWeave - CoreWeave Continues to Contract New Compute Capacity at Higher Prices",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx"
+        },
+        {
+          "title": "Crusoe Raises $3.9B Series F at a $30.9B Valuation for AI Infrastructure",
+          "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
+        },
+        {
+          "title": "Crusoe and NBSF Announce $700M AI Factory Power Facility",
+          "url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility"
+        },
+        {
+          "title": "The AI Conference 2026",
+          "url": "https://nebius.com/events/ai-conference-2026"
+        },
+        {
+          "title": "apld-20260831",
+          "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001144879-26-000059/apld-20260831.htm"
+        },
+        {
+          "title": "CoreWeave - CoreWeave Reports Strong Second Quarter 2026 Results",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx?f_link_type=f_linkinlinenote&flow_extra=eyJpbmxpbmVfZGlzcGxheV9wb3NpdGlvbiI6MCwiZG9jX3Bvc2l0aW9uIjowLCJkb2NfaWQiOiJiYTIwMzA3NWFiNTUwZGRkLTg5YzdjZWJiNDcyM2Q0ZjYifQ%3D%3D"
+        },
+        {
+          "title": "Anthropic raises $65B Series H at $965B valuation \\ Anthropic",
+          "url": "https://www.anthropic.com/news/series-h?hl=en-US&trk=article-ssr-frontend-pulse_little-text-block"
+        },
+        {
+          "title": "Nebius brings compute pricing into the open as Europe’s AI builders scale on its cloud",
+          "url": "https://nebius.com/newsroom/nebius-brings-compute-pricing-into-the-open-as-europe-s-ai-builders-scale-on-its-cloud"
+        },
+        {
+          "title": "CoreWeave - CoreWeave Closes $2.6 Billion Loan Facility, Expanding Financing Flexibility for AI Infrastructure",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Closes-2-6-Billion-Loan-Facility-Expanding-Financing-Flexibility-for-AI-Infrastructure/default.aspx"
+        },
+        {
+          "title": "Anthropic and Amazon expand compute collaboration \\ Anthropic",
+          "url": "https://www.anthropic.com/news/anthropic-amazon-compute"
+        },
+        {
+          "title": "Nebius reports second quarter 2026 financial results",
+          "url": "https://nebius.com/newsroom/nebius-reports-second-quarter-2026-financial-results"
+        },
+        {
+          "title": "Nebius Newsroom",
+          "url": "https://nebius.com/newsroom"
+        },
+        {
+          "title": "Applied Digital Secures Revolving Credit Facility of Up To $550 Million in Support of Strategic Growth",
+          "url": "https://ir.applieddigital.com/_assets/_28a376e532fa1b4c6229764e9499df79/appliedblockchaininc/news/2026-06-08_Applied_Digital_Secures_Revolving_Credit_Facility__153.pdf"
+        },
+        {
+          "title": "Applied Digital Reports Fiscal Third Quarter 2026 Results",
+          "url": "https://ir.applieddigital.com/_assets/_1bb24339cb16920d1911758b44cc2380/appliedblockchaininc/news/2026-04-08_Applied_Digital_Reports_Fiscal_Third_Quarter_2026__148.pdf"
+        },
+        {
+          "title": "8-K - 08/29/2025 - Applied Digital Corporation",
+          "url": "https://ir.applieddigital.com/sec-filings/all-sec-filings/content/0001493152-25-012458/0001493152-25-012458.pdf"
+        },
+        {
+          "title": "Applied Digital Reports Fiscal Second Quarter 2026 Results",
+          "url": "https://ir.applieddigital.com/_assets/_c07fd3c9e220d1bf6764026e5b493a63/appliedblockchaininc/news/2026-01-07_Applied_Digital_Reports_Fiscal_Second_Quarter_142.pdf"
+        }
+      ]
+    },
+    {
+      "attempt": 24,
+      "groups": [
+        "D13",
+        "D14"
+      ],
+      "queries": [
+        {
+          "q": "Crusoe Nebius IREN October 2026 customer acceptance utilization",
+          "domains": [
+            "www.crusoe.ai",
+            "nebius.com",
+            "irisenergy.gcs-web.com"
+          ]
+        },
+        {
+          "q": "Oracle CoreWeave October 2026 accounts receivable cash",
+          "domains": [
+            "investor.oracle.com",
+            "investors.coreweave.com"
+          ]
+        }
+      ],
+      "checkedAt": "2026-10-24T13:01:32.304Z",
+      "usableSearchResult": true,
+      "limitation": "搜索结果不等原文，批次合并结果不保证每组均有命中",
+      "resultSHA256": "036c972d4d877a4577a172ee173d53ab62017016aa24e385887497038be2c38c",
+      "discoveredLinks": [
+        {
+          "title": "IREN Reports FY26 Results | IREN",
+          "url": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-reports-fy26-results"
+        },
+        {
+          "title": "Crusoe and NBSF Announce $700M AI Factory Power Facility",
+          "url": "https://www.crusoe.ai/resources/newsroom/neuberger-and-crusoe-announce-700-million-facility"
+        },
+        {
+          "title": "Crusoe Raises $3.9B Series F at a $30.9B Valuation for AI Infrastructure",
+          "url": "https://www.crusoe.ai/resources/newsroom/crusoe-announces-series-f-funding"
+        },
+        {
+          "title": "CoreWeave - CoreWeave Reports Strong Second Quarter 2026 Results",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Second-Quarter-2026-Results/default.aspx"
+        },
+        {
+          "title": "Oracle - Stock information",
+          "url": "https://investor.oracle.com/stock-information/default.aspx?LanguageId=1&print=1"
+        },
+        {
+          "title": "IREN Signs $2.8bn in New Customer Contracts with Leading AI Developers, Raises 2026 ARR Target to over $4bn | IREN",
+          "url": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-signs-28bn-new-customer-contracts-leading-ai-developers"
+        },
+        {
+          "title": "Q1 FY27 Earnings Press Release - FINAL",
+          "url": "https://investor.oracle.com/files/content_files/1q27-pressrelease-September_FINAL.pdf"
+        },
+        {
+          "title": "CoreWeave - CoreWeave Continues to Contract New Compute Capacity at Higher Prices",
+          "url": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Continues-to-Contract-New-Compute-Capacity-at-Higher-Prices/default.aspx"
+        },
+        {
+          "title": "Oracle - Investor Relations - FAQ",
+          "url": "https://investor.oracle.com/faq/default.aspx"
+        },
+        {
+          "title": "Oracle - ORACLE INVESTOR DAY MEETING TO BE HELD OCTOBER 28, 2026",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/ORACLE-INVESTOR-DAY-MEETING-TO-BE-HELD-OCTOBER-28-2026/default.aspx"
+        },
+        {
+          "title": "Crusoe | The AI factory company",
+          "url": "https://www.crusoe.ai/"
+        },
+        {
+          "title": "Oracle - Oracle announces Equity and Debt Financing Plan for Calendar Year 2026",
+          "url": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-announces-Equity-and-Debt-Financing-Plan-for-Calendar-Year-2026/default.aspx?embed=true"
+        },
+        {
+          "title": "What was new in Q3",
+          "url": "https://nebius.com/release-notes/posts/q3-2026"
+        },
+        {
+          "title": "Overview of Nebius Group",
+          "url": "https://static.nebius.com/ir-www/assets/pdf/Nebius%20Group_overview_16-07-2024.pdf"
+        },
+        {
+          "title": "August 2024",
+          "url": "https://static.nebius.com/ir-www/assets/pdf/Introducing_NG_August_2024.pdf"
+        }
+      ]
+    }
+  ],
+  "invalidAttempts": [
+    9,
+    10,
+    11,
+    12
+  ],
+  "targetedOriginals": [
+    {
+      "name": "eia-september.xlsx",
+      "url": "https://www.eia.gov/electricity/data/eia860m/xls/september_generator2026.xlsx",
+      "retrievedAt": "2026-10-24T21:06:46.848183+08:00",
+      "sha256": "bcef74e1af991680731aeecfda967f5950db4ce739bb584edd8b8774c7e6da17",
+      "bytes": 14013970,
+      "access": "direct download"
+    },
+    {
+      "name": "eia-august.xlsx",
+      "url": "https://www.eia.gov/electricity/data/eia860m/archive/xls/august_generator2026.xlsx",
+      "retrievedAt": "2026-10-24T21:06:46.971753+08:00",
+      "sha256": "b4b70abb4c217e8e2658c3bde7608a3d530e86a81279ccc572ced82a200e9f1c",
+      "bytes": 13955142,
+      "access": "direct download"
+    },
+    {
+      "name": "giantec-q3.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-24/1225620951.PDF",
+      "retrievedAt": "2026-10-24T21:06:31.685277+08:00",
+      "sha256": "81f94587be47f8575f17c4de71374fc1754b2105e64e01f0c59cc7c31ef113bc",
+      "bytes": 210609,
+      "access": "direct download"
+    },
+    {
+      "name": "optical-update.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617693.PDF",
+      "retrievedAt": "2026-10-24T21:06:31.051004+08:00",
+      "sha256": "34a05c70b7c705febbe1d5187e5d6b1cda56341ecede5dab9fffdf025c1c2458",
+      "bytes": 100934,
+      "access": "direct download"
+    },
+    {
+      "name": "test-update.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617694.PDF",
+      "retrievedAt": "2026-10-24T21:06:31.725141+08:00",
+      "sha256": "c7f884f48407e44340212fd46cf0cd1248a1a2de8842f746fff7a9f440d167d6",
+      "bytes": 247058,
+      "access": "direct download"
+    },
+    {
+      "name": "jcet-q3.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF",
+      "retrievedAt": "2026-10-24T21:06:33.273237+08:00",
+      "sha256": "0e165f3f29f9473c8e2a04e869cbca83a8bc0b4a639f284417efc39b8f3eb1da",
+      "bytes": 210578,
+      "access": "direct download"
+    },
+    {
+      "name": "deepseek-endpoints.txt",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+      "retrievedAt": "2026-10-24",
+      "sha256": "e305651b44ff7a005f3911b25a7f767f5eaf78d47a4f8cb9f609b12e57981448",
+      "bytes": 45083,
+      "access": "direct download"
+    },
+    {
+      "name": "openai-endpoints.txt",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6-luna/endpoints",
+      "retrievedAt": "2026-10-24",
+      "sha256": "1a5333a3997cba9878933f8f9dc8a04a932a311615e6855d5a441bdd2bd7101e",
+      "bytes": 9255,
+      "access": "direct download"
+    },
+    {
+      "name": "anthropic-endpoints.txt",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints",
+      "retrievedAt": "2026-10-24",
+      "sha256": "352565499ab972aa9070542277e37efb4583d4827964584c4421c095de660fa8",
+      "bytes": 13230,
+      "access": "direct download"
+    },
+    {
+      "name": "rankings.txt",
+      "url": "https://openrouter.ai/rankings",
+      "retrievedAt": "2026-10-24",
+      "sha256": "13ecc07043f7c22d76634e7746dcec9cf149c950d3c1e47a7221cc5d2ba319a0",
+      "bytes": 21832,
+      "access": "Jina text extraction"
+    },
+    {
+      "name": "nebius-prices.txt",
+      "url": "https://docs.nebius.com/compute/resources/pricing",
+      "retrievedAt": "2026-10-24",
+      "sha256": "e68dc7d3c912d1e41d197fee3f32c8e8638acacd129bdfc7013d238d6b580a50",
+      "bytes": 16753,
+      "access": "Jina text extraction"
+    },
+    {
+      "name": "vast-prices.txt",
+      "url": "https://vast.ai/pricing",
+      "retrievedAt": "2026-10-24",
+      "sha256": "15d18db40557917f9053c5badcd64a2bd76c147622d7979a10483e5304e9108e",
+      "bytes": 21442,
+      "access": "Jina text extraction"
+    },
+    {
+      "name": "lambda-prices.txt",
+      "url": "https://lambda.ai/service/gpu-cloud",
+      "retrievedAt": "2026-10-24",
+      "sha256": "168323048110d61854379b73708b19be03f3049d44e6fd4615c7774add23b65c",
+      "bytes": 13761,
+      "access": "Jina text extraction"
+    },
+    {
+      "name": "furukawa-index.txt",
+      "url": "https://www.furukawaelectric.com/en/release/2026/",
+      "retrievedAt": "2026-10-24",
+      "sha256": "644c2fa80f9c1b6cef1539d192a3f825372fc013f78162ac869928c7ef61e72c",
+      "bytes": 22528,
+      "access": "Jina text extraction"
+    },
+    {
+      "name": "eoptolink-update.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617676.pdf",
+      "retrievedAt": "2026-10-24",
+      "sha256": "ba9b44721b1aa84d6d13b92ed888d58b0ddf155c16a3fd5b99fa4117f7534da8",
+      "bytes": 101063,
+      "access": "direct download"
+    },
+    {
+      "name": "tfc-update.pdf",
+      "url": "https://static.cninfo.com.cn/finalpage/2026-10-23/1225617692.pdf",
+      "retrievedAt": "2026-10-24",
+      "sha256": "1e26f4e72e7a9f5f653f5a36335de83df68e18038c58a49fcff8100eeb135af6",
+      "bytes": 112082,
+      "access": "direct download"
+    },
+    {
+      "name": "hps-calendar.txt",
+      "url": "https://www.globenewswire.com/news-release/2026/10/23/3387516/0/en/hammond-power-solutions-announces-third-quarter-2026-financial-results-conference-call-and-webcast-notification.html",
+      "retrievedAt": "2026-10-24",
+      "sha256": "7a27f001e3b21c30323e13db2883f99adf392687c277ed96a063b735b3d96284",
+      "bytes": 17986,
+      "access": "Jina text extraction"
+    },
+    {
+      "name": "g42-greece.txt",
+      "url": "https://www.g42.ai/resources/news/g42-signs-strategic-agreement-explore-ai-infrastructure-applications-greece",
+      "retrievedAt": "2026-10-24",
+      "sha256": "dc272193bfd3cd6efb8de53258d7dcd790e4be90aec45c60200c85aad5f9e40c",
+      "bytes": 84949,
+      "access": "Jina text extraction"
+    },
+    {
+      "name": "oracle-calendar.txt",
+      "url": "https://investor.oracle.com/investor-news/news-details/2026/ORACLE-INVESTOR-DAY-MEETING-TO-BE-HELD-OCTOBER-28-2026/default.aspx",
+      "retrievedAt": "2026-10-24",
+      "sha256": "6e1ac0e4fd128dc94ce22b9190becd3f09ac1c5ebcc99714d312e95099133bef",
+      "bytes": 11408,
+      "access": "Jina text extraction"
+    },
+    {
+      "name": "wdc-q1-10q-jina.txt",
+      "url": "https://investor.wdc.com/static-files/3d436529-f9fb-4ab0-8d2a-cdee0e84e703",
+      "retrievedAt": "2026-10-24",
+      "sha256": "8647548c5b0cbbbe60c682ab7bd0ca71e51d408167b4e7ef3a5929ebdfd010a6",
+      "bytes": 241237,
+      "access": "direct PDF 403; Jina text extraction; not visually verified"
+    },
+    {
+      "name": "innolight-update.pdf",
+      "url": "https://file.finance.sina.com.cn/211.154.219.97:9494/MRGG/CNSESZ_STOCK/2026/2026-10/2026-10-23/12655759.PDF",
+      "retrievedAt": "2026-10-24",
+      "sha256": "aeb5f108f65e95955fb95bc4edc689bf0f65ce3ebc0ad7be8d82bb88cd58623c",
+      "bytes": 168780,
+      "access": "issuer announcement mirrored by Sina"
+    }
+  ],
+  "priorityEvidence": [
+    "tasks/results/priority-2026-10-24-step1-evidence.json",
+    "tasks/results/priority-2026-10-24-step2-evidence.json",
+    "tasks/results/priority-2026-10-24-step3-evidence.json",
+    "tasks/results/priority-2026-10-24-step4-evidence.json"
+  ],
+  "additionalSearches": [
+    {
+      "query": "中际旭创／新易盛／天孚通信 2026-10-23 生产经营公告",
+      "result": "取得巨潮PDF及中际公告镜像，详见归档"
+    },
+    {
+      "query": "GE Vernova third quarter 2026 October 28",
+      "result": "官方10-13日程：10-28盘前；未提前填Q3实绩"
+    },
+    {
+      "query": "TrendForce archive October 22 2026",
+      "result": "10-22为机器人文章，Radar仍006"
+    },
+    {
+      "query": "Hammond Power Solutions third quarter 2026",
+      "result": "10-23发行人日程公告，见归档"
+    }
+  ],
+  "caution": "Exa额度限制后使用web搜索与Jina。来源全文只对重点原件核验；无新数据不等没有变化。发现摘要日期拼接、旧年份和跨公司资料均排除。"
+}

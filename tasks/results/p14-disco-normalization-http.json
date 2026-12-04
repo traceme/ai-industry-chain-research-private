@@ -1,0 +1,71 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:25:44.385374+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "257d519464debd6101a1eca918eb653c10ce36b61e59937fb1265217d2ff7575"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "fcca2c3f2f0bad16f43fc494ae0a08f087ec0f0e5bdfcb211e505e64a450d6c6"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "57fa6e69f8955b29a3ef1ac29a2a1ec59fabe13cb3f6254a6abe9f3e9a0d6d8d"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a1180122b9171ed1c03819b17751e29272291561d7a061d83a9df668da4cf0dd"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "f1120cac46e28a9cbb9c42b9937736b1492a5ecf506d08b257a72d9a7abe9228"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "346bf85e0457a0d112a9e6038283c21209bfb8e6232eb4815aebb03e38cfec9a"
+    },
+    {
+      "route": "/companies/6146-T/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "2433abb6a4d209072b8f48b4b6426f22ffd6ef7882685d03ea72244a8ce5a23a"
+    },
+    {
+      "route": "/reviews/2026-10-18-priority-reinvestment-valuation/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "04ce4f636907a6bda14bc2946e4f6b61b4919b96cd4471b17831411aedda7d76"
+    },
+    {
+      "route": "/reviews/2026-10-19-disco-cash-budget/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "34f2b57b2bcc78bd30ac0c9aa693c9f01463e0d3f73bdd27007cd65f2d435ceb"
+    }
+  ],
+  "reportTableCount": 5,
+  "reportNumericCellsMatched": 33,
+  "classificationRowsMatched": 22,
+  "classificationAndInputCellsMatched": 66,
+  "conditionalRows": 19,
+  "missingValuationRows": 3,
+  "workingBases": [
+    "BESI",
+    "DISCO"
+  ],
+  "currentFairValueClaimed": false
+}

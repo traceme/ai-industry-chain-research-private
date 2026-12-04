@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-16",
+  "batch": 109,
+  "kind": "定向取证路径复核；未发布新财务读数，不是完整研究验收",
+  "sources": [
+    {
+      "id": "fundSubmissions",
+      "url": "https://data.sec.gov/submissions/CIK0000720318.json",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch109-fund-submissions-reader.txt",
+      "sha256": "d0a5ea5d1c00f531488f4b2f7a736229f41180c518451c0d5786cbd4765d7ba6",
+      "nature": "官方来源经agent-reach/Jina读取；单标签范围不推论所有披露"
+    },
+    {
+      "id": "fundSemiannual",
+      "url": "https://www.sec.gov/Archives/edgar/data/720318/000072031826000082/filing12604.htm",
+      "publicationDate": "2026-08-21",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch109-fund-half-reader.txt",
+      "sha256": "0a0907ce37a966dc47dae9a38a35c9d74e4ffe0078141ad107accfc993b3babf",
+      "nature": "官方来源经agent-reach/Jina读取；单标签范围不推论所有披露"
+    },
+    {
+      "id": "cadenceCurrentLeaseTag",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000813672/us-gaap/OperatingLeaseLiabilityCurrent.json",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch109-cdns-lease-current-reader.txt",
+      "sha256": "ec5871952c13fb32f25051c1656545f5eccbbb0e70cee6b88a83ef746e248a58",
+      "nature": "官方来源经agent-reach/Jina读取；单标签范围不推论所有披露"
+    },
+    {
+      "id": "cadenceExpenseTagProbe",
+      "url": "https://data.sec.gov/api/xbrl/companyconcept/CIK0000813672/us-gaap/InterestIncomeExpenseNonoperatingNet.json",
+      "publicationDate": null,
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch109-cdns-interest-reader.txt",
+      "sha256": "628eb5d36116420932b92c6a905ef13d6656feee2130fc2f0a502fb83705dab3",
+      "nature": "官方来源经agent-reach/Jina读取；单标签范围不推论所有披露"
+    },
+    {
+      "id": "cegQ1Existing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000067/ceg-20260331.htm",
+      "publicationDate": "2026-05-11",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/ceg-q1-10q.txt",
+      "sha256": "96d3c3656ac414b9d73a06a9b168e8b4e37de1ec28c2ee8180cdae7135e6d04c",
+      "nature": "既有原件定向复读；未增加观测期"
+    },
+    {
+      "id": "cegH1Existing",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm",
+      "publicationDate": "2026-08-06",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch59-ceg-h1.txt",
+      "sha256": "abed959cb1e881597c2c369cad56f9f89a816562865eb7159719cf8626132c72",
+      "nature": "既有原件定向复读；未增加观测期"
+    }
+  ],
+  "previousGoalTurnClassification": "progress: 第108批一手来源及网站发布已核",
+  "probes": [
+    {
+      "ticker": "MRVL",
+      "target": "VIP Technology基金Celestial保留款实际结算",
+      "documentsInspected": [
+        "fundSubmissions",
+        "fundSemiannual"
+      ],
+      "series": "VIP Technology Portfolio / S000007755",
+      "reportPeriod": "2026-06-30",
+      "filed": "2026-08-21",
+      "sectionsRead": [
+        "基金持仓表Celestial五行",
+        "受限证券成本及取得日期表",
+        "三级资产按证券类别变动表及表后解释",
+        "资产负债表与报表附注口径"
+      ],
+      "finding": "半年报五项Celestial期末价值与此前N-PORT在整美元舍入层面相符；三级资产出售所得按证券类别合并，并明确可能含实物交换、公司行动或换股。不能从该表提取Celestial独立现金或保留款实收。",
+      "actualReceiptObtained": false,
+      "residualClosed": false,
+      "newDecision": "停止将该半年报三级资产变动表作为现金付款候选。只在出现具名结算/分配、买方付款调节或后续披露时重开此路径；新持仓估值本身不能替代收款。",
+      "limits": [
+        "未声称所有基金、所有公开来源均无结算资料",
+        "成本表中的历史取得日不是本次收购现金结算日",
+        "半年报及N-PORT来自同一持有人，不当独立现金证明"
+      ]
+    },
+    {
+      "ticker": "CDNS",
+      "target": "2026半年流动经营租赁余额",
+      "documentsInspected": [
+        "cadenceCurrentLeaseTag"
+      ],
+      "latestReturnedFact": {
+        "end": "2025-12-31",
+        "val": 49889000,
+        "accn": "0000813672-26-000016",
+        "fy": 2025,
+        "fp": "FY",
+        "form": "10-K",
+        "filed": "2026-02-19",
+        "frame": "CY2025Q4I"
+      },
+      "halfYear2026FactObtained": false,
+      "finding": "标准流动经营租赁标签本次返回最新观测期为2025年末，金额49.889百万美元；没有取得2026半年值。",
+      "newDecision": "不再用该标签的同一年度值重复补半年余额；转完整半年附注或10月26日实际Q3披露后复核，不将标签缺项等同全报告未披露。",
+      "secondaryProbe": {
+        "id": "cadenceExpenseTagProbe",
+        "result": "404 NoSuchKey",
+        "cashInterestObtained": false,
+        "note": "此标签本身为损益口径，即使取得也不能替代现金收息；不作为实付现金字段的证据"
+      }
+    },
+    {
+      "ticker": "CEG",
+      "target": "Calpine净收购现金差4百万美元",
+      "documentsInspected": [
+        "cegQ1Existing",
+        "cegH1Existing"
+      ],
+      "valuesUSDmillion": {
+        "cashConsideration": "4342",
+        "cashAcquired": "1540",
+        "restrictedCashAcquired": "261",
+        "netCashFlow": "2537",
+        "residual": "4"
+      },
+      "finding": "两期均保持同组现金价款、取得现金和净付款，附注现金价款脚注解释为按合同调节后的股东付款，但未给出连接4差额的调节项。",
+      "residualClosed": false,
+      "newDecision": "等待或定位实际交割调节/后续计量更正；不再重复同两期数字作新增解差，也不拿母子公司非现金股权差或备考现金凑平。"
+    }
+  ],
+  "currentGoalTurnClassification": "progress: 新取得基金正式半年报并确认其出售所得含非现金，排除具体误用路径；未新增完整指标或公司验收",
+  "consecutiveNoProgressTurns": 0,
+  "blockingAuditCount": 0,
+  "goalBlocked": false,
+  "goalComplete": false,
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "scanCounts": {
+    "有读数": 49,
+    "部分读数": 219,
+    "本周未取": 37,
+    "季度待发布": 2
+  },
+  "publication": {
+    "latestPublishedBatch": 108,
+    "newWebsitePublication": false,
+    "reason": "本批仅保存取证结果与后续路径；未改研究正文、扫描读数或网站代码。既有第108批发布指纹完整有效。"
+  },
+  "nextWork": "沿验收清单其他产品/客户/项目原件及现金归属继续；保留上述三项实际字段缺口与原三项到期复评，不缩减四项任务。",
+  "checks": {
+    "sourceHashesVerified": true,
+    "existingFilesUnchanged": true,
+    "latestPublishedManifestVerified": true,
+    "coreAndCompanyAcceptanceUnchanged": true,
+    "testsAndBuildRerun": false,
+    "reason": "无网站或研究正文修改；仅新增非渲染取证记录，既有发布验证未失效"
+  }
+}

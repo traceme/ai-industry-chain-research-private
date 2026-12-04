@@ -1,0 +1,83 @@
+{
+  "asOf": "2026-10-16",
+  "previousGoalTurnClassification": "progress：第99批官方申报期限和字段映射已发布",
+  "currentGoalTurnClassification": "no_progress：未取得关闭现金差额的证据",
+  "scope": "MRVL原始收购现金差22.5百万美元及期后申报查证",
+  "goalComplete": false,
+  "wholeGoalBlockedProven": false,
+  "publishedResearchChanged": false,
+  "sources": [
+    {
+      "id": "buyerAnnouncement",
+      "url": "https://www.marvell.com/company/newsroom/marvell-acquires-polariton-advancing-future-of-optical-connectivity.html",
+      "publicationDate": "2026-04-22",
+      "collected": "2026-10-16",
+      "rawFile": "/tmp/ai-chain-p13-20261015/batch100-polariton.txt",
+      "sha256": "d66b6ad2649c9c849149ba08817d32fbb8e9e4da1a7d2a4a1420b2f87e22d597",
+      "result": "收购公告明确未披露财务条款；不能归因22.5差额",
+      "method": "agent-reach/Jina读取一手来源"
+    },
+    {
+      "id": "transactionCounsel",
+      "url": "https://www.bakermckenzie.com/en/newsroom/2026/05/marvell-acquisition-polariton-technologies",
+      "publicationDate": "2026-05-13",
+      "collected": "2026-10-16",
+      "rawFile": "/tmp/ai-chain-p13-20261015/batch100-counsel.txt",
+      "sha256": "ee1e467ef332720e6cda5ada32722e2f0b52fd4e20215b7777688beaa797b895",
+      "result": "买方顾问确认参与交易并称财务条款未披露；不是卖方独立现金收款证据",
+      "method": "agent-reach/Jina读取一手来源"
+    },
+    {
+      "id": "filingDirectory",
+      "url": "https://data.sec.gov/submissions/CIK0001835632.json",
+      "publicationDate": null,
+      "collected": "2026-10-16",
+      "rawFile": "/tmp/ai-chain-p13-20261015/batch100-mrvl-submissions.txt",
+      "sha256": "1870a90aa254ce00ef56fd3a1e081a7e4c2f035a998534edd62ca08e73de4e40",
+      "result": "本次目录快照最新申报10月9日；8月28日后本范围唯一8-K为9月25日股息宣派，不提供交易现金调节",
+      "method": "agent-reach/Jina读取一手来源"
+    },
+    {
+      "id": "september8K",
+      "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026063592/mrvl-20260925.htm",
+      "publicationDate": "2026-09-25",
+      "collected": "2026-10-16",
+      "rawFile": "/tmp/ai-chain-p13-20261015/batch100-mrvl-sept8k.txt",
+      "sha256": "930c2c68d72e0d4f3ab5bb637c4ce1da4906e0243104b3de2615597f6357aec9",
+      "result": "股息宣派不是新收购付款或10月29日实际支付；不更新现金或估值",
+      "method": "agent-reach/Jina读取一手来源"
+    }
+  ],
+  "results": {
+    "originalUSDmGap": 22.5,
+    "measurementPeriodReductionUSDm": 3.7,
+    "latestUSDmGap": 26.2,
+    "gapResolved": false,
+    "polaritonCashPriceObtained": false,
+    "polaritonProvenToBeUnnamedAcquisition": false,
+    "noNewFinancialStatementProvenBeyondReturnedDirectory": false
+  },
+  "limits": [
+    "SEC返回目录范围不代表所有公开渠道均已穷尽。",
+    "Polariton技术路线和收购事实不是现金付款明细或custom产品验收证据。",
+    "已有Q1/Q2附注及卖方收款不重复计为新观测；不修改阶段、评级、准入、估值或完整验收标志。"
+  ],
+  "nextRequiredEvidence": "分交易付款、取得现金及保留款实际结算调节；在新增完整附注或交易文件出现前，重复两份公告不能解释差额。",
+  "existingReportsReviewed": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch73-q1-body.txt",
+      "sha256": "24a26f072fe2a8b63f3e2c0284ff74fdf9ac9673ad1cd7397d68a03bd6743cbd",
+      "newObservation": false
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch67-mrvl-q2-jina.txt",
+      "sha256": "a0f7fff372f6c5316f55bd95b7eed6cbbdc965b1b464116c5c596f37f910e93c",
+      "newObservation": false
+    }
+  ],
+  "publicationIntegrity": {
+    "manifest": "tasks/results/p13-ninety-ninth-batch-final-build.json",
+    "checkedFiles": 17,
+    "mismatches": []
+  }
+}

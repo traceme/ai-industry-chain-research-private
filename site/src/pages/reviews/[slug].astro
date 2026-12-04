@@ -1,0 +1,9 @@
+---
+import ResearchDocument from '../../components/ResearchDocument.astro';
+import { loadKnowledgeBase } from '../../lib/load';
+export function getStaticPaths() {
+  return loadKnowledgeBase().reviews.map((document) => ({ params: { slug: document.slug }, props: { document } }));
+}
+const { document } = Astro.props;
+---
+<ResearchDocument document={document} kind="复盘" />

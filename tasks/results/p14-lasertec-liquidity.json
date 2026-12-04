@@ -1,0 +1,369 @@
+{
+  "date": "2026-10-19",
+  "unit": "million JPY",
+  "source": {
+    "path": "/tmp/ai-chain-p13-20261015/batch49-lt-annual-edinet.pdf",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf",
+    "publicationDate": "2026-09-24",
+    "accessDate": "2026-10-16",
+    "sha256": "268c272e297aea328cab7fe708fa27ae2afd353cc195566d83ba149673af662e",
+    "nature": "发行人/监管原始披露，同发行人不计独立经营证据",
+    "reviewDate": "2026-10-19",
+    "freshJina": {
+      "path": "/tmp/ai-chain-p14-lasertec-liquidity/annual-jina.txt",
+      "sha256": "e4b16cad3af54818a929d305c1f1543b68be7ba07b89e6ce9aee2e5092e25c8d"
+    }
+  },
+  "bindings": {
+    "manufacturing and R&D funding needs": {
+      "pdfPage": 20,
+      "matchedText": "材料費、外注費及び労務費、並びに他社と差別化するための研究開発投資",
+      "pattern": "材料費、外注費及び労務費.*?研究開発投資"
+    },
+    "work in process funding demand": {
+      "pdfPage": 20,
+      "matchedText": "仕掛品への支出を行っており、その資金需要が大きく",
+      "pattern": "仕掛品への支出.*?資金需要が大きく"
+    },
+    "two-bank facility policy": {
+      "pdfPage": 20,
+      "matchedText": "取引銀行2行と貸出コミットメント契約",
+      "pattern": "取引銀行2行と貸出コミットメント契約"
+    },
+    "dated facility total40000": {
+      "pdfPage": 70,
+      "matchedText": "貸出コミットメントの総額40,000百万円40,000百万円",
+      "pattern": "貸出コミットメントの総額40,000百万円40,000百万円"
+    },
+    "dated draw row is dash not invented current cash": {
+      "pdfPage": 70,
+      "matchedText": "借入実行残高−−",
+      "pattern": "借入実行残高[−-][−-]"
+    },
+    "dated unused facility40000": {
+      "pdfPage": 70,
+      "matchedText": "差引額40,00040,000",
+      "pattern": "差引額40,00040,000"
+    },
+    "cash flow planning policy": {
+      "pdfPage": 74,
+      "matchedText": "資金計画を作成・更新するとともに、手元流動性の維持",
+      "pattern": "資金計画を作成・更新.*?手元流動性の維持"
+    },
+    "June cash deposits and equivalent91503": {
+      "pdfPage": 74,
+      "matchedText": "現金及び預金勘定86,087百万円91,503百万円現金及び現金同等物86,08791,503",
+      "pattern": "現金及び預金勘定86,087百万円91,503百万円現金及び現金同等物86,08791,503"
+    },
+    "next-year lease principal44": {
+      "pdfPage": 90,
+      "matchedText": "1年以内に返済予定のリース債務4244",
+      "pattern": "1年以内に返済予定のリース債務4244"
+    },
+    "long lease103": {
+      "pdfPage": 90,
+      "matchedText": "リース債務(1年以内に返済予定のものを除く。)135103",
+      "pattern": "リース債務\\(1年以内に返済予定のものを除く。\\)135103"
+    },
+    "lease total147": {
+      "pdfPage": 90,
+      "matchedText": "合計178147",
+      "pattern": "合計178147"
+    }
+  },
+  "checks": [
+    "official annual original hash",
+    "fresh official annual Jina full body",
+    "manufacturing and R&D funding needs",
+    "work in process funding demand",
+    "two-bank facility policy",
+    "dated facility total40000",
+    "dated draw row is dash not invented current cash",
+    "dated unused facility40000",
+    "cash flow planning policy",
+    "June cash deposits and equivalent91503",
+    "next-year lease principal44",
+    "long lease103",
+    "lease total147",
+    "Jina funding policy positive match",
+    "prior financial JSON preserved tasks/results/p14-lasertec-normalization.json",
+    "prior financial JSON preserved tasks/results/p14-lasertec-equity-events.json",
+    "prior financial JSON preserved tasks/results/p14-lasertec-awards.json",
+    "full same-path annual funding envelope",
+    "selected80b research budget covers conditional envelope",
+    "year1 original total allocation",
+    "year1 FCFF not reduced twice",
+    "year2 original total allocation",
+    "year2 FCFF not reduced twice",
+    "year3 original total allocation",
+    "year3 FCFF not reduced twice",
+    "year4 original total allocation",
+    "year4 FCFF not reduced twice",
+    "year5 original total allocation",
+    "year5 FCFF not reduced twice",
+    "year6 original total allocation",
+    "year6 FCFF not reduced twice",
+    "year7 original total allocation",
+    "year7 FCFF not reduced twice",
+    "year8 original total allocation",
+    "year8 FCFF not reduced twice",
+    "year9 original total allocation",
+    "year9 FCFF not reduced twice",
+    "year10 original total allocation",
+    "year10 FCFF not reduced twice",
+    "terminal cash and other investment included",
+    "terminal cash flow identity unchanged",
+    "initial reserve once and negative partial bridge retained",
+    "gross claims envelope is not net capital bridge",
+    "decline30 fixed-cost EBIT34408",
+    "stress cash retention removed once",
+    "positive cash does not mean target restored",
+    "credit cash and debt paired without equity gain",
+    "unknown current availability not assumed",
+    "preserved tasks/results/p14-besi-conditional-dcf.json",
+    "preserved tasks/results/p14-cdns-conditional-dcf.json",
+    "preserved tasks/results/p14-priority-conditional-dcf.json",
+    "preserved tasks/results/p14-expanded-conditional-dcf.json",
+    "preserved tasks/results/p14-supplier-conditional-dcf.json",
+    "preserved tasks/results/p14-manufacturing-cash.json",
+    "preserved tasks/results/p14-power-cash.json",
+    "preserved tasks/results/p14-project-cash.json",
+    "preserved tasks/results/p14-besi-tax-bridge.json",
+    "preserved tasks/results/p13-fiftieth-batch-besi.json",
+    "preserved tasks/results/p14-cdns-capital-cash.json",
+    "preserved tasks/results/p13-forty-fourth-batch-cdns.json",
+    "preserved tasks/results/p13-sixty-eighth-batch-cdns.json",
+    "preserved tasks/results/p14-cdns-lease-tax.json",
+    "preserved tasks/p14_cdns_conditional_dcf.py",
+    "preserved tasks/p14_besi_conditional_dcf.py",
+    "preserved tasks/results/p13-fifty-fifth-batch-disco.json",
+    "preserved tasks/results/p13-fifty-sixth-batch-guc.json",
+    "preserved tasks/results/p13-forty-ninth-batch-lasertec.json",
+    "preserved tasks/p14_priority_conditional_dcf.py",
+    "preserved tasks/results/p13-seventy-fifth-batch-asml.json",
+    "preserved tasks/results/p13-fifty-fourth-batch-tsmc.json",
+    "preserved tasks/results/p13-fifty-first-batch-avgo.json",
+    "preserved tasks/results/p13-forty-fifth-batch-snps.json",
+    "preserved tasks/p14_expanded_conditional_dcf.py",
+    "preserved tasks/p14_supplier_conditional_dcf.py",
+    "preserved tasks/p14_manufacturing_cash.py",
+    "AGENTS unchanged"
+  ],
+  "checksPassed": 76,
+  "datedCredit": {
+    "date": "2026-06-30",
+    "banks": 2,
+    "total": 40000,
+    "drawnReported": null,
+    "drawnCell": "dash",
+    "unusedReported": 40000,
+    "currentAvailability": null,
+    "currentCovenantsVerified": false,
+    "currentMaturityVerified": false,
+    "unusedCreditAddedToEquity": false
+  },
+  "envelope": {
+    "annualFundingEnvelope": "222468.34241129214",
+    "quarterFundingEnvelope": "55617.0856028230350",
+    "extraAdvanceGap": "21120",
+    "datedLeasePrincipal": "44",
+    "combinedFundingEnvelope": "76781.0856028230350",
+    "firstYearRevenue": "275000.0",
+    "firstYearNOPAT": 81835.59999999999,
+    "firstYearNetInvestment": 29303.94241129213,
+    "firstYearFCFF": 52531.657588707865,
+    "selectedInitialReserve": "80000",
+    "actualMinimumCash": null,
+    "actualNoncashAwardExpense": null,
+    "recurringCompensationRetainedAsEconomicCashSettlementBudget": true,
+    "actualCashSpendClaimed": false,
+    "reportedProvisionAddbacksUsedAsSbc": false
+  },
+  "allocation": {
+    "years": [
+      {
+        "revenueBefore": "250000",
+        "revenue": "275000.0",
+        "totalNetInvestment": "29303.94241129213",
+        "selectedWorkingCapitalIncrease": "14116.10300019524047118033712",
+        "retainedOperatingCashIncrease": "8000.0",
+        "otherNetInvestment": "7187.83941109688952881966288",
+        "year": 1,
+        "nopat": 81835.59999999999,
+        "fcff": 52531.657588707865
+      },
+      {
+        "revenueBefore": "275000.0",
+        "revenue": "302500.00",
+        "totalNetInvestment": "32234.33665242134",
+        "selectedWorkingCapitalIncrease": "15527.71330021476451829837083",
+        "retainedOperatingCashIncrease": "8800.00",
+        "otherNetInvestment": "7906.62335220657548170162917",
+        "year": 2,
+        "nopat": 90019.15999999999,
+        "fcff": 57784.82334757865
+      },
+      {
+        "revenueBefore": "302500.00",
+        "revenue": "332750.000",
+        "totalNetInvestment": "35457.77031766348",
+        "selectedWorkingCapitalIncrease": "17080.48463023624097012820791",
+        "retainedOperatingCashIncrease": "9680.000",
+        "otherNetInvestment": "8697.28568742723902987179209",
+        "year": 3,
+        "nopat": 99021.076,
+        "fcff": 63563.30568233652
+      },
+      {
+        "revenueBefore": "332750.000",
+        "revenue": "366025.0000",
+        "totalNetInvestment": "39003.54734942983",
+        "selectedWorkingCapitalIncrease": "18788.53309325986506714102870",
+        "retainedOperatingCashIncrease": "10648.0000",
+        "otherNetInvestment": "9567.01425616996493285897130",
+        "year": 4,
+        "nopat": 108923.18360000002,
+        "fcff": 69919.63625057018
+      },
+      {
+        "revenueBefore": "366025.0000",
+        "revenue": "402627.50000",
+        "totalNetInvestment": "42903.902084372814",
+        "selectedWorkingCapitalIncrease": "20667.38640258585157385513157",
+        "retainedOperatingCashIncrease": "11712.80000",
+        "otherNetInvestment": "10523.71568178696242614486843",
+        "year": 5,
+        "nopat": 119815.50196000002,
+        "fcff": 76911.5998756272
+      },
+      {
+        "revenueBefore": "402627.50000",
+        "revenue": "437253.4650000000040262750000",
+        "totalNetInvestment": "45534.691353091854",
+        "selectedWorkingCapitalIncrease": "19551.34753684621786227945875",
+        "retainedOperatingCashIncrease": "11080.308800000001288408",
+        "otherNetInvestment": "14903.03501624563484931254125",
+        "year": 6,
+        "nopat": 130119.63512856004,
+        "fcff": 84584.94377546819
+      },
+      {
+        "revenueBefore": "437253.4650000000040262750000",
+        "revenue": "468735.7144800000086887014500",
+        "totalNetInvestment": "47319.51749249384",
+        "selectedWorkingCapitalIncrease": "17776.26705350092460150336489",
+        "retainedOperatingCashIncrease": "10074.319833600001491976464",
+        "otherNetInvestment": "19468.93060539291390652017111",
+        "year": 7,
+        "nopat": 139488.24885781636,
+        "fcff": 92168.73136532251
+      },
+      {
+        "revenueBefore": "468735.7144800000086887014500",
+        "revenue": "495922.3859198400091926461341",
+        "totalNetInvestment": "47891.13069164796",
+        "selectedWorkingCapitalIncrease": "15350.79417108990756701897771",
+        "retainedOperatingCashIncrease": "8699.734860748800161262298912",
+        "otherNetInvestment": "23840.60165980925227171872338",
+        "year": 8,
+        "nopat": 147578.56729156972,
+        "fcff": 99687.43659992176
+      },
+      {
+        "revenueBefore": "495922.3859198400091926461341",
+        "revenue": "517742.9709003129695971225640",
+        "totalNetInvestment": "46682.80062496638",
+        "selectedWorkingCapitalIncrease": "12320.86500435478236310116294",
+        "retainedOperatingCashIncrease": "6982.587193751347329432457568",
+        "otherNetInvestment": "27379.34842686025030746637949",
+        "year": 9,
+        "nopat": 154072.02425239878,
+        "fcff": 107389.2236274324
+      },
+      {
+        "revenueBefore": "517742.9709003129695971225640",
+        "revenue": "533275.2600273223586850362409",
+        "totalNetInvestment": "42619.275025111354",
+        "selectedWorkingCapitalIncrease": "8770.215725827085991189282335",
+        "retainedOperatingCashIncrease": "4970.332520643004508132376608",
+        "otherNetInvestment": "28878.72677864126350067834105",
+        "year": 10,
+        "nopat": 158694.18497997077,
+        "fcff": 116074.90995485941
+      }
+    ],
+    "terminal": {
+      "revenueBefore": "533275.2600273223586850362409",
+      "revenue": "549273.5178281420294455873281",
+      "totalNetInvestment": "43897.85327586469",
+      "selectedWorkingCapitalIncrease": "9033.322197601898570924960802",
+      "retainedOperatingCashIncrease": "5119.442496262294643376347904",
+      "otherNetInvestment": "29745.08858200049678569869130"
+    },
+    "cashIntensity": "0.32",
+    "workingCapitalIntensity": "0.5646441200078096188472134846",
+    "originalFcffAndOperatingValueUnchanged": true,
+    "firstYearGrossOtherInvestment": "12764.55806957791866303664012",
+    "reserveGrowthIsSpentCash": false
+  },
+  "capital": {
+    "previousPartialBridge": "72878.780031",
+    "initialReserve": "80000",
+    "afterReserve": "-7121.219969",
+    "unchangedOperatingValue": "1129116.012798435",
+    "numeratorBeforeAwardAndOtherU": "1121994.792829435",
+    "grossDatedAssetsAndClaimsBeforeLease": "73025.780031",
+    "grossDatedEnvelopeLessReserve": "-6974.219969",
+    "datedOrdinaryShares": 89706615,
+    "shareDate": "2026-08-31",
+    "oldUIdentity": "U_previous_remaining = 80000 + U_other",
+    "awardNetAdjustment": null,
+    "otherCapitalAdjustment": null,
+    "actualCurrentCash": null,
+    "actualCurrentShares": null,
+    "actualCurrentPerShare": null,
+    "negativeBridgeMeansCurrentBankDeficit": false
+  },
+  "stress": {
+    "revenue": "192500.000",
+    "fixedCOGS": "123750.000",
+    "fixedSGA": "34342.0",
+    "ebit": "34408.000",
+    "taxBudget": "10322.40000",
+    "nopat": "24085.60000",
+    "originalTotalNetInvestment": "29303.94241129213",
+    "baselineRetainedCashIncreaseRemoved": "8000.0",
+    "investmentExcludingCashRetention": "21303.94241129213",
+    "fcffWithOriginalRetention": "-5218.34241129213",
+    "extraAdvanceGap": "21120",
+    "financingPrincipal": "44",
+    "fundingCashChange": "-18382.34241129213",
+    "startingCashReserve": "80000",
+    "endingCashReserve": "61617.65758870787",
+    "shortfallToUnchangedReserveTarget": "18382.34241129213",
+    "negativeCash": false,
+    "actualSolvencyVerified": false
+  },
+  "creditDrawingIllustration": {
+    "cashAfter": "101503",
+    "debtAfter": "10147",
+    "unusedAfter": "30000",
+    "netAssetsUnchanged": "91356"
+  },
+  "originalInputHashes": {
+    "tasks/results/p14-lasertec-normalization.json": "8d573ec5fc7be0013a904aa001e42af7a70eb9905e98535101bdb0a0cc0f52bd",
+    "tasks/results/p14-lasertec-equity-events.json": "e8249a7ffde8e3e57d25124625dbc360bdfec57a9dc5c85c177759616aa89cef",
+    "tasks/results/p14-lasertec-awards.json": "43ba852d9d7d36d74552fa78ba1f21ca4261f1d90afbe9378b1dcbab53c6c9dc"
+  },
+  "currentFairValue": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limits": [
+    "Three-month interruption plus additional advance gap is a research stress, not a company cash-minimum policy or probability.",
+    "Revenue-minus-FCFF envelope includes cash retention; it is deliberately not presented as observed spending or a precise current funding need.",
+    "Initial required cash is a capital reserve; future increments are allocated inside the original total net investment.",
+    "No release of WIP/receivables or required cash is assumed on revenue decline; positive ending cash does not restore the reserve target.",
+    "Lease principal is a liquidity use and a matching reduction in debt, not another valuation deduction beyond the147 debt already counted.",
+    "Current capital, award claims, cash taxes, grant settlement and revenue/acceptance dates remain unmatched."
+  ]
+}

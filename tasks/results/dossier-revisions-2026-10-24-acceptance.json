@@ -1,0 +1,434 @@
+{
+  "date": "2026-10-24",
+  "baseCommit": "5557db10337e373f511f21cbed4747268f0595a7",
+  "completionScope": "8份明确退回整改项、逐份v2复审、当前索引与哈希更新；不宣称产业缺项或阶段重新裁决完成",
+  "requirements": [
+    {
+      "id": "C07",
+      "review": "tasks/results/current-2026-10-24-C07.review.md",
+      "sha256": "88717f9ce313fceeeb2e8750e4bf0526cf4bfa636a3400b6506fd9d57e9a6df3",
+      "checks": [
+        {
+          "issue": "PSTG／P并用",
+          "resolution": "当前标识P，2026年3月调价时PSTG明确为历史代码；4月7日切换安排与8月26日财报身份交叉核对。",
+          "location": "代码沿革段、观察段与存储平台段",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "K2日期09-29／09-30",
+          "resolution": "机制改为英文正文2025-09-29，与历程和观察窗一致；另解释URL路径20250930，不假设另一修订版本或时区差异。",
+          "location": "机制及日期校正段",
+          "result": "整改项通过"
+        }
+      ],
+      "remainingIndustryEvidence": "同容量／耐久／固件客户接受、企业盘净价与到货；控制器SM8308/SM8388原文差异。"
+    },
+    {
+      "id": "C28",
+      "review": "tasks/results/current-2026-10-24-C28.review.md",
+      "sha256": "6762e9131061107ec28d72aed164ac443d1d0ab7ee75d4197a4815dcdcd9e2f6",
+      "checks": [
+        {
+          "issue": "Comet／ASM与VAT并列谁拿租",
+          "resolution": "将Comet、ASM移到独立二级标题“相邻环节观察”，直接候选表仅VAT；载体与准入文字保留。",
+          "location": "谁拿租、相邻环节观察、摘要与结论",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "网站仍可能赋予EUV暴露",
+          "resolution": "同步登记表候选栏与设备结构图；解析后的C28直接候选仅VAT，不靠备注掩盖名单混排。",
+          "location": "constraints/_register.md、map/04及网站聚合",
+          "result": "整改项通过"
+        }
+      ],
+      "remainingIndustryEvidence": "ASML物料对应零件号、原厂延误归因、替代供方资格和VAT光刻现金桥。"
+    },
+    {
+      "id": "C32",
+      "review": "tasks/results/current-2026-10-24-C32.review.md",
+      "sha256": "c336faf193a0ed209d805c97104b6af058ef423123301a5d9e0b76e15da679cc",
+      "checks": [
+        {
+          "issue": "合同与扩产被等同S3确认",
+          "resolution": "移除“集中验证期就是S3”的定义；摘要、字段、历程、观察窗和结论一致标明沿用历史假设、非本轮确认。",
+          "location": "阶段相关全部现行段落",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "阶段证据缺项未成为明确复审任务",
+          "resolution": "列独立共识、在位者／新进入者扩产覆盖、可比估值及反证；提交阶段证据重新审核候选，原S3与历史起点保留。",
+          "location": "历史与重新审核段、登记表备注",
+          "result": "整改项通过"
+        }
+      ],
+      "remainingIndustryEvidence": "同规格ASP、预付新收／抵扣／退款、合格扩产；Soitec实际CRA签约与11-18披露。"
+    },
+    {
+      "id": "C37",
+      "review": "tasks/results/current-2026-10-24-C37.review.md",
+      "sha256": "ab29b1e77f1baaa6778da89211580fcd34c6f2a9bad3e850f6cba45a5fa69976",
+      "checks": [
+        {
+          "issue": "阶段历程写S2确认而证据仅单一研报",
+          "resolution": "历程明确为历史假设；同一研报镜像只证明主题被讨论，不证明独立供需、估值重估或经济租。",
+          "location": "阶段历程与摘要",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "缺少下一次确认所需原件",
+          "resolution": "要求具名客户合格采购、同规格交期／净价及独立盈利预期重估证据；转载不增加独立样本，产品页仅证明规格。",
+          "location": "证据范围复审段、登记表备注",
+          "result": "整改项通过"
+        }
+      ],
+      "remainingIndustryEvidence": "高速组件合格产能、客户定点、同规格净价与现金，普通铜线及消费电子需剔除。"
+    },
+    {
+      "id": "C44",
+      "review": "tasks/results/current-2026-10-24-C44.review.md",
+      "sha256": "f7b27a4745bd85bc6c941bad6abdf18082985fe8ce32a09e2256458a3bc15aa1",
+      "checks": [
+        {
+          "issue": "Wolfspeed两份发行人文件误标独立",
+          "resolution": "10-K与业绩公告两处均改发行人一手、非独立；文件身份分别核对。",
+          "location": "Wolfspeed公司行",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "SEC渠道被当作独立产业验证",
+          "resolution": "增补SEC是披露渠道、同一发行人不同文件不增加独立产业证据数；原财务读数和继承期不改。",
+          "location": "来源独立性校正段",
+          "result": "整改项通过"
+        }
+      ],
+      "remainingIndustryEvidence": "按电压／材料／转换位置核客户量产、净价、收入及现金，不用宽禁带总产能。"
+    },
+    {
+      "id": "C46",
+      "review": "tasks/results/current-2026-10-24-C46.review.md",
+      "sha256": "3014d3ed92d4a80c64d1ed52f3d1e444358bb2313cad4d78ee9b8bdeb97fb5b6",
+      "checks": [
+        {
+          "issue": "结论要求另验台股直接投资渠道",
+          "resolution": "删除旧待办，正文与准入列统一台湾本地5274暂不交易；仅委托人新决定可更改。",
+          "location": "投资结论、谁拿租准入列",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "可能把ADR未核实误当有可投载体",
+          "resolution": "保留ADR未核实，不推定可投替身；研究业务质量与账户准入分开。",
+          "location": "投资结论、docs/MARKETS.md",
+          "result": "整改项通过"
+        }
+      ],
+      "remainingIndustryEvidence": "客户固件／安全版本认证、第二来源、同代净价与BMC现金贡献。"
+    },
+    {
+      "id": "C58",
+      "review": "tasks/results/current-2026-10-24-C58.review.md",
+      "sha256": "994181a17fe28c6471c8656acb3f085dc62edb57226e85a20c18e407a76f3b1e",
+      "checks": [
+        {
+          "issue": "观察段仍称原表待核",
+          "resolution": "观察段明确2026-10-24措辞校正，台湾本地2308.TW依原决定暂不交易。",
+          "location": "观察段",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "备注仍要求另核直接通道",
+          "resolution": "备注改台湾本地暂不交易、ADR未核实，与准入列一致；不混淆泰国主体。",
+          "location": "台达公司行",
+          "result": "整改项通过"
+        }
+      ],
+      "remainingIndustryEvidence": "具体配置认证证书、穿越/切换持续时间、批量接受、净价与现金。"
+    },
+    {
+      "id": "C61",
+      "review": "tasks/results/current-2026-10-24-C61.review.md",
+      "sha256": "1863f2547ac9dbf2411df5b2b9a347c76084d4cbcabee9c7ab8680f63504c1ce",
+      "checks": [
+        {
+          "issue": "本年／前年／上一年随阅读时间漂移",
+          "resolution": "2025-06-03原文为到2026年较上一年增产超过120%；基期据公告年还原为2024年，正文固定绝对年份。",
+          "location": "机制首段",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "计划与2026兑现混淆",
+          "resolution": "写明目标2026年、基期2024年、原公告与本次核验日期；实际兑现未知，Minnesota机组和Aiken发动机分开。",
+          "location": "机制日期口径段",
+          "result": "整改项通过"
+        }
+      ],
+      "remainingIndustryEvidence": "发动机与整机分段交期、排放／备用等级、逐单兑现和成本覆盖。"
+    }
+  ],
+  "offlineVerification": {
+    "status": "PASS",
+    "revised": [
+      "C07",
+      "C28",
+      "C32",
+      "C37",
+      "C44",
+      "C46",
+      "C58",
+      "C61"
+    ],
+    "reviewed_items_closed": 16,
+    "latest_hashes_match": 26,
+    "carried_forward_unchanged": 18,
+    "previous_reviews_unchanged": 26,
+    "unqualified_pass": 0,
+    "stage_codes_supply_advantage_and_admission_preserved": true,
+    "protected_files": 282,
+    "scope": "机械与版本验收；业务推理见逐份v2意见及定向原件记录"
+  },
+  "validation": {
+    "unitTests": 156,
+    "builtPageTests": 51,
+    "indexedPages": 230,
+    "htmlFiles": 231,
+    "gitDiffCheck": "PASS",
+    "web": {
+      "http": [
+        {
+          "route": "/c/C07/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/c/C28/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/c/C32/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/c/C37/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/c/C44/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/c/C46/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/c/C58/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/c/C61/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/reviews/2026-10-24-eight-dossier-revisions/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/progress/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/targets/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/ledger/",
+          "status": 200,
+          "matches_dist": true
+        },
+        {
+          "route": "/search/",
+          "status": 200,
+          "matches_dist": true
+        }
+      ],
+      "audits": [
+        {
+          "id": "C07",
+          "audit": "matched",
+          "original": "待补原审",
+          "overflow": false,
+          "text": "本次补审（2026-10-24）：有保留（整改项已通过；B级观察用途）；产业证据待补。适用当前文件版本。"
+        },
+        {
+          "id": "C28",
+          "audit": "matched",
+          "original": "待补原审",
+          "overflow": false,
+          "text": "本次补审（2026-10-24）：有保留（整改项已通过；B级观察用途）；产业证据待补。适用当前文件版本。"
+        },
+        {
+          "id": "C32",
+          "audit": "matched",
+          "original": "待补原审",
+          "overflow": false,
+          "text": "本次补审（2026-10-24）：有保留（整改项已通过；B级观察用途）；产业证据待补。适用当前文件版本。"
+        },
+        {
+          "id": "C37",
+          "audit": "matched",
+          "original": "待补原审",
+          "overflow": false,
+          "text": "本次补审（2026-10-24）：有保留（整改项已通过；B级观察用途）；产业证据待补。适用当前文件版本。"
+        },
+        {
+          "id": "C44",
+          "audit": "matched",
+          "original": "待补原审",
+          "overflow": false,
+          "text": "本次补审（2026-10-24）：有保留（整改项已通过；B级观察用途）；产业证据待补。适用当前文件版本。"
+        },
+        {
+          "id": "C46",
+          "audit": "matched",
+          "original": "待补原审",
+          "overflow": false,
+          "text": "本次补审（2026-10-24）：有保留（整改项已通过；B级观察用途）；产业证据待补。适用当前文件版本。"
+        },
+        {
+          "id": "C58",
+          "audit": "matched",
+          "original": "待补原审",
+          "overflow": false,
+          "text": "本次补审（2026-10-24）：有保留（整改项已通过；B级观察用途）；产业证据待补。适用当前文件版本。"
+        },
+        {
+          "id": "C61",
+          "audit": "matched",
+          "original": "待补原审",
+          "overflow": false,
+          "text": "本次补审（2026-10-24）：有保留（整改项已通过；B级观察用途）；产业证据待补。适用当前文件版本。"
+        }
+      ],
+      "layouts": [
+        {
+          "id": "C28",
+          "width": 1280,
+          "height": 900,
+          "theme": "light",
+          "overflow": false,
+          "direct_candidate_only_vat": true
+        },
+        {
+          "id": "C28",
+          "width": 390,
+          "height": 844,
+          "theme": "dark",
+          "overflow": false,
+          "direct_candidate_only_vat": true
+        },
+        {
+          "id": "C32",
+          "width": 390,
+          "height": 844,
+          "theme": "light",
+          "overflow": false
+        },
+        {
+          "id": "C61",
+          "width": 1280,
+          "height": 900,
+          "theme": "dark",
+          "overflow": false
+        }
+      ],
+      "target_counts": {
+        "total": 290,
+        "visible": 138
+      },
+      "search": {
+        "query": "八份",
+        "results": [
+          {
+            "title": "八份退回档案整改与复审：版本、证据边界和遗留缺项",
+            "url": "/reviews/2026-10-24-eight-dossier-revisions/"
+          },
+          {
+            "title": "本周研究状态",
+            "url": "/signals/_weekly-status/"
+          },
+          {
+            "title": "候选评估与复盘",
+            "url": "/reviews/"
+          },
+          {
+            "title": "BESI：套保损益、现金与资本桥",
+            "url": "/reviews/2026-10-19-besi-hedge-cash-capital/"
+          },
+          {
+            "title": "DISCO：现金储备与建设付款配对",
+            "url": "/reviews/2026-10-19-disco-liquidity-budget/"
+          },
+          {
+            "title": "Lasertec：必要现金与授信预算",
+            "url": "/reviews/2026-10-19-lasertec-liquidity-budget/"
+          },
+          {
+            "title": "BESI：租赁投入与必要现金预算",
+            "url": "/reviews/2026-10-19-besi-lease-liquidity-budget/"
+          },
+          {
+            "title": "Cadence：现金储备与并购资金边界",
+            "url": "/reviews/2026-10-19-cdns-liquidity-budget/"
+          },
+          {
+            "title": "创意：现金储备与承诺付款",
+            "url": "/reviews/2026-10-19-guc-liquidity-budget/"
+          },
+          {
+            "title": "2026-10-09 周扫描 B：C42–C81",
+            "url": "/signals/2026-10-09-scan-b/"
+          },
+          {
+            "title": "从建账，到持续复盘。",
+            "url": "/progress/"
+          }
+        ],
+        "native_search_results": true
+      }
+    }
+  },
+  "protection": {
+    "modifiedTrackedFiles": [
+      "constraints/C07-nand-essd.md",
+      "constraints/C28-euv-supply-chain-parts.md",
+      "constraints/C32-silicon-photonics-tfln.md",
+      "constraints/C37-connectors-copper-cable.md",
+      "constraints/C44-power-semis.md",
+      "constraints/C46-bmc.md",
+      "constraints/C58-ups-bbu.md",
+      "constraints/C61-diesel-generators.md",
+      "constraints/_register.md",
+      "constraints/_status.md",
+      "docs/NEXT-PHASE.md",
+      "docs/PHASE.md",
+      "docs/PROJECT-OVERVIEW.md",
+      "handoff.md",
+      "map/04-半导体设备与材料.md",
+      "site/tests/audit-index.test.mjs",
+      "tasks/review-index.md"
+    ],
+    "historicalReviewsAndSnapshotUnchanged": true,
+    "other18DossiersUnchanged": true,
+    "noStageCodeOrGradeUpgrade": true,
+    "AGENTS_sha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+    "sourceCodesUnchangedExceptAuditSnapshotTest": true
+  }
+}

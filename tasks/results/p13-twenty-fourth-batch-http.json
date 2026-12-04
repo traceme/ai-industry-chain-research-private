@@ -1,0 +1,110 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "886341dc53df5ff64dc04abfcd13356a1c092a2c5eff956a0627eea32705bf24"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "8dc668fab35548b7b2ee4d148ac8cbcc5ff8efb3efe2febd9f8e5cea24d62dae"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十四批更新",
+      "termFound": true,
+      "sha256": "6594962f08cc51d6a377e94d909ff01de9a71661ad900142f180ac5192d9d7e7"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "d535912aebddbe4ca04f32b5a60df7099549b4d6a98f49c617fa83cc39171b15"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "cc0b960bc6959ef12f4487a884577fae8cb9e61a90f3df4e8e8b99c80c4edff2"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计144行",
+      "termFound": true,
+      "sha256": "77f0960f157dacc5fc1de3f2faab7a2e32f79b7cfd2cd764dbe5f8e9817c9997"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Urenco三期现金与实现价格边界",
+      "termFound": true,
+      "sha256": "9706bb642686d9aa9425b6cd2f12e3a0fea519adfc1ddbb36fbd1e50df324dcc"
+    },
+    {
+      "route": "/c/C53/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "Centrus浓缩服务量价与合同现金分开",
+      "termFound": true,
+      "sha256": "c41decc1265b3a59243aed1c9c7502c6b608d650d350426b1e9cd40414313994"
+    },
+    {
+      "route": "/c/C57/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "液冷预测分母与实际收入核对",
+      "termFound": true,
+      "sha256": "ae8e465cfaca4ad98a5a500c76212550855bae32ab369cfd17790a92d2b35bfd"
+    },
+    {
+      "route": "/c/C58/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "UPS、BBU与机柜缓冲的产品边界",
+      "termFound": true,
+      "sha256": "8931c9e47fafe8b62a2902419db09d5738a7fb230a23f22a8243285dd6bba3f9"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C48",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

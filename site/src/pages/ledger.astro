@@ -1,0 +1,97 @@
+---
+import Base from '../layouts/Base.astro';
+import { loadKnowledgeBase } from '../lib/load';
+import { ATTRIBUTES, SUPPLY_STATES, ADVANTAGE_STATES, attributeSymbol, STAGES, STAGE_NAMES, typeGroup, typeSymbol } from '../lib/kb';
+const kb = loadKnowledgeBase();
+const segments = [...new Map(kb.entries.map((e) => [e.segmentId, e.segment])).entries()];
+const columns = [ ['id','ID'], ['name','卡点'], ['segment','环节'], ['type','类型'], ['attribute','对象属性'], ['supply','供需状态'], ['advantage','优势状态'], ['access','准入'], ['grade','级别'], ['hypothesis','登记假设'], ['stage','档案阶段'], ['durability','持久性'], ['holders','高纯度载体'], ['relief','距缓解（季度）'], ['review','审核'] ];
+---
+<Base title="约束台账" active="/ledger/" wide>
+  <div class="page-heading"><p class="kicker">研究台账 / 全部候选</p><h1>卡点台账</h1><p class="lead">登记假设与档案判断并列，保留每一次核验后的差异。</p></div>
+  <section class="kpi-bar" aria-label="台账概况"><div><strong>{kb.entries.length}</strong><span>登记卡点</span></div><div><strong>{kb.constraints.length}</strong><span>已建档</span></div><div class="stage-counts"><span class="kpi-label">阶段分布<br />含登记假设 {kb.hypothesisCount} 个</span><div>{STAGES.map((stage) => <span class="stage-count" data-stage={stage}>{stage} <b>{kb.entries.filter((e) => e.stage === stage).length}</b></span>)}</div></div></section>
+  <form id="filters" class="filters" role="search" aria-label="筛选台账">
+    <label class="search-filter">名称 / 公司<input name="query" type="search" placeholder="例如：CoWoS、ASML、台积电" autocomplete="off" /></label>
+    <label>档案阶段<select name="stage"><option value="">全部阶段</option>{STAGES.map((s) => <option value={s}>{s} {STAGE_NAMES[s]}</option>)}<option value="未填">未填（未建档）</option></select></label>
+    <label>级别<select name="grade"><option value="">全部级别</option>{['A','B','C','D'].map((g) => <option value={g}>{g} 级</option>)}</select></label>
+    <label>类型<select name="type"><option value="">全部类型</option>{['技术垄断','产能短缺','其他'].map((t) => <option value={t}>{t}</option>)}</select></label>
+    {[{ key: 'attribute', label: '对象属性', values: ATTRIBUTES }, { key: 'supply', label: '供需状态', values: SUPPLY_STATES }, { key: 'advantage', label: '优势状态', values: ADVANTAGE_STATES }].map(({ key, label, values }) => <label>{label}<select name={key}><option value="">全部</option>{[...values, '未填'].map((v) => <option value={v}>{v}</option>)}</select></label>)}
+    <label>环节<select name="segment"><option value="">全部环节</option>{segments.map(([id, name]) => <option value={id}>{name}</option>)}</select></label>
+    <label class="checkbox"><input type="checkbox" name="purity" />仅看有高纯度载体</label>
+    <button type="reset" class="text-button">重置</button>
+  </form>
+  <div class="table-caption"><p id="result-count" role="status" aria-live="polite">显示 {kb.entries.length} / {kb.entries.length} 条</p><span>点击列名排序 · 高纯度取暴露纯度首个评级 · 阶段筛选仅用档案阶段</span></div>
+  <div class="table-scroll ledger-scroll" tabindex="0" role="region" aria-label="全部卡点台账">
+    <table class="ledger" id="ledger">
+      <thead><tr>{columns.map(([key, label]) => <th scope="col" aria-sort={key === 'id' ? 'ascending' : 'none'}><button type="button" data-sort={key}>{label}<span aria-hidden="true"> ↕</span></button></th>)}</tr></thead>
+      <tbody>{kb.entries.map((entry) => {
+        const c = entry.dossier;
+        const holders = c?.highPurity.map((r) => `${r.company} (${r.ticker})`).join('；') ?? '';
+        const access = c?.rent.filter((r) => r.access !== '未填').map((r) => `${r.company}：${r.access}`).join('；') || '未填';
+        const accessPending = Boolean(c?.rent.some((r) => r.accessPending));
+        return <tr data-id={entry.id} data-name={entry.name} data-segment={entry.segmentId} data-type={typeGroup(entry.type)} data-grade={entry.grade}
+          data-attribute={entry.attribute} data-supply={entry.supply} data-advantage={entry.advantage} data-access={access}
+          data-hypothesis={entry.hypothesis} data-stage={c?.stage ?? '未填'} data-durability={c?.durability ?? ''} data-holders={holders}
+          data-relief={c?.reliefQuarters?.[0] ?? ''} data-review={c?.review?.verdict ?? ''} data-purity={Boolean(c?.highPurity.length)}
+          data-search={`${entry.id} ${entry.name} ${entry.holders} ${c?.rent.map((r) => `${r.company} ${r.ticker}`).join(' ') ?? ''}`.toLowerCase()}>
+          <td><a class="mono" href={`/c/${entry.id}/`}>{entry.id}</a></td>
+          <th scope="row"><a href={`/c/${entry.id}/`}>{entry.name}</a>{!c && <small>尚未建档</small>}</th>
+          <td><a href={entry.map ? `/map/${entry.map.slug}/` : undefined}>{entry.segment.replace(/（.*$/, '') || '未填'}</a></td>
+          <td title={entry.type}>{typeSymbol(entry.type)} {typeGroup(entry.type)}</td>
+          <td title={c?.attributeText}>{attributeSymbol(entry.attribute, entry.type)} {entry.attribute}</td>
+          <td>{entry.supply}</td><td>{entry.advantage}</td>
+          <td class="access-cell" title={access}>{accessPending && <span class="pill access-pending">准入待确认</span>}{access === '未填' ? '未填' : <details><summary>载体与准入</summary>{access}</details>}</td>
+          <td><span class="grade">{entry.grade}</span></td><td>{entry.hypothesis || '未填'}</td>
+          <td>{c ? <span class="pill" data-stage={c.stage}>{c.stage}</span> : '未填'}</td>
+          <td>{c?.durability == null ? '未填' : `${c.durability}/5`}</td>
+          <td class="holders">{holders || '未填'}</td>
+          <td title={c?.relief || '未填'}>{c?.reliefQuarters ? `${c.reliefQuarters[0]}—${c.reliefQuarters[1]}` : '未填'}</td>
+          <td class="review-cell">{c?.review ? <a href={`/c/${entry.id}/#review`}>{c.review.verdict}</a> : '未填'}</td>
+        </tr>;
+      })}</tbody>
+    </table>
+  </div>
+  <p id="empty-state" class="empty-state" hidden>没有符合条件的卡点。请调整筛选条件。</p>
+  <noscript><p class="notice">当前展示完整台账；启用 JavaScript 后可筛选与排序。</p></noscript>
+  <script is:inline>
+    (() => {
+      const form = document.getElementById('filters');
+      const body = document.querySelector('#ledger tbody');
+      const rows = Array.from(body.rows);
+      const count = document.getElementById('result-count');
+      const collator = new Intl.Collator('zh-CN', { numeric: true });
+      let sortKey = 'id', direction = 1;
+      function filter() {
+        const values = new FormData(form), query = String(values.get('query') || '').trim().toLowerCase();
+        let visible = 0;
+        rows.forEach((row) => {
+          const matches = ['stage', 'grade', 'type', 'segment', 'attribute', 'supply', 'advantage'].every((key) => !values.get(key) || row.dataset[key] === values.get(key))
+            && (!values.has('purity') || row.dataset.purity === 'true') && (!query || row.dataset.search.includes(query));
+          row.hidden = !matches;
+          if (matches) visible++;
+        });
+        count.textContent = `显示 ${visible} / ${rows.length} 条`;
+        document.getElementById('empty-state').hidden = visible !== 0;
+      }
+      form.addEventListener('submit', (event) => event.preventDefault());
+      form.addEventListener('input', filter);
+      form.addEventListener('change', filter);
+      form.addEventListener('reset', () => setTimeout(filter, 0));
+      document.querySelectorAll('[data-sort]').forEach((button) => button.addEventListener('click', () => {
+        const key = button.dataset.sort;
+        direction = sortKey === key ? -direction : 1;
+        sortKey = key;
+        const numeric = ['durability', 'relief'].includes(key);
+        rows.sort((a, b) => {
+          const av = a.dataset[key] || '', bv = b.dataset[key] || '';
+          // Missing values always sort last, including descending numeric sorts.
+          if (!av || av === '未填') return (!bv || bv === '未填') ? collator.compare(a.dataset.id, b.dataset.id) : 1;
+          if (!bv || bv === '未填') return -1;
+          return direction * (numeric ? Number(av) - Number(bv) : collator.compare(av, bv)) || collator.compare(a.dataset.id, b.dataset.id);
+        });
+        body.append(...rows);
+        document.querySelectorAll('#ledger thead th').forEach((th) => th.setAttribute('aria-sort', 'none'));
+        button.closest('th').setAttribute('aria-sort', direction === 1 ? 'ascending' : 'descending');
+      }));
+    })();
+  </script>
+</Base>

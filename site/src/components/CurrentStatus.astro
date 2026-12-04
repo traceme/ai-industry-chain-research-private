@@ -1,0 +1,30 @@
+---
+import type { KnowledgeBase } from '../lib/kb';
+interface Props { status: KnowledgeBase['currentStatus'] }
+const { status } = Astro.props;
+---
+<section class="current-status" aria-label="本周研究状态" data-current-status data-status-date={status.updated}>
+  <header><div><p class="kicker">研究更新</p><h2>本周，证据改变了什么？</h2></div><a href="/signals/_weekly-status/">本轮复核 {status.updated} · 查看范围 →</a></header>
+  <div class="status-columns">{status.groups.map((group) => <section data-status-group={group.title}>
+    <h3>{group.title}</h3><div class="status-copy" set:html={group.html} />
+  </section>)}</div>
+  <footer><a href="/signals/_focus-cards/">九项重点证据卡 →</a><a href="/framework/">产业研究框架 →</a><a href="/signals/_weekly-status/#下一节点">下一项验证 →</a></footer>
+</section>
+<style>
+  .current-status { border: 1px solid var(--rule); border-radius: var(--radius); background: var(--bg-card); margin: 20px 0 28px; padding: 22px; min-width: 0; }
+  header { display: flex; justify-content: space-between; align-items: end; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+  header h2 { margin: 3px 0 0; font-size: 23px; }
+  header p { margin: 0; }
+  header a, footer { font-size: 12px; }
+  .status-columns { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
+  .status-columns > section { min-width: 0; border-top: 2px solid var(--rule); padding-top: 12px; }
+  .status-columns > section:first-child { border-color: var(--accent); }
+  .status-columns > section:last-child { border-color: var(--s3-ink); }
+  h3 { font-size: 15px; margin: 0 0 8px; }
+  .status-copy { font-size: 13px; line-height: 1.8; overflow-wrap: anywhere; }
+  .status-copy :global(ul) { padding-left: 1.25em; margin: 0; }
+  .status-copy :global(li + li) { margin-top: 8px; }
+  footer { display: flex; gap: 10px 24px; flex-wrap: wrap; margin-top: 18px; padding-top: 14px; border-top: 1px solid var(--rule); }
+  @media (max-width: 900px) { .status-columns { grid-template-columns: minmax(0, 1fr); gap: 16px; } }
+  @media (max-width: 480px) { .current-status { padding: 16px; } header h2 { font-size: 20px; } }
+</style>

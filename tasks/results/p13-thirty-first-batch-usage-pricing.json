@@ -1,0 +1,918 @@
+{
+  "asOf": "2026-10-16",
+  "scope": [
+    "D02-1",
+    "D02-2",
+    "D02-10",
+    "D02-11",
+    "D02-12",
+    "D02-13",
+    "D02-14",
+    "D02-15"
+  ],
+  "updates": {
+    "D02-1": {
+      "reading": "【平台用量】截至10-14滚动7天固定三模型37.4/7.07/5.65T，合计50.12T，篮子份额74.62/14.11/11.27%。距旧截止日6天，不称周环比；输入输出/缓存/付费拆分仍缺。 来源：https://openrouter.ai/rankings；详见资金质量账本第三十一批。",
+      "date": "数据截至2026-10-14；访问10-16",
+      "status": "部分读数",
+      "review": "补第二快照、UTC滚动窗口和私有请求排除边界；付费需求未证实"
+    },
+    "D02-2": {
+      "reading": "【报价】固定relace=0.0064/0.80/0.01、openai=0.10/0.50/0.01、anthropic=4/20/0.20美元/百万输入/输出/缓存读；Relace缓存高于输入未解释，Luna272000阈值另档0.20/0.75/0.02；生效日/实付未核。 来源：https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints；详见资金质量账本第三十一批。",
+      "date": "2026-10-16快照；生效日未知",
+      "status": "部分读数",
+      "review": "按API精确tag及浏览器Standard核对，避免最低价/档位错配；价差不是同质量成本结论"
+    },
+    "D02-10": {
+      "reading": "【报价】Sonnet4.6 Claude API/global标准输入3美元/百万Token；us地域各Token类别乘1.1，Batch输入1.50；平台/服务档分开。生效日、实付折扣及可比连续序列缺。 来源：https://platform.claude.com/docs/en/about-claude/pricing；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "补固定地域与等级，不能套第三方地域定价"
+    },
+    "D02-11": {
+      "reading": "【报价】Google Cloud原Vertex入口标准表Gemini2.5Flash文本输出2.50美元/百万Token，含回答和推理；≤200K/>200K输入两列相同，Priority/Flex分表。实际输出拆分和账单未取。 来源：https://cloud.google.com/vertex-ai/generative-ai/pricing；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "原表及浏览器确认思考计费，不混独立Gemini API/批量报价"
+    },
+    "D02-12": {
+      "reading": "【报价】Sonnet4.6 global缓存读0.30、5分钟写3.75、1小时写6美元/百万Token；命中刷新无额外刷新费但读仍计费，最低前缀1024。文档允许与Batch/地域叠加；实际命中/账单缺。 来源：https://platform.claude.com/docs/en/build-with-claude/prompt-caching；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "补TTL、前缀门槛及折扣条件，不把规则当实际节省"
+    },
+    "D02-13": {
+      "reading": "【规则】Fireworks批量较Serverless优惠50%，缓存命中额外优惠默认50%但随模型；条件满足才为基础价0.25倍。同页过期窗口12/24/48/72h与24h描述冲突；完成行仍计费，固定模型实付缺。 来源：https://docs.fireworks.ai/guides/batch-inference；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "补缓存叠加并保留窗口冲突，不当在线同规格降价"
+    },
+    "D02-14": {
+      "reading": "【规则】Bedrock MU按小时/模型/单元/承诺期计费，1或6月内不能删除，收费至删除；by Tokens取消续期仍付全期费，无论是否推理。当前同模型/地区保留容量单价与空闲实绩缺。 来源：https://docs.aws.amazon.com/bedrock/latest/userguide/prov-throughput.html；详见资金质量账本第三十一批。",
+      "date": "2026-10-16访问；生效日未知",
+      "status": "部分读数",
+      "review": "补容量产品与空闲计费边界，历史示例不当当前报价"
+    },
+    "D02-15": {
+      "reading": "【平台样本】同D02-1固定三模型合计50.12T（截至10-14滚动7天），仅prompt+completion总量；free变体单列、私有请求排除。输入/输出/缓存/批量/付费拆分仍未取，由未取改部分；不外推全市场。 来源：https://openrouter.ai/rankings；详见资金质量账本第三十一批。",
+      "date": "数据截至2026-10-14；访问10-16",
+      "status": "部分读数",
+      "review": "取得固定篮子合计与统计边界；核心付费拆分仍缺，不重复计独立证据"
+    }
+  },
+  "sources": [
+    {
+      "key": "rankings",
+      "url": "https://openrouter.ai/rankings",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-rankings.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2a7c7a36962aacc2c2c48d992927b3a09451dfff43ca9ab13fdbb8e9c9790aae",
+      "bytes": 23179,
+      "publicationDate": null,
+      "reportPeriod": "滚动七天截至2026-10-14",
+      "claimNature": "平台用量自述",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "deepseek-api",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-deepseek-api.json",
+      "accessDate": "2026-10-16",
+      "backend": "documented public OpenRouter GET, no credential",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 37203,
+      "sha256": "1721bc8336a20ee601b9491aa530381ba521aa91debb8302dfcad07b2b9fcfd8",
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "luna-api",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6-luna/endpoints",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-luna-api.json",
+      "accessDate": "2026-10-16",
+      "backend": "documented public OpenRouter GET, no credential",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 9283,
+      "sha256": "96cb9c0ec997beb62f68a2b4ad0b6eca062cc5a83f0cbcac9735c87e49ed67e6",
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "opus-api",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-opus-api.json",
+      "accessDate": "2026-10-16",
+      "backend": "documented public OpenRouter GET, no credential",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 13258,
+      "sha256": "e1919cfdb4698b8c4a25473674befad923dca7751f4f2e1e85aa657d47cb9f3e",
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "claude-price",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-claude-price.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9a8d42cc937831352610971fa9ae542d22046a41ded883cc85ae9806ebea7942",
+      "bytes": 33458,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "claude-cache",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-claude-cache.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "8c6b167e9362ec89df343f863ec96ed2dc8f4c283ece66b61be6d2ae6b661338",
+      "bytes": 38011,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "vertex-price",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-vertex-price.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "aecf85af3688f63f9216228ff50a84c936dcc51e0bc47adf011bfe5e72ab4306",
+      "bytes": 67605,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "fireworks-batch",
+      "url": "https://docs.fireworks.ai/guides/batch-inference",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-fireworks-batch.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "70b3b3e74245d0521d79e7e498954906bd8c84b9234d9c44592a3138a3fbbe5c",
+      "bytes": 24642,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "fireworks-cache",
+      "url": "https://docs.fireworks.ai/guides/prompt-caching",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-fireworks-cache.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "013ead0c74a16de3a73f3d136c9a75bb0066471707d0feec75670906305cd5a7",
+      "bytes": 6205,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "bedrock-price",
+      "url": "https://aws.amazon.com/bedrock/pricing/",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-bedrock-price.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "84f2dead78deb4715952d4724e5325be19c3851fe6b0e543617d295a7356355a",
+      "bytes": 66575,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "bedrock-provision",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prov-throughput.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-bedrock-provision.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "eb0e157db5209296a7dd4b647800f0c84ec4ee39ce9093db3ea25cf3497ea595",
+      "bytes": 164762,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "bedrock-delete",
+      "url": "https://docs.aws.amazon.com/us_en/bedrock/latest/userguide/prov-thru-delete.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-bedrock-delete.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "371d4d438a6b29fa300961249748e2ed8b7a11f7d8b5b69a7d783f09c05d4265",
+      "bytes": 175341,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "or-model-overview",
+      "url": "https://openrouter.ai/docs/guides/overview/models",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-or-model-overview.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2551bd9d4ee2e723e64ff03fc7beb79ebb8d7226a951fdc3f35ac34c6e9d43ae",
+      "bytes": 9598,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    },
+    {
+      "key": "or-endpoint-doc",
+      "url": "https://openrouter.ai/docs/api/api-reference/endpoints/list-endpoints",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-or-endpoint-doc.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "3bfa00ec859f1b294d8ab875c38a86b057f8edcf34e754a1e1edc499e2efb2ca",
+      "bytes": 11565,
+      "publicationDate": null,
+      "reportPeriod": "2026-10-16访问快照；价格生效日/文档发布日期未核",
+      "claimNature": "公开报价/计费定义，非实际付款或生产表现",
+      "independence": "平台/供应商一手；网页、API和同厂文档互证不计独立来源"
+    }
+  ],
+  "sourceDocumentCount": 14,
+  "attempts": [
+    {
+      "key": "rankings",
+      "url": "https://openrouter.ai/rankings",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-rankings.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2a7c7a36962aacc2c2c48d992927b3a09451dfff43ca9ab13fdbb8e9c9790aae",
+      "bytes": 23179
+    },
+    {
+      "key": "deepseek",
+      "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-deepseek.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "99c436054cc34dd75ce6afbe508469ece5a0dba5ca04fcf9eef2e17ebb7564c1",
+      "bytes": 19863
+    },
+    {
+      "key": "luna",
+      "url": "https://openrouter.ai/openai/gpt-6-luna",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-luna.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "29bddbadbf1038441bdf027121272cc1bb8c288591c356022eb35e16785428f3",
+      "bytes": 109073
+    },
+    {
+      "key": "opus",
+      "url": "https://openrouter.ai/anthropic/claude-opus-5.5",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-opus.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "fbda179011251fe1c26f6f038ce4f034df2818ce8bf1f0fb06e178813f115da5",
+      "bytes": 65760
+    },
+    {
+      "key": "claude-price",
+      "url": "https://platform.claude.com/docs/en/about-claude/pricing",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-claude-price.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "9a8d42cc937831352610971fa9ae542d22046a41ded883cc85ae9806ebea7942",
+      "bytes": 33458
+    },
+    {
+      "key": "vertex-price",
+      "url": "https://cloud.google.com/vertex-ai/generative-ai/pricing",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-vertex-price.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "aecf85af3688f63f9216228ff50a84c936dcc51e0bc47adf011bfe5e72ab4306",
+      "bytes": 67605
+    },
+    {
+      "key": "fireworks-batch",
+      "url": "https://docs.fireworks.ai/guides/batch-inference",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-fireworks-batch.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "70b3b3e74245d0521d79e7e498954906bd8c84b9234d9c44592a3138a3fbbe5c",
+      "bytes": 24642
+    },
+    {
+      "key": "bedrock-price",
+      "url": "https://aws.amazon.com/bedrock/pricing/",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-bedrock-price.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "84f2dead78deb4715952d4724e5325be19c3851fe6b0e543617d295a7356355a",
+      "bytes": 66575
+    },
+    {
+      "key": "fireworks-cache",
+      "url": "https://docs.fireworks.ai/guides/prompt-caching",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-fireworks-cache.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "013ead0c74a16de3a73f3d136c9a75bb0066471707d0feec75670906305cd5a7",
+      "bytes": 6205
+    },
+    {
+      "key": "claude-cache",
+      "url": "https://platform.claude.com/docs/en/build-with-claude/prompt-caching",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-claude-cache.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "8c6b167e9362ec89df343f863ec96ed2dc8f4c283ece66b61be6d2ae6b661338",
+      "bytes": 38011
+    },
+    {
+      "key": "claude-sonnet",
+      "url": "https://platform.claude.com/docs/en/models/sonnet-4-6/overview",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-claude-sonnet.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "4f9659e70751aaef96d4753d753383aca638540a8974a82d78d981c7f05960c3",
+      "bytes": 1998
+    },
+    {
+      "key": "gemini-price",
+      "url": "https://ai.google.dev/gemini-api/docs/pricing",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-gemini-price.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "368031df5e934bb004ef15397377327ea0f9aff556565c1a7ca6aab3549e855d",
+      "bytes": 82592
+    },
+    {
+      "key": "or-endpoint-doc",
+      "url": "https://openrouter.ai/docs/api/api-reference/endpoints/list-endpoints",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-or-endpoint-doc.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "3bfa00ec859f1b294d8ab875c38a86b057f8edcf34e754a1e1edc499e2efb2ca",
+      "bytes": 11565
+    },
+    {
+      "key": "or-model-doc",
+      "url": "https://openrouter.ai/docs/api/api-reference/models/get-models",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-or-model-doc.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2a257fbd5ee701f7c49a9bb185cef76dba6a4d90f2bdefd6a360afe6eeb5d440",
+      "bytes": 9729
+    },
+    {
+      "key": "deepseek-api",
+      "url": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-deepseek-api.json",
+      "accessDate": "2026-10-16",
+      "backend": "documented public OpenRouter GET, no credential",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 37203,
+      "sha256": "1721bc8336a20ee601b9491aa530381ba521aa91debb8302dfcad07b2b9fcfd8"
+    },
+    {
+      "key": "luna-api",
+      "url": "https://openrouter.ai/api/v1/models/openai/gpt-6-luna/endpoints",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-luna-api.json",
+      "accessDate": "2026-10-16",
+      "backend": "documented public OpenRouter GET, no credential",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 9283,
+      "sha256": "96cb9c0ec997beb62f68a2b4ad0b6eca062cc5a83f0cbcac9735c87e49ed67e6"
+    },
+    {
+      "key": "opus-api",
+      "url": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-opus-api.json",
+      "accessDate": "2026-10-16",
+      "backend": "documented public OpenRouter GET, no credential",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "bytes": 13258,
+      "sha256": "e1919cfdb4698b8c4a25473674befad923dca7751f4f2e1e85aa657d47cb9f3e"
+    },
+    {
+      "key": "bedrock-provision",
+      "url": "https://docs.aws.amazon.com/bedrock/latest/userguide/prov-throughput.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-bedrock-provision.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "eb0e157db5209296a7dd4b647800f0c84ec4ee39ce9093db3ea25cf3497ea595",
+      "bytes": 164762
+    },
+    {
+      "key": "bedrock-delete",
+      "url": "https://docs.aws.amazon.com/us_en/bedrock/latest/userguide/prov-thru-delete.html",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-bedrock-delete.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "371d4d438a6b29fa300961249748e2ed8b7a11f7d8b5b69a7d783f09c05d4265",
+      "bytes": 175341
+    },
+    {
+      "key": "or-cache",
+      "url": "https://openrouter.ai/docs/guides/best-practices/prompt-caching",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-or-cache.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "b94ffb035917b354c6595c3fdbd06927cca35653594ea41426cf0d5fccffa698",
+      "bytes": 18828
+    },
+    {
+      "key": "or-model-overview",
+      "url": "https://openrouter.ai/docs/guides/overview/models",
+      "path": "/tmp/ai-chain-p13-20261015/batch31-or-model-overview.txt",
+      "accessDate": "2026-10-16",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "retrieved",
+      "sha256": "2551bd9d4ee2e723e64ff03fc7beb79ebb8d7226a951fdc3f35ac34c6e9d43ae",
+      "bytes": 9598
+    }
+  ],
+  "counts": {
+    "有读数": 48,
+    "部分读数": 212,
+    "本周未取": 44,
+    "季度待发布": 3
+  },
+  "summary": "第三十一批补固定模型用量、提供商档位与缓存/批量/保留容量计费；8行应取人工复核回写。累计190行（应取179、主动补核11），234项应取仍55项待审；当前48有读数/212部分/44未取/3待发布。",
+  "manualReview": {
+    "total": 190,
+    "due": 179,
+    "extra": 11,
+    "pending": 55
+  },
+  "preservedFileHashes": {
+    "watchlist.md": "055d91fb1f94fbb451cd70d01f54186dae3d10f5e38ead05ae2f3adf32f8ecf8",
+    "constraints/_register.md": "e79762f5358113eee5350e57e06a05c93811574fac1f5346d40f08c00d9e5b75",
+    "docs/MARKETS.md": "96771bddc20b063193e236a7aa701c678a15e81213a03d1de3f95f2143b4bfe5",
+    "signals/_delivery-ledger.md": "56bd98e6066511aea64ab6a5cb187890bfb362f82f252670cdba08484f08e0d9",
+    "signals/2026-10-09-scan-a.md": "0dd2eb3c9e94c5206776407874fec58033f9b27fb30fe945420a3d6f7d68f331",
+    "signals/2026-10-09-scan-b.md": "9da51d1efb9929fb05d356ebf404070d032b7a5d46bf504acf87916f86deacf5",
+    "constraints/C11-leading-edge-foundry.md": "151df94ba99325917189914777944df3a52a231733548b1e588d92fb2add11c5",
+    "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+    "constraints/C31-laser-chips-inp.md": "50c169ccfa1eeedac0b9bb74a982a206586ab3dc1015655e67d7880feadb8fbc",
+    "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+    "constraints/C68-eda.md": "2f69c9f2a558f75a59e33c0ff51ca2dbbe4c593c1b82adba00642b1c07b4e364",
+    "constraints/C48-gas-turbines.md": "ae285c79a2b58e414bbf229cb1c5d15fade4b4b789bddf7715f5ebce1bbda8be",
+    "constraints/C03-server-cpu.md": "d6bf0155f3acde9b23e62f84999fa38e196df178ccc373c78775e0dfa0febd12",
+    "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+    "constraints/C46-bmc.md": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+    "constraints/C49-power-transformers.md": "a541ca3655a31fc7743cd0dc68af771ab00daf21d65a684b2739b6e7311c0f46",
+    "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+    "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+    "constraints/C28-euv-supply-chain-parts.md": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+    "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+    "constraints/C17-euv-mask-inspection.md": "9d63536ac27a317a6780c727d4995a7172333e5eb4cf4faad9011b32ff9144d2",
+    "constraints/C12-cowos-soic.md": "53bdee959719edb44c034a7e82e33f75e5823b08922bd69b84013c5be64db39a",
+    "constraints/C65-power-ready-campuses.md": "4e0df52c9fcaa4b03761205f823187bfc56029848613794837035dbb38e2231b",
+    "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+    "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+    "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+    "constraints/C45-mlcc.md": "66e799ba2c8a9771e804b6d56bc482e72d028bd2b4bcd39c11cf279f5c6281bf",
+    "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+    "constraints/C07-nand-essd.md": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+    "constraints/C37-connectors-copper-cable.md": "5c9a19bc851ee8d6a01da5991c0fb7d98e941b423687783fa99cfc4e0ad3be8a",
+    "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+    "constraints/C09-hbm-equipment.md": "fe4d8db1d27cf836e2e60256d5e21f3ba9590514900fbaabaf4d0bdca5ecb8b6",
+    "constraints/C32-silicon-photonics-tfln.md": "c848fa97ac94811dd3445c7b21cc89351f2581c4b0de87fbbd776c3b924ce197",
+    "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+    "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+    "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+    "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+    "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+    "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+    "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+    "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+    "constraints/C20-advanced-packaging-equipment.md": "f05295a46b3c6c25bb7a20cebd1608fe2dab369400fd4b0553455df48472f73a",
+    "constraints/C05-hbm.md": "e46c00c01ff6398e110505fbe8b2e5b54cd51ef5aab88960371489fcb3ca5db3",
+    "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+    "constraints/C02-custom-asic.md": "038597f25e7ddb76fba3ec35a426fe633676c4cc902f892cb731f323fef4dff2",
+    "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+    "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+    "constraints/C19-semiconductor-test.md": "15936282e6d4f00eddc3e2943ca4de06258e71899132b9ea06a397de8012a1ed",
+    "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+    "constraints/C61-diesel-generators.md": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+    "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+    "constraints/C30-optical-transceivers.md": "c27b59f45017b18546af1c1ab15b48cda3d89c94738a5f0208b2f3398bc42b24",
+    "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+    "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+    "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+    "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+    "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+    "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+    "constraints/C52-power-availability-ipp.md": "eb9fc3e48ea1fa1541b6d269b79ec7a00ddff05852b2398e19097df5e8c12b5b",
+    "constraints/C01-gpu-cuda.md": "c526f8600e163545255552fb8694f7b16935404c1789ef61a8ab1b4a34fd215e",
+    "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+    "constraints/C44-power-semis.md": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+    "constraints/C16-euv-lithography.md": "d009cdc567d7747ac4f32115c5cc529943370ff858c1bb2096fff5963bd587a3",
+    "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+    "constraints/C58-ups-bbu.md": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+    "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+    "companies/TLN.md": "d3cd827b6c4b4981ed7ff6bbff180d49ff1f31034bafe422e356af55dcfc8458",
+    "companies/ASML.md": "f601b15c7e35a9877c97ae925a26f8b3592d53266ca1c4c3713648ce52f2e779",
+    "companies/6920-T.md": "aa9ab0aeec19aa2a4eee668e381a84540c4227cb1cd3c764b1182c1b69cdf751",
+    "companies/6146-T.md": "8cccc9728a0edcc7e4a0b78446df325de5149d61c81ec25fd465a163785c22ce",
+    "companies/SNPS.md": "71a6d660a67674acd704baa246f91839f2bd0589f255d1fe347dc16559e5571f",
+    "companies/CDNS.md": "eb486e5c1baadb0842ddf49a58b4489eecd9617035ec0a8ead68c96d3a8378de",
+    "companies/MRVL.md": "edd40a8ed019641737225f790a110347a38d88391c652c06ec0355fe83a465ee",
+    "companies/APLD.md": "e279f1576b4dd9812ec5e8d99541538ff16483c8358608bd0f12e2461666aeb8",
+    "companies/ONTO.md": "96ae2c78edf690f147756f1d8ac58536c3cbcf64274a29e44b5a9e24e0c9e608",
+    "companies/600089-SS.md": "ff5079d4606e9e41c18cca8b3870284273f80ee0862964d977dda08139a15f33",
+    "companies/CAMT.md": "31e130ca3f893a919c88d5143a663d52656469867bb7e494248e6949580c08f5",
+    "companies/298040-KS.md": "416c93b1f08ec10d998c87d32ac940ad438ca5da1dcd1f62c20a3ff2804f3d1b",
+    "companies/267260-KS.md": "d16b9a960d218b544238bde5f3ead1617cfc7f8f2e79a950b26a196f9a8df004",
+    "companies/NRG.md": "144b546e2b7e7b53f131731065c67ad24ab6350192fe1b7eae065175bd208e0d",
+    "companies/AVGO.md": "eaee44244ab8964d88c33f878d17910530783d8af537b9230b9e0143843df06c",
+    "companies/CEG.md": "11d2e74fbd3a9a910555207107d607904aaea84763a248322e4b369940dbfede",
+    "companies/3661-TW.md": "82ca2804c4450d1fa20687aadc2ff1b8976f18a669689fcb8d1799200f8466cc",
+    "companies/WULF.md": "10b8c0e721f032c67add4c538c0ddb8c8b64b0f2bcc449a27f2c232f0675007a",
+    "companies/VST.md": "b3be74b8162dcf2106cce6f08195fb79e85b487813a4e30719ba114dd5fb1468",
+    "companies/3443-TW.md": "5c087a119c120a6831c9d0a2d3f51b85bce66774590e1c55b8213267ff3118f0",
+    "companies/BESI-AS.md": "18ee672ae0eb4690ca2ea57951dbb84e6163ec1476f59701baec97ce3205daf0",
+    "companies/2330-TW.md": "7c146952252600bc853322266806f7ae7232091db5511c6f9e944b5b67c69c71"
+  },
+  "artifacts": [
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch31-browser-deepseek.txt",
+      "sha256": "0333b2c683ac143c089fdc3af7f99af126cd0cacc62e850171a1a506f27931f1",
+      "accessDate": "2026-10-16",
+      "note": "同源浏览器核对，不是独立证据"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch31-browser-rankings.txt",
+      "sha256": "be9d4b3325b59723a508d0bfcc17170844f96cd4f95b7eb35dc45a5940ad19c6",
+      "accessDate": "2026-10-16",
+      "note": "同源浏览器核对，不是独立证据"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch31-browser-vertex.txt",
+      "sha256": "b5335fc7f509ce87f8d5479f7f5066afaa40f9e17d5c00d4bc445c33cfc56609",
+      "accessDate": "2026-10-16",
+      "note": "同源浏览器核对，不是独立证据"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch31-relace.png",
+      "sha256": "f2b581259bcf68eb5af31b51d5610bfc747597a786ffe93a1438a24d8e0938ae",
+      "accessDate": "2026-10-16",
+      "note": "同源浏览器核对，不是独立证据"
+    },
+    {
+      "path": "/tmp/ai-chain-p13-20261015/batch31-rankings.png",
+      "sha256": "447da249afa8e686def8ca321025f178779999f13a0d10bdc1875f06d6de4903",
+      "accessDate": "2026-10-16",
+      "note": "同源浏览器核对，不是独立证据"
+    }
+  ],
+  "raw": {
+    "usage": [
+      {
+        "model": "DeepSeek V4.1 Flash",
+        "oldTokensTrillion": "35.6",
+        "tokensTrillion": "37.4",
+        "basketSharePct": "74.62",
+        "snapshotChangePct": "5.06",
+        "platformWeekChangePct": 11
+      },
+      {
+        "model": "GPT-6 Luna",
+        "oldTokensTrillion": "6.57",
+        "tokensTrillion": "7.07",
+        "basketSharePct": "14.11",
+        "snapshotChangePct": "7.61",
+        "platformWeekChangePct": 10
+      },
+      {
+        "model": "Claude Opus 5.5",
+        "oldTokensTrillion": "3.83",
+        "tokensTrillion": "5.65",
+        "basketSharePct": "11.27",
+        "snapshotChangePct": "47.52",
+        "platformWeekChangePct": 68
+      }
+    ],
+    "endpoints": [
+      {
+        "sourceKey": "deepseek-api",
+        "raw": {
+          "name": "Relace | deepseek/deepseek-v4.1-flash-20260910",
+          "model_id": "deepseek/deepseek-v4.1-flash",
+          "model_name": "DeepSeek: DeepSeek V4.1 Flash",
+          "context_length": 1048576,
+          "pricing": {
+            "prompt": "0.0000000064",
+            "completion": "0.0000008",
+            "input_cache_read": "0.00000001",
+            "discount": 0
+          },
+          "provider_name": "Relace",
+          "tag": "relace",
+          "service_tier": null,
+          "quantization": "unknown",
+          "max_completion_tokens": 943718,
+          "max_prompt_tokens": null,
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "temperature",
+            "top_p",
+            "top_k",
+            "min_p",
+            "stop",
+            "max_tokens",
+            "logit_bias",
+            "frequency_penalty",
+            "presence_penalty",
+            "repetition_penalty",
+            "tools",
+            "tool_choice",
+            "response_format",
+            "reasoning_effort"
+          ],
+          "supports_tool_choice": {
+            "none": false,
+            "auto": true,
+            "required": false,
+            "function": false
+          },
+          "status": 0,
+          "uptime_last_30m": 100,
+          "uptime_last_5m": 100,
+          "uptime_last_1d": 100,
+          "supports_implicit_caching": true,
+          "native_tools": {},
+          "supports_voice_cloning": false,
+          "supports_multiple_audio_references": false,
+          "supports_image_reference": false,
+          "supports_diarization": false,
+          "latency_last_30m": null,
+          "throughput_last_30m": null
+        },
+        "usdPerMillion": {
+          "prompt": "0.0064000000",
+          "completion": "0.8000000",
+          "input_cache_read": "0.01000000"
+        },
+        "overrides": [],
+        "priceEffectiveDate": null
+      },
+      {
+        "sourceKey": "luna-api",
+        "raw": {
+          "name": "OpenAI | openai/gpt-6-luna-20260922",
+          "model_id": "openai/gpt-6-luna",
+          "model_name": "OpenAI: GPT-6 Luna",
+          "context_length": 1050000,
+          "pricing": {
+            "prompt": "0.0000001",
+            "completion": "0.0000005",
+            "web_search": "0.01",
+            "input_cache_read": "0.00000001",
+            "input_cache_write": "0.000000125",
+            "discount": 0,
+            "overrides": [
+              {
+                "min_prompt_tokens": 272000,
+                "prompt": "0.0000002",
+                "completion": "0.00000075",
+                "input_cache_read": "0.00000002",
+                "input_cache_write": "0.00000025"
+              }
+            ]
+          },
+          "provider_name": "OpenAI",
+          "tag": "openai",
+          "service_tier": null,
+          "quantization": "unknown",
+          "max_completion_tokens": 128000,
+          "max_prompt_tokens": 922000,
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "seed",
+            "max_tokens",
+            "response_format",
+            "structured_outputs",
+            "tools",
+            "tool_choice",
+            "verbosity",
+            "reasoning_effort"
+          ],
+          "supports_tool_choice": {
+            "none": true,
+            "auto": true,
+            "required": true,
+            "function": true
+          },
+          "status": 0,
+          "uptime_last_30m": 100,
+          "uptime_last_5m": 100,
+          "uptime_last_1d": 100,
+          "supports_implicit_caching": false,
+          "native_tools": {
+            "openrouter:web_search": {
+              "type": "web_search"
+            },
+            "openrouter:apply_patch": {
+              "type": "apply_patch"
+            }
+          },
+          "supports_voice_cloning": false,
+          "supports_multiple_audio_references": false,
+          "supports_image_reference": false,
+          "supports_diarization": false,
+          "latency_last_30m": null,
+          "throughput_last_30m": null
+        },
+        "usdPerMillion": {
+          "prompt": "0.1000000",
+          "completion": "0.5000000",
+          "input_cache_read": "0.01000000",
+          "input_cache_write": "0.125000000"
+        },
+        "overrides": [
+          {
+            "minPromptTokens": 272000,
+            "usdPerMillion": {
+              "prompt": "0.2000000",
+              "completion": "0.75000000",
+              "input_cache_read": "0.02000000",
+              "input_cache_write": "0.25000000"
+            }
+          }
+        ],
+        "priceEffectiveDate": null
+      },
+      {
+        "sourceKey": "opus-api",
+        "raw": {
+          "name": "Anthropic | anthropic/claude-opus-5.5-20260921",
+          "model_id": "anthropic/claude-opus-5.5",
+          "model_name": "Anthropic: Claude Opus 5.5",
+          "context_length": 1000000,
+          "pricing": {
+            "prompt": "0.000004",
+            "completion": "0.00002",
+            "web_search": "0.01",
+            "input_cache_read": "0.0000002",
+            "input_cache_write": "0.000005",
+            "input_cache_write_1h": "0.000008",
+            "discount": 0
+          },
+          "provider_name": "Anthropic",
+          "tag": "anthropic",
+          "service_tier": null,
+          "quantization": "unknown",
+          "max_completion_tokens": 128000,
+          "max_prompt_tokens": null,
+          "supported_parameters": [
+            "reasoning",
+            "include_reasoning",
+            "max_tokens",
+            "stop",
+            "tool_choice",
+            "tools",
+            "structured_outputs",
+            "response_format",
+            "verbosity",
+            "reasoning_effort"
+          ],
+          "supports_tool_choice": {
+            "none": true,
+            "auto": true,
+            "required": false,
+            "function": false
+          },
+          "status": 0,
+          "uptime_last_30m": 100,
+          "uptime_last_5m": 100,
+          "uptime_last_1d": 100,
+          "supports_implicit_caching": false,
+          "native_tools": {
+            "openrouter:web_search": {
+              "type": "web_search_20260209"
+            },
+            "openrouter:web_fetch": {
+              "type": "web_fetch_20260209"
+            },
+            "openrouter:bash": {
+              "type": "bash_20250124"
+            },
+            "openrouter:advisor": {
+              "type": "advisor_20260301"
+            }
+          },
+          "supports_voice_cloning": false,
+          "supports_multiple_audio_references": false,
+          "supports_image_reference": false,
+          "supports_diarization": false,
+          "latency_last_30m": null,
+          "throughput_last_30m": null
+        },
+        "usdPerMillion": {
+          "prompt": "4.000000",
+          "completion": "20.00000",
+          "input_cache_read": "0.2000000",
+          "input_cache_write": "5.000000",
+          "input_cache_write_1h": "8.000000"
+        },
+        "overrides": [],
+        "priceEffectiveDate": null
+      }
+    ],
+    "oldUsageCutoff": "2026-10-08",
+    "usageCutoff": "2026-10-14",
+    "rollingDays": 7,
+    "cutoffDistanceDays": 6,
+    "paidTokens": null,
+    "nonCachedTokens": null,
+    "actualInvoice": null,
+    "fireworksWindowConflict": true
+  },
+  "calculations": {
+    "basketTokensTrillion": "50.12",
+    "oldBasketTokensTrillion": "46.00",
+    "basketSnapshotChangePct": "8.96",
+    "relacePromptSnapshotChangePct": "-60",
+    "relaceCompletionSnapshotChangePct": "-33.33",
+    "conditionalCachedBatchMultiplier": "0.25"
+  },
+  "futureRechecksActualComplete": false
+}

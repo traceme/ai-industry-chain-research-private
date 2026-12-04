@@ -1,0 +1,35 @@
+{
+  "asOf": "2026-10-15",
+  "updates": {
+    "C33-1": {
+      "status": "部分读数",
+      "reading": "【事实／生产及样机·一手】NVIDIA 2026-05-31称Spectrum-X Ethernet Photonics已生产；Lambda 06-01披露Quantum-X Q3450-LD工程样机安装。Broadcom 2025-10-08同篇既称出货又限定早期客户送样，补回原清单遗漏的限定；2026-10-08 OCP为展示，非验收。来源：[nv-production](https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory)（2026-05-31，核验2026-10-15）；[lambda-sample](https://lambda.ai/blog/unbox-one-of-nvidias-first-co-packaged-optics-samples-with-lambda)（2026-06-01，核验2026-10-15）；[bcom-davisson-html](https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-tomahawkr-6-davisson-industrys-first-1024)（2025-10-08，核验2026-10-15）；[bcom-ocp](https://investors.broadcom.com/news-releases/news-release-details/broadcom-redefines-ai-infrastructure-industry-leading-networking)（2026-10-08，核验2026-10-15）。另核CoreWeave自身采用声明（https://coreweave.com/blog/why-ai-factories-need-proof-before-production，取得页元数据2026-10-02）与NVIDIA规模制造声明（https://blogs.nvidia.com/blog/vera-rubin/，页元数据2026-07-21），核验2026-10-15；均未给具名CPO商业验收数量/日期。具名商业验收台数/端口数仍缺，规格不作数量。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "厂商生产、客户工程样机及客户自述采用已核；商业验收数量仍缺",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    },
+    "C33-4": {
+      "status": "部分读数",
+      "reading": "【预测／研究机构公开摘要】TrendForce 06-15预测CPO/NPO 2030年市场超过390亿美元；10-08预计VCSEL NPO方案2027—2028年推出、2031年VCSEL达6.5亿颗。来源：[tf-cpo](https://www.trendforce.com/presscenter/news/20260615-13098.html)（2026-06-15，核验2026-10-15）；[tf-npo](https://www.trendforce.com/presscenter/news/20261008-13260.html)（2026-10-08，核验2026-10-15）。对象与单位不同，不算预测修订；客户认证供应商、实际订单及量产排期未闭环，不认定NPO订单领先或CPO延期。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "两份预测对象及时间已区分；同口径修订与逐客户订单/认证仍缺",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    },
+    "C33-5": {
+      "status": "本周未取",
+      "reading": "【核验边界】在Broadcom/NVIDIA产品公告、Lambda样机安装与TrendForce测试公开摘要中，未取得指定型号每Tb/s总成本、一次通过率、现场返修率或外置光源采购交期。来源：[bcom-davisson-html](https://investors.broadcom.com/news-releases/news-release-details/broadcom-announces-tomahawkr-6-davisson-industrys-first-1024)（2025-10-08，核验2026-10-15）；[lambda-sample](https://lambda.ai/blog/unbox-one-of-nvidias-first-co-packaged-optics-samples-with-lambda)（2026-06-01，核验2026-10-15）；[tf-test](https://www.trendforce.com/presscenter/news/20261013-13267.html)（2026-10-13，核验2026-10-15）。测试耗时、节能宣传及规划交换机数不是所需实绩，保留未取。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "已核原文范围，所需四项型号级量化字段仍未取；非全网不存在",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    },
+    "C39-6": {
+      "status": "本周未取",
+      "reading": "【核验边界】NVIDIA CPO生产声明与Samtec Flyover绕过高速PCB路径已核；后者低速/供电连接仍到PCB。来源：[nv-production](https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory)（2026-05-31，核验2026-10-15）；[samtec](https://www.samtec.com/high-speed-cable/flyover/)（动态页未列发布日期，核验2026-10-15）。所查材料没有可比平台层数/面积/工时、实际设计定点数量；不能由接口设计推PCB净替代，保留未取。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "路径原理已核，所需平台层数/面积/工时与定点数仍未取",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    },
+    "C40-5": {
+      "status": "部分读数",
+      "reading": "【事实／厂商生产与计划·一手】【预测】NVIDIA 05-31称CPO已生产，10-12与Cisco发布USFP可插拔路线计划；TrendForce 06-15预测多路线共存，非实际客户采用量。来源：[nv-production](https://nvidianews.nvidia.com/news/vera-rubin-full-production-agentic-ai-factory)（2026-05-31，核验2026-10-15）；[nv-pluggable](https://nvidianews.nvidia.com/news/nvidia-and-cisco-introduce-new-pluggable-optics-form-factor-to-scale-ai-factories)（2026-10-12，核验2026-10-15）；[tf-cpo](https://www.trendforce.com/presscenter/news/20260615-13098.html)（2026-06-15，核验2026-10-15）。未取同口径需求修订、逐客户量产验收、CCL净替代面积/价值量；不以发布数代出货。 详见[C33部署补核](../constraints/C33-cpo.md)。",
+      "review": "生产声明、可插拔设计计划和机构预测已核，实际CCL替代量仍缺",
+      "date": "资料2025-10至2026-10；查新核验2026-10-15"
+    }
+  }
+}

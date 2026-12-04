@@ -1,0 +1,199 @@
+{
+  "date": "2026-11-11",
+  "baseline": "76fa4fe",
+  "result": "三步蓝图实现验收通过；不代表产业命题或当前估值通过",
+  "steps": {
+    "researchOutputs": {
+      "quarter": "2026Q4",
+      "judgments": 3,
+      "comparisons": 7,
+      "maturityLayers": 6
+    },
+    "connectedExamples": [
+      "C11/TSM/合格产出",
+      "C68/CDNS/技术生态",
+      "C65/IREN/区域交付"
+    ],
+    "website": [
+      "/",
+      "/compare/",
+      "/changes/",
+      "/evidence/",
+      "/research/logic/",
+      "/research/ecosystem/",
+      "/research/delivery/",
+      "/atlas/"
+    ]
+  },
+  "validation": {
+    "unitTests": {
+      "passed": 169,
+      "failed": 0
+    },
+    "builtPageTests": {
+      "passed": 59,
+      "failed": 0
+    },
+    "builtCoverage": "502/502",
+    "t3DOM": "passed",
+    "newEntryLinksAndAnchors": "all seven pages checked",
+    "browser": {
+      "lightWidths": [
+        390,
+        820,
+        1024,
+        1440
+      ],
+      "darkWidths": [
+        390,
+        1440
+      ],
+      "geometryCases": 54,
+      "overflowFailures": 0,
+      "caseAnchorClicks": 18,
+      "filters": [
+        "mechanism",
+        "combined priority",
+        "empty",
+        "reset",
+        "ticker query"
+      ],
+      "model": [
+        "valid scenario",
+        "discount equals terminal rejected"
+      ],
+      "searchQuery": "持续收费",
+      "searchFound": "/research/ecosystem/ and homepage",
+      "jsErrors": 0,
+      "legacyBookmark": "/#full-register → /atlas/#full-register",
+      "artifacts": "tasks/results/blueprint-2026-11-11-browser"
+    },
+    "internalHttp": [
+      {
+        "url": "http://172.16.22.239:4322/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/compare/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/changes/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/evidence/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/research/logic/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/research/ecosystem/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/research/delivery/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/atlas/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/framework/",
+        "status": 200,
+        "matchesBuild": true
+      },
+      {
+        "url": "http://172.16.22.239:4322/search/",
+        "status": 200,
+        "matchesBuild": true
+      }
+    ]
+  },
+  "preservation": {
+    "baseline": "76fa4fe",
+    "trackedChanges": [
+      "docs/NEXT-PHASE.md",
+      "docs/PHASE.md",
+      "docs/PROJECT-OVERVIEW.md",
+      "docs/RESEARCH-FRAMEWORK.md",
+      "docs/SITE-DESIGN.md",
+      "handoff.md",
+      "signals/_weekly-status.md",
+      "site/package.json",
+      "site/scripts/check-dist.mjs",
+      "site/scripts/check-t3.mjs",
+      "site/src/components/ResearchNav.astro",
+      "site/src/layouts/Base.astro",
+      "site/src/lib/kb.ts",
+      "site/src/pages/brief.astro",
+      "site/src/pages/framework.astro",
+      "site/src/pages/index.astro",
+      "site/tests/p11-pages.mjs",
+      "site/tests/p5-pages.mjs",
+      "site/tests/t4-pages.mjs",
+      "site/tests/t9-pages.mjs",
+      "site/tests/views.test.mjs"
+    ],
+    "protectedFiles": 1365,
+    "protectedDrift": [],
+    "sourceHashes": "11/11 match"
+  },
+  "database": {
+    "inputDrift": [],
+    "result": {
+      "integrity": "ok",
+      "foreignKeys": "ok",
+      "logicalSha256": "7232f8062be61091e5a6d80607d78524631c61b1e68771dfdcf5116ad13150c1",
+      "counts": {
+        "indicators": 307,
+        "scan_runs": 3,
+        "scan_reviews": 921,
+        "reading_versions": 389,
+        "sources": 852,
+        "fetch_attempts": 734,
+        "protocols": 2,
+        "tranches": 8,
+        "audits": 26,
+        "source_assets": 81,
+        "observations": 75
+      },
+      "latestScan": "2026-11-04",
+      "latestStatuses": [
+        {
+          "status_raw": "有读数",
+          "count": 21
+        },
+        {
+          "status_raw": "本周未取",
+          "count": 37
+        },
+        {
+          "status_raw": "部分读数",
+          "count": 249
+        }
+      ],
+      "boundary": "数据库为派生查询层；扫描日不是观测日，来源链接数不是独立证据数，文本变化不是新实绩。"
+    }
+  },
+  "limitations": [
+    "当前股价、完整资本桥与正常化FCFF均未完成同日配对；模型为假设倍数演示",
+    "TSMC报告采用可见文字，直取PDF失败，未做PDF目视验收",
+    "IREN新同批接受/回款/签署变更未知；原E1/M1/Q1不变",
+    "最新307项完整扫描仍2026-11-04，11-11轮未执行",
+    "手机与平板使用Chromium视口模拟，未声称真机或Safari测试",
+    "新来源未纳入旧SQLite试点；历史图卡与PDF未更新"
+  ],
+  "publication": "内网构建一致性已核；提交后按章程重建并重启服务，Git同步另由提交记录确认"
+}

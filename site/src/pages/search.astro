@@ -1,0 +1,22 @@
+---
+import Base from '../layouts/Base.astro';
+---
+<Base title="全文搜索" active="/search/" indexable={false}>
+  <div class="page-heading"><p class="kicker">知识库 / 全文检索</p><h1>搜索卡点、公司与证据。</h1><p class="lead">输入中文、卡点编号或 ticker，查找档案、结构层、复盘与信号。</p></div>
+  <link href={'/pagefind/pagefind-ui.css'} rel="stylesheet" />
+  <script is:inline src="/pagefind/pagefind-ui.js" defer></script>
+  <div id="search" class="search-ui" data-pagefind-ignore></div>
+  <p id="search-status" class="source-note" role="status">搜索索引加载中…</p>
+  <noscript><p class="notice">全文搜索需要 JavaScript；也可打开<a href="/ledger/">台账</a>浏览全部卡点。</p></noscript>
+  <script is:inline>
+    window.addEventListener('DOMContentLoaded', () => {
+      const status = document.getElementById('search-status');
+      if (!window.PagefindUI) { status.textContent = '搜索暂不可用，请刷新页面重试，或通过台账浏览。'; return; }
+      new window.PagefindUI({ element: '#search', showSubResults: true, showImages: false,
+        translations: { placeholder: '搜索卡点、公司、ticker…', clear_search: '清空', load_more: '加载更多',
+          search_label: '全文搜索', searching: '搜索中…', zero_results: '没有找到“[SEARCH_TERM]”',
+          one_result: '找到 [COUNT] 条结果', many_results: '找到 [COUNT] 条结果' } });
+      status.textContent = '索引随每次构建更新。';
+    });
+  </script>
+</Base>

@@ -1,0 +1,488 @@
+{
+  "date": "2026-10-16",
+  "previousGoalTurnClassification": "no_progress: project overview only",
+  "currentGoalTurnClassification": "progress: new capital contract evidence and current valuation pairing gaps written back",
+  "summary": "第一百零一批补SNPS十亿美元ASR签约、VST商品挂钩授信展期与承诺额、WULF扩建融资计划；合同与实际付款/提款分列，修正期后资本事项的证据边界。九项核心完整0/9、公司完整0/22；扫描49有读数/219部分/37未取/2待发布不变。",
+  "sources": [
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308dex991.htm",
+      "publicationDate": "2026-10-05",
+      "observationPeriod": "2026-10-05签约；预期最迟2027-01-05结算",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch101-snps-asr.txt",
+      "sha256": "6045693242896ff79b4c7644dc7f56a948b2b86572637133db8b63b38c062864",
+      "independence": "issuer first-party; same filing and exhibit not independent sources"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm",
+      "publicationDate": "2026-10-05 SEC filed；2026-10-02 signed",
+      "observationPeriod": "2026-09-30生效",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-vst-oct8k.txt",
+      "sha256": "6d079b6fc8581657e38e84ff19049a180b453154043b733f80237b94b71f75ac",
+      "independence": "issuer first-party; same filing and exhibit not independent sources"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/0001140361-26-038468-index.html",
+      "publicationDate": "2026-10-05",
+      "observationPeriod": "2026-09-30",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch101-vst-index.txt",
+      "sha256": "e1d53bac8ba8a0b802d961285483ce5560eca150c6fa86f0bbc90b9952aeaeb9",
+      "independence": "issuer first-party; same filing and exhibit not independent sources"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_ex10-1.htm",
+      "publicationDate": "2026-10-05",
+      "observationPeriod": "2026-09-30合同",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch101-vst-amendment.txt",
+      "sha256": "db514e782ecad3ede5bc86d8b1a320e4f652a873a0753a77cbce0d40bad424ea",
+      "independence": "issuer first-party; same filing and exhibit not independent sources"
+    },
+    {
+      "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026064757/wulf-20261001.htm",
+      "publicationDate": "2026-10-05",
+      "observationPeriod": "2026-10-01协议；10-05融资计划",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/recheck-wulf-oct8k.txt",
+      "sha256": "779c1859dc9e5d2c683d8f9a1e572cc0c4404fb3215c2bc01086feaa9b71b968",
+      "independence": "issuer first-party; same filing and exhibit not independent sources"
+    }
+  ],
+  "SECIndexReview": {
+    "issuers": 14,
+    "data": [
+      {
+        "ticker": "2330-TW",
+        "cik": 1046179,
+        "issuerName": "TAIWAN SEMICONDUCTOR MANUFACTURING CO LTD",
+        "source": "https://data.sec.gov/submissions/CIK0001046179.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001046179.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-2330-TW-submissions.json",
+        "sha256": "8fafb91b40c2c0bd75e3efd8977f177e69a566fa2700bebf150cc2820fadd272",
+        "latestForm": "6-K",
+        "latestDate": "2026-10-15",
+        "recentRelevant": [
+          {
+            "form": "6-K",
+            "filed": "2026-10-15",
+            "reportDate": "2026-09-30",
+            "accession": "0001046179-26-000726",
+            "document": "tsm-20261015x6k.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000726/tsm-20261015x6k.htm",
+            "accessionMentionedInRepo": true
+          },
+          {
+            "form": "6-K",
+            "filed": "2026-10-08",
+            "reportDate": "2026-09-30",
+            "accession": "0001046179-26-000680",
+            "document": "tsm-revenue20261008.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000680/tsm-revenue20261008.htm",
+            "accessionMentionedInRepo": true
+          },
+          {
+            "form": "6-K",
+            "filed": "2026-09-24",
+            "reportDate": "2026-08-31",
+            "accession": "0001046179-26-000660",
+            "document": "tsm-monthend6kx20260924.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000660/tsm-monthend6kx20260924.htm",
+            "accessionMentionedInRepo": false
+          },
+          {
+            "form": "6-K",
+            "filed": "2026-09-10",
+            "reportDate": "2026-08-31",
+            "accession": "0001046179-26-000658",
+            "document": "tsm-revenue20260910.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000658/tsm-revenue20260910.htm",
+            "accessionMentionedInRepo": false
+          },
+          {
+            "form": "6-K",
+            "filed": "2026-09-01",
+            "reportDate": "2026-09-01",
+            "accession": "0001046179-26-000552",
+            "document": "tsm-dividendadjustmentx202.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1046179/000104617926000552/tsm-dividendadjustmentx202.htm",
+            "accessionMentionedInRepo": false
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "APLD",
+        "cik": 1144879,
+        "issuerName": "Applied Digital Corp.",
+        "source": "https://data.sec.gov/submissions/CIK0001144879.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001144879.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-APLD-submissions.json",
+        "sha256": "5e431170667e25288603fcf56198f048a1259d56c3c2189c5f1e00b4c6bd6e1c",
+        "latestForm": "4",
+        "latestDate": "2026-10-15",
+        "recentRelevant": [
+          {
+            "form": "10-Q",
+            "filed": "2026-10-07",
+            "reportDate": "2026-08-31",
+            "accession": "0001144879-26-000059",
+            "document": "apld-20260831.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000059/apld-20260831.htm",
+            "accessionMentionedInRepo": true
+          },
+          {
+            "form": "8-K",
+            "filed": "2026-10-07",
+            "reportDate": "2026-10-07",
+            "accession": "0001144879-26-000057",
+            "document": "apld-20261007.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1144879/000114487926000057/apld-20261007.htm",
+            "accessionMentionedInRepo": true
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "ASML",
+        "cik": 937966,
+        "issuerName": "ASML HOLDING NV",
+        "source": "https://data.sec.gov/submissions/CIK0000937966.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0000937966.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-ASML-submissions.json",
+        "sha256": "d38fc371be5788adfdaf7937ab3be9833984bebe4c5e011abe1a15663107ff94",
+        "latestForm": "S-8 POS",
+        "latestDate": "2026-10-15",
+        "recentRelevant": [
+          {
+            "form": "6-K",
+            "filed": "2026-10-14",
+            "reportDate": "2026-09-27",
+            "accession": "0001628280-26-065813",
+            "document": "form6-kquarterlyfilings.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026065813/form6-kquarterlyfilings.htm",
+            "accessionMentionedInRepo": true
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "AVGO",
+        "cik": 1730168,
+        "issuerName": "Broadcom Inc.",
+        "source": "https://data.sec.gov/submissions/CIK0001730168.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001730168.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-AVGO-submissions.json",
+        "sha256": "b3bb8094e6809c7b3c7d2d7f419363b213bfa5071b40adb2bc2534317637f061",
+        "latestForm": "4",
+        "latestDate": "2026-09-25",
+        "recentRelevant": [
+          {
+            "form": "10-Q",
+            "filed": "2026-09-10",
+            "reportDate": "2026-08-02",
+            "accession": "0001730168-26-000080",
+            "document": "avgo-20260802.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000080/avgo-20260802.htm",
+            "accessionMentionedInRepo": true
+          },
+          {
+            "form": "8-K",
+            "filed": "2026-09-02",
+            "reportDate": "2026-09-02",
+            "accession": "0001730168-26-000076",
+            "document": "avgo-20260902.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000076/avgo-20260902.htm",
+            "accessionMentionedInRepo": false
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "CAMT",
+        "cik": 1109138,
+        "issuerName": "CAMTEK LTD",
+        "source": "https://data.sec.gov/submissions/CIK0001109138.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001109138.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-CAMT-submissions.json",
+        "sha256": "b5b7270141dbd63e20932739320da3aadd9183e8ed8e4104e56a739935a7f181",
+        "latestForm": "6-K",
+        "latestDate": "2026-10-14",
+        "recentRelevant": [
+          {
+            "form": "6-K",
+            "filed": "2026-10-14",
+            "reportDate": "2026-10-14",
+            "accession": "0001178913-26-004769",
+            "document": "zk2636226.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004769/zk2636226.htm",
+            "accessionMentionedInRepo": true
+          },
+          {
+            "form": "6-K",
+            "filed": "2026-10-14",
+            "reportDate": "2026-10-14",
+            "accession": "0001178913-26-004767",
+            "document": "zk2636225.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1109138/000117891326004767/zk2636225.htm",
+            "accessionMentionedInRepo": true
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "CDNS",
+        "cik": 813672,
+        "issuerName": "CADENCE DESIGN SYSTEMS INC",
+        "source": "https://data.sec.gov/submissions/CIK0000813672.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0000813672.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-CDNS-submissions.json",
+        "sha256": "6ac5ccabe66a8f56d83166a04a032d46a552d8a0e7bfe4ca5d371b88b9858067",
+        "latestForm": "4",
+        "latestDate": "2026-10-05",
+        "recentRelevant": [],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "CEG",
+        "cik": 1868275,
+        "issuerName": "Constellation Energy Corp",
+        "source": "https://data.sec.gov/submissions/CIK0001868275.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001868275.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-CEG-submissions.json",
+        "sha256": "572595cdf8f78a8300382c03e51e5d098eed9e7bb3775a7170c2422845434b47",
+        "latestForm": "144",
+        "latestDate": "2026-10-15",
+        "recentRelevant": [],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "MRVL",
+        "cik": 1835632,
+        "issuerName": "Marvell Technology, Inc.",
+        "source": "https://data.sec.gov/submissions/CIK0001835632.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001835632.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-MRVL-submissions.json",
+        "sha256": "1268f3d2d8935ea91e0ccf8bba2afc9b9946e011181fb2bfbcd2954ccfcc0258",
+        "latestForm": "4",
+        "latestDate": "2026-10-09",
+        "recentRelevant": [
+          {
+            "form": "8-K",
+            "filed": "2026-09-25",
+            "reportDate": "2026-09-25",
+            "accession": "0001628280-26-063592",
+            "document": "mrvl-20260925.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1835632/000162828026063592/mrvl-20260925.htm",
+            "accessionMentionedInRepo": true
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "NRG",
+        "cik": 1013871,
+        "issuerName": "NRG ENERGY, INC.",
+        "source": "https://data.sec.gov/submissions/CIK0001013871.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001013871.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-NRG-submissions.json",
+        "sha256": "bfd21bb5294a05a424197e7a1b32bcb5341d43c3994c8c85323c9dd853ac18cf",
+        "latestForm": "4",
+        "latestDate": "2026-09-09",
+        "recentRelevant": [],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "ONTO",
+        "cik": 704532,
+        "issuerName": "ONTO INNOVATION INC.",
+        "source": "https://data.sec.gov/submissions/CIK0000704532.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0000704532.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-ONTO-submissions.json",
+        "sha256": "b9b8c06164800dacaea0bc7751ceae751a9d1dcfe5aaf240b8c9208a60b4052f",
+        "latestForm": "4",
+        "latestDate": "2026-10-01",
+        "recentRelevant": [],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "SNPS",
+        "cik": 883241,
+        "issuerName": "SYNOPSYS INC",
+        "source": "https://data.sec.gov/submissions/CIK0000883241.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0000883241.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-SNPS-submissions.json",
+        "sha256": "e0c9798b297fc330a02697763cf9702062e5eaded9ae622fc9442e50df38538f",
+        "latestForm": "144",
+        "latestDate": "2026-10-15",
+        "recentRelevant": [
+          {
+            "form": "8-K",
+            "filed": "2026-10-05",
+            "reportDate": "2026-10-05",
+            "accession": "0001193125-26-413359",
+            "document": "d830308d8k.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/883241/000119312526413359/d830308d8k.htm",
+            "accessionMentionedInRepo": false
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "TLN",
+        "cik": 1622536,
+        "issuerName": "Talen Energy Corp",
+        "source": "https://data.sec.gov/submissions/CIK0001622536.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001622536.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-TLN-submissions.json",
+        "sha256": "bf9babb55dca962c39bc10e758270dbe5f5b72f0410fa36f23f06565c9dbae8c",
+        "latestForm": "8-K",
+        "latestDate": "2026-09-29",
+        "recentRelevant": [
+          {
+            "form": "8-K",
+            "filed": "2026-09-29",
+            "reportDate": "2026-09-25",
+            "accession": "0001622536-26-000074",
+            "document": "tln-20260925.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/tln-20260925.htm",
+            "accessionMentionedInRepo": true
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "VST",
+        "cik": 1692819,
+        "issuerName": "Vistra Corp.",
+        "source": "https://data.sec.gov/submissions/CIK0001692819.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001692819.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-VST-submissions.json",
+        "sha256": "a7b4b8483a502498c785d180541a2d5f58a543c039578a72a57fde46983f7cc0",
+        "latestForm": "4",
+        "latestDate": "2026-10-08",
+        "recentRelevant": [
+          {
+            "form": "8-K",
+            "filed": "2026-10-05",
+            "reportDate": "2026-09-30",
+            "accession": "0001140361-26-038468",
+            "document": "ef20083016_8k.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126038468/ef20083016_8k.htm",
+            "accessionMentionedInRepo": false
+          },
+          {
+            "form": "8-K",
+            "filed": "2026-09-24",
+            "reportDate": "2026-09-24",
+            "accession": "0001140361-26-037577",
+            "document": "ef20082680_8k.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1692819/000114036126037577/ef20082680_8k.htm",
+            "accessionMentionedInRepo": true
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      },
+      {
+        "ticker": "WULF",
+        "cik": 1083301,
+        "issuerName": "TERAWULF INC.",
+        "source": "https://data.sec.gov/submissions/CIK0001083301.json",
+        "endpointUsed": "https://data.sec.gov/submissions/CIK0001083301.json",
+        "path": "/tmp/ai-chain-p13-20261015/recheck-all-WULF-submissions.json",
+        "sha256": "3eabefb95c336b589fc70821ceafd0c8e954000b1ce99ff28ab2aa97794a7d39",
+        "latestForm": "8-K",
+        "latestDate": "2026-10-05",
+        "recentRelevant": [
+          {
+            "form": "8-K",
+            "filed": "2026-10-05",
+            "reportDate": "2026-10-01",
+            "accession": "0001628280-26-064757",
+            "document": "wulf-20261001.htm",
+            "url": "https://www.sec.gov/Archives/edgar/data/1083301/000162828026064757/wulf-20261001.htm",
+            "accessionMentionedInRepo": false
+          }
+        ],
+        "errors": [
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>",
+          "URLError: <urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1000)>"
+        ]
+      }
+    ],
+    "scope": "14 SEC发行人近期申报目录定位；不是22家公司所有披露全文验收",
+    "limits": [
+      "accessionMentionedInRepo只用于定位，不能证明材料已被完整处理",
+      "SNPS原Jina 8-K只返回封面；web全文与99.1附件补读，未把封面当完整文件",
+      "访问失败不当查无新披露；本轮未重核其余八家公司全部入口"
+    ]
+  },
+  "facts": {
+    "SNPS": {
+      "ASRUSD": 1000000000,
+      "initialSharesExpectedApproximately": 1735000,
+      "settlementDeadline": "2027-01-05",
+      "actualCashPaymentVerified": false,
+      "initialDeliveryVerified": false,
+      "currentEVChanged": false
+    },
+    "VST": {
+      "effectiveDate": "2026-09-30",
+      "maturityDate": "2027-09-29",
+      "revolvingCommitmentUSD": 1750000000,
+      "upfrontFeeRate": "0.05%",
+      "contractualFeeUSD": 875000,
+      "actualFeePaidVerified": false,
+      "actualDrawVerified": false
+    },
+    "WULF": {
+      "financingStatus": "intends and seeks; closing conditions apply",
+      "additionalFinancingCompletedVerified": false,
+      "MuskieContractAlreadyInRepo": true,
+      "newRentReceiptVerified": false
+    }
+  },
+  "goalComplete": false,
+  "coreComplete": 0,
+  "companyComplete": 0
+}

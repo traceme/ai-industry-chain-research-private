@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/6146-T/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "DISCO现金投入与出货口径核验",
+        "97.745",
+        "5486.460",
+        "3.714"
+      ],
+      "sha256": "d5a3acb633553f729e6c7dcd1716964a049e90615d715173ea5c6040c17981aa"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "DISCO现金与合并出货"
+      ],
+      "sha256": "01a8082db3ac2c048ab0f2f10eaec56f48059577f32585983d770b4412e8f135"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十五批：DISCO现金与合并出货"
+      ],
+      "sha256": "d34e526aca290351d711b402ad1020a1337a7ca2d0a92102dbb4a03581ff0f00"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "c4a673eb539ab50c4540510f577304ebe5985677577031a095ef9511bf316a0e"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "c2595bc704e1bbff89289d14c07f9a4721cd681bad26f8a6e246b7c736615d6e"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "0b596fcec9756c62c1fd57b25db20dbed98e796234630e03b484fc94dce85cac"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十五批"
+      ],
+      "sha256": "e5b43779ff8949923fa2a4179c2e72abeafc7ab3b0791d702495910e7ea89870"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

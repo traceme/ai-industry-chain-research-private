@@ -1,0 +1,656 @@
+{
+  "date": "2026-10-24",
+  "historicalOriginals": 34,
+  "historicalMissing": 26,
+  "currentReviewed": 26,
+  "currentUnqualifiedPass": 0,
+  "revisionRequired": 0,
+  "batchSizes": [
+    6,
+    6,
+    5,
+    5,
+    4
+  ],
+  "records": [
+    {
+      "id": "C07",
+      "batch": 1,
+      "dossier": "constraints/C07-nand-essd.md",
+      "sha256": "88717f9ce313fceeeb2e8750e4bf0526cf4bfa636a3400b6506fd9d57e9a6df3",
+      "baseCommit": "5557db10337e373f511f21cbed4747268f0595a7",
+      "review": "tasks/results/current-2026-10-24-C07.review.md",
+      "date": "2026-10-24",
+      "scope": "当前／历史证券标识与原文日期；未重审存储财务、客户资格或控制器型号",
+      "verdict": "有保留（整改项已通过；B级观察用途）；产业证据待补",
+      "missingEvidence": "同容量／耐久／固件客户接受、企业盘净价与到货；控制器SM8308/SM8388原文差异。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      },
+      "reviewVersion": 2,
+      "previousReview": "tasks/results/current-2026-10-23-C07.review.md",
+      "previousSha256": "2623ecda99e3af87a04d58ad6569a4271c34450bab6e23818d1b3b149c0ad9b3",
+      "resolvedRevision": "正文分别使用PSTG与P表示Everpure，需按交易日期核统一当前代码；K2来源日期09-29/09-30须保留发布版本解释。",
+      "resolutionChecks": [
+        {
+          "issue": "PSTG／P并用",
+          "resolution": "当前标识P，2026年3月调价时PSTG明确为历史代码；4月7日切换安排与8月26日财报身份交叉核对。",
+          "location": "代码沿革段、观察段与存储平台段",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "K2日期09-29／09-30",
+          "resolution": "机制改为英文正文2025-09-29，与历程和观察窗一致；另解释URL路径20250930，不假设另一修订版本或时区差异。",
+          "location": "机制及日期校正段",
+          "result": "整改项通过"
+        }
+      ]
+    },
+    {
+      "id": "C08",
+      "batch": 1,
+      "dossier": "constraints/C08-memory-interface-chips.md",
+      "sha256": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C08.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "具名平台／版本资格、合格交付、指定芯片净价及可比第二来源。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C10",
+      "batch": 1,
+      "dossier": "constraints/C10-hbm-materials.md",
+      "sha256": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C10.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "材料配方×客户封装路线的资格、投产兑现、复购与利润；历史150亿日元不能全归HBM。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C18",
+      "batch": 1,
+      "dossier": "constraints/C18-deposition-etch.md",
+      "sha256": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C18.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "存储机型新增订单、同型号交期／净价与客户接受；2026财年能力目标实际兑现。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C21",
+      "batch": 1,
+      "dossier": "constraints/C21-silicon-wafers.md",
+      "sha256": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C21.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "指定规格合格率、客户认证、长约履行和库存吸收；新加坡与Sherman按厂分别核。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C22",
+      "batch": 1,
+      "dossier": "constraints/C22-photoresist.md",
+      "sha256": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C22.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "具名晶圆厂／层／胶配方资格、缺陷与处理量、同配方复购净价及先进胶现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C26",
+      "batch": 2,
+      "dossier": "constraints/C26-ccl-resin-fillers.md",
+      "sha256": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C26.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "SA9000等具体牌号实际投产、认证吨数、交期和净价；树脂／填料利润分池。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C28",
+      "batch": 2,
+      "dossier": "constraints/C28-euv-supply-chain-parts.md",
+      "sha256": "6762e9131061107ec28d72aed164ac443d1d0ab7ee75d4197a4815dcdcd9e2f6",
+      "baseCommit": "5557db10337e373f511f21cbed4747268f0595a7",
+      "review": "tasks/results/current-2026-10-24-C28.review.md",
+      "date": "2026-10-24",
+      "scope": "产品归属及展示范围；未证明VAT具体EUV物料、供应份额或现金贡献",
+      "verdict": "有保留（整改项已通过；B级观察用途）；产业证据待补",
+      "missingEvidence": "ASML物料对应零件号、原厂延误归因、替代供方资格和VAT光刻现金桥。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      },
+      "reviewVersion": 2,
+      "previousReview": "tasks/results/current-2026-10-23-C28.review.md",
+      "previousSha256": "834d9036421f8027a3ca77c96eea79175381634f2d5ed8393186097a240e9e82",
+      "resolvedRevision": "谁拿租仍并列Comet／ASM与直接候选；正文已提示归属存疑，后续展示需明确相邻观察，不能赋予EUV租金暴露。",
+      "resolutionChecks": [
+        {
+          "issue": "Comet／ASM与VAT并列谁拿租",
+          "resolution": "将Comet、ASM移到独立二级标题“相邻环节观察”，直接候选表仅VAT；载体与准入文字保留。",
+          "location": "谁拿租、相邻环节观察、摘要与结论",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "网站仍可能赋予EUV暴露",
+          "resolution": "同步登记表候选栏与设备结构图；解析后的C28直接候选仅VAT，不靠备注掩盖名单混排。",
+          "location": "constraints/_register.md、map/04及网站聚合",
+          "result": "整改项通过"
+        }
+      ]
+    },
+    {
+      "id": "C32",
+      "batch": 2,
+      "dossier": "constraints/C32-silicon-photonics-tfln.md",
+      "sha256": "24fe2ede1e8f57d74c51754edc73daaad5fb6277940d2db5e685be6d64a452db",
+      "baseCommit": "6c97dd04d7af77f8c31f99819c5a17ad70a98e35",
+      "review": "tasks/results/current-2026-10-24-stage-C32.review.md",
+      "date": "2026-10-24",
+      "scope": "阶段依据专项外部取证：独立机构观点、分层扩供、集团估值口径；不确认S3，不作全档外部重验",
+      "verdict": "有保留（阶段证据复审已执行；历史阶段未确认）；产业证据待补",
+      "missingEvidence": "同规格ASP、预付新收／抵扣／退款、合格扩产；Soitec实际CRA签约与11-18披露。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      },
+      "reviewVersion": 3,
+      "previousReview": "tasks/results/current-2026-10-24-C32.review.md",
+      "previousSha256": "c336faf193a0ed209d805c97104b6af058ef423123301a5d9e0b76e15da679cc",
+      "resolvedRevision": "S3假设缺独立共识及估值高位证据，档内也承认；保留既有阶段，列为重新审核候选而非本轮确认S3。",
+      "resolutionChecks": [
+        {
+          "issue": "合同与扩产被等同S3确认",
+          "resolution": "移除“集中验证期就是S3”的定义；摘要、字段、历程、观察窗和结论一致标明沿用历史假设、非本轮确认。",
+          "location": "阶段相关全部现行段落",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "阶段证据缺项未成为明确复审任务",
+          "resolution": "列独立共识、在位者／新进入者扩产覆盖、可比估值及反证；提交阶段证据重新审核候选，原S3与历史起点保留。",
+          "location": "历史与重新审核段、登记表备注",
+          "result": "整改项通过"
+        }
+      ],
+      "stageDecision": "历史阶段未确认，不赋新标签",
+      "stageChecks": [
+        {
+          "requirement": "独立共识",
+          "finding": "LightCounting公开通讯是独立分析视角，多篇仍是一机构；其中财务转述不作独立实绩。",
+          "verdict": "部分支持"
+        },
+        {
+          "requirement": "在位者与新进入者扩供",
+          "finding": "Tower双路径、GF并购、X-FAB新设施逐项列日期与状态；不混加SiGe/MEMS及产权并购。",
+          "verdict": "计划覆盖扩大，合格产出仍缺"
+        },
+        {
+          "requirement": "可比估值及周期高位",
+          "finding": "同日第三方集团倍数已列；GAAP/IFRS及正常化分母未闭环，不作纯硅光估值。",
+          "verdict": "不满足阶段确认"
+        },
+        {
+          "requirement": "反证与裁决",
+          "finding": "重复下单、多来源及扩供风险列明；S3为历史假设，未获确认；没有依据另定S2/S4。",
+          "verdict": "不改变S标签"
+        }
+      ]
+    },
+    {
+      "id": "C34",
+      "batch": 2,
+      "dossier": "constraints/C34-optical-dsp.md",
+      "sha256": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C34.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "具名模块客户固定料号验收、净价与产品现金；LPO同误码／距离／功耗替代。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C36",
+      "batch": 2,
+      "dossier": "constraints/C36-aec-retimer.md",
+      "sha256": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C36.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "同客户协议／长度／速率版本的验收、复购与净价；推理业务不能从集团收入拆估。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C37",
+      "batch": 2,
+      "dossier": "constraints/C37-connectors-copper-cable.md",
+      "sha256": "ae24935ccd2e0a4f819fb830511b3c11b8d09de3170431b73ae998fdb566657a",
+      "baseCommit": "6c97dd04d7af77f8c31f99819c5a17ad70a98e35",
+      "review": "tasks/results/current-2026-10-24-stage-C37.review.md",
+      "date": "2026-10-24",
+      "scope": "阶段依据专项外部取证：具名系统合作、产品边界及集团财务限制；不确认S2，不作全档外部重验",
+      "verdict": "有保留（阶段证据复审已执行；历史阶段未确认）；产业证据待补",
+      "missingEvidence": "高速组件合格产能、客户定点、同规格净价与现金，普通铜线及消费电子需剔除。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      },
+      "reviewVersion": 3,
+      "previousReview": "tasks/results/current-2026-10-24-C37.review.md",
+      "previousSha256": "ab29b1e77f1baaa6778da89211580fcd34c6f2a9bad3e850f6cba45a5fa69976",
+      "resolvedRevision": "阶段历程唯一锚来自卖方研报镜像，仅能作共识线索；不能当独立供需或估值实证，尚需可公开一手客户材料。",
+      "resolutionChecks": [
+        {
+          "issue": "阶段历程写S2确认而证据仅单一研报",
+          "resolution": "历程明确为历史假设；同一研报镜像只证明主题被讨论，不证明独立供需、估值重估或经济租。",
+          "location": "阶段历程与摘要",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "缺少下一次确认所需原件",
+          "resolution": "要求具名客户合格采购、同规格交期／净价及独立盈利预期重估证据；转载不增加独立样本，产品页仅证明规格。",
+          "location": "证据范围复审段、登记表备注",
+          "result": "整改项通过"
+        }
+      ],
+      "stageDecision": "历史阶段未确认，不赋新标签",
+      "stageChecks": [
+        {
+          "requirement": "具名客户侧原件",
+          "finding": "NVIDIA/Cisco的USFP公告点名APH/TEL合作，但无型号合格采购、净价或接受数量。",
+          "verdict": "取得具名合作，资格仍缺"
+        },
+        {
+          "requirement": "同规格边界",
+          "finding": "USFP光模块连接接口不作铜缆总成订单；MGX网页相关产品卡不作BOM；AEC芯片仍归C36。",
+          "verdict": "边界通过"
+        },
+        {
+          "requirement": "财务及预期重估",
+          "finding": "APH Q2集团含并购/关税回收，Q3拆股后指引非实绩；不据集团利润确认组件租金。",
+          "verdict": "产品盈利与独立重估仍缺"
+        },
+        {
+          "requirement": "反证与裁决",
+          "finding": "开放多来源限制排他性推断；2026合作不倒填2024Q1阶段起点，S2仍未确认。",
+          "verdict": "不改变S标签"
+        }
+      ]
+    },
+    {
+      "id": "C44",
+      "batch": 3,
+      "dossier": "constraints/C44-power-semis.md",
+      "sha256": "f7b27a4745bd85bc6c941bad6abdf18082985fe8ce32a09e2256458a3bc15aa1",
+      "baseCommit": "5557db10337e373f511f21cbed4747268f0595a7",
+      "review": "tasks/results/current-2026-10-24-C44.review.md",
+      "date": "2026-10-24",
+      "scope": "文件身份与独立性；未独立审计公司财务或验证AI业务租金",
+      "verdict": "有保留（整改项已通过；B级观察用途）；产业证据待补",
+      "missingEvidence": "按电压／材料／转换位置核客户量产、净价、收入及现金，不用宽禁带总产能。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      },
+      "reviewVersion": 2,
+      "previousReview": "tasks/results/current-2026-10-23-C44.review.md",
+      "previousSha256": "49989603618f2e572abb494f0c79c1787868d12c8f6ddf3e9243ce4292221955",
+      "resolvedRevision": "Wolfspeed公司公告和SEC申报被标为“独立”；应改发行人一手非独立，不增加独立证据数。",
+      "resolutionChecks": [
+        {
+          "issue": "Wolfspeed两份发行人文件误标独立",
+          "resolution": "10-K与业绩公告两处均改发行人一手、非独立；文件身份分别核对。",
+          "location": "Wolfspeed公司行",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "SEC渠道被当作独立产业验证",
+          "resolution": "增补SEC是披露渠道、同一发行人不同文件不增加独立产业证据数；原财务读数和继承期不改。",
+          "location": "来源独立性校正段",
+          "result": "整改项通过"
+        }
+      ]
+    },
+    {
+      "id": "C46",
+      "batch": 3,
+      "dossier": "constraints/C46-bmc.md",
+      "sha256": "3014d3ed92d4a80c64d1ed52f3d1e444358bb2313cad4d78ee9b8bdeb97fb5b6",
+      "baseCommit": "5557db10337e373f511f21cbed4747268f0595a7",
+      "review": "tasks/results/current-2026-10-24-C46.review.md",
+      "date": "2026-10-24",
+      "scope": "执行既有委托人准入决定；不是重新查询或批准交易权限",
+      "verdict": "有保留（整改项已通过；B级观察用途）；产业证据待补",
+      "missingEvidence": "客户固件／安全版本认证、第二来源、同代净价与BMC现金贡献。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      },
+      "reviewVersion": 2,
+      "previousReview": "tasks/results/current-2026-10-23-C46.review.md",
+      "previousSha256": "ab674a2b8fee9ff438b63adb97bb79ced30932f9b4b517e40db94b71447e7601",
+      "resolvedRevision": "结尾仍要求验证台股直接投资渠道；本项目已定台湾本地暂不交易，应服从准入列而非重开渠道假设。",
+      "resolutionChecks": [
+        {
+          "issue": "结论要求另验台股直接投资渠道",
+          "resolution": "删除旧待办，正文与准入列统一台湾本地5274暂不交易；仅委托人新决定可更改。",
+          "location": "投资结论、谁拿租准入列",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "可能把ADR未核实误当有可投载体",
+          "resolution": "保留ADR未核实，不推定可投替身；研究业务质量与账户准入分开。",
+          "location": "投资结论、docs/MARKETS.md",
+          "result": "整改项通过"
+        }
+      ]
+    },
+    {
+      "id": "C50",
+      "batch": 3,
+      "dossier": "constraints/C50-goes-steel.md",
+      "sha256": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C50.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "同地区同牌号价格／交期、合格产出、非晶替换认证与GOES分部现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C51",
+      "batch": 3,
+      "dossier": "constraints/C51-switchgear.md",
+      "sha256": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C51.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "同电压／短路等级／客户现场／成套范围的净成交价、取消和SAT；2027新厂合格爬坡。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C54",
+      "batch": 3,
+      "dossier": "constraints/C54-power-cable-copper.md",
+      "sha256": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C54.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "当前余量、可售窗口、取消／变更、船期和金属转嫁后的项目净现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C55",
+      "batch": 4,
+      "dossier": "constraints/C55-hvdc.md",
+      "sha256": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C55.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "具名项目换流阀／变压器／控保真正限项、测试／联调／接受和质保现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C56",
+      "batch": 4,
+      "dossier": "constraints/C56-china-power-equipment-export.md",
+      "sha256": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C56.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "地区／产品客户资格、认证后产出、有效税负、保函／回款及售后后现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C58",
+      "batch": 4,
+      "dossier": "constraints/C58-ups-bbu.md",
+      "sha256": "994181a17fe28c6471c8656acb3f085dc62edb57226e85a20c18e407a76f3b1e",
+      "baseCommit": "5557db10337e373f511f21cbed4747268f0595a7",
+      "review": "tasks/results/current-2026-10-24-C58.review.md",
+      "date": "2026-10-24",
+      "scope": "旧准入措辞整改；未重验UPS／BBU参数、独立认证或当前交付",
+      "verdict": "有保留（整改项已通过；B级观察用途）；产业证据待补",
+      "missingEvidence": "具体配置认证证书、穿越/切换持续时间、批量接受、净价与现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      },
+      "reviewVersion": 2,
+      "previousReview": "tasks/results/current-2026-10-23-C58.review.md",
+      "previousSha256": "20cc8c6a435cddd89756d8148a96f87f095be1e931460d8ee1a85ed713c86ecc",
+      "resolvedRevision": "旧段称台达原表准入待核，后续已补台湾暂不交易；需清理历史残留的“直接通道另核实”，避免与现准入冲突。",
+      "resolutionChecks": [
+        {
+          "issue": "观察段仍称原表待核",
+          "resolution": "观察段明确2026-10-24措辞校正，台湾本地2308.TW依原决定暂不交易。",
+          "location": "观察段",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "备注仍要求另核直接通道",
+          "resolution": "备注改台湾本地暂不交易、ADR未核实，与准入列一致；不混淆泰国主体。",
+          "location": "台达公司行",
+          "result": "整改项通过"
+        }
+      ]
+    },
+    {
+      "id": "C60",
+      "batch": 4,
+      "dossier": "constraints/C60-chillers.md",
+      "sha256": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C60.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "同气候／温差／冗余配置净价、冷机现场穿越、客户接受与服务现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C61",
+      "batch": 4,
+      "dossier": "constraints/C61-diesel-generators.md",
+      "sha256": "1863f2547ac9dbf2411df5b2b9a347c76084d4cbcabee9c7ab8680f63504c1ce",
+      "baseCommit": "5557db10337e373f511f21cbed4747268f0595a7",
+      "review": "tasks/results/current-2026-10-24-C61.review.md",
+      "date": "2026-10-24",
+      "scope": "历史公告的日期及计划边界；未取得2026实际同口径产量",
+      "verdict": "有保留（整改项已通过；B级观察用途）；产业证据待补",
+      "missingEvidence": "发动机与整机分段交期、排放／备用等级、逐单兑现和成本覆盖。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      },
+      "reviewVersion": 2,
+      "previousReview": "tasks/results/current-2026-10-23-C61.review.md",
+      "previousSha256": "6dc110cddfb50b1889dc66092f8c4e23ac8b87c648baffb4ef47215f7cb3c8c0",
+      "resolvedRevision": "机制仍使用“本年／前年／上一年”相对年份；按2025公告明确目标年与基期后才比较2026兑现。",
+      "resolutionChecks": [
+        {
+          "issue": "本年／前年／上一年随阅读时间漂移",
+          "resolution": "2025-06-03原文为到2026年较上一年增产超过120%；基期据公告年还原为2024年，正文固定绝对年份。",
+          "location": "机制首段",
+          "result": "整改项通过"
+        },
+        {
+          "issue": "计划与2026兑现混淆",
+          "resolution": "写明目标2026年、基期2024年、原公告与本次核验日期；实际兑现未知，Minnesota机组和Aiken发动机分开。",
+          "location": "机制日期口径段",
+          "result": "整改项通过"
+        }
+      ]
+    },
+    {
+      "id": "C64",
+      "batch": 5,
+      "dossier": "constraints/C64-dc-reit.md",
+      "sha256": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C64.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "同城市电力落实、租约起租／接受／实收、维持改造投入及合资权益现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C69",
+      "batch": 5,
+      "dossier": "constraints/C69-processor-interface-ip.md",
+      "sha256": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C69.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "具名流片及量产版税、续约净费率、支持成本与自研替代；芯片产品收入另拆。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C77",
+      "batch": 5,
+      "dossier": "constraints/C77-planetary-roller-screw.md",
+      "sha256": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C77.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "同载荷／寿命的机器人客户资格、合格产出、复购净价与扩产现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    },
+    {
+      "id": "C82",
+      "batch": 5,
+      "dossier": "constraints/C82-mass-flow-controller.md",
+      "sha256": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+      "baseCommit": "38925958b93f92c96db6c402cbf5f6c7ee71d793",
+      "review": "tasks/results/current-2026-10-23-C82.review.md",
+      "date": "2026-10-23",
+      "scope": "当前文本与证据范围；非全量外部重验",
+      "verdict": "有保留（B级观察用途）；产业证据待补",
+      "missingEvidence": "设备厂及晶圆厂量产资格、MFC专项净价／利润、AFC替代与外销现金。",
+      "revisionRequired": null,
+      "checks": {
+        "missingFields": [],
+        "tableMismatchLines": []
+      }
+    }
+  ],
+  "previousSnapshot": "tasks/results/current-audit-2026-10-24.json",
+  "currentQualifiedUse": 26,
+  "revisionsClosed": 8,
+  "reReviewedToday": 8,
+  "carriedForward": 18,
+  "scope": "26份当前意见：C32/C37本次阶段证据v3，另6份10-24整改v2及18份10-23意见沿用；无保留实证通过仍0。",
+  "stageReReviewedToday": 2
+}

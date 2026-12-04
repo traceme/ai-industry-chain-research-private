@@ -1,0 +1,619 @@
+
+> ai-industry-chain-research-site@0.1.0 build
+> astro build && pagefind --site dist && node --experimental-strip-types scripts/check-dist.mjs && node --experimental-strip-types --test tests/t4-pages.mjs tests/t9-pages.mjs tests/t10-pages.mjs tests/t11-pages.mjs tests/t12-pages.mjs tests/p5-pages.mjs tests/p11-pages.mjs tests/p14-pages.mjs tests/p16-pages.mjs
+
+21:28:57 [types] Generated 14ms
+21:28:57 [build] output: "static"
+21:28:57 [build] mode: "static"
+21:28:57 [build] directory: site/dist/
+21:28:57 [build] Collecting build info...
+21:28:57 [build] ✓ Completed in 28ms.
+21:28:57 [build] Building static entrypoints...
+21:28:58 [vite] ✓ built in 672ms
+21:28:58 [vite] ✓ built in 19ms
+21:28:58 [build] Rearranging server assets...
+
+ generating static routes 
+21:29:02   ├─ /brief/slides/index.html (+813ms) 
+21:29:03   ├─ /brief/index.html (+688ms) 
+21:29:03   ├─ /c/C01/index.html (+5ms) 
+21:29:03   ├─ /c/C02/index.html (+7ms) 
+21:29:03   ├─ /c/C03/index.html (+5ms) 
+21:29:03   ├─ /c/C04/index.html (+1ms) 
+21:29:03   ├─ /c/C05/index.html (+4ms) 
+21:29:03   ├─ /c/C06/index.html (+4ms) 
+21:29:03   ├─ /c/C07/index.html (+4ms) 
+21:29:03   ├─ /c/C08/index.html (+3ms) 
+21:29:03   ├─ /c/C09/index.html (+3ms) 
+21:29:03   ├─ /c/C10/index.html (+2ms) 
+21:29:03   ├─ /c/C83/index.html (+2ms) 
+21:29:03   ├─ /c/C84/index.html (+1ms) 
+21:29:03   ├─ /c/C11/index.html (+5ms) 
+21:29:03   ├─ /c/C12/index.html (+3ms) 
+21:29:03   ├─ /c/C13/index.html (+3ms) 
+21:29:03   ├─ /c/C14/index.html (+1ms) 
+21:29:03   ├─ /c/C15/index.html (+1ms) 
+21:29:03   ├─ /c/C16/index.html (+6ms) 
+21:29:03   ├─ /c/C17/index.html (+4ms) 
+21:29:03   ├─ /c/C18/index.html (+2ms) 
+21:29:03   ├─ /c/C19/index.html (+4ms) 
+21:29:03   ├─ /c/C20/index.html (+6ms) 
+21:29:03   ├─ /c/C21/index.html (+2ms) 
+21:29:03   ├─ /c/C22/index.html (+2ms) 
+21:29:03   ├─ /c/C23/index.html (+1ms) 
+21:29:03   ├─ /c/C24/index.html (+4ms) 
+21:29:03   ├─ /c/C25/index.html (+3ms) 
+21:29:03   ├─ /c/C26/index.html (+2ms) 
+21:29:03   ├─ /c/C27/index.html (+1ms) 
+21:29:03   ├─ /c/C28/index.html (+2ms) 
+21:29:03   ├─ /c/C29/index.html (+2ms) 
+21:29:03   ├─ /c/C82/index.html (+4ms) 
+21:29:03   ├─ /c/C30/index.html (+3ms) 
+21:29:03   ├─ /c/C31/index.html (+4ms) 
+21:29:03   ├─ /c/C32/index.html (+4ms) 
+21:29:03   ├─ /c/C33/index.html (+3ms) 
+21:29:03   ├─ /c/C34/index.html (+2ms) 
+21:29:03   ├─ /c/C35/index.html (+3ms) 
+21:29:03   ├─ /c/C36/index.html (+3ms) 
+21:29:03   ├─ /c/C37/index.html (+2ms) 
+21:29:03   ├─ /c/C38/index.html (+3ms) 
+21:29:03   ├─ /c/C39/index.html (+3ms) 
+21:29:03   ├─ /c/C40/index.html (+3ms) 
+21:29:03   ├─ /c/C41/index.html (+1ms) 
+21:29:03   ├─ /c/C42/index.html (+1ms) 
+21:29:03   ├─ /c/C43/index.html (+2ms) 
+21:29:03   ├─ /c/C44/index.html (+2ms) 
+21:29:03   ├─ /c/C45/index.html (+3ms) 
+21:29:03   ├─ /c/C46/index.html (+2ms) 
+21:29:03   ├─ /c/C47/index.html (+1ms) 
+21:29:03   ├─ /c/C48/index.html (+4ms) 
+21:29:03   ├─ /c/C49/index.html (+4ms) 
+21:29:03   ├─ /c/C50/index.html (+3ms) 
+21:29:03   ├─ /c/C51/index.html (+2ms) 
+21:29:03   ├─ /c/C52/index.html (+6ms) 
+21:29:03   ├─ /c/C53/index.html (+5ms) 
+21:29:03   ├─ /c/C54/index.html (+2ms) 
+21:29:03   ├─ /c/C55/index.html (+2ms) 
+21:29:03   ├─ /c/C56/index.html (+2ms) 
+21:29:03   ├─ /c/C57/index.html (+3ms) 
+21:29:03   ├─ /c/C58/index.html (+4ms) 
+21:29:03   ├─ /c/C59/index.html (+1ms) 
+21:29:03   ├─ /c/C60/index.html (+2ms) 
+21:29:03   ├─ /c/C61/index.html (+2ms) 
+21:29:03   ├─ /c/C62/index.html (+1ms) 
+21:29:03   ├─ /c/C63/index.html (+2ms) 
+21:29:03   ├─ /c/C64/index.html (+3ms) 
+21:29:03   ├─ /c/C65/index.html (+5ms) 
+21:29:03   ├─ /c/C66/index.html (+1ms) 
+21:29:03   ├─ /c/C67/index.html (+1ms) 
+21:29:03   ├─ /c/C68/index.html (+4ms) 
+21:29:04   ├─ /c/C69/index.html (+2ms) 
+21:29:04   ├─ /c/C70/index.html (+1ms) 
+21:29:04   ├─ /c/C71/index.html (+1ms) 
+21:29:04   ├─ /c/C72/index.html (+1ms) 
+21:29:04   ├─ /c/C73/index.html (+1ms) 
+21:29:04   ├─ /c/C74/index.html (+1ms) 
+21:29:04   ├─ /c/C75/index.html (+1ms) 
+21:29:04   ├─ /c/C76/index.html (+1ms) 
+21:29:04   ├─ /c/C77/index.html (+2ms) 
+21:29:04   ├─ /c/C78/index.html (+1ms) 
+21:29:04   ├─ /c/C79/index.html (+1ms) 
+21:29:04   ├─ /c/C80/index.html (+2ms) 
+21:29:04   ├─ /c/C81/index.html (+1ms) 
+21:29:04   ├─ /companies/2330-TW/index.html (+3ms) 
+21:29:04   ├─ /companies/267260-KS/index.html (+2ms) 
+21:29:04   ├─ /companies/298040-KS/index.html (+2ms) 
+21:29:04   ├─ /companies/3443-TW/index.html (+3ms) 
+21:29:04   ├─ /companies/3661-TW/index.html (+2ms) 
+21:29:04   ├─ /companies/600089-SS/index.html (+2ms) 
+21:29:04   ├─ /companies/6146-T/index.html (+2ms) 
+21:29:04   ├─ /companies/6920-T/index.html (+2ms) 
+21:29:04   ├─ /companies/APLD/index.html (+3ms) 
+21:29:04   ├─ /companies/ASML/index.html (+2ms) 
+21:29:04   ├─ /companies/AVGO/index.html (+2ms) 
+21:29:04   ├─ /companies/BESI-AS/index.html (+3ms) 
+21:29:04   ├─ /companies/CAMT/index.html (+3ms) 
+21:29:04   ├─ /companies/CDNS/index.html (+2ms) 
+21:29:04   ├─ /companies/CEG/index.html (+2ms) 
+21:29:04   ├─ /companies/MRVL/index.html (+3ms) 
+21:29:04   ├─ /companies/NRG/index.html (+3ms) 
+21:29:04   ├─ /companies/ONTO/index.html (+2ms) 
+21:29:04   ├─ /companies/SNPS/index.html (+2ms) 
+21:29:04   ├─ /companies/TLN/index.html (+2ms) 
+21:29:04   ├─ /companies/VST/index.html (+3ms) 
+21:29:04   ├─ /companies/WULF/index.html (+3ms) 
+21:29:04   ├─ /framework/index.html (+698ms) 
+21:29:04   ├─ /ledger/index.html (+710ms) 
+21:29:05   ├─ /map/01-算力芯片/index.html (+3ms) 
+21:29:05   ├─ /map/02-存储/index.html (+1ms) 
+21:29:05   ├─ /map/03-先进制程与封装/index.html (+1ms) 
+21:29:05   ├─ /map/04-半导体设备与材料/index.html (+2ms) 
+21:29:05   ├─ /map/05-互联与网络/index.html (+1ms) 
+21:29:05   ├─ /map/06-服务器与整机/index.html (+1ms) 
+21:29:05   ├─ /map/07-电力/index.html (+1ms) 
+21:29:05   ├─ /map/08-散热与数据中心基础设施/index.html (+1ms) 
+21:29:05   ├─ /map/09-数据中心建设与运营/index.html (+1ms) 
+21:29:05   ├─ /map/10-EDA与IP/index.html (+1ms) 
+21:29:05   ├─ /map/11-模型与应用-需求侧指标/index.html (+1ms) 
+21:29:05   ├─ /map/12-中国国产替代链/index.html (+1ms) 
+21:29:05   ├─ /map/13-具身智能延伸链/index.html (+1ms) 
+21:29:05   ├─ /map/14-AI运行软件/index.html (+2ms) 
+21:29:05   ├─ /map/15-数据层/index.html (+3ms) 
+21:29:05   ├─ /map/16-端侧AI/index.html (+1ms) 
+21:29:05   ├─ /map/17-资金合同与交付/index.html (+2ms) 
+21:29:05   ├─ /migration/index.html (+0ms) (file not created, response body was empty)
+21:29:05   ├─ /panel/index.html (+762ms) 
+21:29:06   ├─ /progress/index.html (+711ms) 
+21:29:06   ├─ /purity/index.html (+0ms) (file not created, response body was empty)
+21:29:06   ├─ /reviews/_candidates/index.html (+2ms) 
+21:29:06   ├─ /reviews/2026-10-09-candidate-compute-delivery/index.html (+4ms) 
+21:29:06   ├─ /reviews/2026-10-09-candidate-demand-funding/index.html (+5ms) 
+21:29:06   ├─ /reviews/2026-10-09-candidate-inference-datapath/index.html (+3ms) 
+21:29:06   ├─ /reviews/2026-10-09-candidate-MFC/index.html (+2ms) 
+21:29:06   ├─ /reviews/2026-10-09-candidate-regional-power/index.html (+3ms) 
+21:29:06   ├─ /reviews/2026-10-09-phase1/index.html (+2ms) 
+21:29:06   ├─ /reviews/2026-10-09-phase2/index.html (+1ms) 
+21:29:06   ├─ /reviews/2026-10-10-candidate-cpo-coupling-equipment/index.html (+2ms) 
+21:29:06   ├─ /reviews/2026-10-10-candidate-hollow-core-fiber/index.html (+5ms) 
+21:29:07   ├─ /reviews/2026-10-10-candidate-tia-driver/index.html (+3ms) 
+21:29:07   ├─ /reviews/2026-10-10-free-source-memory/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-10-free-source-optics/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-10-free-source-pcb-eda/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-10-free-source-power-cpu/index.html (+8ms) 
+21:29:07   ├─ /reviews/2026-10-10-goal-review/index.html (+3ms) 
+21:29:07   ├─ /reviews/2026-10-10-panorama-audit/index.html (+5ms) 
+21:29:07   ├─ /reviews/2026-10-10-phase4/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-10-semiconstocks-candidates/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-15-next-phase-review/index.html (+3ms) 
+21:29:07   ├─ /reviews/2026-10-16-p13-acceptance-gaps/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-16-recheck-aixtron-preliminary/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-18-besi-reinvestment-valuation/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-18-cdns-capital-cash/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-18-cdns-reinvestment-valuation/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-18-disclosure-checkpoints/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-18-priority-reinvestment-valuation/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-besi-hedge-cash-capital/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-besi-lease-liquidity-budget/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-besi-normalized-budget/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-besi-rd-cash/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-besi-tax-duration/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-cdns-lease-tax-capital/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-cdns-liquidity-budget/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-cdns-normalized-maintenance/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-disco-cash-budget/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-disco-liquidity-budget/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-19-expanded-reinvestment-valuation/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-four-capital-market/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-guc-capital-market/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-guc-liquidity-budget/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-guc-normalized-funding/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-lasertec-awards-bonus-capital/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-lasertec-exercise-share-pairing/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-lasertec-liquidity-budget/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-lasertec-maintenance-capital/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-manufacturing-working-capital/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-p15-brief-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-power-asset-cash/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-priority-cash-equity-audit/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-19-project-delivery-cash/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-snps-normalization/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-19-supplier-capital-valuation/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-20-p16-slide-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-21-audit-source-link-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-21-coverage-rotation-science-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-21-project-status-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-21-weekly-evidence-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-22-front-end-process-control/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-22-ultrapure-filtration/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-axti-inp-moat-valuation/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-besi-q3-formal-followup/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-bloom-energy-onsite-power-moat-valuation/index.html (+3ms) 
+21:29:07   ├─ /reviews/2026-10-23-current-dossier-audit/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-disco-besi-disclosure-check/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-himension-holdings-bottleneck-map/index.html (+4ms) 
+21:29:07   ├─ /reviews/2026-10-23-market-context-fix/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-priority-execution-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-priority-research-followthrough/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-project-review-and-next-actions/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-spm-filtration-product-card/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-top-three-bottlenecks-steelman/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-23-yieldstar1390-product-card/index.html (+2ms) 
+21:29:07   ├─ /reviews/2026-10-24-c32-c37-stage-evidence-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-24-earnings-childress-evidence-followup/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-24-eight-dossier-revisions/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-24-ercot-event-identity-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-24-priority-execution-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-24-product-qualification-economics-review/index.html (+1ms) 
+21:29:07   ├─ /reviews/2026-10-24-scan-source-findings/index.html (+1ms) 
+21:29:07   ├─ /reviews/index.html (+697ms) 
+21:29:07   ├─ /rotation/index.html (+698ms) 
+21:29:08   ├─ /search/index.html (+1ms) 
+21:29:08   ├─ /signals/2026-10-09-scan-a/index.html (+2ms) 
+21:29:08   ├─ /signals/2026-10-09-scan-b/index.html (+1ms) 
+21:29:08   ├─ /signals/2026-10-09-seed-zhihu-consensus/index.html (+1ms) 
+21:29:08   ├─ /signals/2026-10-15-scan-a/index.html (+6ms) 
+21:29:08   ├─ /signals/2026-10-15-scan-b/index.html (+2ms) 
+21:29:08   ├─ /signals/2026-10-21-scan-a/index.html (+2ms) 
+21:29:08   ├─ /signals/2026-10-21-scan-b/index.html (+1ms) 
+21:29:08   ├─ /signals/2026-10-22-mh02-childress-baseline/index.html (+1ms) 
+21:29:08   ├─ /signals/2026-10-23-mh02-childress-followup/index.html (+1ms) 
+21:29:08   ├─ /signals/2026-10-23-scan-a/index.html (+2ms) 
+21:29:08   ├─ /signals/2026-10-23-scan-b/index.html (+1ms) 
+21:29:08   ├─ /signals/2026-10-24-scan-a/index.html (+4ms) 
+21:29:08   ├─ /signals/2026-10-24-scan-b/index.html (+1ms) 
+21:29:08   ├─ /signals/_delivery-ledger/index.html (+4ms) 
+21:29:08   ├─ /signals/_evidence-series/index.html (+11ms) 
+21:29:08   ├─ /signals/_focus-cards/index.html (+2ms) 
+21:29:08   ├─ /signals/_funding-quality/index.html (+6ms) 
+21:29:08   ├─ /signals/_liquidity/index.html (+1ms) 
+21:29:08   ├─ /signals/_migration-hypotheses/index.html (+1ms) 
+21:29:08   ├─ /signals/_monthly-revenue/index.html (+3ms) 
+21:29:08   ├─ /signals/_regional-power/index.html (+3ms) 
+21:29:08   ├─ /signals/_scan-list/index.html (+15ms) 
+21:29:08   ├─ /signals/_valuation-readiness/index.html (+1ms) 
+21:29:08   ├─ /signals/_weekly-status/index.html (+1ms) 
+21:29:08   ├─ /targets/index.html (+916ms) 
+21:29:09   ├─ /timeline/index.html (+695ms) 
+21:29:10   ├─ /index.html (+1.02s) 
+21:29:11 ✓ Completed in 12.84s.
+
+21:29:11 [build] ✓ Completed in 13.56s.
+21:29:11 [build] 239 page(s) built in 13.65s
+21:29:11 [build] Complete!
+
+Running Pagefind v1.5.2 (Extended)
+Running from: "site"
+Source:       "dist"
+Output:       "dist/pagefind"
+
+[Walking source directory]
+Found 239 files matching **/*.{html}
+
+[Parsing files]
+Found a data-pagefind-body element on the site.
+↳ Ignoring pages without this tag.
+
+[Reading languages]
+Discovered 1 language: zh-cn
+
+[Building search indexes]
+Total: 
+  Indexed 1 language
+  Indexed 238 pages
+  Indexed 21368 words
+  Indexed 0 filters
+  Indexed 0 sorts
+Note: Pagefind doesn't support stemming for the language zh-cn. 
+Search will still work, but will not match across root words.
+Note: Pagefind doesn't support stemming for the language zh-cn. 
+Search will still work, but will not match across root words.
+
+┌─────────────────────────────────────────────────────────────────────────┐
+│  Pagefind found references to the Default UI (pagefind-ui.js)           │
+│  on your site. The Default UI is supported and will continue            │
+│  to work.                                                               │
+│                                                                         │
+│  As of 1.5.0, if you are setting up a new integration, use the          │
+│  Component UI instead. It includes a search modal, better               │
+│  accessibility and customization: https://pagefind.app/docs/search-ui/  │
+└─────────────────────────────────────────────────────────────────────────┘
+
+Finished in 1.506 seconds
+check-dist：页面 239/239；禁词 0；内部术语 0；当前 22/22；逐字来源 10/10；链接 {"anchors":255,"segments":18,"companies":166}；导航/术语/风险 通过。
+TAP version 13
+# Subtest: P11：三个入口与新增框架页存在，原有编号不因光链重复
+ok 1 - P11：三个入口与新增框架页存在，原有编号不因光链重复
+  ---
+  duration_ms: 441.257083
+  type: 'test'
+  ...
+# Subtest: P11：实际构建脚本恢复主题、搜索和市场，未知主题安全退回
+ok 2 - P11：实际构建脚本恢复主题、搜索和市场，未知主题安全退回
+  ---
+  duration_ms: 1122.099292
+  type: 'test'
+  ...
+# Subtest: P14：进度页同时显示当前清单计数与明确标识的历史快照
+ok 3 - P14：进度页同时显示当前清单计数与明确标识的历史快照
+  ---
+  duration_ms: 49.303083
+  type: 'test'
+  ...
+# Subtest: P14：首页、汇报观察清单、进度和标的共用相同状态与真实链接
+ok 4 - P14：首页、汇报观察清单、进度和标的共用相同状态与真实链接
+  ---
+  duration_ms: 253.67375
+  type: 'test'
+  ...
+# Subtest: P14：新证据卡和现金核验页面可访问、保留边界说明
+ok 5 - P14：新证据卡和现金核验页面可访问、保留边界说明
+  ---
+  duration_ms: 1.496417
+  type: 'test'
+  ...
+# Subtest: P16页面：全景在首位，全部卡点及17层完整，无需脚本也可顺序阅读
+ok 6 - P16页面：全景在首位，全部卡点及17层完整，无需脚本也可顺序阅读
+  ---
+  duration_ms: 13.507625
+  type: 'test'
+  ...
+# Subtest: P16页面：每个卡点机制、公司与阶段精确来自现有Markdown
+ok 7 - P16页面：每个卡点机制、公司与阶段精确来自现有Markdown
+  ---
+  duration_ms: 16.169208
+  type: 'test'
+  ...
+# Subtest: P16页面：目录可搜索全部公司，原文/入口/脚本均存在
+ok 8 - P16页面：目录可搜索全部公司，原文/入口/脚本均存在
+  ---
+  duration_ms: 44.590959
+  type: 'test'
+  ...
+# Subtest: P5 dist：实际脚本读取环节参数、旧矩阵视图与隐藏载体锚点
+ok 9 - P5 dist：实际脚本读取环节参数、旧矩阵视图与隐藏载体锚点
+  ---
+  duration_ms: 1183.909041
+  type: 'test'
+  ...
+# Subtest: P5 dist：风险块位置与三页术语行来自真实正文布局
+ok 10 - P5 dist：风险块位置与三页术语行来自真实正文布局
+  ---
+  duration_ms: 287.513834
+  type: 'test'
+  ...
+# P2 pages passed: default 138 / total 290; company routes 22.
+# Subtest: tests/t10-pages.mjs
+ok 5 - tests/t10-pages.mjs
+  ---
+  duration_ms: 69.922542
+  type: 'test'
+  ...
+# Subtest: P3 五卡：成员、计数、颜色、研究触发和下一站与视图一致
+ok 12 - P3 五卡：成员、计数、颜色、研究触发和下一站与视图一致
+  ---
+  duration_ms: 1.934041
+  type: 'test'
+  ...
+# Subtest: P3 当前标签总数等于共识顶加确认中，不再混同产业汇报事实
+ok 13 - P3 当前标签总数等于共识顶加确认中，不再混同产业汇报事实
+  ---
+  duration_ms: 14.122416
+  type: 'test'
+  ...
+# Subtest: P3 候选：账本全部行加 C 级附录、无代码、评估链接和脚注
+ok 14 - P3 候选：账本全部行加 C 级附录、无代码、评估链接和脚注
+  ---
+  duration_ms: 1.087666
+  type: 'test'
+  ...
+# Subtest: P3 层级矩阵：六行位置句、三组条目、回溯起点与迁移原文
+ok 15 - P3 层级矩阵：六行位置句、三组条目、回溯起点与迁移原文
+  ---
+  duration_ms: 12.750333
+  type: 'test'
+  ...
+# Subtest: P3 缓解时间轴：档案行数和 2026Q4—2032Q4 季度轴
+ok 16 - P3 缓解时间轴：档案行数和 2026Q4—2032Q4 季度轴
+  ---
+  duration_ms: 1.632791
+  type: 'test'
+  ...
+# Subtest: P3 文案禁词与迁移路由
+ok 17 - P3 文案禁词与迁移路由
+  ---
+  duration_ms: 3.26875
+  type: 'test'
+  ...
+# Subtest: P4 dist：变化流默认至多 10 条，其余可展开且没有丢记录
+ok 18 - P4 dist：变化流默认至多 10 条，其余可展开且没有丢记录
+  ---
+  duration_ms: 126.675375
+  type: 'test'
+  ...
+# Subtest: P4 dist：五类预测与实际同列、空节点提示、原文条件及质量冲突数
+ok 19 - P4 dist：五类预测与实际同列、空节点提示、原文条件及质量冲突数
+  ---
+  duration_ms: 21.218209
+  type: 'test'
+  ...
+# Subtest: P4 dist：两页风险块五句与设计展示措辞一致；术语来自知识库
+ok 20 - P4 dist：两页风险块五句与设计展示措辞一致；术语来自知识库
+  ---
+  duration_ms: 83.573791
+  type: 'test'
+  ...
+# Subtest: P4 dist：新标记只在有效上次访问之后显示，受限存储不阻断；静态过期提示可更新
+ok 21 - P4 dist：新标记只在有效上次访问之后显示，受限存储不阻断；静态过期提示可更新
+  ---
+  duration_ms: 33.01225
+  type: 'test'
+  ...
+# Subtest: P4 dist：页面无交易指令词、价格表现徽章或确信用词
+ok 22 - P4 dist：页面无交易指令词、价格表现徽章或确信用词
+  ---
+  duration_ms: 60.271875
+  type: 'test'
+  ...
+# Subtest: P15 dist：汇报标题、覆盖统计与导航吻合真实知识库
+ok 23 - P15 dist：汇报标题、覆盖统计与导航吻合真实知识库
+  ---
+  duration_ms: 32.108834
+  type: 'test'
+  ...
+# Subtest: P15 dist：十节正文逐字保留、目录锚点完整且唯一
+ok 24 - P15 dist：十节正文逐字保留、目录锚点完整且唯一
+  ---
+  duration_ms: 42.271541
+  type: 'test'
+  ...
+# Subtest: P15 dist：全景全部17层，数量与地图链接来自对应原文
+ok 25 - P15 dist：全景全部17层，数量与地图链接来自对应原文
+  ---
+  duration_ms: 29.541625
+  type: 'test'
+  ...
+# Subtest: P15 dist：84项附录逐一可追溯，未建档不伪造档案或已核事实
+ok 26 - P15 dist：84项附录逐一可追溯，未建档不伪造档案或已核事实
+  ---
+  duration_ms: 3.880709
+  type: 'test'
+  ...
+# Subtest: P15 dist：来源有日期/性质/限度，时间线与条件迁移保留反证
+ok 27 - P15 dist：来源有日期/性质/限度，时间线与条件迁移保留反证
+  ---
+  duration_ms: 9.335375
+  type: 'test'
+  ...
+# Subtest: P15 dist：所有正文表格有字段标签与表头语义，页面保留打印布局
+ok 28 - P15 dist：所有正文表格有字段标签与表头语义，页面保留打印布局
+  ---
+  duration_ms: 3.732333
+  type: 'test'
+  ...
+# Subtest: P15 dist：打印按钮实际调用，打印展开附录并恢复原状态
+ok 29 - P15 dist：打印按钮实际调用，打印展开附录并恢复原状态
+  ---
+  duration_ms: 10.347334
+  type: 'test'
+  ...
+# Subtest: P15 dist：手机目录折叠，切换桌面宽度时重新展开
+ok 30 - P15 dist：手机目录折叠，切换桌面宽度时重新展开
+  ---
+  duration_ms: 5.708125
+  type: 'test'
+  ...
+# Subtest: T5 dist：演化页和档案截至线使用对应季度网格列
+ok 31 - T5 dist：演化页和档案截至线使用对应季度网格列
+  ---
+  duration_ms: 248.636666
+  type: 'test'
+  ...
+# Subtest: T5 dist：演化 KPI、三栏标题、44 季度与全部登记演化行、双端导航
+ok 32 - T5 dist：演化 KPI、三栏标题、44 季度与全部登记演化行、双端导航
+  ---
+  duration_ms: 20.693708
+  type: 'test'
+  ...
+# Subtest: T5 dist：三栏卡片吻合规则，长期停留单列，登记附录不混入卡片
+ok 33 - T5 dist：三栏卡片吻合规则，长期停留单列，登记附录不混入卡片
+  ---
+  duration_ms: 9.19125
+  type: 'test'
+  ...
+# Subtest: T5 dist：全部档案小图与四字段，缺历程提示跟随数据
+ok 34 - T5 dist：全部档案小图与四字段，缺历程提示跟随数据
+  ---
+  duration_ms: 138.870958
+  type: 'test'
+  ...
+# Subtest: T5 dist：实际演化筛选脚本组合层级/级别/阶段/两开关，空态与重置
+ok 35 - T5 dist：实际演化筛选脚本组合层级/级别/阶段/两开关，空态与重置
+  ---
+  duration_ms: 7.156416
+  type: 'test'
+  ...
+# Subtest: P1 dist：七格、17 层与全部档案直链，旧首页演化条移除
+ok 36 - P1 dist：七格、17 层与全部档案直链，旧首页演化条移除
+  ---
+  duration_ms: 63.259875
+  type: 'test'
+  ...
+# Subtest: T4 dist：台账新列、筛选器、状态与准入标记对应数据
+ok 37 - T4 dist：台账新列、筛选器、状态与准入标记对应数据
+  ---
+  duration_ms: 9.634458
+  type: 'test'
+  ...
+# Subtest: T4 dist：所有档案三徽章；节点仅在有记录时展示，顺序与状态准确
+ok 38 - T4 dist：所有档案三徽章；节点仅在有记录时展示，顺序与状态准确
+  ---
+  duration_ms: 112.227125
+  type: 'test'
+  ...
+# Subtest: T4 dist：实际台账脚本组合新筛选、搜索、重置与排序
+ok 39 - T4 dist：实际台账脚本组合新筛选、搜索、重置与排序
+  ---
+  duration_ms: 10.719667
+  type: 'test'
+  ...
+# Subtest: T4 dist：面板十卡、状态分布、未知、阶段候选与原文链接
+ok 40 - T4 dist：面板十卡、状态分布、未知、阶段候选与原文链接
+  ---
+  duration_ms: 49.740834
+  type: 'test'
+  ...
+# Subtest: T4 dist：研究质量、被否定假说、独立账本入口与信号流
+ok 41 - T4 dist：研究质量、被否定假说、独立账本入口与信号流
+  ---
+  duration_ms: 40.462541
+  type: 'test'
+  ...
+# Subtest: T4 dist：桌面面板导航、移动五项与 viewport 在五类变更页齐全
+ok 42 - T4 dist：桌面面板导航、移动五项与 viewport 在五类变更页齐全
+  ---
+  duration_ms: 151.96925
+  type: 'test'
+  ...
+# Subtest: Phase 4 dist：C65 评级、阶段原文和三维徽章与当前档案一致
+ok 43 - Phase 4 dist：C65 评级、阶段原文和三维徽章与当前档案一致
+  ---
+  duration_ms: 27.686708
+  type: 'test'
+  ...
+# Subtest: Phase 4 dist：新账本存在，折叠保留全部正文、表格、唯一目录锚点
+ok 44 - Phase 4 dist：新账本存在，折叠保留全部正文、表格、唯一目录锚点
+  ---
+  duration_ms: 248.567416
+  type: 'test'
+  ...
+# Subtest: Phase 4 dist：账本目录与深链接自动展开目标节，非法锚点不报错
+ok 45 - Phase 4 dist：账本目录与深链接自动展开目标节，非法锚点不报错
+  ---
+  duration_ms: 5.398625
+  type: 'test'
+  ...
+# Subtest: P1：七格计数与代表代码完全来自构建数据
+ok 46 - P1：七格计数与代表代码完全来自构建数据
+  ---
+  duration_ms: 3.963125
+  type: 'test'
+  ...
+# Subtest: P1：17 层、全部唯一卡点，默认展开 = 当前紧张 + 接下来
+ok 47 - P1：17 层、全部唯一卡点，默认展开 = 当前紧张 + 接下来
+  ---
+  duration_ms: 3.600875
+  type: 'test'
+  ...
+# Subtest: P1：行字段、阶段、子行、代码纯度、登记标注及高亮吻合数据
+ok 48 - P1：行字段、阶段、子行、代码纯度、登记标注及高亮吻合数据
+  ---
+  duration_ms: 13.334625
+  type: 'test'
+  ...
+# Subtest: P1：横幅、变化流、KPI 三个日期及过期提示
+ok 49 - P1：横幅、变化流、KPI 三个日期及过期提示
+  ---
+  duration_ms: 7.444917
+  type: 'test'
+  ...
+# Subtest: P1：十条一句话逐字命中 Markdown，全部判断直接取视图数据
+ok 50 - P1：十条一句话逐字命中 Markdown，全部判断直接取视图数据
+  ---
+  duration_ms: 149.219167
+  type: 'test'
+  ...
+# Subtest: P1：下一站按起点排序前三，边界保留 BRIEF 原句且无禁词
+ok 51 - P1：下一站按起点排序前三，边界保留 BRIEF 原句且无禁词
+  ---
+  duration_ms: 4.424
+  type: 'test'
+  ...
+1..51
+# tests 51
+# suites 0
+# pass 51
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 2977.418542

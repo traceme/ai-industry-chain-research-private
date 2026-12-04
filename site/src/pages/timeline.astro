@@ -1,0 +1,93 @@
+---
+import Base from '../layouts/Base.astro';
+import Chip from '../components/Chip.astro';
+import EvolutionTrack from '../components/EvolutionTrack.astro';
+import EvolutionCard from '../components/EvolutionCard.astro';
+import { loadKnowledgeBase } from '../lib/load';
+import { STAGES, STAGE_NAMES, quarterIndex, quarterLabelOf } from '../lib/kb';
+import { TIMELINE_AXIS, MIGRATION_LAYERS, asOfQuarter, timelineRows, currentBinding, upcoming, expectedRelief, longStay } from '../lib/views';
+const kb = loadKnowledgeBase();
+const current = currentBinding(kb), next = upcoming(kb), relief = expectedRelief(kb), long = longStay(kb);
+const longIds = new Set(long.map((e) => e.id));
+const rows = timelineRows(kb), asOf = asOfQuarter(kb);
+const layers = [...MIGRATION_LAYERS.map((l) => l.title), '背景与延伸'];
+const filled = kb.constraints.filter((c) => c.history.length).length;
+const quarters = Array.from({ length: 44 }, (_, i) => quarterLabelOf(quarterIndex(TIMELINE_AXIS[0])! + i));
+---
+<Base title="演化" active="/timeline/" wide>
+  <div class="page-heading"><p class="kicker">时间演化 / 当前与接下来</p><h1>演化</h1><p class="lead">从阶段起点读到研究观察窗，再核验供给响应的节点。</p></div>
+  <section class="kpi-bar evolution-kpis" aria-label="演化概况">
+    <div data-kpi="current"><strong>{current.length}</strong><span>当前</span></div>
+    <div data-kpi="upcoming"><strong>{next.entries.length}</strong><span>接下来</span></div>
+    <div data-kpi="relief"><strong>{relief.length}</strong><span>预计缓解</span></div>
+    <div data-kpi="history"><strong>{filled} / {kb.constraints.length}</strong><span>历程已填 / 档案数</span></div>
+    <div data-kpi="asof"><strong>{asOf === null ? '未知' : quarterLabelOf(asOf)}</strong><span>数据截至季度</span></div>
+  </section>
+  <p class="evolution-link"><a href="#evolution-chart">跳到演化图 ↓</a></p>
+  <div class="evolution-columns">
+    <section class="panel" aria-labelledby="binding-heading" data-evolution-column="current"><header class="evolution-column-heading"><h2 id="binding-heading">当前卡点</h2>
+      <p class="source-note">档案 S2 / S3 且供需局部或普遍紧张。长期停留计入当前总数。</p></header>
+      {current.filter((e) => !longIds.has(e.id)).map((entry) => <EvolutionCard entry={entry} />)}
+      {!current.length && <p>未知</p>}
+      <section class="evolution-long-stay"><h3>技术垄断型长期停留</h3>{long.map((entry) => <EvolutionCard entry={entry} />)}{!long.length && <p class="source-note">暂无符合项</p>}</section>
+    </section>
+    <section class="panel" aria-labelledby="upcoming-heading" data-evolution-column="upcoming"><header class="evolution-column-heading"><h2 id="upcoming-heading">接下来的卡点</h2>
+      <p class="source-note">档案 S0 / S1；或下一阶段 S1 / S2 且观察窗始于截至季度之后第 1—6 个季度。</p></header>
+      {next.entries.map((entry) => <EvolutionCard entry={entry} />)}{!next.entries.length && <p>未知</p>}
+      <details class="evolution-appendix"><summary>C 级登记假设附录（{next.appendix.length}）</summary><p>登记假设，未核验</p><div class="chips">{next.appendix.map((entry) => <Chip entry={entry} />)}</div>{!next.appendix.length && <p>暂无符合项</p>}</details>
+    </section>
+    <section class="panel" aria-labelledby="relief-heading" data-evolution-column="relief"><header class="evolution-column-heading"><h2 id="relief-heading">预计进入供给响应</h2>
+      <p class="source-note">预计下一阶段 S4，按观察窗起点排序；未知列于末尾。</p></header>
+      {relief.map((entry) => <EvolutionCard entry={entry} relief />)}{!relief.length && <p>未知</p>}
+    </section>
+  </div>
+  <h2 id="evolution-chart">阶段演化图</h2>
+  <p class="source-note" id="evolution-note">2022Q1—2032Q4，共 44 个季度。竖线为数据截至季度的右边界；横向滚动查看完整时间轴。缺历程只从标注季度绘制；标注日未知不猜起点。超轴区间裁切，悬浮保留原始区间、事件与来源日期。</p>
+  <form class="filters" id="evolution-filters" data-pagefind-ignore>
+    <label>层级<select name="layer"><option value="">全部层级</option>{layers.map((layer) => <option>{layer}</option>)}</select></label>
+    <label>级别<select name="grade"><option value="">全部级别</option>{['A', 'B', 'C', 'D'].map((grade) => <option>{grade}</option>)}</select></label>
+    <label>阶段<select name="stage"><option value="">全部阶段</option>{STAGES.map((stage) => <option value={stage}>{stage} {STAGE_NAMES[stage]}</option>)}</select></label>
+    <label class="checkbox"><input name="only-a" type="checkbox" />只看 A 级</label>
+    <label class="checkbox"><input name="history" type="checkbox" />只看有历程</label>
+    <button type="reset" class="text-button">重置</button>
+  </form>
+  <p class="source-note" id="evolution-count" aria-live="polite">显示 {rows.length} / {rows.length} 条</p>
+  <div class="table-scroll evolution-scroll" tabindex="0" role="region" aria-label="阶段演化季度图" aria-describedby="evolution-note">
+    <div class="evolution-chart">
+      <div class="evolution-row evolution-head"><div>卡点 / 级别 / 当前阶段<br />截至 {asOf === null ? '未知' : quarterLabelOf(asOf)}</div><div><div class="evolution-grid evolution-years">{Array.from({ length: 11 }, (_, i) => <span style={`grid-column: ${i * 4 + 1} / span 4`}>{2022 + i}</span>)}</div><div class="evolution-grid evolution-quarters">{quarters.map((q) => <span title={q}>{q.slice(-2)}</span>)}</div></div></div>
+      {layers.map((layer) => <section data-evolution-group={layer}><h3 class="timeline-group">{layer}</h3>
+        {rows.filter((r) => r.layer === layer).map((row) => <div class="evolution-row" data-evolution-row={row.entry.id} data-layer={row.layer} data-grade={row.entry.grade} data-stage={row.entry.stage} data-kind={row.kind}>
+          <div class="evolution-label"><a href={`/c/${row.entry.id}/`} title={`${row.entry.id} ${row.entry.name}`}>{row.entry.id} {row.entry.name}</a><div><span class="grade">{row.entry.grade}</span> <span class="pill" data-stage={row.entry.stage}>{row.entry.stage}</span> <small>{row.kind === 'history' ? '回溯推断' : row.kind === 'current-only' ? '历程未填' : '登记假设，未核验'}</small></div></div>
+          <EvolutionTrack row={row} />
+        </div>)}
+      </section>)}
+    </div>
+  </div>
+  <p class="empty-state" id="evolution-no-results" hidden={rows.length > 0}>没有符合筛选条件的卡点。</p>
+  <section class="legend" aria-label="演化图例"><div>{STAGES.map((stage) => <span class="pill" data-stage={stage}>{stage} {STAGE_NAMES[stage]}</span>)}</div>
+    <p>实心：历史与当前阶段 · 虚线起点：不详 · 空心短段：登记假设 · 斜纹：下一阶段观察窗 · 细下划线：缓解窗口 · 刻度：缓解节点 · 竖线：数据截至。</p>
+    <p>实心为回溯推断的历史，斜纹为研究观察窗，属于待检验假设；S 标签只表示周期位置。</p><p class="charter-rule">S3 触发退出复核（研究触发，不是交易指令）。</p>
+  </section>
+</Base>
+<script is:inline>
+  (() => {
+    const form = document.getElementById('evolution-filters');
+    const rows = [...document.querySelectorAll('[data-evolution-row]')];
+    const groups = [...document.querySelectorAll('[data-evolution-group]')];
+    const update = () => {
+      const values = new FormData(form);
+      for (const row of rows) {
+        row.hidden = ['layer', 'grade', 'stage'].some((key) => values.get(key) && values.get(key) !== row.dataset[key]) ||
+          (values.has('only-a') && row.dataset.grade !== 'A') || (values.has('history') && row.dataset.kind !== 'history');
+      }
+      for (const group of groups) group.hidden = !rows.some((row) => !row.hidden && row.dataset.layer === group.dataset.evolutionGroup);
+      const count = rows.filter((row) => !row.hidden).length;
+      document.getElementById('evolution-count').textContent = `显示 ${count} / ${rows.length} 条`;
+      document.getElementById('evolution-no-results').hidden = count > 0;
+    };
+    form.addEventListener('change', update);
+    form.addEventListener('submit', (event) => event.preventDefault());
+    form.addEventListener('reset', () => setTimeout(update, 0));
+    update();
+  })();
+</script>

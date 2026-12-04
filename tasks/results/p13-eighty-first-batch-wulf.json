@@ -1,0 +1,179 @@
+{
+  "asOf": "2026-10-16",
+  "sources": {
+    "q4": {
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000026/terawulfq42025investorpr.htm",
+      "publicationDate": "2026-02-26",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch81-wulf-q4-presentation.txt",
+      "sha256": "742fca78edac465a2959f1b6a08681b6d6daac424a429ed9acc9dd2b035dcbec",
+      "slide": 13,
+      "imageURL": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000026/terawulfq42025investorpr013.jpg",
+      "imagePath": "/tmp/ai-chain-p13-20261015/batch81-wulf-q4-slide13.jpg",
+      "imageSha256": "ecad61a2e19fc46a1e6641cfe666223f53b28838a4ad481baffd12f229439c7c",
+      "independence": "同一发行人跨期简报，不计独立客户证明"
+    },
+    "q1": {
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000083/terawulfq12026investorpr.htm",
+      "publicationDate": "2026-05-08",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch81-wulf-q1-presentation.txt",
+      "sha256": "dbf28c4ceb2c0bff5d9750f1123c8e2a276bd9d2d5bb2891afdc6370768fcba0",
+      "slide": 17,
+      "imageURL": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000083/terawulfq12026investorpr017.jpg",
+      "imagePath": "/tmp/ai-chain-p13-20261015/batch81-wulf-q1-slide17.jpg",
+      "imageSha256": "b3add43a500fed2a6f1f741c2e0efdc1a213d6d19767437c856da9ce4be49a70",
+      "independence": "同一发行人跨期简报，不计独立客户证明"
+    },
+    "q2": {
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000162/terawulfq22026investorpr.htm",
+      "publicationDate": "2026-08-05",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch81-wulf-q2-presentation.txt",
+      "sha256": "928505f14f2338004fa7eb0fafa5f3f7016387cf0aab0fc3529298adf9aa01c6",
+      "slide": 20,
+      "imageURL": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000162/terawulfq22026investorpr020.jpg",
+      "imagePath": "/tmp/ai-chain-p13-20261015/batch81-wulf-q2-slide20.jpg",
+      "imageSha256": "042ce6668fb96fc9a0f8447caab74f544afd50e987e856d6ad852ada148aefdc",
+      "independence": "同一发行人跨期简报，不计独立客户证明"
+    },
+    "q2-slide14": {
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000162/terawulfq22026investorpr014.jpg",
+      "publicationDate": "2026-08-05",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch81-wulf-q2-slide14.jpg",
+      "sha256": "930c9519a0a0775a8cb176ae60a41664a83d5a8ae494eaff76188618150da83a",
+      "independence": "同一发行人Q2简报"
+    },
+    "q2-slide21": {
+      "url": "https://investors.terawulf.com/sec-filings/all-sec-filings/content/0001083301-26-000162/terawulfq22026investorpr021.jpg",
+      "publicationDate": "2026-08-05",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch81-wulf-q2-slide21.jpg",
+      "sha256": "ce8beeeb080aeb65f0a4e05713cbda01b1806a6c0734e6654a9f428af89b6870",
+      "independence": "同一发行人Q2简报"
+    }
+  },
+  "receipt": {
+    "transaction": "Abernathy JV interest sale",
+    "receivedUSDmillion": "250",
+    "receivedWhen": "2026年七月初，未给确切到账日",
+    "disclosed": "2026-08-05",
+    "source": "q2",
+    "slide": 20,
+    "original": "Excludes $250M of proceeds received in early July for first payment (of three) of Abernathy JV exit.",
+    "nature": "发行人披露的处置现金实收，不是租金",
+    "remainingContractualUSDmillion": [
+      "150",
+      "约130，可调整"
+    ],
+    "laterPaymentsVerified": false
+  },
+  "capitalObservations": [
+    {
+      "asOf": "2026-01-31",
+      "source": "q4",
+      "originalUnit": "百万美元",
+      "cash": "3023",
+      "reserves": "452",
+      "adjustedCash": "2571",
+      "capexSpend": "850",
+      "capexRemaining": "2377",
+      "sumSpendAndRemaining": "3227",
+      "scope": "剩余支出含应急预算；非2025年末观测"
+    },
+    {
+      "asOf": "2026-03-31",
+      "source": "q1",
+      "originalUnit": "十亿美元，一位小数",
+      "cash": "2800",
+      "reserves": "500",
+      "adjustedCash": "2300",
+      "capexSpend": "1500",
+      "capexRemaining": "2200",
+      "sumSpendAndRemaining": "3700",
+      "scope": "剩余支出含应急预算；金额为简报约数"
+    },
+    {
+      "asOf": "2026-06-30",
+      "source": "q2",
+      "originalUnit": "十亿美元，一位小数",
+      "cash": "1900",
+      "reserves": "400",
+      "adjustedCash": "1500",
+      "capexSpend": "2300",
+      "capexRemaining": "1700",
+      "sumSpendAndRemaining": "4000",
+      "scope": "已投入及剩余均排除母公司承担并通过增租回收的租户装修；金额为简报约数"
+    }
+  ],
+  "committedCapex": {
+    "source": "q2-slide21",
+    "scope": "WULF Compute含CB-2至CB-5",
+    "whole": [
+      84,
+      6,
+      10
+    ],
+    "CB3": [
+      93,
+      4,
+      3
+    ],
+    "CB4": [
+      83,
+      6,
+      11
+    ],
+    "CB5": [
+      81,
+      7,
+      12
+    ],
+    "columns": [
+      "已承诺",
+      "后五大未完成采购",
+      "其他剩余"
+    ],
+    "limit": "已承诺加重点采购的调整口径不是已付现金或竣工比例"
+  },
+  "fitOut": {
+    "source": "q2-slide14",
+    "contributionUSDmillion": "约150",
+    "incurredThrough": "2026-06-30",
+    "amendmentDate": "2026-07-05",
+    "futureTreatment": "7月5日之后装修按修约由租户现金支付并加少量毛利；实际收款未核",
+    "limit": "不能将约150全部再扣剩余建设预算，须识别已付/未付及范围"
+  },
+  "conditionalBridge": {
+    "old": "11523.633",
+    "newReceiptAdjustment": "-250",
+    "adjusted": "11273.633",
+    "unit": "百万美元",
+    "isCurrentEV": false,
+    "limit": "沿用第64批其他假设，仅隔离已确认第一笔处置现金；尾款债权、税费及其他期后现金未配齐"
+  },
+  "probes": [
+    {
+      "platform": "Exa",
+      "target": "apld",
+      "result": "免费MCP限流；转官方网页与原图",
+      "path": "/tmp/ai-chain-p13-20261015/batch81-apld-search.txt"
+    },
+    {
+      "platform": "Exa",
+      "target": "wulf",
+      "result": "免费MCP限流；转官方网页与原图",
+      "path": "/tmp/ai-chain-p13-20261015/batch81-wulf-search.txt"
+    }
+  ],
+  "coreComplete": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limitations": [
+    "三次预算范围/精度不同，不当三期核心实际现金或成本超支证据",
+    "250处置现金不当客户租金，也不能提前确认全部530",
+    "项目调整现金与预算差不是经核全部融资缺口",
+    "其他项目TBD、装修未付及租金实收仍缺"
+  ]
+}

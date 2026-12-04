@@ -1,0 +1,128 @@
+{
+  "checkedAt": "2026-11-05T01:55:27.526693+00:00",
+  "scope": "before both scheduled events; documents available at retrieval only",
+  "records": [
+    {
+      "id": "iren-news",
+      "url": "https://iren.com/investors/news",
+      "requestedAt": "2026-11-05T01:52:28.280131+00:00",
+      "retrievedAt": "2026-11-05T01:52:31.272070+00:00",
+      "transport": "jina_extracted_text",
+      "httpStatus": "200",
+      "returncode": 0,
+      "path": "/tmp/ai-chain-20261105/iren-news.txt",
+      "sha256": "3010bfbbe5585b2e73c0021ee661537068d45cf68994d61ca0e9e9239a346239",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/iren-news.txt",
+      "scope": "current_directory_or_pending_status"
+    },
+    {
+      "id": "iren-reports",
+      "url": "https://iren.com/investors/reports",
+      "requestedAt": "2026-11-05T01:52:28.280390+00:00",
+      "retrievedAt": "2026-11-05T01:52:30.935340+00:00",
+      "transport": "jina_extracted_text",
+      "httpStatus": "200",
+      "returncode": 0,
+      "path": "/tmp/ai-chain-20261105/iren-reports.txt",
+      "sha256": "880c72577ee670263cdbf2dc7e104d0a2a323089fec8c2d6c2a4c0f91797a7ed",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/iren-reports.txt",
+      "scope": "cookie_only_not_adopted_web_fallback"
+    },
+    {
+      "id": "ros-meeting",
+      "url": "https://www.ercot.com/calendar/11052026-ROS-Meeting",
+      "requestedAt": "2026-11-05T01:52:28.282153+00:00",
+      "retrievedAt": "2026-11-05T01:52:30.201354+00:00",
+      "transport": "jina_extracted_text",
+      "httpStatus": "200",
+      "returncode": 0,
+      "path": "/tmp/ai-chain-20261105/ros-meeting.txt",
+      "sha256": "398e0e4f0fc41551eb3d45099c2cdd39bbeb8a26d4aa43c788a089fad3618cd7",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/ros-meeting.txt",
+      "scope": "current_directory_or_pending_status"
+    },
+    {
+      "id": "nogrr289",
+      "url": "https://www.ercot.com/mktrules/issues/NOGRR289",
+      "requestedAt": "2026-11-05T01:52:28.282785+00:00",
+      "retrievedAt": "2026-11-05T01:52:30.125937+00:00",
+      "transport": "jina_extracted_text",
+      "httpStatus": "200",
+      "returncode": 0,
+      "path": "/tmp/ai-chain-20261105/nogrr289.txt",
+      "sha256": "5f2c8d89396603cc29693a6cc2cdabfe984e33f9cf3a8456bce6467a5eaf9f64",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/nogrr289.txt",
+      "scope": "current_directory_or_pending_status"
+    },
+    {
+      "id": "ros-agenda-v2",
+      "url": "https://www.ercot.com/files/docs/2026/11/04/02.-ROS-Agenda-20261105.v2.docx",
+      "requestedAt": "2026-11-05T01:53:42.250783+00:00",
+      "retrievedAt": "2026-11-05T01:53:43.579921+00:00",
+      "path": "/tmp/ai-chain-20261105/ros-agenda-v2.docx",
+      "httpStatus": "200",
+      "returncode": 0,
+      "sha256": "b9e91bdd85deadd749be8a27eb880653c7fdeb582a25d94c52faae737c0cdc68",
+      "validZip": true,
+      "mediaFiles": [],
+      "chartFiles": [],
+      "textPath": "/tmp/ai-chain-20261105/ros-agenda-v2.txt",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/ros-agenda-v2.docx",
+      "scope": "premeeting_original_not_postmeeting_decision",
+      "publishedOn": "2026-11-04"
+    },
+    {
+      "id": "ros-agenda-v2-text",
+      "url": "https://www.ercot.com/files/docs/2026/11/04/02.-ROS-Agenda-20261105.v2.docx",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/ros-agenda-v2.txt",
+      "sha256": "254fcd30d2058d7f9e8464cbfee6602f00008ce6dbf6af50c6afb096a395ffe6",
+      "derivedFrom": "ros-agenda-v2",
+      "transport": "office_xml_text",
+      "scope": "complete slide text / document XML; no rendered-page visual verification"
+    },
+    {
+      "id": "gtc-update",
+      "url": "https://www.ercot.com/files/docs/2026/11/04/05.-ERCOT_GTC_Updates_ROS_November-2026.pptx",
+      "requestedAt": "2026-11-05T01:53:43.585295+00:00",
+      "retrievedAt": "2026-11-05T01:53:45.484367+00:00",
+      "path": "/tmp/ai-chain-20261105/gtc-update.pptx",
+      "httpStatus": "200",
+      "returncode": 0,
+      "sha256": "2fe76e520f3b9bf6f52e8a0523fe35f5fd239f6073d9b5207aefd7c78078c3e7",
+      "validZip": true,
+      "mediaFiles": [
+        "ppt/media/image5.svg",
+        "ppt/media/image7.svg",
+        "ppt/media/image8.svg",
+        "ppt/media/image4.svg",
+        "ppt/media/image6.svg",
+        "ppt/media/image2.svg",
+        "ppt/media/image3.svg",
+        "ppt/media/image9.png",
+        "ppt/media/image1.svg"
+      ],
+      "chartFiles": [],
+      "textPath": "/tmp/ai-chain-20261105/gtc-update.txt",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/gtc-update.pptx",
+      "scope": "premeeting_original_not_postmeeting_decision",
+      "publishedOn": "2026-11-04"
+    },
+    {
+      "id": "gtc-update-text",
+      "url": "https://www.ercot.com/files/docs/2026/11/04/05.-ERCOT_GTC_Updates_ROS_November-2026.pptx",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/gtc-update.txt",
+      "sha256": "cb9b9ca593be4a32e358643dfbff223d2eb40b34d14cbd81f41317922e5caf3e",
+      "derivedFrom": "gtc-update",
+      "transport": "office_xml_text",
+      "scope": "complete slide text / document XML; no rendered-page visual verification"
+    },
+    {
+      "id": "web-official",
+      "archivePath": "sources/archive/2026-11-05-iren-ros/web-official.json",
+      "sha256": "cb47e358c814796e36339dd968269d89f24c762d59cb105ebfe5673946ceeb8f",
+      "archivedAt": "2026-11-05T01:55:27.526693+00:00",
+      "transport": "web_tool_response_bundle",
+      "scope": "includes failed NOGRR web response; NOGRR body instead obtained through Jina"
+    }
+  ]
+}

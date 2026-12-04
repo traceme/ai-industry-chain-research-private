@@ -1,0 +1,13 @@
+---
+import { loadGuide } from '../lib/load-guide';
+const guide = loadGuide();
+const first = guide.companies[0];
+const value = guide.values.find(c => c.ticker === first?.ticker);
+---
+<section class="research-summary" aria-labelledby="us-review-heading">
+  <p class="kicker">从产业判断到公司选择 · 价格 {guide.priceDates.join('、') || '未知'}</p>
+  <h2 id="us-review-heading">{first ? `${first.ticker}优先研究，价格与质量分开判断。` : '公司现金与价格仍待配对。'}</h2>
+  <p>{first?.thesis ?? '尚未登记公司比较判断。'}{value && ` 相对基准价值折价约${(value.scenarios['基准'].marginToValue * 100).toFixed(0)}%，仍需验证现金假设。`}</p>
+  <div class="summary-links"><a href="/compare/#company-values">比较{guide.values.length}家公司的现金与价格</a><a href="/compare/us/">查看完整美股筛查</a></div>
+  <p class="source-note">公司复核与季度产业判断各有日期；行情截至原复核日，非实时报价。{guide.review && <a href={`/reviews/${guide.review}/`}>复核依据</a>}</p>
+</section>

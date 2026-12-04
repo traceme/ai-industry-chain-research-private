@@ -1,0 +1,238 @@
+{
+  "recordedAt": "2026-11-07T09:10:27.604566+00:00",
+  "scope": "targeted contract and cash follow-up; outside SQLite pilot; no new operating observation",
+  "attempts": [
+    {
+      "id": "submissions",
+      "url": "https://data.sec.gov/submissions/CIK0001878848.json",
+      "requestedAt": "2026-11-07T09:07:42.574167+00:00",
+      "retrievedAt": "2026-11-07T09:07:44.535316+00:00",
+      "httpStatus": "200",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/submissions.txt",
+      "sha256": "6a03a94fd03dfe42d4e57562822f90e34ad1a735fc1337ceba4ba2182acf82de",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/adopted/submissions.txt",
+      "adopted": true,
+      "exclusion": null
+    },
+    {
+      "id": "q1-exhibits",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/0001878848-26-000066-index.html",
+      "requestedAt": "2026-11-07T09:07:42.574504+00:00",
+      "retrievedAt": "2026-11-07T09:07:44.615691+00:00",
+      "httpStatus": "200",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/q1-exhibits.txt",
+      "sha256": "264652b07f2b114a6140a50aee1d5ca52cd80d28cb35f9ec1f7e292ed82bc8a2",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/adopted/q1-exhibits.txt",
+      "adopted": true,
+      "exclusion": null
+    },
+    {
+      "id": "iren-news",
+      "url": "https://iren.com/investors/news-releases",
+      "requestedAt": "2026-11-07T09:07:42.575862+00:00",
+      "retrievedAt": "2026-11-07T09:07:48.409477+00:00",
+      "httpStatus": "200",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/iren-news.txt",
+      "sha256": "5f75621b1498c986980993ca01f6f591033a717074f69ff98accc034ecba7250",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/iren-news.txt",
+      "adopted": false,
+      "exclusion": "cookie_only"
+    },
+    {
+      "id": "annual",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+      "requestedAt": "2026-11-07T09:07:54.024703+00:00",
+      "retrievedAt": "2026-11-07T09:07:57.902182+00:00",
+      "httpStatus": "200",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/annual.txt",
+      "sha256": "9e4ed8cf00f2364f61044f995374ad56f599e36109cedd2b08c728ba0c8126ce",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/adopted/annual.txt",
+      "adopted": true,
+      "exclusion": null
+    },
+    {
+      "id": "quarter",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000066/iren-20260930.htm",
+      "requestedAt": "2026-11-07T09:07:54.024914+00:00",
+      "retrievedAt": "2026-11-07T09:07:55.515294+00:00",
+      "httpStatus": "200",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/quarter.txt",
+      "sha256": "076a019e7bba5a481318fac1c8e1867c7f921e57581780ed3f9c7cc99f31506a",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/adopted/quarter.txt",
+      "adopted": true,
+      "exclusion": null
+    },
+    {
+      "id": "news-gcs",
+      "url": "https://iren.gcs-web.com/news-releases",
+      "requestedAt": "2026-11-07T09:07:54.024989+00:00",
+      "retrievedAt": "2026-11-07T09:07:56.064235+00:00",
+      "httpStatus": "200",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/news-gcs.txt",
+      "sha256": "41e935185c79f450254cf32857bf56248a76ac33dd8d1c93e7a106023a6bf27c",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/adopted/news-gcs.txt",
+      "adopted": true,
+      "exclusion": null
+    },
+    {
+      "id": "sow",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem.htm",
+      "requestedAt": "2026-11-07T09:08:09.097709+00:00",
+      "retrievedAt": "2026-11-07T09:08:10.964646+00:00",
+      "httpStatus": "200",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/sow.txt",
+      "sha256": "efb1a863aa44a0930d3e44b2d44b88fd4a272aca88138dbeffbac08e999e6c8e",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/adopted/sow.txt",
+      "adopted": true,
+      "exclusion": null
+    },
+    {
+      "id": "original8k",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000114036125040072/ef20058139_8k.htm",
+      "requestedAt": "2026-11-07T09:08:09.098682+00:00",
+      "retrievedAt": "2026-11-07T09:08:25.453920+00:00",
+      "httpStatus": "200",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/original8k.txt",
+      "sha256": "869fa0e317969bd7c7c1546274e1fe2331ff1417dcd80e30be696a7f4db4a409",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/adopted/original8k.txt",
+      "adopted": true,
+      "exclusion": null
+    },
+    {
+      "id": "latest8k",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000065/iren-20261105.htm",
+      "requestedAt": "2026-11-07T09:08:09.099953+00:00",
+      "retrievedAt": "2026-11-07T09:08:29.480322+00:00",
+      "httpStatus": "503",
+      "returncode": 0,
+      "error": "",
+      "localPath": "/tmp/iren-contract-20261107/latest8k.txt",
+      "sha256": "9deff96f9b5925fa5081257849ace321304b382d64cfb67d90a21a3c7cbf2925",
+      "transport": "jina",
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/latest8k.txt",
+      "adopted": false,
+      "exclusion": "503_upstream_error"
+    }
+  ],
+  "imageAttempts": [
+    {
+      "page": 2,
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem002.jpg",
+      "status": "403",
+      "sha256": "3f4128e043fb9971b73f0cf3533e055b243353d6685eba81dc00e01c93f463b2",
+      "image": false,
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/sow-image-02-403.html",
+      "adopted": false
+    },
+    {
+      "page": 4,
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem004.jpg",
+      "status": "403",
+      "sha256": "7071c6db6e9d8e0f3f2e0d48cde3e403f6d22ad9f123191c849bb9c9e93176b5",
+      "image": false,
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/sow-image-04-403.html",
+      "adopted": false
+    },
+    {
+      "page": 5,
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem005.jpg",
+      "status": "403",
+      "sha256": "29e16e40efd82fc0121837e138f2083b493343110b1b9068f11f56c88b6865d7",
+      "image": false,
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/sow-image-05-403.html",
+      "adopted": false
+    },
+    {
+      "page": 7,
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem007.jpg",
+      "status": "403",
+      "sha256": "1a9b2e5c4c1d561e6c6954151d29b5190b205482d3b159db83c8e9de3e4b3b8a",
+      "image": false,
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/sow-image-07-403.html",
+      "adopted": false
+    },
+    {
+      "page": 8,
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem008.jpg",
+      "status": "403",
+      "sha256": "9b286519a4888cf66c4912905f08050d9605057d806b54e65383c70d356d01c0",
+      "image": false,
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/sow-image-08-403.html",
+      "adopted": false
+    },
+    {
+      "page": 9,
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem009.jpg",
+      "status": "403",
+      "sha256": "0d37112ef68cb808a1d00ac18e92dfbc0c4eb01aa884a3e50968ff710b078380",
+      "image": false,
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/sow-image-09-403.html",
+      "adopted": false
+    },
+    {
+      "page": 10,
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem010.jpg",
+      "status": "403",
+      "sha256": "ab245d29752b404744dae7881b754b153b65895a790d7cc0e1e579a8fc2eeb12",
+      "image": false,
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/sow-image-10-403.html",
+      "adopted": false
+    },
+    {
+      "page": 11,
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000015/exhibit103-partnerstatem011.jpg",
+      "status": "403",
+      "sha256": "5482794165304f44631e586eb2bb7d206fb2fe5cad68c0f29c4d9048c4af6656",
+      "image": false,
+      "archivePath": "sources/archive/2026-11-07-iren-contract/unadopted/sow-image-11-403.html",
+      "adopted": false
+    }
+  ],
+  "searches": [
+    {
+      "path": "sources/archive/2026-11-07-iren-contract/search-contract.txt",
+      "sha256": "ad99586f3e77fcc48e347e45baa5f7677d524b6abb860af3599ccc2bbce5c3b3",
+      "purpose": "lead_only_not_customer_confirmation"
+    },
+    {
+      "path": "sources/archive/2026-11-07-iren-contract/search-customer.txt",
+      "sha256": "e05f3953cc88be39281ee6941d85e2d0225de1961e0e20c17efffb7a06576950",
+      "purpose": "lead_only_not_customer_confirmation"
+    }
+  ],
+  "boundaries": [
+    "7 adopted text responses from 9 page requests; 8 direct image requests blocked with 403",
+    "SOW was already reviewed on 2026-10-25; this is deeper reading of old clauses, not a new executed amendment",
+    "Jina and web extraction cross-check same SEC source; no image visual verification",
+    "Latest 8-K reused from 2026-11-06 archive after new fetch failed; no claim of new body retrieval"
+  ],
+  "reusedSource": {
+    "path": "sources/archive/2026-11-06-priority/iren-8k.txt",
+    "sha256": "467687b92b87f74af9acb17cc9a568fd4b183fc03f9228d0dad2c8c2b22b563f",
+    "scope": "11-05 filed 8-K reused from 11-06; latest re-fetch failed"
+  }
+}

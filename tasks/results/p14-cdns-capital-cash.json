@@ -1,0 +1,534 @@
+{
+  "date": "2026-10-18",
+  "unit": "million USD; signed cash flows",
+  "period": "2025-07-01 through 2026-06-30",
+  "formula": "FY2025 + H1_2026 - H1_2025",
+  "sources": {
+    "annual": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000016/cdns-20251231.htm",
+      "publicationDate": "2026-02-19",
+      "accessDate": "2026-10-18",
+      "path": "/tmp/ai-chain-p14-cdns-annual-recheck.txt",
+      "sha256": "3060736330276bdaacf379e11359ea811870502978f187b5e24d4fd462b21172"
+    },
+    "halfyear": {
+      "url": "https://www.sec.gov/Archives/edgar/data/813672/000081367226000092/cdns-20260630.htm",
+      "publicationDate": "2026-07-29",
+      "accessDate": "2026-10-18",
+      "path": "/tmp/ai-chain-p14-cdns-q2-recheck.txt",
+      "sha256": "8fcc83e9255b33188a08b84aae9933117d5fbf4a61012545935a1392c8de9fda"
+    }
+  },
+  "raw": {
+    "annual": {
+      "ocf": [
+        "1728.781",
+        "1260.551",
+        "1349.176"
+      ],
+      "ppe": [
+        "-141.871",
+        "-142.542",
+        "-102.337"
+      ],
+      "intangibles": [
+        "0",
+        "0",
+        "-0.166"
+      ],
+      "acquisitions": [
+        "-429.538",
+        "-737.574",
+        "-198.351"
+      ],
+      "sbc": [
+        "455.175",
+        "391.219",
+        "325.611"
+      ],
+      "investmentPurchases": [
+        "-40.895",
+        "-4.982",
+        "-176.17"
+      ],
+      "investmentProceeds": [
+        "140.281",
+        "47.98",
+        "64.775"
+      ],
+      "assetSaleProceeds": [
+        "11.5",
+        "0",
+        "0"
+      ],
+      "investing": [
+        "-460.523",
+        "-837.118",
+        "-412.249"
+      ],
+      "issuance": [
+        "145.901",
+        "204.237",
+        "132.957"
+      ],
+      "employeeTax": [
+        "-169.842",
+        "-237.737",
+        "-136.396"
+      ],
+      "repurchases": [
+        "-925.034",
+        "-550.026",
+        "-700.134"
+      ],
+      "fx": [
+        "38.004",
+        "-26.796",
+        "-7.527"
+      ],
+      "cashInterest": [
+        "111.951",
+        "43.219",
+        "34.934"
+      ],
+      "cashTax": [
+        "247.367"
+      ],
+      "financing": [
+        "-948.975",
+        "1239.241",
+        "-803.573"
+      ],
+      "endCash": [
+        "3001.317",
+        "2644.03",
+        "1008.152"
+      ]
+    },
+    "halfyear": {
+      "ocf": [
+        "990.711",
+        "864.624"
+      ],
+      "ppe": [
+        "-101.448",
+        "-67.146"
+      ],
+      "intangibles": [
+        "-6.975",
+        "0"
+      ],
+      "acquisitions": [
+        "-2100.292",
+        "-122.146"
+      ],
+      "sbc": [
+        "285.073",
+        "225.938"
+      ],
+      "investmentPurchases": [
+        "-39.88",
+        "-21.596"
+      ],
+      "investmentProceeds": [
+        "162.889",
+        "1.989"
+      ],
+      "assetSaleProceeds": [
+        "0",
+        "11.5"
+      ],
+      "investing": [
+        "-2085.706",
+        "-197.399"
+      ],
+      "issuance": [
+        "88.84",
+        "78.322"
+      ],
+      "employeeTax": [
+        "-140.722",
+        "-94.334"
+      ],
+      "repurchases": [
+        "-400.006",
+        "-525.016"
+      ],
+      "fx": [
+        "-13.991",
+        "52.535"
+      ],
+      "cashInterest": [
+        "63.629",
+        "55.971"
+      ],
+      "cashTax": [
+        "333.744",
+        "154.807"
+      ],
+      "financing": [
+        "-451.888",
+        "-541.028"
+      ],
+      "endCash": [
+        "1440.443",
+        "2822.762"
+      ]
+    }
+  },
+  "bindings": {
+    "annual": {
+      "ocf": {
+        "line": 1807,
+        "label": "Net cash provided by operating activities",
+        "tokens": [
+          "1,728,781",
+          "1,260,551",
+          "1,349,176"
+        ]
+      },
+      "ppe": {
+        "line": 1814,
+        "label": "Purchases of property, plant and equipment",
+        "tokens": [
+          "(141,871)",
+          "(142,542)",
+          "(102,337)"
+        ]
+      },
+      "intangibles": {
+        "line": 1815,
+        "label": "Purchases of intangible assets",
+        "tokens": [
+          "—",
+          "—",
+          "(166)"
+        ]
+      },
+      "acquisitions": {
+        "line": 1816,
+        "label": "Cash paid in business combinations, net of cash acquired",
+        "tokens": [
+          "(429,538)",
+          "(737,574)",
+          "(198,351)"
+        ]
+      },
+      "sbc": {
+        "line": 1792,
+        "label": "Stock-based compensation",
+        "tokens": [
+          "455,175",
+          "391,219",
+          "325,611"
+        ]
+      },
+      "investmentPurchases": {
+        "line": 1809,
+        "label": "Purchases of investments",
+        "tokens": [
+          "(40,895)",
+          "(4,982)",
+          "(176,170)"
+        ]
+      },
+      "investmentProceeds": {
+        "line": 1810,
+        "label": "Proceeds from the sale and maturity of investments",
+        "tokens": [
+          "140,281",
+          "47,980",
+          "64,775"
+        ]
+      },
+      "assetSaleProceeds": {
+        "line": 1812,
+        "label": "Proceeds from the sale of IP and other assets",
+        "tokens": [
+          "11,500",
+          "—",
+          "—"
+        ]
+      },
+      "investing": {
+        "line": 1817,
+        "label": "Net cash used for investing activities",
+        "tokens": [
+          "(460,523)",
+          "(837,118)",
+          "(412,249)"
+        ]
+      },
+      "issuance": {
+        "line": 1828,
+        "label": "Proceeds from issuance of common stock",
+        "tokens": [
+          "145,901",
+          "204,237",
+          "132,957"
+        ]
+      },
+      "employeeTax": {
+        "line": 1829,
+        "label": "Stock received for payment of employee taxes on vesting of restricted stock",
+        "tokens": [
+          "(169,842)",
+          "(237,737)",
+          "(136,396)"
+        ]
+      },
+      "repurchases": {
+        "line": 1830,
+        "label": "Payments for repurchases of common stock",
+        "tokens": [
+          "(925,034)",
+          "(550,026)",
+          "(700,134)"
+        ]
+      },
+      "fx": {
+        "line": 1834,
+        "label": "Effect of exchange rate changes on cash and cash equivalents",
+        "tokens": [
+          "38,004",
+          "(26,796)",
+          "(7,527)"
+        ]
+      },
+      "cashInterest": {
+        "line": 1841,
+        "label": "Cash paid for interest",
+        "tokens": [
+          "111,951",
+          "43,219",
+          "34,934"
+        ]
+      },
+      "cashTax": {
+        "line": 2632,
+        "label": "Total",
+        "tokens": [
+          "247,367"
+        ]
+      },
+      "financing": {
+        "line": 1832,
+        "label": "Net cash provided by (used for) financing activities",
+        "tokens": [
+          "(948,975)",
+          "1,239,241",
+          "(803,573)"
+        ]
+      },
+      "endCash": {
+        "line": 1838,
+        "label": "Cash and cash equivalents at end of year",
+        "tokens": [
+          "3,001,317",
+          "2,644,030",
+          "1,008,152"
+        ]
+      }
+    },
+    "halfyear": {
+      "ocf": {
+        "line": 364,
+        "label": "Net cash provided by operating activities",
+        "tokens": [
+          "990,711",
+          "864,624"
+        ]
+      },
+      "ppe": {
+        "line": 369,
+        "label": "Purchases of property, plant and equipment",
+        "tokens": [
+          "(101,448)",
+          "(67,146)"
+        ]
+      },
+      "intangibles": {
+        "line": 370,
+        "label": "Purchases of intangible assets",
+        "tokens": [
+          "(6,975)",
+          "—"
+        ]
+      },
+      "acquisitions": {
+        "line": 371,
+        "label": "Cash paid in business combinations, net of cash acquired",
+        "tokens": [
+          "(2,100,292)",
+          "(122,146)"
+        ]
+      },
+      "sbc": {
+        "line": 351,
+        "label": "Stock-based compensation",
+        "tokens": [
+          "285,073",
+          "225,938"
+        ]
+      },
+      "investmentPurchases": {
+        "line": 366,
+        "label": "Purchases of investments",
+        "tokens": [
+          "(39,880)",
+          "(21,596)"
+        ]
+      },
+      "investmentProceeds": {
+        "line": 367,
+        "label": "Proceeds from the sale and maturity of investments",
+        "tokens": [
+          "162,889",
+          "1,989"
+        ]
+      },
+      "assetSaleProceeds": {
+        "line": 368,
+        "label": "Proceeds from the sale of IP and other assets",
+        "tokens": [
+          "—",
+          "11,500"
+        ]
+      },
+      "investing": {
+        "line": 372,
+        "label": "Net cash used for investing activities",
+        "tokens": [
+          "(2,085,706)",
+          "(197,399)"
+        ]
+      },
+      "issuance": {
+        "line": 377,
+        "label": "Proceeds from issuance of common stock",
+        "tokens": [
+          "88,840",
+          "78,322"
+        ]
+      },
+      "employeeTax": {
+        "line": 378,
+        "label": "Stock received for payment of employee taxes on vesting of restricted stock",
+        "tokens": [
+          "(140,722)",
+          "(94,334)"
+        ]
+      },
+      "repurchases": {
+        "line": 379,
+        "label": "Payments for repurchases of common stock",
+        "tokens": [
+          "(400,006)",
+          "(525,016)"
+        ]
+      },
+      "fx": {
+        "line": 381,
+        "label": "Effect of exchange rate changes on cash and cash equivalents",
+        "tokens": [
+          "(13,991)",
+          "52,535"
+        ]
+      },
+      "cashInterest": {
+        "line": 386,
+        "label": "Cash paid for interest",
+        "tokens": [
+          "63,629",
+          "55,971"
+        ]
+      },
+      "cashTax": {
+        "line": 387,
+        "label": "Cash paid for income taxes, net",
+        "tokens": [
+          "333,744",
+          "154,807"
+        ]
+      },
+      "financing": {
+        "line": 380,
+        "label": "Net cash used for financing activities",
+        "tokens": [
+          "(451,888)",
+          "(541,028)"
+        ]
+      },
+      "endCash": {
+        "line": 383,
+        "label": "Cash and cash equivalents at end of period",
+        "tokens": [
+          "1,440,443",
+          "2,822,762"
+        ]
+      }
+    }
+  },
+  "ttm": {
+    "ocf": "1854.868",
+    "ppe": "-176.173",
+    "intangibles": "-6.975",
+    "acquisitions": "-2407.684",
+    "sbc": "514.310",
+    "investmentPurchases": "-59.179",
+    "investmentProceeds": "301.181",
+    "assetSaleProceeds": "0.0",
+    "investing": "-2348.830",
+    "issuance": "156.419",
+    "employeeTax": "-216.230",
+    "repurchases": "-800.024",
+    "fx": "-28.522",
+    "cashInterest": "119.609",
+    "cashTax": "426.304",
+    "financing": "-859.835"
+  },
+  "checks": {
+    "investingComponents": true,
+    "financingComponents": true,
+    "cashBalances": true,
+    "deploymentBridge": true,
+    "independentExtraction_ocf": true,
+    "independentExtraction_sbc": true,
+    "independentExtraction_cashInterest": true,
+    "independentExtraction_cashTax": true
+  },
+  "cashBridge": {
+    "begin": "2822.762",
+    "end": "1440.443",
+    "change": "-1382.319",
+    "beforeAcquisitions": "1671.720",
+    "afterAcquisitions": "-735.964",
+    "netInvestmentSales": "242.002"
+  },
+  "economicCostDiagnostic": {
+    "beforeAcquisitionsLessSBC": "1157.410",
+    "afterAcquisitionsLessSBC": "-1250.274",
+    "caveat": "SBC is an economic cost proxy, not an extra cash outflow. Do not deduct it in the actual cash reconciliation."
+  },
+  "conditionalCashBridge": {
+    "pretaxBeforeInterestReceipts": "1703.323",
+    "formula": "1703.323 - R - T - W - A + J",
+    "R": null,
+    "T": null,
+    "W": null,
+    "A": null,
+    "J": null,
+    "leaseConvention": "operating expense; retain cash rent and exclude corresponding operating lease debt from EV",
+    "definitions": "R: nonoperating pretax cash receipts in OCF; T: normal unlevered operating cash tax; W: incremental normal working-capital requirement versus actual; A: future acquisition/reinvestment spending beyond captured fixed/intangible inputs; J: verified nonrecurring operating cash spending adjustment"
+  },
+  "normalizedFCFF": null,
+  "currentEV": null,
+  "companyComplete": false,
+  "goalComplete": false,
+  "limitations": [
+    "Historical acquired cash and acquired-company earnings have different time coverage; negative after-acquisition cash is not negative organic earnings.",
+    "Cash acquisition payments exclude stock consideration; H1 2026 equity consideration 902.208 is not deducted as cash.",
+    "SBC cost, tax benefits and future dilution must be paired, not deducted twice.",
+    "No interest receipts, normal tax, future acquisitions or penalty addback silently assumed zero."
+  ]
+}

@@ -1,0 +1,4692 @@
+{
+  "asOf": "2026-10-16",
+  "count": 1171,
+  "passed": true,
+  "checks": [
+    {
+      "name": "source hash msft-call",
+      "pass_": true
+    },
+    {
+      "name": "source hash msft-ir",
+      "pass_": true
+    },
+    {
+      "name": "source hash msft-fy26",
+      "pass_": true
+    },
+    {
+      "name": "source hash alphabet-call",
+      "pass_": true
+    },
+    {
+      "name": "source hash alphabet-release",
+      "pass_": true
+    },
+    {
+      "name": "source hash alphabet-h1",
+      "pass_": true
+    },
+    {
+      "name": "source hash amazon-q2",
+      "pass_": true
+    },
+    {
+      "name": "source hash amazon-release-original",
+      "pass_": true
+    },
+    {
+      "name": "source hash amazon-h1",
+      "pass_": true
+    },
+    {
+      "name": "source hash amazon-call",
+      "pass_": true
+    },
+    {
+      "name": "source hash amazon-slides-original",
+      "pass_": true
+    },
+    {
+      "name": "source hash meta-q2",
+      "pass_": true
+    },
+    {
+      "name": "source hash meta-call-original",
+      "pass_": true
+    },
+    {
+      "name": "source hash meta-h1",
+      "pass_": true
+    },
+    {
+      "name": "source hash oracle-q1",
+      "pass_": true
+    },
+    {
+      "name": "source hash oracle-release-original",
+      "pass_": true
+    },
+    {
+      "name": "source hash oracle-10q",
+      "pass_": true
+    },
+    {
+      "name": "source hash oracle-financials",
+      "pass_": true
+    },
+    {
+      "name": "viewed page hash /tmp/ai-chain-p13-20261015/batch29-amazon-cash-page6.png",
+      "pass_": true
+    },
+    {
+      "name": "viewed page hash /tmp/ai-chain-p13-20261015/batch29-meta-capex-page5.png",
+      "pass_": true
+    },
+    {
+      "name": "viewed page hash /tmp/ai-chain-p13-20261015/batch29-meta-guidance-page9.png",
+      "pass_": true
+    },
+    {
+      "name": "viewed page hash /tmp/ai-chain-p13-20261015/batch29-oracle-outlay-page9.png",
+      "pass_": true
+    },
+    {
+      "name": "unchanged AGENTS.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged watchlist.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/_register.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged docs/MARKETS.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C11-leading-edge-foundry.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C34-optical-dsp.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C31-laser-chips-inp.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C60-chillers.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C68-eda.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C48-gas-turbines.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C03-server-cpu.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C22-photoresist.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C46-bmc.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C49-power-transformers.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C33-cpo.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C08-memory-interface-chips.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C28-euv-supply-chain-parts.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C40-high-end-ccl.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C17-euv-mask-inspection.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C12-cowos-soic.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C65-power-ready-campuses.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C43-rack-power-800v.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C13-abf-substrate.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C36-aec-retimer.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C45-mlcc.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C77-planetary-roller-screw.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C07-nand-essd.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C37-connectors-copper-cable.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C35-ethernet-switch-scaleup.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C09-hbm-equipment.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C32-silicon-photonics-tfln.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C57-liquid-cooling.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C10-hbm-materials.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C50-goes-steel.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C69-processor-interface-ip.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C56-china-power-equipment-export.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C83-nearline-hdd.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C63-electrical-contractors.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C24-abf-resin.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C20-advanced-packaging-equipment.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C05-hbm.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C21-silicon-wafers.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C02-custom-asic.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C25-t-glass.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C38-datacenter-fiber.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C19-semiconductor-test.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C51-switchgear.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C61-diesel-generators.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C29-cmp-consumables.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C30-optical-transceivers.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C18-deposition-etch.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C26-ccl-resin-fillers.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C06-dram-cycle.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C55-hvdc.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C54-power-cable-copper.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C82-mass-flow-controller.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C52-power-availability-ipp.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C01-gpu-cuda.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C39-high-end-pcb.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C44-power-semis.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C16-euv-lithography.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C64-dc-reit.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C58-ups-bbu.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged constraints/C53-nuclear-fuel.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/TLN.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/ASML.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/6920-T.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/6146-T.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/SNPS.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/CDNS.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/MRVL.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/APLD.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/ONTO.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/600089-SS.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/CAMT.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/298040-KS.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/267260-KS.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/NRG.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/AVGO.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/CEG.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/3661-TW.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/WULF.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/VST.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/3443-TW.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/BESI-AS.md",
+      "pass_": true
+    },
+    {
+      "name": "unchanged companies/2330-TW.md",
+      "pass_": true
+    },
+    {
+      "name": "identity C01-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C01-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C01-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C01-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C01-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C01-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C01-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C01-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C01-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C01-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C01-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C01-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C02-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C02-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C02-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C02-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C02-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C02-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C02-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C02-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C02-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C02-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C02-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C02-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C02-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C02-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C03-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C03-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C03-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C03-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C03-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C03-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C03-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C03-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C03-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C03-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C03-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C03-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-8",
+      "pass_": true
+    },
+    {
+      "name": "identity C06-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C06-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C06-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C06-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C06-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C06-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C06-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C06-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C06-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C06-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C06-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C06-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C09-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C09-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C09-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C09-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C09-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C09-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C09-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C09-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C09-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C09-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C09-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C09-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C11-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C11-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C11-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C11-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C11-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C11-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C11-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C11-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C11-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C11-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C11-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C11-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C12-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C12-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C12-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C12-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C12-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C12-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C12-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C12-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C12-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C12-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C12-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C12-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C12-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C12-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C13-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C13-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C13-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C13-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C13-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C13-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C13-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C13-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C13-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C13-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C13-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C13-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C16-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C16-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C16-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C16-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C16-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C16-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C16-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C16-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C16-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C16-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C16-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C16-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C17-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C17-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C17-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C17-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C17-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C17-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C17-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C17-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C17-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C17-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-8",
+      "pass_": true
+    },
+    {
+      "name": "identity C19-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C19-9",
+      "pass_": true
+    },
+    {
+      "name": "identity C20-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C20-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C20-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C20-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C20-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C20-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C20-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C20-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C20-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C20-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C20-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C20-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C24-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C24-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C24-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C24-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C24-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C24-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C24-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C24-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C24-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C24-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C25-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C25-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C25-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C25-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C25-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C25-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C25-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C25-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C25-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C25-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C30-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C30-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C30-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C30-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C30-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C30-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C30-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C30-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C30-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C30-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C30-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C30-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C30-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C30-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C33-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C33-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C33-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C33-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C33-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C33-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C33-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C33-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C33-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C33-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C35-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C35-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C35-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C35-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C35-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C35-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C35-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C35-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C35-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C35-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C35-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C35-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C38-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C38-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C38-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C38-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C38-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C38-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C38-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C38-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C38-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C38-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C39-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C39-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C39-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C39-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C39-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C39-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C39-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C39-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C39-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C39-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C39-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C39-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C40-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C40-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C40-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C40-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C40-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C40-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C40-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C40-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C40-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C40-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C43-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C43-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C43-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C43-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C43-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C43-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C43-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C43-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C43-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C43-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C43-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C43-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C45-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C45-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C45-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C45-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C45-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C45-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C45-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C45-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C45-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C45-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-8",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-9",
+      "pass_": true
+    },
+    {
+      "name": "identity C49-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C49-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C49-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C49-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C49-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C49-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C49-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C49-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C49-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C49-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C49-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C49-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C57-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C57-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C57-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C57-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C57-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C57-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C57-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C57-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C57-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C57-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C57-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C57-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C63-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C63-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C63-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C63-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C63-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C63-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C63-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C63-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C63-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C63-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C68-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C68-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C68-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C68-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C68-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C68-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C68-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C68-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C68-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C68-5",
+      "pass_": true
+    },
+    {
+      "name": "identity C68-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C68-6",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-1",
+      "pass_": true
+    },
+    {
+      "name": "authorized inventory fields D01-1",
+      "pass_": true
+    },
+    {
+      "name": "reviewed due D01-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-2",
+      "pass_": true
+    },
+    {
+      "name": "authorized inventory fields D01-2",
+      "pass_": true
+    },
+    {
+      "name": "reviewed due D01-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-3",
+      "pass_": true
+    },
+    {
+      "name": "authorized inventory fields D01-3",
+      "pass_": true
+    },
+    {
+      "name": "reviewed due D01-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-4",
+      "pass_": true
+    },
+    {
+      "name": "authorized inventory fields D01-4",
+      "pass_": true
+    },
+    {
+      "name": "reviewed due D01-4",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-5",
+      "pass_": true
+    },
+    {
+      "name": "authorized inventory fields D01-5",
+      "pass_": true
+    },
+    {
+      "name": "reviewed due D01-5",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D01-6",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D01-7",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D01-8",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D03-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D03-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D04-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D04-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D04-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D04-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D04-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D04-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D05-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D05-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D05-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D05-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D06-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D06-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D08-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D08-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D09-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D09-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D10-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D10-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D11-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D11-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D12-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D12-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D13-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D13-1",
+      "pass_": true
+    },
+    {
+      "name": "identity D14-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D14-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C03-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C03-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-9",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-10",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-11",
+      "pass_": true
+    },
+    {
+      "name": "identity C05-12",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C05-12",
+      "pass_": true
+    },
+    {
+      "name": "identity C07-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C07-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C07-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C07-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C07-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C07-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C08-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C08-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C35-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C35-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C36-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C36-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C36-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C36-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C43-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C43-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-10",
+      "pass_": true
+    },
+    {
+      "name": "identity C48-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C48-11",
+      "pass_": true
+    },
+    {
+      "name": "identity C49-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C49-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C51-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C51-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-8",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-9",
+      "pass_": true
+    },
+    {
+      "name": "identity C52-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C52-10",
+      "pass_": true
+    },
+    {
+      "name": "identity C58-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C58-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C61-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C61-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C62-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C62-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C62-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C62-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C63-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C63-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C63-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C63-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C65-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C65-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C65-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C65-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C65-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C65-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-9",
+      "pass_": true
+    },
+    {
+      "name": "authorized inventory fields D01-9",
+      "pass_": true
+    },
+    {
+      "name": "reviewed due D01-9",
+      "pass_": true
+    },
+    {
+      "name": "identity D01-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D01-10",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-4",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-5",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-6",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-7",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-8",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-9",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-10",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-11",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-12",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-12",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-13",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-13",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-14",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-14",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-15",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-15",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-16",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-16",
+      "pass_": true
+    },
+    {
+      "name": "identity D02-17",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D02-17",
+      "pass_": true
+    },
+    {
+      "name": "identity D03-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D03-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D03-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D03-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D04-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D04-4",
+      "pass_": true
+    },
+    {
+      "name": "identity D06-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D06-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-4",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-5",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-6",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-7",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-8",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-9",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-10",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-11",
+      "pass_": true
+    },
+    {
+      "name": "identity D07-12",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D07-12",
+      "pass_": true
+    },
+    {
+      "name": "identity D08-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D08-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D08-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D08-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D08-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D08-4",
+      "pass_": true
+    },
+    {
+      "name": "identity D08-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D08-5",
+      "pass_": true
+    },
+    {
+      "name": "identity D09-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D09-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D09-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D09-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D10-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D10-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D11-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D11-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D11-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D11-3",
+      "pass_": true
+    },
+    {
+      "name": "identity D12-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D12-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D13-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D13-2",
+      "pass_": true
+    },
+    {
+      "name": "identity D14-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory D14-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C83-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C83-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C83-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C83-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C07-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C07-4",
+      "pass_": true
+    },
+    {
+      "name": "identity C40-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C40-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C38-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C38-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C43-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C43-8",
+      "pass_": true
+    },
+    {
+      "name": "identity C62-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C62-3",
+      "pass_": true
+    },
+    {
+      "name": "identity C29-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C29-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C53-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C53-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-8",
+      "pass_": true
+    },
+    {
+      "name": "identity C23-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C23-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C23-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C23-2",
+      "pass_": true
+    },
+    {
+      "name": "identity C32-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C32-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C14-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C14-1",
+      "pass_": true
+    },
+    {
+      "name": "identity C33-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C33-6",
+      "pass_": true
+    },
+    {
+      "name": "identity C49-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C49-8",
+      "pass_": true
+    },
+    {
+      "name": "identity C06-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C06-7",
+      "pass_": true
+    },
+    {
+      "name": "identity C06-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C06-8",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-9",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-10",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-11",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-12",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-12",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-13",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-13",
+      "pass_": true
+    },
+    {
+      "name": "identity C31-14",
+      "pass_": true
+    },
+    {
+      "name": "untouched inventory C31-14",
+      "pass_": true
+    },
+    {
+      "name": "counts",
+      "pass_": true
+    },
+    {
+      "name": "reviewed total",
+      "pass_": true
+    },
+    {
+      "name": "reviewed due",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan 指标 ID",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C01-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C01-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C01-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C01-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C01-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C01-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C02-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C02-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C02-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C02-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C02-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C02-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C02-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C03-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C03-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C03-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C03-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C03-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C03-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C06-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C06-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C06-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C06-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C06-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C06-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C09-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C09-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C09-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C09-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C09-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C09-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C11-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C11-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C11-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C11-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C11-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C11-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C12-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C12-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C12-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C12-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C12-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C12-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C12-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C13-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C13-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C13-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C13-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C13-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C13-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C16-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C16-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C16-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C16-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C16-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C16-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C17-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C17-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C17-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C17-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C17-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C19-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C20-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C20-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C20-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C20-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C20-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C20-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C24-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C24-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C24-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C24-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C24-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C25-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C25-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C25-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C25-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C25-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C30-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C30-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C30-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C30-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C30-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C30-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C30-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C33-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C33-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C33-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C33-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C33-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C35-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C35-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C35-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C35-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C35-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C35-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C38-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C38-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C38-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C38-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C38-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C39-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C39-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C39-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C39-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C39-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C39-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C40-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C40-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C40-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C40-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C40-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C43-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C43-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C43-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C43-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C43-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C43-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C45-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C45-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C45-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C45-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C45-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C49-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C49-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C49-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C49-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C49-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C49-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C57-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C57-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C57-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C57-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C57-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C57-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C63-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C63-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C63-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C63-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C63-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C68-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C68-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C68-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C68-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C68-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C68-6",
+      "pass_": true
+    },
+    {
+      "name": "scan protected columns D01-1",
+      "pass_": true
+    },
+    {
+      "name": "scan sync D01-1",
+      "pass_": true
+    },
+    {
+      "name": "scan protected columns D01-2",
+      "pass_": true
+    },
+    {
+      "name": "scan sync D01-2",
+      "pass_": true
+    },
+    {
+      "name": "scan protected columns D01-3",
+      "pass_": true
+    },
+    {
+      "name": "scan sync D01-3",
+      "pass_": true
+    },
+    {
+      "name": "scan protected columns D01-4",
+      "pass_": true
+    },
+    {
+      "name": "scan sync D01-4",
+      "pass_": true
+    },
+    {
+      "name": "scan protected columns D01-5",
+      "pass_": true
+    },
+    {
+      "name": "scan sync D01-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D01-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D01-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D01-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D03-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D04-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D04-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D04-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D05-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D05-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D06-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D08-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D09-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D10-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D11-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D12-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D13-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D14-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C03-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C05-12",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C07-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C07-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C07-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C08-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C35-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C36-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C36-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C43-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C48-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C49-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C51-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C52-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C58-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C61-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C62-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C62-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C63-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C63-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C65-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C65-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C65-3",
+      "pass_": true
+    },
+    {
+      "name": "scan protected columns D01-9",
+      "pass_": true
+    },
+    {
+      "name": "scan sync D01-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D01-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-12",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-13",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-14",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-15",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-16",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D02-17",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D03-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D03-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D04-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D06-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D07-12",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D08-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D08-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D08-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D08-5",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D09-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D09-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D10-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D11-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D11-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D12-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D13-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan D14-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C83-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C83-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C07-4",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C40-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C38-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C43-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C62-3",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C29-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C53-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C23-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C23-2",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C32-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C14-1",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C33-6",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C49-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C06-7",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C06-8",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-9",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-10",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-11",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-12",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-13",
+      "pass_": true
+    },
+    {
+      "name": "untouched scan C31-14",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-call $5.6 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-call $35.8 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-call $55.4 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-call datacenters and office buildings, from 15 to 25 years",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-call approximately $175 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-call operating leases are not",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-fy26 115,948",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-fy26 24,608",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-fy26 4,555",
+      "pass_": true
+    },
+    {
+      "name": "source anchor msft-fy26 3,101",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-call $195‑205 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-call $180‑190 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-call acceleration in the delivery of capacity",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-release 35,674",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-release 44,924",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-release 45,790",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-release 39,069",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-release 24,768",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-release 13,624",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-h1 691",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-h1 2,664",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-h1 318",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-h1 18",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-h1 201",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-h1 85.2 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor alphabet-h1 2026 and 2031",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 54,208",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 98,411",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 1,132",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 2,101",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 563",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 2,128",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 395",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 863",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 7,670",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 13,909",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 10,700",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 20,620",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-release-original 42,232",
+      "pass_": true
+    },
+    {
+      "name": "source anchor amazon-call Amazon-Quarterly-Earnings-Report-Q2-2026-Full-Call-v1.mp3",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-q2 30,116",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-q2 49,113",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-q2 962",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-q2 1,805",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-q2 31,862",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-q2 64,088",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-q2 $31.08 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-q2 $784",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-h1 $278.99 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-h1 $349.31 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-h1 $10.80 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-h1 $68 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-h1 2028 and 2030",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-call-original 130",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-call-original 145",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-call-original 125",
+      "pass_": true
+    },
+    {
+      "name": "source anchor meta-call-original principal payments",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-release-original 28,499",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-release-original 830",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-release-original 11,363",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-release-original 17,966",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-release-original 23,103",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-release-original 5,396",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-10q 1,539",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-10q 4,903",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-10q 186",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-10q 950",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-10q $288 billion",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-10q fifteen to nineteen years",
+      "pass_": true
+    },
+    {
+      "name": "source anchor oracle-10q fiscal 2027 to be higher than fiscal 2026",
+      "pass_": true
+    },
+    {
+      "name": "six rows",
+      "pass_": true
+    },
+    {
+      "name": "pending 67",
+      "pass_": true
+    },
+    {
+      "name": "307 rows",
+      "pass_": true
+    },
+    {
+      "name": "counts exact",
+      "pass_": true
+    },
+    {
+      "name": "only Alphabet status upgrade D01-5",
+      "pass_": true
+    },
+    {
+      "name": "only Alphabet status upgrade D01-2",
+      "pass_": true
+    },
+    {
+      "name": "only Alphabet status upgrade D01-4",
+      "pass_": true
+    },
+    {
+      "name": "only Alphabet status upgrade D01-3",
+      "pass_": true
+    },
+    {
+      "name": "only Alphabet status upgrade D01-9",
+      "pass_": true
+    },
+    {
+      "name": "only Alphabet status upgrade D01-1",
+      "pass_": true
+    },
+    {
+      "name": "summary signals/_funding-quality.md",
+      "pass_": true
+    },
+    {
+      "name": "summary docs/BRIEF.md",
+      "pass_": true
+    },
+    {
+      "name": "summary docs/NEXT-PHASE.md",
+      "pass_": true
+    },
+    {
+      "name": "summary docs/PHASE.md",
+      "pass_": true
+    },
+    {
+      "name": "summary handoff.md",
+      "pass_": true
+    },
+    {
+      "name": "previous funding ledger intact",
+      "pass_": true
+    },
+    {
+      "name": "metadata msft-call",
+      "pass_": true
+    },
+    {
+      "name": "metadata msft-ir",
+      "pass_": true
+    },
+    {
+      "name": "metadata msft-fy26",
+      "pass_": true
+    },
+    {
+      "name": "metadata alphabet-call",
+      "pass_": true
+    },
+    {
+      "name": "metadata alphabet-release",
+      "pass_": true
+    },
+    {
+      "name": "metadata alphabet-h1",
+      "pass_": true
+    },
+    {
+      "name": "metadata amazon-q2",
+      "pass_": true
+    },
+    {
+      "name": "metadata amazon-release-original",
+      "pass_": true
+    },
+    {
+      "name": "metadata amazon-h1",
+      "pass_": true
+    },
+    {
+      "name": "metadata amazon-call",
+      "pass_": true
+    },
+    {
+      "name": "metadata amazon-slides-original",
+      "pass_": true
+    },
+    {
+      "name": "metadata meta-q2",
+      "pass_": true
+    },
+    {
+      "name": "metadata meta-call-original",
+      "pass_": true
+    },
+    {
+      "name": "metadata meta-h1",
+      "pass_": true
+    },
+    {
+      "name": "metadata oracle-q1",
+      "pass_": true
+    },
+    {
+      "name": "metadata oracle-release-original",
+      "pass_": true
+    },
+    {
+      "name": "metadata oracle-10q",
+      "pass_": true
+    },
+    {
+      "name": "metadata oracle-financials",
+      "pass_": true
+    },
+    {
+      "name": "four reused source dates preserved",
+      "pass_": true
+    },
+    {
+      "name": "alphabet old midpoint",
+      "pass_": true
+    },
+    {
+      "name": "alphabet new midpoint",
+      "pass_": true
+    },
+    {
+      "name": "alphabet midpoint change",
+      "pass_": true
+    },
+    {
+      "name": "meta old midpoint",
+      "pass_": true
+    },
+    {
+      "name": "meta new midpoint",
+      "pass_": true
+    },
+    {
+      "name": "meta midpoint change",
+      "pass_": true
+    },
+    {
+      "name": "Alphabet FCF",
+      "pass_": true
+    },
+    {
+      "name": "Alphabet cloud growth",
+      "pass_": true
+    },
+    {
+      "name": "Amazon net cash",
+      "pass_": true
+    },
+    {
+      "name": "Meta capex",
+      "pass_": true
+    },
+    {
+      "name": "Meta FCF",
+      "pass_": true
+    },
+    {
+      "name": "Oracle outlay",
+      "pass_": true
+    },
+    {
+      "name": "Oracle FCF",
+      "pass_": true
+    },
+    {
+      "name": "Oracle ex prepay OCF",
+      "pass_": true
+    },
+    {
+      "name": "unknown guidance preserved",
+      "pass_": true
+    },
+    {
+      "name": "no fabricated complete scans",
+      "pass_": true
+    },
+    {
+      "name": "boundary 音频尚未转录/听验",
+      "pass_": true
+    },
+    {
+      "name": "boundary 不是AI专属资本支出",
+      "pass_": true
+    },
+    {
+      "name": "boundary 不强行勾稽",
+      "pass_": true
+    },
+    {
+      "name": "boundary 不声称所有资本义务完成核验",
+      "pass_": true
+    },
+    {
+      "name": "boundary 不能据此声明七条全库触发都未发生",
+      "pass_": true
+    }
+  ],
+  "scopeNote": "来源/算术/未改文件与指标保留检查，不是新增指标数；四项总目标未完成"
+}

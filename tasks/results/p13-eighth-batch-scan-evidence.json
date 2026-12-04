@@ -1,0 +1,296 @@
+{
+  "asOf": "2026-10-15",
+  "sources": {
+    "amd-humain": {
+      "key": "amd-humain",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1298/amd-cisco-and-humain-expand-saudi-arabias-ai-infrastructure-as-amd-instinct-systems-go-live",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "status": "body_candidate",
+      "httpStatus": 200,
+      "bytes": 14488,
+      "sha256": "cb329de10011742f0fc5ebd4c46a2f2a3d704fceeafba01778df064dc82473aa",
+      "localPath": "/tmp/ai-chain-p13-20261015/amd-humain.txt",
+      "sourceDate": "2026-08-31",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "amd-helion": {
+      "key": "amd-helion",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "status": "body_candidate",
+      "httpStatus": 200,
+      "bytes": 14025,
+      "sha256": "c8c42b0296d88d12b1a211f11157ee04cb3814f92ea16427187f3e7ce3d93162",
+      "localPath": "/tmp/ai-chain-p13-20261015/amd-helion.txt",
+      "sourceDate": "2026-10-12",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "nvidia-rubin": {
+      "key": "nvidia-rubin",
+      "url": "https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "status": "body_candidate",
+      "httpStatus": 200,
+      "bytes": 24883,
+      "sha256": "17c5a2010547cd5a97c8aac6d1f3d61f6310e4192e92c291db559d7e9ede98a9",
+      "localPath": "/tmp/ai-chain-p13-20261015/nvidia-rubin.txt",
+      "sourceDate": "2026-07-21",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "tsmc-q3-index": {
+      "key": "tsmc-q3-index",
+      "url": "https://investor.tsmc.com/english/quarterly-results/2026/q3",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "status": "body_candidate",
+      "httpStatus": 200,
+      "bytes": 35248,
+      "sha256": "9959ee3f5a0eab5b174e4f1971fdc2b90aa230a0f5fb766b697a4feb406f4a53",
+      "localPath": "/tmp/ai-chain-p13-20261015/tsmc-q3-index.txt",
+      "sourceDate": "2026-10-15访问，非披露日期",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "tsmc-q3-management": {
+      "key": "tsmc-q3-management",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "status": "body_candidate",
+      "httpStatus": 200,
+      "bytes": 11283,
+      "sha256": "6a811bebdc46c86b0d355516b6f1ff0b6b6c184ba756e9a401b756539e86851f",
+      "localPath": "/tmp/ai-chain-p13-20261015/tsmc-q3-management.txt",
+      "sourceDate": "财期2026-09-30；发布2026-10-15",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "tsmc-q3-presentation": {
+      "key": "tsmc-q3-presentation",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/e630db74ca50871f7598b011eafb5c036e7dd831/3Q26%20Presentation%20%28E%29.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "status": "body_candidate",
+      "httpStatus": 200,
+      "bytes": 5949,
+      "sha256": "c2bdcc34f7f0788445adac76ec1e19f5e9a2a9ba31b1f3ff2538c3f39f83f551",
+      "localPath": "/tmp/ai-chain-p13-20261015/tsmc-q3-presentation.txt",
+      "sourceDate": "财期2026-09-30；发布2026-10-15",
+      "reviewScope": "从旧目录保存的演示版本；最新目录链接已另取，不据旧版本断言最新正文",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "tsmc-q3-presentation-current-link": {
+      "key": "tsmc-q3-presentation-current-link",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/9f58506f6f114f91cefbf86820cc63297b39b130/3Q26%20Presentation%20%28E%29.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "httpStatus": 200,
+      "status": "body_candidate",
+      "bytes": 6152,
+      "sha256": "437abff7dbaa5a8f8d1ea27fa0067af4a4afde77dec925dd8bb905bd701dd4ac",
+      "localPath": "/tmp/ai-chain-p13-20261015/tsmc-q3-presentation-current.txt",
+      "sourceDate": "财期2026-09-30；发布2026-10-15",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "amd-anthropic": {
+      "key": "amd-anthropic",
+      "url": "https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "a203335f815f411e6a6af3899e8da586e54b450273c08e45b317da902eedb9db",
+      "bytes": 9870,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/80607c6dd9d7c0f6-retry.txt",
+      "status": "body_candidate",
+      "sourceDate": "2026-07-22",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "amd-index": {
+      "key": "amd-index",
+      "url": "https://ir.amd.com/news-events/press-releases",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "ca05da2b3cc2b284b3af92c33ce959589cca44085dc9d687bd55a7a1400c452f",
+      "bytes": 15696,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/dc8116b63cc68a83-retry.txt",
+      "status": "body_candidate",
+      "sourceDate": "2026-10-15访问，非披露日期",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "epoch-method": {
+      "key": "epoch-method",
+      "url": "https://epoch.ai/data/ai-chip-components-documentation/methodology",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "3004a385d419464ce8448534977ced23a26fb2eb8bd4ed9343359b056d407a91",
+      "bytes": 65754,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/4415e8224595f2af.txt",
+      "status": "body_candidate",
+      "sourceDate": "2026-10-15访问，非披露日期",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "trendforce-index": {
+      "key": "trendforce-index",
+      "url": "https://www.trendforce.com/presscenter/news/Semiconductors",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "f85a8b2c36d635dc9ccb4690061c53b281fea27eb73a868ea0574bb4509419e2",
+      "bytes": 15399,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/fa85036f1066e666-retry.txt",
+      "status": "body_candidate",
+      "sourceDate": "2026-10-15访问，非披露日期",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "trendforce-packaging": {
+      "key": "trendforce-packaging",
+      "url": "https://www.trendforce.com/presscenter/news/20260430-13028.html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "773bdcb8e0797aeb06c0bba9541bd092090d95a1a0014b026dfdd0478faa57ed",
+      "bytes": 3965,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/e99c6a436a2c8084-retry.txt",
+      "status": "body_candidate",
+      "sourceDate": "2026-04-30",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "intel-packaging": {
+      "key": "intel-packaging",
+      "url": "https://www.intel.com/content/www/us/en/foundry/packaging.html?campid=foundry_ao_2025&cid=iosm&content=100009296680072&icid=ifs-intel-foundry-services-campaign",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "16a812e6fa8a3d4772f814b5b677610ef769b275bedb3e1beb9348828b9e12e7",
+      "bytes": 9528,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/03ccc778b22f0679-retry.txt",
+      "status": "body_candidate",
+      "sourceDate": "2026-10-15访问，非披露日期",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "ase-panel": {
+      "key": "ase-panel",
+      "url": "https://www.aseglobal.com/press-room/310x310",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "e78f1bb73f71b7680121815ea95499703991eb6b0916188684ba8c9418cb4b16",
+      "bytes": 5225,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/c44d55fadb6e1860-retry.txt",
+      "status": "body_candidate",
+      "sourceDate": "2026-05-26",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "tsmc-q2-transcript": {
+      "key": "tsmc-q2-transcript",
+      "url": "https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "866ce4f11891c09e49a4b730b7f992d375d762ceae4367a5a304146167ce302b",
+      "bytes": 69311,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/4e9f3d1f7e61cd1b-supplement.txt",
+      "status": "body_candidate",
+      "sourceDate": "2026-07-16",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    },
+    "tsmc-annual25": {
+      "key": "tsmc-annual25",
+      "url": "https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20TSMC%20Annual%20Report.E.pdf",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader cached body manually reviewed",
+      "sha256": "008f64c30b50333c877fc84fe795ec5e4d8c9738aef9ea8f18c164d158f25675",
+      "bytes": 677587,
+      "localPath": "/tmp/ai-chain-p13-20261015/sources/d060122a4bc08438-retry.txt",
+      "status": "body_candidate",
+      "sourceDate": "2025年报；2026-10-15补核",
+      "reviewScope": "本批列示字段；来源返回不代表全篇验证",
+      "independence": "同公司公告/管理层及客户引述不重复算独立；研究机构模型与厂家实绩分开"
+    }
+  },
+  "projects": [
+    {
+      "project": "HUMAIN MI355X",
+      "state": "公司宣称已上线生产服务",
+      "actualMW": null,
+      "actualGPUCount": null,
+      "source": "amd-humain",
+      "date": "2026-08-31",
+      "note": "同稿客户引述非独立确认；没有上线数量和利用率"
+    },
+    {
+      "project": "HUMAIN MI400下一阶段",
+      "state": "计划",
+      "plannedMW": 250,
+      "start": "2027",
+      "onlineTarget": "2027H2",
+      "source": "amd-humain",
+      "note": "属于同一合资项目至2030年最多1GW目标，不与1GW相加"
+    },
+    {
+      "project": "Anthropic MI450/Helios",
+      "state": "计划",
+      "plannedMW": 2000,
+      "firstPhaseMW": 1000,
+      "start": "2027H1",
+      "source": "amd-anthropic",
+      "note": "另有既有MI355X使用表述但规模/验收不明；AMD最多50亿美元股权投资是未来承诺，非已付款"
+    },
+    {
+      "project": "Helion机架",
+      "state": "开发/计划",
+      "availability": "2026-11",
+      "source": "amd-helion",
+      "note": "Helion不等于Helios；蓝图及伙伴名单不是具名客户生产验收"
+    }
+  ],
+  "updates": {
+    "C01-3": {
+      "reading": "【事实／公司宣称生产上线·一手】HUMAIN MI355X已服务客户，上线GPU数/MW仍未披露；下一阶段最多250MW从2027启动、目标下半年开始上线，属于至2030最多1GW目标，不能相加。来源：[amd-humain](https://ir.amd.com/news-events/press-releases/detail/1298/amd-cisco-and-humain-expand-saudi-arabias-ai-infrastructure-as-amd-instinct-systems-go-live)（2026-08-31）。【计划·一手】Anthropic最多2GW MI450/Helios、首1GW从2027H1开始；另有既有MI355X使用表述，不可写成Anthropic从未使用AMD，规模仍未知；AMD最多50亿美元未来股权投资不算实付。来源：[amd-anthropic](https://ir.amd.com/news-events/press-releases/detail/1292/amd-and-anthropic-announce-strategic-partnership-to-deploy-up-to-2-gigawatts-of-amd-instinct-mi450-series-gpus)（2026-07-22）。10月12日Helion为另一机架蓝图，开发中、计划11月可用，不能当已验收；来源：[amd-helion](https://ir.amd.com/news-events/press-releases/detail/1301/introducing-amd-helion-agentic-ai-compute-at-rack-scale)（2026-10-12）。联合公告同源，暂无本周具名客户生产容量增量。",
+      "date": "2026-07-22/08-31/10-12；核验10-15；计划与实际分列",
+      "status": "部分读数",
+      "review": "客户生产状态和未来计划已拆分；上线数量/利用率及本周增量缺失"
+    },
+    "C01-4": {
+      "reading": "【模型／二手】Epoch年末CoWoS容量锚点2025年6.5–7.5万、2026年9–11万片/月，援引行业报道再线性插值，非厂商实绩、季度均值或S/L分项；网页未给可核修订日，不能把访问日写来源更新日。来源：[epoch-method](https://epoch.ai/data/ai-chip-components-documentation/methodology)（2026-10-15访问，非披露日期）。【共识／预测】TrendForce 4月稿预计2027略缓、扩产超过60%，未给统一等效有效产能或SKU交期序列；来源：[trendforce-packaging](https://www.trendforce.com/presscenter/news/20260430-13028.html)（2026-04-30）。本轮目录虽有新行业报道，未取得该模型本周修订、同类有效产出和HBM实际供货起点。",
+      "date": "模型更新时间未注明；TrendForce2026-04-30；访问2026-10-15",
+      "status": "部分读数",
+      "review": "模型来源/时间与实际供给已区分；本周修订和同规格交期仍缺"
+    },
+    "C12-1": {
+      "reading": "【事实／管理层表述及指引·一手】Q2法说称先进封装仍限制客户增长、欢迎替代供给；全年资本预算600–640亿美元，10%–20%含先进封装/测试/光罩等，不能当CoWoS专项。来源：[tsmc-q2-transcript](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf)（2026-07-16）。Q3财务和演示已发布，本次管理报告给集团Q3资本支出138.4亿美元，并未给CoWoS/SoIC有效月产能或外包量；来源：[tsmc-q3-management](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/f83780000ddc0c3b48e57a87eab6814c4ab35058/3Q26%20ManagementReport.pdf)（财期2026-09-30；发布2026-10-15）。最新目录有音频但本次未取得Q3官方文字问答；来源：[tsmc-q3-index](https://investor.tsmc.com/english/quarterly-results/2026/q3)（2026-10-15访问，非披露日期）。原季度待发布改部分，不能把已发集团财报与仍缺产品口径混同，也不推定Q3短缺表述无变化。",
+      "date": "Q2法说2026-07-16；Q3财期09-30/发布10-15；核验10-15",
+      "status": "部分读数",
+      "review": "新季报发布已确认；当前封装短缺原话及有效产能/外包仍缺"
+    },
+    "C12-2": {
+      "reading": "【事实／取数边界】已读台积电Q2官方法说及Q3公开财务/演示、TrendForce4月封装稿；未取得同CoWoS子类型、尺寸、客户的下单至交付周数、预订终点或净报价序列。来源：[tsmc-q2-transcript](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-08/3e494f0c14dd0890f897aa044415e21d93486cc4/TSMC%202Q26%20Transcript.pdf)（2026-07-16）；[tsmc-q3-presentation-current-link](https://investor.tsmc.com/english/encrypt/files/encrypt_file/reports/2026-10/9f58506f6f114f91cefbf86820cc63297b39b130/3Q26%20Presentation%20%28E%29.pdf)（财期2026-09-30；发布2026-10-15）；[trendforce-packaging](https://www.trendforce.com/presscenter/news/20260430-13028.html)（2026-04-30）。Epoch的CoWoS约8周是将组件耗用分配到销售前季度的模型假设，不是本指标客户订单交期；来源：[epoch-method](https://epoch.ai/data/ai-chip-components-documentation/methodology)（2026-10-15访问，非披露日期）。维持本周未取，不据此认定没有变化。",
+      "date": "未取；2026-10-15复核；历史稿2026-04-30/07-16",
+      "status": "本周未取",
+      "review": "公开材料不足固定SKU交期/净价；模型制造滞后不充当订单交期"
+    },
+    "C12-5": {
+      "reading": "【事实／产品规格·一手】Rubin为两颗计算die单封装、HBM4最多288GB/12-Hi、峰值22TB/s；规格不等于实际配置均值和交货数量。来源：[nvidia-rubin](https://developer.nvidia.com/blog/inside-nvidia-rubin-gpu-architecture-powering-the-era-of-agentic-ai/)（2026-07-21）。台积电2025年报区分CoWoS-S/R/L和SoIC：L在2025为量产第二年，更大interposer产品目标2026量产；这是历史披露/计划，不是本周新验收。来源：[tsmc-annual25](https://investor.tsmc.com/sites/ir/annual-report/2025/2025%20TSMC%20Annual%20Report.E.pdf)（2025年报；2026-10-15补核）。未取得固定SKU对应封装子类型/面积、客户实际交付及良率，不能将容量上限乘计划GPU量估算已用封装供给。",
+      "date": "规格2026-07-21；年报2025年度；补核2026-10-15",
+      "status": "部分读数",
+      "review": "规格上限及历史路线已核；SKU封装面积/实际出货桥未齐"
+    },
+    "C12-6": {
+      "reading": "【事实／技术公告及计划·一手】ASE 310×310mm面板线公告目标2027H1投产，兼容FOCoS/FOCoS-Bridge、线距分别2/2及8/8μm；96,100mm²为几何总面积，不能当扣边缘/缺陷/良率后的有效产出。来源：[ase-panel](https://www.aseglobal.com/press-room/310x310)（2026-05-26）。Intel页面称EMIB家族自2017量产并列EMIB-T特征，不能推成EMIB-T自2017量产；Foveros-R为2027准备就绪计划。来源：[intel-packaging](https://www.intel.com/content/www/us/en/foundry/packaging.html?campid=foundry_ao_2025&cid=iosm&content=100009296680072&icid=ifs-intel-foundry-services-campaign)（2026-10-15访问，非披露日期）。未取到上述新增路线具名客户合格量产、独立收入和同规格成本优势；维持部分，不认定CoWoS约束解除。",
+      "date": "ASE2026-05-26；Intel页面未注更新日；访问2026-10-15",
+      "status": "部分读数",
+      "review": "新路线规格/未来时间已核；客户实际验收、规模收入/成本优势缺失"
+    }
+  },
+  "completed": false,
+  "scope": "本批六行审阅完成；全项指标及四项总目标未完成"
+}

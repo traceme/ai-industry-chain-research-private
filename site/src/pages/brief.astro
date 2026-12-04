@@ -1,0 +1,150 @@
+---
+import Base from '../layouts/Base.astro';
+import CurrentStatus from '../components/CurrentStatus.astro';
+import RiskNotes from '../components/RiskNotes.astro';
+import { loadKnowledgeBase } from '../lib/load';
+import { briefKpis } from '../lib/views';
+import { industryDistribution } from '../lib/industry-brief';
+const kb = loadKnowledgeBase();
+const coverage = industryDistribution(kb);
+const kpis = briefKpis(kb);
+---
+<Base title="汇报" active="/brief/" wide>
+  <article class="brief-report manager-report" data-industry-brief>
+    <header class="page-heading brief-heading">
+      <p class="kicker">全体投资经理 · 产业研究汇报</p>
+      <h1>{kb.brief.title}</h1>
+      <p class="lead">沿需求、技术供给与实际交付，辨认约束在哪里、如何缓解、又会向哪里迁移。</p>
+      <p class="source-note">汇报修订：<time>{kb.brief.updated}</time> · 观测期见各条来源 · 本次不作估值判断</p>
+      <a class="brief-slide-link" href="/brief/slides/">打开幻灯片演示版 →</a>
+      <a class="brief-slide-link" href="/brief/images/">阅读项目全局精简汇报 V5 与下载 →</a>
+      <button id="brief-print" type="button" data-pagefind-ignore>打印 / 存为 PDF</button>
+    </header>
+    <details class="brief-navigation" open data-pagefind-ignore>
+      <summary>汇报目录 · {kb.brief.sections.length}节正文与全量附录</summary>
+      <nav class="brief-toc" aria-label="汇报目录">
+      <span>阅读路线</span>{kb.brief.sections.map((section, i) => <a href={`#${section.id}`}><small>{String(i + 1).padStart(2, '0')}</small>{section.title}</a>)}
+      <a href="#brief-inventory">全量登记附录</a>
+      </nav>
+    </details>
+    {kb.brief.sections.map((section) => <section class="manager-section" aria-labelledby={section.id} data-brief-section={section.title}>
+      <div class="prose brief-prose" set:html={section.html} />
+      {section.title === '全景依赖与覆盖边界' && <figure class="industry-atlas" aria-labelledby="brief-atlas-title">
+        <figcaption id="brief-atlas-title">全景覆盖：{coverage.layers.length}层 · {coverage.entries.length}登记项 · {coverage.filed}有档案</figcaption>
+        <p class="source-note">按需求、技术、交付与延伸组织。数量是覆盖统计；空索引不代表无约束，登记与阶段标签不代表已证实短缺。</p>
+        <div class="atlas-groups">{coverage.groups.map((group) => <section class="atlas-group">
+          <h3>{group.title}</h3>
+          {group.layers.map((layer) => <div class="atlas-layer" data-layer-id={layer.id} data-register-count={layer.entries.length}>
+            <strong>{layer.href ? <a href={layer.href}>{layer.title}</a> : layer.title}</strong>
+            <span>{layer.entries.length ? `${layer.entries.length}登记 · ${layer.filed}档案` : '索引层 · 未单设C编号'}</span>
+          </div>)}
+        </section>)}</div>
+        <div class="atlas-interface" role="note">交付接口：合格芯片与配套 → 机柜系统 → 同址电力/机电 → 客户验收 → 使用与付费。资金和软件效率贯穿各接口；延伸观察不预设短缺。</div>
+      </figure>}
+    </section>)}
+    <section class="manager-section" aria-labelledby="brief-inventory">
+      <h2 id="brief-inventory">全量登记附录</h2>
+      <p class="source-note">读取当前登记表，{coverage.entries.length}项逐一保留。供需列为档案/登记标签，未做全量当日实证重核；不能据此统计已证实短缺数量。未建档项链接总台账。</p>
+      <details class="brief-inventory" data-print-expand>
+        <summary>展开{coverage.entries.length}项：编号、机制、供需标签与证据范围</summary>
+        <div class="table-scroll"><table data-brief-table="inventory">
+          <thead><tr><th>卡点与原文</th><th>层</th><th>机制标签</th><th>供需标签</th><th>证据范围</th></tr></thead>
+          <tbody>{coverage.entries.map((entry) => <tr data-brief-id={entry.id}>
+            <th scope="row"><a href={entry.href}>{entry.id} {entry.name}</a></th>
+            <td data-label="层">{entry.layer}</td><td data-label="机制标签">{entry.mechanism}</td>
+            <td data-label="供需标签">{entry.supplyLabel}</td><td data-label="证据范围">{entry.evidenceScope}</td>
+          </tr>)}</tbody>
+        </table></div>
+      </details>
+      <details class="brief-project-data" data-print-expand>
+        <summary>项目覆盖统计与本周研究更新</summary>
+        <div class="kpi-bar brief-kpis">{kpis.map((kpi) => <div data-brief-kpi={kpi.id}><strong>{kpi.value}</strong><span>{kpi.label}</span></div>)}</div>
+        <p class="source-note">级别/档案/指标数量是研究覆盖，不能当事实成熟度；D需求指标与登记级别分开。公司业务关联不等于纯度、准入或推荐。</p>
+        <CurrentStatus status={kb.currentStatus} />
+      </details>
+    </section>
+    <nav class="brief-links" aria-label="深入研究"><a href="/atlas/">瓶颈图谱 →</a><a href="/framework/">研究框架 →</a><a href="/rotation/">条件轮动 →</a><a href="/targets/">公司角色 →</a><a href="/progress/">研究进展 →</a></nav>
+    <RiskNotes />
+  </article>
+</Base>
+<script is:inline>
+  const tocMedia = window.matchMedia('(max-width: 680px)');
+  const tocNavigation = document.querySelector('.brief-navigation');
+  tocNavigation.open = !tocMedia.matches;
+  tocMedia.addEventListener('change', (event) => { tocNavigation.open = !event.matches; });
+</script>
+<script is:inline>
+  document.getElementById('brief-print').addEventListener('click', () => window.print());
+  const printStates = new Map();
+  window.addEventListener('beforeprint', () => {
+    document.querySelectorAll('[data-print-expand]').forEach((node) => { printStates.set(node, node.open); node.open = true; });
+  });
+  window.addEventListener('afterprint', () => { printStates.forEach((open, node) => node.open = open); printStates.clear(); });
+</script>
+<style>
+  .manager-report { max-width: 1180px; margin: 0 auto; }
+  .brief-heading { display: block; position: relative; padding-right: 160px; }
+  .brief-heading h1 { max-width: 24ch; font-size: clamp(29px, 3.3vw, 44px); }
+  .brief-heading .lead { max-width: 54ch; }
+  .brief-slide-link { display: inline-block; font-size: 13px; margin-top: 12px; }
+  #brief-print { position: absolute; right: 0; top: 12px; }
+  .brief-toc { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; margin: 24px 0 40px; padding: 18px 0; border-block: 1px solid var(--rule); font-size: 13px; }
+  .brief-toc span { font-weight: 600; }
+  .brief-toc small { margin-right: 5px; color: var(--muted); }
+  .brief-navigation > summary { display: none; }
+  .manager-section { margin: 36px 0 48px; scroll-margin-top: 90px; }
+  .brief-prose { max-width: none; min-width: 0; }
+  .brief-prose :global(h2) { margin-top: 0; scroll-margin-top: 85px; }
+  .brief-prose :global(h3) { margin-top: 32px; scroll-margin-top: 85px; }
+  .brief-prose :global(p), .brief-prose :global(li) { max-width: 96ch; }
+  .brief-prose :global(table), .brief-inventory table { width: 100%; min-width: 0; table-layout: fixed; }
+  .brief-prose :global(th), .brief-prose :global(td), .brief-inventory th, .brief-inventory td { min-width: 0; overflow-wrap: anywhere; white-space: normal; vertical-align: top; }
+  .brief-prose :global(th:first-child) { width: 19%; }
+  .industry-atlas { margin: 30px 0; padding: 22px; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--bg-soft); }
+  .industry-atlas figcaption { font-weight: 600; font-size: 19px; }
+  .atlas-groups { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; }
+  .atlas-group { min-width: 0; }
+  .atlas-group h3 { margin: 10px 0; padding-bottom: 8px; border-bottom: 2px solid var(--accent); font-size: 17px; }
+  .atlas-layer { display: flex; flex-direction: column; gap: 5px; padding: 11px 0; border-bottom: 1px solid var(--rule); font-size: 13px; }
+  .atlas-layer span { color: var(--muted); font-size: 12px; }
+  .atlas-interface { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--rule); font-size: 14px; line-height: 1.8; }
+  .brief-inventory summary, .brief-project-data summary { cursor: pointer; padding: 16px; background: var(--bg-soft); border: 1px solid var(--rule); border-radius: var(--radius); font-weight: 600; }
+  .brief-project-data { margin-top: 22px; }
+  .brief-inventory th:first-child { width: 24%; }
+  .brief-links { display: flex; flex-wrap: wrap; gap: 15px; margin: 36px 0; }
+  @media(max-width: 1000px) { .atlas-groups { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media(max-width: 680px) {
+    .brief-heading { padding-right: 0; }
+    #brief-print { position: static; margin-top: 8px; }
+    .brief-navigation { margin: 22px 0; border-block: 1px solid var(--rule); }
+    .brief-navigation > summary { display: list-item; cursor: pointer; padding: 14px 0; font-size: 13px; }
+    .brief-toc { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    .industry-atlas { padding: 16px; }
+    .atlas-groups { grid-template-columns: 1fr; }
+    .brief-prose :global(.table-scroll), .brief-inventory .table-scroll { overflow: visible; border: 0; }
+    .brief-prose :global(table), .brief-inventory table { display: block; }
+    .brief-prose :global(thead), .brief-inventory thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+    .brief-prose :global(tbody), .brief-inventory tbody { display: grid; gap: 14px; }
+    .brief-prose :global(tr), .brief-inventory tr { display: block; padding: 14px; border: 1px solid var(--rule); border-radius: var(--radius); }
+    .brief-prose :global(td), .brief-inventory th, .brief-inventory td { display: block; width: auto; padding: 9px 0; border-bottom: 1px solid var(--rule); }
+    .brief-prose :global(td:last-child), .brief-inventory td:last-child { border: 0; }
+    .brief-prose :global(td::before), .brief-inventory td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 12px; margin-bottom: 3px; }
+  }
+  @media print {
+    .manager-report { max-width: none; }
+    .brief-heading { padding-right: 0; }
+    .brief-navigation, #brief-print, .brief-slide-link { display: none !important; }
+    .manager-section { margin: 18px 0 24px; }
+    .industry-atlas { background: white; padding: 12px; break-inside: avoid; }
+    .atlas-groups { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+    .brief-prose :global(table), .brief-inventory table { display: table; width: 100%; table-layout: fixed; min-width: 0; }
+    .brief-prose :global(thead), .brief-inventory thead { display: table-header-group; position: static; width: auto; height: auto; clip-path: none; }
+    .brief-prose :global(tbody), .brief-inventory tbody { display: table-row-group; }
+    .brief-prose :global(tr), .brief-inventory tr { display: table-row; }
+    .brief-prose :global(td), .brief-inventory th, .brief-inventory td { display: table-cell; font-size: 9pt; padding: 6px; }
+    .brief-prose :global(th:first-child), .brief-prose :global(td:first-child), .brief-inventory th:first-child { width: 22%; white-space: normal; }
+    .brief-prose :global(td::before), .brief-inventory td::before { display: none; }
+    .brief-prose :global(.table-scroll), .brief-inventory .table-scroll { overflow: visible !important; max-height: none; }
+    .brief-inventory, .brief-project-data { display: block; }
+  }
+</style>

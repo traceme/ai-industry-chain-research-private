@@ -1,0 +1,12 @@
+---
+import type { KnowledgeBase } from '../lib/kb';
+import { jobState } from '../lib/views';
+interface Props { jobs: KnowledgeBase['jobs']; label: string }
+const { jobs, label } = Astro.props;
+---
+<div class="table-scroll" tabindex="0" role="region" aria-label={label}>
+  <table class="jobs-table">
+    <thead><tr><th scope="col">任务</th><th scope="col">状态</th><th scope="col">开始时间</th></tr></thead>
+    <tbody>{jobs.map((job) => { const state = jobState(job.status); return <tr><th scope="row">{job.name || '未填'}</th><td><span class="pill" data-stage={state.stage} title={job.status}>{state.label}</span></td><td><time>{job.started || '未填'}</time></td></tr>; })}</tbody>
+  </table>
+</div>

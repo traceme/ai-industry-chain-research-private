@@ -1,0 +1,89 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/3661-TW/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "世芯质押存款与租赁现金核验",
+        "2,502.515",
+        "11,178.011",
+        "278,531.630"
+      ],
+      "sha256": "7a0e8f9f1403a234cc080fedd1be9487d962935fb6997ca1a6d88e593d4755d0"
+    },
+    {
+      "route": "/c/C02/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "世芯质押存款与融资现金"
+      ],
+      "sha256": "3e5f152aa8778c6872ab496451da3333e10fdbb74fcda79b83f1e47b3bf6ac59"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十七批：世芯质押存款与融资现金"
+      ],
+      "sha256": "49da572af1d31758ab51167b75fed221bf77c5c8ac5dd847ea03cd96ec7162cb"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "f473fba58c573d32c5bf54141bada176d12ad020c14f730e31365bca21535dc1"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "7746eb2a2233e34f9a91b46c4ac76bdec1af55d72a706d5ab15cbfd985ec00db"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "33ec1444441849ee4ec871c5bdf4f54afe94778a1ae6a1ebf537f33a334f3102"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十七批"
+      ],
+      "sha256": "ab2fd3d318c977e9656b2aa44af892ac6320f73bb6836810ece861bc56d001ec"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    }
+  ]
+}

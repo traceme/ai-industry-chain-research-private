@@ -1,0 +1,76 @@
+{
+  "date": "2026-10-23",
+  "scope": "优先级1—3公开取证；不声称核心证据闭环",
+  "report": "reviews/2026-10-23-priority-research-followthrough.md",
+  "retrieval": [
+    {
+      "file": "ercot-irol.pptx",
+      "cache": "/tmp/ai-chain-20261023-followup/ercot-irol.pptx",
+      "sha256": "a47cbf2f1dbe7a9801fc3b8c130c941db80595648dd6847d3f5f568429355dab",
+      "bytes": 708384
+    },
+    {
+      "file": "ercot-289-comments.docx",
+      "cache": "/tmp/ai-chain-20261023-followup/ercot-289-comments.docx",
+      "sha256": "4894804b213b6f45dc404c7a2a621bf214c811e7386ccee9b8a08e51d0b60690",
+      "bytes": 36306
+    },
+    {
+      "file": "ercot-282-final.docx",
+      "cache": "/tmp/ai-chain-20261023-followup/ercot-282-final.docx",
+      "sha256": "ff0a7e3ae2a89f2d0b7a9fa3be5f576a480768e293178d77e088f39d7d61202e",
+      "bytes": 67369
+    },
+    {
+      "file": "dominion-oct.pdf",
+      "cache": "/tmp/ai-chain-20261023-followup/dominion-oct.pdf",
+      "sha256": "76541b69c5dc0edb8eaab2ef4548507f7e936ed05907689d71872990ccfc9edc",
+      "bytes": 1670890
+    },
+    {
+      "file": "ercot-ros-oct.html",
+      "cache": "/tmp/ai-chain-20261023-followup/ercot-ros-oct.html",
+      "sha256": "f901de598a88f98b77b3f95ed60460cca8837d0576e58465795631b96cadac1c",
+      "bytes": 89696
+    },
+    {
+      "file": "ercot-llwg-oct.html",
+      "cache": "/tmp/ai-chain-20261023-followup/ercot-llwg-oct.html",
+      "sha256": "8cdf387f2eea76e7052e72cf25658a9b029305d26c29687c68aaa17d23b1abdd",
+      "bytes": 61972
+    },
+    {
+      "file": "nogrr289.html",
+      "cache": "/tmp/ai-chain-20261023-followup/nogrr289.html",
+      "sha256": "07775a7411f47da8f450ab4070db6db73d579650eff015f0e0a50d300963ca9f",
+      "bytes": 61782
+    },
+    {
+      "file": "entegris-2017.txt",
+      "cache": "/tmp/ai-chain-20261023-followup/entegris-2017.txt",
+      "sha256": "b073ec7834c93dbaec54ce40593d06f9b211f3ae412193a1556bb29adf7c6b69",
+      "bytes": 259346
+    },
+    {
+      "file": "asml-annual.txt",
+      "cache": "/tmp/ai-chain-20261023-followup/asml-annual.txt",
+      "sha256": "f4bf6684b36219b4f284c00a201bd1f1a67b775963ecc656c692f170569efb17",
+      "bytes": 11267
+    },
+    {
+      "file": "asml-full.txt",
+      "cache": "/tmp/ai-chain-20261023-followup/asml-full.txt",
+      "sha256": "07fad09cdf20de7525c05bc22aabe38aaa46068dd0bbe14bdbe22139f8c7c62e",
+      "bytes": 1388196,
+      "url": "https://www.sec.gov/Archives/edgar/data/937966/000162828026011378/asml-20251231.htm",
+      "outcome": "SEC直连全文解析；550资格与1390出货分开"
+    }
+  ],
+  "unknowns": [
+    "Childress H2—H4新接受、同批现金和原因",
+    "1390具名客户现场资格与现金",
+    "Torrento X参考SKU现场适配及资格与现金",
+    "ERCOT两次事件站址、控制版本、整改及复测"
+  ],
+  "protectedProtocol": "tasks/results/research-2026-10-22-childress-protocol-v1.json"
+}

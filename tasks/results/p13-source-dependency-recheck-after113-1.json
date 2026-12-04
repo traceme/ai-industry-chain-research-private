@@ -1,0 +1,382 @@
+{
+  "asOf": "2026-10-16",
+  "checkedAtUTC": "2026-10-16T14:36:11.274337+00:00",
+  "scope": "九核心/22公司当前缺口审阅，定向检查Camtek发行人PDF与Talen交易申报；非新研究批次",
+  "previousGoalTurn": "progress: 第113批研究回写与发布",
+  "currentGoalTurn": "no_progress: 本次未取得关闭验收项的新实绩或完整财务输入",
+  "consecutiveNoMaterialProgressTurns": 1,
+  "goalComplete": false,
+  "goalStatus": "active",
+  "wholeGoalBlockedDeclared": false,
+  "blocker": "核心产品/客户/项目三期实绩、实际结算与完整报表字段仍未取得；未来复评尚未到期",
+  "sources": [
+    {
+      "name": "Camtek Q1发行人PDF",
+      "url": "https://cdn.camtek.com/wp-content/uploads/Q12026.pdf",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch114-camt-q1.pdf",
+      "sha256": "d83e40cf129392aa9f6b9e4d994fe44631f4587f2d27bf6a05e7d33fce2f47cd",
+      "result": "第5页仍列48,696,853发行股、2,092,376库存股、46,044,477流通股；差560,000与既有缺口相同，未提供更正。全文件7页没有完整半年现金流表。"
+    },
+    {
+      "name": "Talen 9月8-K正文",
+      "url": "https://ir.talenenergy.com/node/9566/html",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch114-tln-september.txt",
+      "sha256": "64a32d611d34a7c25d9dec52d52c6885b35ff297d16c9d7028c6cd37d37555d1",
+      "result": "原容量转让与ASR安排，未取得精确实际折后到账、最终结算和同日实际股数；不将将来时承诺写为已发生。"
+    },
+    {
+      "name": "Talen SEC附件目录Reader",
+      "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000074/0001622536-26-000074-index.html",
+      "collected": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch114-tln-index.txt",
+      "sha256": "8c342b6d11bde8945ccd35931414002878c0fbb9a40a5622073af500e3cdd983",
+      "result": "Reader仅返回申报元数据，正文附件表未展开；不能凭这次输出声称不存在完整交易附件。"
+    }
+  ],
+  "camtekCalculation": {
+    "issued": 48696853,
+    "treasury": 2092376,
+    "reportedOutstanding": 46044477,
+    "unresolvedDifference": 560000,
+    "newCorrectionFound": false,
+    "visuallyReviewedPDFPage": 5
+  },
+  "requirements": [
+    {
+      "id": "S1",
+      "requirement": "307项执行范围逐条判断",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S2",
+      "requirement": "234项应取尝试、证据及口径判定",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "S3",
+      "requirement": "两份扫描、十类合并面板及七条触发",
+      "status": "verified",
+      "evidence": "signals/2026-10-15-scan-a.md; signals/2026-10-15-scan-b.md"
+    },
+    {
+      "id": "S4",
+      "requirement": "未知不当未触发",
+      "status": "verified",
+      "evidence": "tasks/results/p13-complete-scan-audit.json"
+    },
+    {
+      "id": "E1",
+      "requirement": "九项指标定义和三期可比核心读数",
+      "status": "incomplete",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "E2",
+      "requirement": "验证、反证处置和复核日期",
+      "status": "partial",
+      "evidence": "signals/_evidence-series.md"
+    },
+    {
+      "id": "F1",
+      "requirement": "22家公司最新披露/原始现金逐项核验",
+      "status": "partial",
+      "evidence": "tasks/results/p13-company-audit.json"
+    },
+    {
+      "id": "F2",
+      "requirement": "完整现金流/估值配对及适用CAP",
+      "status": "incomplete",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "F3",
+      "requirement": "ADR/载体身份、比例、流动性与纯度缺口",
+      "status": "partial",
+      "evidence": "tasks/results/p13-adr-audit.json"
+    },
+    {
+      "id": "F4",
+      "requirement": "三项既定实际复评",
+      "status": "waiting_actual_disclosure",
+      "evidence": "tasks/results/p13-company-audit.md"
+    },
+    {
+      "id": "P1",
+      "requirement": "T2/T5/T6旧任务关闭",
+      "status": "verified",
+      "evidence": "handoff.md"
+    },
+    {
+      "id": "P2",
+      "requirement": "状态文档与当前数据一致",
+      "status": "verified_for_current_batch",
+      "evidence": "tasks/results/p13-113th-batch-final-build.json",
+      "limit": "仅本批发布验证，不代表全部研究最终验收"
+    },
+    {
+      "id": "P3",
+      "requirement": "测试、构建、内网及搜索验收",
+      "status": "verified_for_current_batch",
+      "evidence": "tasks/results/p13-113th-batch-final-build.json",
+      "limit": "仅本批发布验证，不代表全部研究最终验收"
+    }
+  ],
+  "cores": [
+    {
+      "id": "C20",
+      "missing": "三期同规格交付/验收与回款；BESI 18/15客户口径冲突",
+      "nextAction": "核NHanced同机型合格产出及验收付款；N50实际Beta/客户资格及10月22日18/15定义更正继续",
+      "complete": false
+    },
+    {
+      "id": "C02",
+      "missing": "custom独立净收费、利润及现金；集团AI/数据中心收入混合",
+      "nextAction": "先核同一客户续代的实际量产及分部披露；不按集团利润率摊配",
+      "complete": false
+    },
+    {
+      "id": "C11",
+      "missing": "节点独立成本、净价与经济租；Q3完整投入字段",
+      "nextAction": "Q3法说已取；核逐厂设备安装转认证/合格出货、节点净价/成本及Q3完整无形和租赁附注",
+      "complete": false
+    },
+    {
+      "id": "C68",
+      "missing": "核心有机续费、净价及独立现金；集团类别占比不等于续费",
+      "nextAction": "核同口径并购桥、合同账单及客户实际采用；分开CDNS与SNPS",
+      "complete": false
+    },
+    {
+      "id": "C16",
+      "missing": "当期逐台验收/回款及EUV服务拆分",
+      "nextAction": "按部分18A层双重资格对齐固定工况、量产独立产出和实付；现有6英寸掩膜使用与未来大掩膜分列，三期核心继续",
+      "complete": false
+    },
+    {
+      "id": "C17",
+      "missing": "逐台验收和现金；取消额/单价已有不披露边界",
+      "nextAction": "按三星A150及台积电/Intel具名发言核原始测试条件和型号，再查商业验收/实收；10月30日实际季报继续，会议摘要不替代当前现场评价",
+      "complete": false
+    },
+    {
+      "id": "C49",
+      "missing": "三期可比净价/交期、逐台现场验收及产品现金；已取得到港/出厂测试见证，不能当最终验收或扩产投产",
+      "nextAction": "从已读32份附件转核后续发票/留款、已签变更及逐台验收；孝星终端证据和同规格序列继续",
+      "complete": false
+    },
+    {
+      "id": "C52",
+      "missing": "具名PPA起供/实收、同资产正常化每股现金",
+      "nextAction": "查具名合同与监管许可/供电节点；PJM拍卖价与PPA电价分列；VST按机组核NRC正式许可与DOE实拨",
+      "complete": false
+    },
+    {
+      "id": "C65",
+      "missing": "逐厅验收/租金实收、含装修未付的完整项目剩余现金与资本顺位",
+      "nextAction": "优先核10月PPA及信用支持全文、金额/付款起点和2027-03-31融资条件；核37百万代付所形成贷款的后续回收。继续核永久CPCN/ESA及两类Rate45豁免、MISO51293/51404与FSA实付、Ellendale期限及各站址验收/租金",
+      "complete": false
+    }
+  ],
+  "companies": [
+    {
+      "ticker": "2330-TW",
+      "missing": "Q3完整投入、正常化现金及节点利润",
+      "nextAction": "Q3法说厂区/成本已补，继续核完整无形/租赁投入、维护资本及节点独立现金",
+      "complete": false,
+      "fileSha256": "ccd4252a5d54db05b315484d07297db838a4fc605485aba0323d1ba1c1a92887"
+    },
+    {
+      "ticker": "267260-KS",
+      "missing": "产品纯度、正常化现金与完整EV",
+      "nextAction": "核后续发票/留款、已签变更及逐台现场验收；付款期间差异和18,291美元方案差额待核，正常化现金/资本桥继续",
+      "complete": false,
+      "fileSha256": "5b1d00c97cebed6c4aec2053e4bf0ea4e0010118c62b02aa87d7eee51a43afeb"
+    },
+    {
+      "ticker": "298040-KS",
+      "missing": "简报现金流经济调节、流动金融资产可用性、分部差额与正常化估值",
+      "nextAction": "继续核62.5调节与金融资产品种/转列；按账面价值核质押对应及解除条件，核年度租赁现金总额范围与半年费用现金拆分，再统一EV/FCFF租赁处理；合同验收付款继续",
+      "complete": false,
+      "fileSha256": "35783dc05fb82fa3f68c526231fb8b1b6bb0b4306a65dae2c2526a8e7d4e6c9e"
+    },
+    {
+      "ticker": "3443-TW",
+      "missing": "分部利润、保证金退款/现金与完整EV",
+      "nextAction": "核许可及产能保证金的经营用途；10月29日实际报告后更新",
+      "complete": false,
+      "fileSha256": "ad648d4f3dbac088a0962487667a5fde25e378cd18d0fb6dec413ad30e0f58c7"
+    },
+    {
+      "ticker": "3661-TW",
+      "missing": "半月报日期字段/余额确认规则、分系列/十月余额、正常化现金/EV",
+      "nextAction": "十月月中余额于10月21日复核（若新披露提前出现则提前）；按字段含义匹配附表与MOPS，继续查07-07日期及六月/七月余额确认规则、分系列，不重复同日空查询",
+      "complete": false,
+      "fileSha256": "f28bc8cd6eb45267809fb8e5271d85b2e7d878289e807f54e8093ecb8417178e"
+    },
+    {
+      "ticker": "600089-SS",
+      "missing": "完整租赁、产品现金、少数/永续与EV",
+      "nextAction": "逐项对齐资本请求权、租赁付款及电气业务利润，避免集团摊配",
+      "complete": false,
+      "fileSha256": "6a11d4b50b9dece840eaa9761ff1a75675fb975384cf0cd97324cf3e73367ace"
+    },
+    {
+      "ticker": "6146-T",
+      "missing": "TTM现金与产品核心；10月22日Q2待披露",
+      "nextAction": "实际Q2后核资本投入与验收销售；出货不当同台验收",
+      "complete": false,
+      "fileSha256": "45e2636dafa5b503edf7d0387a01d0c7ee617d74ffd2d043495418cf0245f336"
+    },
+    {
+      "ticker": "6920-T",
+      "missing": "逐台验收/回款、正常化现金和EV",
+      "nextAction": "按三星A150及台积电/Intel具名发言核原始测试条件和型号，再查商业验收/实收；10月30日实际季报继续，会议摘要不替代当前现场评价",
+      "complete": false,
+      "fileSha256": "ce2cec331e086b7ce9dfcff8d85f780d71f295b0f14bb7f3d840d41faeaa954b"
+    },
+    {
+      "ticker": "APLD",
+      "missing": "实际租金、剩余资本、优先索取权与EV",
+      "nextAction": "优先核10月PPA及信用支持全文、金额/付款起点和2027-03-31融资条件；核37百万代付所形成贷款的后续回收。继续核永久CPCN/ESA及两类Rate45豁免、MISO51293/51404与FSA实付、Ellendale期限及各站址验收/租金",
+      "complete": false,
+      "fileSha256": "3bfa1b906527ca24b99b69b1a4e0a596aab945c5ce7a7b291edbac3c0afea0ca"
+    },
+    {
+      "ticker": "ASML",
+      "missing": "TTM实付息税股利、完整EV及产品回款",
+      "nextAction": "按同机型/固定工况核量产独立产出、客户实付；完整Q3附注/联营现金与研发资助、同日债务继续核，不把双重资格当High-NA独占收费权",
+      "complete": false,
+      "fileSha256": "5613559c75eb12d1b8571ed48bf54170324053a5e5061c71b4052101eca1e73c"
+    },
+    {
+      "ticker": "AVGO",
+      "missing": "XPU独立利润/现金、完整正常化估值",
+      "nextAction": "核客户融资担保/预付与核心产品收入、经营资金及资本成本",
+      "complete": false,
+      "fileSha256": "d37c0d303fa9fdb3517d22371053b0b10ed012295e5fcf54d7df9817210f7810"
+    },
+    {
+      "ticker": "BESI-AS",
+      "missing": "18/15客户冲突、BESIY法律称谓、产品现金",
+      "nextAction": "跟踪NHanced Morrisville同机型合格产出与设备实付，区分旧交付转载；继续核N50实际验收、18/15更正、有效存托协议及完整现金流/估值，10月22日实际报告后更新",
+      "complete": false,
+      "fileSha256": "02835714d7b2b379cb8353c71187378e1c687a2da8e63877be52b0514dd739ae"
+    },
+    {
+      "ticker": "CAMT",
+      "missing": "2026半年完整现金、Q1股数及OCF/SBC版本差",
+      "nextAction": "旧债Q1转股已核；转查Camtek完整现金附注、股数数量调节或正式更正，核投入/实付息税/租赁；不重复将Priortech调节附件当完整现金表",
+      "complete": false,
+      "fileSha256": "fbe5a42dc756f0e82ce9b04b4f03612fafc4b454d4f35a69a0acbe8eadadffa7"
+    },
+    {
+      "ticker": "CDNS",
+      "missing": "流动租赁、现金收息、正常化现金与有机续费",
+      "nextAction": "核完整附注/合同及10月26日实际报告；非流动租赁不能从标题改类",
+      "complete": false,
+      "fileSha256": "45814d2f7318d8ab5d7a2eb0259704c995766d5d22fbc4f3b2ccdffa9ccc7465"
+    },
+    {
+      "ticker": "CEG",
+      "missing": "并购差4/Q1分部差1、交割净款与完整EV",
+      "nextAction": "以Calpine收购前三年现金为独立历史基线，核并购后口径、设备预付款和项目现金；查实际交割结算解释4差额及新附注中的息税/租赁，保留税与现金列示差异。",
+      "complete": false,
+      "fileSha256": "4f5aa0f70de90a0613e8a2de30dc939b547dbde1cb7aae9edee75c0548c82fbb"
+    },
+    {
+      "ticker": "MRVL",
+      "missing": "原收购现金差22.5、TTM息税、客户权证价值",
+      "nextAction": "转查VIP Technology基金保留款分配/结算及买方分交易付款；不由持仓估值下降推收款，不将22.5差额指定为Polariton价格",
+      "complete": false,
+      "fileSha256": "efac1bc0400c4b0d124bfbbb75fbbf8754cb5aabd1a07342cd675d8da5f063c6"
+    },
+    {
+      "ticker": "NRG",
+      "missing": "合同成本/营运等项分类原因、年度税差3/2、完整EV/PPA现金",
+      "nextAction": "分项抵销已核；继续查分类调节、税款定义及收购现金，不额外加减OCF",
+      "complete": false,
+      "fileSha256": "cc074dd3f5f0051a3fc664ae17f075aad780f3fd71343dd48b03e48583590ec1"
+    },
+    {
+      "ticker": "ONTO",
+      "missing": "期后投资实际现金、公允价值、产品独立利润",
+      "nextAction": "核Rigaku投资后实际现金/费用、公允价值与处置限制期限及豁免；10月30日选举结果发布后核董事安排，内部持有转移不当外部回款",
+      "complete": false,
+      "fileSha256": "5f189e1a0692858d4333174b379516d813ebd98ee90527d896694a7936099709"
+    },
+    {
+      "ticker": "SNPS",
+      "missing": "完整TTM息税、有机续费及正常化估值",
+      "nextAction": "后续实际披露核ASR付款、交股及同日股数/现金，结算期限2027-01-05；继续查FY26现金息税与Processor IP差额",
+      "complete": false,
+      "fileSha256": "f4e493c083512a52cdc3c242c4431a7686e208fbb704ab1868a81ffa7382b86a"
+    },
+    {
+      "ticker": "TLN",
+      "missing": "容量转让/ASR期后调整、PPA/租赁与EV",
+      "nextAction": "对齐交易交割日、预收款、转让现金归属及股数",
+      "complete": false,
+      "fileSha256": "bc0e80b880ca40b2f44f4b134169aacd4b605165ee3fd505d7b71c96ac88cfd0"
+    },
+    {
+      "ticker": "VST",
+      "missing": "完整租赁/PPA实收、融资赎回结算与EV；核电贷款实拨及实际增容许可",
+      "nextAction": "核授信实际占用/借款基数/费用与现金；继续核A系列赎回结算、租赁/PPA实收及DOE实际拨付",
+      "complete": false,
+      "fileSha256": "4eb4f87baaa14d92c5d744096ad939e97f8dfd98d484028bcbb9c0f4b2ac6838"
+    },
+    {
+      "ticker": "WULF",
+      "missing": "后两笔处置实收、装修未付/回款、完整剩余工程现金及当前资本请求权",
+      "nextAction": "核新增授信及担保债实际签约/交割、信用证与现金抵押变化；继续核处置尾款及逐厅租金、装修和完工现金",
+      "complete": false,
+      "fileSha256": "4c8da923e5f3e826a64e8fd6f1e9adb82f6d9c02afe40671738eabeb0100fd5d"
+    }
+  ],
+  "externalPrerequisites": [
+    {
+      "id": "Aixtron",
+      "dates": [
+        "2026-10-29"
+      ],
+      "state": "preliminary_disclosed_full_review_incomplete",
+      "preliminaryDate": "2026-10-15",
+      "evidence": "reviews/2026-10-16-recheck-aixtron-preliminary.md"
+    },
+    {
+      "id": "WF6",
+      "dates": [
+        "2026-11-10",
+        "2026-11-12"
+      ],
+      "state": "waiting_actual_disclosure"
+    },
+    {
+      "id": "Soitec",
+      "dates": [
+        "2026-11-18"
+      ],
+      "state": "waiting_actual_disclosure"
+    }
+  ],
+  "publicationManifestVerified": {
+    "path": "tasks/results/p13-113th-batch-final-build.json",
+    "sha256": "a89a9938d4463176df7b08326257c0e2d7d4fa0f68af9f36404557499f9fd778",
+    "fileCount": 18
+  },
+  "publishedDataUnchanged": true,
+  "limits": [
+    "本轮仅上述三项来源重新读取，其余公司为本地已发布缺口审阅，未称全部联网重核。",
+    "日期检索返回旧财年或既有材料，不将搜索无新结果当未来披露不存在。",
+    "扫描执行已验收，但缺失读数继续保留；本记录不改变原验收合同或将未知改为不适用。",
+    "前次旧依赖审计的连续无进展2轮已被后续实质研究打断，本轮重新计1。"
+  ],
+  "nextActions": [
+    "继续核另一组公开原件能否补齐财务/项目结算缺口；取得新实绩时回写并发布。",
+    "实际披露后再执行原三项复评，不能提前完成。"
+  ]
+}

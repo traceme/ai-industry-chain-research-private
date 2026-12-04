@@ -1,0 +1,426 @@
+{
+  "status": "passed_for_declared_scope",
+  "verifiedAt": "2026-11-04T08:46:17.508896+00:00",
+  "scope": "current public evidence follow-up, bounded research, current cards, unchanged scan/DB, static publication",
+  "researchObjectivesComplete": false,
+  "checks": [
+    {
+      "check": "ordered work and honest completion states",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "output 1",
+      "passed": true,
+      "evidence": "public_check_and_checklist_complete_future_disclosure_pending"
+    },
+    {
+      "check": "output 2",
+      "passed": true,
+      "evidence": "bounded_public_search_complete_customer_evidence_missing"
+    },
+    {
+      "check": "output 3",
+      "passed": true,
+      "evidence": "agenda_and_rules_rechecked_site_causality_missing"
+    },
+    {
+      "check": "output 4",
+      "passed": true,
+      "evidence": "affected_cards_synced_latest_scan_retained"
+    },
+    {
+      "check": "original window and cutoff match frozen protocol",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "lower bound not exact total",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "H2-H4 unknown and cash not inferred",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "E1 M1 Q1 remain separate",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "ten product evidence fields unknown",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "product reopen conditions defined",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "ERCOT agenda is not approval",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "event identity and causality gaps retained",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "DST-aware calendar conversion",
+      "passed": true,
+      "evidence": {
+        "eastern": "2026-11-05T17:00:00-05:00",
+        "beijing": "2026-11-06T06:00:00+08:00"
+      }
+    },
+    {
+      "check": "all frozen inputs byte-identical",
+      "passed": true,
+      "evidence": {
+        "research_data/pilot.json": "6f1d94ba175bd4829b3c899693a8e9102dba788be2c6b1f51badcddf39085bae",
+        "research_data/schema.sql": "7e7caaa149575841abc5f3c866aaa7d38cc11b67e035323c664a3d35805828ad",
+        "tasks/research_db.py": "93e8da38cc09491175f945f67fa3c9c52609be486ea90b3e0dab4d9bf5532d81",
+        "signals/_scan-list.md": "a2d42c2758d951b42867db226219bf367c450fd67cdd61da2f2464987339fe88",
+        "tasks/results/weekly-2026-10-21-row-review.json": "73e435d07c9521a12a8ada9d82af01917569a74514158f698ceb159b50d3d54f",
+        "tasks/results/weekly-2026-10-24-row-review.json": "bbf07750f2b36019d978765977e154ecfd8df69d9c689bb5183f75cc68d3e3bb",
+        "tasks/results/weekly-2026-11-04-row-review.json": "171c24879fee8a722d230c27103eed626411b47fcdad3dd5d0c211fb59356b08",
+        "tasks/results/research-2026-10-22-childress-protocol-v1.json": "658ec09376bbb940f37e9b978149ce0dea43fbf829fa4cca53c68b75bfe7b9c4",
+        "tasks/results/research-2026-10-22-childress-protocol-v1-1.json": "46e4707eee20d46a4609b2be1d2b55f635d596699b5b72a0ca8e5870a026a290",
+        "tasks/results/current-audit-2026-10-24-priority.json": "7297545d5e0662c7d191ef215ae9cbf46ba265632c3b2339128d045ef95e893f",
+        "constraints/C07-nand-essd.md": "88717f9ce313fceeeb2e8750e4bf0526cf4bfa636a3400b6506fd9d57e9a6df3",
+        "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+        "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+        "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+        "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+        "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+        "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+        "constraints/C28-euv-supply-chain-parts.md": "6762e9131061107ec28d72aed164ac443d1d0ab7ee75d4197a4815dcdcd9e2f6",
+        "constraints/C32-silicon-photonics-tfln.md": "24fe2ede1e8f57d74c51754edc73daaad5fb6277940d2db5e685be6d64a452db",
+        "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+        "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+        "constraints/C37-connectors-copper-cable.md": "ae24935ccd2e0a4f819fb830511b3c11b8d09de3170431b73ae998fdb566657a",
+        "constraints/C44-power-semis.md": "f7b27a4745bd85bc6c941bad6abdf18082985fe8ce32a09e2256458a3bc15aa1",
+        "constraints/C46-bmc.md": "3014d3ed92d4a80c64d1ed52f3d1e444358bb2313cad4d78ee9b8bdeb97fb5b6",
+        "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+        "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+        "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+        "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+        "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+        "constraints/C58-ups-bbu.md": "994181a17fe28c6471c8656acb3f085dc62edb57226e85a20c18e407a76f3b1e",
+        "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+        "constraints/C61-diesel-generators.md": "1863f2547ac9dbf2411df5b2b9a347c76084d4cbcabee9c7ab8680f63504c1ce",
+        "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+        "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+        "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+        "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90"
+      }
+    },
+    {
+      "check": "no second scan or duplicate observations",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "database integrity and freshness",
+      "passed": true,
+      "evidence": {
+        "indicators": 307,
+        "scan_runs": 3,
+        "scan_reviews": 921,
+        "reading_versions": 389,
+        "sources": 829,
+        "fetch_attempts": 734,
+        "protocols": 2,
+        "tranches": 8,
+        "audits": 26,
+        "source_assets": 45,
+        "observations": 32
+      }
+    },
+    {
+      "check": "30 database regressions",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "site-test.log",
+      "passed": true,
+      "evidence": 165
+    },
+    {
+      "check": "site-build.log",
+      "passed": true,
+      "evidence": 57
+    },
+    {
+      "check": "15 asset hashes and 13 archived queries",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "cookie/logo/empty/incorrect responses excluded",
+      "passed": true,
+      "evidence": [
+        "asml-2025-report",
+        "ercot-llwg",
+        "ercot-llwg-current",
+        "iren-news",
+        "torrento-2015",
+        "torrento-2017",
+        "torrento-sku-table"
+      ]
+    },
+    {
+      "check": "nine cards and no false complete status",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "C02 current formal results",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "C68 current formal results",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "C17 current formal results",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "stale headline claims removed",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference 2026-10-22-mh02-childress-baseline.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference ../reviews/2026-10-25-childress-acceptance-contract-review.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference ../reviews/2026-11-04-earnings-followup.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference 2026-10-24-product-qualification-economics-review.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference ../sources/archive/2026-11-04-priority-followup/manifest.json",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference 2026-10-23-spm-filtration-product-card.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference 2026-10-24-ercot-event-identity-review.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference 2026-10-23-priority-research-followthrough.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference ../signals/2026-11-04-childress-disclosure-checklist.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference 2026-11-04-product-public-evidence-review.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference 2026-11-04-ercot-engineering-followup.md",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference ../sources/archive/2026-11-04-priority-followup/manifest.json",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "local reference ../tasks/results/priority-2026-11-04-followup.json",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "LAN equals build /",
+      "passed": true,
+      "evidence": {
+        "sha256": "450312d24a192f8c4e2dd8890035a9797cc9465b2cdc22cfcdcd3aebab925dea",
+        "bytes": 215964
+      }
+    },
+    {
+      "check": "LAN equals build /panel/",
+      "passed": true,
+      "evidence": {
+        "sha256": "be30cb5c60cc87c6ef89b2b8b464249a856790eecbe12e6d45c3c9588469a169",
+        "bytes": 1178595
+      }
+    },
+    {
+      "check": "ten panels and original scan retained",
+      "passed": true,
+      "evidence": null
+    },
+    {
+      "check": "LAN equals build /progress/",
+      "passed": true,
+      "evidence": {
+        "sha256": "b74c46b0b1036986bb474785daba295b44b1344213c70e90c3505fa2c4878d2e",
+        "bytes": 115982
+      }
+    },
+    {
+      "check": "LAN equals build /signals/_weekly-status/",
+      "passed": true,
+      "evidence": {
+        "sha256": "ba97fceae4950a4c2f52825cbe221a25154d2cb48a038473c001ad933b43e995",
+        "bytes": 9737
+      }
+    },
+    {
+      "check": "LAN equals build /signals/_focus-cards/",
+      "passed": true,
+      "evidence": {
+        "sha256": "b895a677a3a5e16a3ecf9f6ad6ea35a4c4c9a632dd5e76ed2cc59ea93766cdea",
+        "bytes": 25922
+      }
+    },
+    {
+      "check": "LAN equals build /signals/_evidence-series/",
+      "passed": true,
+      "evidence": {
+        "sha256": "4d179ebac0f9cf481eccbd8fa47ffa6db94d03454ba0d6f036db9de49275f2d7",
+        "bytes": 345159
+      }
+    },
+    {
+      "check": "LAN equals build /signals/_regional-power/",
+      "passed": true,
+      "evidence": {
+        "sha256": "463a0cc1df52aa92198f98b9d63b3f640cfceefcdc9b96594449cbf9dc2f7f13",
+        "bytes": 93813
+      }
+    },
+    {
+      "check": "LAN equals build /signals/_delivery-ledger/",
+      "passed": true,
+      "evidence": {
+        "sha256": "b3307c80e8ff5dc0bad14956371bc9928285fa35a02aade520153742fc002110",
+        "bytes": 151033
+      }
+    },
+    {
+      "check": "LAN equals build /signals/2026-11-04-childress-disclosure-checklist/",
+      "passed": true,
+      "evidence": {
+        "sha256": "175e7d31350f67d357752c21ff1cdeaf9af4746282c3169fc7b431b043a5e24b",
+        "bytes": 10014
+      }
+    },
+    {
+      "check": "LAN equals build /reviews/2026-11-04-product-public-evidence-review/",
+      "passed": true,
+      "evidence": {
+        "sha256": "b99202a7241e52fbe9e5dfc5883ef18f2644bccb16da8b7f8cda60422b5caadd",
+        "bytes": 9756
+      }
+    },
+    {
+      "check": "LAN equals build /reviews/2026-11-04-ercot-engineering-followup/",
+      "passed": true,
+      "evidence": {
+        "sha256": "8dcbff75a0d118dd77b954993ab081146a4fd8967007ca7640e93ae506daf92b",
+        "bytes": 9222
+      }
+    },
+    {
+      "check": "LAN equals build /reviews/2026-11-04-priority-followup/",
+      "passed": true,
+      "evidence": {
+        "sha256": "b7466238cd7fff537cfd90a30ad05548eb7aaba86c6ba0e03dfe451d8405e0b5",
+        "bytes": 9694
+      }
+    },
+    {
+      "check": "live HTTP Pagefind and three result URLs",
+      "passed": true,
+      "evidence": [
+        {
+          "term": "NOGRR289",
+          "total": 12,
+          "url": "http://172.16.22.239:4322/reviews/2026-11-04-ercot-engineering-followup/",
+          "title": "ERCOT工程取证：提前核对ROS议程，保留逐站缺口",
+          "status": 200
+        },
+        {
+          "term": "Torrento",
+          "total": 19,
+          "url": "http://172.16.22.239:4322/reviews/2026-11-04-product-public-evidence-review/",
+          "title": "两产品公开证据复核与取证边界",
+          "status": 200
+        },
+        {
+          "term": "Childress",
+          "total": 62,
+          "url": "http://172.16.22.239:4322/signals/2026-11-04-childress-disclosure-checklist/",
+          "title": "Childress下一次披露：逐批接受与现金核验表",
+          "status": 200
+        }
+      ]
+    },
+    {
+      "check": "no code, audited dossiers or frozen images changed",
+      "passed": true,
+      "evidence": [
+        "docs/NEXT-PHASE.md",
+        "docs/PHASE.md",
+        "docs/PROJECT-OVERVIEW.md",
+        "handoff.md",
+        "reviews/2026-10-23-spm-filtration-product-card.md",
+        "reviews/2026-10-23-yieldstar1390-product-card.md",
+        "signals/_delivery-ledger.md",
+        "signals/_evidence-series.md",
+        "signals/_focus-cards.md",
+        "signals/_regional-power.md",
+        "signals/_weekly-status.md"
+      ]
+    }
+  ],
+  "manualReview": [
+    "Compare meeting agenda/Pending/decision separately; old ERCOT comments are not new findings or event root cause.",
+    "Verify product series vs SKU/customer distinction; reject SPIE volume-number matches and logo/empty responses.",
+    "Separate issuer acceptance, independent customer confirmation, cash and E1/M1/Q1; preserve original windows.",
+    "Compare current card financial amounts/periods with the morning archived earnings report; remove expired next-disclosure text."
+  ],
+  "limitations": [
+    "Future IREN results/ROS decisions not yet available; no autonomous monitoring scheduled.",
+    "Product qualification/economics and event-level engineering evidence remain missing.",
+    "No new browser visual/mobile/theme verification in this content-only pass; HTTP, built HTML, tests and actual Pagefind search checked."
+  ],
+  "userOutput": "pre-existing output/ untouched",
+  "baseCommit": "c7d435c269ee5b20082bd960c510cfbb648f8978"
+}

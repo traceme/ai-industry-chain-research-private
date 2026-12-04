@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T03:03:03.299276+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "b414fa7034d97d675cdb5433b904be45c208270c674c4951384669d42c37d1cf"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "45e9b2a61104b17b9dedf4c609d15586e96be0fd95fe8edf76fc213ec3978be2"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "d696d9c17009de0ae764ddf815d1319ea2326620ab35288b8d0bb60e21a75b51"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "0f0af83aeee09ebb5e81e1a989c26a183406a9258bfef30cc79f214feeadc46e"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "eb3be870ef44fc0767072c7d0455d735136bb9bbdef00515d81d13fb6f68d7a6"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a438261667f416eb7da0e25e432b7c126dd76ce9786b0e3745c6a379bcf8402e"
+    },
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "7d17d79a5a445783989e673bfe5fe341d6ab2ec0247c66b22ef6996fa20b63bc"
+    },
+    {
+      "route": "/reviews/2026-10-19-besi-rd-cash/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "78ab3367e0e6638074f1126e13c107991927571f834f9c96c2a97413719f5f3d"
+    }
+  ],
+  "tableRows": [
+    6,
+    2,
+    2,
+    4
+  ],
+  "numericCellsMatched": 52,
+  "actualTaxAndFCFFRemainUnknown": true
+}

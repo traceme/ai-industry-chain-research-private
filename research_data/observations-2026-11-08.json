@@ -1,0 +1,48 @@
+{
+  "recordedAt": "2026-11-08T00:23:56.133007+00:00",
+  "observations": [
+    {
+      "id": "20261108-001",
+      "indicatorId": null,
+      "subject": "C49/SantaClara-HDHEA",
+      "metric": "city_bills_approval",
+      "value": "Adopted",
+      "unit": "administrative_status",
+      "eventPeriod": "2026-10-20",
+      "sourceAssetId": "approval-985-20261108",
+      "claimType": "actual",
+      "locator": "MatterHistoryActionName/ActionDate/PassedFlag",
+      "recordedAt": "2026-11-08T00:23:56.133007+00:00",
+      "note": "26-985覆盖2026-08-15至09-18；清单审批不是HDHEA新增实收，登记日不作为付款日"
+    },
+    {
+      "id": "20261108-002",
+      "indicatorId": null,
+      "subject": "267260-KS/group",
+      "metric": "revenue_provisional",
+      "value": 11799,
+      "unit": "KRW 100 million",
+      "eventPeriod": "2026-Q3",
+      "sourceAssetId": "hd-q3-result-body-20261108",
+      "claimType": "actual",
+      "locator": "연결실적내용 / 매출액 / 당해실적",
+      "recordedAt": "2026-11-08T00:23:56.133007+00:00",
+      "note": "2026-10-27初步合并业绩；外部审阅未完成，可修订；不是同合同收入或现金"
+    },
+    {
+      "id": "20261108-003",
+      "indicatorId": null,
+      "subject": "267260-KS/group",
+      "metric": "operating_profit_provisional",
+      "value": 2845,
+      "unit": "KRW 100 million",
+      "eventPeriod": "2026-Q3",
+      "sourceAssetId": "hd-q3-result-body-20261108",
+      "claimType": "actual",
+      "locator": "연결실적내용 / 영업이익 / 당해실적",
+      "recordedAt": "2026-11-08T00:23:56.133007+00:00",
+      "note": "2026-10-27初步合并业绩；外部审阅未完成，可修订；不能填National Grid累计收款或产品正常化现金"
+    }
+  ],
+  "boundary": "三条新增登记，不是三个新经营期；审批与初步业绩分列，未新增客户接受/现金，不回填旧扫描。"
+}

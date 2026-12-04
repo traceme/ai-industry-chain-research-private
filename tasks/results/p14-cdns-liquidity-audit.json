@@ -1,0 +1,144 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T07:34:24.521227+00:00",
+  "status": "progress;published;goal active",
+  "previousGoalTurn": "DISCO full-funding reserve and gross construction pairing published; substantive progress.",
+  "thisGoalTurn": "CDNS reserve and compensation/remittance/financing classifications paired; quantified minimum repeat-acquisition funding excess and dated credit/cash location; published.",
+  "validation": {
+    "sourceSettlementBudgetCapitalFingerprintChecks": 85,
+    "cdnsFinancialTests": 23,
+    "newFinancialTests": 8,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 197,
+    "indexedPages": 196,
+    "httpRoutes": 10,
+    "reportNumericCellsMatched": 34,
+    "classificationAndInputCellsMatched": 66,
+    "visuallyInspectedLayouts": 4,
+    "actualSearchClickVerified": true
+  },
+  "source": {
+    "annualAndHalfOfficialJinaFresh": true,
+    "archivedOriginalBodyHashesMatched": true,
+    "usedCashFlowRowsAndFundingDisclosuresPositivelyBound": true,
+    "sourceFormat": "Official SEC HTML through Jina; labelled row/text matching; no PDF visual claim",
+    "newReportingPeriod": false,
+    "newQuote": false,
+    "newCalendarCheck": false
+  },
+  "model": {
+    "unit": "million USD",
+    "oldReserve": 1100,
+    "newReserve": 1700,
+    "firstYearCompensationBudget": "600.0318427551762078503527889",
+    "firstYearEmployeeRemittanceBudget": "252.2698087903244180036977378",
+    "financingInterestBudget": 120,
+    "cashQuarter": "1602.409113091832175",
+    "equityQuarter": "1515.468604600619227538336237",
+    "futureActualSameGrantCohortVerified": false,
+    "employeeRemittanceAddedOnTopOfSameCashCompensation": false,
+    "firstYearCashRetention": "229.670",
+    "minimumFutureRepeatAcquisitionExcess": "1378.926479130899499621070083",
+    "firstYearFcffAfterMinimumExcess": "-857.962931498228199621070083",
+    "repeatDealIsForecast": false,
+    "historicalAcquisitionsChargedAgain": false,
+    "originalBaselineFcffAndOperatingValueUnchanged": true,
+    "foreign84pctClassifiedAsAllRestricted": false,
+    "conditional500ExpansionCountedAsCommitted": false,
+    "currentCreditOrCovenantComplianceVerified": false,
+    "financingDebtServiceAddedToOperatingValueAgain": false,
+    "partialCapitalAfterReserve": "-2727.557",
+    "currentCashDeficitSolvencyOrFairValueClaimed": false
+  },
+  "completionAudit": [
+    {
+      "requirement": "1. Close recent high-value evidence gaps",
+      "state": "partial",
+      "evidence": [
+        "reviews/2026-10-18-disclosure-checkpoints.md",
+        "reviews/2026-10-19-besi-lease-liquidity-budget.md",
+        "reviews/2026-10-19-lasertec-awards-bonus-capital.md",
+        "reviews/2026-10-19-lasertec-liquidity-budget.md",
+        "reviews/2026-10-19-disco-liquidity-budget.md",
+        "reviews/2026-10-19-cdns-liquidity-budget.md"
+      ],
+      "remaining": "Scheduled actual reports, cash/product evidence and capital remain incomplete."
+    },
+    {
+      "requirement": "2. Nine concise six-field cards",
+      "state": "structure complete",
+      "evidence": "signals/_focus-cards.md",
+      "cards": 9,
+      "fields": 54,
+      "underlyingCoreEvidenceComplete": false
+    },
+    {
+      "requirement": "3. Priority cash/valuation closure extended to22",
+      "state": "incomplete",
+      "evidence": "signals/_valuation-readiness.md",
+      "conditionalCompanies": 19,
+      "missingValuationFacts": 3,
+      "remaining": [
+        "GUC required cash/customer funding/commitment payment scope and forward cash retention",
+        "Organic renewal evidence or actual new acquisition budget consistent with CDNS growth; matched grant settlement and actual cash tax/interest receipts",
+        "Current transferability, credit/capital and evidence of reserve/investment adequacy; conditional tools do not prove current valuations"
+      ]
+    },
+    {
+      "requirement": "4. Shared current status",
+      "state": "implemented and verified",
+      "evidence": [
+        "signals/_weekly-status.md",
+        "watchlist.md",
+        "tasks/results/p14-cdns-liquidity-http.json"
+      ],
+      "currentAndHistoricalHandoffsSeparated": true
+    }
+  ],
+  "nextAction": "GUC initial required cash and customer-funding/commitment payment matching, preserving currency/date and cash/pledged scopes; validate CDNS organic growth or actual acquisition funding.",
+  "originalModelsUnchanged": 8,
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "originalCdnsNormalizationJsonAndCodeUnchanged": true,
+  "reusedFinancialHelpersUnchanged": true,
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "hashes": {
+    "tasks/p14_cdns_liquidity.py": "67ce948d367f338567af30bd82654a6a3c6d600867f9a4f12a834ce285ba2fb1",
+    "tasks/test_p14_cdns_liquidity.py": "8125b9cbf47ddc59574153197e0a8036d1a7682ed7290293fb825bfa52cd19a5",
+    "reviews/2026-10-19-cdns-liquidity-budget.md": "acc3378a1ee0de638fe6d3f12bc7517d77ab5901c1140eb22fdf99f29efccb54",
+    "reviews/2026-10-19-cdns-normalized-maintenance.md": "8518b8aee9feac09b6ab6051284e7d216b0d824b9a8f9911d5fc581b3797f4ed",
+    "reviews/2026-10-19-cdns-lease-tax-capital.md": "869f3e05c55383c505bb9a9d99441b2ecc9f6c00ceb5f617bb8bc9c4452ee2f1",
+    "companies/CDNS.md": "9282e885464376e9f74a99a2f2e50537781a4091aa8fc07844760484890a08ae",
+    "signals/_weekly-status.md": "4c7505d76f6fa06895381262da3fb96a3bf25549493179eb06d513afdbf802ac",
+    "signals/_valuation-readiness.md": "b8990ce1df3638d4961cb044acd8ed32d002fd3f06991d238c91b4ab0b486ef4",
+    "watchlist.md": "7891249409e4c05c15f80ef47259c4bccf2be81780ff892f2ec800708c44895f",
+    "docs/BRIEF.md": "38e4d039a40262bb97399c36e46a05596c3093a59e2ad9e8c54cb3af045fa856",
+    "docs/PHASE.md": "57c088b22ff61984de49b21b6802fdf2a77fef6bfd0ff739d5e0d407674f95bf",
+    "docs/NEXT-PHASE.md": "7032d8b3fbd0264684168e6e3c29319b1f38eafca119a10db5eeb416f89e0e5c",
+    "handoff.md": "640be31a18947b94ccf22b3b1aa6e1b2fc74391f0a6541ad51835657dd39f0aa",
+    "tasks/results/p14-cdns-liquidity-checks.md": "0dace0ea8098394bbec90a75fe1fb5dc39dc577185c30d173914d864a7011f9e"
+  },
+  "evidenceHashes": {
+    "tasks/results/p14-cdns-liquidity.json": "5d608ed4f88c3acf9837a91e49e3540077876b8c7b816dbf3ad4b11781f73659",
+    "tasks/results/p14-cdns-liquidity-http.json": "b4dfbe3cd2d064ea23e789dba6765e68ea3b2dd42abae6a274fff44861bc276a",
+    "tasks/results/p14-cdns-liquidity-layout.json": "fb0b3fc546224f4f2e55c4f96d778e1471b79fbb78c78c5cb75acd987ec72e77",
+    "tasks/results/p14-cdns-liquidity-search.json": "70d3535c945987c62004fac81b479c16d39078ecfd4188e8a4e2a9e62b2ed34c"
+  },
+  "freshReaderHashes": {
+    "annual": "3f146c543d85cdc6ac1e7d7df7ae822e47042e8fbcddd8992e563048f2d5f1f8",
+    "half": "8e9109fa170b4a3c90deee6d14206125fbe36bf71a7f57e6e71227d1b942a4bc"
+  },
+  "validationLogHashes": {
+    "/tmp/ai-chain-p14-cdns-liquidity/site-test.log": "beeabcdd930e84a7ce745b2feae6b6e5feadc550f913de9e606bd5323afde364",
+    "/tmp/ai-chain-p14-cdns-liquidity/site-build.log": "53ff24d79fa16ac4fe2532c2716d80aaffaa9d01e4893f80ab41c935f4d0702d"
+  },
+  "historicalArchiveHashes": {
+    "docs/archive/handoff-through-2026-10-19-before-besi-hedge.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "docs/archive/NEXT-PHASE-through-2026-10-19-before-handoff-cleanup.md": "c79ee9df21bdf42c58203d3dc397485cb53750c2e7a9151aef5a1423df7cfcff"
+  },
+  "browserSession": "p14-cdns-liquidity closed; native input and observed hit-tested pointer search result click",
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false,
+  "consecutiveExternalBlockerTurns": 0
+}

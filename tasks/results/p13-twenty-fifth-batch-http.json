@@ -1,0 +1,118 @@
+{
+  "asOf": "2026-10-16",
+  "base": "http://172.16.22.239:4322",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "瓶颈",
+      "termFound": true,
+      "sha256": "18ac6c31da7aa72f4c7c64c363d9f28108f5a06232e480618a4dd252cbceb5f2"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "世芯",
+      "termFound": true,
+      "sha256": "7ac32dedd75656987f180f12f3933a19f95425635ff18b31981a6fb553742cf3"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "轮动",
+      "termFound": true,
+      "sha256": "40c0896c11e5b0ba4e99855ce2351ac5f2ed203d42616baa5fe6e64cbab02690"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "研究主线",
+      "termFound": true,
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十五批更新",
+      "termFound": true,
+      "sha256": "5a6322dd53452dccda3edd1c07bcac31adc49df3f89378b52aa5fc8f40e51cbe"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "未知",
+      "termFound": true,
+      "sha256": "529c34de455153a9c8212c0202535b6630256276dd3e58a2d82623f6a01c6533"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "307",
+      "termFound": true,
+      "sha256": "68e92f402d5a99a44429d8c3291949899bb64651305312f22ad8fd58dadbce80"
+    },
+    {
+      "route": "/signals/_scan-list/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "累计155行",
+      "termFound": true,
+      "sha256": "6add44ac5906e30bb241ddc69c3b125c320625b3aeeb67d7c663883c1baeb6d0"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "历史等价租金与修约后的可比性",
+      "termFound": true,
+      "sha256": "c0539ef9b3d2d390be0184c9f862e02c1c76d7f56cbc1c7ed53a8fd9547bc1b7"
+    },
+    {
+      "route": "/signals/_delivery-ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "通电、RFS、客户接受与GPU利用率逐层区分",
+      "termFound": true,
+      "sha256": "34a6ddb9d34423bb1e52c8e7d1efffbe87f61ed70cd7e6637ada4bbf7773605f"
+    },
+    {
+      "route": "/signals/_regional-power/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "第二十五批：工程产能与园区交付",
+      "termFound": true,
+      "sha256": "15c3f1d3db73cefe0d49673934ae2fd90b324a6e6285eb97e151eca10be05cf2"
+    },
+    {
+      "route": "/c/C63/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "招聘样本与制造产能边界",
+      "termFound": true,
+      "sha256": "4a56ae3b0136d2bba74e14d8ba1b1cd86ec4f2590fc01547c3dc1272a8770e57"
+    },
+    {
+      "route": "/c/C65/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "合同信用支持、终止权与收入确认",
+      "termFound": true,
+      "sha256": "528bf6012810944ccecb0acd40ed872b25722913b2dd3c3f540ad8aa952d4ffa"
+    },
+    {
+      "route": "/ledger/",
+      "status": 200,
+      "matchesDist": true,
+      "term": "C65",
+      "termFound": true,
+      "sha256": "e6410e4d65c836323fbea1136b9918f285e08a64a61822d09e310f1eec292e4e"
+    }
+  ]
+}

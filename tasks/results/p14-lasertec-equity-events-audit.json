@@ -1,0 +1,161 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T05:37:15.165498+00:00",
+  "status": "progress;published;goal active",
+  "validation": {
+    "sourceShareCapitalChecks": 26,
+    "newFinancialTests": 8,
+    "existingCapitalTests": 6,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 191,
+    "HTTPRoutes": 9,
+    "reportNumericCells": 17,
+    "additionalTextNumbers": 7,
+    "classificationAndInputCells": 66,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "sourcePdfPagesViewed": 3,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "conditionalCompanies": 19,
+    "missingValuationFactsCompanies": 3,
+    "operatingDCF": 15,
+    "assetCashExpressions": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "originalLasertecPaths": 6,
+    "newGrowthPaths": 0,
+    "selectedWorkingBases": [
+      "BESI",
+      "DISCO",
+      "CDNS",
+      "GUC",
+      "Lasertec"
+    ]
+  },
+  "source": {
+    "path": "/tmp/ai-chain-p13-20261015/batch49-lt-annual-edinet.pdf",
+    "url": "https://disclosure2dl.edinet-fsa.go.jp/searchdocument/pdf/S100Z32V.pdf",
+    "publicationDate": "2026-09-24",
+    "accessDate": "2026-10-16",
+    "sha256": "268c272e297aea328cab7fe708fa27ae2afd353cc195566d83ba149673af662e",
+    "nature": "发行人/监管原始披露，同发行人不计独立经营证据",
+    "reviewDate": "2026-10-19",
+    "freshJina": {
+      "path": "/tmp/ai-chain-p14-lasertec-equity-events/annual-jina.txt",
+      "sha256": "e4b16cad3af54818a929d305c1f1543b68be7ba07b89e6ce9aee2e5092e25c8d"
+    },
+    "pdfPages": [
+      23,
+      29,
+      82
+    ]
+  },
+  "shareRoll": {
+    "issued": 94286400,
+    "treasuryBefore": 4655734,
+    "treasuryAfter": 4579785,
+    "ordinaryBefore": 89630666,
+    "ordinaryAfter": 89706615,
+    "remainingOldOptionShares": 0,
+    "ordinaryIncrease": 75949
+  },
+  "capital": {
+    "remainingOldGrantShares": 0,
+    "exerciseDate": "2026-08-20",
+    "shareCutoff": "2026-08-31",
+    "contractExerciseConsideration": "0.076",
+    "reportedDisposalConsideration": "21",
+    "partialBridge": "73697.076",
+    "actualCurrentCash": null,
+    "actualCurrentShares": null,
+    "unknownOtherCapital": null,
+    "currentPerShareFairValue": null
+  },
+  "originalModelsUnchanged": {
+    "tasks/results/p14-besi-conditional-dcf.json": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+    "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+    "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+    "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+    "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+    "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+    "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+    "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431"
+  },
+  "originalInputCodeFingerprintsUnchanged": 19,
+  "existingWorkingModelSHA256": "8d573ec5fc7be0013a904aa001e42af7a70eb9905e98535101bdb0a0cc0f52bd",
+  "hashes": {
+    "tasks/p14_lasertec_equity_events.py": "ceffdcc90ca957798bc97f858a53bd85f2a434fbbfd1c0f0f2656b8cd2256530",
+    "tasks/test_p14_lasertec_equity_events.py": "1426ec7b825af7dcf4cdc8358091dbdd6f26a1a083b3927398bffb4551ac76f2",
+    "reviews/2026-10-19-lasertec-exercise-share-pairing.md": "3b473c64fbd7e4c12aeccff95328a6d42b9a610d318fdff339a9f31f466f43a4",
+    "reviews/2026-10-19-lasertec-maintenance-capital.md": "50ab248787b7da5a856782420fef8886a4ef56bb46c51b1ab6e637cb7b8906a9",
+    "companies/6920-T.md": "c27b3f83a291e7e6dc260127d6e1af282f8df059f8df837f56f211fa035857bf",
+    "signals/_weekly-status.md": "214997a6aaf9f6a8134cf448751ff27a3ff333234749ba05e92e15cbc904ef7e",
+    "signals/_valuation-readiness.md": "61e5c4910a5f457608235fef760c0348c6638ca7df99fa936330c14132a6cfbe",
+    "watchlist.md": "92e5e576210a3d040815aaa5c7f52565c023240d897e52ca09c4ae6945ed6c5b",
+    "docs/BRIEF.md": "605bcd351e82f362023768203a9938c8540cc4c27d7e7d789f3c9942c84f38a6",
+    "docs/PHASE.md": "ad3e3fa872a331374a374c6b8d2002ede83ea99a55a13a499d8d6d60ce6c9b1e",
+    "docs/NEXT-PHASE.md": "a9bade49a3503d1fbaa3b55b2c1d3113d9624f117b884d7ba6705af86ab80f56",
+    "handoff.md": "05841a06177c28e82964d42c89786d0b42e99160be4af1a5b99f27429c73f9d8",
+    "tasks/results/p14-lasertec-equity-events-checks.md": "04ca355ffee3b3dca37f3a2503f1245c75eba875d8e60a25e08245ecb84c2282"
+  },
+  "evidenceHashes": {
+    "p14-lasertec-equity-events-source-check.json": "d34ddfd2fba92eb459207d15870c3b7d3b305f28368ec4be9c38598b676ed965",
+    "p14-lasertec-equity-events-layout.json": "5b504afb15948ec57aae2cc95c02367885fb3a3fc3152c9740e63c7e7c1a81e3",
+    "p14-lasertec-equity-events.json": "e8249a7ffde8e3e57d25124625dbc360bdfec57a9dc5c85c177759616aa89cef",
+    "p14-lasertec-equity-events-http.json": "f5101ef68d254dd729a25a2a6dbb0862f094133f7644e0c2bfbdbbda5a997e3b",
+    "p14-lasertec-equity-events-search.json": "ff742a249b59901f63c627b18f8804170d914f89a659f0b8c48667475039ad24"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": "Closed a specific disclosed post-June option exercise/capital event with dated primary evidence;no new reporting period,quote or calendar claimed.",
+    "2_cards": "9cards x6 fields verified;product/collection evidence gaps retained.",
+    "3_cashValuation": "Old option grant resolved and paired to treasury/ordinary shares,contract consideration and per-share currency units. Other capital,tax,maintenance and actual current balances remain;22-company classification preserved.",
+    "4_status": "Single weekly source drives shared entrances;watchlist/company/readiness/brief/phase/next/handoff synchronized. Final9HTTP routes,17table+7text values,66classification cells,4viewedlayouts and actual search destination verified."
+  },
+  "scopeGuard": "P13 0/9 and0/22 are historical quality measures,not sole completion gates;required priority financial calibration is still incomplete.",
+  "previousGoalTurn": "Progress:Lasertec working earnings,maintenance/WC budget and effective-distribution capital treatment published.",
+  "thisGoalTurn": "Progress:Verified August20 full exercise,corrected dated ordinary denominator and contractual/statement amount distinction;updated capital/per-share method and published with source/financial/UI proof.",
+  "nextAction": "Verify BESI sales-hedging cash versus financial expense and initial derivative capital mapping;avoid double counting operational burden,settlement and U;retain genuinely unavailable facts.",
+  "remaining": {
+    "actualOperatingTax": null,
+    "actualMaintenance": null,
+    "BESIHedgeCashAndInitialDerivativeMapping": null,
+    "otherAwardSettlement": null,
+    "otherPostBalanceCapital": null,
+    "actualCurrentShares": null,
+    "actualCurrentCash": null
+  },
+  "browserSession": "p14-lasertec-equity-events closed;CLIwait70256 terminalexit0 with resource-read error/initial snapshot not accepted as final evidence;nativeCDP click verified in same browser",
+  "searchVerification": {
+    "date": "2026-10-19",
+    "verifiedAt": "2026-10-19T05:37:15.165498+00:00",
+    "query": "Lasertec",
+    "actualVisibleResultClick": true,
+    "loadMoreClicks": 0,
+    "resultTitle": "Lasertec：行权与每股价值配对",
+    "destination": "http://127.0.0.1:4322/reviews/2026-10-19-lasertec-exercise-share-pairing/",
+    "reportTables": 3,
+    "actualDestination": {
+      "url": "http://127.0.0.1:4322/reviews/2026-10-19-lasertec-exercise-share-pairing/",
+      "title": "Lasertec：行权与每股价值配对",
+      "tables": 3,
+      "unknownU": true,
+      "datedShares": true,
+      "otherAwardsRemain": true
+    },
+    "verificationMethod": "Same own agent-browser Chrome CDP;native input,observed link centered/hit-tested and actual native pointer click;no direct navigation",
+    "initialQuery": "行权 配对",
+    "initialQueryLimitation": "114 broad results;target not in initial visible batch;not a failed index or a repaired ranking claim",
+    "quotedChineseTitleLimitationNotRetested": true,
+    "browserSessionClosed": true,
+    "originalWaitSession": "70256 terminalexit0;resource-read error and initial-query snapshot not used as destination evidence"
+  },
+  "originalModelValuesChanged": false,
+  "stagesRatingsAccessChanged": false,
+  "companyComplete": false,
+  "goalComplete": false
+}

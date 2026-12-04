@@ -1,0 +1,1677 @@
+{
+  "date": "2026-10-27",
+  "status": "passed",
+  "sourceCommit": "931ebc80ade89971065dc8350ba54687d46b391d",
+  "revision": "V5精简版",
+  "tests": {
+    "unit": 162,
+    "built": 56,
+    "t3": "passed"
+  },
+  "layout": [
+    {
+      "route": "/brief/images/",
+      "naturalWidth": null,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "title": "AI产业链研究 · 精简汇报",
+      "visible": 22,
+      "width": 1440,
+      "screenshot": "artifacts/brief-v5-site-qa/1440-light-gallery.png"
+    },
+    {
+      "route": "/brief/images/01-v5-overview/",
+      "naturalWidth": 1680,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "title": "研究全景 · 约束如何变成现金",
+      "visible": 0,
+      "width": 1440,
+      "screenshot": "artifacts/brief-v5-site-qa/1440-light-01-v5-overview.png"
+    },
+    {
+      "route": "/brief/images/07-v5-products-b/",
+      "naturalWidth": 900,
+      "scrollWidth": 1440,
+      "theme": "light",
+      "title": "两项产品 · 从资格到现金",
+      "visible": 0,
+      "width": 1440,
+      "screenshot": "artifacts/brief-v5-site-qa/1440-light-07-v5-products-b.png"
+    },
+    {
+      "route": "/brief/images/",
+      "naturalWidth": null,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "title": "AI产业链研究 · 精简汇报",
+      "visible": 22,
+      "width": 1440,
+      "screenshot": "artifacts/brief-v5-site-qa/1440-dark-gallery.png"
+    },
+    {
+      "route": "/brief/images/01-v5-overview/",
+      "naturalWidth": 1680,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "title": "研究全景 · 约束如何变成现金",
+      "visible": 0,
+      "width": 1440,
+      "screenshot": "artifacts/brief-v5-site-qa/1440-dark-01-v5-overview.png"
+    },
+    {
+      "route": "/brief/images/07-v5-products-b/",
+      "naturalWidth": 900,
+      "scrollWidth": 1440,
+      "theme": "dark",
+      "title": "两项产品 · 从资格到现金",
+      "visible": 0,
+      "width": 1440,
+      "screenshot": "artifacts/brief-v5-site-qa/1440-dark-07-v5-products-b.png"
+    },
+    {
+      "route": "/brief/images/",
+      "naturalWidth": null,
+      "scrollWidth": 390,
+      "theme": "light",
+      "title": "AI产业链研究 · 精简汇报",
+      "visible": 44,
+      "width": 390,
+      "screenshot": "artifacts/brief-v5-site-qa/390-light-gallery.png"
+    },
+    {
+      "route": "/brief/images/01-v5-overview/",
+      "naturalWidth": 1680,
+      "scrollWidth": 390,
+      "theme": "light",
+      "title": "研究全景 · 约束如何变成现金",
+      "visible": 0,
+      "width": 390,
+      "screenshot": "artifacts/brief-v5-site-qa/390-light-01-v5-overview.png"
+    },
+    {
+      "route": "/brief/images/07-v5-products-b/",
+      "naturalWidth": 900,
+      "scrollWidth": 390,
+      "theme": "light",
+      "title": "两项产品 · 从资格到现金",
+      "visible": 0,
+      "width": 390,
+      "screenshot": "artifacts/brief-v5-site-qa/390-light-07-v5-products-b.png"
+    },
+    {
+      "route": "/brief/images/",
+      "naturalWidth": null,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "title": "AI产业链研究 · 精简汇报",
+      "visible": 44,
+      "width": 390,
+      "screenshot": "artifacts/brief-v5-site-qa/390-dark-gallery.png"
+    },
+    {
+      "route": "/brief/images/01-v5-overview/",
+      "naturalWidth": 1680,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "title": "研究全景 · 约束如何变成现金",
+      "visible": 0,
+      "width": 390,
+      "screenshot": "artifacts/brief-v5-site-qa/390-dark-01-v5-overview.png"
+    },
+    {
+      "route": "/brief/images/07-v5-products-b/",
+      "naturalWidth": 900,
+      "scrollWidth": 390,
+      "theme": "dark",
+      "title": "两项产品 · 从资格到现金",
+      "visible": 0,
+      "width": 390,
+      "screenshot": "artifacts/brief-v5-site-qa/390-dark-07-v5-products-b.png"
+    }
+  ],
+  "interactions": [
+    {
+      "query": "研究全景",
+      "matches": 1
+    },
+    {
+      "query": "英伟达",
+      "matches": 1
+    },
+    {
+      "query": "C57",
+      "matches": 1
+    },
+    "目录→阅读→手机A→手机B→当前复核通过",
+    "V4归档→原阅读页→V4目录通过"
+  ],
+  "concision": {
+    "beforeEditorialPages": 12,
+    "afterEditorialPages": 8,
+    "beforeCharacters": 13759,
+    "afterCharacters": 6002,
+    "reduction": 0.5637764372410785,
+    "appendixUnchanged": true
+  },
+  "content": {
+    "renderedPages": 66,
+    "reportNarrativeScope": "项目目标→机制→检验→案例→进度与下一步",
+    "forbiddenWordingOccurrences": 0,
+    "positiveCoverage": {
+      "1": [
+        "研究全景",
+        "谁拿租",
+        "17层",
+        "84项",
+        "290",
+        "307项"
+      ],
+      "2": [
+        "GPU",
+        "ASIC",
+        "HBM",
+        "材料",
+        "厂务",
+        "SD03/04"
+      ],
+      "3": [
+        "CPO/NPO",
+        "现场供电",
+        "ERCOT",
+        "锁价",
+        "重复下单"
+      ],
+      "4": [
+        "四条时间线",
+        "1100",
+        "1250",
+        "60%",
+        "正常化",
+        "市场隐含"
+      ],
+      "5": [
+        "MH01",
+        "MH02",
+        "MH03",
+        "MH04",
+        "MH05",
+        "原窗",
+        "未形成完整可评分"
+      ],
+      "6": [
+        "50 IT MW",
+        "200 IT MW",
+        "2026-12-31",
+        "2027-01-31",
+        "得州",
+        "北京",
+        "E1",
+        "M1",
+        "Q1",
+        "未知"
+      ],
+      "7": [
+        "1390",
+        "同一发行人",
+        "7 nm",
+        "0.59 MPa",
+        "0.19 MPa",
+        "25°C",
+        "150°C",
+        "TRSM04E00P6M31SP",
+        "APS"
+      ],
+      "8": [
+        "307/307",
+        "26份",
+        "五项优先级",
+        "未知"
+      ]
+    },
+    "criticalBoundariesRetained": true,
+    "arithmetic": "passed",
+    "factsRefreshed": false
+  },
+  "http": [
+    {
+      "path": "/brief-assets/v5/images/01-v5-overview.png",
+      "status": 200,
+      "sha256": "23b811eccb85c7198f0d0b2f424eb563b33eaf7909f9e1a512f49f413844d105"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/01-v5-overview-a.png",
+      "status": 200,
+      "sha256": "95d4ee9835ad03f3a671367ceabb9c79d0d2a2ca6418cb0a80a88eca2f6f52e1"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/01-v5-overview-b.png",
+      "status": 200,
+      "sha256": "3b8ba1f7bd987a1fd7b101be752ca506cfa503e014e3d0a06f6c51533b1fb352"
+    },
+    {
+      "path": "/brief-assets/v5/images/02-v5-technology.png",
+      "status": 200,
+      "sha256": "7318ed833ee55bea6b70fa6b48800f1d2878029b1b6e0a0f65f6c35401a36c20"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/02-v5-technology-a.png",
+      "status": 200,
+      "sha256": "9b7a2cbb0b0598bf32ef17a0a9f3fe79dba18c3050cb2d74eeca731cc467590d"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/02-v5-technology-b.png",
+      "status": 200,
+      "sha256": "6b065b4bdb41302cf19ac28be43a60a0b22164b09d61f5bf85af46cc15cf1083"
+    },
+    {
+      "path": "/brief-assets/v5/images/03-v5-delivery.png",
+      "status": 200,
+      "sha256": "f9575f5818ee03342dd84996130390914ca886fe38756cdfddf277190449307b"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/03-v5-delivery-a.png",
+      "status": 200,
+      "sha256": "70032709b26b1cc18e9b2b308fdf4771ad1a7c528ec34e7300e79745132ddf5f"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/03-v5-delivery-b.png",
+      "status": 200,
+      "sha256": "e2c581ca93f59b94db9f0a37ccfda886dcd473118eaf14e6f0c6cff4955a2383"
+    },
+    {
+      "path": "/brief-assets/v5/images/04-v5-clocks-profit.png",
+      "status": 200,
+      "sha256": "3c697d24a4490758bc4824849aa7ebd001234adb9cc9c306357005cc54cce95e"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/04-v5-clocks-profit-a.png",
+      "status": 200,
+      "sha256": "62cfec77966fe8ad8daf8fbbed82a16727b029ab123bf6b025bcd4f5dc111439"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/04-v5-clocks-profit-b.png",
+      "status": 200,
+      "sha256": "bd0a70899098ae1fc6501570572d868f6d950d8b16963525ac5438eb85375c6a"
+    },
+    {
+      "path": "/brief-assets/v5/images/05-v5-migration.png",
+      "status": 200,
+      "sha256": "f2600d3172cbc1dd528198d6c9cefb532460c9c652176f361d14dbbdb3262af0"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/05-v5-migration-a.png",
+      "status": 200,
+      "sha256": "6f63f989f668759eee795880eed678b3e7902913a9e1b56a7122ac2e04fa78f1"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/05-v5-migration-b.png",
+      "status": 200,
+      "sha256": "e95b6130345cb131e5e46013b2b23c48ba3bdf32ca60132799f80aa2868949ba"
+    },
+    {
+      "path": "/brief-assets/v5/images/06-v5-childress.png",
+      "status": 200,
+      "sha256": "19f9b4947830f24562c6490c44ce15b8c99dbe03f554401a1388e284d9cd2bbb"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/06-v5-childress-a.png",
+      "status": 200,
+      "sha256": "ecb287a68d41e928db87af878e1d05477086017de0a9423524504f1aea5ca5e7"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/06-v5-childress-b.png",
+      "status": 200,
+      "sha256": "723efcf61209d9b787d24fba287a44d7baae0758c2fbc18a7a707737f475e7ae"
+    },
+    {
+      "path": "/brief-assets/v5/images/07-v5-products.png",
+      "status": 200,
+      "sha256": "970a9583ba9d26710a95883fea4e6d150e7055f355350cc333ea21c3148f3c3c"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/07-v5-products-a.png",
+      "status": 200,
+      "sha256": "e18ca3b1276b207a91a8382c890e02775d392cb50e018b11cb683f6e953632ff"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/07-v5-products-b.png",
+      "status": 200,
+      "sha256": "ddc2295e73fcd1b1601ef2990a073c9fc6795e1b82b0bd8703beae1cd183776a"
+    },
+    {
+      "path": "/brief-assets/v5/images/08-v5-progress.png",
+      "status": 200,
+      "sha256": "ef0c1b44eb3977afc69cedea8da11f352602bfc8e43c582d852b84c1d47ce827"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/08-v5-progress-a.png",
+      "status": 200,
+      "sha256": "69a04b7ae0e3f44ccf35a4b9c4690859d711c3343129b88d92839f14213f1eed"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/08-v5-progress-b.png",
+      "status": 200,
+      "sha256": "412d61e5099cab2adf846a64b360ca56259a68345cee02db278d0a5e048a92a0"
+    },
+    {
+      "path": "/brief-assets/v5/images/09-v5-constraints-01.png",
+      "status": 200,
+      "sha256": "93e2d12d00081e473f468882bd105131460189663cd3a81c03d3fe47cf6d6542"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/09-v5-constraints-01-a.png",
+      "status": 200,
+      "sha256": "16b004cb6e529ef07f1c839037eca2dec4997aaaa945f5960c2ff1530bd301f0"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/09-v5-constraints-01-b.png",
+      "status": 200,
+      "sha256": "8e77b1d0696915f658bf6a07e56ad180fcd284ec353c1a16bf3d9737bbe2a712"
+    },
+    {
+      "path": "/brief-assets/v5/images/10-v5-constraints-02.png",
+      "status": 200,
+      "sha256": "dd7729c12cb85b13d1e4c32d0f5b140b4b3bd86090d2ea1e2996a9e32cc03c89"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/10-v5-constraints-02-a.png",
+      "status": 200,
+      "sha256": "8db42c0d577589f800d54cd8871a85e15bd90ab9e78cb7fac039e612eaa4962d"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/10-v5-constraints-02-b.png",
+      "status": 200,
+      "sha256": "ca24b5c4d92fbde4eb2c925d2381b40e980ddec22ce76ddf555dd4754f2e699a"
+    },
+    {
+      "path": "/brief-assets/v5/images/11-v5-constraints-03.png",
+      "status": 200,
+      "sha256": "c77e9c269bc865671f64ec1e0782beddbbd0f0b7610425b716626f31dc30833b"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/11-v5-constraints-03-a.png",
+      "status": 200,
+      "sha256": "09d29eb8127cce9217b7833fcbfbbb037e0f637006c199b417dbab2348392ce2"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/11-v5-constraints-03-b.png",
+      "status": 200,
+      "sha256": "5fc39f8fd4d22cbf796d42ec5ff08c08efa5c384d0b25ebd7c183549aad19271"
+    },
+    {
+      "path": "/brief-assets/v5/images/12-v5-constraints-04.png",
+      "status": 200,
+      "sha256": "506ff5ddc26fcdb70e848a73911246fed436809bfd97b7a4e439e35837868be9"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/12-v5-constraints-04-a.png",
+      "status": 200,
+      "sha256": "b82aed9d1c71baa2bd2a7b4a1a907a5cda82d11f4a7b3a4ffe2ab5f938992846"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/12-v5-constraints-04-b.png",
+      "status": 200,
+      "sha256": "966b1e5157a9874a3a61f44d3b4968648b8aad67c69c4eecceaa6679d11b4c01"
+    },
+    {
+      "path": "/brief-assets/v5/images/13-v5-constraints-05.png",
+      "status": 200,
+      "sha256": "9ba5c58b627d36ef03ef8a2c08ed43fb0bd01ae40e5cc001ae58c34de261f09b"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/13-v5-constraints-05-a.png",
+      "status": 200,
+      "sha256": "15f5eb927c367a34fc24a0e385c67507958d15926dd7d86bd0b1f35ffc82ec4e"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/13-v5-constraints-05-b.png",
+      "status": 200,
+      "sha256": "140840e19485e96f3e40b99ac399a835675cf4a8a857f7326f015afdf1d95ad8"
+    },
+    {
+      "path": "/brief-assets/v5/images/14-v5-constraints-06.png",
+      "status": 200,
+      "sha256": "43094ce71892e130b9ad6a66cf93394f13e77bb972e99ffb93a0376fb1b32d5e"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/14-v5-constraints-06-a.png",
+      "status": 200,
+      "sha256": "c6922606fee98d312775f8072b435a5f906c56da08ddea4ac50d86c3a2d04ade"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/14-v5-constraints-06-b.png",
+      "status": 200,
+      "sha256": "6dc1cc066ca0a54895b15fc614831ccb99c98a41f0292161238e280b815a72f2"
+    },
+    {
+      "path": "/brief-assets/v5/images/15-v5-constraints-07.png",
+      "status": 200,
+      "sha256": "c56af56dd9801a3f36e8afb2a9980381bca3b5be432fd7dd5e858d397e0fd449"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/15-v5-constraints-07-a.png",
+      "status": 200,
+      "sha256": "cec0b348502457dd1c77dcd273fba67a4dfd457ed2de086adc862fa71fe4f37f"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/15-v5-constraints-07-b.png",
+      "status": 200,
+      "sha256": "062b8207aebf90b91c6bf42f9cd7fb7618d4a43fce8a3570fefa3e28e79417ac"
+    },
+    {
+      "path": "/brief-assets/v5/images/16-v5-constraints-08.png",
+      "status": 200,
+      "sha256": "8b8163f83f451069c3d0d1a7ac08c9ce52310272c7d4750878352cf5b5040cc8"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/16-v5-constraints-08-a.png",
+      "status": 200,
+      "sha256": "7cb8e8acdcedbea8d8080692f47841319f4a2966d2eb45e013220f73994b9226"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/16-v5-constraints-08-b.png",
+      "status": 200,
+      "sha256": "e55e26a0639ffdcb88dcee3ffe72d00e80f1dea3d61684e98618f4150323913d"
+    },
+    {
+      "path": "/brief-assets/v5/images/17-v5-constraints-09.png",
+      "status": 200,
+      "sha256": "505625eb5af978f9bee22f39dc5fde9a664e27f3bb32bf02872d2eb618adaff3"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/17-v5-constraints-09-a.png",
+      "status": 200,
+      "sha256": "1bd2c26d244ae100b100171b3f2e8a001d61d88a660f5a8b468d46275efa2be5"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/17-v5-constraints-09-b.png",
+      "status": 200,
+      "sha256": "2db8047ca225c13e4d27a7b10f03c956131adce702123ac4a18069b24e201850"
+    },
+    {
+      "path": "/brief-assets/v5/images/18-v5-constraints-10.png",
+      "status": 200,
+      "sha256": "8c51d7452f74822b0e8bad6915a5530a8762e077f525a1d8148bb07d1551d3dd"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/18-v5-constraints-10-a.png",
+      "status": 200,
+      "sha256": "96a7f91adc4cedc14de0544b6a50aba61c264d4ef22e429f71e911f72f499c1a"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/18-v5-constraints-10-b.png",
+      "status": 200,
+      "sha256": "27a058811a4cbffeae7d59f85206791d93a3456ef3ee4523c9dd59169ad1f0e0"
+    },
+    {
+      "path": "/brief-assets/v5/images/19-v5-constraints-11.png",
+      "status": 200,
+      "sha256": "5c2ab93aa70db78842ca854124f61b7ac4eecf1c176aa78fe8731cdbdd2ca83b"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/19-v5-constraints-11-a.png",
+      "status": 200,
+      "sha256": "b962081da314babf19ae1e669051d73de67b1c1dbfaf1fefe3280ca1f3102567"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/19-v5-constraints-11-b.png",
+      "status": 200,
+      "sha256": "81c8035f81e02474472f4385b9949742e9f792b9611fc5c2805d66d73345a20f"
+    },
+    {
+      "path": "/brief-assets/v5/images/20-v5-constraints-12.png",
+      "status": 200,
+      "sha256": "93d9c1ff2cb329f44fdc2d54b01add51178fb85ad4e02820dffee80b29b6625f"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/20-v5-constraints-12-a.png",
+      "status": 200,
+      "sha256": "d4c2cb39278ecf6790eaa23c777d0d2c5efe4dd828e3fa6516eb688c87c4850d"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/20-v5-constraints-12-b.png",
+      "status": 200,
+      "sha256": "810284fbea1916018196d6be8763fbb7faaf7268595d99026bb0b532bcafb692"
+    },
+    {
+      "path": "/brief-assets/v5/images/21-v5-constraints-13.png",
+      "status": 200,
+      "sha256": "94e4a1710dd929c4b6e7301df8eb14311debf039aeeb9d6ceb59ac9f0e2f1e2e"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/21-v5-constraints-13-a.png",
+      "status": 200,
+      "sha256": "d28669c9f07e1c444fa904e5b57e422aba23cd6823011fded51ebd190ac26a8e"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/21-v5-constraints-13-b.png",
+      "status": 200,
+      "sha256": "6a0416d8e330463714352d872d4772fca3fcedc6b3cd2a8f772b92e20bf1e2ca"
+    },
+    {
+      "path": "/brief-assets/v5/images/22-v5-constraints-14.png",
+      "status": 200,
+      "sha256": "edef347362dc339178516f59bc4d51dae8577c15c7396eb36faee7e9dfba9b8c"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/22-v5-constraints-14-a.png",
+      "status": 200,
+      "sha256": "8cd8f9f7a54d66c45ce684397e048cf8f5248e1ead1fb9ba22894fd5a58de2a4"
+    },
+    {
+      "path": "/brief-assets/v5/mobile/22-v5-constraints-14-b.png",
+      "status": 200,
+      "sha256": "8d2f8062ffa4ef119f26806b0771b9033ec657093db986685a7bab2ae6c424e9"
+    },
+    {
+      "path": "/brief/images/01-v5-overview/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/01-v5-overview-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/01-v5-overview-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/02-v5-technology/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/02-v5-technology-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/02-v5-technology-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/03-v5-delivery/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/03-v5-delivery-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/03-v5-delivery-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/04-v5-clocks-profit/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/04-v5-clocks-profit-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/04-v5-clocks-profit-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/05-v5-migration/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/05-v5-migration-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/05-v5-migration-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/06-v5-childress/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/06-v5-childress-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/06-v5-childress-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/07-v5-products/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/07-v5-products-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/07-v5-products-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/08-v5-progress/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/08-v5-progress-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/08-v5-progress-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/09-v5-constraints-01/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/09-v5-constraints-01-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/09-v5-constraints-01-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/10-v5-constraints-02/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/10-v5-constraints-02-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/10-v5-constraints-02-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/11-v5-constraints-03/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/11-v5-constraints-03-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/11-v5-constraints-03-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/12-v5-constraints-04/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/12-v5-constraints-04-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/12-v5-constraints-04-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/13-v5-constraints-05/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/13-v5-constraints-05-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/13-v5-constraints-05-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/14-v5-constraints-06/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/14-v5-constraints-06-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/14-v5-constraints-06-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/15-v5-constraints-07/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/15-v5-constraints-07-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/15-v5-constraints-07-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/16-v5-constraints-08/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/16-v5-constraints-08-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/16-v5-constraints-08-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/17-v5-constraints-09/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/17-v5-constraints-09-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/17-v5-constraints-09-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/18-v5-constraints-10/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/18-v5-constraints-10-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/18-v5-constraints-10-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/19-v5-constraints-11/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/19-v5-constraints-11-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/19-v5-constraints-11-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/20-v5-constraints-12/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/20-v5-constraints-12-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/20-v5-constraints-12-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/21-v5-constraints-13/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/21-v5-constraints-13-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/21-v5-constraints-13-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/22-v5-constraints-14/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/22-v5-constraints-14-a/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/22-v5-constraints-14-b/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/downloads/ai-industry-brief-v5.zip",
+      "status": 200,
+      "sha256": "0f1b13ed537a01f24293a84929b9c83c57dc6daf0d821c6cd142710ba8323888"
+    },
+    {
+      "path": "/downloads/ai-industry-brief-v5-mobile.zip",
+      "status": 200,
+      "sha256": "ae005049cae1a3fa59babd58f5b7ffe762fe21b8794fb5ed0deb19d5bc4b5c57"
+    },
+    {
+      "path": "/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/v3/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/brief/images/v4/",
+      "status": 200,
+      "sha256": null
+    },
+    {
+      "path": "/reviews/2026-10-27-image-brief-v5-concise/",
+      "status": 200,
+      "sha256": null
+    }
+  ],
+  "search": [
+    "/brief/images/",
+    "/reviews/2026-10-27-image-brief-v5-concise/",
+    "/reviews/2026-10-27-image-brief-v5-concise/#%E5%8E%8B%E7%BC%A9%E6%96%B9%E5%BC%8F",
+    "/reviews/2026-10-27-image-brief-v5-concise/#%E5%A4%8D%E6%A0%B8%E9%87%8D%E7%82%B9",
+    "/reviews/",
+    "/brief/images/v3/",
+    "/brief/images/v4/"
+  ],
+  "packages": [
+    {
+      "path": "ai-industry-brief-v5.zip",
+      "images": 22,
+      "bytes": 17536812,
+      "sha256": "0f1b13ed537a01f24293a84929b9c83c57dc6daf0d821c6cd142710ba8323888",
+      "crc": "passed",
+      "allMembersEqualSources": true,
+      "galleryLinks": "passed",
+      "wordingClean": true,
+      "offlineBrowser": "passed"
+    },
+    {
+      "path": "ai-industry-brief-v5-mobile.zip",
+      "images": 44,
+      "bytes": 25121054,
+      "sha256": "ae005049cae1a3fa59babd58f5b7ffe762fe21b8794fb5ed0deb19d5bc4b5c57",
+      "crc": "passed",
+      "allMembersEqualSources": true,
+      "galleryLinks": "passed",
+      "wordingClean": true,
+      "offlineBrowser": "passed"
+    }
+  ],
+  "protected": {
+    "files": 680,
+    "unchanged": true,
+    "hashes": {
+      "constraints/C11-leading-edge-foundry.md": "c04251e1dd64520c86c70287511c3e60c959f1d22c318912fabe1f042ad7b55c",
+      "constraints/C34-optical-dsp.md": "9e31d40294c7562b19949b751e8eb6872766a5d072006c28f9aa29154ec67f32",
+      "constraints/C31-laser-chips-inp.md": "a8d18ff18973aec311a71e93a4e1b48cb94788433d0a1f581c1c09906f265795",
+      "constraints/C60-chillers.md": "f95fc819c57263f5c14e8602244650def23e3330da6c068609421b6aab5be727",
+      "constraints/C68-eda.md": "666abd2ba531e6d1b67c6db6deb8bd71a12dd73b79bd311ab0f7e150276bffe6",
+      "constraints/C48-gas-turbines.md": "3cad1a073f79a6faccb9f408eaff4ce1225d6de1e14bd15b642d34209db43eae",
+      "constraints/C03-server-cpu.md": "39289e942418be734b640e830a18a955aad61c52ff9cdf719d7527635c5927aa",
+      "constraints/C22-photoresist.md": "05f20881c247e1bf429d9d153a2180a6f73a5c292a20d02a8af185c73933c956",
+      "constraints/C46-bmc.md": "3014d3ed92d4a80c64d1ed52f3d1e444358bb2313cad4d78ee9b8bdeb97fb5b6",
+      "constraints/C49-power-transformers.md": "691b5917d82ed1570ebdeee456a925bddc1660d211c41178a51dbb9fef0d8277",
+      "constraints/C33-cpo.md": "6c6fac257419b4b71a25f96f1195e6817683e5d12ed08257a8cb71f92e1072d8",
+      "constraints/C08-memory-interface-chips.md": "0905b63c594bedacea2f921c2c198fe049c70999e13e1f367aba83b95e64b63e",
+      "constraints/C28-euv-supply-chain-parts.md": "6762e9131061107ec28d72aed164ac443d1d0ab7ee75d4197a4815dcdcd9e2f6",
+      "constraints/C40-high-end-ccl.md": "680767bc9363d45d9c351a2163ee4ae15879606eda3f73088cb7bb363fa5a986",
+      "constraints/C17-euv-mask-inspection.md": "e47deaa36f55cc464d8fddb272fa39426ab14fd65fb8ec92f9740bcd1435ae42",
+      "constraints/C12-cowos-soic.md": "b4bfcf64d3910a3b1a4f8358b91dfe53669736d72b9cf6aec80dae995c92eb5c",
+      "constraints/C65-power-ready-campuses.md": "4ef395305dcdf640a606c41419838da24573c55a6ec15b74e13757800178bd3a",
+      "constraints/C43-rack-power-800v.md": "6606309b893decef572a6c1476419cc02e0b69f9f100c3cf5d960039d35ce854",
+      "constraints/C13-abf-substrate.md": "b08d4d71f01c4de1f7bf3f02ff0254f9a87de8d652ab2c3e8983015428f8dcd4",
+      "constraints/C36-aec-retimer.md": "cb0936c22f84e710357425af66628a8304acfddd025430e63b791ad1b5f04c3d",
+      "constraints/C45-mlcc.md": "e68ecc440737fbba35f111c98e717878a37ca4d28ed50f4a311db038e151b032",
+      "constraints/C77-planetary-roller-screw.md": "39fb453f782307abf7da53c82fe0bd74236b64a53103a63add180f532c0535a2",
+      "constraints/C07-nand-essd.md": "88717f9ce313fceeeb2e8750e4bf0526cf4bfa636a3400b6506fd9d57e9a6df3",
+      "constraints/C37-connectors-copper-cable.md": "ae24935ccd2e0a4f819fb830511b3c11b8d09de3170431b73ae998fdb566657a",
+      "constraints/C35-ethernet-switch-scaleup.md": "b85160096dee4561cbb3bcebc92d13780a675f9a561efdd6ce649474ee9da1c7",
+      "constraints/C09-hbm-equipment.md": "4be31ea15e7ad78169a8fd6af9de2e805ab18b2a834a1ccc750fef490c4d773e",
+      "constraints/C32-silicon-photonics-tfln.md": "24fe2ede1e8f57d74c51754edc73daaad5fb6277940d2db5e685be6d64a452db",
+      "constraints/C57-liquid-cooling.md": "286b55e5a0ec15beed0fbd4b2050e54e353c84f9075d0187413bc5cd7f76601d",
+      "constraints/C10-hbm-materials.md": "444bfb0eb08f03ec60a40e4f8a320a797398ed733d03bc04d0b99a9c15af2aff",
+      "constraints/C50-goes-steel.md": "ffd7c5648ee847ccc709c52c29ffd11b3c4d3d726f53ac725798669092722b99",
+      "constraints/C69-processor-interface-ip.md": "8d375d8d2918e7a1b827064cd8de1e36ebb1c7c6bb4d103328147e3e3092ad6d",
+      "constraints/C56-china-power-equipment-export.md": "c90e1a05bb5d2c3e79db17df83de47ff63529faba67c3ce242bbad604fba3f86",
+      "constraints/C83-nearline-hdd.md": "13a67249c75d85a4165468289d71b380a99267cfd439c509a23d8441ee9e7c59",
+      "constraints/C63-electrical-contractors.md": "b6708d5cb819473540b81030c7333a41f4ce1ef3de34eb73c835522886ca811c",
+      "constraints/C24-abf-resin.md": "d1e97af55a4066790ab364ac29a9a45f047834755a046dae160cfb9c6991036a",
+      "constraints/C20-advanced-packaging-equipment.md": "d0921c02a6771bb65b4f8107dab2604e7aa7cda1c78faf3472bdda5aef2c6c95",
+      "constraints/_status.md": "ecdd4bf8abec8f69fb0f310889fbebfa86926d919280e5031284b20dcc14c2a0",
+      "constraints/_register.md": "cf1615daf101498d58c16aae0a5014be81ac973f8baeef7591b6c9443e87ce98",
+      "constraints/C05-hbm.md": "e3946fb7dd9e93ad8c04e0595056eab01f9ba2f439b07e757a40a80f759f3f2d",
+      "constraints/C21-silicon-wafers.md": "27aebd4c9b786d23a896273a7c69688f7553bc99125af825371c0232fe393248",
+      "constraints/C02-custom-asic.md": "3b31d633434d33b29f7743b5988ffb4565931a7b70f606001c14353ba7c10d76",
+      "constraints/C25-t-glass.md": "c52f2d7254a27579e845328568f6306e61adf783394fbc2237178e6cf38f838f",
+      "constraints/C38-datacenter-fiber.md": "1283281bb605b8b6580d7ddea8b33fde2a198fc1e52d3a2fd477097e2b6410f6",
+      "constraints/C19-semiconductor-test.md": "4d795a2d4f7ed7143778b9668b7e20c3cfac66300b82c7919bce434d693af202",
+      "constraints/C51-switchgear.md": "9c67586243a095931fa583e1e137af14053532be657094cd83fad806d782971c",
+      "constraints/C61-diesel-generators.md": "1863f2547ac9dbf2411df5b2b9a347c76084d4cbcabee9c7ab8680f63504c1ce",
+      "constraints/C29-cmp-consumables.md": "85eaef52a8d1fc3a45f4e4bd18444a494a81a084925c4dd0d56bec1e47a23b30",
+      "constraints/C30-optical-transceivers.md": "03d1fa1d9ea4b6e66184de0134d5625523d606926127b7eee267c7d815112413",
+      "constraints/C18-deposition-etch.md": "e4731d0b342f1e42d235db379a93bdab98a622c462b4022b2f8fa2b912251a66",
+      "constraints/C26-ccl-resin-fillers.md": "bdc76bd728a8bc392318964f7f39c9601d9d27cc9da5dac50080016082aaf71d",
+      "constraints/C06-dram-cycle.md": "1135b89e429f1307455f68f397d8cd11236f833f89be2a9229b133b3732bf24a",
+      "constraints/C55-hvdc.md": "c3791cde111494982163d7b04004d2e94029ee3418f292e9518f430199069fef",
+      "constraints/C54-power-cable-copper.md": "18d91dc3a98fe831becec29dd879ec3b30a51c12498ff88bc88e8fc1935828b9",
+      "constraints/C82-mass-flow-controller.md": "ae4d4cd7aa409dfbca5498c512e390a2538910cf71096c633b521e514c5d0f90",
+      "constraints/C52-power-availability-ipp.md": "b8153a7676bacd6058aa8ad048474ae994df4a4eba581dc2832965bb3aa7c1e9",
+      "constraints/C01-gpu-cuda.md": "de2cadedda7c13802fd44fa8027a4a22b76031564daca72e33c1a5f76dcc910e",
+      "constraints/C39-high-end-pcb.md": "a7bf90b8780fe68c057bf99386ab5ca062a62bbc3b6589f84fdcc2eb377858d8",
+      "constraints/C44-power-semis.md": "f7b27a4745bd85bc6c941bad6abdf18082985fe8ce32a09e2256458a3bc15aa1",
+      "constraints/C16-euv-lithography.md": "c66ce0850825f59ca159a639f88a143b14883788f69d7166d963824fd9ba7e89",
+      "constraints/C64-dc-reit.md": "ab4b78a3065edc77e95658da08ec355121c682833e79b23c50ba80f0a6ec0beb",
+      "constraints/C58-ups-bbu.md": "994181a17fe28c6471c8656acb3f085dc62edb57226e85a20c18e407a76f3b1e",
+      "constraints/C53-nuclear-fuel.md": "841d6905ac53b345e026151d7f80207ebf06233dd3b46a45a2e0e4008397a3c6",
+      "companies/TLN.md": "34669940f5162c1f6d84eb55cddd84f4b1676b3355336649158d3475ba96f2de",
+      "companies/ASML.md": "6d28759656edcb4a3e15059056daa0022ba7c1ad8fe946c92bfa01043b42618b",
+      "companies/6920-T.md": "0739afb600e82120cd383cdf1dd20d331fc5361a5fb2bcac7c01eaacc7d68351",
+      "companies/6146-T.md": "a257af42420b2d53ac6db108f3660dc62d056339877f074d0611a508ddffbebd",
+      "companies/SNPS.md": "31f0c637cfc171e454c9c2c018ca11e31ab6552410edb64a4e1ae3e8a1db0cea",
+      "companies/CDNS.md": "f27bc7c889c3c47b8fd6fca0949d3ca3da04f5000b94ee77491918dc265924a6",
+      "companies/MRVL.md": "c9322169c255033a9230db330734da636f1a57d980e81c056a8708c7325f7d05",
+      "companies/APLD.md": "565415f312a3e4353de450f78e47c8958741a961c3c398a20f67b31cdff29bb3",
+      "companies/ONTO.md": "563a45e5970c24b570acf8f79a99a5982a64ba00abc7e89f441a9eabb1e66880",
+      "companies/600089-SS.md": "e20dea4d3a1a942ddb76f654ef5b23cd989423a410b28438a80a7f054f4c5b2a",
+      "companies/CAMT.md": "33c4c42f2dc14912a6bea66d13965b49f8b0e137e952e0b47e542d41e6ceba9a",
+      "companies/298040-KS.md": "9815ea0358c150d57eb1418cd3643f81fbc7c10d632ee92f278409d6bcf3f5ee",
+      "companies/267260-KS.md": "17a7c7d7d88d2ceea2efb9c5a296746843e729cd278a100fbae3bb96c0db17e5",
+      "companies/NRG.md": "fb143ef6ab5041008364b6ed56a5064ebbf9d806a692a4c6112bfaf3f292b923",
+      "companies/AVGO.md": "ac2ee57a85bf595be76bf36162c922933b9aa3f4b1593307b0900d861f25c4ab",
+      "companies/CEG.md": "ea07d03c8fae4df4ec8f4b491010e469e9a38ec090721387003914a61e76b4ed",
+      "companies/3661-TW.md": "e049e3fbb99a8364d36f50e910e4e3c348f34bce2145bec498e927f798b3eb0f",
+      "companies/WULF.md": "7ca845be34339e4e36ee08023ae36016acfd196f2b97f95a2d2e96abef906129",
+      "companies/VST.md": "b3972c567b1ea118563d14e60003ce77104df1db2b784693d9a285ad91d9cdd4",
+      "companies/3443-TW.md": "d9b3c54985ab155030f0c7be87eb146aaea67fc48ea50cc6f482b0c623f479e6",
+      "companies/BESI-AS.md": "0585b34d79c714035751040ead19c5476c2c83ea868c25c46d921ddfbf062ea5",
+      "companies/2330-TW.md": "510877a8cc25c07ddd22d31df2b411a6eba2e373b33e9adad5563d679d468ebd",
+      "signals/2026-10-23-mh02-childress-followup.md": "52341da85a959504262a11fb6b7584f3d92be18e9c3472a8c2c8159f3bb211e9",
+      "signals/_focus-cards.md": "24c60efb3fee61174aef3a6ec97d51abb055cc47209319aa3afb3dd3dce6e142",
+      "signals/2026-10-23-scan-a.md": "51e7ee44e03ad8bbb21768a8b1a69f855f8ab28f12d82f1d489054f1f789a330",
+      "signals/_scan-list.md": "630a534487fdf82ecdf9fed1d77c0544594cdffce6774156dc06b3b0ede1619c",
+      "signals/2026-10-09-scan-a.md": "0dd2eb3c9e94c5206776407874fec58033f9b27fb30fe945420a3d6f7d68f331",
+      "signals/2026-10-15-scan-b.md": "8be78c7aef779e4f75b8a678ec128e62113776819602dfa5a9f1c288f8f7f66e",
+      "signals/_valuation-readiness.md": "b83efb3eb2d26840a29b8f962abc02c6e165a473afe39ad981c24e1f3d8dced8",
+      "signals/_weekly-status.md": "40899f720e1f3a131d39897695d0c630273a4ac258dcbd163cf09acbca1f5184",
+      "signals/_monthly-revenue.md": "d6230cbd6ac88ce45894a08ad82786d53f23c531ff420306251ef0682d15caa7",
+      "signals/2026-10-21-scan-b.md": "0c18bc0f5d543a9c4704b24883361447796844f0ec8f96c65eeb6302963e49ed",
+      "signals/2026-10-24-scan-a.md": "a057a0e72c8a7e7413ce1a323759dac852c8c443c7b1d0c626214945222897e1",
+      "signals/_funding-quality.md": "fc7a8e16c7c7b38748dea49e7fd7ccb016b1ca309417d0b2124bbebf239a9457",
+      "signals/_migration-hypotheses.md": "ebc5defceb73d650e699def37447ebed3bcac314e390039694320a2cf615c4af",
+      "signals/2026-10-21-scan-a.md": "624e336d9fe0edc42b099768b97154370a077eaeb3ca35d98a8fae5fed889772",
+      "signals/2026-10-24-scan-b.md": "5f59b0762256ffd378e2296336dfc391a48b99719715fddc3b597a34684ab817",
+      "signals/_regional-power.md": "c0c19f25757ea8d5bfe7245443a2acc3ed7556613e059b7664c31ba7e3cfc2c3",
+      "signals/_delivery-ledger.md": "6d73b6e254e9c627e0c3d8ed569d252e3cac0806c700034ee863e6f433c4893c",
+      "signals/2026-10-09-scan-b.md": "9da51d1efb9929fb05d356ebf404070d032b7a5d46bf504acf87916f86deacf5",
+      "signals/2026-10-09-seed-zhihu-consensus.md": "7f7793fc6779c8f462a5903ab79f53ceb8a3490f47b988db1dd9ef5f8a6ba8a2",
+      "signals/2026-10-22-mh02-childress-baseline.md": "3106fec0cc916c44d293c5a1ee4793d08c8a3826ac0f5fd61103c06182d244a6",
+      "signals/2026-10-15-scan-a.md": "f9d3c4bde0c230ea799fd68e689e98c216cb3e764707490a5861c9827fe1089c",
+      "signals/_supply-dependencies.md": "8efb16ef4587a1b3c8b00e429e6a491119161dbbd27ffc3e72634831cba32bc4",
+      "signals/_evidence-series.md": "d787bd9ee6f4b3f767ac67a6946eec2567e50ab3b909a04d1dbaf7976ee03842",
+      "signals/_liquidity.md": "3ec573a26da89e53dc41896116afc14d607bff1c3bdc400170848edf6174c8f1",
+      "signals/2026-10-23-scan-b.md": "9c3314f54ca536c2323066116e4739ee34b4f2f356af12887ed83521aea623ef",
+      "artifacts/brief-images-v2/contact-boards-04.png": "0fa8d572e55a801ff1a3738cdd46be19cd28659178e2ec4c0396c754429c04a2",
+      "artifacts/brief-images-v2/contact-boards-01.png": "85a8a80e4e742ff653713609010deeadba8bcdbb3a9e281029cdc0db5c925082",
+      "artifacts/brief-images-v2/index.html": "2318462d17662a038cabe296e080233cb8e6f159bd35f7d48312b9e3e6c534ce",
+      "artifacts/brief-images-v2/contact-boards-02.png": "42bfe6ec00b8cdda88b8b395506e2ceb3c0a9f4efac1231d994c1568852c8ea7",
+      "artifacts/brief-images-v2/SOURCES.md": "998e3327da7a8fd4e94c9b7c26833130da22bfd7836a586586a6b63c66424b84",
+      "artifacts/brief-images-v2/contact-boards-03.png": "6515b6ea9e566be92cabad5692169dbaff37bce7d2c5dd5c1725c4504cd2647c",
+      "artifacts/brief-images-v2/contact-mobile-01.png": "c85002e0afb39bd8c97bb179565b125fad3dbcea0dc84587da172bad2d56df51",
+      "artifacts/brief-images-v2/contact-mobile-02.png": "788e31a8e05e4293ae24f58c5ce15181324251c963db8f39d8a916a71ceb89a6",
+      "artifacts/brief-images-v2/contact-mobile-03.png": "d776e5940769b3c471d16474433e30aaa4edb4b23e83c748614ecf06510b6cfc",
+      "artifacts/brief-images-v2/contact-mobile-07.png": "2287c1b834e4da7c70355d4c40cbd9032f4550ce4b96cc49e7eee11183bb3968",
+      "artifacts/brief-images-v2/contact-mobile-06.png": "733b3eaa9a21ffc7b2cb85d38059cfd51bf98232a17513ad757e3940423084d3",
+      "artifacts/brief-images-v2/contact-mobile-04.png": "66208e3c02327f5234865f7326eaea7f53013cb2132f2fa52384fb8ea3f6e7b8",
+      "artifacts/brief-images-v2/contact-mobile-05.png": "984cca982391498898eeb7355fa6c3fd430d1b2cb9833017ce0be7659e3b03fc",
+      "artifacts/brief-images-v2/README.md": "2b31678dd8aa88f573069e90e369699326ec715d6582ce3c186dff84ddc86632",
+      "artifacts/brief-images-v2/contact-mobile-08.png": "eb63c88ccad9105c34240a74ed07bbf03851787de6f391641b980730522039b1",
+      "artifacts/brief-images-v2/viewer.html": "7e73518d66ec3440067e6345ba15021a8f5d3b2536c92d390824d285767bed4f",
+      "artifacts/brief-images-v2/index-mobile.html": "175e4fc117fea4f48900c0e607054e76c6f18bf95a98841e20f0e97a0025119c",
+      "artifacts/brief-images-v2/REVIEW.md": "3c6cd916aac527125d8a55cae412beb3a2bdc1feec24099902ca3316986852ec",
+      "artifacts/brief-images-v2/index-boards.html": "1bfd2aece3d3058320309459cf904eea1df8af47a377f87ceaf1bef168b0753c",
+      "artifacts/brief-images-v2/images/16-constraints-08.png": "071c07da60b5a89b14d632dbd733cacc75f1c37fde017ca82634723350d94234",
+      "artifacts/brief-images-v2/images/09-constraints-01.png": "f44246219f3bcfb3a9ab7ce103e80ff06edd95134325c8d4debd4175f1756f11",
+      "artifacts/brief-images-v2/images/19-constraints-11.png": "82c6ce16f81c88059a696ced245c53db27d7f6d72aa75d90412a9ca1c2175224",
+      "artifacts/brief-images-v2/images/14-constraints-06.png": "317ff2dfa6061a310a7f3f57327e1cf060e2dcbc41972ce30757346f91042326",
+      "artifacts/brief-images-v2/images/08-progress-next.png": "6f60742a106d1349ac14dcacffa18f452d851f62ef952c702911853bce7461f4",
+      "artifacts/brief-images-v2/images/01-panorama.png": "a15f5f18d6daa4c53a0f94fffd6092b4602507dd6de7cf94c004b134d8f2db8f",
+      "artifacts/brief-images-v2/images/11-constraints-03.png": "47f91a7cd5745786c77f0771f747c5de6a626bf930046c6d291114daf08017a9",
+      "artifacts/brief-images-v2/images/12-constraints-04.png": "947519fb10c225da16082675d2e152a821ff67e2c33f6f569e1b80602f1c8686",
+      "artifacts/brief-images-v2/images/06-childress-baseline.png": "67159eb68c97cb8b8d4600e0069dbab3c5752cfa89a415c7daf5e1fe0944882d",
+      "artifacts/brief-images-v2/images/21-constraints-13.png": "8fd25796cb1c2d082ea7f8c6f9d4efba74a3a3244abbd87967eccf389538d38f",
+      "artifacts/brief-images-v2/images/22-constraints-14.png": "b23883ee0a83f319785709ca6943c888cd73296ab7cddb7fb0b0d6395a45e226",
+      "artifacts/brief-images-v2/images/20-constraints-12.png": "f9901446aac040810d40f5be635df250e499fc7c4bd7ed45e615789b8d3a0eb5",
+      "artifacts/brief-images-v2/images/10-constraints-02.png": "1517cfa8250436dc2278b2d1e47603bbf78f9ebe9b1ef3c5707e605865972cd2",
+      "artifacts/brief-images-v2/images/07-new-research.png": "b292872edc9d6e8d6f4357bfea08d895b7c7e13212cd7d6863f95c1913f249b4",
+      "artifacts/brief-images-v2/images/13-constraints-05.png": "3718f933439d09bad7a210b00d12ace2f2cec9a6ae3c1e82e21db496da76dcaf",
+      "artifacts/brief-images-v2/images/18-constraints-10.png": "dc35ba3be5ba7bf420b7132ddc1b33d80c07de4f15adef7706af62d342bdfba9",
+      "artifacts/brief-images-v2/images/05-conditional-migration.png": "b1a5deb79f6c7cc92f3eba6cc1ff0c5634ca217d9374685acb6ba676cc431dc7",
+      "artifacts/brief-images-v2/images/15-constraints-07.png": "39cc57ff4e03b3fb5a5816d85f3322729725bbfa52e9424cf4f0a285011e34de",
+      "artifacts/brief-images-v2/images/02-compute-manufacturing.png": "37d0b5b90dd3fc0b6634f2be068342816d19e705723f9080972953f80bf1d77c",
+      "artifacts/brief-images-v2/images/04-clocks-scenarios.png": "6f5c6fa182de8920e30bcc8d5996f1e5119bfb2a7cb2a0a44d15d9e3aa8b1e56",
+      "artifacts/brief-images-v2/images/17-constraints-09.png": "0ae127bc8b6d21aecb0b790dbac0d548731f092b40da0d93c658824d6bb21ca7",
+      "artifacts/brief-images-v2/images/03-network-delivery.png": "1557061584a9649bd93f3582de3e404755d802e3a430a2fe885d6c493e2a3406",
+      "artifacts/brief-images-v2/source/package.py": "337a13be9e11dacb7cef7d58434680eac245d0bb075d8c9e7a78c4c622d39208",
+      "artifacts/brief-images-v2/source/contacts.py": "e5c990f230b76b44d5a3803f468e94cb47ee6c9933a04c21ce6325da3e4629a4",
+      "artifacts/brief-images-v2/source/render-checks.json": "4c0db1180d35e1fde76c5c7251c52e0f1a6ab9c3ddf8d2fdc4105e217da975ca",
+      "artifacts/brief-images-v2/source/render.py": "e25a4929069d5f85726ad172e4b094bf484e5b3980add310609cd3b3e6de4035",
+      "artifacts/brief-images-v2/source/package-checks.json": "6a442efda30bb4302d23c45660fdd8f200aefe2bf19de1c89ef7baa3852f1397",
+      "artifacts/brief-images-v2/source/acceptance.json": "7765bdecf118b1e45e49eb1a053c0fa398112fabc55903e3c3817a02a8f2709a",
+      "artifacts/brief-images-v2/source/deck.json": "4f969b5954038060531b5be80d7e367c6f6551ff17433efb44c5986462e580a8",
+      "artifacts/brief-images-v2/source/build.mjs": "78544c905705d4c325da21fa8e7496c6c6516617860733c0878a0a9f19eaec08",
+      "artifacts/brief-images-v2/source/style.css": "ceaa264556dd968edb90d4edf84f80fc6183ba16b3af03862779068b76905f43",
+      "artifacts/brief-images-v2/source/manifest.json": "fbc7f57916218e0e1336a267c69c1c600914430b3c163863d2a7375943657c3f",
+      "artifacts/brief-images-v2/source/editorial.json": "fee081b8889e407af9cd0b2ace38c211ed583ea104b06fcd66adc13acae85da6",
+      "artifacts/brief-images-v2/source/display-notes.json": "aa5f87599c58dfc449502ee7997597751f735505f274700af8ac809a1bc0fec9",
+      "artifacts/brief-images-v2/html/11-constraints-03-a.html": "ed67f786b8e6572103a03b0f3afcb5bdef5cbc1fcccf8e13a1160588fd6f3aef",
+      "artifacts/brief-images-v2/html/21-constraints-13-a.html": "71aafdfe277589986b703dd77c4c5f80d4aaf9618522c71734ef233b28faaab7",
+      "artifacts/brief-images-v2/html/21-constraints-13.html": "c49456cc6b32e70bcb872c9d1b9612acd39285d2d6215c3e68de071c7cdbb384",
+      "artifacts/brief-images-v2/html/20-constraints-12-a.html": "e4546af488a8175d187c4c68c77b8c997bf6ffd2be2752ef5d894141bce00d00",
+      "artifacts/brief-images-v2/html/contact-mobile-04.html": "3abb0486a1089d662e6148fa22be45854b6519eedb5593de9003b9625c8bf281",
+      "artifacts/brief-images-v2/html/contact-boards-02.html": "e1d893c28a39af6e8fcc9f93ad897e4de54a9f6a17442e93f0712daa341bc14c",
+      "artifacts/brief-images-v2/html/10-constraints-02-a.html": "2ffcf297f8c995219d726eee6c7d99b21a517906ca4103eba5b3e96627e78193",
+      "artifacts/brief-images-v2/html/19-constraints-11-a.html": "71d2d70aee80d46592e58ac996316b6ffafca2b9e6c869542f1420503d5dcef6",
+      "artifacts/brief-images-v2/html/08-progress-next-a.html": "56baa1d479bb010e5c4102223197bce9a08f374336e8407ce4b4a32276207a66",
+      "artifacts/brief-images-v2/html/contact-mobile-08.html": "b001b622cc39ccd5933cad3c30950976ca77d41daff33364a029ece0370d76c6",
+      "artifacts/brief-images-v2/html/15-constraints-07.html": "f4c33bc1d054c3405d0268c46676b8522a41be3b59974852794d50cb28c9fced",
+      "artifacts/brief-images-v2/html/18-constraints-10-a.html": "b0cfe86c7123c3a0aa64823f052dc35860058d5ed3f87e05a11db71ca5afbd75",
+      "artifacts/brief-images-v2/html/06-childress-baseline-b.html": "91558e9530a9e32098d08ae57a934e81abcb467e12df3d47651c015115e2db7f",
+      "artifacts/brief-images-v2/html/17-constraints-09-a.html": "500825f0e21005cc0693f51fc51385033e1a209849675ed3d8d015691c1ee3b9",
+      "artifacts/brief-images-v2/html/16-constraints-08-a.html": "20ba8aad937ae79513931d88e7b080f62bfd571e9410ccf65075c489a4e545af",
+      "artifacts/brief-images-v2/html/14-constraints-06.html": "5f5c5e1d1d00ae557d4d7d6c72399b775dfc2e9831d46dfbb5ee6e5bb99235d6",
+      "artifacts/brief-images-v2/html/08-progress-next.html": "985b356e31cddd8c24b848faaaabdaf20bf65937aa6e9cce995188114dcf0be7",
+      "artifacts/brief-images-v2/html/14-constraints-06-a.html": "0d7a76ab8dfffd6d1e704b5931df0768643e2de5dc18dc34f9bba956249a3095",
+      "artifacts/brief-images-v2/html/20-constraints-12.html": "1fd86706546791b0c1dc7c7b9e811de2d7dfbc86b8adb2d23f931ccb87ed3629",
+      "artifacts/brief-images-v2/html/07-new-research-a.html": "f4305239169c7c9849b8140651ee28e50e7479597d80ff1238de5d3092cc8fe2",
+      "artifacts/brief-images-v2/html/contact-mobile-05.html": "929de30fc919da88613df441cfb87228ec2b614bfc1b19ea8f543a8f9d5e1766",
+      "artifacts/brief-images-v2/html/contact-boards-03.html": "0c36dbc6914871e16fcbaf20317a9090859968a810928542b48b745ed2dfd49c",
+      "artifacts/brief-images-v2/html/03-network-delivery.html": "c63a20e834acc6a42d93cb7718cb86f5aa9aa5faaaf216e14659560a8bffa5d3",
+      "artifacts/brief-images-v2/html/15-constraints-07-a.html": "53bdfd0f8c478c2a69d4af8f88b5007501828969ccc583d9297c8edd504665a7",
+      "artifacts/brief-images-v2/html/05-conditional-migration-a.html": "59247a25dca355db3d3a913bfcc1c52b6c319af2f12cbf0af7c489a10825d649",
+      "artifacts/brief-images-v2/html/01-panorama-b.html": "afda94ec16efadfcd38f5f9a68f9c214aa9e3e78228afc9545f8314e8ff4501e",
+      "artifacts/brief-images-v2/html/04-clocks-scenarios-a.html": "6836124f5c11bfb3f370d80c3a0580b5b59c7e869d2bdff293aa0a3d7282e40d",
+      "artifacts/brief-images-v2/html/contact-mobile-02.html": "c8e8d737f74d15540a5d65750031b92e1a3623a4607f292ae772572ba5ed2f4a",
+      "artifacts/brief-images-v2/html/contact-boards-04.html": "4364c2728f29e7e9b6e16c8e9b2d3510fb0e0fc1feedb6e352d450d7c163aca2",
+      "artifacts/brief-images-v2/html/09-constraints-01-a.html": "a9bfdd53f650e77be56dc6bc0f60bc8641832c97bcc50ac458f0bb5442383729",
+      "artifacts/brief-images-v2/html/03-network-delivery-b.html": "ef1b881556a52972134fb23a14ca3f0e2a7a8961c9f3011894ade237110e71ad",
+      "artifacts/brief-images-v2/html/18-constraints-10.html": "3a75602e32dd81222467bfb5ec8f1d381d728a72977c55881c4af42af59e6f47",
+      "artifacts/brief-images-v2/html/contact-mobile-03.html": "931675e1e67635d581c346d886bf827aef2606ad2db51c4af45758885dc58cb3",
+      "artifacts/brief-images-v2/html/19-constraints-11.html": "2bc64983cf909d7d20b052fc374e6016dd7d8ead6a861ec4e460bf4e5ae0d192",
+      "artifacts/brief-images-v2/html/02-compute-manufacturing-b.html": "445ff39f1e2b3741216df5386d1c87e3dca4fd148dd209057da79974537f51da",
+      "artifacts/brief-images-v2/html/09-constraints-01.html": "f78e8143028731cc71afc6602587c9fef719778b8610f702fec1defa89293838",
+      "artifacts/brief-images-v2/html/13-constraints-05-a.html": "99d35c99371ede9cb4f9da50b7e09370dad4cc8c15a9749a30f9e5131804c946",
+      "artifacts/brief-images-v2/html/22-constraints-14.html": "ef48ab15c389081fc7b58ce4298a1e10434391ac63bd21d268f9d8866aefa113",
+      "artifacts/brief-images-v2/html/22-constraints-14-a.html": "4a1024a24edc9a3a7b4e0142c817c728ab383d6b4b8d3ee27ab5ba864d2191bb",
+      "artifacts/brief-images-v2/html/12-constraints-04-a.html": "8a95ead825a3a3b9435780ec2a22f4eb39025034c5b7964ef8984b36ee4b1267",
+      "artifacts/brief-images-v2/html/13-constraints-05-b.html": "18049c84e1e4de3acfb8b4e49d6e5b249c58724c3bbae136d964e54d6e9f8c5d",
+      "artifacts/brief-images-v2/html/22-constraints-14-b.html": "8ba14250e39b7f78990638ad0f71841eace7bed60ec92f95373483c21660781e",
+      "artifacts/brief-images-v2/html/12-constraints-04-b.html": "8865eb181cb08fa4cf328d590a62e39e7c355087b19b849fff20a9b829fb5f1a",
+      "artifacts/brief-images-v2/html/02-compute-manufacturing-a.html": "e581f11f9d5af4b9ace44f3af6fe0a75db5414f82a89f1cd3a3061b1e0d611d1",
+      "artifacts/brief-images-v2/html/10-constraints-02.html": "ba94d3f35647734f69f8812cfc33965be28d62b34f70658e9a4b2af54233792b",
+      "artifacts/brief-images-v2/html/04-clocks-scenarios.html": "7b7862add6ad5081e2ebeee2b35ba05627fd5f9d2f560535267d8b0fb8e0599b",
+      "artifacts/brief-images-v2/html/01-panorama-a.html": "094b99bb31b81bf74e09c5e693068061b8e48e04e1b5b127242bdffb130db09a",
+      "artifacts/brief-images-v2/html/01-panorama.html": "a3cab615e3e138076c246432f5719b67acca2ca350214d0ab54137bf1e7ece3b",
+      "artifacts/brief-images-v2/html/04-clocks-scenarios-b.html": "656d7504e5390239647679d31f3ef9451428dd743a817bf9fde127352afe12ef",
+      "artifacts/brief-images-v2/html/11-constraints-03.html": "44150a6c3aa0cef1731e070c51161b7abb9d8d21ed40a60c7353000e41e99394",
+      "artifacts/brief-images-v2/html/contact-mobile-01.html": "6f0e21b3b09c7d8c7ee861a10faabae7bc49f0f71e26028f37607653ef1b216f",
+      "artifacts/brief-images-v2/html/09-constraints-01-b.html": "f80ed1c7625932a11b60a96530f2095c5f548eb0d6eccec568ed40d7dd772f43",
+      "artifacts/brief-images-v2/html/03-network-delivery-a.html": "c787117ae8d5411bf735946ae87961b1a68e5bc4ab3c4615442ad7cb32a8e257",
+      "artifacts/brief-images-v2/html/05-conditional-migration-b.html": "9b2f03f43428674942f4fcfa0483d574750bd71e935c587a076c66bbe4a1219a",
+      "artifacts/brief-images-v2/html/14-constraints-06-b.html": "1bdf249b0fc9e51907320f0e58c86f610a05adf2dcc13d0d49343b492590bc03",
+      "artifacts/brief-images-v2/html/contact-mobile-06.html": "9dd685b5e53d3e044ff5442422b6ddb332d85d132b26c03f28cdaa9798757a57",
+      "artifacts/brief-images-v2/html/07-new-research-b.html": "9cf01854833bb51c166e412daceef590be13a6496fb3196076e5c7e504c2418c",
+      "artifacts/brief-images-v2/html/15-constraints-07-b.html": "f5c9b7dde19ac360d65e10d71986398f7695b2f7a0b604ceb9078e49f90af81a",
+      "artifacts/brief-images-v2/html/17-constraints-09.html": "067bfa31bd1439cb3fb0664097dce71b50bc40d749d2e6059e301de4da28e31c",
+      "artifacts/brief-images-v2/html/06-childress-baseline-a.html": "474e79020cf86afead7f4567ee4add09fc0b30ec620157441817439befdc8b06",
+      "artifacts/brief-images-v2/html/17-constraints-09-b.html": "1138f0de9052db96424c9f5c01bc5c56d94800f3a8c4b523e6dc0a80af9189d1",
+      "artifacts/brief-images-v2/html/16-constraints-08-b.html": "fc889f5dfff7fd7c858dc646138d1665b3b2823b8e2b2b9ca24a4fb3492f412e",
+      "artifacts/brief-images-v2/html/12-constraints-04.html": "40b3a8f62277c38ab0758c4208296fdd955351c9b33649c794ec2db9ac01480c",
+      "artifacts/brief-images-v2/html/19-constraints-11-b.html": "a7a4b1cd0e65516912e590c47fa0ed8b17a09436d48d4a252b86f51355af48aa",
+      "artifacts/brief-images-v2/html/16-constraints-08.html": "94df1504313f36cdf0fd3ce505a9ea3b17cde32a8e3fcc3f61089d6280bf3560",
+      "artifacts/brief-images-v2/html/02-compute-manufacturing.html": "d15406f2cf3bb0c23402d55be267871434f3fc4c2e59d7825367f05b8b54e60a",
+      "artifacts/brief-images-v2/html/08-progress-next-b.html": "586c04ed2dc24946884ecbd972fcc20f1372503426d88833a2297fff038c794c",
+      "artifacts/brief-images-v2/html/18-constraints-10-b.html": "17cecbed2ac94a45d1125a868fdb6bca9aada5ad7ddf581d88ebb94d069bfa11",
+      "artifacts/brief-images-v2/html/13-constraints-05.html": "7cadd50108bb125c108e429b6d3e7d408bed3948b38965a2de8fc627ec231513",
+      "artifacts/brief-images-v2/html/11-constraints-03-b.html": "b3e37893c09d4e49cbb421aef248356b15cc4488e3774402baf474ef7d4f4f6f",
+      "artifacts/brief-images-v2/html/06-childress-baseline.html": "8c15cb7b08089be2f93feb12a11d2cf51e8f3c810931459489003adbc9f423af",
+      "artifacts/brief-images-v2/html/21-constraints-13-b.html": "88f99f6cdbd36da0d71cc2aa0ab4efb160f050c2921cc51024c79d8381d8da84",
+      "artifacts/brief-images-v2/html/05-conditional-migration.html": "540df19fe838a44c489d2f0bdbd31277d8261a59904fa36cdba63740af01a7bb",
+      "artifacts/brief-images-v2/html/contact-mobile-07.html": "e4d771d34a5af91a575738a3e31276d6921417aa8bd725e934e286e70068538a",
+      "artifacts/brief-images-v2/html/contact-boards-01.html": "30d4841970e2fbeb395a77216dafd8123e80d0d875d862bc00739d6b9a3cbc96",
+      "artifacts/brief-images-v2/html/20-constraints-12-b.html": "f1cf01167a8798782bd4ddabdbbeb87e5653ba524c5dfe34cf33ada64accb8d3",
+      "artifacts/brief-images-v2/html/07-new-research.html": "bc3c83357b878824f0088654948c7da5a245b4a7e89948a12a43300df47c0ddf",
+      "artifacts/brief-images-v2/html/10-constraints-02-b.html": "eefab7ec435b3cbf811bbeab29287796a65725dc72662b9e732e8eaa07abea83",
+      "artifacts/brief-images-v2/mobile/06-childress-baseline-b.png": "927c2dc92848ce1b88f1e471f41ece17d5ce2683420faf3ffe430ba7214d5777",
+      "artifacts/brief-images-v2/mobile/14-constraints-06-b.png": "b53d677fdf34ee46bd24a45d5f4f4155c1543f4da5063ff14c806aa5325afbd8",
+      "artifacts/brief-images-v2/mobile/15-constraints-07-b.png": "8181fe9e3b3243b82eebb6bb73600b8a55a9e88c5b47b007247ccdf438bb01cf",
+      "artifacts/brief-images-v2/mobile/06-childress-baseline-a.png": "68f382a43c21b072321f6f44c56bd37b6444a34bd9eced9b6d43499367138d41",
+      "artifacts/brief-images-v2/mobile/14-constraints-06-a.png": "e55213ee8d323b3974dd924ed11a25efd779e9ff64bc950ddef50f6e51fa875c",
+      "artifacts/brief-images-v2/mobile/15-constraints-07-a.png": "e131d50167cf6c6d43bb78cda02728d282e8adaca80bbf1a0d8a373b19c9a8a2",
+      "artifacts/brief-images-v2/mobile/05-conditional-migration-b.png": "f00a17bd4f45c3a6b56d9a76e5c4e5cf1d12e3cc7d2acb69584a4f8d9dc85b47",
+      "artifacts/brief-images-v2/mobile/05-conditional-migration-a.png": "819c9d10826049e4a5bdfc7b9ef82cb16d29504787fa5cb4b453483d93af693a",
+      "artifacts/brief-images-v2/mobile/01-panorama-b.png": "0d7539fd57be781d22f687365cbb50554d563c0256ac1363386f1b11a00b4dba",
+      "artifacts/brief-images-v2/mobile/02-compute-manufacturing-a.png": "c2aff5df91fa06a02201b09061d34352212e93bfb41b518fa47ce29f15b55829",
+      "artifacts/brief-images-v2/mobile/17-constraints-09-b.png": "7d0f0e94e4be0e8f3f639630f2df13593b5122f2b09928e32bc0da5a68167b21",
+      "artifacts/brief-images-v2/mobile/16-constraints-08-b.png": "b29ba215b3b3ebef109c72069682eaa6bcb3c40434cc6dc15fcc57a744fb6524",
+      "artifacts/brief-images-v2/mobile/18-constraints-10-a.png": "63f01bfcfc0567816c9bc1c316953612e08ddd0f366e24b1a37b9b17586fc867",
+      "artifacts/brief-images-v2/mobile/19-constraints-11-a.png": "61cd5c126a6ba47e5018c3059b1ebc5927436b348b6f18488d122b9a7297909c",
+      "artifacts/brief-images-v2/mobile/03-network-delivery-a.png": "32dfad55beef9c1f5ac3a53c752c40e84cf1cfab2ff7ac2411319b70b87deab3",
+      "artifacts/brief-images-v2/mobile/09-constraints-01-a.png": "dfb46ba5561ace2c42df21295af00149c378e097130209d681b32b8f92dee122",
+      "artifacts/brief-images-v2/mobile/21-constraints-13-b.png": "a3d1d95f5c020e7d318f4df6bf360f46717df063f66c850da602e38f5ceca18d",
+      "artifacts/brief-images-v2/mobile/20-constraints-12-b.png": "2ec7abbeff4ec8725f94b61d62136524d480eb6845196fe2c120a1e86bf5de43",
+      "artifacts/brief-images-v2/mobile/02-compute-manufacturing-b.png": "bebe6df855b5cb9e253591fbbee48e90e67a9ab030e5a02deeab45759f28d9b1",
+      "artifacts/brief-images-v2/mobile/01-panorama-a.png": "196e4addff7e420cebc1ba830eefcfacc38b060fead05ac4f13f7e22b9434fbc",
+      "artifacts/brief-images-v2/mobile/17-constraints-09-a.png": "ae2be3dbd473e6370f578b207f5369846bc32890e43f0b8208649851367c6e3c",
+      "artifacts/brief-images-v2/mobile/16-constraints-08-a.png": "8546ffc540305fc4ec64918edbb259029303541a10e1a7fade7ed2ea62f4c974",
+      "artifacts/brief-images-v2/mobile/18-constraints-10-b.png": "ed1ac0cb9732ac02d772e47ed77d921b850507a166d9011e3006d661a5627915",
+      "artifacts/brief-images-v2/mobile/19-constraints-11-b.png": "0361b004dea726777b813d5ec16d67b4678d902bf49570ab9314a576f3a0b87f",
+      "artifacts/brief-images-v2/mobile/03-network-delivery-b.png": "7e4e1033f27e96247239b848db2a650895ca7697ef7cb4af285fd9c5c424f8f9",
+      "artifacts/brief-images-v2/mobile/09-constraints-01-b.png": "bdc0c803bf95508341ebc6d01c32809b4a977c1d7478e94e392bf9e48cbbf958",
+      "artifacts/brief-images-v2/mobile/21-constraints-13-a.png": "5073cd74104e86b1eff04ea5e2d1f56863fb4592dd2ca363aea4d0d3064c4277",
+      "artifacts/brief-images-v2/mobile/20-constraints-12-a.png": "8d62fd143db5c208bd17bbd5a5593b1f21bb51b9e5db68b31055c036ecb5094c",
+      "artifacts/brief-images-v2/mobile/11-constraints-03-b.png": "d1ab85eac8de4a550adc4bf3b2cc915940b530d0eed43fb105d88daeeaa3e8a5",
+      "artifacts/brief-images-v2/mobile/10-constraints-02-b.png": "2087a0bc821e1b4b6b59e8dd6f343ce5ef580c1ff1c95251947555510ee2f76a",
+      "artifacts/brief-images-v2/mobile/11-constraints-03-a.png": "5eae3903080da298643b0de62045abc327221a969a2b97784fe95740c01b17ca",
+      "artifacts/brief-images-v2/mobile/10-constraints-02-a.png": "39ba2b198e0b9f0882fb00b27778867823585d1ff96834c834b618a579c411dc",
+      "artifacts/brief-images-v2/mobile/08-progress-next-b.png": "e2b01d183ff39f109e3fa704aac318ebd49f3fd8b224b181574d8cecf1faad0f",
+      "artifacts/brief-images-v2/mobile/08-progress-next-a.png": "1a3dd9448b2940bd73c64e2e174f9d1580eb703a86e9077121cb15323eec88a1",
+      "artifacts/brief-images-v2/mobile/07-new-research-b.png": "b04a2231372f22582322356e9d537e83d50065854df3a82433e16fa38768999a",
+      "artifacts/brief-images-v2/mobile/07-new-research-a.png": "6c1ca54c0e9b5a24067291efb0e01d97073e46d1fab9e4816557267db9a630a1",
+      "artifacts/brief-images-v2/mobile/04-clocks-scenarios-b.png": "6c5b610c7b908224c6d3af3d3864c7e0047a142668e8d56a507d17ebcafa023d",
+      "artifacts/brief-images-v2/mobile/22-constraints-14-b.png": "d06748098ce92f554fcfa7b765e19d01e1789fef6b9d42f54520d990d6b2b191",
+      "artifacts/brief-images-v2/mobile/04-clocks-scenarios-a.png": "f00338633d1b8d86ed6fca42a03c2ab0e34a156cda353daab15cacf2234843cd",
+      "artifacts/brief-images-v2/mobile/22-constraints-14-a.png": "49a140c9887f1e4bf36c977809d3fee047abfaae91d419e22c48ec57479a6129",
+      "artifacts/brief-images-v2/mobile/13-constraints-05-b.png": "516edc2e5b144266bf51ec3797bb4875c2b8bee14da3629c9463503f68658225",
+      "artifacts/brief-images-v2/mobile/12-constraints-04-b.png": "b5613662f9c4a7b1247d7471ed459cbb194fa4b99222b42cc5d55b5a338fb447",
+      "artifacts/brief-images-v2/mobile/13-constraints-05-a.png": "c5fc9288029d34fe87eba893dc107a5027d2d55f8c2db2b279ed4d9f0de45d4c",
+      "artifacts/brief-images-v2/mobile/12-constraints-04-a.png": "c8671d44f94c96326dd68204ede788f82a60ad3a7fe54a1b76577d28edb9c05a",
+      "artifacts/brief-images-v3/contact-boards-04.png": "4ddf16756140ea9d90f05db6dd8b59927ef7313e4c6242b18ad06ba9b031de01",
+      "artifacts/brief-images-v3/contact-boards-01.png": "75d1f692e897061a1348794990211fe8b0dbea537a414c2432c195af37c8fdd2",
+      "artifacts/brief-images-v3/index.html": "b01f6dbfd054ed67557bcaf83f7e3ac4b8e44952333a5c81b7984557489817e0",
+      "artifacts/brief-images-v3/contact-boards-02.png": "b7da77cd631bd6142f33376df702bebf24920f0ba7cb76e88c744f821951e923",
+      "artifacts/brief-images-v3/SOURCES.md": "6c2c9dfbc5b29b6dc2d189e7367297e9af27a98a7798f86b4286fed6f94055b5",
+      "artifacts/brief-images-v3/contact-boards-03.png": "97fbd145dda57cbadb5b3d973e8d7ee1a47b7c2bf044b43ec72116cd4b49928a",
+      "artifacts/brief-images-v3/contact-mobile-01.png": "8c78ba17c7ccf22b00c4758f832e94bf813cc4e6d07e7fbe969d88690d2648f0",
+      "artifacts/brief-images-v3/contact-mobile-02.png": "310c3d7fb79d3ad22074cd99b1104b20ef0d48c33ab86da81714e046dee6643f",
+      "artifacts/brief-images-v3/contact-mobile-03.png": "f7db939efece4c6dfc090812feb24e6679e52176e9e22c11dacc3d9b542f6ec0",
+      "artifacts/brief-images-v3/contact-mobile-07.png": "3fad0ad251d0a055418a2164ab20bf9a78936ef94b8e85eb346e0f20f4f506ff",
+      "artifacts/brief-images-v3/contact-mobile-06.png": "fffa3f8b25613c55f9a8f6d4c790d4643ef2d2517bc1ac02177cc7ee3c132d7a",
+      "artifacts/brief-images-v3/contact-mobile-04.png": "0904b51fe48bf697bd0e2c9f83139d3eda0765714801b1503c7c4886906c95f3",
+      "artifacts/brief-images-v3/contact-mobile-05.png": "6307702d9ee77f9d3eab115370ac034d4fc8fa574a673104c83186539a6fe582",
+      "artifacts/brief-images-v3/README.md": "7ef430ac65bb07b05687958a01c896d376fe0e6c9a94ff7904279faf279d38e7",
+      "artifacts/brief-images-v3/contact-mobile-08.png": "a62eb63a4c394b44b5ed2471bb930082c0cd1935222350b4c8937e9c9af60c4b",
+      "artifacts/brief-images-v3/viewer.html": "7e73518d66ec3440067e6345ba15021a8f5d3b2536c92d390824d285767bed4f",
+      "artifacts/brief-images-v3/index-mobile.html": "2294dc9f16d842fa43416dc8cd90dfa6998b5780374f8bf46f7c0306cbf89f51",
+      "artifacts/brief-images-v3/REVIEW.md": "dc48f0dcf0719e8c9c62740df44360a9dff2dad552be2c32a1d35f1d47f0462a",
+      "artifacts/brief-images-v3/index-boards.html": "4d925a4ebdb5c69e66c0e1b7ad27851a014cf61aa3aa000e66728ce79ce38693",
+      "artifacts/brief-images-v3/images/17-constraints-07.png": "6f8106d1cf3a2bc28244c625de88bdef4707a99a5dcd709bd53fdbba2c0803c4",
+      "artifacts/brief-images-v3/images/24-constraints-14.png": "f275106bcb85ca0842fda45d93aa82e0f5c6ab19580488c5df8bbba8f8fcd95b",
+      "artifacts/brief-images-v3/images/14-constraints-04.png": "b3ffe22b50d18eae6b0407461e28d659af7ca550f399d4bc810b079a2a1d9237",
+      "artifacts/brief-images-v3/images/18-constraints-08.png": "642cf2cdaf92366c93fdda523ecf540ec5c242ba2f0192d4127297513f1d0f57",
+      "artifacts/brief-images-v3/images/08-progress-next.png": "9b022561147364cc1bc92dd981c45c709c4d5bce29710be17c4daf7dea65d655",
+      "artifacts/brief-images-v3/images/01-panorama.png": "4bcd9743414316d2ec3ac097503b9902b5c0a461d1526e2fc0786d32fe15f01a",
+      "artifacts/brief-images-v3/images/09-supply-dependencies.png": "eba8bee9a2876b6709c2efbddb17e3ca8ee9499811c6cbc1c486ee44e80ad4e6",
+      "artifacts/brief-images-v3/images/11-constraints-01.png": "67759cbf67a9070c5ddbf0f82a74dbbe3d6ba9e9e94bfd976137e7900200b16c",
+      "artifacts/brief-images-v3/images/22-constraints-12.png": "af51eeda3266844045310cb44adc63fcc5f02032ed6c4935770a24bead99ebc2",
+      "artifacts/brief-images-v3/images/06-childress-baseline.png": "3387c02af6455491cf17832d4ea550710b9d4433c0f91349f55268448ed2a435",
+      "artifacts/brief-images-v3/images/10-cash-and-substitution.png": "7e5e4a65a3e4e9858216c63352204746ccde96899ab208da34ae47b550e53ce7",
+      "artifacts/brief-images-v3/images/21-constraints-11.png": "e0cd47764a3208998e3f0f08f94d84e7c61383105890687129e440c97ba56010",
+      "artifacts/brief-images-v3/images/12-constraints-02.png": "b87bd54803cafd30d084acf29fd823a79cf53da10ba500a30f40281b5a64bab9",
+      "artifacts/brief-images-v3/images/20-constraints-10.png": "04caaf4cdb0951be210beea876fef016e1411130ee534e0a53cf4bac1735ecb8",
+      "artifacts/brief-images-v3/images/13-constraints-03.png": "1ee3119405414666b0d4692d9fe6cfa6d3e598bec66561db56bd3507e114ee77",
+      "artifacts/brief-images-v3/images/07-new-research.png": "60c6a5071f0251656ca2e3e951f0d25c7cb562dba35a3f865b35a8c1dc37610b",
+      "artifacts/brief-images-v3/images/23-constraints-13.png": "86c34fe712292d0fab05ca4dcc4178117c380c10773d453903b87ae51f0b2801",
+      "artifacts/brief-images-v3/images/15-constraints-05.png": "1e4521680aac6c6b1527667d2df7d5edff266563530fdeb7967ba41b65ec16c8",
+      "artifacts/brief-images-v3/images/19-constraints-09.png": "5dde6968b0d00e3354533b0fe382910ad6089917a65038f85e499e2572023f56",
+      "artifacts/brief-images-v3/images/05-conditional-migration.png": "b0ee19617386c8e98a39ceafa9e536cc96502dac08e4e3d5f3ddc98e923b715f",
+      "artifacts/brief-images-v3/images/02-compute-manufacturing.png": "0c8cc4d799bfa930456b1e97772e6f3b7487224232b29657e99831c14d35442b",
+      "artifacts/brief-images-v3/images/04-clocks-scenarios.png": "d830eb0ce3aa70592ed3370068d0e0898f41b87d6c417ca8097e0e5874f8d57a",
+      "artifacts/brief-images-v3/images/16-constraints-06.png": "b5c3653b9f42e4717539fdf2b12c36b9272a3c46f3e2ccf409430542cbf49ff3",
+      "artifacts/brief-images-v3/images/03-network-delivery.png": "2a5e252ca231f5c1ac50f24cee297dc94ec5de2f3e0c83f36544b371b508e400",
+      "artifacts/brief-images-v3/source/package.py": "b41e8ca7bcdd25a8868bff9c0abfb879a2a7f1065aef587584d37524c3f6fd48",
+      "artifacts/brief-images-v3/source/relations.json": "4d00714500f20952047bc044a71a289aaf002bc1beb4bdcda7e353006875cc64",
+      "artifacts/brief-images-v3/source/contacts.py": "725bc2512e862bd6edbb8b480cc789cc0cb136486ffc4c77e24400a23c71e256",
+      "artifacts/brief-images-v3/source/render-checks.json": "dc2d2e2522880b6756397d19df0def978872382afbecd3ff618bf8475df9c9d6",
+      "artifacts/brief-images-v3/source/render.py": "b3b9ad029fb88a6c5f0871b6330742d77d1a2a09a3b826962a3e62f3d5acea07",
+      "artifacts/brief-images-v3/source/package-checks.json": "d29b744be704b87e95996b35d0289ea7972399d7c950cbac35e2369973d15de3",
+      "artifacts/brief-images-v3/source/deck.json": "284533282dbf80ed24921d112689012bdcb30349e82b896d1b0892cbe687a2b8",
+      "artifacts/brief-images-v3/source/metadata.json": "3f22e43c2da899e67d892f053eb695c20489c1441f46eb7af6a27e20619c0d39",
+      "artifacts/brief-images-v3/source/build.mjs": "1e7de94861365a83277b49e111378c60cc9fe43b3601dc03964002a091c7779f",
+      "artifacts/brief-images-v3/source/style.css": "f3d25ebc58bc8d2406b91d879b2999a4ca0241f2214d5704c8368357cbe649f8",
+      "artifacts/brief-images-v3/source/manifest.json": "9692de02d4be69f9b35954c87c26bc8ba74882c350aeae1e62e4f81794bbc08f",
+      "artifacts/brief-images-v3/source/editorial.json": "082f3910e3e21ded343cdd172a38c06e3abd40a257420e923e1b51cd40212dde",
+      "artifacts/brief-images-v3/source/display-notes.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "artifacts/brief-images-v3/source/snapshot.mjs": "4f568a7db0e4f1285e911a652b15c4c5cc13b83b1977b341d634ba55e553622c",
+      "artifacts/brief-images-v3/source/content-review.json": "11109b0b304887632b21be2e92b9776c82263a0145e0bfc414044141b39726a0",
+      "artifacts/brief-images-v3/html/24-constraints-14-a.html": "16f1e980f22db4ad323db5cb6995845ca5f809642fc0ffb5000d3d31ad4d6f44",
+      "artifacts/brief-images-v3/html/14-constraints-04-a.html": "f9e5f1ffe1615c645e91b29b25e9cfd4f95186930f1c0759a6f547d6c91780e6",
+      "artifacts/brief-images-v3/html/15-constraints-05-a.html": "aff69ae452d3958377a878e6c7943ac60125696a64059aa5a990b1bff5345f56",
+      "artifacts/brief-images-v3/html/09-supply-dependencies.html": "293803dfd13e14e5f1770fc1df7dbf53bccb4d3ccbd260a1af7f2c2ad470fd2b",
+      "artifacts/brief-images-v3/html/10-cash-and-substitution-a.html": "51a0cda970b8cdd0c08b4ebdfcab2e1d0a955d2f010f067ba73146a2af09b85b",
+      "artifacts/brief-images-v3/html/contact-mobile-04.html": "4d590a36bff6da8ced7e868084b19a068c28d34f443c44d6b91ccd55aacdfb69",
+      "artifacts/brief-images-v3/html/contact-boards-02.html": "1a59c039d5dbfb2108945061b7938caaad5a138a64a2fcba3d9dbf2e7e77f0c7",
+      "artifacts/brief-images-v3/html/17-constraints-07.html": "dda87b1521aac7f7b68ab867053bf5678e6ab2fc2ed45ccd9ff00e21e4c380e3",
+      "artifacts/brief-images-v3/html/23-constraints-13.html": "d523b4ef4eb23c8a1fc73bd6c26f678f28cadceb445e736da01b3dfa32181a98",
+      "artifacts/brief-images-v3/html/17-constraints-07-a.html": "fbf9c7ea12086ea04c17a275e34babdfa71435c9e6ad71e705454dea2892fde0",
+      "artifacts/brief-images-v3/html/16-constraints-06-a.html": "7d6360b74c96e7c7a210d353434be80cf0243de36124b2a85d6cd05bc5d9bf55",
+      "artifacts/brief-images-v3/html/08-progress-next-a.html": "e21503f1d7fd167334d8c0bd9f1c1c39f740d8568087f377fb9c8079165b2c35",
+      "artifacts/brief-images-v3/html/09-supply-dependencies-a.html": "6b7acb714822d6c45e851a4eed865e1f6f08019da437f0c0ef26248c73b782cc",
+      "artifacts/brief-images-v3/html/contact-mobile-08.html": "25caf5e4e6e6b5e0e1733e055a23ef7993451b235a16e69ac96f0cdd03857c19",
+      "artifacts/brief-images-v3/html/22-constraints-12-a.html": "7b47ee04f5765742978e6971db3781606275d53d669c92f62762041f66f3f7f2",
+      "artifacts/brief-images-v3/html/06-childress-baseline-b.html": "e9c53d2a730a42593b999c1de090fea787627969414524528d65d9e2cc169b17",
+      "artifacts/brief-images-v3/html/22-constraints-12.html": "2e68932a35100b167f791fd423903c47aa2092a49046a2f4dc008bf951398343",
+      "artifacts/brief-images-v3/html/12-constraints-02-a.html": "f2b41131b547e072ad6af0190da57dad537a421556a94df76d753dc7875a2670",
+      "artifacts/brief-images-v3/html/13-constraints-03-a.html": "c8d5ffa4bb0c9d18bfcc5dacb15ab603e4e7f6012146ed70b1c7c3dd788f9ef3",
+      "artifacts/brief-images-v3/html/23-constraints-13-a.html": "b391097ca1a247d555f023bc288f4e2b673ccf4d180862a2f6cb7fa0049de737",
+      "artifacts/brief-images-v3/html/08-progress-next.html": "c828c23853251e1e677cda91b371af3edbbdd16dedf2f3a24d046b8b4bd0a14a",
+      "artifacts/brief-images-v3/html/10-cash-and-substitution.html": "aa9690e3deae7a68c25063f962c90d05f328aeb6f75e5bbaf1703dce888b986e",
+      "artifacts/brief-images-v3/html/21-constraints-11-a.html": "998de13843b7c742d35650684f983878ccfadab8790526da5061db8a28837956",
+      "artifacts/brief-images-v3/html/07-new-research-a.html": "9805a3cff628caa684820f9807e2bdffe0b68f266309181ad628fe891b2e987c",
+      "artifacts/brief-images-v3/html/contact-mobile-05.html": "e1d173002cf72ec9e70cad29d18be095be4cddaf84914599cae11e4e5d3fa385",
+      "artifacts/brief-images-v3/html/contact-boards-03.html": "4e0b38069a288f8411df20e2a58041ee16186f643ebf31543321780a7be742ef",
+      "artifacts/brief-images-v3/html/11-constraints-01-a.html": "ea8948821dd7339edcedcb4946f5eaf135f66d10b2f3617f599d35d002107936",
+      "artifacts/brief-images-v3/html/03-network-delivery.html": "514ddc9a9065d8f70374baf4d0accf6cab7a8998e6529db6be23c76c9bf695a0",
+      "artifacts/brief-images-v3/html/16-constraints-06.html": "e526414dc4c27827f3e12f3769d84371c4b23b0a8d9f488634fe187040313572",
+      "artifacts/brief-images-v3/html/20-constraints-10-a.html": "8ee60898fddc9183cce5877359328f4959ca51d3e39062832f190e22e562431f",
+      "artifacts/brief-images-v3/html/05-conditional-migration-a.html": "8935b5c5ece65cef516dc50d0220b3d791d59a2e7c1a8fc0221daaa6af90ed12",
+      "artifacts/brief-images-v3/html/18-constraints-08-a.html": "dc522435b13b37a28a7f9706be651ec818e1b017cbad15e5c8255ec3e09384ee",
+      "artifacts/brief-images-v3/html/19-constraints-09-a.html": "76df5493a3a2d26173c8187644c4a82bdd79c06b5e9c05bc2493ef35106bbfec",
+      "artifacts/brief-images-v3/html/24-constraints-14.html": "f5e6e64666593ce953cf5599ee79692116c2e316d4cdb31fcd657828a3222a36",
+      "artifacts/brief-images-v3/html/01-panorama-b.html": "df81eae2886e2910743d5632e26af03cde7969498ad7c17c1bed55717640adf5",
+      "artifacts/brief-images-v3/html/04-clocks-scenarios-a.html": "af53d21303ce4d2a6bb4d0dc26ae18e163d630dbf2c6980ae3a40d7388ecf17f",
+      "artifacts/brief-images-v3/html/contact-mobile-02.html": "c8e8d737f74d15540a5d65750031b92e1a3623a4607f292ae772572ba5ed2f4a",
+      "artifacts/brief-images-v3/html/contact-boards-04.html": "c1f9471e1dd6d6d8e88b4f3dec9cd9dd48d661ab8f2ec99cfa8517cb4188aac2",
+      "artifacts/brief-images-v3/html/03-network-delivery-b.html": "7d9e9616ea57cffd544bed3eaa81aef5732205b1a0cd5fa62ba24cb2facd4b2a",
+      "artifacts/brief-images-v3/html/contact-mobile-03.html": "0ba7cf7b258a7b1803ab6294623c5f3193c91a9f34112f748798042ca0384918",
+      "artifacts/brief-images-v3/html/11-constraints-01.html": "776e9e483659ade0d6977abe7404adc3257f76319e05b12b3be0f7c90aba7940",
+      "artifacts/brief-images-v3/html/02-compute-manufacturing-b.html": "8d8c5b51908fc4cb83261374b1388634956549ed0abe78eb157959d5da7713c8",
+      "artifacts/brief-images-v3/html/18-constraints-08.html": "86c312c0352714990642905a7e9b7db00ea524dccde1cbcca9e955471de9d3db",
+      "artifacts/brief-images-v3/html/12-constraints-02.html": "a50025fd6052176a5f744ba055f85ecc84d47e68227567b81034c4b5d2c74598",
+      "artifacts/brief-images-v3/html/02-compute-manufacturing-a.html": "2df3d1612a8cc431f8c2f2a0da65499837d09caf97eb767c83940bccd9625907",
+      "artifacts/brief-images-v3/html/04-clocks-scenarios.html": "3c6862e7a94125651796461d6710cf2acc41bf6dd9eb7774864400eafe2d1d47",
+      "artifacts/brief-images-v3/html/01-panorama-a.html": "e2d20996b3b85ee2bca7efdbf9b0774e96944f2809234a2f97bfc834d31950ee",
+      "artifacts/brief-images-v3/html/01-panorama.html": "2cc3954b728466eb8f9bfd7c629d2dd09cbb93c43a38e211a8066d7fde7702c7",
+      "artifacts/brief-images-v3/html/04-clocks-scenarios-b.html": "c95839333de59bad8034e37f1866c78721a012ed526bd4c448d0ce3422900701",
+      "artifacts/brief-images-v3/html/contact-mobile-01.html": "6f0e21b3b09c7d8c7ee861a10faabae7bc49f0f71e26028f37607653ef1b216f",
+      "artifacts/brief-images-v3/html/03-network-delivery-a.html": "cfeafc7f4f021b455983fa1c664b7ad89a9523a42bd5cd198deda3ec5421ab05",
+      "artifacts/brief-images-v3/html/19-constraints-09.html": "a90e707a2f99dffc21e13f50373c25cd880b41f293eae6889a0124553578cfb2",
+      "artifacts/brief-images-v3/html/05-conditional-migration-b.html": "a003fb6bf12cf6b562a09be90af170831e2f73572491d8f0501e298c98f7f15f",
+      "artifacts/brief-images-v3/html/18-constraints-08-b.html": "6c41ebf28b09fa4531380b18134606ab405e8626c01be9e6ee064c940ea1546c",
+      "artifacts/brief-images-v3/html/19-constraints-09-b.html": "554e71e6b31f17d7bd3f2360aef5e3d0b4ae24801eb8b150408ad3da8dcd8c01",
+      "artifacts/brief-images-v3/html/13-constraints-03.html": "dd9a949b15649eae879b6ab10a819ace4cfb92348ce29826506495c00880a2e7",
+      "artifacts/brief-images-v3/html/21-constraints-11-b.html": "e36f88df346d2e1aa340983a3f6888aa4e746553cf4f55c70bc21f497d348416",
+      "artifacts/brief-images-v3/html/contact-mobile-06.html": "0ee7608e65a6b5917b2f528e2daf9b2427f967df946196137228c861035a2a51",
+      "artifacts/brief-images-v3/html/07-new-research-b.html": "d5bd96c8621f54ab551cd46e2ccd9a3643e03602a9dc6b38696ab25b5831c7cd",
+      "artifacts/brief-images-v3/html/11-constraints-01-b.html": "22b18a12177707bbcd4a206a444236e0ee69d66204a6cc5791e712ba3df0f492",
+      "artifacts/brief-images-v3/html/21-constraints-11.html": "6c70f8199708be780644434d7231d389dc9c7381d53b02f2c70b029196a2a056",
+      "artifacts/brief-images-v3/html/20-constraints-10-b.html": "05b08ee59c96d69d59a0832835bb8ecb9784c147febc48fff40f53139f22231a",
+      "artifacts/brief-images-v3/html/22-constraints-12-b.html": "05037137027ad2b4015466881ca1ac7e015cde35791f59afc9c9178ce231961c",
+      "artifacts/brief-images-v3/html/06-childress-baseline-a.html": "8c498cb30c66b1a62c8c294b962a621cedb7b23092d08b6ef40008b4d12c602e",
+      "artifacts/brief-images-v3/html/15-constraints-05.html": "41290b9724e682e589a49cc0c17beba5f48b034db0c12d44600896397336ee44",
+      "artifacts/brief-images-v3/html/12-constraints-02-b.html": "633e53e6c57e43a936f462908cbe7c48ba05061a785c89d404cb2b2867854372",
+      "artifacts/brief-images-v3/html/13-constraints-03-b.html": "ced61268780ddbe681a572e6e5f360cf521bb30854637e00d87d3be0e7e76141",
+      "artifacts/brief-images-v3/html/23-constraints-13-b.html": "a1e3102efcb5b1e36eccd938ea7ae4dad33f8704b4c06ee1e0cff2e05bf78a0f",
+      "artifacts/brief-images-v3/html/14-constraints-04.html": "8feb0cbcdbc022b49892a699f9c772582d4a10ed2a008e8af28fe776598adc31",
+      "artifacts/brief-images-v3/html/17-constraints-07-b.html": "e60a984278d4d2b36b2748e687f5e9c5e71b6acf0347ac4d1cbd298f1731b1b8",
+      "artifacts/brief-images-v3/html/16-constraints-06-b.html": "6466e8980e84e9b185b9e19dd2527a3d3eee800e1452b9ea59a4b5a805ecd3ac",
+      "artifacts/brief-images-v3/html/02-compute-manufacturing.html": "77b2840312a26956c21f308c7a35a8d12478c3a4ad4b5a24bb174df755424809",
+      "artifacts/brief-images-v3/html/09-supply-dependencies-b.html": "0d6e3b4aeeb165d829b7ab84ec67b255301a24e2a3f2061cfa32aeafc8b4cd00",
+      "artifacts/brief-images-v3/html/08-progress-next-b.html": "e15255ebe6e4ceaf89f1dc77d8306a6782fd5d2e8df617cfa1751ecbf17705d6",
+      "artifacts/brief-images-v3/html/06-childress-baseline.html": "f9215b4bb97618130a1d8353484256a7a0a0bbc58b1ebab0daa4bc6a52257c1e",
+      "artifacts/brief-images-v3/html/24-constraints-14-b.html": "707d1599b8d84e1b0b5e4a70c4833fdb02d1559e590a6746fbc374bc180d3873",
+      "artifacts/brief-images-v3/html/05-conditional-migration.html": "2f508a6c7818e0e84a360030ce696e809eea8dd2c244290e28a4368fd42dc481",
+      "artifacts/brief-images-v3/html/14-constraints-04-b.html": "513ba5e6755674dcf7860f586b7138780abcbd985097f845459c5b8561c29404",
+      "artifacts/brief-images-v3/html/15-constraints-05-b.html": "40cca6340ccd06a9b0ffd89c6b3ca308e2d782431a667d2a18b191b3c935ae6a",
+      "artifacts/brief-images-v3/html/contact-mobile-07.html": "08a64e7223c7d6451eb3571fce46f402a47e40a4869e05b35b31166533cc2900",
+      "artifacts/brief-images-v3/html/contact-boards-01.html": "30d4841970e2fbeb395a77216dafd8123e80d0d875d862bc00739d6b9a3cbc96",
+      "artifacts/brief-images-v3/html/10-cash-and-substitution-b.html": "7c913ac980cf433c5e01cf8afaa8b298181f098f689c44e057329d213f4d209a",
+      "artifacts/brief-images-v3/html/07-new-research.html": "6b9d3f9030b6f4ca896ec92b7e2b1f8f2ba99ac5abbaf381ba3c9d96c8dfd3b9",
+      "artifacts/brief-images-v3/html/20-constraints-10.html": "f22d4d2f1c294e367b42e8c570a83595e40fa9aa9d7cb8f93064a5432662298b",
+      "artifacts/brief-images-v3/mobile/15-constraints-05-a.png": "e93d0729ad1e929af3ab1d3f91bd09790c6fa83c092e07b0b6e14408960ae4e3",
+      "artifacts/brief-images-v3/mobile/14-constraints-04-a.png": "cb4caafe49477cd2b23b7cb0bc3c95d17fec0f5e73f259c0b527d817ee15b9ad",
+      "artifacts/brief-images-v3/mobile/10-cash-and-substitution-a.png": "8537a4cf2db64803cdfcbd62ceb2e24b24a2576fd9c16fc57f50687f4d539163",
+      "artifacts/brief-images-v3/mobile/18-constraints-08-b.png": "4e62797f68e3c32008f29d07db7d4fbb7067e34172ed6ca84adb203efda77b61",
+      "artifacts/brief-images-v3/mobile/06-childress-baseline-b.png": "c8cd17f7230ad5f75c5a2e231c95703ea050f9e6b860f4f218f2548e4ef3a022",
+      "artifacts/brief-images-v3/mobile/19-constraints-09-b.png": "10022f66248c8ba71e65e0d8bdce0f24944ce45d2c59ac7dc2f28b0837557fbf",
+      "artifacts/brief-images-v3/mobile/15-constraints-05-b.png": "7816406245bbed992fc360241fee4efb061fdec230488dc9b9cd130f5282e0e3",
+      "artifacts/brief-images-v3/mobile/10-cash-and-substitution-b.png": "6635353432b55dd2e41dff523a8ab5a0e349baecb3891229c2c582e2a9d8fd91",
+      "artifacts/brief-images-v3/mobile/14-constraints-04-b.png": "efe47de59bcf95ae4b1d0867f541b7d0391d904c615622d4a068af36f78a8944",
+      "artifacts/brief-images-v3/mobile/18-constraints-08-a.png": "180dd73def4a50ee0e605dce1e7e2d1328eb962d765672fca4fde782a1377966",
+      "artifacts/brief-images-v3/mobile/06-childress-baseline-a.png": "9f40d95835b779f69d7fb9842ca672383681dc4ee7e62567f50668261ed10b1f",
+      "artifacts/brief-images-v3/mobile/19-constraints-09-a.png": "b93edcb6981a4a6a396350118d70d3b03bbc0a6be86d906bff316caf6a46adbc",
+      "artifacts/brief-images-v3/mobile/05-conditional-migration-b.png": "117de0075dca3deca22f025204e889181fcb354f5457f67e6ae274aabacdfbbb",
+      "artifacts/brief-images-v3/mobile/24-constraints-14-a.png": "93bbc97c1183e02888fbe8e329d2be1b9e7636ccb10f7b3d338714245ea5c632",
+      "artifacts/brief-images-v3/mobile/09-supply-dependencies-b.png": "13ecd77367904edbb49b87d68f42b9bca0e26ddf956a6ec081b94ec111d4cf05",
+      "artifacts/brief-images-v3/mobile/05-conditional-migration-a.png": "4712c737ca954b6f8f66e4010249fc038a9c6f924097ba6d337201e990bb2b8c",
+      "artifacts/brief-images-v3/mobile/24-constraints-14-b.png": "4391820fec16fe021c4df192d07ab58f1c4456d01e8a2f5993a180924596e6c6",
+      "artifacts/brief-images-v3/mobile/09-supply-dependencies-a.png": "3db4b3fe82239d3df6e195e8dd0c55950c54ed7a27adde5c5f2aaf245bad32b4",
+      "artifacts/brief-images-v3/mobile/01-panorama-b.png": "d74f876b09d839775c816c77ad679b016a22a2f62f42314c6f0467bbbefa6a53",
+      "artifacts/brief-images-v3/mobile/20-constraints-10-a.png": "6e7a144c051974a1769a6d014bd37d9a403448f3a902cebb5f48b88c1722e345",
+      "artifacts/brief-images-v3/mobile/02-compute-manufacturing-a.png": "09f8dc977d9f9df0f7c6de743d94dafa16928832dec35c0d343106bb0a6ff1e7",
+      "artifacts/brief-images-v3/mobile/21-constraints-11-a.png": "0921ad9228d74a68a38ab6b35ad65dcbf061cd0509a0a0d35a8689aafe7d795a",
+      "artifacts/brief-images-v3/mobile/03-network-delivery-a.png": "9d7847ca9d95f7fdce1b3567b34b02ef24b240c40f21d2e1e2d5f53346177535",
+      "artifacts/brief-images-v3/mobile/20-constraints-10-b.png": "b1b20cc4661a0424bab501855a519d7162d3c5d13e96ce3b28b0f831743bb435",
+      "artifacts/brief-images-v3/mobile/02-compute-manufacturing-b.png": "fc8b5a80b13c776c2b9fd044b96eb0edf3197c814a35e430efe59635828f4799",
+      "artifacts/brief-images-v3/mobile/01-panorama-a.png": "8263c292e7b2d47193949965cf16a3337cfb9b08aea4e65b63da9b5a52332351",
+      "artifacts/brief-images-v3/mobile/21-constraints-11-b.png": "14122b90ec94ccde37704eb1dbbb7e23373890b7f7f48a5d0a2a3a8df649caa2",
+      "artifacts/brief-images-v3/mobile/03-network-delivery-b.png": "e2123e7ebd7c8a557e812795fed37a5fcd1c5a653a5b306cbd112afb32f5e9ba",
+      "artifacts/brief-images-v3/mobile/11-constraints-01-a.png": "262930bd48a8798b6b3a2c6f7712f6f722d6a475f2650a94933072405660de0f",
+      "artifacts/brief-images-v3/mobile/11-constraints-01-b.png": "0e085d76c79fc0ae242365f51d1a3a9a4435bd875887a69f89bb592a0519d782",
+      "artifacts/brief-images-v3/mobile/08-progress-next-b.png": "b299a58fbe224d6a7e9ba44625aa392454288da3f2e039d92d20e65da07703d7",
+      "artifacts/brief-images-v3/mobile/08-progress-next-a.png": "5ad4ec6520d68218c2b5fb9a92733588648e892110031b23925e16000435ed19",
+      "artifacts/brief-images-v3/mobile/16-constraints-06-b.png": "755a3e8ae443331363881b6577744b566a87fe45fe16abda724e9dafb8da76a5",
+      "artifacts/brief-images-v3/mobile/17-constraints-07-b.png": "dccd02e302c2a65d77eed89ded43a0c96a77a284aac1a10acb35d1e6411a52b7",
+      "artifacts/brief-images-v3/mobile/07-new-research-b.png": "ca0adcc2f49ca0717283a951daa61929319aaefada7040db5b575b0ceca18fec",
+      "artifacts/brief-images-v3/mobile/16-constraints-06-a.png": "2d11db4971dc4cdb65b6f0dc22f009f436735688ffb4be00bfebd1bc5c0539c9",
+      "artifacts/brief-images-v3/mobile/17-constraints-07-a.png": "729d7b52a3f1fba940637e8648583f4e527ea13fe21b46ef4bba9df5ae7438c3",
+      "artifacts/brief-images-v3/mobile/07-new-research-a.png": "c75b8506e1733d5b98a0f6dcf82bb8bd0270d9c36c7d8516fe2b0f2754c7c8ea",
+      "artifacts/brief-images-v3/mobile/04-clocks-scenarios-b.png": "760684c9b03d4bb7de3aa0bc65694a1f0e6f9ec9a01ad8c2880e0c9f272c53e9",
+      "artifacts/brief-images-v3/mobile/13-constraints-03-b.png": "3bdb9c54fa634d7f18b86954eb0be22c237b62a62ed68b70c73edcdf294fbb67",
+      "artifacts/brief-images-v3/mobile/12-constraints-02-b.png": "27738faa07776a6ffe3da904169acb978f3fa2434d7bcb578c29f7026ddcb9da",
+      "artifacts/brief-images-v3/mobile/04-clocks-scenarios-a.png": "aa9a8ea3584c519deafb4b90bb2e4723d7389239a3fd7c92d85ceef0ebdb8562",
+      "artifacts/brief-images-v3/mobile/13-constraints-03-a.png": "5e38a2afe471f14975b2d6056a74a9474cb8d10049f62160592559736aab53e4",
+      "artifacts/brief-images-v3/mobile/12-constraints-02-a.png": "660765b2d6724b2183e3c195ba2cb198fef3aad17cae476bc50a2b2d36b07eec",
+      "artifacts/brief-images-v3/mobile/23-constraints-13-b.png": "4ed76d35c7b5c7032f3518b4909f3ae9c4f5d00b7a479ba4b20d679ac2b35cfe",
+      "artifacts/brief-images-v3/mobile/22-constraints-12-b.png": "707aca8d6d780330d920752291ea4d44fb3110b3a0e74af6dfa8ca9d466986c5",
+      "artifacts/brief-images-v3/mobile/23-constraints-13-a.png": "5bcf679485e1b8fcd896ac6942c8809d14c7b44ce9fb645de84b9c4cf2895abb",
+      "artifacts/brief-images-v3/mobile/22-constraints-12-a.png": "fef08f15e91c33402d403e8ea2b49629fbe74989fd741af8b6b4b54eedf617e7",
+      "artifacts/brief-images-v4/contact-boards-04.png": "941b57443263ab50396673680a11bf41b53322867c9ff472ac23d0bc6edf3cb1",
+      "artifacts/brief-images-v4/contact-boards-05.png": "70736083499e52f6b3f13b8adc22b21d2aff5426f38c565a11e8c75a6b44e970",
+      "artifacts/brief-images-v4/contact-boards-01.png": "c06ae204ab8c69d85cb6bc8b9dcc8396bc2aff910b8974452ced0af854ebf6c8",
+      "artifacts/brief-images-v4/index.html": "d4d63e31c45cd09feeb6022022e00becb9c0cc775866b5031cd5af86ff21fe89",
+      "artifacts/brief-images-v4/contact-boards-02.png": "99bb11ce42779d5ac3e1049db10baabc796431248ca991b330eaa92b95b64fa0",
+      "artifacts/brief-images-v4/SOURCES.md": "8b84f1f982ccd12a061e35357d64fe549fd0f7ec83ac936c3a591a8453e09a4b",
+      "artifacts/brief-images-v4/contact-boards-03.png": "27a7e836203b5b87f9b1ba1e08f217d683ccac44bcaa540d1da5ee1d6795fd78",
+      "artifacts/brief-images-v4/contact-mobile-01.png": "50e48c683f3d37e657bd24bf9e9690c52a527d5ccd3c2d627018a887a44acf36",
+      "artifacts/brief-images-v4/contact-mobile-02.png": "0aa13148c1a5e2951d484665faeb06d085bdbf8b60c70ed4d119b4cc589495d6",
+      "artifacts/brief-images-v4/contact-mobile-03.png": "f13d2f788115c4b7d2b70aca02ef762564c63e11a269b1c9bb30910a53b7a257",
+      "artifacts/brief-images-v4/contact-mobile-07.png": "e4060f24409ea09cbe28adb7368f5691143f86358380492a68c657c5e17e144f",
+      "artifacts/brief-images-v4/contact-mobile-06.png": "6e2eeb1e11056871aebf03e7bd045bebb575e55e2960d839d9cbea7a19614b95",
+      "artifacts/brief-images-v4/contact-mobile-04.png": "18a34dedf3ca8d5419bf443ad3d82841632f4f7741b89cf8d983ab78c3e97ea4",
+      "artifacts/brief-images-v4/contact-mobile-05.png": "06219258344953a5c7906f43883bda21a9fa70c28d11c0f898e29391babf9c57",
+      "artifacts/brief-images-v4/README.md": "35fd44cdfcbaed7180f821ebbe906076e238abfb81d62972eba7b03ae7da7004",
+      "artifacts/brief-images-v4/contact-mobile-08.png": "f6938ed73856bcb2ed5694f57b27ba3686492b8e251edb2357922c9e4cf8cef5",
+      "artifacts/brief-images-v4/contact-mobile-09.png": "c481e3fe405f0373a6495bb877be1b2a55cd508e1361b9068a65c0f75783619e",
+      "artifacts/brief-images-v4/viewer.html": "7e73518d66ec3440067e6345ba15021a8f5d3b2536c92d390824d285767bed4f",
+      "artifacts/brief-images-v4/index-mobile.html": "c70b96a033bd4b9ff428ba4fa40eb87c4289caa66bb55d56700f6b8a4369bd64",
+      "artifacts/brief-images-v4/REPORT-MAP.md": "8dab80db5595879576ff13ee87817bc883c1879dca6d083b584ac8069f037fed",
+      "artifacts/brief-images-v4/REVIEW.md": "bd5f2a261d3bb27e3cd9646e23cea2d6de5ae9826622281e29948cb952d1834a",
+      "artifacts/brief-images-v4/index-boards.html": "f2418c0de0813102c52385680380c49e329013988b6c3334b7f036a28b5d475a",
+      "artifacts/brief-images-v4/images/10-childress-window.png": "f2c3889864cfb98978c7c9a8294a5d128ab3156461fd8a6528163c5271f84fba",
+      "artifacts/brief-images-v4/images/14-constraints-02.png": "ce0922e0dca0a992cfd19785a766b50327e5dabc53a587626d280c1c4806e1bc",
+      "artifacts/brief-images-v4/images/08-four-clocks.png": "c604cda5d9ff8be36db556cfe808f6e7a010604dc8f4227a2805b02009708c5d",
+      "artifacts/brief-images-v4/images/17-constraints-05.png": "f62d6ce90b4fe60f8b0746e5600e1995e5b7c275e6ea40b48d174f4f0772a86b",
+      "artifacts/brief-images-v4/images/24-constraints-12.png": "efe390112e9d641cc132db17342a79a66b3ad7bce0e6544dd12343bb99d64a5b",
+      "artifacts/brief-images-v4/images/07-demand-and-bubble-test.png": "63ff22f82d279e3453ec9424e39c4fd1a53aa3d8498ed7845ee7327aa62754f8",
+      "artifacts/brief-images-v4/images/19-constraints-07.png": "0e237297ae3f47c70ff0c52efb097f9bf8b4f211b3fbde370f32c3bd92abe560",
+      "artifacts/brief-images-v4/images/22-constraints-10.png": "2e1c372278e3549d429713c75727857aeb90f357660f2dc2eb88862b2d2d4849",
+      "artifacts/brief-images-v4/images/12-next-evidence.png": "7a46289cbed348c92ae576577b696fdc95ea4a4e46a3cb15f81dd5179d3554ba",
+      "artifacts/brief-images-v4/images/03-hidden-supply.png": "7914773f7875bb6b06edc4b74a0367eec17276e908aaa901898b2e31ed84a495",
+      "artifacts/brief-images-v4/images/20-constraints-08.png": "7df60e7f166cb8a0d3d46183bc7201797a2a3a79c42dbe0cb7384c96cc7b82c6",
+      "artifacts/brief-images-v4/images/05-profit-and-cycle.png": "af83cd2761e9adc7453136e1fb1d407b36685d2681c86b249632e4ae57f1fe99",
+      "artifacts/brief-images-v4/images/09-migration-tests.png": "670381284402d15d8b3efccab9aa53051b61d73325860a7ecafe7c3bde4a6297",
+      "artifacts/brief-images-v4/images/21-constraints-09.png": "8c255a676077e1ad60d30be4c94d8783fa73f7ca2670e49a0cb03b5295557d91",
+      "artifacts/brief-images-v4/images/13-constraints-01.png": "6d902ceae83f220754dfe885b2ad6c3598f237070a6d0b3ca33a924ca3a7d624",
+      "artifacts/brief-images-v4/images/23-constraints-11.png": "e025e3c040fec2cc1dfd9a4ee9f7d222c87fcec22edff9a9ca1f9b6d98f14c87",
+      "artifacts/brief-images-v4/images/11-product-evidence.png": "f9d9444c29032290defae0af4e723050a750d2aaea6df5983ca4f64aa02a6b69",
+      "artifacts/brief-images-v4/images/02-financing-and-rent.png": "e6efa684b8dfc75102b3af0316b53b3293888bdb187aeb3ef3c4d165f8ec39c0",
+      "artifacts/brief-images-v4/images/04-optics-and-power.png": "16aac04402fd296a3de0a879d6c04a1f7d8e7a1f8f933e8216f5ac00a170e8b3",
+      "artifacts/brief-images-v4/images/25-constraints-13.png": "5bd649347af24f7a30694867dfbaeeaf89d67bd7e2edbfb38e334b1072342e65",
+      "artifacts/brief-images-v4/images/18-constraints-06.png": "a1cea9462aa4991aef6a7ac7a76c93d2a1830380c01da1899bf81588711efd5a",
+      "artifacts/brief-images-v4/images/26-constraints-14.png": "40e1fca9959e6cd852246c115c3130b3fc220e11025b7f1a0b677ab014962c3d",
+      "artifacts/brief-images-v4/images/15-constraints-03.png": "29f4c58e1eb89b36e189634677064c8f546417fda3eef8643bd9ed289487e740",
+      "artifacts/brief-images-v4/images/16-constraints-04.png": "c38bb34f37caca40b407fa076b95c429e761a867614bba18c278659f973c732c",
+      "artifacts/brief-images-v4/images/06-competition-and-moat.png": "7472ef0de2dff237a82cbcc4e5d15b515a46124cad5b7af0e894dd69d2de6a2b",
+      "artifacts/brief-images-v4/images/01-argument-map.png": "1b13ede16123af673453c61b11c70f034fc461e809353f344bc9b24df1a6b951",
+      "artifacts/brief-images-v4/source/package.py": "d4a755cfa3816115e4a6b999d219556bbc40f839306ec8110e669a2700a6dc56",
+      "artifacts/brief-images-v4/source/relations.json": "4d00714500f20952047bc044a71a289aaf002bc1beb4bdcda7e353006875cc64",
+      "artifacts/brief-images-v4/source/contacts.py": "d48503bb9225571bb874b4d54d548d393923a237d173d1d1d7c7f44fddb022aa",
+      "artifacts/brief-images-v4/source/render-checks.json": "8dc51a5cdbe04203bdfe0b8c32fad4530093bde245503ac5d333bf55decf5f4b",
+      "artifacts/brief-images-v4/source/render.py": "c558c2fa93935ae5bd8e23cd40109ce9be73bea8d6f90cb5a8e9c5410f9f610a",
+      "artifacts/brief-images-v4/source/package-checks.json": "a2239c01bb1567145741f41944056eec75a81afd5e77a3b7949e85c1c0613977",
+      "artifacts/brief-images-v4/source/deck.json": "284533282dbf80ed24921d112689012bdcb30349e82b896d1b0892cbe687a2b8",
+      "artifacts/brief-images-v4/source/metadata.json": "f3c285bfe70ce4ba92a98c12bb8900e2dad270d88898452f1dd98eceb0fcffe3",
+      "artifacts/brief-images-v4/source/build.mjs": "041ad9ce7b8cf5f0bede611da09a8f693c49c3106a5d4133655f157698c7fa17",
+      "artifacts/brief-images-v4/source/style.css": "f3d25ebc58bc8d2406b91d879b2999a4ca0241f2214d5704c8368357cbe649f8",
+      "artifacts/brief-images-v4/source/manifest.json": "492ebc4678445da080ce9c73361969c4d0449aee950146a92dd3282f5c06d6e8",
+      "artifacts/brief-images-v4/source/editorial.json": "7bb2f86cb57f689393f7e44133894f4a41db81bce2ae9ea4e61358488f03744d",
+      "artifacts/brief-images-v4/source/display-notes.json": "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356",
+      "artifacts/brief-images-v4/source/snapshot.mjs": "8e20e2fed33cd69f8c64fe75bebc082d443e592737c83893d64bed81604cf5d4",
+      "artifacts/brief-images-v4/html/12-next-evidence-b.html": "dd5ea217b8c2b328d9cb7b0e7c83645286ef9e517e3d01091247f2b21ba281d1",
+      "artifacts/brief-images-v4/html/contact-mobile-04.html": "bfe80495f8a2243b984f5065e0c43b57f636da17ba84e0c53d5759d6658947a6",
+      "artifacts/brief-images-v4/html/contact-boards-02.html": "54ba2afd653333b3e93b5a6d34db9006feb7ef192e8bb34e77522d4c570f512f",
+      "artifacts/brief-images-v4/html/04-optics-and-power-b.html": "a4edf93f69e2c2636f15590fe33d685e8a80ba53edbefe352adfb696cab3ddb0",
+      "artifacts/brief-images-v4/html/21-constraints-09.html": "23fd3e0079a804f505e41a4fea09bdbf10801af699e19779ad0c444ac212f395",
+      "artifacts/brief-images-v4/html/22-constraints-10-a.html": "c88e5ddf489f60567d3535ced5571325d9bd406a89ffdb184295ed77672e5683",
+      "artifacts/brief-images-v4/html/09-migration-tests-a.html": "132777662f513bb7be94bf3238c4993e30dffc1008441d6a35d59ae72d7b12f3",
+      "artifacts/brief-images-v4/html/contact-mobile-08.html": "966e359f4d04db1278a4732b7d21c3a2160c0909212156038197b7cc7ce16d53",
+      "artifacts/brief-images-v4/html/05-profit-and-cycle.html": "b71378fbef172bf2547ed8a0c58ddfeea81609387816d87ed802b3b2fd012beb",
+      "artifacts/brief-images-v4/html/08-four-clocks-a.html": "4f003358a5cee30d70c843035b81b1d91c3a0da3d0aea654285fed5bbced499d",
+      "artifacts/brief-images-v4/html/23-constraints-11-a.html": "6c576ef7716b62da61fc7bdc87ff8e17ee11b581904fe35c0c91eafc63a0724d",
+      "artifacts/brief-images-v4/html/24-constraints-12.html": "534bc332eddb956ae13b5e38bd9608471ec3424543a58c0af93f31897f2c89c7",
+      "artifacts/brief-images-v4/html/10-childress-window.html": "d1413d7a52ba6f89211d7d4695cfe6ce947f8aca0db10cb22e5adf18a881a812",
+      "artifacts/brief-images-v4/html/13-constraints-01-a.html": "c8cd14b03728521f00ebf2306ed4eab163681577deae536c2bfb237a7a121b9b",
+      "artifacts/brief-images-v4/html/17-constraints-05-a.html": "55381cf416778738ee706200fbda707daed25a21baf4ebd4ce00503ffb97fff5",
+      "artifacts/brief-images-v4/html/20-constraints-08.html": "68d85da5cd8cb547483aa68fe80ad6d32477bd285d99b219538f1e9158af4816",
+      "artifacts/brief-images-v4/html/contact-mobile-09.html": "5247c42adf420c69b489aba086ed832a61a6bb1da77f3a91f2255ad05930f500",
+      "artifacts/brief-images-v4/html/05-profit-and-cycle-a.html": "ad0f520dd0a70c77da16a383fa95ca017098453b161fe82d405843b7c61e89e3",
+      "artifacts/brief-images-v4/html/11-product-evidence.html": "f4f4ad36aa261ca02889a6ebcf7a6849f7fc07176d7b9a3a7cb0eb5e395c70ef",
+      "artifacts/brief-images-v4/html/25-constraints-13.html": "da8731e856ee268c657719791e0d8a3e16e97c866439d9151eb50bd8c7d256c1",
+      "artifacts/brief-images-v4/html/26-constraints-14-a.html": "a2a0de42245e0610871cee0576fee58e48f468ed1bb470173ea29dc057ec38a4",
+      "artifacts/brief-images-v4/html/10-childress-window-a.html": "87b7a421eeaf592218a660a695b0afa719a0d0f349f17f6e15f096063b8f39a4",
+      "artifacts/brief-images-v4/html/16-constraints-04-a.html": "ca22ad59dbd7532244a39cf50b0833c52d045255b95f51d4e68e33272322b041",
+      "artifacts/brief-images-v4/html/contact-mobile-05.html": "9789890a1029ad387900ea20b7f0125a902b2be09a2378ebba06a369ba5446d4",
+      "artifacts/brief-images-v4/html/contact-boards-03.html": "7a9a1b52d0f078307082a66be2ee13cd890d6eaf99318ee3282d00a35d809272",
+      "artifacts/brief-images-v4/html/01-argument-map-a.html": "fe411687bcd4ea1381017998f99195941f525281d0ecbb9af39aae4133729040",
+      "artifacts/brief-images-v4/html/02-financing-and-rent-a.html": "8acba3b940f21a54faa8f80aec3d4efa40a690e42eea6ca5fc4984ea72a19de0",
+      "artifacts/brief-images-v4/html/15-constraints-03-a.html": "d85a69dd8a3e3841168db6b1d48401688bb3a9079b7a10f3a1a4be1cc01aaf9a",
+      "artifacts/brief-images-v4/html/03-hidden-supply-b.html": "97965ae2e40880851b00683860c1a68e419b764c30b29eadf1176cb3d1b2a5ea",
+      "artifacts/brief-images-v4/html/25-constraints-13-a.html": "d074a922793797b6620e79a4556d5a70947ba50dd7618b8c565fdcf1125be718",
+      "artifacts/brief-images-v4/html/24-constraints-12-a.html": "e64ec60dc3eda923e8851069b9ad9f93dc35d79acd3bfa6e9b7ce0ebed687846",
+      "artifacts/brief-images-v4/html/18-constraints-06.html": "d0ced23c16e51092ff5c0b32d246c18a38c7c969c7716749d99be9fb2c132629",
+      "artifacts/brief-images-v4/html/26-constraints-14.html": "f4873f74f0965cc2f3320f320ed0c61bb939c13c8b050932c086be7ef82695ea",
+      "artifacts/brief-images-v4/html/contact-mobile-02.html": "b3e06f55a44c11c40a65dec6756e64698b66f4780838edb0f2eaed38a371054f",
+      "artifacts/brief-images-v4/html/contact-boards-04.html": "c7f745f22c7f2a7227976c15a4e29f8a297d31122b8a2a0eed4298238d25ece3",
+      "artifacts/brief-images-v4/html/14-constraints-02-a.html": "ee12e3d07c948c5b2582e461bbad298b2353d17cee654a5f9c8c29c295f9d240",
+      "artifacts/brief-images-v4/html/contact-mobile-03.html": "5e2a023c00d55aa1384e299fa68e4e8bdfed1ad0dc9e6afe6a2e1645e94580cc",
+      "artifacts/brief-images-v4/html/contact-boards-05.html": "1258c64dbce8f7404b6dff5c9657217f5fcdd1df035ff4db44d295792948b754",
+      "artifacts/brief-images-v4/html/20-constraints-08-a.html": "9f443abce17db66f9651ed75ffdfec14d38a1e556efa21a32f3909459573e586",
+      "artifacts/brief-images-v4/html/21-constraints-09-a.html": "703b4f9d06dd16ff4332c47992ac905838a02c7a523a0b7c8abc6b1d62c654ea",
+      "artifacts/brief-images-v4/html/19-constraints-07.html": "9b07471814c5876fa04314330af1cd3ac8355e4beac6e204b9338ef5aded7022",
+      "artifacts/brief-images-v4/html/13-constraints-01.html": "ebfbf102836b03aeb36d1cf181acaa40c9fa9617548dd0d908d7a47d24c13b9d",
+      "artifacts/brief-images-v4/html/11-product-evidence-a.html": "2159dd29bbe6f3f5b12df92b9a4c07b46d6b51734835523c96cc55c67dfc2c56",
+      "artifacts/brief-images-v4/html/18-constraints-06-a.html": "4f7fe4cb18f50bf5e5142ae221cb92a1c73a0ccefff8b3d27fb337972ea7dc9c",
+      "artifacts/brief-images-v4/html/06-competition-and-moat-a.html": "94d05a24cf91a468745f363b42bafe93afe8f2dd5609746ffb6f906ddca4c525",
+      "artifacts/brief-images-v4/html/19-constraints-07-a.html": "02063f65d1baf7c2304a613eee0d64f97468dc814e4e2acc99aafdcd52b93531",
+      "artifacts/brief-images-v4/html/07-demand-and-bubble-test-b.html": "fc1506c54102e54bda91f0f914f11a6b2e8f78ce19521a81c241286b5da51c9e",
+      "artifacts/brief-images-v4/html/11-product-evidence-b.html": "55d20cb48af5418a3ac52b063e85df30e98539154dc0cf54d10b48bd56605a79",
+      "artifacts/brief-images-v4/html/15-constraints-03.html": "bc3469597778fec186149014a62a0577996dd632baf29e90d0348a0d514af23b",
+      "artifacts/brief-images-v4/html/18-constraints-06-b.html": "e3870ed4dc1545534902c0b05cf2d4717e87cdc3df0632478fc61dfa3a1de9e1",
+      "artifacts/brief-images-v4/html/06-competition-and-moat-b.html": "146fcf9e0c2af65df0676051a45daf25386827a37186030be2476ec0cdd728dc",
+      "artifacts/brief-images-v4/html/19-constraints-07-b.html": "e95072dfd7971c871fb6c0a1da3d35e478834dab454138188f666e1bda8bae91",
+      "artifacts/brief-images-v4/html/06-competition-and-moat.html": "46778e70012ee8eb678b2d50dc7a3e3c965a9ffdfdb2448002f5a6cf92eb134e",
+      "artifacts/brief-images-v4/html/07-demand-and-bubble-test-a.html": "eb060db3f98b5a8c614ebcb72967d5de7d9ebda6711600c46d6c7e25e767d224",
+      "artifacts/brief-images-v4/html/20-constraints-08-b.html": "24cac3ce446856fd6500f3f4d9ea58d976d09ed80c0dff1ce6cc0bbf82b92f66",
+      "artifacts/brief-images-v4/html/07-demand-and-bubble-test.html": "9318785b4aab794768f253ee979d9f36935a3012280913f81e4933849f91a617",
+      "artifacts/brief-images-v4/html/21-constraints-09-b.html": "ef9183c1be0eb1c7c10b14d159bdedd451ee9736d41b839ca42fd5f80804930f",
+      "artifacts/brief-images-v4/html/08-four-clocks.html": "25df9d26d1c634784f9ea2c7ea704726bfc8137834c03c93361dc2534e076e3c",
+      "artifacts/brief-images-v4/html/15-constraints-03-b.html": "ab263c43fc36a8bfc5897a8dd789a61c24828a58a4a17363b3e7b5d0bb74d4c8",
+      "artifacts/brief-images-v4/html/03-hidden-supply-a.html": "02daee83cbf85fe1427d8a95df62e381a302a74ace5f96f6aaef734abfe7e6a1",
+      "artifacts/brief-images-v4/html/25-constraints-13-b.html": "c38a6d8015d18b5d6278317c5d5da35f0d2f1e7d1f865256b34b72167e8e664b",
+      "artifacts/brief-images-v4/html/24-constraints-12-b.html": "dad0b2df7a949ca540d08098d6cc5a4212c15e53e56caca20c6a28de14096339",
+      "artifacts/brief-images-v4/html/contact-mobile-01.html": "279f4281b1363abce0d590a412efb6a27d6a4e1b5e2192a0b8a24e4286645842",
+      "artifacts/brief-images-v4/html/14-constraints-02-b.html": "fce0cac3b85774c775275d680f51d5dd43bb9856dcf5c1cdd108bb63ae0e37cd",
+      "artifacts/brief-images-v4/html/01-argument-map-b.html": "e53485f5621b289cc5004b2c3e87feac93dea792e20ef7c8fbd8ba4adb7f1104",
+      "artifacts/brief-images-v4/html/14-constraints-02.html": "e442ee9e34c8ac7f56e0df6c4d8871bb82beef08d1da58402811517309ea53a4",
+      "artifacts/brief-images-v4/html/02-financing-and-rent-b.html": "631daafb078b989fa919e11e42953dec6a25bbd8989df78fac9f70f8f2d6372f",
+      "artifacts/brief-images-v4/html/12-next-evidence.html": "d21e25ff90ce03b3bb0b1dda310abb8702fb11b67b9cc0dab96b17f6b7c8ca2d",
+      "artifacts/brief-images-v4/html/09-migration-tests.html": "ed7de3b07ae42d640b97f3e89bcbb0a7a2644f8e5bdd7430e9f10743a6005f97",
+      "artifacts/brief-images-v4/html/04-optics-and-power.html": "48f2b25f6a1c7296959233ab3cf406e5400ec554fcdbd389dd1214a8a69f398f",
+      "artifacts/brief-images-v4/html/17-constraints-05.html": "63e5007ddd16ef8a9ee6ac0affb191a78299252f16d5bb2ff7f61b5c3b7b74bb",
+      "artifacts/brief-images-v4/html/contact-mobile-06.html": "9ebebc0fce00139237a55b7121c0ceb3bcf5955fd3c2b2d27a2dd96a64a5aab0",
+      "artifacts/brief-images-v4/html/01-argument-map.html": "8c00fef390dd4f767d925025201cb89033006225627f781dc74ac8c406287756",
+      "artifacts/brief-images-v4/html/17-constraints-05-b.html": "f70bd67735a56c078538448ecbb3f938512d1575b9ffa1319cfe638431909359",
+      "artifacts/brief-images-v4/html/05-profit-and-cycle-b.html": "d625e595d8ce345c6a35acbbf3d481b05396ffb52276a40d669f8420b4604dd0",
+      "artifacts/brief-images-v4/html/02-financing-and-rent.html": "573a417663412ba34cff5102b67b348d28fa0f9a0b288739245722e0f658cb02",
+      "artifacts/brief-images-v4/html/10-childress-window-b.html": "2596e2fe29292f817818859deb3740b5b892c47888771d001b6af9eab49640fa",
+      "artifacts/brief-images-v4/html/26-constraints-14-b.html": "892f486e5df8cf5d50ed13d801f815292c4a11da8db291f1cd298bc18be462a8",
+      "artifacts/brief-images-v4/html/16-constraints-04-b.html": "0e2b2ccb03c229e2bca6bd3f0b500a12c29883da04953dac8e172092c02c8020",
+      "artifacts/brief-images-v4/html/23-constraints-11.html": "355bb1972bda277f9a070e1c00601ab8c7d588920429c4e14cda772674d6d8a4",
+      "artifacts/brief-images-v4/html/22-constraints-10-b.html": "c23ad1a45bcf3b46a4e4e08e213fdf31534fcef57f05173a22b1e5903738d772",
+      "artifacts/brief-images-v4/html/09-migration-tests-b.html": "2123be8d784d4466e41e901e5b6f6f17ae8ff77b00eb694d1a0dbe76bf661643",
+      "artifacts/brief-images-v4/html/22-constraints-10.html": "315d7363fbcc12b326360845ad4558de00c543b96e71981de3ac56d01f4eb3ef",
+      "artifacts/brief-images-v4/html/23-constraints-11-b.html": "03c8f3e6ba59d808a6fb96bc156cbfb62abfb5ca3b86247217ecb17db28cae43",
+      "artifacts/brief-images-v4/html/08-four-clocks-b.html": "5f60e64ed837ef4ea00ad93e5248550b385d52255a945c31e3f937110357514b",
+      "artifacts/brief-images-v4/html/13-constraints-01-b.html": "bc50e1f82b4362854c3ca9ffbe05b578a468fcc30b1cd770d73936e463e54812",
+      "artifacts/brief-images-v4/html/12-next-evidence-a.html": "c9b2e5da657ecfff5ed19c90c168d917c07af1081b43bfcb8960f9d9d8f0ddae",
+      "artifacts/brief-images-v4/html/16-constraints-04.html": "5bd2d4dffc1421db13a332c3a651c8fb343098561222d26595dd43ea3f898ceb",
+      "artifacts/brief-images-v4/html/03-hidden-supply.html": "3e1c19ffff06d8dc24d4ae6177cedf57f3c7fd42607843ae11bcdcc0a68237d3",
+      "artifacts/brief-images-v4/html/contact-mobile-07.html": "2f49a44e7d5ac23c39276251a9c72803b522c8b4ddd01d3bbfa813998f9e1d4e",
+      "artifacts/brief-images-v4/html/contact-boards-01.html": "df817b2d8403ff805cc436725bbc44d89af20e03a73052ce46d6d97378fe0e0d",
+      "artifacts/brief-images-v4/html/04-optics-and-power-a.html": "cc0ec5e02ff6f33e2c7efd21539b2fd10151a6843fe42d02de5e2128c600cec4",
+      "artifacts/brief-images-v4/mobile/25-constraints-13-a.png": "b7e9f56e989f3b2496b06c92d4670197938af380f92c27a5c10e6795454f9ff6",
+      "artifacts/brief-images-v4/mobile/24-constraints-12-a.png": "9e3724d6aa9ac5752ff4c04045ed20d90f5ba9f66d859beb794b44f47eff3af0",
+      "artifacts/brief-images-v4/mobile/20-constraints-08-b.png": "4ea6ed6799176a15f55c1bcdd40d8f0b3965efde822c667399248b163166307d",
+      "artifacts/brief-images-v4/mobile/21-constraints-09-b.png": "d1dae76b3a2e196c7f4d66ee2a722099a3208613bb0edbb7ee5e973ec8dbca8f",
+      "artifacts/brief-images-v4/mobile/25-constraints-13-b.png": "384cea0baa61924ba222f2a8fc530584b7f0c39b6d977acac9d80f5344086495",
+      "artifacts/brief-images-v4/mobile/24-constraints-12-b.png": "cd5b5937a245aa6d871f679c183521363c55ce8ef7f6cd58d295b7542b173729",
+      "artifacts/brief-images-v4/mobile/20-constraints-08-a.png": "8a59d637dad08c64f7ceb03d75e17b2c4f2c87020dfc1013214816504fc8c40f",
+      "artifacts/brief-images-v4/mobile/21-constraints-09-a.png": "7d3f18038580dd9ca643381b13d8e5d3aa75418fbfd868dd4fc09e72cc19a353",
+      "artifacts/brief-images-v4/mobile/15-constraints-03-a.png": "4f5e77a6b957d3232dbbe2726a8f1e0a25ddaa303c7e46bfc14754ca41932639",
+      "artifacts/brief-images-v4/mobile/14-constraints-02-a.png": "b5fa746cbe45dc45286e5b51f9910ed7ea1fd00eaec601c34ec13cb917859414",
+      "artifacts/brief-images-v4/mobile/05-profit-and-cycle-a.png": "17eb1e702df05eff70a01aea08220ac339434c64711a188a49bb4dd489e438a9",
+      "artifacts/brief-images-v4/mobile/15-constraints-03-b.png": "847fc714a39a4f14239b44347850c8330893a60723eac1362e0db00f032d8af7",
+      "artifacts/brief-images-v4/mobile/14-constraints-02-b.png": "ef60d025926fece0ea3df7f2701cdb743aab737aafb318a4ea2ce0a3517647e8",
+      "artifacts/brief-images-v4/mobile/05-profit-and-cycle-b.png": "c5b76cdca3b9c42cd2ba8e8b9d54947d66e95c47a23c265a36839c3afee55fbd",
+      "artifacts/brief-images-v4/mobile/11-product-evidence-a.png": "8c1b87e54131cb9c47280ce8185e262e870436a0acaf1fdb7b0b4c16c2624c19",
+      "artifacts/brief-images-v4/mobile/06-competition-and-moat-b.png": "2be873794e0a50f338bb396cafa211e5f0a1505759c26507bb93a4acf3c7c36e",
+      "artifacts/brief-images-v4/mobile/11-product-evidence-b.png": "b4677803ca2ac62fa7666f0579620ae36a377b5a8119b7e1a07120fb832496bd",
+      "artifacts/brief-images-v4/mobile/06-competition-and-moat-a.png": "dcad4f5fff2dbbd967c9b5e61495c8ed3fb7922bdc770afbac0afd9557fcb34c",
+      "artifacts/brief-images-v4/mobile/02-financing-and-rent-a.png": "a4cee8231cce917a9327fadfb0ba785842189480e53f193a464126e8cdcdaf62",
+      "artifacts/brief-images-v4/mobile/02-financing-and-rent-b.png": "0151d358e407f436b0d3696f5d71f3a07e05c766028297251b170cc3d5f2f754",
+      "artifacts/brief-images-v4/mobile/26-constraints-14-a.png": "e30f07be70427ee79dc69efec6e62c8e469889077e1a671b63a096cb23328f7f",
+      "artifacts/brief-images-v4/mobile/09-migration-tests-b.png": "8d561fa47bb2d4fdd9221c0a3d96820e4823663879a6066d7374228848a3016f",
+      "artifacts/brief-images-v4/mobile/08-four-clocks-a.png": "e3c400a10937e074a655d2be93a32a56a21543bf966de72e05f47e3285a5815d",
+      "artifacts/brief-images-v4/mobile/26-constraints-14-b.png": "29853ee2f8f8406ee2dd08faa69afc9f21dc540ba45c251f2897f8500848b376",
+      "artifacts/brief-images-v4/mobile/09-migration-tests-a.png": "ba9277583b1d66743417ad39fd78abd272a2c74ac6f640988ff52794f13bad6c",
+      "artifacts/brief-images-v4/mobile/08-four-clocks-b.png": "433baf8ff64c52af053f8765806f51650cd482c65cd2644c2d1892537aaeedeb",
+      "artifacts/brief-images-v4/mobile/04-optics-and-power-a.png": "dd80c0272c18beaf68cecdf1838b32d15aaad722a1e29dd5ef92e75f5105c4da",
+      "artifacts/brief-images-v4/mobile/01-argument-map-a.png": "f129c72787f12f7eaa4bd13731c1d7f951d2eedd523f98e47a601f90edf3c55b",
+      "artifacts/brief-images-v4/mobile/17-constraints-05-a.png": "3babceb040cfebd9a62b9eae92771e41857854dc711efc4a13d72d86872b4e4d",
+      "artifacts/brief-images-v4/mobile/03-hidden-supply-a.png": "0409430744b2153a66428850eb6505404f0cdd942b3d438c69d7006ef7c5d39b",
+      "artifacts/brief-images-v4/mobile/16-constraints-04-a.png": "4bf46ea65246009745f8fab817b1da715365ce8fc69a76ab8186768b3ebc5d62",
+      "artifacts/brief-images-v4/mobile/04-optics-and-power-b.png": "47787c21e429859be8d08cf3d55b26bb1e0b202e53cfc1fe6699c57762b304e1",
+      "artifacts/brief-images-v4/mobile/01-argument-map-b.png": "6cbce30d78f144f76288b625c79998edb649ec64f457c487cd70751977943a91",
+      "artifacts/brief-images-v4/mobile/17-constraints-05-b.png": "ede708fb9b44059610f7fe470841b73cb9631acde539359a1c278ab9f9e9304b",
+      "artifacts/brief-images-v4/mobile/16-constraints-04-b.png": "a739c8ca9b490329d68edd381db66af446b44dc019b9dd8517ef3358082aaf8a",
+      "artifacts/brief-images-v4/mobile/03-hidden-supply-b.png": "5b6bd344713bcff8b9d1545135652e5d1aaf0cc7ebadd966ff898db6a8da172c",
+      "artifacts/brief-images-v4/mobile/13-constraints-01-a.png": "93170cb57b17e96f59871781061cf2415378fe8a03cd1f2b40caa8b0d76ed9d3",
+      "artifacts/brief-images-v4/mobile/13-constraints-01-b.png": "340fa2876b7136014384f5cfb87b6022ad364bb301410aa8453b19ed73e53e5c",
+      "artifacts/brief-images-v4/mobile/10-childress-window-a.png": "331f4de287110e5b1ed2296eb0842765ef8082a5307200e2d8d4a5bc92ead1d7",
+      "artifacts/brief-images-v4/mobile/12-next-evidence-a.png": "db4869259840abadc16c123de07fe14a68da47c50fa32f0afa8bf66343db4e5f",
+      "artifacts/brief-images-v4/mobile/19-constraints-07-b.png": "6c9a7d4fb8d74c38cf200bd97c6526d47b51befe576a15e885661273db4bcdbb",
+      "artifacts/brief-images-v4/mobile/18-constraints-06-b.png": "77ad99a674c16fa711538bb0bdf55a293e9bdff46c3cd5debfd87a21a43d88de",
+      "artifacts/brief-images-v4/mobile/07-demand-and-bubble-test-b.png": "7c943bc2ed55bd3b0c836810f4ecc1130e1881c9aead038717f078c02c0631b9",
+      "artifacts/brief-images-v4/mobile/22-constraints-10-a.png": "804d5198b897cf1b148f89282054dc4b0ac787a4912ad6b82890fdace3935b17",
+      "artifacts/brief-images-v4/mobile/23-constraints-11-a.png": "d9f5a5baf701eafb78b994c1dfb278e685c0d58cfd063de12bb7193c052c5b45",
+      "artifacts/brief-images-v4/mobile/10-childress-window-b.png": "495d73455fc4ed84e90d7a7ed125452fc24b22fc92a8e198cf69c8714265b01a",
+      "artifacts/brief-images-v4/mobile/19-constraints-07-a.png": "3017ee4227f96944c73aa780d0245fb7171eef74955982d7992c886ea1a74e23",
+      "artifacts/brief-images-v4/mobile/12-next-evidence-b.png": "a3c97f4213d7cc2ad6a699513e9a9563e98c02af44e4260e1c229e384880be74",
+      "artifacts/brief-images-v4/mobile/18-constraints-06-a.png": "67a2ce85834a22d3d1b1189e94689511902203a0d5b5e66a32d4329f57a23186",
+      "artifacts/brief-images-v4/mobile/07-demand-and-bubble-test-a.png": "b0492096547ba2ab8cce5163d111be953cb7e6281b0959b7f164eadebdf4f3bd",
+      "artifacts/brief-images-v4/mobile/22-constraints-10-b.png": "e81190f476d46d28b4da7dd2ea714d14021fc8c8700ea86a986ca13a9c1873c7",
+      "artifacts/brief-images-v4/mobile/23-constraints-11-b.png": "365945b9dfaf716363944385bc11ffe55d8254adf20983cc2cdbeadb994be832"
+    }
+  },
+  "visualReview": {
+    "fullSize": [
+      "01",
+      "06",
+      "07"
+    ],
+    "editorialContactSheets": "8 editorial boards and 16 editorial mobile images viewed",
+    "reviewerCount": 1,
+    "siteScreenshotsViewed": [
+      "1440-light-gallery",
+      "390-dark-07-v5-products-b"
+    ]
+  },
+  "finalBuild": {
+    "passed": true,
+    "builtTests": 56,
+    "liveDownloadsMatchFinalSources": true,
+    "archiveV4Retained": true,
+    "reviewPublished": true
+  }
+}

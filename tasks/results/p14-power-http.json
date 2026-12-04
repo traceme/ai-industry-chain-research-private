@@ -1,0 +1,81 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T02:31:41.447616+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "5c9cb02daed46aa3f959c9c1f9a65fefe61a376cb81935f89650945b26c35ac3"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "b3ce74b7d0e7267ce7b9c7cda910ef4cb7422f9c2497b930418e2ec06d88df19"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "a05c727c465cf75c70ec2c46fcdc29da39e3b62b8e4b3578c25ca428e2be30e9"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "e957b520f26b0532ab7e7f2f20c07f9b2abf1cca7378c46a17ff9f52d82be4f4"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "04b1d11a36c5d872b43516766ebad907a966137fc5976b95defac033ca730722"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "d079f97bb1a656d0fdacfff1f2f8b073787d1e19debe1a0b701d6a4c7b341b7a"
+    },
+    {
+      "route": "/companies/CEG/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "7d93561ccec2eeb47535f6375460e86a88e15076eb2062b473666462ad4266a9"
+    },
+    {
+      "route": "/companies/NRG/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "d276e775d91a28179faccdec56d993b61f13181c07edc456302f26407b73f5d1"
+    },
+    {
+      "route": "/companies/TLN/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "412a8a59f625bcc6d4fdce90f9f4cab12f5374aaaad1b63938d1c8d8cdb9dea3"
+    },
+    {
+      "route": "/companies/VST/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "b69e6c7b6d784e45f5b4c37b2045bb8df90db564c902cbf623841b6cada26400"
+    },
+    {
+      "route": "/reviews/2026-10-19-power-asset-cash/",
+      "status": 200,
+      "matchesDist": true,
+      "sha256": "764555f7dec5df3370692114fbc35936d427c78da92043c8580c9ad986f030b9"
+    }
+  ],
+  "numericCellsMatched": 89,
+  "tableRows": [
+    4,
+    7,
+    7,
+    2,
+    2
+  ],
+  "pointFairValuesRemainUnknown": true
+}

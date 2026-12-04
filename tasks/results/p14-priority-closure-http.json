@@ -1,0 +1,77 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T08:17:02.212250+00:00",
+  "routes": [
+    {
+      "route": "/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "bc440fec8b958e1e0fdbb079715909c730206887dffa286c9a1895e86c9d72ca"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "bc0742a08c59cb0c415b7f54bfda1a52850e34b28abf73c36096da6591fc20ba"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "20e215452030b724f10e2fbb941e8ba58e892c06e5dfaa68022ba56573e8006e"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "8d61bce726657abf3a31250914ea8f44175b4619645799fe561b9acb46032fb7"
+    },
+    {
+      "route": "/signals/_weekly-status/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "71f3f7f214a954607b2786e059a0145e82335ec0b603f6799dbfb2bc54876887"
+    },
+    {
+      "route": "/signals/_valuation-readiness/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "23812e24c80319841e31c6ec3d36b4d4815f87b7d8b910ccc3d75d82fbd6976b"
+    },
+    {
+      "route": "/signals/_focus-cards/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "7aa157c955501c3a9747622d96627062b9f6629fe76f85e13611431a16923c19"
+    },
+    {
+      "route": "/companies/CDNS/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "27b47adbc7e0afc27f9eeca548c5179392449f8403f0516657cfeecbe520c6eb"
+    },
+    {
+      "route": "/reviews/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "a273a12824d318c8c1f703dcd273271c69837a3f74e977a2f02ce8ae5c28c8af"
+    },
+    {
+      "route": "/reviews/2026-10-19-priority-cash-equity-audit/",
+      "status": 200,
+      "sameAsDist": true,
+      "sha256": "d4944b255531e179235c4875bbc8d619557b2ba75d2dba50c4d8647b444f0d38"
+    }
+  ],
+  "tables": 2,
+  "numericCellsMatched": 8,
+  "priorityMethodRows": 5,
+  "classificationRows": 22,
+  "classificationAndInputCellsMatched": 66,
+  "cardsWithSixFields": 9,
+  "conditionalCompanies": 19,
+  "missingFacts": 3,
+  "planExecutionOrCurrentFairValueClaimed": false,
+  "exactLiveBankBalanceRequired": false,
+  "publicBuybacksDeductedFromOperatingDcf": false
+}

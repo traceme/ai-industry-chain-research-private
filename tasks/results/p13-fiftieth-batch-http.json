@@ -1,0 +1,91 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/companies/BESI-AS/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESI开发投入与债务核验",
+        "218.301",
+        "12.929",
+        "80,822,198",
+        "4.2719",
+        "PDF第212、215页"
+      ],
+      "sha256": "94acb9c96f1d13ca21e594c1b5eb58e4ffbe6f466e16b5673252f2ed63c68805"
+    },
+    {
+      "route": "/c/C20/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "BESI开发投入与现金兑现"
+      ],
+      "sha256": "1355ffec30e6bf4ad86983128b8d5859a2611f06314e7bda658498297a809b04"
+    },
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十批：BESI开发投入与债务"
+      ],
+      "sha256": "616e89fa4479215a1a044f3e9cc44817edee7745031700fd3aec5a9e865aab5d"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "标的"
+      ],
+      "sha256": "64fe1855683a60dff03ac83fdcf3185eff61799b620ca52836918847d4ef3073"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "固定负载资源成本"
+      ],
+      "sha256": "51bf93a996385f00a5593d1402e0ba4ff6e0a69f73a7f1e389996b6ad1303a71"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "本轮完整验收0／22"
+      ],
+      "sha256": "27a3de3c65e16a75f372b8b84b52cb027307442793e17de0fb992109e89fa8fc"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "第五十批"
+      ],
+      "sha256": "fea7169a403ca6eff883a75f63b693acb96c0a4bd9ee2efb8d28211dea9a5eeb"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "研究"
+      ],
+      "sha256": "3b96cc13aa5549ebf19639604ef30d88444a083af7d9e12d1a698e815fc4046c"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "matchesBuild": true,
+      "terms": [
+        "搜索"
+      ],
+      "sha256": "e16e86e36afa1f4bda6f6577ff1462b1b4f22f67bc48b158d0686184b0bdae60"
+    }
+  ]
+}

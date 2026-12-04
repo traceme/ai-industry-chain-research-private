@@ -1,0 +1,122 @@
+{
+  "date": "2026-10-19",
+  "verifiedAt": "2026-10-19T04:00:34.058187+00:00",
+  "status": "progress; published; goal active",
+  "scope": "BESI FY2025 tax arrangements and cash pairing; no new financial reporting period or quote",
+  "validation": {
+    "sourceAndAccountingChecks": 20,
+    "newFinancialTests": 7,
+    "sharedFinancialTests": 7,
+    "unitTests": 134,
+    "pageTests": 47,
+    "builtPages": 185,
+    "HTTPRoutes": 9,
+    "sensitivityNumericCells": 15,
+    "taxAssetNumericCells": 6,
+    "companyClassificationAndInputCells": 66,
+    "layoutCombinations": 4,
+    "screenshotsViewed": 4,
+    "annualPdfPagesViewed": 4,
+    "actualPagefindClick": true,
+    "nineCardsSixFieldsEach": true
+  },
+  "coverage": {
+    "conditionalCompanies": 19,
+    "missingValuationFactsCompanies": 3,
+    "operatingDCF": 15,
+    "assetCashExpressions": 4,
+    "groupBudget": 1,
+    "projectFramework": 2,
+    "newGrowthPaths": 0,
+    "originalBesiPaths": 5,
+    "unitTaxExposureRows": 5
+  },
+  "modelValuesChanged": false,
+  "originalModelArtifactsUnchanged": {
+    "tasks/results/p14-besi-conditional-dcf.json": "b4d9717374bb2ce08c679721531b5adc8bd7078c8ba030b1d2756745eef5b0d5",
+    "tasks/results/p14-cdns-conditional-dcf.json": "1c1ff6589a14ed7d475f715fb557c620d41865fdf2fadcdca3574fe1a55285b5",
+    "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+    "tasks/results/p14-expanded-conditional-dcf.json": "14c60235b847cab88debb70a5db4f26f3bdfda561dfc64e1ea00dcb6454a97f5",
+    "tasks/results/p14-supplier-conditional-dcf.json": "10b90b597673b006fc076acc1be5a1ee0898e258362ee138a10118d9c5164286",
+    "tasks/results/p14-manufacturing-cash.json": "ee978aa4caa6886b3c77693ea70f98aa35c9905ef99632915ac378822a4e7ba6",
+    "tasks/results/p14-power-cash.json": "949d52749377693f17fbecf33e6dac40865c3f5a521b83f9adc2cb66c7bd8638",
+    "tasks/results/p14-project-cash.json": "e0c0637469f9b5d43c64c8232f0613114ba2746ad4e4e9a0eddab34375b85431"
+  },
+  "sources": {
+    "annual": {
+      "url": "https://view.publitas.com/60602/2853139/pdfs/31ed4b55-0aa2-4bf7-ac62-a9d6983b4d99.pdf",
+      "sha256": "b022bfcac53ccb9f6554e8ddf3de353b49f39c5868f9ebf81708044d34398b28",
+      "pdfPages": [
+        233,
+        234,
+        235,
+        236
+      ],
+      "period": "FY2025",
+      "verifiedAt": "2026-10-19",
+      "nature": "实绩/发行人一手；与旧年报同源"
+    },
+    "officialTaxExplainer": {
+      "url": "https://business.gov.nl/finance-and-taxes/deductibles-and-schemes/how-to-use-the-innovation-box/",
+      "sha256": "aefedb07aeac1c7bd8179a17dbeb68be6b9ceefe1c5784da699a436b2afd0e02",
+      "verifiedAt": "2026-10-19",
+      "nature": "政府一手；一般制度，不证明公司续期"
+    },
+    "index": {
+      "url": "https://www.besi.com/investor-relations/financial-reports-and-publications/financial-reports/",
+      "sha256": "9e8510a8c694243bd60d282959e7cca12a318a407f12316fbcac04463ba6d5bb"
+    }
+  },
+  "hashes": {
+    "tasks/p14_besi_tax_duration.py": "6a8d67fddc04be827b177dc19cf94271eb2ec8220b61c36b3bc7dda68856bf63",
+    "tasks/test_p14_besi_tax_duration.py": "95f7b5e276ea10b85a514320182b889a6e2e33939bea7be3e757662801b746b7",
+    "reviews/2026-10-19-besi-tax-duration.md": "c3f6ecefeee2eb79fa0d6d012a07d4accedaaf72a89237806549fc374a05a651",
+    "reviews/2026-10-18-besi-reinvestment-valuation.md": "984d326e1022eb84e0140a4cf53c32fc02bcf3e05f759b2b073d4258883c091e",
+    "companies/BESI-AS.md": "12b24292c4d89e0620dc581993552b202b321493cf9b23b4f4bac84eac9bfa32",
+    "signals/_weekly-status.md": "e898b8e163cf8f745a5842ccf270be6531b3f9ecdb22340462ec681f68847873",
+    "signals/_valuation-readiness.md": "d4f762da3e14d93cd5fd647e60f7734fc154fdf1041390a344508093b8633b32",
+    "watchlist.md": "d98609453b4f1a5d57d63dcea0fbb72c8e3b4d713fe0e834d76e4f28b7847906",
+    "docs/BRIEF.md": "edcc6b3ce17cec724738d3df3dfe15003b94f45d597cd3a83edbd612412ff4ed",
+    "docs/PHASE.md": "5e3691ec0e7eee8c9add6167359e8d38e2447185cdf1850ba689bd46ef59dc96",
+    "docs/NEXT-PHASE.md": "b5ec3428f47a2f5bc34db739250be32a965ad3614041054adb9a775448659039",
+    "handoff.md": "e9282ba11bd659a3cfd6527d4fea20207d9ad00c9d60dd4bc011103184ba0a62"
+  },
+  "evidenceHashes": {
+    "p14-besi-tax-duration.json": "4a22e334da68cd6dadb978d0146d9665008a89b9daf27ac991550d7c9e426733",
+    "p14-besi-tax-duration-source-check.json": "3da7369c5ed7932864fa47fad3c91487da55d24d12a416dc39ee1f8ccfd159c4",
+    "p14-besi-tax-duration-http.json": "7087f5a083365aa3b2665202b03d817b48935f2495a0eaf7bb3b3948450e0832",
+    "p14-besi-tax-duration-layout.json": "58b0224648fb403cae8c8294014592469d58fcea757a321ff0ae6b5389321b8c",
+    "p14-besi-tax-duration-search.json": "680f6abb70d4ae993ecbd9c21142e7ff3e853ee2b006d471fa1c99d69a0af762"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "completionAudit": {
+    "1_disclosures": {
+      "evidence": "reviews/2026-10-18-disclosure-checkpoints.md and p14-besi-tax-duration-source-check.json",
+      "status": "Prior official nodes retained; specific high-value tax-duration and Swiss asset reconciliation gaps closed. Future actual reporting tasks retained."
+    },
+    "2_cards": {
+      "evidence": "signals/_focus-cards.md",
+      "status": "Nine concise six-field cards verified; original valid observation dates and core gaps retained."
+    },
+    "3_cashValuation": {
+      "evidence": "p14-besi-tax-duration.json and signals/_valuation-readiness.md",
+      "status": "Five original BESI paths have source-grounded tax-duration analysis and unit cash-tax exposure.22-company classification retained. Priority normalization/investment judgment and necessary current-capital facts still incomplete; no final normalized cash/equity value claimed."
+    },
+    "4_status": {
+      "evidence": "p14-besi-tax-duration-http.json",
+      "status": "Four shared main routes, weekly source, watchlist summary and company/readiness/brief updated; concise three-change list retained."
+    }
+  },
+  "scopeGuard": "P13 full-core0/9 and complete-company0/22 are historical quality indicators, not the sole completion requirement for this four-item objective. Task3 remains open because priority normalized cash and capital pairing still lack justified inputs, not merely because those counts are zero.",
+  "previousGoalTurn": "Progress:22-company acceptance classification corrected and shared status compressed with verified publication.",
+  "thisGoalTurn": "Progress:new official-source tax-duration and Swiss asset reconciliation facts, consistent fixed-investment tax exposure, research decision and live publication.",
+  "nextAction": "Use existing BESI cross-period earnings/R&D/cash originals to test a normalized operating starting point and reinvestment budget; keep recurring location tax differences separate from finite assets; no repeat visits to now-closed duration/balance facts.",
+  "remaining": {
+    "normalizedOperatingCashTax": null,
+    "normalizedOperatingBaseNotSelected": true,
+    "necessaryCurrentCapitalFactsIncomplete": true,
+    "coreProductEvidenceRetainedAsSeparateGap": true
+  },
+  "browserSession": "p14-besi-tax-duration closed with terminal exit0",
+  "goalComplete": false
+}

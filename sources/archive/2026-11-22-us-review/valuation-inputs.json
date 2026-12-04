@@ -1,0 +1,450 @@
+{
+  "asOf": "2026-11-22",
+  "units": "USD billion，股数billion；原始桥另列币种和million单位",
+  "method": "10年股东现金DCF；增长为每股经济现金等价增长，SBC按经济成本扣除，不再重复扣同项稀释；无概率权重、不加超额现金、不再减债务，假设正常再融资且利息已在现金中。非当前EV/FCFF或历史P14模型。",
+  "companies": [
+    {
+      "ticker": "TEL",
+      "price": 199.97,
+      "priceDate": "2026-11-20",
+      "shareBillions": 0.287500549,
+      "shareBasis": "2026-09-25已发行296,288,773减库存8,788,224；11月20日估算，期后变动未知",
+      "equityBillions": 57.49148478353,
+      "source": "https://investors.te.com/news-releases/press-release-details/2026/TE-Connectivity-delivers-12-sales-increase-and-over-20-EPS-growth-in-fiscal-fourth-quarter/default.aspx",
+      "bridge": {
+        "period": "FY2026，2026-09-25",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 4525,
+        "capex": 1122,
+        "sbc": 168,
+        "ownerProxy": 3235,
+        "normalization": "全年OCF减全部资本开支、SBC为32.35亿美元；基准32亿美元略作折减，不加回营运资金。未来9%增长为研究假设，低于本年12%有机增长，仍需跨周期验证；不假设并购增长免费。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 2.5,
+          "growth": 0.03,
+          "discount": 0.11,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 3.2,
+          "growth": 0.09,
+          "discount": 0.1,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 3.6,
+          "growth": 0.12,
+          "discount": 0.095,
+          "terminal": 0.03
+        }
+      }
+    },
+    {
+      "ticker": "LRCX",
+      "price": 183.27,
+      "priceDate": "2026-11-20",
+      "shareBillions": 1.249171,
+      "shareBasis": "2026-10-20发行在外股数，SEC 10-Q；期后变动未知",
+      "equityBillions": 228.93556917,
+      "source": "https://www.sec.gov/Archives/edgar/data/707549/000070754926000054/lrcx-20260927.htm",
+      "bridge": {
+        "period": "FY27Q1，2026-09-27",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 3497.652,
+        "capexAndIntangibles": 257.697,
+        "sbc": 114.696,
+        "workingCapitalInflow": 535.413,
+        "ownerProxyExWorkingCapital": 2589.846,
+        "normalization": "本季OCF减资本/无形投入、SBC及营运资金流入后25.90亿美元，机械年化103.59亿美元不是预测；基准95亿美元打折，仍高于滞后TTM，故明确为未来运行水平假设。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 6.5,
+          "growth": 0.03,
+          "discount": 0.12,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 9.5,
+          "growth": 0.12,
+          "discount": 0.105,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 11,
+          "growth": 0.16,
+          "discount": 0.1,
+          "terminal": 0.03
+        }
+      }
+    },
+    {
+      "ticker": "EME",
+      "price": 603.32,
+      "priceDate": "2026-11-20",
+      "shareBillions": 0.044245706,
+      "shareBasis": "2026Q3加权稀释股数代理，非期末精确股数；较聚合市值略保守",
+      "equityBillions": 26.694319343920004,
+      "source": "https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf",
+      "bridge": {
+        "period": "2026年九个月",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 1086.631,
+        "capex": 97.014,
+        "sbc": 19.695,
+        "acquisitions": 797.375,
+        "ownerProxy": 969.922,
+        "normalization": "九个月严格代理9.699亿美元；按4/3只作尺度参考12.93亿美元。基准14.5亿美元假设回款及有机规模继续改善，不返还全部营运资金；增长依靠有机业务，收购7.974亿美元另列资本配置成本。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 1,
+          "growth": 0.02,
+          "discount": 0.12,
+          "terminal": 0.015
+        },
+        "基准": {
+          "cash": 1.45,
+          "growth": 0.08,
+          "discount": 0.1,
+          "terminal": 0.02
+        },
+        "积极": {
+          "cash": 1.8,
+          "growth": 0.12,
+          "discount": 0.1,
+          "terminal": 0.025
+        }
+      }
+    },
+    {
+      "ticker": "CMI",
+      "price": 403.61,
+      "priceDate": "2026-11-20",
+      "shareBillions": 0.137,
+      "shareBasis": "2026-09-30发行222.5百万减库存85.5百万，报表取整",
+      "equityBillions": 55.29457000000001,
+      "source": "https://investor.cummins.com/news/detail/705/cummins-reports-strong-third-quarter-2026-results",
+      "bridge": {
+        "period": "2026年九个月",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 3213,
+        "capex": 741,
+        "fcfBeforeSbc": 2472,
+        "normalization": "九个月OCF减全部资本支出24.72亿美元，年化参考32.96亿美元；基准32亿美元，含对报酬/非控股现金的概括性预留，非精确归母FCFE。未把Q3税项收益外推。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 2.3,
+          "growth": 0.01,
+          "discount": 0.12,
+          "terminal": 0.015
+        },
+        "基准": {
+          "cash": 3.2,
+          "growth": 0.06,
+          "discount": 0.105,
+          "terminal": 0.02
+        },
+        "积极": {
+          "cash": 3.8,
+          "growth": 0.09,
+          "discount": 0.1,
+          "terminal": 0.025
+        }
+      }
+    },
+    {
+      "ticker": "NVT",
+      "price": 101.84,
+      "priceDate": "2026-11-20",
+      "shareBillions": 0.16162608012568735,
+      "shareBasis": "聚合商同日权益市值除收盘价的隐含股数，仅筛查估算；未核期后稀释",
+      "equityBillions": 16.46,
+      "source": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026068391/q32026nvtpressrelease.htm",
+      "bridge": {
+        "period": "2026年九个月，另含10-01并购后调整",
+        "currency": "USD",
+        "unit": "million",
+        "continuingOcf": 581.9,
+        "capex": 94.6,
+        "sbc": 30.9,
+        "ownerProxy": 456.4,
+        "postQuarterAcquisition": 1750,
+        "additionalDebt": 850,
+        "maxEarnout": 550,
+        "normalization": "持续业务OCF减全部资本支出及SBC为4.564亿美元；年化参考6.085亿美元。基准7亿美元是新增业务贡献扣新增利息后的假设，并购后资本表尚须后续报表确认，不加回9月现金；或有对价不视为零风险。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 0.45,
+          "growth": 0.02,
+          "discount": 0.125,
+          "terminal": 0.015
+        },
+        "基准": {
+          "cash": 0.7,
+          "growth": 0.1,
+          "discount": 0.11,
+          "terminal": 0.02
+        },
+        "积极": {
+          "cash": 1,
+          "growth": 0.15,
+          "discount": 0.1,
+          "terminal": 0.025
+        }
+      }
+    },
+    {
+      "ticker": "TSM",
+      "price": 318.71,
+      "priceDate": "2026-11-20",
+      "shareBillions": 5.186473,
+      "shareBasis": "2026-09-30普通股25,932,365千股；1ADS=5股；期后变动未知",
+      "equityBillions": 1652.98080983,
+      "source": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_E.pdf",
+      "bridge": {
+        "period": "2026年九个月",
+        "currency": "TWD",
+        "unit": "million",
+        "ocf": 2402116.725,
+        "capex": 1289970.777,
+        "intangibles": 9133.746,
+        "rouAssetCash": 9441.034,
+        "leasePrincipal": 3435.744,
+        "interestPaid": 14703.82,
+        "sbc": 340.324,
+        "governmentGrantsExcluded": 167586.589,
+        "fxAssumptionTwdPerUsd": 32,
+        "normalization": "从OCF扣PPE、无形、现金购使用权、租赁本金、列融资的利息及SBC；不把设备补助和客户款当永久现金。32为模型换算假设，不是假称同日汇率。基准550亿美元高于九个月代理年化，要求扩产兑现；ADR五股换算后的权益价值替代聚合市值。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 38,
+          "growth": 0.04,
+          "discount": 0.13,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 55,
+          "growth": 0.12,
+          "discount": 0.11,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 70,
+          "growth": 0.16,
+          "discount": 0.105,
+          "terminal": 0.03
+        }
+      }
+    },
+    {
+      "ticker": "AMAT",
+      "price": 302.63,
+      "priceDate": "2026-11-20",
+      "shareBillions": 0.798,
+      "shareBasis": "FY26Q4加权稀释798百万股代理，非期末精确股数",
+      "equityBillions": 241.49874,
+      "source": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
+      "bridge": {
+        "period": "FY2026，2026-10-25",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 8868,
+        "capex": 2672,
+        "sbc": 719,
+        "ownerProxy": 5477,
+        "normalization": "全年严格代理54.77亿美元；基准70亿美元只假设部分增长/营运资金投入恢复效率，不全部加回19.36亿美元营运资金流出。Q4现金不能直接乘四。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 5,
+          "growth": 0.03,
+          "discount": 0.12,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 7,
+          "growth": 0.1,
+          "discount": 0.105,
+          "terminal": 0.025
+        },
+        "积极": {
+          "cash": 9,
+          "growth": 0.14,
+          "discount": 0.1,
+          "terminal": 0.03
+        }
+      }
+    },
+    {
+      "ticker": "CDNS",
+      "price": 281.58,
+      "priceDate": "2026-11-20",
+      "shareBillions": 0.27438028269053205,
+      "shareBasis": "聚合商同日权益市值除收盘价的隐含股数，仅筛查估算；未核期后稀释",
+      "equityBillions": 77.26,
+      "source": "https://investor.cadence.com/news/news-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "bridge": {
+        "period": "2026年九个月",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 1414.436,
+        "capex": 163.254,
+        "intangibles": 6.975,
+        "sbc": 429.836,
+        "acquisitions": 2143.429,
+        "ownerProxy": 814.371,
+        "normalization": "九个月OCF扣PPE、无形投入及SBC后8.144亿美元，年化参考10.858亿美元；基准17亿美元已假设回款/库存改善与增长。并购21.434亿美元未计作经常性FCF，但需另审核未来增长是否依赖继续收购。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 1.1,
+          "growth": 0.06,
+          "discount": 0.11,
+          "terminal": 0.02
+        },
+        "基准": {
+          "cash": 1.7,
+          "growth": 0.13,
+          "discount": 0.1,
+          "terminal": 0.03
+        },
+        "积极": {
+          "cash": 2.1,
+          "growth": 0.17,
+          "discount": 0.095,
+          "terminal": 0.03
+        }
+      }
+    },
+    {
+      "ticker": "MU",
+      "price": 594.51,
+      "priceDate": "2026-11-20",
+      "shareBillions": 1.1314191519066121,
+      "shareBasis": "聚合商同日权益市值除收盘价的隐含股数，仅筛查估算；未核期后稀释",
+      "equityBillions": 672.64,
+      "source": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
+      "bridge": {
+        "period": "FY2026，2026-09-03",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 89675,
+        "capex": 30712,
+        "sbc": 1333,
+        "ownerProxy": 57630,
+        "governmentGrantsExcluded": 3316,
+        "financingCustomerDepositsExcluded": 12747,
+        "normalization": "全年OCF减毛资本支出及SBC为576.30亿美元，不加政府补助或融资类客户存款。基准400亿美元对峰值利润作折减，下降情景200亿美元且前十年下降2%；三情景不是周期概率。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 20,
+          "growth": -0.02,
+          "discount": 0.14,
+          "terminal": 0
+        },
+        "基准": {
+          "cash": 40,
+          "growth": 0.03,
+          "discount": 0.12,
+          "terminal": 0.015
+        },
+        "积极": {
+          "cash": 60,
+          "growth": 0.08,
+          "discount": 0.11,
+          "terminal": 0.02
+        }
+      }
+    },
+    {
+      "ticker": "QCOM",
+      "price": 149.94,
+      "priceDate": "2026-11-20",
+      "shareBillions": 1.0700280112044818,
+      "shareBasis": "聚合商同日权益市值除收盘价的隐含股数，仅筛查估算；未核期后稀释",
+      "equityBillions": 160.44,
+      "source": "https://s204.q4cdn.com/645488518/files/content_files/FY2026-4th-Quarter-Earnings-Release.pdf",
+      "bridge": {
+        "period": "FY2026，2026-09-27",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 11145,
+        "capex": 2494,
+        "sbc": 3452,
+        "ownerProxy": 5199,
+        "normalization": "全年OCF扣资本支出和SBC为51.99亿美元；基准60亿美元假设部分税款/营运资金时点恢复，不把全部税差加回，不将授权与手机现金全部称作Alphawave租金。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 4,
+          "growth": 0,
+          "discount": 0.12,
+          "terminal": 0.015
+        },
+        "基准": {
+          "cash": 6,
+          "growth": 0.03,
+          "discount": 0.105,
+          "terminal": 0.02
+        },
+        "积极": {
+          "cash": 8,
+          "growth": 0.08,
+          "discount": 0.1,
+          "terminal": 0.025
+        }
+      }
+    },
+    {
+      "ticker": "IESC",
+      "price": 156.06,
+      "priceDate": "2026-11-20",
+      "shareBillions": 0.04241958221196976,
+      "shareBasis": "聚合商同日权益市值除收盘价的隐含股数，仅筛查估算；未核期后稀释",
+      "equityBillions": 6.620000000000001,
+      "source": "https://iesholdingsinc.gcs-web.com/news-releases/news-release-details/ies-holdings-reports-fiscal-2026-fourth-quarter-and-full-year",
+      "bridge": {
+        "period": "FY2026，2026-09-30；另含10-05借款",
+        "currency": "USD",
+        "unit": "million",
+        "ocf": 364.5,
+        "capex": 163.1,
+        "sbc": 15,
+        "ownerProxy": 186.4,
+        "postQuarterBorrowing": 525,
+        "normalization": "全年严格代理1.864亿美元；基准3.5亿美元已假设应收回收与扩产效率改善，不能把该水平称实绩。10月并购新增借款5.25亿美元，9月低债务不能延用为当前净现金结论。"
+      },
+      "scenarios": {
+        "保守": {
+          "cash": 0.2,
+          "growth": 0,
+          "discount": 0.14,
+          "terminal": 0
+        },
+        "基准": {
+          "cash": 0.35,
+          "growth": 0.08,
+          "discount": 0.12,
+          "terminal": 0.02
+        },
+        "积极": {
+          "cash": 0.5,
+          "growth": 0.12,
+          "discount": 0.11,
+          "terminal": 0.025
+        }
+      }
+    }
+  ]
+}

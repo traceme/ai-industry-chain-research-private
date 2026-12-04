@@ -1,0 +1,125 @@
+{
+  "asOf": "2026-10-15",
+  "note": "六项人工内容核对；不是完整周扫描验收。所查无新值与未取得分别记录。",
+  "updates": {
+    "C11-1": {
+      "reading": "【事实／实绩·一手】最新月表仍为2026年9月：5118.57亿新台币、同比+54.6%，十月栏空白；【计算】7–9月14942.43亿，对比2025同期9899.18亿，同比+50.95%。截至7/8/9月滚动三个月同比为46.27%/54.45%/50.95%，只见一次减速，不满足连续两次减速条件；集团收入不代表先进节点出货。（来源：https://investor.tsmc.com/english/monthly-revenue/2026、https://investor.tsmc.com/english/monthly-revenue/2025；最新月报发布2026-10-08，核验2026-10-15；两表同一发行人）",
+      "date": "数据期2026-09；月报发布2026-10-08；复核2026-10-15",
+      "status": "有读数",
+      "review": "已核原月表；无新月份，补齐三期滚动同比"
+    },
+    "D05-1": {
+      "reading": "【事实／实绩·一手】最新月表仍为2026年9月：5118.57亿新台币、同比+54.6%，十月栏空白；【计算】7–9月14942.43亿，对比2025同期9899.18亿，同比+50.95%。截至7/8/9月滚动三个月同比为46.27%/54.45%/50.95%，只见一次减速，不满足连续两次减速条件；集团收入不代表先进节点出货。（来源：https://investor.tsmc.com/english/monthly-revenue/2026、https://investor.tsmc.com/english/monthly-revenue/2025；最新月报发布2026-10-08，核验2026-10-15；两表同一发行人）",
+      "date": "数据期2026-09；月报发布2026-10-08；复核2026-10-15",
+      "status": "有读数",
+      "review": "已补2025比较期并复算；同源C11-1，不重复计独立证据"
+    },
+    "C49-2": {
+      "reading": "【事实／实绩·官方转载BLS】本次FRED仍显示2026-08=475.065、07=474.831、06=456.602，未季调，1981-06=100；最近更新2026-09-10，下一发布日列2026-10-15，本次尚未显示9月值。【边界】保留旧数据期，不能记为十月价格；铜钢合同调价条款仍未取。（来源：https://fred.stlouisfed.org/series/PCU335311335311，访问2026-10-15）",
+      "date": "数据期2026-08；发布2026-09-10；复核2026-10-15",
+      "status": "部分读数",
+      "review": "已核原序列；本次响应无新值，发布日后需再查"
+    },
+    "C49-8": {
+      "reading": "【事实／实绩·一手】HPS 2026Q2销售3.24802亿加元、同比+44.7%；积压同比+96.9%、环比−6.9%，出货超过新订单。积压期限：标准/配置品通常6–8周、定制电力产品约6个月、大项目可超一年，加权约三季；采购/生产未开始的许多订单可无罚取消。毛利率31.5%，公司称涨价抵消关税成本；独立订单金额、实际出货量未披露。【推断】支持本公司供给响应反证，不能外推大型主变，也不把积压期限当统一承诺交期。（来源：https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Investor-Relations/2026-YEAR-ITEMS/Q2-2026/2026-HPS-Q2-Report_FINAL.pdf，报告2026-07-30，期末2026-06-27，核验2026-10-15）",
+      "date": "2026Q2（期末06-27）；报告07-30；首次补取2026-10-15",
+      "status": "部分读数",
+      "review": "首次补得历史正式报告；缺订单绝对额/出货量，保持部分读数"
+    },
+    "C40-1": {
+      "reading": "【事实／公告·一手】本次电子材料新闻索引最新相关公告仍为2026-08-06：MEGTRON/XPEDION铜张积层板与半固化片调价+15%，自09-01出厂货物适用；非净成交价格。【缺口】固定牌号/厚度/玻纤/铜箔/交货地的当周交期与配额仍未披露，不能由公告推定涨价已全部兑现。（来源：https://industrial.panasonic.com/jp/electronic-materials/news/2026-08-06-em-ccl；https://industrial.panasonic.com/jp/electronic-materials/news，复核2026-10-15）",
+      "date": "公告2026-08-06；生效09-01；复核2026-10-15",
+      "status": "部分读数",
+      "review": "已核公告及新闻索引；所查范围无新公告，固定规格序列缺失"
+    },
+    "C03-1": {
+      "reading": "本周未取：本次读取Fusion原文发布日期为2026-02-02，属于历史渠道观察；所报Genoa/Turin一般交期8–16周没有固定SKU/地区/渠道/数量档，不是本周Xeon 8592+、EPYC 9654/9755可比报价。历史中国Intel最长6个月、AMD8–10周仍属另一采访口径，不能拼接为连续序列。（来源：https://info.fusionww.com/blog/amd-server-cpu-availability-tightens-for-2026-planning?hs_amp=true，复核2026-10-15；渠道陈述，非AMD一手确认）",
+      "date": "本周固定篮子未取；所读文章2026-02-02；尝试2026-10-15",
+      "status": "本周未取",
+      "review": "已读原文，历史且规格不匹配；本轮指标仍缺失"
+    }
+  },
+  "tsmcRolling": [
+    {
+      "end": "2026-07",
+      "months2026": [
+        416975,
+        442680,
+        467580
+      ],
+      "months2025": [
+        320516,
+        263709,
+        323166
+      ],
+      "sum2026": 1327235,
+      "sum2025": 907391,
+      "yoyPct": 46.26935907453347
+    },
+    {
+      "end": "2026-08",
+      "months2026": [
+        442680,
+        467580,
+        514806
+      ],
+      "months2025": [
+        263709,
+        323166,
+        335772
+      ],
+      "sum2026": 1425066,
+      "sum2025": 922647,
+      "yoyPct": 54.45408699101606
+    },
+    {
+      "end": "2026-09",
+      "months2026": [
+        467580,
+        514806,
+        511857
+      ],
+      "months2025": [
+        323166,
+        335772,
+        330980
+      ],
+      "sum2026": 1494243,
+      "sum2025": 989918,
+      "yoyPct": 50.94613897312708
+    }
+  ],
+  "sources": [
+    {
+      "url": "https://investor.tsmc.com/english/monthly-revenue/2026",
+      "period": "2026-01/09",
+      "independence": "TSMC同一发行人"
+    },
+    {
+      "url": "https://investor.tsmc.com/english/monthly-revenue/2025",
+      "period": "2025年各月",
+      "independence": "TSMC同一发行人"
+    },
+    {
+      "url": "https://americas.hammondpowersolutions.com/-/media/Project/HPS/shared/Investor-Relations/2026-YEAR-ITEMS/Q2-2026/2026-HPS-Q2-Report_FINAL.pdf",
+      "publicationDate": "2026-07-30",
+      "periodEnd": "2026-06-27",
+      "localKey": "842a7a1dc6946b0e-retry"
+    },
+    {
+      "url": "https://fred.stlouisfed.org/series/PCU335311335311",
+      "lastUpdated": "2026-09-10",
+      "localKey": "e34fb70b865b2244-retry"
+    },
+    {
+      "url": "https://industrial.panasonic.com/jp/electronic-materials/news/2026-08-06-em-ccl",
+      "publicationDate": "2026-08-06",
+      "localKey": "a0fa4400cf0d3790-retry"
+    },
+    {
+      "url": "https://info.fusionww.com/blog/amd-server-cpu-availability-tightens-for-2026-planning?hs_amp=true",
+      "publicationDate": "2026-02-02",
+      "localKey": "424252e49931becc-retry"
+    }
+  ]
+}

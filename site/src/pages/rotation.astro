@@ -1,0 +1,62 @@
+---
+import Base from '../layouts/Base.astro';
+import ResearchNav from '../components/ResearchNav.astro';
+import ResearchPaths from '../components/ResearchPaths.astro';
+import SupplyRelations from '../components/SupplyRelations.astro';
+import Glossary from '../components/Glossary.astro';
+import RotationCard from '../components/RotationCard.astro';
+import LevelMatrix from '../components/LevelMatrix.astro';
+import { loadKnowledgeBase } from '../lib/load';
+import { rotationCards, levelMatrix, currentCount, reliefWindow, quarterLabel, TIMELINE_START, TIMELINE_END } from '../lib/views';
+const kb = loadKnowledgeBase();
+const cards = rotationCards(kb);
+const rows = kb.constraints.filter((c) => c.reliefQuarters).map((c) => ({ c,
+  entry: kb.entries.find((e) => e.id === c.id), window: reliefWindow(c) }));
+const groups = [...new Set(rows.map((r) => r.entry?.segment ?? (r.c.segment || '未填')))].sort();
+const quarters = Array.from({ length: TIMELINE_END - TIMELINE_START + 1 }, (_, i) => quarterLabel(TIMELINE_START + i));
+---
+<Base title="卡点轮动" active="/rotation/" wide>
+  <div class="page-heading"><p class="kicker">约束研究 / 周期位置</p><h1>卡点轮动</h1>
+    <p class="lead" data-rotation-scope>卡按周期位置分组，位置来自档案阶段与供需状态；未来时间窗是待检验的条件假设，尚未做样本外检验；不含买卖建议。</p>
+    <p class="source-note">档案标记当前紧张 <strong data-rotation-current>{currentCount(kb)}</strong> 个（共识顶 + 确认中），并非全系统关键路径计算 · 阶段档案截至 {kb.updated} · 方法实施 2026-10-22 · 各卡条目可纵向滚动 · <a href="#level-matrix">层级矩阵 ↓</a> · <a href="#relief-timeline">缓解时间轴 ↓</a></p>
+  </div>
+  <ResearchNav active="rotation" />
+  <aside class="notice" data-rotation-method aria-label="迁移检验边界"><strong>阶段分组不代表已检验的迁移顺序。</strong> 已固定<a href="/signals/2026-10-22-mh02-childress-baseline/">Childress—微软样本</a>的接受基线与交付目标窗；完整迁移因果、实际任务产出仍待取证。查看<a href="/reviews/2026-10-21-coverage-rotation-science-review/">覆盖与方法复核</a>及<a href="/signals/_migration-hypotheses/">五路径账本</a>。</aside>
+  <ResearchPaths kb={kb} mode="rotation" />
+  <SupplyRelations relations={kb.supplyRelations} />
+  <div class="research-full-heading"><p class="kicker">CYCLE POSITIONS / FROM THE DOSSIERS</p><h2>当前周期位置</h2><p class="source-note">以下五组保留每项档案的独立阶段；主线叙述不会自动改变阶段。</p></div>
+  <Glossary kb={kb} />
+  <div class="rotation-cards" aria-label="五个周期位置">{cards.map((card, index) => <RotationCard card={card} index={index} kb={kb} />)}</div>
+  <p class="source-note"><a href="/reviews/">仅为已登记候选的计数，另见候选评估</a>。候选卡右上为 C 级登记假设计数，另列账本评估条目。</p>
+  <details class="decision-section fold-section"><summary>阶段图表：层级矩阵与历史缓解窗口</summary><p><a href="/timeline/">完整阶段演化</a></p>
+  <section aria-labelledby="level-matrix"><h2 id="level-matrix">层级矩阵</h2>
+    <p class="source-note">六级约束沿章程 §3.3 排列；位置来自档案阶段与供需状态。时间窗均为研究推断，未知起点保留为不详。</p>
+    <LevelMatrix rows={levelMatrix(kb)} />
+  </section>
+  <section aria-labelledby="relief-timeline"><h2 id="relief-timeline">缓解时间轴</h2>
+    <p class="source-note" id="timeline-note">标注日所在季度 + 距缓解最小 / 最大季度数；色条包含起止季度。窗口只表示档案推算，非确定的解除日期。横向滚动查看 2026Q4—2032Q4；缺标注日保留行并显示未填，超出范围保留原始区间标签。</p>
+    <div class="table-scroll" tabindex="0" role="region" aria-label="季度缓解时间轴" aria-describedby="timeline-note">
+      <div class="relief-timeline">
+        <div class="timeline-row timeline-head"><span>卡点 / 绝对窗口</span><div class="quarter-grid">{quarters.map((q) => <span>{q}</span>)}</div><span>持久性 / 级别</span></div>
+        {groups.map((group) => <section><h3 class="timeline-group">{group}</h3>{rows.filter((r) => (r.entry?.segment ?? (r.c.segment || '未填')) === group).map(({ c, entry, window }) => <div class="timeline-row" data-constraint={c.id}>
+          <div><a href={`/c/${c.id}/`}>{c.id} {entry?.name ?? c.title}</a><small>{window?.label ?? '标注日期未填'} · {c.stage}</small><small>标注 {c.annotated ?? '未填'} · +{c.reliefQuarters?.join('—')} 季度{window?.clipped ? ' · 超出显示范围' : ''}</small></div>
+          <div class="quarter-grid timeline-track" aria-label={window ? `${c.id} ${window.label} ${c.stage}` : '标注日期未填'}>{window?.visible ? <span class="relief-bar" data-stage={c.stage} style={`grid-column:${window.column} / span ${window.span}`} title={`${window.label} · ${c.stage}`}><span class="sr-only">{window.label}</span></span> : <span class="timeline-missing">{window ? '区间在显示范围之外' : '未填'}</span>}</div>
+          <div>{c.durability == null ? '未填' : `${c.durability}/5`} · <span class="grade">{entry?.grade ?? '—'}</span></div>
+        </div>)}</section>)}
+        {!rows.length && <p class="empty-state">距缓解季度区间未填</p>}
+      </div>
+    </div>
+  </section>
+  </details>
+  <p class="rotation-boundary">外部常见的『存储 → 光模块 → CPO』三阶段说法在本页对应各卡成员的周期位置，本页不作资金位置判断</p>
+</Base>
+<style>
+  [data-rotation-method] a { display: inline-block; }
+  .rotation-cards { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 12px; align-items: stretch; }
+  /* Contain absolute screen-reader labels within the scrolling timeline. */
+  .table-scroll { position: relative; }
+  h2 { margin-top: 42px; }
+  .rotation-boundary { padding-top: 22px; border-top: 1px solid var(--rule); color: var(--muted); font-size: 14px; }
+  @media (max-width: 1000px) { .rotation-cards { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 700px) { .rotation-cards { grid-template-columns: 1fr; gap: 20px; } }
+</style>

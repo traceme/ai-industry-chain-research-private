@@ -1,0 +1,116 @@
+{
+  "date": "2026-10-16",
+  "sources": [
+    {
+      "name": "NDPSC批准令",
+      "url": "https://www.psc.nd.gov/webdocs/case/24-0332/018-010.pdf",
+      "filedDate": "2025-02-05",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch110-psc-order.pdf",
+      "sha256": "c94c859bf0a7284f4a6fbe22a4c93c8c9f83df9beed9d981068a39c0aa89eeb0",
+      "visuallyReviewedPdfPages": [
+        1,
+        2
+      ],
+      "note": "公开原件；申请人向监管提交的资料仍归申请人来源"
+    },
+    {
+      "name": "已遮盖公开修约",
+      "url": "https://www.psc.nd.gov/webdocs/case/24-0332/001-010.pdf",
+      "filedDate": "2024-09-05",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch110-psc-application.pdf",
+      "sha256": "cdc8dff8f0bc2152825d2e94022d2d97da27ef43ef8d6544d629c4e9ab3e443b",
+      "visuallyReviewedPdfPages": [
+        1,
+        7,
+        8,
+        9,
+        10
+      ],
+      "note": "公开原件；申请人向监管提交的资料仍归申请人来源"
+    },
+    {
+      "name": "官网当前列示Rate 45",
+      "url": "https://www.montana-dakota.com/wp-content/uploads/PDFs/Rates-Tariffs/NorthDakota/Electric/ND_Electric45.pdf",
+      "filedDate": "2023-06-12",
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch110-rate45-current.pdf",
+      "sha256": "32e4a5a51d664a665950634b1b97650c78fa40f503f766a68307d765f8946942",
+      "visuallyReviewedPdfPages": [
+        1,
+        2,
+        3
+      ],
+      "note": "费率生效日2023-07-01；通过当前目录链接取得，不将旧失效地址当正文"
+    },
+    {
+      "name": "当前费率目录",
+      "url": "https://www.montana-dakota.com/rates-services/rates-tariffs/",
+      "filedDate": null,
+      "accessDate": "2026-10-16",
+      "path": "/tmp/ai-chain-p13-20261015/batch110-tariff-index-reader.txt",
+      "sha256": "caf853be28e9ab88a0db71f32b7b4db0812905aaeb55d5e08cdf2dfe10774358",
+      "visuallyReviewedPdfPages": [],
+      "note": "公开原件；申请人向监管提交的资料仍归申请人来源"
+    }
+  ],
+  "visualNotes": {
+    "path": "/tmp/ai-chain-p13-20261015/batch110-public-amendment-visual-notes.json",
+    "sha256": "2a565d73479d5ebb0935b91d7a5662fdce602807651fa37a242fdb07ae9263b3"
+  },
+  "approval": {
+    "case": "PU-24-332",
+    "approvedDate": "2025-02-05",
+    "party": "APLD-ELN-02 LLC",
+    "serviceLimitBeforeMW": 225,
+    "serviceLimitAfterMW": 350,
+    "incrementMW": 125,
+    "orderStatedExpiry": "2030-08-31",
+    "separateExistingContractMW": 180,
+    "separateCase": "PU-22-371",
+    "actualLoadObservation": false,
+    "historicalRegulatorOriginalGapClosed": true,
+    "allSubsequentAmendmentsReviewed": false
+  },
+  "termConflict": {
+    "publicAmendmentFormula": "five years from the earlier of NDPSC approval of Amendment No. 2 or September 1, 2025",
+    "orderStatedExpiry": "2030-08-31",
+    "reconciled": false,
+    "doNotInferBreachOrReplaceExpiry": true
+  },
+  "tariff": {
+    "effectiveDate": "2023-07-01",
+    "listedOnCurrentOfficialIndex": true,
+    "expectedMinimumDemandKW": 10000,
+    "expectedMinimumLoadFactorPercent": 85,
+    "interruptionGeneralHoursPerYear": 200,
+    "hoursMayBeOtherwiseSpecifiedInESA": true,
+    "projectSpecificHoursObtained": false,
+    "projectFirmLoadObtained": false,
+    "agreementMustSpecify": [
+      "annual interruption hours",
+      "response minutes",
+      "firm load",
+      "deposit"
+    ],
+    "CIAC": "advance estimated construction/disconnection/removal cost; final billing adjusts for salvage, shortfall payable and excess refunded",
+    "projectCIACCashObtained": false,
+    "actualInterruptionObserved": false
+  },
+  "failedAccess": [
+    "旧NDElectric45.pdf及/ko路径返回HTML错误页；改由当前目录取得ND_Electric45.pdf",
+    "猜测的旧PSC目录路径404，未用于证明全量案卷范围"
+  ],
+  "nextAction": "核后续公开修约/批准令以调节期限；按指定计量边界核增供/限电、firm load及备用电源，配对CIAC实付/结算与项目资本；继续客户接受、租金实收和剩余工程付款",
+  "limits": [
+    "本批监管历史批准不代表2026年实际用电或三期核心",
+    "通用需求响应条款不是APLD已停电、已违约或已缴罚款",
+    "期望负载因数不当实际利用率",
+    "预付建设机制不当新增金额，不与既有资本开支重复扣除",
+    "旧版全部历史文字保留，本节补充第98批尚未取得监管原件的边界"
+  ],
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false
+}

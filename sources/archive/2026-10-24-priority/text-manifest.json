@@ -1,0 +1,376 @@
+{
+  "date": "2026-10-24",
+  "files": [
+    {
+      "step": 1,
+      "key": "iren-calendar",
+      "path": "sources/archive/2026-10-24-priority/text/step1-iren-calendar.txt",
+      "url": "https://irisenergy.gcs-web.com/news-releases/news-release-details/iren-release-q1-fy27-results-november-5-2026",
+      "backend": null,
+      "sha256": "1a730637111830d52ad0048518e6cc39bec43b6ae1e30e7f288bb81dfb543a91",
+      "bytes": 1473,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "iren-news",
+      "path": "sources/archive/2026-10-24-priority/text/step1-iren-news.txt",
+      "url": "https://iren.com/investors/news",
+      "backend": null,
+      "sha256": "0021bb50ae87d4603ae5956fe1bd0ab3b991355c405bcf53639980f5d8b670e9",
+      "bytes": 746,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "iren-10k",
+      "path": "sources/archive/2026-10-24-priority/text/step1-iren-10k.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/1878848/000187884826000052/iren-20260630.htm",
+      "backend": null,
+      "sha256": "9e4ed8cf00f2364f61044f995374ad56f599e36109cedd2b08c728ba0c8126ce",
+      "bytes": 822241,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "cdns-calendar",
+      "path": "sources/archive/2026-10-24-priority/text/step1-cdns-calendar.txt",
+      "url": "https://investor.cadence.com/news/news-details/2026/Cadence-Announces-Third-Quarter-2026-Financial-Results-Webcast/default.aspx",
+      "backend": null,
+      "sha256": "98f27183d2f67c580ede449d4c8d9c4a775bcdafc620db081f6721f5fa8b9cbf",
+      "bytes": 16863,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "guc-calendar",
+      "path": "sources/archive/2026-10-24-priority/text/step1-guc-calendar.txt",
+      "url": "https://www.guc-asic.com/en/investor/financial?financial-tab=option7",
+      "backend": null,
+      "sha256": "fe13e739df164984eb33e0236bd03cb23add56f17e2a80eef7ef9dea3828c7ea",
+      "bytes": 26441,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "lasertec-calendar",
+      "path": "sources/archive/2026-10-24-priority/text/step1-lasertec-calendar.txt",
+      "url": "https://www.lasertec.co.jp/en/ir/calendar.html",
+      "backend": null,
+      "sha256": "d855379047f6d3d67131df50c3563a98381a9d347a2246d0ecde8e02016593bb",
+      "bytes": 7115,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "axt-search",
+      "path": "sources/archive/2026-10-24-priority/text/step1-axt-search.txt",
+      "url": null,
+      "backend": "agent-reach/Exa",
+      "sha256": "0b8314c0f9e47990ede183a20860400051661dcfcdcf92a737819cea7951884f",
+      "bytes": 3597,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "aixtron-search",
+      "path": "sources/archive/2026-10-24-priority/text/step1-aixtron-search.txt",
+      "url": null,
+      "backend": "agent-reach/Exa",
+      "sha256": "02911e840d1bff7c633377c23398b94b860fd525565497d439c8477fb4393d43",
+      "bytes": 6631,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "msft-childress-search",
+      "path": "sources/archive/2026-10-24-priority/text/step1-msft-childress-search.txt",
+      "url": null,
+      "backend": "agent-reach/Exa",
+      "sha256": "322297841dc8042e66e3f80780321fcea01441d70f99e5213accbb05ab7a4f63",
+      "bytes": 4955,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "aixtron-preliminary-search",
+      "path": "sources/archive/2026-10-24-priority/text/step1-aixtron-preliminary-search.txt",
+      "url": null,
+      "backend": "agent-reach/Exa",
+      "sha256": "0a2a93a29827bfb03f015fd8d75bd88361c828cd11305a1cade0b5372f4a6120",
+      "bytes": 6579,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 1,
+      "key": "calendars-exa",
+      "path": "sources/archive/2026-10-24-priority/text/step1-calendars-exa.txt",
+      "url": null,
+      "backend": "agent-reach/Exa",
+      "sha256": "64cf4cb2507ef852fc85e91cac56f725375b0ce7bf1ef765eeb32518f14c3fdf",
+      "bytes": 27259,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 2,
+      "key": "amat-provision-news",
+      "path": "sources/archive/2026-10-24-priority/text/step2-amat-provision-news.txt",
+      "url": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-unveils-next-gen-chipmaking-products",
+      "backend": null,
+      "sha256": "1e62dbdfdda01fdb551e5cef037dd8897efc05c2c69190d9369938737b751709",
+      "bytes": 13113,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 2,
+      "key": "amat-provision-product",
+      "path": "sources/archive/2026-10-24-priority/text/step2-amat-provision-product.txt",
+      "url": "https://www.appliedmaterials.com/us/en/product-library/provision-10-ebeam-metrology.html",
+      "backend": null,
+      "sha256": "1aa704644182b06af9dbd08f7d9a1a9af95b1fad38dbf1fb42e30f4951ae69ef",
+      "bytes": 2805,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 2,
+      "key": "yieldstar-product",
+      "path": "sources/archive/2026-10-24-priority/text/step2-yieldstar-product.txt",
+      "url": "https://www.asml.com/en/products/metrology-and-inspection-systems/yieldstar-1390",
+      "backend": null,
+      "sha256": "76ca4f85fb6ca38028ae00247d0dd4289e68ce74ce40bee2673ef73ac2aa9671",
+      "bytes": 16090,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 2,
+      "key": "entg-2017",
+      "path": "sources/archive/2026-10-24-priority/text/step2-entg-2017.txt",
+      "url": "https://www.entegris.com/en/home/about-us/news/entegris-announces-single-ultraclean-filtration-solution-for-fine-chemical-and-semiconductor-manufacturing.html",
+      "backend": null,
+      "sha256": "94c4ed73f483c56c0354e64b5388c4d7d0354929030aa4611b9e0022e31daa41",
+      "bytes": 379,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 2,
+      "key": "entg-sku",
+      "path": "sources/archive/2026-10-24-priority/text/step2-entg-sku.txt",
+      "url": "https://www.entegris.com/shop/en/USD/products/liquid-filtration-and-purification/liquid-filters/Torrento-X-Filter/p/TorrentoXFilter?variant=TRSM04E00P6M31SP",
+      "backend": null,
+      "sha256": "d669eaade57c13bb5d081b8ff95c30bcf76d9613b0c004c84f921626a0cd5244",
+      "bytes": 362,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 2,
+      "key": "pall-spm",
+      "path": "sources/archive/2026-10-24-priority/text/step2-pall-spm.txt",
+      "url": "https://shop.pall.com/us/en/microelectronics/semiconductor/chemicals/zidgri78maz",
+      "backend": null,
+      "sha256": "19adb5af0fc0088d1f2a5699e81adc10c656fbb0f380cde05a6b42a3e9f44d0f",
+      "bytes": 7326,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 3,
+      "key": "ercot-289",
+      "path": "sources/archive/2026-10-24-priority/text/step3-ercot-289.txt",
+      "url": "https://www.ercot.com/mktrules/issues/NOGRR289",
+      "backend": null,
+      "sha256": "6263dbb0be2abf923513235cce72b065a66c56e9e4a7a9c9bd4e1f661974accc",
+      "bytes": 23029,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 3,
+      "key": "ercot-pdcwg",
+      "path": "sources/archive/2026-10-24-priority/text/step3-ercot-pdcwg.txt",
+      "url": "https://www.ercot.com/committees/ros/pdcwg",
+      "backend": null,
+      "sha256": "69b531bf910696f9f353a01825a811e4ac34d5050f218e720739e384cd8a2012",
+      "bytes": 24350,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 3,
+      "key": "ercot-llwg-oct",
+      "path": "sources/archive/2026-10-24-priority/text/step3-ercot-llwg-oct.txt",
+      "url": "https://www.ercot.com/calendar/10152026-LLWG-Meeting",
+      "backend": null,
+      "sha256": "2f772e88da6256c42c67c0cbdb5933d9582ec5e85c5e9b773a1431edaf68ed4c",
+      "bytes": 22384,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 3,
+      "key": "ercot-ros-nov",
+      "path": "sources/archive/2026-10-24-priority/text/step3-ercot-ros-nov.txt",
+      "url": "https://www.ercot.com/calendar/11052026-ROS-Meeting",
+      "backend": null,
+      "sha256": "003a6e19575474a3fd798aa947ad70cd59af0ec13a41ae7111eeb68c846f3046",
+      "bytes": 21229,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 3,
+      "key": "nerc-voltage",
+      "path": "sources/archive/2026-10-24-priority/text/step3-nerc-voltage.txt",
+      "url": "https://www.nerc.com/newsroom/reliability-insights--large-computational-load-risks-due-to-voltage-sensitivity",
+      "backend": null,
+      "sha256": "31c01d7dcb7f89c0b2d945d7cc8c921ad4dd6ee26e1da9112a7c1e7fdb1d1791",
+      "bytes": 23149,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "tower-japan",
+      "path": "sources/archive/2026-10-24-priority/text/step4-tower-japan.txt",
+      "url": "https://towersemi.com/2026/07/14/07142026/",
+      "backend": null,
+      "sha256": "eb0c59822c13fae6b972615e133598dbc0c070a27a3bb8ff379e0a621be5884d",
+      "bytes": 11513,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "xfab-erfurt",
+      "path": "sources/archive/2026-10-24-priority/text/step4-xfab-erfurt.txt",
+      "url": "https://www.xfab.com/news/details/article/grant-notification-presented-x-fab-develops-erfurt-site-into-a-center-for-microsystems-technology",
+      "backend": null,
+      "sha256": "14d5ef58a4556f21d5e3cf3387b30b8423e1be546c5fb14edb90399b34388c8e",
+      "bytes": 9355,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "gf-amf",
+      "path": "sources/archive/2026-10-24-priority/text/step4-gf-amf.txt",
+      "url": "https://gf.com/gf-press-release/globalfoundries-acquires-advanced-micro-foundry-accelerating-silicon-photonics-global-leadership-and-expanding-ai-infrastructure-portfolio/",
+      "backend": null,
+      "sha256": "b44f46aff9e422b8b252c21ed3c303405ab4752dafea78e5e4d049dd87594dc6",
+      "bytes": 7138,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "nvidia-usfp",
+      "path": "sources/archive/2026-10-24-priority/text/step4-nvidia-usfp.txt",
+      "url": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-and-Cisco-Introduce-New-Pluggable-Optics-Form-Factor-to-Scale-AI-Factories/default.aspx",
+      "backend": null,
+      "sha256": "9d1aefe7213615c3c54c98dd09a17117f64a1bbe1a590bfe3d233cd0977ee943",
+      "bytes": 12840,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "aph-mgx",
+      "path": "sources/archive/2026-10-24-priority/text/step4-aph-mgx.txt",
+      "url": "https://www.amphenol-cs.com/connect/connecting-the-ai-factory-amphenol-and-nvidia-mgx.html",
+      "backend": null,
+      "sha256": "b3b22ae5910e8ac2b0ca81152989a3135a0d60a056940ac3acb49b0b7d1cfdae",
+      "bytes": 179,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "aph-q2",
+      "path": "sources/archive/2026-10-24-priority/text/step4-aph-q2.txt",
+      "url": "https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Second-Quarter-2026-Results/default.aspx",
+      "backend": null,
+      "sha256": "be023c975eda83cc37e149a6d4e987a328f52bc15d5336b456a6274cd6273750",
+      "bytes": 46094,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "aph-split",
+      "path": "sources/archive/2026-10-24-priority/text/step4-aph-split.txt",
+      "url": "https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Announces-Two-for-One-Stock-Split-and-Third-Quarter-2026-Dividend/default.aspx",
+      "backend": null,
+      "sha256": "b4a499b4cabe19f7903ee678474f958839eb5c55dc5a260aa1e47ea0bfe3faaa",
+      "bytes": 2365,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "tsem-ratio",
+      "path": "sources/archive/2026-10-24-priority/text/step4-tsem-ratio.txt",
+      "url": "https://wallstreetnumbers.com/stocks/tsem/pe-ratio",
+      "backend": null,
+      "sha256": "62d3a861693a4d8336ad6f00aad0694bdc35e9beb0b2ab1a8cb8c636d758fbcf",
+      "bytes": 7211,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "gfs-ratio",
+      "path": "sources/archive/2026-10-24-priority/text/step4-gfs-ratio.txt",
+      "url": "https://wallstreetnumbers.com/stocks/gfs/pe-ratio",
+      "backend": null,
+      "sha256": "5ba618d42b96397f5f0b386100d1f6c17dad8a0ec96af1070cbe01fe210393ba",
+      "bytes": 6663,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "lc-july",
+      "path": "sources/archive/2026-10-24-priority/text/step4-lc-july.txt",
+      "url": "https://lightcounting.com/newsletter/en/july-2026-cloud-data-center-optics-385",
+      "backend": null,
+      "sha256": "5a2ca50c97c75762a3847e84850ad9e15a88f2168ac50c32dbbe1263d094bd37",
+      "bytes": 4552,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "lc-august",
+      "path": "sources/archive/2026-10-24-priority/text/step4-lc-august.txt",
+      "url": "https://www.lightcounting.com/research-note/august-2026-more-suppliers-switch-to-the-fast-lane-as-ai-boom-continues-452",
+      "backend": null,
+      "sha256": "61b3ab2428fa4465656bda6eca72b6e8f9d69febeb0d9fc1ab443825e99a120b",
+      "bytes": 6051,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "lc-may",
+      "path": "sources/archive/2026-10-24-priority/text/step4-lc-may.txt",
+      "url": "https://www.lightcounting.com/newsletter/en/may-2026-optical-vendor-landscape-376",
+      "backend": null,
+      "sha256": "4dfdd8c396667031befc836a309ed51d7faeb272e871ebce41686991cfa44854",
+      "bytes": 6217,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "tower-q2",
+      "path": "sources/archive/2026-10-24-priority/text/step4-tower-q2.txt",
+      "url": "https://www.sec.gov/Archives/edgar/data/928876/000117891326003776/exhibit_99-1.htm",
+      "backend": null,
+      "sha256": "e5bc5c70d03ba309be1812d63d03818590cd5e3f3a42e194e00a5bc6ce056c09",
+      "bytes": 21431,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "gf-q2",
+      "path": "sources/archive/2026-10-24-priority/text/step4-gf-q2.txt",
+      "url": "https://investors.gf.com/news-releases/news-release-details/globalfoundries-reports-second-quarter-2026-financial-results",
+      "backend": null,
+      "sha256": "66bba90f563e40fa3a0e0267a4a9ee5bda41f98852472b75160edb6cc6ee86e4",
+      "bytes": 28719,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    },
+    {
+      "step": 4,
+      "key": "tower-japan-ir",
+      "path": "sources/archive/2026-10-24-priority/text/step4-tower-japan-ir.txt",
+      "url": "https://ir.towersemi.com/news-releases/news-release-details/tower-semiconductor-meti-support-announces-strategic-capacity",
+      "backend": null,
+      "sha256": "91f81e0925f2e48860f6817e1681e36d4079114f4a9e3d98d1af4e305550af1f",
+      "bytes": 20084,
+      "access": "cached response; see evidence record for usable-body and access limits"
+    }
+  ],
+  "missingCaches": []
+}

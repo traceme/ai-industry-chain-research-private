@@ -1,0 +1,58 @@
+{
+  "date": "2026-10-18",
+  "previousGoalTurnClassification": "no progress toward goal: requested project review and tests, no research-state change",
+  "thisGoalTurnClassification": "progress: three consolidated profit bases, capital claims and 18 forward reinvestment paths written and published",
+  "goalComplete": false,
+  "goalStatus": "active",
+  "publicationPending": false,
+  "tests": {
+    "modelChecks": 21,
+    "sharedFinancialTests": 7,
+    "siteUnitTests": 134,
+    "pageTests": 47,
+    "builtPages": 176,
+    "httpRoutes": 10,
+    "numericCellsMatched": 72,
+    "layoutCombinations": 4,
+    "screenshotsInspected": 4,
+    "searchNavigation": true
+  },
+  "remaining": [
+    "Evidence-supported normalised earnings, operating tax and reinvestment budgets for five priority companies",
+    "Same-date full capital bridges and current market comparison",
+    "Extend appropriate valuation/cash methods to remaining 17 companies; project companies require funding schedules, not automatic positive-EBIT models",
+    "Actual future disclosures and product-level evidence remain pending"
+  ],
+  "changedFileHashes": {
+    "tasks/p14_priority_conditional_dcf.py": "43910746cc135bd904383c40f0ae8c84842c5f2d2292c3cd11a176a4030c4106",
+    "tasks/results/p14-priority-conditional-dcf.json": "b5bc15ea9366169156e9ce246e36d130d6e780812cc79b45025f38d3750f1b93",
+    "reviews/2026-10-18-priority-reinvestment-valuation.md": "9df9a41c18b3a3baa905fd688d2e0370da252d30461b100e5110b256664f7788",
+    "companies/6146-T.md": "5853cc0beb987605586d416479de40e1ba2a38d44a4bc4739d427705a8ff40f8",
+    "companies/3443-TW.md": "a8bfa8b12541bbfcb81900383e2435ebdae3871e78fef7b87f697f819eddd2cb",
+    "companies/6920-T.md": "caa6b8c0c3afbe0000d2eb58984bc6c0ed0c235afe45e5d91c02781987e92d2f",
+    "signals/_valuation-readiness.md": "9c0c8f7da85abf59f83cca1bc78e7f962c26cb53a50866bf2a125a350eed72fd",
+    "signals/_weekly-status.md": "d7817b4695124498ef0ae950aced1dcdb0082eb37996979190009ea615a42792",
+    "docs/PHASE.md": "ac8bb91ac03eaacba52e92b4a3c484f5c24cdd747290a2b59f487d1cd85826ac",
+    "docs/BRIEF.md": "96a43128839b04da7f882f8ac971baf6a39c0fa2f5d1de267566c9d25eafebab",
+    "docs/NEXT-PHASE.md": "d1667180bc801438a56668929b58760e288b0ce045701d68733255239f44f19f",
+    "watchlist.md": "304e7b3f379ae89a08746181c976a58df81465a967696f687fe74c3c61d23ba3"
+  },
+  "AGENTSsha256": "921a215fd89b9724ddcb3a126ddf04adf596bc46f2be387561bfb1dd169041d0",
+  "verifiedAt": "2026-10-18T12:47:58.693003+00:00",
+  "goalAudit": {
+    "1_targetedEvidence": "Recent-node baseline retained; added DISCO option claim and reconfirmed GUC separate pledged assets / Lasertec lease scope. Actual future releases pending.",
+    "2_nineCards": "Nine six-field cards and links verified by existing live-library regression tests; no new product reading fabricated.",
+    "3_cashValuation": "Five priority companies now have conditional forward models; normalised facts, full current bridges and remaining 17-company scope incomplete.",
+    "4_sharedStatus": "Shared weekly Markdown updated, watchlist summary synced, 10 HTTP routes match final dist."
+  },
+  "legacyAcceptanceUnchanged": {
+    "core": "0/9",
+    "companies": "0/22"
+  },
+  "evidence": [
+    "tasks/results/p14-priority-source-recheck.json",
+    "tasks/results/p14-priority-forward-http.json",
+    "tasks/results/p14-priority-forward-layout.json",
+    "tasks/results/p14-priority-forward-search.json"
+  ]
+}

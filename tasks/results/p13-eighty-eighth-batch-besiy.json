@@ -1,0 +1,97 @@
+{
+  "date": "2026-10-16",
+  "scope": "BESIY页面报价样本及市值/股数日期核对",
+  "sources": {
+    "quote": {
+      "url": "https://www.otcmarkets.com/stock/BESIY/quote",
+      "path": "/tmp/ai-chain-p13-20261015/batch88-besiy-quote.txt",
+      "sha256": "d8afc542866c9a00c9af19b6a526dde8f80a67cca4cb2b2cf6a07c44d6c8c442",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "publicationDate": null,
+      "independence": "OTC Markets同一平台；重复读取不增加独立来源"
+    },
+    "quoteRecheck": {
+      "url": "https://www.otcmarkets.com/stock/BESIY/quote",
+      "path": "/tmp/ai-chain-p13-20261015/batch88-besiy-quote-recheck.txt",
+      "sha256": "d8afc542866c9a00c9af19b6a526dde8f80a67cca4cb2b2cf6a07c44d6c8c442",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "publicationDate": null,
+      "independence": "OTC Markets同一平台；重复读取不增加独立来源"
+    },
+    "security": {
+      "url": "https://www.otcmarkets.com/stock/BESIY/security",
+      "path": "/tmp/ai-chain-p13-20261015/batch88-besiy-security.txt",
+      "sha256": "41e1da6d847c7d2ee83f6e104dfadcf34fd6ec36ea2780fed78a6ab131e5fb02",
+      "accessDate": "2026-10-16",
+      "method": "agent-reach/Jina Reader",
+      "publicationDate": null,
+      "independence": "OTC Markets同一平台；重复读取不增加独立来源"
+    }
+  },
+  "quoteSnapshot": {
+    "ticker": "BESIY",
+    "currency": "USD",
+    "bid": "184.00",
+    "ask": "184.99",
+    "displayedQuoteTime": "05:00pm 10/15/2026",
+    "timezone": "未在取得的正文中标明",
+    "sizeRaw": "1 x 1",
+    "sizeUnitVerified": false,
+    "spreadUSD": "0.99",
+    "midpointUSD": "184.495",
+    "spreadAsPercentOfMidpoint": "0.5365999078565814791728773137",
+    "source": "https://www.otcmarkets.com/stock/BESIY/quote",
+    "readVia": "Jina Reader页面快照",
+    "snapshotObtained": true,
+    "executableQuoteVerified": false,
+    "persistentSpreadVerified": false,
+    "depthVerified": false,
+    "fullLiquidityVerified": false
+  },
+  "capitalDateCheck": {
+    "displayedMarketCapUSD": "14116540468",
+    "displayedMarketCapDate": "2026-10-15",
+    "displayedUnderlyingShares": 76309749,
+    "underlyingSharesDate": "2021-12-31",
+    "displayedFloat": 29800000,
+    "floatDate": "2012-03-31",
+    "priceTimesOldSharesUSD": "14116540467.51",
+    "roundedMatch": true,
+    "platformInternalMethodConfirmed": false,
+    "currentShareCountVerified": false,
+    "currentValuationChanged": false
+  },
+  "level2": {
+    "pricesDoNotMatchHeader": true,
+    "dates": [
+      ">year",
+      "03/16（未标年份）"
+    ],
+    "sizesMissing": true,
+    "usableCurrentDepth": false
+  },
+  "accessLimits": [
+    "agent-browser直连quote返回net::ERR_HTTP2_PROTOCOL_ERROR",
+    "web open quote/security仅取得JavaScript提示",
+    "两次Reader正文相同，不证明新增时间观测或可执行报价"
+  ],
+  "excludedProbes": [
+    "DTCC2026通知仅检索缓存可见；原件及Reader返回404，未采为已核原件",
+    "BESI公司章程不提供BESIY专属有效协议，不解决ADR/NYRS法律称谓",
+    "孝星IR目录未补现金流62.5差额经济调节；Camtek检索未补2026H1完整现金申报"
+  ],
+  "closedFields": [
+    "取得带页面时点的BESIY双边报价样本及名义价差计算",
+    "识别平台股数/流通股日期与市值日期不一致"
+  ],
+  "remaining": [
+    "可执行双边报价、持续价差、有效深度和实际日均成交额",
+    "BESIY有效法律协议与账户准入",
+    "BESI产品验收现金、18/15客户口径及完整财务估值"
+  ],
+  "coreComplete": false,
+  "companyComplete": false,
+  "goalComplete": false
+}

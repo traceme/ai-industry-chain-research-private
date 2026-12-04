@@ -1,0 +1,1706 @@
+{
+  "asOf": "2026-10-15",
+  "unit": "USD million except price",
+  "companies": {
+    "CEG": {
+      "inputs": {
+        "FY2025": {
+          "revenue": 25533,
+          "operatingIncome": 3086,
+          "ocf": 4237,
+          "capex": 2949,
+          "source": "ceg-fy25"
+        },
+        "9M2025": {
+          "revenue": 19459,
+          "operatingIncome": 2488,
+          "ocf": 3432,
+          "capex": 1963,
+          "source": "ceg-q325-10q"
+        },
+        "Q12026": {
+          "revenue": 11122,
+          "operatingIncome": 2332,
+          "ocf": 425,
+          "capex": 1275,
+          "source": "ceg-q1-10q"
+        },
+        "H12026": {
+          "revenue": 18626,
+          "operatingIncome": 2912,
+          "ocf": 1553,
+          "capex": 2521,
+          "source": "ceg-q2-10q"
+        },
+        "H12025": {
+          "revenue": 12889,
+          "operatingIncome": 1402,
+          "ocf": 1584,
+          "capex": 1573,
+          "source": "ceg-q2-10q"
+        }
+      },
+      "quarters": {
+        "2025Q4": {
+          "revenue": 6074,
+          "operatingIncome": 598,
+          "ocf": 805,
+          "capex": 986,
+          "afterCapex": -181
+        },
+        "2026Q1": {
+          "revenue": 11122,
+          "operatingIncome": 2332,
+          "ocf": 425,
+          "capex": 1275,
+          "afterCapex": -850
+        },
+        "2026Q2": {
+          "revenue": 7504,
+          "operatingIncome": 580,
+          "ocf": 1128,
+          "capex": 1246,
+          "afterCapex": -118
+        }
+      },
+      "ttm": {
+        "revenue": 31270,
+        "operatingIncome": 4596,
+        "ocf": 4206,
+        "capex": 3897,
+        "afterCapex": 309
+      },
+      "quote": {
+        "price": 279.54,
+        "marketCap": 99040,
+        "vendorEV": 123050,
+        "asOf": "2026-10-14 16:00 EDT",
+        "source": "https://stockanalysis.com/stocks/ceg/statistics/",
+        "accessDate": "2026-10-15",
+        "oldNetDebt": 24003,
+        "quoteOnlyEV": 123043,
+        "oldEV": 125003
+      },
+      "modelInputs": {
+        "g": 0.0341,
+        "frozenTTM": 295,
+        "frozenMedian": [
+          -4071,
+          24440
+        ],
+        "proxyTTM": 896.25,
+        "proxyMedian": [
+          1597,
+          25533
+        ],
+        "currentFY26Growth": 0.4117,
+        "currentFY27Growth": 0.0345,
+        "currentFY26RevenueBillions": 36.05,
+        "currentFY27RevenueBillions": 37.29,
+        "forecastSource": "https://stockanalysis.com/stocks/ceg/forecast/",
+        "forecastAccessDate": "2026-10-15"
+      },
+      "completed": false,
+      "scenarios": [
+        {
+          "version": "旧F冻结",
+          "band": "TTM",
+          "F0": 295,
+          "g": 0.0341,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 125003,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.4368245213830716,
+          "value0": 6076.999999999999,
+          "valueInfinity": 6646.176470588235
+        },
+        {
+          "version": "旧F冻结",
+          "band": "TTM",
+          "F0": 295,
+          "g": 0.0341,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 125003,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.5064336700786531,
+          "value0": 4340.714285714285,
+          "valueInfinity": 4629.127465857359
+        },
+        {
+          "version": "旧F冻结",
+          "band": "Median",
+          "F0": -5208.681260229133,
+          "g": 0.0341,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 125003,
+          "status": "负率失效",
+          "N": null,
+          "impliedGrowth10": null
+        },
+        {
+          "version": "旧F冻结",
+          "band": "Median",
+          "F0": -5208.681260229133,
+          "g": 0.0341,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 125003,
+          "status": "负率失效",
+          "N": null,
+          "impliedGrowth10": null
+        },
+        {
+          "version": "旧B冻结",
+          "band": "TTM",
+          "F0": 896.25,
+          "g": 0.0341,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 125003,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.2782722537400645,
+          "value0": 18462.749999999996,
+          "valueInfinity": 20191.985294117647
+        },
+        {
+          "version": "旧B冻结",
+          "band": "TTM",
+          "F0": 896.25,
+          "g": 0.0341,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 125003,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.33895190957620114,
+          "value0": 13187.67857142857,
+          "valueInfinity": 14063.916919575111
+        },
+        {
+          "version": "旧B冻结",
+          "band": "Median",
+          "F0": 1955.8293189206126,
+          "g": 0.0341,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 125003,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.17434931256390784,
+          "value0": 40290.083969764615,
+          "valueInfinity": 44063.684067446746
+        },
+        {
+          "version": "旧B冻结",
+          "band": "Median",
+          "F0": 1955.8293189206126,
+          "g": 0.0341,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 125003,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.22892106305489712,
+          "value0": 28778.631406974728,
+          "valueInfinity": 30690.790572015252
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "TTM",
+          "F0": 896.25,
+          "g": 0.0341,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 123043,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.276114171667294,
+          "value0": 18462.749999999996,
+          "valueInfinity": 20191.985294117647
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "TTM",
+          "F0": 896.25,
+          "g": 0.0341,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 123043,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.3366694994321918,
+          "value0": 13187.67857142857,
+          "valueInfinity": 14063.916919575111
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "Median",
+          "F0": 1955.8293189206126,
+          "g": 0.0341,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 123043,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.17229388864580641,
+          "value0": 40290.083969764615,
+          "valueInfinity": 44063.684067446746
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "Median",
+          "F0": 1955.8293189206126,
+          "g": 0.0341,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 123043,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.22674195554390664,
+          "value0": 28778.631406974728,
+          "valueInfinity": 30690.790572015252
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "TTM",
+          "F0": 896.25,
+          "g": 0.0345,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 123043,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.276114171667294,
+          "value0": 18462.749999999996,
+          "valueInfinity": 20377.37637362637
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "TTM",
+          "F0": 896.25,
+          "g": 0.0345,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 123043,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.3366694994321918,
+          "value0": 13187.67857142857,
+          "valueInfinity": 14155.276717557252
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "Median",
+          "F0": 1955.8293189206126,
+          "g": 0.0345,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 123043,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.17229388864580641,
+          "value0": 40290.083969764615,
+          "valueInfinity": 44468.25121809613
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "Median",
+          "F0": 1955.8293189206126,
+          "g": 0.0345,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 123043,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.22674195554390664,
+          "value0": 28778.631406974728,
+          "valueInfinity": 30890.159243104943
+        }
+      ]
+    },
+    "VST": {
+      "inputs": {
+        "FY2025": {
+          "revenue": 17738,
+          "operatingIncome": 1906,
+          "ocf": 4070,
+          "capex": 2752,
+          "source": "vst-fy25"
+        },
+        "9M2025": {
+          "revenue": 13154,
+          "operatingIncome": 1432,
+          "ocf": 2638,
+          "capex": 1916,
+          "source": "vst-q325"
+        },
+        "Q12026": {
+          "revenue": 5640,
+          "operatingIncome": 1499,
+          "ocf": 1199,
+          "capex": 883,
+          "source": "vst-q1"
+        },
+        "H12026": {
+          "revenue": 9657,
+          "operatingIncome": 2052,
+          "ocf": 2222,
+          "capex": 1572,
+          "source": "vst-q2-sec"
+        },
+        "H12025": {
+          "revenue": 8183,
+          "operatingIncome": 395,
+          "ocf": 1171,
+          "capex": 1458,
+          "source": "vst-q2-sec"
+        }
+      },
+      "quarters": {
+        "2025Q4": {
+          "revenue": 4584,
+          "operatingIncome": 474,
+          "ocf": 1432,
+          "capex": 836,
+          "afterCapex": 596
+        },
+        "2026Q1": {
+          "revenue": 5640,
+          "operatingIncome": 1499,
+          "ocf": 1199,
+          "capex": 883,
+          "afterCapex": 316
+        },
+        "2026Q2": {
+          "revenue": 4017,
+          "operatingIncome": 553,
+          "ocf": 1023,
+          "capex": 689,
+          "afterCapex": 334
+        }
+      },
+      "ttm": {
+        "revenue": 19212,
+        "operatingIncome": 3563,
+        "ocf": 5121,
+        "capex": 2866,
+        "afterCapex": 2255
+      },
+      "quote": {
+        "price": 151.79,
+        "marketCap": 50950,
+        "vendorEV": 71020,
+        "asOf": "2026-10-14 16:00 EDT",
+        "source": "https://stockanalysis.com/stocks/vst/statistics/",
+        "accessDate": "2026-10-15",
+        "oldNetDebt": 20073,
+        "quoteOnlyEV": 71023,
+        "oldEV": 72483
+      },
+      "modelInputs": {
+        "g": 0.0735,
+        "frozenTTM": 2255,
+        "frozenMedian": [
+          1318,
+          17738
+        ],
+        "proxyTTM": 2980.25,
+        "proxyMedian": [
+          2084.5,
+          17738
+        ],
+        "currentFY26Growth": 0.2676,
+        "currentFY27Growth": 0.0735,
+        "currentFY26RevenueBillions": 22.48,
+        "currentFY27RevenueBillions": 24.14,
+        "forecastSource": "https://stockanalysis.com/stocks/vst/forecast/",
+        "forecastAccessDate": "2026-10-15"
+      },
+      "completed": false,
+      "scenarios": [
+        {
+          "version": "旧F冻结",
+          "band": "TTM",
+          "F0": 2255,
+          "g": 0.0735,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 72483,
+          "status": "有限条件解",
+          "N": 13.786198760731578,
+          "impliedGrowth10": 0.08623305030625417,
+          "value0": 46452.99999999999,
+          "valueInfinity": 372421.9230769227
+        },
+        {
+          "version": "旧F冻结",
+          "band": "TTM",
+          "F0": 2255,
+          "g": 0.0735,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 72483,
+          "status": "有限条件解",
+          "N": 46.17380283380926,
+          "impliedGrowth10": 0.135371376463557,
+          "value0": 33180.71428571428,
+          "valueInfinity": 91348.77358490562
+        },
+        {
+          "version": "旧F冻结",
+          "band": "Median",
+          "F0": 1427.5237343556207,
+          "g": 0.0735,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 72483,
+          "status": "有限条件解",
+          "N": 38.78588816609507,
+          "impliedGrowth10": 0.14457773927147366,
+          "value0": 29406.988927725783,
+          "valueInfinity": 235761.0352047319
+        },
+        {
+          "version": "旧F冻结",
+          "band": "Median",
+          "F0": 1427.5237343556207,
+          "g": 0.0735,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 72483,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.19734490522076442,
+          "value0": 21004.992091232703,
+          "valueInfinity": 57828.17844644371
+        },
+        {
+          "version": "旧B冻结",
+          "band": "TTM",
+          "F0": 2980.25,
+          "g": 0.0735,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 72483,
+          "status": "有限条件解",
+          "N": 4.320104428411301,
+          "impliedGrowth10": 0.05096847905679158,
+          "value0": 61393.149999999994,
+          "valueInfinity": 492199.74999999953
+        },
+        {
+          "version": "旧B冻结",
+          "band": "TTM",
+          "F0": 2980.25,
+          "g": 0.0735,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 72483,
+          "status": "有限条件解",
+          "N": 19.105202101506304,
+          "impliedGrowth10": 0.09784326156627265,
+          "value0": 43852.25,
+          "valueInfinity": 120728.24056603768
+        },
+        {
+          "version": "旧B冻结",
+          "band": "Median",
+          "F0": 2257.718683053332,
+          "g": 0.0735,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 72483,
+          "status": "有限条件解",
+          "N": 13.738000750635585,
+          "impliedGrowth10": 0.08608033430619522,
+          "value0": 46509.004870898636,
+          "valueInfinity": 372870.92403965374
+        },
+        {
+          "version": "旧B冻结",
+          "band": "Median",
+          "F0": 2257.718683053332,
+          "g": 0.0735,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 72483,
+          "status": "有限条件解",
+          "N": 45.984520599429835,
+          "impliedGrowth10": 0.13520898106285772,
+          "value0": 33220.7177649276,
+          "valueInfinity": 91458.90589651889
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "TTM",
+          "F0": 2980.25,
+          "g": 0.0735,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 71023,
+          "status": "有限条件解",
+          "N": 3.744873144193835,
+          "impliedGrowth10": 0.048399043259672925,
+          "value0": 61393.149999999994,
+          "valueInfinity": 492199.74999999953
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "TTM",
+          "F0": 2980.25,
+          "g": 0.0735,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 71023,
+          "status": "有限条件解",
+          "N": 17.882640650561576,
+          "impliedGrowth10": 0.0951065577191389,
+          "value0": 43852.25,
+          "valueInfinity": 120728.24056603768
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "Median",
+          "F0": 2257.718683053332,
+          "g": 0.0735,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 71023,
+          "status": "有限条件解",
+          "N": 12.934812579414427,
+          "impliedGrowth10": 0.08350186433426299,
+          "value0": 46509.004870898636,
+          "valueInfinity": 372870.92403965374
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "Median",
+          "F0": 2257.718683053332,
+          "g": 0.0735,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 71023,
+          "status": "有限条件解",
+          "N": 42.94491325011652,
+          "impliedGrowth10": 0.13246692850798614,
+          "value0": 33220.7177649276,
+          "valueInfinity": 91458.90589651889
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "TTM",
+          "F0": 2980.25,
+          "g": 0.0735,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 71023,
+          "status": "有限条件解",
+          "N": 3.744873144193835,
+          "impliedGrowth10": 0.048399043259672925,
+          "value0": 61393.149999999994,
+          "valueInfinity": 492199.74999999953
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "TTM",
+          "F0": 2980.25,
+          "g": 0.0735,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 71023,
+          "status": "有限条件解",
+          "N": 17.882640650561576,
+          "impliedGrowth10": 0.0951065577191389,
+          "value0": 43852.25,
+          "valueInfinity": 120728.24056603768
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "Median",
+          "F0": 2257.718683053332,
+          "g": 0.0735,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 71023,
+          "status": "有限条件解",
+          "N": 12.934812579414427,
+          "impliedGrowth10": 0.08350186433426299,
+          "value0": 46509.004870898636,
+          "valueInfinity": 372870.92403965374
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "Median",
+          "F0": 2257.718683053332,
+          "g": 0.0735,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 71023,
+          "status": "有限条件解",
+          "N": 42.94491325011652,
+          "impliedGrowth10": 0.13246692850798614,
+          "value0": 33220.7177649276,
+          "valueInfinity": 91458.90589651889
+        }
+      ]
+    },
+    "TLN": {
+      "inputs": {
+        "FY2025": {
+          "revenue": 2581,
+          "operatingIncome": -90,
+          "ocf": 704,
+          "capex": 206,
+          "source": "tln-fy25"
+        },
+        "9M2025": {
+          "revenue": 1832,
+          "operatingIncome": 223,
+          "ocf": 424,
+          "capex": 166,
+          "source": "tln-q325"
+        },
+        "Q12026": {
+          "revenue": 1129,
+          "operatingIncome": 210,
+          "ocf": 461,
+          "capex": 69,
+          "source": "tln-q1-8k"
+        },
+        "H12026": {
+          "revenue": 1876,
+          "operatingIncome": 138,
+          "ocf": 27,
+          "capex": 247,
+          "source": "tln-q2-sec"
+        },
+        "H12025": {
+          "revenue": 1020,
+          "operatingIncome": -40,
+          "ocf": -65,
+          "capex": 101,
+          "source": "tln-q2-sec"
+        }
+      },
+      "quarters": {
+        "2025Q4": {
+          "revenue": 749,
+          "operatingIncome": -313,
+          "ocf": 280,
+          "capex": 40,
+          "afterCapex": 240
+        },
+        "2026Q1": {
+          "revenue": 1129,
+          "operatingIncome": 210,
+          "ocf": 461,
+          "capex": 69,
+          "afterCapex": 392
+        },
+        "2026Q2": {
+          "revenue": 747,
+          "operatingIncome": -72,
+          "ocf": -434,
+          "capex": 178,
+          "afterCapex": -612
+        }
+      },
+      "ttm": {
+        "revenue": 3437,
+        "operatingIncome": 88,
+        "ocf": 796,
+        "capex": 352,
+        "afterCapex": 444
+      },
+      "quote": {
+        "price": 358.42,
+        "marketCap": 17170,
+        "vendorEV": 26520,
+        "asOf": "2026-10-14 16:00 EDT",
+        "source": "https://stockanalysis.com/stocks/tln/statistics/",
+        "accessDate": "2026-10-15",
+        "oldNetDebt": 9342,
+        "quoteOnlyEV": 26512,
+        "oldEV": 26552
+      },
+      "modelInputs": {
+        "g": 0.1568,
+        "frozenTTM": 444,
+        "frozenMedian": [
+          67,
+          2115
+        ],
+        "proxyTTM": 654,
+        "proxyMedian": [
+          258.25,
+          2115
+        ],
+        "currentFY26Growth": 0.725,
+        "currentFY27Growth": 0.1559,
+        "currentFY26RevenueBillions": 4.53,
+        "currentFY27RevenueBillions": 5.24,
+        "forecastSource": "https://stockanalysis.com/stocks/tln/forecast/",
+        "forecastAccessDate": "2026-10-15"
+      },
+      "completed": false,
+      "scenarios": [
+        {
+          "version": "旧F冻结",
+          "band": "TTM",
+          "F0": 444,
+          "g": 0.1568,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 26552,
+          "status": "有限条件解",
+          "N": 10.794976617092853,
+          "impliedGrowth10": 0.16571317970451938,
+          "value0": 9146.4,
+          "valueInfinity": null
+        },
+        {
+          "version": "旧F冻结",
+          "band": "TTM",
+          "F0": 444,
+          "g": 0.1568,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 26552,
+          "status": "有限条件解",
+          "N": 16.415537014018895,
+          "impliedGrowth10": 0.21976438176624213,
+          "value0": 6533.142857142857,
+          "valueInfinity": null
+        },
+        {
+          "version": "旧F冻结",
+          "band": "Median",
+          "F0": 108.8789598108747,
+          "g": 0.1568,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 26552,
+          "status": "有限条件解",
+          "N": 28.85817656172076,
+          "impliedGrowth10": 0.3562324683576227,
+          "value0": 2242.906572104019,
+          "valueInfinity": null
+        },
+        {
+          "version": "旧F冻结",
+          "band": "Median",
+          "F0": 108.8789598108747,
+          "g": 0.1568,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 26552,
+          "status": "有限条件解",
+          "N": 40.105107913832796,
+          "impliedGrowth10": 0.4213480236019761,
+          "value0": 1602.076122931442,
+          "valueInfinity": null
+        },
+        {
+          "version": "旧B冻结",
+          "band": "TTM",
+          "F0": 654,
+          "g": 0.1568,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 26552,
+          "status": "有限条件解",
+          "N": 6.480617837463818,
+          "impliedGrowth10": 0.11592500363329361,
+          "value0": 13472.399999999998,
+          "valueInfinity": null
+        },
+        {
+          "version": "旧B冻结",
+          "band": "TTM",
+          "F0": 654,
+          "g": 0.1568,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 26552,
+          "status": "有限条件解",
+          "N": 10.977025266011482,
+          "impliedGrowth10": 0.16692660767905843,
+          "value0": 9623.142857142857,
+          "valueInfinity": null
+        },
+        {
+          "version": "旧B冻结",
+          "band": "Median",
+          "F0": 419.67151300236407,
+          "g": 0.1568,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 26552,
+          "status": "有限条件解",
+          "N": 11.453913295501756,
+          "impliedGrowth10": 0.17303092968513678,
+          "value0": 8645.233167848699,
+          "valueInfinity": null
+        },
+        {
+          "version": "旧B冻结",
+          "band": "Median",
+          "F0": 419.67151300236407,
+          "g": 0.1568,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 26552,
+          "status": "有限条件解",
+          "N": 17.256383316400708,
+          "impliedGrowth10": 0.22752336229196402,
+          "value0": 6175.166548463357,
+          "valueInfinity": null
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "TTM",
+          "F0": 654,
+          "g": 0.1568,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 26512,
+          "status": "有限条件解",
+          "N": 6.464613849647534,
+          "impliedGrowth10": 0.11573267001792231,
+          "value0": 13472.399999999998,
+          "valueInfinity": null
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "TTM",
+          "F0": 654,
+          "g": 0.1568,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 26512,
+          "status": "有限条件解",
+          "N": 10.957089246617803,
+          "impliedGrowth10": 0.16672231911758428,
+          "value0": 9623.142857142857,
+          "valueInfinity": null
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "Median",
+          "F0": 419.67151300236407,
+          "g": 0.1568,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 26512,
+          "status": "有限条件解",
+          "N": 11.436189929412615,
+          "impliedGrowth10": 0.17283488205002373,
+          "value0": 8645.233167848699,
+          "valueInfinity": null
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "Median",
+          "F0": 419.67151300236407,
+          "g": 0.1568,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 26512,
+          "status": "有限条件解",
+          "N": 17.233735076671714,
+          "impliedGrowth10": 0.22731551531694583,
+          "value0": 6175.166548463357,
+          "valueInfinity": null
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "TTM",
+          "F0": 654,
+          "g": 0.1559,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 26512,
+          "status": "有限条件解",
+          "N": 6.514102507418941,
+          "impliedGrowth10": 0.11573267001792231,
+          "value0": 13472.399999999998,
+          "valueInfinity": null
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "TTM",
+          "F0": 654,
+          "g": 0.1559,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 26512,
+          "status": "有限条件解",
+          "N": 11.053633377651785,
+          "impliedGrowth10": 0.16672231911758428,
+          "value0": 9623.142857142857,
+          "valueInfinity": null
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "Median",
+          "F0": 419.67151300236407,
+          "g": 0.1559,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 26512,
+          "status": "有限条件解",
+          "N": 11.529907895730625,
+          "impliedGrowth10": 0.17283488205002373,
+          "value0": 8645.233167848699,
+          "valueInfinity": null
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "Median",
+          "F0": 419.67151300236407,
+          "g": 0.1559,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 26512,
+          "status": "有限条件解",
+          "N": 17.400971897311496,
+          "impliedGrowth10": 0.22731551531694583,
+          "value0": 6175.166548463357,
+          "valueInfinity": null
+        }
+      ]
+    },
+    "NRG": {
+      "inputs": {
+        "FY2025": {
+          "revenue": 30713,
+          "operatingIncome": 1845,
+          "ocf": 1913,
+          "capex": 1147,
+          "source": "nrg-fy25-release"
+        },
+        "9M2025": {
+          "revenue": 22960,
+          "operatingIncome": 1548,
+          "ocf": 1790,
+          "capex": 849,
+          "source": "nrg-q325"
+        },
+        "Q12026": {
+          "revenue": 10256,
+          "operatingIncome": 328,
+          "ocf": -169,
+          "capex": 317,
+          "source": "nrg-q1"
+        },
+        "H12026": {
+          "revenue": 17737,
+          "operatingIncome": 1304,
+          "ocf": 948,
+          "capex": 655,
+          "source": "nrg-q2"
+        },
+        "H12025": {
+          "revenue": 15325,
+          "operatingIncome": 1134,
+          "ocf": 1306,
+          "capex": 595,
+          "source": "nrg-q2"
+        }
+      },
+      "quarters": {
+        "2025Q4": {
+          "revenue": 7753,
+          "operatingIncome": 297,
+          "ocf": 123,
+          "capex": 298,
+          "afterCapex": -175
+        },
+        "2026Q1": {
+          "revenue": 10256,
+          "operatingIncome": 328,
+          "ocf": -169,
+          "capex": 317,
+          "afterCapex": -486
+        },
+        "2026Q2": {
+          "revenue": 7481,
+          "operatingIncome": 976,
+          "ocf": 1117,
+          "capex": 338,
+          "afterCapex": 779
+        }
+      },
+      "ttm": {
+        "revenue": 33125,
+        "operatingIncome": 2015,
+        "ocf": 1555,
+        "capex": 1207,
+        "afterCapex": 348
+      },
+      "quote": {
+        "price": 100.85,
+        "marketCap": 21200,
+        "vendorEV": 44500,
+        "asOf": "2026-10-14 16:00 EDT",
+        "source": "https://stockanalysis.com/stocks/nrg/statistics/",
+        "accessDate": "2026-10-15",
+        "oldNetDebt": 23305,
+        "quoteOnlyEV": 44505,
+        "oldEV": 45655
+      },
+      "modelInputs": {
+        "g": 0.0381,
+        "frozenTTM": 348,
+        "frozenMedian": [
+          224,
+          26989
+        ],
+        "proxyTTM": 836.25,
+        "proxyMedian": [
+          548.75,
+          26989
+        ],
+        "currentFY26Growth": 0.157,
+        "currentFY27Growth": 0.0381,
+        "currentFY26RevenueBillions": 35.53,
+        "currentFY27RevenueBillions": 36.89,
+        "forecastSource": "https://stockanalysis.com/stocks/nrg/forecast/",
+        "forecastAccessDate": "2026-10-15"
+      },
+      "completed": false,
+      "scenarios": [
+        {
+          "version": "旧F冻结",
+          "band": "TTM",
+          "F0": 348,
+          "g": 0.0381,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 45655,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.26992756145441066,
+          "value0": 7168.799999999999,
+          "valueInfinity": 8621.928400954654
+        },
+        {
+          "version": "旧F冻结",
+          "band": "TTM",
+          "F0": 348,
+          "g": 0.0381,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 45655,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.3301259620142917,
+          "value0": 5120.571428571428,
+          "valueInfinity": 5836.168012924071
+        },
+        {
+          "version": "旧F冻结",
+          "band": "Median",
+          "F0": 274.92682203860835,
+          "g": 0.0381,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 45655,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.30226480618363405,
+          "value0": 5663.4925339953315,
+          "valueInfinity": 6811.492457238171
+        },
+        {
+          "version": "旧F冻结",
+          "band": "Median",
+          "F0": 274.92682203860835,
+          "g": 0.0381,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 45655,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.3643207084473755,
+          "value0": 4045.3518099966655,
+          "valueInfinity": 4610.687139875272
+        },
+        {
+          "version": "旧B冻结",
+          "band": "TTM",
+          "F0": 836.25,
+          "g": 0.0381,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 45655,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.1539266118191941,
+          "value0": 17226.75,
+          "valueInfinity": 20718.64260143198
+        },
+        {
+          "version": "旧B冻结",
+          "band": "TTM",
+          "F0": 836.25,
+          "g": 0.0381,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 45655,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.2072635645353066,
+          "value0": 12304.821428571428,
+          "valueInfinity": 14024.412358642972
+        },
+        {
+          "version": "旧B冻结",
+          "band": "Median",
+          "F0": 673.5093464003853,
+          "g": 0.0381,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 45655,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.1820173140367759,
+          "value0": 13874.292535847935,
+          "valueInfinity": 16686.636097810024
+        },
+        {
+          "version": "旧B冻结",
+          "band": "Median",
+          "F0": 673.5093464003853,
+          "g": 0.0381,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 45655,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.23704935813940364,
+          "value0": 9910.208954177098,
+          "valueInfinity": 11295.154321457834
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "TTM",
+          "F0": 836.25,
+          "g": 0.0381,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 44505,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.15063477514562862,
+          "value0": 17226.75,
+          "valueInfinity": 20718.64260143198
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "TTM",
+          "F0": 836.25,
+          "g": 0.0381,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 44505,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.20377143571880307,
+          "value0": 12304.821428571428,
+          "valueInfinity": 14024.412358642972
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "Median",
+          "F0": 673.5093464003853,
+          "g": 0.0381,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 44505,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.17868990305821086,
+          "value0": 13874.292535847935,
+          "valueInfinity": 16686.636097810024
+        },
+        {
+          "version": "行情更新_旧B现金及增长冻结",
+          "band": "Median",
+          "F0": 673.5093464003853,
+          "g": 0.0381,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 44505,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.23352242535436563,
+          "value0": 9910.208954177098,
+          "valueInfinity": 11295.154321457834
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "TTM",
+          "F0": 836.25,
+          "g": 0.0381,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 44505,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.15063477514562862,
+          "value0": 17226.75,
+          "valueInfinity": 20718.64260143198
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "TTM",
+          "F0": 836.25,
+          "g": 0.0381,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 44505,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.20377143571880307,
+          "value0": 12304.821428571428,
+          "valueInfinity": 14024.412358642972
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "Median",
+          "F0": 673.5093464003853,
+          "g": 0.0381,
+          "r": 0.08,
+          "h": 0.03,
+          "EV": 44505,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.17868990305821086,
+          "value0": 13874.292535847935,
+          "valueInfinity": 16686.636097810024
+        },
+        {
+          "version": "行情及同口径增长更新_旧B现金冻结",
+          "band": "Median",
+          "F0": 673.5093464003853,
+          "g": 0.0381,
+          "r": 0.1,
+          "h": 0.03,
+          "EV": 44505,
+          "status": "现值上限不足",
+          "N": null,
+          "impliedGrowth10": 0.23352242535436563,
+          "value0": 9910.208954177098,
+          "valueInfinity": 11295.154321457834
+        }
+      ]
+    }
+  },
+  "sources": {
+    "ceg-q2": {
+      "key": "ceg-q2",
+      "url": "https://investors.constellationenergy.com/news-releases/news-release-details/constellation-reports-second-quarter-2026-results",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 23121,
+      "sha256": "7f947d08a4c29cee1f35bf63b5ce319915d5e5273f730643723ce500a7ca5283",
+      "status": "body_candidate"
+    },
+    "ceg-q1": {
+      "key": "ceg-q1",
+      "url": "https://www.constellationenergy.com/news/2026/05/constellation-reports-first-quarter-2026-results.html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 14424,
+      "sha256": "1e9ec4e2372694bac07cd19084378dd311d646de7a96121549cd06ceb150d5cb",
+      "status": "body_candidate"
+    },
+    "ceg-q325": {
+      "key": "ceg-q325",
+      "url": "https://investors.constellationenergy.com/news-releases/news-release-details/constellation-reports-third-quarter-2025-results",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 19539,
+      "sha256": "7ce4f2f11f453b025602199566f8fdcd0e00ad612c639ccc889e470d907b2f2f",
+      "status": "body_candidate"
+    },
+    "ceg-fy25": {
+      "key": "ceg-fy25",
+      "url": "https://investors.constellationenergy.com/static-files/2eb8d8fa-d637-412d-a3e7-c0b78df3f7ab",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 728990,
+      "sha256": "e9f520786044e66edb35fd6a55be0fcd348e795c3341fb6ce473e8a2abf81826",
+      "status": "body_candidate",
+      "publicationDate": "2026-02-24",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "vst-q2": {
+      "key": "vst-q2",
+      "url": "https://investor.vistracorp.com/2026-08-07-Vistra-Reports-Second-Quarter-2026-Results",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 30736,
+      "sha256": "3068468e8503a737f0fbedcc167dd32e1235c60060dd7e3f6155b0968ea8200b",
+      "status": "body_candidate"
+    },
+    "vst-q1": {
+      "key": "vst-q1",
+      "url": "https://investor.vistracorp.com/2026-05-07-Vistra-Reports-First-Quarter-2026-Results",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 25928,
+      "sha256": "eaebf1f79d7dc6b54d125ce036a1d1c87e10ef31545aa7f9836942e8c8e35a1a",
+      "status": "body_candidate",
+      "publicationDate": "2026-05-07",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "vst-fy25": {
+      "key": "vst-fy25",
+      "url": "https://investor.vistracorp.com/2026-02-26-Vistra-Reports-Fourth-Quarter-and-Full-Year-2025-Results",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 36096,
+      "sha256": "f9c8439bd8a7d7de21a78fdcd770fe7eec8a5593f5f0003da740cad417769415",
+      "status": "body_candidate",
+      "publicationDate": "2026-02-26",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "tln-q2": {
+      "key": "tln-q2",
+      "url": "https://ir.talenenergy.com/news-releases/news-release-details/talen-energy-reports-second-quarter-2026-results-raises-2026",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 25046,
+      "sha256": "bf779602b272b1387136890f6b88e12b2e442423b6e56efe2afad6517575c60b",
+      "status": "body_candidate"
+    },
+    "tln-q1-8k": {
+      "key": "tln-q1-8k",
+      "url": "https://ir.talenenergy.com/node/9281/html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 26108,
+      "sha256": "d99039675d64cbc76d6fcaf1b82a055e4d44e5d471202089f3e1614e2efdf3c3",
+      "status": "body_candidate",
+      "publicationDate": "2026-05-05",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "tln-fy25": {
+      "key": "tln-fy25",
+      "url": "https://ir.talenenergy.com/static-files/7815f553-8765-4877-a509-4552cc64c7b6",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 1162841,
+      "sha256": "978704aa75d8ce838289d79b0c27e22cad736240a830ab55aafff319c9262735",
+      "status": "body_candidate",
+      "publicationDate": "2026-02-26",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "nrg-q2": {
+      "key": "nrg-q2",
+      "url": "https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-second-quarter-2026-results-and-reaffirms",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 92011,
+      "sha256": "2c9525a153b36667ae8c45d613f127dec65b0d0bc6bb3cb38afb9720f8f5df25",
+      "status": "body_candidate",
+      "publicationDate": "2026-08-04",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "nrg-fy25": {
+      "key": "nrg-fy25",
+      "url": "https://investors.nrg.com/static-files/ae40be59-96a4-4cd6-bb73-e519d8216128",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 708940,
+      "sha256": "ff82c67e466a102954d9356c024b37cb4c2912aa16d7b91fc6893371b364b356",
+      "status": "body_candidate"
+    },
+    "nrg-news": {
+      "key": "nrg-news",
+      "url": "https://investors.nrg.com/investor-news-releases",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 17580,
+      "sha256": "7a6fd5e5ba83677a441045a738e9be26589fa1d8b02191d828c76cdbc61c4e1d",
+      "status": "body_candidate"
+    },
+    "vst-news": {
+      "key": "vst-news",
+      "url": "https://investor.vistracorp.com/news",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 10716,
+      "sha256": "c6628a7653fa022b32f95a62b3baf7ee4016166086bc55f5f40c45fefcc9f59f",
+      "status": "body_candidate"
+    },
+    "ceg-stat": {
+      "key": "ceg-stat",
+      "url": "https://stockanalysis.com/stocks/ceg/statistics/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 486,
+      "sha256": "4eddcf2f66aacef9749a67e35edff533c3aab782a960f9e9f9937de6b20f275a",
+      "status": "needs_review"
+    },
+    "ceg-forecast": {
+      "key": "ceg-forecast",
+      "url": "https://stockanalysis.com/stocks/ceg/forecast/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 484,
+      "sha256": "77f6691218fd08bd90ec3e5aa55201d9f32314cb9c75d4e8ef446bb0a97d10c3",
+      "status": "needs_review"
+    },
+    "vst-stat": {
+      "key": "vst-stat",
+      "url": "https://stockanalysis.com/stocks/vst/statistics/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 486,
+      "sha256": "cacfd3bc1933360dcf278b716f9cf3f1887e73a6971b6f7cb61c7b7a6645d2a9",
+      "status": "needs_review"
+    },
+    "vst-forecast": {
+      "key": "vst-forecast",
+      "url": "https://stockanalysis.com/stocks/vst/forecast/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 484,
+      "sha256": "1a84adc06c398f493ed5ed3c1ea9e1ea5eea87957aa680e8753bfb9895f26117",
+      "status": "needs_review"
+    },
+    "tln-stat": {
+      "key": "tln-stat",
+      "url": "https://stockanalysis.com/stocks/tln/statistics/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 486,
+      "sha256": "0b51fc92e053e44bc31777ea51f0435f08d7af8fca62df40cf9d130c605172f9",
+      "status": "needs_review"
+    },
+    "tln-forecast": {
+      "key": "tln-forecast",
+      "url": "https://stockanalysis.com/stocks/tln/forecast/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 484,
+      "sha256": "04d342c5a94715b131e6733bcfe05f6bb824353d65ffdfffe10258d90eed4502",
+      "status": "needs_review"
+    },
+    "nrg-stat": {
+      "key": "nrg-stat",
+      "url": "https://stockanalysis.com/stocks/nrg/statistics/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 486,
+      "sha256": "2d4d8d088be79d40a5094d191defd3af509c77b8e56563af1fa6e09d7903fbda",
+      "status": "needs_review"
+    },
+    "nrg-forecast": {
+      "key": "nrg-forecast",
+      "url": "https://stockanalysis.com/stocks/nrg/forecast/",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 484,
+      "sha256": "806b3e68e5b12832fad9f0edc4f3f43a6f761991db0177be004678e6ae1169bb",
+      "status": "needs_review"
+    },
+    "ceg-q1-10q": {
+      "key": "ceg-q1-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827526000067/ceg-20260331.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 261663,
+      "sha256": "96d3c3656ac414b9d73a06a9b168e8b4e37de1ec28c2ee8180cdae7135e6d04c",
+      "status": "body_candidate",
+      "publicationDate": "2026-05-11",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "ceg-q2-10q": {
+      "key": "ceg-q2-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1168165/000186827526000104/ceg-20260630.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 268179,
+      "sha256": "abed959cb1e881597c2c369cad56f9f89a816562865eb7159719cf8626132c72",
+      "status": "body_candidate",
+      "publicationDate": "2026-08-06",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "ceg-q325-10q": {
+      "key": "ceg-q325-10q",
+      "url": "https://www.sec.gov/Archives/edgar/data/1868275/000186827525000092/ceg-20250930.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 230169,
+      "sha256": "9481f80e36eacd27c7d683ff17298dc919657d4bf8c2c9d45c2d674fb19d24c7",
+      "status": "body_candidate",
+      "publicationDate": "2025-11-07",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "vst-q325": {
+      "key": "vst-q325",
+      "url": "https://investor.vistracorp.com/2025-11-06-Vistra-Reports-Third-Quarter-2025-Results%2C-Narrows-2025-Guidance%2C-and-Initiates-2026-Guidance?hash=6BA1D647551B0FFF9DD4430B0C301181D9099AF33C5B53BEEB56DD18860D0F069A1FAE714D6F756373DB0303331F058BB1ED02B26DC13DA80854669AF20F64F2",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 34371,
+      "sha256": "f3337c5c0909af8bf148faa3b1910757ae05bcd0e26a26ff8374213c60b8eb0b",
+      "status": "body_candidate",
+      "publicationDate": "2025-11-06",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "tln-q325": {
+      "key": "tln-q325",
+      "url": "https://ir.talenenergy.com/node/8956/html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 27211,
+      "sha256": "82efa088b3c98b0f0e6a928ee68ddfd513a072d791d196cbe3643527f70d3f25",
+      "status": "body_candidate",
+      "publicationDate": "2025-11-05",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "tln-q2-10q": {
+      "key": "tln-q2-10q",
+      "url": "https://ir.talenenergy.com/node/9461/html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 22704,
+      "sha256": "6dd3191646468524b2b1328a832ad2bc8bf897398a8c3e9bdc55236512bb8966",
+      "status": "body_candidate",
+      "rejectedReason": "实际文档tln-20251125；不是2026Q2，不用于本批财务数字"
+    },
+    "nrg-q1": {
+      "key": "nrg-q1",
+      "url": "https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-first-quarter-2026-results-and-reaffirms-2026",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 46780,
+      "sha256": "78844ec442352c425acc75d88457201fda7bffe424cc185af4b7af514fe81a82",
+      "status": "body_candidate",
+      "publicationDate": "2026-05-06",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "nrg-q325": {
+      "key": "nrg-q325",
+      "url": "https://investors.nrg.com/news-releases/news-release-details/nrg-energy-inc-reports-third-quarter-results-reaffirms-2025",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 74972,
+      "sha256": "fd2de967e3493c68ef93b602d24b222000cfb7fc94b0a247a5ec408a0dfed1b3",
+      "status": "body_candidate",
+      "publicationDate": "2025-11-06",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "ceg-google": {
+      "key": "ceg-google",
+      "url": "https://www.constellationenergy.com/news/2026/10/google-and-constellation-announce-landmark-agreement-to-bring-890-mw-of-new-nuclear-capacity-to-pjm-grid.html",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 42827,
+      "sha256": "ebd36789654d8443fefa5f2d56672c1ea4b3d362ee1f0c3b4842a4db5e796c72",
+      "status": "body_candidate",
+      "publicationDate": "2026-10-06",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "vst-q2-sec": {
+      "key": "vst-q2-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000019/vistra-20260630.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 279446,
+      "sha256": "8c528aea0f426f43b47df8451049d5d05bdcdd45430ed03f7e717a3e4d52bf18",
+      "status": "body_candidate",
+      "publicationDate": "2026-08-07",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "tln-q2-sec": {
+      "key": "tln-q2-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/1622536/000162253626000066/tln-20260630.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 212628,
+      "sha256": "526923b5a984975355a68a872e521c3f2645eae2f939f5bac52c5efbbcef77cf",
+      "status": "body_candidate",
+      "publicationDate": "2026-08-05",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "vst-fy25-sec": {
+      "key": "vst-fy25-sec",
+      "url": "https://www.sec.gov/Archives/edgar/data/1692819/000169281926000006/vistra-20251231.htm",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 707421,
+      "sha256": "4b0925dc4bef9d72ca54b113744d607bc399c4b5f6ad34e99234e262a244f8d0",
+      "status": "body_candidate",
+      "publicationDate": "2026-02-27",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    },
+    "nrg-fy25-release": {
+      "key": "nrg-fy25-release",
+      "url": "https://investors.nrg.com/news-releases/news-release-details/nrg-energy-inc-reports-full-year-2025-financial-results",
+      "accessDate": "2026-10-15",
+      "backend": "agent-reach/Jina Reader",
+      "bytes": 109254,
+      "sha256": "5bd02fa3ce2cf4df7fa0d89c630334f69241fe90713bcc9ed69b5296c33cbd96",
+      "status": "body_candidate",
+      "publicationDate": "2026-02-24",
+      "claim": "实绩；合同/计划另列",
+      "independence": "同一发行人多期；公司公告与SEC申报不算两份独立证据",
+      "contentVerifiedFor": "本批列示的财务科目或合同条款；非全文所有主张"
+    }
+  },
+  "webSnapshotSha256": "ad7a6232068a896e27029372882b49c148848ff53c701015d65c57276374fbcf",
+  "scope": "四家集团三期财务与64个历史/行情/增长条件估值，非完整当前估值",
+  "completed": false,
+  "forecastReadCorrection": {
+    "date": "2026-10-15",
+    "reason": "误把详细表订阅限制推广为公开页首无FY27；已纠正",
+    "oldScenarios": 48,
+    "addedScenarios": 16,
+    "evidenceSnapshotSha256": "73fa2dd640316634ac9d8c28cdef29147fd01547fe4a5afe50dc12e91a077dab"
+  }
+}

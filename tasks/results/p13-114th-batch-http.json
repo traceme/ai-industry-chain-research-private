@@ -1,0 +1,115 @@
+{
+  "passed": true,
+  "routes": [
+    {
+      "route": "/signals/_evidence-series/",
+      "status": 200,
+      "terms": [
+        "Soitec合同负债历史基线"
+      ],
+      "matchesBuild": true,
+      "sha256": "ba526f50928a169008eb68db20f3b0d652997a96018e9b0ddd788ed5a04e3921"
+    },
+    {
+      "route": "/reviews/2026-10-16-p13-acceptance-gaps/",
+      "status": 200,
+      "terms": [
+        "第一百一十四批"
+      ],
+      "matchesBuild": true,
+      "sha256": "fe875ee5e0069430b29ba81489f86662568550865216bcedbca69141d0001c46"
+    },
+    {
+      "route": "/reviews/2026-10-15-next-phase-review/",
+      "status": 200,
+      "terms": [
+        "第一百一十四批"
+      ],
+      "matchesBuild": true,
+      "sha256": "8ec21b699054c6efb9fa01cc8e8cc55012e9e4e7c09f4a528e26baf60b062be6"
+    },
+    {
+      "route": "/brief/",
+      "status": 200,
+      "terms": [
+        "第一百一十四批"
+      ],
+      "matchesBuild": true,
+      "sha256": "ee93f81799493c1ca60aedec297274c94f3501d50a36fa667c2e6e31b9eb99fc"
+    },
+    {
+      "route": "/progress/",
+      "status": 200,
+      "terms": [
+        "第一百一十四批"
+      ],
+      "matchesBuild": true,
+      "sha256": "deaeb3bee04c2c405a3a3e9d940dd6a2ea1bf8270dd9e0ee4e3e6c76f56abb8f"
+    },
+    {
+      "route": "/framework/",
+      "status": 200,
+      "terms": [
+        "研究主线"
+      ],
+      "matchesBuild": true,
+      "sha256": "1e3eda2552f0ceb0ecb412b57c4ecd36e8498a6f99edee3a2d68a90d8c0bb76a"
+    },
+    {
+      "route": "/panel/",
+      "status": 200,
+      "terms": [
+        "本周"
+      ],
+      "matchesBuild": true,
+      "sha256": "a45b78fbe773f61000491e891d998b4d8c7b82fd09eeb9d6d9bbb56ed9227558"
+    },
+    {
+      "route": "/targets/",
+      "status": 200,
+      "terms": [
+        "标的"
+      ],
+      "matchesBuild": true,
+      "sha256": "77ba3692a5e608ee53233ccaf8f5b1c682d0cc2e39e8d98710dcf9ab6a04f518"
+    },
+    {
+      "route": "/rotation/",
+      "status": 200,
+      "terms": [
+        "轮动"
+      ],
+      "matchesBuild": true,
+      "sha256": "07a9751ffb819607dd2bbdfe6ed1d3f91d84bcc818f9bb8a51548ee7d242b7ec"
+    },
+    {
+      "route": "/search/",
+      "status": 200,
+      "terms": [
+        "搜索"
+      ],
+      "matchesBuild": true,
+      "sha256": "a444bdca4281eb20fd578ef4d8ee37e3856c17c0af8d85a3a22a3a4c2937af42"
+    },
+    {
+      "route": "/c/C32/",
+      "status": 200,
+      "terms": [
+        "Soitec合同负债与承诺基线",
+        "65.539",
+        "合同负债不等于已收保证金"
+      ],
+      "matchesBuild": true,
+      "sha256": "467c2f6395c10ad99b94ac391eba8ffb735face33d31b465a67f55f6c511b3f5"
+    },
+    {
+      "route": "/",
+      "status": 200,
+      "terms": [
+        "图谱"
+      ],
+      "matchesBuild": true,
+      "sha256": "6d662eb03fa18f7f1e3472ee27f21ede4e7acb0f843ce139244a265b0eeac8be"
+    }
+  ]
+}

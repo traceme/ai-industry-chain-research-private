@@ -1,0 +1,24 @@
+{
+  "query": "事实输入",
+  "actualInput": true,
+  "actualPagefindResultClick": true,
+  "clickedResult": "⤷ 22家公司逐项清单",
+  "url": "http://172.16.22.239:4322/signals/_valuation-readiness/#22%E5%AE%B6%E5%85%AC%E5%8F%B8%E9%80%90%E9%A1%B9%E6%B8%85%E5%8D%95",
+  "heading": "公司现金流与估值核验",
+  "sectionExpanded": true,
+  "visibleCompanyRows": 22,
+  "conditionalRows": 19,
+  "missingValuationRows": 3,
+  "missingCompanies": [
+    "600089-SS",
+    "WULF",
+    "APLD"
+  ],
+  "searchLimitations": {
+    "quotedFullChineseTitle": "No result for quoted 公司现金流与估值核验",
+    "unquotedFullTitle": "Not checked in this turn",
+    "genericChineseQueries": "Broad ranking; target was not among first five for 公司现金流 or 分层验收",
+    "keywordNavigation": "事实输入 returned the target second and its actual result link opened the correct section"
+  },
+  "goalComplete": false
+}

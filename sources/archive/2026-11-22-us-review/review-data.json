@@ -1,0 +1,4293 @@
+{
+  "date": "2026-11-22",
+  "priceDate": "2026-11-20",
+  "summary": {
+    "companies": 152,
+    "currentQuotes": 147,
+    "completeWindows": 145,
+    "noQuote": [
+      "DNKAY",
+      "HRBAY",
+      "KKSIY",
+      "NGCOY",
+      "TKCYY"
+    ],
+    "noWindow": [
+      "DNKAY",
+      "HRBAY",
+      "KKSIY",
+      "LEU",
+      "NGCOY",
+      "SNDK",
+      "TKCYY"
+    ],
+    "medianPriceReturn": -0.3196370457059493,
+    "declineAtLeast50": 30,
+    "positive": 8,
+    "decisions": {
+      "条件观察": 103,
+      "事件观察": 19,
+      "暂不入选": 16,
+      "价格等待": 6,
+      "价值候选": 3,
+      "周期比较": 5
+    },
+    "constraints": 84,
+    "constraintsWithUsVehicle": 68,
+    "scenarios": 11
+  },
+  "companies": [
+    {
+      "ticker": "AAOI",
+      "name": "Applied Optoelectronics",
+      "constraints": [
+        "C30"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 32.93,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AAOI/history/",
+      "priceReturn": -0.6922429906542056,
+      "peakDrawdown": -0.7470036877688998,
+      "avgDollarVolume": 810235435.3,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高速模块放量须转成验收和净现金；垂直整合是潜在优势，模块竞争仍强",
+      "counterevidence": "扩产消耗、客户集中、CATV与高速业务混合",
+      "sourceUrl": "https://investors.ao-inc.com/2026-11-05-Applied-Optoelectronics-Reports-Third-Quarter-2026-Results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-aaoi.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AAON",
+      "name": "AAON",
+      "constraints": [
+        "C57"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 75.21,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AAON/history/",
+      "priceReturn": -0.05121735839535768,
+      "peakDrawdown": -0.15589225589225586,
+      "avgDollarVolume": 111381431.75,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "BASX具设施冷却交付能力；增长与会计控制必须分别判断",
+      "counterevidence": "前两季重述及重大内控缺陷整改、扩产现金",
+      "sourceUrl": "https://investors.theaaongroup.com/news/news-details/2026/The-Aaon-Group-Reports-Record-Third-Quarter-2026-Results-Restates-First-and-Second-Quarter-2026-Financial-Statements-and-Raises-Full-Year-Outlook/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-aaon.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ABBNY",
+      "name": "ABB",
+      "constraints": [
+        "C51",
+        "C58"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 76.68,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ABBNY/history/",
+      "priceReturn": -0.24482962379357887,
+      "peakDrawdown": -0.24482962379357887,
+      "avgDollarVolume": 28110604.7,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "中低压配电与电气化认证、渠道和安装基础值得跟踪",
+      "counterevidence": "不是现有大型变压器直接拿租者；集团多元与ADR换算",
+      "sourceUrl": "https://new.abb.com/news/detail/139696/q3-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-abbny.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AEHR",
+      "name": "Aehr",
+      "constraints": [
+        "C19"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 39.84,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AEHR/history/",
+      "priceReturn": -0.603976143141153,
+      "peakDrawdown": -0.6283928737990858,
+      "avgDollarVolume": 169506453.45,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "老化测试的产品机会依赖客户工况和持续设备需求",
+      "counterevidence": "大跌不消除客户集中和小规模盈利波动",
+      "sourceUrl": "https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-aehr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AEIS",
+      "name": "Advanced Energy",
+      "constraints": [
+        "C43"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 190.18,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AEIS/history/",
+      "priceReturn": -0.3044654939106901,
+      "peakDrawdown": -0.37498356776653075,
+      "avgDollarVolume": 156108453.25,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "精密电源控制和机架电源需分别核算附加值",
+      "counterevidence": "新架构未必增加供应商利润，设备周期与库存",
+      "sourceUrl": "https://ir.advancedenergy.com/media/document/dc4d55ca-c479-4834-a80e-73ab58172447/assets/AEIS_2026_Q3_Earnings_Press_Release.pdf?disposition=inline",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-aeis.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AHKSY",
+      "name": "Asahi Kasei",
+      "constraints": [
+        "C26"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 18.15,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AHKSY/history/",
+      "priceReturn": -0.12191582002902768,
+      "peakDrawdown": -0.14021790620558983,
+      "avgDollarVolume": 871616.55,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "材料资格可形成壁垒，集团买入却同时承担其他化工业务",
+      "counterevidence": "低PE不能证明高端树脂贡献足以改变集团现金",
+      "sourceUrl": "https://www.asahi-kasei.com/content/dam/asahi-kasei/us/en/ir/library/financial-briefing/pdf/september2026.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ahksy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AJNMY",
+      "name": "味之素 Ajinomoto",
+      "constraints": [
+        "C24"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 23.64,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AJNMY/history/",
+      "priceReturn": -0.2518987341772152,
+      "peakDrawdown": -0.30836746635459333,
+      "avgDollarVolume": 3111714.95,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "ABF材料资格与配方具有持续性，但上市母体主要不是半导体",
+      "counterevidence": "产品现金未单列、食品业务和ADR币种影响",
+      "sourceUrl": "https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2026_11_09_02E.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ajnmy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ALAB",
+      "name": "Astera Labs",
+      "constraints": [
+        "C36",
+        "C47"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 180.35,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ALAB/history/",
+      "priceReturn": -0.503796841468112,
+      "peakDrawdown": -0.5373268342739868,
+      "avgDollarVolume": 1219714301.1,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "Retimer向交换芯片扩展，须验证每颗加速器价值量与净利保留",
+      "counterevidence": "客户平台切换、SBC及设计定点不等长期垄断",
+      "sourceUrl": "https://ir.asteralabs.com/news-releases/news-release-details/astera-labs-reports-third-quarter-2026-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-alab.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AMAT",
+      "name": "Applied Materials",
+      "constraints": [
+        "C18"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 302.63,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AMAT/history/",
+      "priceReturn": -0.3594590018202599,
+      "peakDrawdown": -0.4419303680755329,
+      "avgDollarVolume": 3093081560.05,
+      "completeWindow": true,
+      "decision": "价格等待",
+      "rationale": "材料工程与安装基础广泛，增长应与营运资金和研发投入配对",
+      "counterevidence": "最新全年现金转化弱于净利，不能仅依远期PE",
+      "sourceUrl": "https://ir.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-amat.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "AMD",
+      "name": "AMD",
+      "constraints": [
+        "C01",
+        "C03"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 424.39,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AMD/history/",
+      "priceReturn": -0.3196370457059493,
+      "peakDrawdown": -0.346509192818207,
+      "avgDollarVolume": 21081541372.25,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "CPU份额与GPU替代机会并存，先拆服务器CPU与加速器利润",
+      "counterevidence": "软件迁移成本、客户集中及高增长预期",
+      "sourceUrl": "https://ir.amd.com/news-events/press-releases/detail/1303/amd-reports-third-quarter-2026-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-amd.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AMKR",
+      "name": "Amkor Technology",
+      "constraints": [
+        "C12"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 30.24,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AMKR/history/",
+      "priceReturn": -0.4460523905477194,
+      "peakDrawdown": -0.4601927882898965,
+      "avgDollarVolume": 212981247.1,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "封装合格交付有价值，但新增厂房与设备会吞噬现金",
+      "counterevidence": "低PE可能对应资本开支高峰，CoWoS暴露须分开",
+      "sourceUrl": "https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-amkr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AMZN",
+      "name": "Amazon / AWS",
+      "constraints": [
+        "C03"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 246.82,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AMZN/history/",
+      "priceReturn": -0.03200251000078436,
+      "peakDrawdown": -0.08878797947354822,
+      "avgDollarVolume": 13552051565.85,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "自研CPU与云业务重要，但不是可直接定价的独立CPU租金载体",
+      "counterevidence": "零售、云资本开支及融资租赁混合，不用集团PE替代卡点价值",
+      "sourceUrl": "https://ir.aboutamazon.com/news-release/news-release-details/2026/Amazon-com-Announces-Third-Quarter-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-amzn.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ANET",
+      "name": "Arista",
+      "constraints": [
+        "C35"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 167.62,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ANET/history/",
+      "priceReturn": -0.18309859154929575,
+      "peakDrawdown": -0.2266309864353604,
+      "avgDollarVolume": 1643122373.05,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "网络软件与系统交付形成客户黏性，现金质量值得比较",
+      "counterevidence": "超大客户集中、白牌竞争、交换芯片供应共同依赖",
+      "sourceUrl": "https://investors.arista.com/Communications/Press-Releases-and-Events/Press-Release-Detail/2026/Arista-Networks-Inc--Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-anet.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "APH",
+      "name": "Amphenol",
+      "constraints": [
+        "C37"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 69.72,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/APH/history/",
+      "priceReturn": -0.1583775953645582,
+      "peakDrawdown": -0.21327014218009488,
+      "avgDollarVolume": 1236591415.15,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "连接器设计导入与规模交付是优势，分清有机增长与并购",
+      "counterevidence": "收购资金、客户议价及产品组合，不把全部营收算AI",
+      "sourceUrl": "https://investor.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Third-Quarter-2026-Results-and-Announces-Dividend-Increase-and-New-Stock-Repurchase-Program/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-aph.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "APLD",
+      "name": "Applied Digital",
+      "constraints": [
+        "C65"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 11.49,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/APLD/history/",
+      "priceReturn": -0.5974071478626488,
+      "peakDrawdown": -0.5974071478626488,
+      "avgDollarVolume": 443654544.0,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "园区交付权可能稀缺，价值取决于客户接受后剩余现金",
+      "counterevidence": "项目融资、优先索取权、延期与股权稀释",
+      "sourceUrl": "https://ir.applieddigital.com/news-events/press-releases/detail/163/applied-digital-reports-fiscal-first-quarter-2027-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-apld.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ARM",
+      "name": "Arm",
+      "constraints": [
+        "C03",
+        "C69"
+      ],
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "price": 152.2,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ARM/history/",
+      "priceReturn": -0.543217286914766,
+      "peakDrawdown": -0.543217286914766,
+      "avgDollarVolume": 1186816098.7,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "生态与授权费持续性较强，增长不等现价有安全余量",
+      "counterevidence": "授权波动、架构替代与高估值要求",
+      "sourceUrl": "https://newsroom.arm.com/news/arm-q2-fye27-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-arm.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ASML",
+      "name": "ASML Holding",
+      "constraints": [
+        "C16"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 1266.22,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ASML/history/",
+      "priceReturn": -0.2755764059728818,
+      "peakDrawdown": -0.32190155892701267,
+      "avgDollarVolume": 2746294281.3,
+      "completeWindow": true,
+      "decision": "价格等待",
+      "rationale": "EUV技术壁垒强；现金需剔除预收与交付时点波动",
+      "counterevidence": "强垄断不免疫客户资本开支和出口限制",
+      "sourceUrl": "https://investor.asml.com/news-releases/news-release-details/asml-reports-eu11.7-billion-total-net-sales-and-eu5.0-billion-net-income-q3-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-asml.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ASMVY",
+      "name": "ASMPT",
+      "constraints": [
+        "C20",
+        "C09"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 29.98,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ASMVY/history/",
+      "priceReturn": -0.5436834094368341,
+      "peakDrawdown": -0.5712855712855713,
+      "avgDollarVolume": 1211578.95,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "TCB及封装设备能力可受益工艺复杂度，须拆SEMI与SMT；11月5日已决定保留SMT，不再假设出售释放现金",
+      "counterevidence": "量产认证、竞争报价、集团混合与OTC流动性",
+      "sourceUrl": "https://www.asmpt.com/en/investor-relations/news-events/asmpt-announces-2026-third-quarter-results-record-group-bookings-and-strong-earnings-across-semi-smt/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-asmvy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ASX",
+      "name": "日月光投控 ASEH",
+      "constraints": [
+        "C12"
+      ],
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "price": 26.27,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ASX/history/",
+      "priceReturn": -0.41880530973451335,
+      "peakDrawdown": -0.44810924369747906,
+      "avgDollarVolume": 430426909.55,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "只保留封装C12暴露，客户验证与先进封装组合升级需形成现金",
+      "counterevidence": "扩产强度与ADR股数汇率；不是REIT或稀土公司",
+      "sourceUrl": "https://ir.aseglobal.com/html/ir_reports.php/c/index.php",
+      "evidenceStatus": "仅资料目录，财务全文待补",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-asx.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ATEYY",
+      "name": "Advantest",
+      "constraints": [
+        "C19",
+        "C17"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 140.5,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ATEYY/history/",
+      "priceReturn": -0.3513388734995383,
+      "peakDrawdown": -0.4732895970009372,
+      "avgDollarVolume": 38288416.15,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "测试平台和客户程序形成切换成本，设备与耗材区别判断",
+      "counterevidence": "客户资本开支集中、测试时长下降及ADR换算",
+      "sourceUrl": "https://www.advantest.com/document/ja/investors/ir-library/result/J_FR_FY2026_2Q.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ateyy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AVGO",
+      "name": "博通 Broadcom",
+      "constraints": [
+        "C02",
+        "C01",
+        "C35",
+        "C31",
+        "C33",
+        "C34",
+        "C47"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 304.41,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AVGO/history/",
+      "priceReturn": -0.16494760520107532,
+      "peakDrawdown": -0.19149557780669824,
+      "avgDollarVolume": 10001643767.3,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "定制ASIC、交换芯片及软件产生多路现金，但不能重复累计同一客户需求",
+      "counterevidence": "SBC、客户自研议价、供应承诺和债务",
+      "sourceUrl": "https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-third-quarter-fiscal-year-2026-financial",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-avgo.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "AXTI",
+      "name": "AXT",
+      "constraints": [
+        "C31"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 30.57,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/AXTI/history/",
+      "priceReturn": -0.6070188970304666,
+      "peakDrawdown": -0.6472420955458111,
+      "avgDollarVolume": 557745677.95,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "InP衬底资格及合格产出可能稀缺，需看可出口合格片与净现金",
+      "counterevidence": "出口许可、客户多供、扩产和周期峰值盈利",
+      "sourceUrl": "https://investors.axt.com/Investors/news/news-details/2026/AXT-Inc--Announces-Third-Quarter-2026-Financial-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-axti.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "BE",
+      "name": "Bloom Energy",
+      "constraints": [
+        "C52"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 142.39,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/BE/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.48508299280367406,
+      "peakDrawdown": -0.518594901616066,
+      "avgDollarVolume": 3352649703.75,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "现场电源交付可缩短等待，尚不能等同不可替代电力垄断",
+      "counterevidence": "燃料成本、服务义务、项目融资与扩产现金",
+      "sourceUrl": "https://investor.bloomenergy.com/press-releases/press-release-details/2026/Bloom-Energy-Reports-Record-Third-Quarter-2026-Financial-Results-and-Raises-Full-Year-2026-Guidance/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-be.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "BESIY",
+      "name": "BE Semiconductor Industries",
+      "constraints": [
+        "C20",
+        "C09"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 154.61,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/BESIY/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.3035271859092752,
+      "peakDrawdown": -0.33259949926616583,
+      "avgDollarVolume": 4627474.8,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "混合键合工艺导入具潜力，量产订单胜过路线图",
+      "counterevidence": "客户采用节奏、TCB共存及较高利润预期",
+      "sourceUrl": "https://www.besi.com/investor-relations/press-releases/details/be-semiconductor-industries-nv-announces-q3-2026-results/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-besiy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CAMT",
+      "name": "Camtek",
+      "constraints": [
+        "C20"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 89.2,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CAMT/history/",
+      "priceReturn": -0.41067653276955607,
+      "peakDrawdown": -0.4600157394515406,
+      "avgDollarVolume": 58666894.3,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "封装检测复杂度提升可能增加单片检测价值",
+      "counterevidence": "竞争设备通过资格、客户集中与重复订单",
+      "sourceUrl": "https://www.camtek.com/news-and-events/camtek-announces-results-for-the-third-quarter-of-2026/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-camt.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CARR",
+      "name": "Carrier",
+      "constraints": [
+        "C60"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 49.96,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CARR/history/",
+      "priceReturn": -0.09591024249004698,
+      "peakDrawdown": -0.13608853536226873,
+      "avgDollarVolume": 390888973.6,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "大型冷机交付与维保有价值，需剔除资产减值和一次性税费影响",
+      "counterevidence": "长约最低量不是已收现金，住宅周期与收购整合",
+      "sourceUrl": "https://ir.carrier.com/news/news-details/2026/Carrier-Reports-Third-Quarter-2026-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-carr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CAT",
+      "name": "Caterpillar",
+      "constraints": [
+        "C61"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 510.45,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CAT/history/",
+      "priceReturn": -0.3682627690251359,
+      "peakDrawdown": -0.4088182155100528,
+      "avgDollarVolume": 2452638959.4,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "大功率发动机与服务网络提供交付优势",
+      "counterevidence": "矿业建筑周期、金融子公司杠杆和数据中心纯度",
+      "sourceUrl": "https://www.caterpillar.com/en/news/corporate-press-releases/h/3q26-results-caterpillar-inc.html",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-cat.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CBRS",
+      "name": "Cerebras",
+      "constraints": [
+        "C04"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 82.67,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CBRS/history/",
+      "priceReturn": -0.6107998681794642,
+      "peakDrawdown": -0.6107998681794642,
+      "avgDollarVolume": 1368728862.6,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "专用架构需以客户真实任务成本和复购验证",
+      "counterevidence": "单一大客户、替代软件栈与增长融资",
+      "sourceUrl": "https://investors.cerebras.ai/news-releases/news-release-details/cerebras-systems-delivers-record-revenue-third-quarter-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-cbrs.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CCJ",
+      "name": "Cameco",
+      "constraints": [
+        "C53"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 58.0,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CCJ/history/",
+      "priceReturn": -0.3868273601860662,
+      "peakDrawdown": -0.3868273601860662,
+      "avgDollarVolume": 313456840.85,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "核燃料供应及长约有价值，但交付价格与现货铀价不同",
+      "counterevidence": "矿山扰动、合营投入、长期采购承诺",
+      "sourceUrl": "https://www.cameco.com/media/news/cameco-reports-2026-third-quarter-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ccj.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CDNS",
+      "name": "Cadence Design Systems",
+      "constraints": [
+        "C68",
+        "C69"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 281.58,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CDNS/history/",
+      "priceReturn": -0.07053969301864993,
+      "peakDrawdown": -0.2168544013350021,
+      "avgDollarVolume": 752727432.4,
+      "completeWindow": true,
+      "decision": "价格等待",
+      "rationale": "设计工作流收费值得长期研究；有机续用必须覆盖SBC和并购",
+      "counterevidence": "经常性收入增长不自动转成股东现金",
+      "sourceUrl": "https://www.cadence.com/en_US/home/company/newsroom/press-releases/pr-ir/2026/cadence-reports-third-quarter-2026-financial-results.html",
+      "evidenceStatus": "沿用11月11日已归档同一Q3原件",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-cdns.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "CEG",
+      "name": "Constellation Energy",
+      "constraints": [
+        "C52"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 237.41,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CEG/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.0988764897897213,
+      "peakDrawdown": -0.20968708388814905,
+      "avgDollarVolume": 1015119911.7,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "可用核电与可靠交付有价值，PPA须穿透地点和输电约束",
+      "counterevidence": "发电波动、监管及并购债务，不按普通工业PE比较",
+      "sourceUrl": "https://www.constellationenergy.com/news/2026/11/constellation-reports-third-quarter-2026-results.html",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ceg.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CIFR",
+      "name": "Cipher Digital",
+      "constraints": [
+        "C65"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 5.43,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CIFR/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.7155578837087481,
+      "peakDrawdown": -0.7155578837087481,
+      "avgDollarVolume": 380975972.45,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "电力园区由矿业转向算力的价值需客户接受与收费支持",
+      "counterevidence": "建设融资和客户集中、改名不改变项目风险",
+      "sourceUrl": "https://investors.cipherdigital.com/news-releases/news-release-details/cipher-digital-provides-third-quarter-2026-business-update/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-cifr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CLF",
+      "name": "Cleveland-Cliffs",
+      "constraints": [
+        "C50"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 10.67,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CLF/history/",
+      "priceReturn": -0.1484437350359138,
+      "peakDrawdown": -0.2522775052557813,
+      "avgDollarVolume": 221861105.5,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "取向硅钢业务有特定供给能力，集团钢铁风险更大",
+      "counterevidence": "钢价周期、负债及卡点利润占比不足",
+      "sourceUrl": "https://www.clevelandcliffs.com/investors/news-events/press-releases/detail/705/cleveland-cliffs-reports-third-quarter-2026-results",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-clf.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CLS",
+      "name": "Celestica",
+      "constraints": [
+        "C35"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 201.8,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CLS/history/",
+      "priceReturn": -0.43328933696537386,
+      "peakDrawdown": -0.4802184215948897,
+      "avgDollarVolume": 997115149.65,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "交换系统设计与制造受益需求，但利润率和现金要分别看",
+      "counterevidence": "收入/EPS上调同时FCF指引下调、增发与营运资金",
+      "sourceUrl": "https://corporate.celestica.com/news-releases/news-release-details/celestica-announces-third-quarter-2026-financial-results-and",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-cls.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CMI",
+      "name": "Cummins",
+      "constraints": [
+        "C61"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 403.61,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CMI/history/",
+      "priceReturn": -0.23287020318172313,
+      "peakDrawdown": -0.25562051603622216,
+      "avgDollarVolume": 782743986.0,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "发动机与电力系统交付、服务网络已有现金基础，需与卡车周期一起估值",
+      "counterevidence": "剔除税项利好，检查库存、应收及非AI业务下行",
+      "sourceUrl": "https://investor.cummins.com/news/detail/705/cummins-reports-strong-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-cmi.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "COHR",
+      "name": "Coherent",
+      "constraints": [
+        "C30",
+        "C31"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 187.22,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/COHR/history/",
+      "priceReturn": -0.3968233512677599,
+      "peakDrawdown": -0.4466840052015605,
+      "avgDollarVolume": 2180406719.85,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "光源与材料平台具资格积累，分部组合比光通信总收入更重要",
+      "counterevidence": "债务、客户议价、扩产和传统业务",
+      "sourceUrl": "https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-first-quarter-fiscal-2027-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-cohr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CRDO",
+      "name": "Credo Technology",
+      "constraints": [
+        "C34",
+        "C36"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 99.86,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CRDO/history/",
+      "priceReturn": -0.4814083921894474,
+      "peakDrawdown": -0.5477969478784586,
+      "avgDollarVolume": 1105209952.6,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高速连接方案具功耗与可靠性价值，持续份额须客户平台验证",
+      "counterevidence": "SBC占用、客户集中和新一代架构替代",
+      "sourceUrl": "https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-First-Quarter-of-Fiscal-Year-2027-Financial-Results/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-crdo.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "CRWV",
+      "name": "CoreWeave",
+      "constraints": [
+        "C66"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 39.51,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/CRWV/history/",
+      "priceReturn": -0.5446058091286308,
+      "peakDrawdown": -0.5692324465765373,
+      "avgDollarVolume": 3645215102.15,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "算力出租可增长，但租金首先覆盖设备、利息与租赁义务",
+      "counterevidence": "客户融资、折旧年限、利用率与再融资",
+      "sourceUrl": "https://investors.coreweave.com/news/news-details/2026/CoreWeave-Reports-Strong-Third-Quarter-2026-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-crwv.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "DELL",
+      "name": "Dell",
+      "constraints": [
+        "C42"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 278.02,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/DELL/history/",
+      "priceReturn": -0.4935145376375428,
+      "peakDrawdown": -0.5256117121113879,
+      "avgDollarVolume": 2844646040.8,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "整机交付有规模优势，利润保留能力须与收入增长分开",
+      "counterevidence": "当前最新是FY27Q2；11月24日结果尚未发生，薄利与营运资金",
+      "sourceUrl": "https://investors.delltechnologies.com/news-events/press-releases/detail/1653/dell-technologies-delivers-second-quarter-fiscal-2027-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-dell.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "DLR",
+      "name": "Digital Realty",
+      "constraints": [
+        "C64"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 162.46,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/DLR/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.1249124697010503,
+      "peakDrawdown": -0.1249124697010503,
+      "avgDollarVolume": 524128904.25,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "已起租数据中心有租金基础，须按AFFO及开发回报比较",
+      "counterevidence": "债务、开发资本开支和预租未起租",
+      "sourceUrl": "https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-dlr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "DNKAY",
+      "name": "Denka",
+      "constraints": [
+        "C26"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": null,
+      "priceDate": null,
+      "priceUrl": null,
+      "priceReturn": null,
+      "peakDrawdown": null,
+      "avgDollarVolume": null,
+      "completeWindow": false,
+      "decision": "暂不入选",
+      "rationale": "高端填料资格值得保留，但集团现金不能自动归于该产品",
+      "counterevidence": "化工周期、业务纯度与OTC信息不足",
+      "sourceUrl": "https://www.denka.co.jp/eng/storage/news/pdf/608/20261109_denka_ir_fs_en.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-dnkay.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "DOV",
+      "name": "Dover / CPC",
+      "constraints": [
+        "C57"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 194.29,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/DOV/history/",
+      "priceReturn": 0.04154604910474968,
+      "peakDrawdown": -0.1001343152239359,
+      "avgDollarVolume": 274056581.75,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "快接头和温控零部件有局部资格优势",
+      "counterevidence": "集团混合且产品经济租未单列，先等净现金贡献证据",
+      "sourceUrl": "https://investors.dovercorporation.com/news-releases/news-release-details/dover-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-dov.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "DOW",
+      "name": "Dow",
+      "constraints": [
+        "C57"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 29.03,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/DOW/history/",
+      "priceReturn": 0.029432624113475248,
+      "peakDrawdown": -0.16340057636887617,
+      "avgDollarVolume": 267959730.05,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "冷却液参与供应不等持续定价权",
+      "counterevidence": "大宗化工周期与产能使AI暴露被稀释",
+      "sourceUrl": "https://investors.dow.com/en/news/news-details/2026/Dow-reports-third-quarter-2026-results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-dow.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "DSCSY",
+      "name": "DISCO",
+      "constraints": [
+        "C20"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 24.1,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/DSCSY/history/",
+      "priceReturn": -0.3186316087079445,
+      "peakDrawdown": -0.4091689139494974,
+      "avgDollarVolume": 14481683.8,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "切割研磨设备与耗材形成工艺黏性；正确发行人为日本DISCO",
+      "counterevidence": "出货与验收错期、先进封装资本开支及ADR单位",
+      "sourceUrl": "https://www-hq.disco.co.jp/eg/ir/library/doc/film/20261022.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-dscsy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ECL",
+      "name": "CoolIT / Ecolab",
+      "constraints": [
+        "C57"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 294.7,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ECL/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": 0.0669031931069437,
+      "peakDrawdown": -0.06447414367797843,
+      "avgDollarVolume": 495826351.85,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "水处理服务与客户现场流程产生黏性，AI只是增长来源之一",
+      "counterevidence": "数据中心增量贡献与集团估值不能混同",
+      "sourceUrl": "https://investor.ecolab.com/news/news-details/2026/Ecolab-Delivers-Strong-and-Accelerating-Operating-Performance-Reported-Diluted-EPS-1-95-Adjusted-Diluted-EPS-2-18-5-2026-Adjusted-Diluted-EPS-Outlook-8-10---8-20-8---9/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ecl.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "EME",
+      "name": "EMCOR Group",
+      "constraints": [
+        "C63"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 603.32,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/EME/history/",
+      "priceReturn": -0.20248512888301384,
+      "peakDrawdown": -0.2682773007325473,
+      "avgDollarVolume": 350981916.05,
+      "completeWindow": true,
+      "decision": "价值候选",
+      "rationale": "复杂机电工程的劳动力与执行能力有区域价值，已有经营现金支持",
+      "counterevidence": "项目取消、成本超支、收购现金和预收回吐",
+      "sourceUrl": "https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-eme.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "ENTG",
+      "name": "Entegris",
+      "constraints": [
+        "C29"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 124.53,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ENTG/history/",
+      "priceReturn": -0.17589835219376615,
+      "peakDrawdown": -0.2539539899352983,
+      "avgDollarVolume": 552824337.0,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "材料与过滤资格具有复购特征，需拆耗材增长和新增厂区投入",
+      "counterevidence": "债务、认证放量、现金回收与CMP/过滤混合",
+      "sourceUrl": "https://investor.entegris.com/news/news-details/2026/Entegris-Reports-Results-for-Third-Quarter-of-2026/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-entg.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "EQIX",
+      "name": "Equinix",
+      "constraints": [
+        "C64"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 968.22,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/EQIX/history/",
+      "priceReturn": -0.08594679304420061,
+      "peakDrawdown": -0.09745798260577754,
+      "avgDollarVolume": 769937890.0,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "互联密度和客户迁移成本提供租金基础",
+      "counterevidence": "AFFO需扣维持投入，开发回报、租赁和债务共同核算",
+      "sourceUrl": "https://investor.equinix.com/news-events/press-releases/detail/1128/equinix-reports-third-quarter-results-and-raises-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-eqix.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ETN",
+      "name": "Boyd Thermal / Eaton",
+      "constraints": [
+        "C57",
+        "C51",
+        "C58",
+        "C62"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 311.33,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ETN/history/",
+      "priceReturn": -0.2964134782706954,
+      "peakDrawdown": -0.3005234896313105,
+      "avgDollarVolume": 1176819422.5,
+      "completeWindow": true,
+      "decision": "价格等待",
+      "rationale": "配电认证与安装基础强，交期和服务可保留溢价",
+      "counterevidence": "并购后负债与现金转化、订单高峰不能永久外推",
+      "sourceUrl": "https://www.eaton.com/us/en-us/company/news-insights/news-releases/2026/eaton-reports-record-third-quarter-2026-results.html",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-etn.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "FCX",
+      "name": "Freeport-McMoRan",
+      "constraints": [
+        "C54"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 45.99,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/FCX/history/",
+      "priceReturn": -0.3814391392064559,
+      "peakDrawdown": -0.3814391392064559,
+      "avgDollarVolume": 885860127.5,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "铜是电网输入，但矿业利润主要受商品价格驱动",
+      "counterevidence": "矿山及政策风险，AI需求不能独占解释铜价",
+      "sourceUrl": "https://investors.fcx.com/investors/news-releases/news-release-details/2026/Freeport-Reports-Third-Quarter-and-Nine-Month-2026-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-fcx.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "FIX",
+      "name": "Comfort Systems USA",
+      "constraints": [
+        "C63"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 1042.47,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/FIX/history/",
+      "priceReturn": -0.35853131749460043,
+      "peakDrawdown": -0.42657154172809086,
+      "avgDollarVolume": 886116196.05,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "机电交付能力与模块化施工可获订单，需检验持续利润率",
+      "counterevidence": "工程预收、项目集中和人力成本反转",
+      "sourceUrl": "https://investors.comfortsystemsusa.com/news-releases/news-release-details/comfort-systems-usa-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-fix.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "FJIKY",
+      "name": "Fujikura 藤仓",
+      "constraints": [
+        "C38",
+        "C33"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 6.34,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/FJIKY/history/",
+      "priceReturn": -0.6214925373134328,
+      "peakDrawdown": -0.660053619302949,
+      "avgDollarVolume": 9183602.961,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高密度光纤连接与封装工艺具有客户资格价值",
+      "counterevidence": "产品组合、产能响应、集团与ADR口径",
+      "sourceUrl": "https://www2.jpx.co.jp/disc/58030/140120261109569418.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-fjiky.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "FN",
+      "name": "Fabrinet",
+      "constraints": [
+        "C30",
+        "C33"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 285.04,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/FN/history/",
+      "priceReturn": -0.29410599306587415,
+      "peakDrawdown": -0.427619028494548,
+      "avgDollarVolume": 407593065.25,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "光学精密制造有客户黏性，代工价值需看验收和现金回报",
+      "counterevidence": "客户集中、新厂资本开支及收入增长快于利润",
+      "sourceUrl": "https://investor.fabrinet.com/news-releases/news-release-details/fabrinet-announces-first-quarter-fiscal-year-2027-financial",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-fn.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "FORM",
+      "name": "FormFactor",
+      "constraints": [
+        "C19"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 73.02,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/FORM/history/",
+      "priceReturn": -0.42052218077930326,
+      "peakDrawdown": -0.5109503717098653,
+      "avgDollarVolume": 147249814.1,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "探针卡适配复杂器件，验证复购与更换周期",
+      "counterevidence": "测试路线变化、客户集中和SBC",
+      "sourceUrl": "https://formfactorinc.gcs-web.com/news-releases/news-release-details/formfactor-inc-reports-2026-third-quarter-results/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-form.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "FUJIY",
+      "name": "Fujifilm",
+      "constraints": [
+        "C22"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 11.45,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/FUJIY/history/",
+      "priceReturn": 0.0832544938505202,
+      "peakDrawdown": 0.0,
+      "avgDollarVolume": 2716013.55,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "先进材料工厂与资格是长期选择权，非集团全部价值",
+      "counterevidence": "医疗影像等业务混合，材料回报与扩产投入未配对",
+      "sourceUrl": "https://ir.fujifilm.com/en/investors/ir-news/auto_20261104564498.html",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-fujiy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "FUWAY",
+      "name": "Furukawa 古河电工",
+      "constraints": [
+        "C38"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 4.66,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/FUWAY/history/",
+      "priceReturn": -0.6453576864535768,
+      "peakDrawdown": -0.6810403832991101,
+      "avgDollarVolume": 2440672.5,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "光纤与电缆需求有订单支撑，先看细分净价和产能",
+      "counterevidence": "原材料波动、传统业务、ADR流动性",
+      "sourceUrl": "https://www.furukawaelectric.com/en/ir/library/finalreport/pdf/2027/20261109.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-fuway.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "GEV",
+      "name": "GE Vernova／Prolec GE",
+      "constraints": [
+        "C48",
+        "C55",
+        "C49"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 699.33,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/GEV/history/",
+      "priceReturn": -0.2640800606137138,
+      "peakDrawdown": -0.3205176786078643,
+      "avgDollarVolume": 3624658473.25,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "燃机、电网设备与服务具长交付壁垒",
+      "counterevidence": "预收推动现金、并购和风电损失，不能简单年化峰值",
+      "sourceUrl": "https://www.gevernova.com/news/articles/ge-vernova-releases-third-quarter-2026-financial-results-announces-agreement-acquire",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-gev.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "GFS",
+      "name": "GlobalFoundries",
+      "constraints": [
+        "C32"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 35.56,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/GFS/history/",
+      "priceReturn": -0.2583941605839416,
+      "peakDrawdown": -0.29120988638628664,
+      "avgDollarVolume": 196418046.45,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "特色代工和硅光资格可受益新互联路线",
+      "counterevidence": "成熟制程利用率与资本投入，不等先进制程垄断",
+      "sourceUrl": "https://investors.gf.com/news-releases/news-release-details/globalfoundries-reports-third-quarter-2026-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-gfs.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "GLW",
+      "name": "Corning 康宁",
+      "constraints": [
+        "C38",
+        "C33"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 94.38,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/GLW/history/",
+      "priceReturn": -0.4089798985534473,
+      "peakDrawdown": -0.44143930875303306,
+      "avgDollarVolume": 1270965099.85,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "光纤材料与连接产品有工艺积累，需核实净价与现金",
+      "counterevidence": "传统业务混合、客户扩产同步及资本开支",
+      "sourceUrl": "https://investor.corning.com/news-and-events/news/news-details/2026/Corning-Delivers-Outstanding-Third-Quarter-Results1/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-glw.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "GNRC",
+      "name": "Generac",
+      "constraints": [
+        "C61"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 193.22,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/GNRC/history/",
+      "priceReturn": -0.06281224232429539,
+      "peakDrawdown": -0.14101538187961238,
+      "avgDollarVolume": 271660365.45,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "备用发电交付能力可参与数据中心项目",
+      "counterevidence": "住宅业务占比、功率规格差异与大机组竞争",
+      "sourceUrl": "https://investors.generac.com/news-releases/news-release-details/generac-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-gnrc.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "HRBAY",
+      "name": "HORIBA 堀场",
+      "constraints": [
+        "C82"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": null,
+      "priceDate": null,
+      "priceUrl": null,
+      "priceReturn": null,
+      "peakDrawdown": null,
+      "avgDollarVolume": null,
+      "completeWindow": false,
+      "decision": "条件观察",
+      "rationale": "过程计量及MFC的客户资格值得研究",
+      "counterevidence": "集团多元、半导体设备周期与OTC信息不足",
+      "sourceUrl": "https://static.horiba.com/fileadmin/Horiba/Company/Investor_Relations/IR_Library/Financial_Statements/2022-/20261113_FS_en_02_7Vl.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-hrbay.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "HSAI",
+      "name": "禾赛",
+      "constraints": [
+        "C81"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 11.83,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/HSAI/history/",
+      "priceReturn": -0.308187134502924,
+      "peakDrawdown": -0.308187134502924,
+      "avgDollarVolume": 24602212.1,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "激光雷达商业化已有产品，但机器人卡点租金未被证明",
+      "counterevidence": "汽车价格竞争、政策及机器人收入纯度",
+      "sourceUrl": "https://investor.hesaitech.com/news-releases/news-release-details/hesai-group-reports-third-quarter-2026-unaudited-financial",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-hsai.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "HTHIY",
+      "name": "Hitachi Energy / Hitachi",
+      "constraints": [
+        "C49",
+        "C55"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 29.33,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/HTHIY/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.19290038525041286,
+      "peakDrawdown": -0.21303997853501488,
+      "avgDollarVolume": 28237462.5,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "Hitachi Energy电网设备与服务有交付壁垒",
+      "counterevidence": "只能按日立母公司持有，不能将印度子公司财报当集团",
+      "sourceUrl": "https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Qpre.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-hthiy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "HUBB",
+      "name": "Hubbell",
+      "constraints": [
+        "C51"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 403.66,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/HUBB/history/",
+      "priceReturn": -0.12024061199136926,
+      "peakDrawdown": -0.1684143301538905,
+      "avgDollarVolume": 315282070.7995,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "电网连接和配电产品具认证与渠道优势",
+      "counterevidence": "并购增长需拆开，扩产、库存与客户议价",
+      "sourceUrl": "https://hubbell.gcs-web.com/news-releases/news-release-details/hubbell-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-hubb.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "IBIDY",
+      "name": "Ibiden",
+      "constraints": [
+        "C13",
+        "C24"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 6.89,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/IBIDY/history/",
+      "priceReturn": -0.5834340991535671,
+      "peakDrawdown": -0.6843792945487861,
+      "avgDollarVolume": 3346560.2385,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高端基板客户资格与良率可限制供给",
+      "counterevidence": "新增资本开支、CPU/GPU组合与ADR换算",
+      "sourceUrl": "https://www.ibiden.com/ir/items/en_kessannsetsumei2026Q2.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ibidy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "IESC",
+      "name": "IES Holdings",
+      "constraints": [
+        "C63"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 156.06,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/IESC/history/",
+      "priceReturn": -0.5139377705796244,
+      "peakDrawdown": -0.5434839842035981,
+      "avgDollarVolume": 104740416.15,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "机电与通信施工增长强，但利润的现金含量须打折检查",
+      "counterevidence": "应收、未结算工程、并购和拆股口径",
+      "sourceUrl": "https://iesholdingsinc.gcs-web.com/news-releases/news-release-details/ies-holdings-reports-fiscal-2026-fourth-quarter-and-full-year",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-iesc.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "IFNNY",
+      "name": "Infineon",
+      "constraints": [
+        "C44"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 48.75,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/IFNNY/history/",
+      "priceReturn": -0.2948068855778967,
+      "peakDrawdown": -0.3328315314082386,
+      "avgDollarVolume": 24613408.15,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "电源控制和功率器件有平台资格，先区分硅与SiC",
+      "counterevidence": "汽车周期、产能利用率和价格竞争",
+      "sourceUrl": "https://www.infineon.com/press-release/2026/infpr202611-025",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ifnny.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "INTC",
+      "name": "Intel",
+      "constraints": [
+        "C03",
+        "C11",
+        "C14"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 51.28,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/INTC/history/",
+      "priceReturn": -0.5859841756822218,
+      "peakDrawdown": -0.5974566292487636,
+      "avgDollarVolume": 9682945915.1,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "服务器CPU与封装能力仍有价值，转产需实际良率和交付验证",
+      "counterevidence": "资本开支、工艺执行、现金缺口及竞争替代",
+      "sourceUrl": "https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-intc.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "IREN",
+      "name": "IREN",
+      "constraints": [
+        "C65"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 11.82,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/IREN/history/",
+      "priceReturn": -0.75653964984552,
+      "peakDrawdown": -0.75653964984552,
+      "avgDollarVolume": 1553266593.4,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "电力与客户交付是共同条件，沿原批次窗口核验",
+      "counterevidence": "接受、回款、费用修订及资本义务，股价下跌不能替代履约",
+      "sourceUrl": "https://iren.gcs-web.com/news-releases/news-release-details/iren-reports-q1-fy27-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-iren.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "IRM",
+      "name": "Iron Mountain",
+      "constraints": [
+        "C64"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 102.22,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/IRM/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.13468212985693728,
+      "peakDrawdown": -0.13854710938816783,
+      "avgDollarVolume": 182765309.2,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "存储现金可支持数据中心扩张，但两类现金回报应分开",
+      "counterevidence": "开发资本开支、杠杆和AI业务纯度",
+      "sourceUrl": "https://investors.ironmountain.com/news/news-details/2026/Iron-Mountain-Reports-Third-Quarter-2026-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-irm.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ITW",
+      "name": "Brooks Instrument / Illinois Tool Works",
+      "constraints": [
+        "C82"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 273.57,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ITW/history/",
+      "priceReturn": 0.011461529929382097,
+      "peakDrawdown": -0.06774578292724487,
+      "avgDollarVolume": 367428699.7,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "工业技术组合具现金基础，但MFC只是其中小部分",
+      "counterevidence": "集团估值不是半导体气路卡点估值",
+      "sourceUrl": "https://investor.itw.com/news-and-events/news/news-details/2026/ITW-Reports-Third-Quarter-2026-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-itw.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "JCI",
+      "name": "Johnson Controls",
+      "constraints": [
+        "C60"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 130.18,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/JCI/history/",
+      "priceReturn": -0.11103523627424194,
+      "peakDrawdown": -0.18002015621063228,
+      "avgDollarVolume": 740141391.25,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "冷机控制和服务具安装基础，长期订单需转成现金",
+      "counterevidence": "业务处置、订单结构、工程执行与集团纯度",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/833444/000083344426000101/q4exh991xq4fy26earningsrel.htm",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-jci.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "JXAMY",
+      "name": "JX Advanced Metals",
+      "constraints": [
+        "C31"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 22.3,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/JXAMY/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.5354166666666667,
+      "peakDrawdown": -0.5354166666666667,
+      "avgDollarVolume": 38103.989285714284,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "InP与特种材料资格值得跟踪，需拆高端材料与冶炼",
+      "counterevidence": "扩产良率、净价、集团股数和ADR口径",
+      "sourceUrl": "https://www.jx-nmm.com/english/newsrelease/",
+      "evidenceStatus": "仅资料目录，财务全文待补",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-jxamy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "KKSIY",
+      "name": "Kokusai Electric",
+      "constraints": [
+        "C18"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": null,
+      "priceDate": null,
+      "priceUrl": null,
+      "priceReturn": null,
+      "peakDrawdown": null,
+      "avgDollarVolume": null,
+      "completeWindow": false,
+      "decision": "条件观察",
+      "rationale": "沉积设备工艺积累可形成收费能力",
+      "counterevidence": "客户投资周期、对华暴露及OTC载体核验",
+      "sourceUrl": "https://www2.jpx.co.jp/disc/65250/140120261109568592.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-kksiy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "KLAC",
+      "name": "KLA/Orbotech",
+      "constraints": [
+        "C17",
+        "C41"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 126.87,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/KLAC/history/",
+      "priceReturn": -0.32630628717077315,
+      "peakDrawdown": -0.38677558122673883,
+      "avgDollarVolume": 2207338889.15,
+      "completeWindow": true,
+      "decision": "价格等待",
+      "rationale": "过程控制与良率学习形成强工艺黏性",
+      "counterevidence": "当前现金收益率、客户资本开支及十拆一口径",
+      "sourceUrl": "https://ir.kla.com/news-events/press-releases/detail/523/kla-corporation-reports-fiscal-2027-first-quarter-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-klac.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "KXIAY",
+      "name": "Kioxia Holdings",
+      "constraints": [
+        "C07"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 3.97,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/KXIAY/history/",
+      "priceReturn": -0.6992424242424242,
+      "peakDrawdown": -0.6992424242424242,
+      "avgDollarVolume": 38243223.989,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "NAND/企业SSD需求强，但正常化利润须跨供给周期",
+      "counterevidence": "价格暴涨后的低PE、同步扩产及债务",
+      "sourceUrl": "https://www.kioxia-holdings.com/en-jp/ir.html",
+      "evidenceStatus": "仅资料目录，财务全文待补",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-kxiay.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "LEU",
+      "name": "Centrus",
+      "constraints": [
+        "C53"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 81.43,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/LEU/key-statistics/",
+      "priceReturn": null,
+      "peakDrawdown": null,
+      "avgDollarVolume": null,
+      "completeWindow": false,
+      "decision": "事件观察",
+      "rationale": "浓缩资格与本土产能有政策稀缺性",
+      "counterevidence": "政府合同、订单时点、建设资金与产能兑现",
+      "sourceUrl": "https://investors.centrusenergy.com/news-releases/news-release-details/centrus-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-leu.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "LGRDY",
+      "name": "Legrand",
+      "constraints": [
+        "C51"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 27.4,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/LGRDY/history/",
+      "priceReturn": -0.151965335809347,
+      "peakDrawdown": -0.17593984962406017,
+      "avgDollarVolume": 6141199.5,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "配电和机房电气产品有安装基础，数据中心占比需核实",
+      "counterevidence": "收购、现金转化、欧洲与ADR口径",
+      "sourceUrl": "https://www.legrand.com/sites/default/files/Documents_PDF_Legrand/Finance/2026/9m/Legrand_Press_Release_Results_9M2026_1793791550.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-lgrdy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "LIN",
+      "name": "Linde",
+      "constraints": [
+        "C23"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 502.83,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/LIN/history/",
+      "priceReturn": 0.08156417371104085,
+      "peakDrawdown": -0.045047953660620976,
+      "avgDollarVolume": 1140259671.95,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "气体长期合同和现场供气切换成本较强",
+      "counterevidence": "半导体气体只是集团部分，估值与增长持续性",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1707925/000165495426009199/lin_ex991.htm",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-lin.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "LITE",
+      "name": "Lumentum",
+      "constraints": [
+        "C31"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 460.54,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/LITE/history/",
+      "priceReturn": -0.5130013641122166,
+      "peakDrawdown": -0.5936650785247927,
+      "avgDollarVolume": 4270435585.15,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高功率光源资格与产能可形成稀缺供给",
+      "counterevidence": "客户多供、资本开支、旧业务及市场高增长要求",
+      "sourceUrl": "https://www.investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-lite.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "LRCX",
+      "name": "Lam Research",
+      "constraints": [
+        "C18"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 183.27,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/LRCX/history/",
+      "priceReturn": -0.4106315924877797,
+      "peakDrawdown": -0.4725891392558059,
+      "avgDollarVolume": 2974733968.35,
+      "completeWindow": true,
+      "decision": "价值候选",
+      "rationale": "刻蚀沉积复杂度与安装基础有收费能力，现金比设备订单更关键",
+      "counterevidence": "存储资本开支周期、营运资金释放不可永久年化",
+      "sourceUrl": "https://newsroom.lamresearch.com/content/dam/newsroom/press_release_pdfs/2026-10-21-Lam-Research-Corporation-Reports-Financial-Results-for-the-Quarter-Ended-September-27%2C-2026.pdf",
+      "evidenceStatus": "补取发行人PDF；SEC交叉核验",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/lrcx-release-pdf.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "LSRCY",
+      "name": "Lasertec",
+      "constraints": [
+        "C17"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 35.01,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/LSRCY/history/",
+      "priceReturn": -0.3405537766057639,
+      "peakDrawdown": -0.42132231404958675,
+      "avgDollarVolume": 9443579.7,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "掩膜检测具技术壁垒与客户资格",
+      "counterevidence": "验收时点、单类设备周期和ADR换算",
+      "sourceUrl": "https://www.lasertec.co.jp/en/ir/",
+      "evidenceStatus": "仅资料目录，财务全文待补",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-lsrcy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MCHP",
+      "name": "Microchip",
+      "constraints": [
+        "C47"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 55.44,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MCHP/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.26879451332102344,
+      "peakDrawdown": -0.3196711252914468,
+      "avgDollarVolume": 1141809328.85,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "PCIe产品有接口价值，但集团主要由更广泛MCU/模拟周期决定",
+      "counterevidence": "库存、杠杆及卡点暴露不足",
+      "sourceUrl": "https://ir.microchip.com/news-events/press-releases/detail/1426/microchip-technology-announces-financial-results-for-second-quarter-of-fiscal-year-2027",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mchp.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MHVIY",
+      "name": "三菱重工 / Mitsubishi Power",
+      "constraints": [
+        "C48"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 8.19,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MHVIY/history/",
+      "priceReturn": -0.34792993630573255,
+      "peakDrawdown": -0.34792993630573255,
+      "avgDollarVolume": 51047098.85,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "大型燃机交付及服务有长期能力",
+      "counterevidence": "项目执行、其他业务与ADR口径影响股东回报",
+      "sourceUrl": "https://www.mhi.com/jp/finance/library/result/pdf/fy20262q/kessan_tansin.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mhviy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MIELY",
+      "name": "Mitsubishi Electric",
+      "constraints": [
+        "C31"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 53.12,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MIELY/history/",
+      "priceReturn": -0.20763723150358004,
+      "peakDrawdown": -0.22134271474640865,
+      "avgDollarVolume": 16348433.75,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "光器件与工业能力具资格基础，先隔离光通信现金贡献",
+      "counterevidence": "集团业务混合、客户多供与汇率",
+      "sourceUrl": "https://www.mitsubishielectric.com/en/pr/2026/pdf/1030_co1-1.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-miely.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MKSI",
+      "name": "MKS",
+      "constraints": [
+        "C82",
+        "C41"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 184.52,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MKSI/history/",
+      "priceReturn": -0.29131620386373236,
+      "peakDrawdown": -0.3443019082477524,
+      "avgDollarVolume": 333004253.6,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "气路控制与材料加工进入工艺流程，复购可支持现金",
+      "counterevidence": "收购债务、半导体周期及产品归属需分开",
+      "sourceUrl": "https://investor.mks.com/news-releases/news-release-details/mks-inc-reports-third-quarter-2026-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mksi.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MP",
+      "name": "MP Materials",
+      "constraints": [
+        "C76"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 33.95,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MP/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.33483542319749204,
+      "peakDrawdown": -0.33483542319749204,
+      "avgDollarVolume": 251536915.8,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "稀土本土供应链有政策支持，但商业回报尚受建设与价格约束",
+      "counterevidence": "补贴、包销条款和资本投入，不当成熟垄断估值",
+      "sourceUrl": "https://investors.mpmaterials.com/investor-news/news-details/2026/MP-Materials-Reports-Third-Quarter-2026-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mp.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MPWR",
+      "name": "MPS / Monolithic Power Systems",
+      "constraints": [
+        "C44"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 1142.05,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MPWR/history/",
+      "priceReturn": -0.17279917718126636,
+      "peakDrawdown": -0.22828723756495428,
+      "avgDollarVolume": 1477566173.9,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "电源管理设计导入与功率密度可形成价值",
+      "counterevidence": "竞争方案、客户集中、SBC与预期溢价",
+      "sourceUrl": "https://media.monolithicpower.com/investor-relations/press-releases/Q3_2026_MPS_Earnings_Commentary.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mpwr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MRAAY",
+      "name": "村田 Murata",
+      "constraints": [
+        "C45"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 13.52,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MRAAY/history/",
+      "priceReturn": -0.475968992248062,
+      "peakDrawdown": -0.515759312320917,
+      "avgDollarVolume": 70281597.5,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高容MLCC工艺与客户资格有优势",
+      "counterevidence": "消费电子周期、规格替代和扩产",
+      "sourceUrl": "https://corporate.murata.com/ja-jp/newsroom/news/irnews/irnews/2026/1030",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mraay.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MRVL",
+      "name": "Marvell Technology",
+      "constraints": [
+        "C02",
+        "C35",
+        "C34",
+        "C36"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 122.28,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MRVL/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.5339228540936118,
+      "peakDrawdown": -0.5739521271035852,
+      "avgDollarVolume": 5436779516.75,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "定制ASIC及互联有设计机会，须验证量产贡献和现金",
+      "counterevidence": "最新为FY27Q2，客户集中、并购/SBC与承诺投入",
+      "sourceUrl": "https://investor.marvell.com/sec-filings/all-sec-filings/content/0001835632-26-000022/q227_8kx812026ex-991.htm",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mrvl.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MTSI",
+      "name": "MACOM Technology Solutions Holdings",
+      "constraints": [
+        "C30",
+        "C34"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 194.91,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MTSI/history/",
+      "priceReturn": -0.3031213128821195,
+      "peakDrawdown": -0.44417828727863806,
+      "avgDollarVolume": 453010538.35,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高频与光芯片制造/设计能力值得跟踪",
+      "counterevidence": "客户资格、产能利用率、并购及资本开支",
+      "sourceUrl": "https://ir.macom.com/news-releases/news-release-details/macom-reports-fiscal-fourth-quarter-and-fiscal-year-2026/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mtsi.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "MU",
+      "name": "Micron Technology / 美光",
+      "constraints": [
+        "C06",
+        "C07",
+        "C05"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 594.51,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/MU/history/",
+      "priceReturn": -0.4576430448109765,
+      "peakDrawdown": -0.4582509408687887,
+      "avgDollarVolume": 25726056208.5,
+      "completeWindow": true,
+      "decision": "周期比较",
+      "rationale": "HBM/DRAM短缺带来现金，但用低谷和扩产后的利润检验现价",
+      "counterevidence": "峰值毛利、客户预付及供给响应；低PE不是持久性证明",
+      "sourceUrl": "https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-mu.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "NBIS",
+      "name": "Nebius",
+      "constraints": [
+        "C66"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 81.31,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/NBIS/history/",
+      "priceReturn": -0.6556411993901405,
+      "peakDrawdown": -0.6745907872093488,
+      "avgDollarVolume": 4020362386.55,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "算力服务快速增长，股东回报依赖现金而非合同总额",
+      "counterevidence": "融资、设备折旧、客户集中与利用率",
+      "sourceUrl": "https://assets.nebius.com/assets/508584f1-b73d-484f-b64f-f96a5bc3b515/Nebius%20Q3%202026%20Financial%20Results%20Press%20Release.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-nbis.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "NEXNY",
+      "name": "Nexans",
+      "constraints": [
+        "C54"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 65.25,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/NEXNY/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.20716889428918583,
+      "peakDrawdown": -0.20716889428918583,
+      "avgDollarVolume": 69702.45428571428,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高压电缆资格、施工和交付能力可收费",
+      "counterevidence": "原材料成本传导、订单时间和集团转换",
+      "sourceUrl": "https://www.nexans.com/app/uploads/2026/10/2026-10-22-pr-nexans-q3-2026.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-nexny.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "NGCOY",
+      "name": "Nagase",
+      "constraints": [
+        "C10"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": null,
+      "priceDate": null,
+      "priceUrl": null,
+      "priceReturn": null,
+      "peakDrawdown": null,
+      "avgDollarVolume": null,
+      "completeWindow": false,
+      "decision": "条件观察",
+      "rationale": "封装材料配方和客户资格值得保留",
+      "counterevidence": "母公司贸易业务稀释纯度，需取得产品现金",
+      "sourceUrl": "https://www.nagase.co.jp/assetfiles/uploads/20261106_IR_01e.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ngcoy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "NOVT",
+      "name": "ATI/Novanta",
+      "constraints": [
+        "C80"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 101.99,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/NOVT/history/",
+      "priceReturn": -0.29257127002843863,
+      "peakDrawdown": -0.3253737266834238,
+      "avgDollarVolume": 74371450.25,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "精密运动与传感业务有技术，但机器人六维力租金未证实",
+      "counterevidence": "小市场增长、收购和集团业务归属",
+      "sourceUrl": "https://investors.novanta.com/news/news-details/2026/Novanta-Announces-Financial-Results-for-the-Third-Quarter-2026/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-novt.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "NPSCY",
+      "name": "Nippon Steel / 日本制铁",
+      "constraints": [
+        "C50"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 4.25,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/NPSCY/history/",
+      "priceReturn": -0.05764966740576494,
+      "peakDrawdown": -0.05764966740576494,
+      "avgDollarVolume": 710650.2,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "取向硅钢工艺有局部壁垒，母体仍是钢铁周期",
+      "counterevidence": "债务、并购与大宗钢利润压过特定卡点",
+      "sourceUrl": "https://www.nipponsteel.com/en/ir/library/settlement/pdf/20261105_100.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-npscy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "NRG",
+      "name": "NRG Energy",
+      "constraints": [
+        "C52"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 87.8,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/NRG/history/",
+      "priceReturn": -0.1454987834549879,
+      "peakDrawdown": -0.19160298315072277,
+      "avgDollarVolume": 368926664.45,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "可调度电源与客户合同需逐区域判断",
+      "counterevidence": "对冲、燃料、债务和并购，不用签约量代替可用电",
+      "sourceUrl": "https://investors.nrg.com/news-releases/news-release-details/nrg-energy-reports-third-quarter-2026-results-reaffirms-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-nrg.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "NVDA",
+      "name": "NVIDIA",
+      "constraints": [
+        "C01",
+        "C35",
+        "C03",
+        "C33"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 125.53,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/NVDA/history/",
+      "priceReturn": -0.45152269847511683,
+      "peakDrawdown": -0.47529677311486374,
+      "avgDollarVolume": 48161635945.5,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "GPU生态与现金规模强，但治理及客户融资需独立审查",
+      "counterevidence": "CEO更替、应收和资金循环；不把未经证实指控写成事实",
+      "sourceUrl": "https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-nvda.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "NVT",
+      "name": "nVent",
+      "constraints": [
+        "C51"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 101.84,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/NVT/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.3738702735936059,
+      "peakDrawdown": -0.41403912543153054,
+      "avgDollarVolume": 413109496.25,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "电气连接保护及配电平台具有资格与交付价值",
+      "counterevidence": "并购后现金/债务、订单增长能否转为每股现金",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1720635/000162828026068391/q32026nvtpressrelease.htm",
+      "evidenceStatus": "SEC网页已核；抓取服务失败，保留差异",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-nvt.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "NVTS",
+      "name": "Navitas Semiconductor",
+      "constraints": [
+        "C44"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 6.08,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/NVTS/history/",
+      "priceReturn": -0.5120385232744784,
+      "peakDrawdown": -0.5120385232744784,
+      "avgDollarVolume": 122679440.55,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "GaN平台是新路线选择权，先验证规模收入和现金",
+      "counterevidence": "持续亏损、客户资格、稀释和路线竞争",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1821769/000162828026069551/nvts-20260930.htm",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-nvts.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "OKLO",
+      "name": "Oklo",
+      "constraints": [
+        "C52"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 19.85,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/OKLO/history/",
+      "priceReturn": -0.5092707045735476,
+      "peakDrawdown": -0.5092707045735476,
+      "avgDollarVolume": 252254936.85,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "未来核能项目有选择权，当前不是成熟可收费电力",
+      "counterevidence": "许可、燃料、建设成本与多年现金消耗",
+      "sourceUrl": "https://investor.oklo.com/news/news-details/2026/Oklo-Publishes-Third-Quarter-2026-Financial-Results-and-Business-Update/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-oklo.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ON",
+      "name": "onsemi",
+      "constraints": [
+        "C44"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 60.84,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ON/history/",
+      "priceReturn": -0.17336956521739122,
+      "peakDrawdown": -0.29509906152241916,
+      "avgDollarVolume": 778868748.9,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "功率及传感设计导入有基础，需分AI与车用器件",
+      "counterevidence": "SiC供给过剩、客户库存与利用率",
+      "sourceUrl": "https://www.onsemi.com/company/newsroom/news-and-insights/onsemi-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-on.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ONTO",
+      "name": "Onto Innovation",
+      "constraints": [
+        "C20"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 170.16,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ONTO/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.400443958986646,
+      "peakDrawdown": -0.4808554779265949,
+      "avgDollarVolume": 234976066.1,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "先进封装计量检测具工艺接口机会",
+      "counterevidence": "客户验收、竞争资格与收入组合",
+      "sourceUrl": "https://investors.ontoinnovation.com/news/news-details/2026/Onto-Innovation-Reports-2026-Third-Quarter-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-onto.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "ORCL",
+      "name": "Oracle",
+      "constraints": [
+        "C66"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 101.19,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/ORCL/history/",
+      "priceReturn": -0.3217828418230563,
+      "peakDrawdown": -0.3217828418230563,
+      "avgDollarVolume": 5215546308.6,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "数据库现金与云扩张必须分拆，资金到位声明是公司主张",
+      "counterevidence": "客户集中、资本承诺与FY28后转正目标未兑现",
+      "sourceUrl": "https://investor.oracle.com/investor-news/news-details/2026/Oracle-Announces-Q1-Results-Driven-by-Triple-Digit-Growth-in-Cloud-Infrastructure-Revenues/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-orcl.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "PCRHY",
+      "name": "Panasonic Holdings",
+      "constraints": [
+        "C40"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 16.39,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/PCRHY/history/",
+      "priceReturn": -0.4156862745098039,
+      "peakDrawdown": -0.45384871709430186,
+      "avgDollarVolume": 9974464.3,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高端CCL材料资格值得跟踪，不能与集团全部电子业务等同",
+      "counterevidence": "汽车电池等资本开支、纯度与ADR口径",
+      "sourceUrl": "https://news.panasonic.com/global/press/en261030-2",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-pcrhy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "PEG",
+      "name": "PSEG",
+      "constraints": [
+        "C52"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 73.9,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/PEG/history/",
+      "priceReturn": 0.06915509259259256,
+      "peakDrawdown": -0.02839863265842746,
+      "avgDollarVolume": 239337785.45,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "核电与公用事业有现金基础，但AI短缺租金需穿透监管",
+      "counterevidence": "受监管回报、接入条款及资本投入",
+      "sourceUrl": "https://investor.pseg.com/investor-news-and-events/financial-news/financial-news-details/2026/PSEG-ANNOUNCES-THIRD-QUARTER-2026-RESULTS/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-peg.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "PH",
+      "name": "Parker-Hannifin",
+      "constraints": [
+        "C57"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 871.86,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/PH/history/",
+      "priceReturn": -0.09637767528631391,
+      "peakDrawdown": -0.11478206130509383,
+      "avgDollarVolume": 714939985.35,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "快接头等部件嵌入客户系统，工业服务与渠道有价值",
+      "counterevidence": "集团纯度和收购现金，不由液冷主题推高全部估值",
+      "sourceUrl": "https://investors.parker.com/news-events/press-releases/detail/515/parker-delivers-record-fiscal-2027-first-quarter-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ph.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "PKX",
+      "name": "POSCO Holdings",
+      "constraints": [
+        "C50"
+      ],
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "price": 44.84,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/PKX/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.2406435224386112,
+      "peakDrawdown": -0.2406435224386112,
+      "avgDollarVolume": 17517622.0,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "特钢是上游输入，但集团钢铁及材料周期更重要",
+      "counterevidence": "商品价格、资本开支与卡点占比",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/889132/000119312526442812/d191175d6k.htm",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-pkx.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "POET",
+      "name": "POET Technologies",
+      "constraints": [
+        "C33"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 3.42,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/POET/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.5813953488372092,
+      "peakDrawdown": -0.5813953488372092,
+      "avgDollarVolume": 41700445.95,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "光引擎集成路线需客户量产与净现金验证",
+      "counterevidence": "低收入基础、验证周期、融资稀释",
+      "sourceUrl": "https://www.poet-technologies.com/news/poet-technologies-reports-record-q3-2026-revenue-of-1-03m-up-244",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-poet.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "POWL",
+      "name": "Powell Industries",
+      "constraints": [
+        "C51"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 148.18,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/POWL/history/",
+      "priceReturn": -0.22782699322563837,
+      "peakDrawdown": -0.2760760173921539,
+      "avgDollarVolume": 130389405.35,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "定制开关设备与工程交付有能力，订单含非AI能源项目",
+      "counterevidence": "预收回吐、单个大项目和三拆一股数口径",
+      "sourceUrl": "https://powellindustriesinc.gcs-web.com/news-releases/news-release-details/powell-industries-announces-fourth-quarter-and-full-year-1",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-powl.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "PRYMY",
+      "name": "Prysmian 普睿司曼",
+      "constraints": [
+        "C38",
+        "C54"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 54.19,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/PRYMY/history/",
+      "priceReturn": -0.2724221267454351,
+      "peakDrawdown": -0.2724221267454351,
+      "avgDollarVolume": 8161782.5,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高压电缆工程与光缆各有驱动，需分别看回报",
+      "counterevidence": "铜价转嫁、收购债务、项目周期",
+      "sourceUrl": "https://www.prysmian.com/sites/www.prysmian.com/files/media/documents/investors/PR_Q326_ENGLISH.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-prymy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "PWR",
+      "name": "Quanta Services",
+      "constraints": [
+        "C63"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 559.03,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/PWR/history/",
+      "priceReturn": -0.13009040972254649,
+      "peakDrawdown": -0.22309466896436714,
+      "avgDollarVolume": 981738451.25,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "电网施工能力与劳动力难以迅速扩张",
+      "counterevidence": "大型项目执行、收购和营运资金，回报不能由订单额替代",
+      "sourceUrl": "https://investors.quantaservices.com/news-events/press-releases/detail/407/quanta-services-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-pwr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "QCOM",
+      "name": "Qualcomm（Alphawave业务暴露另核）",
+      "constraints": [
+        "C70"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 149.94,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/QCOM/history/",
+      "priceReturn": -0.2437585111211984,
+      "peakDrawdown": -0.25761251671040253,
+      "avgDollarVolume": 2475505571.2,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "授权与芯片现金基础值得研究，Alphawave属母公司小部分",
+      "counterevidence": "手机/客户自研、SBC、资本开支与AI纯度不足",
+      "sourceUrl": "https://s204.q4cdn.com/645488518/files/content_files/FY2026-4th-Quarter-Earnings-Release.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-qcom.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "RMBS",
+      "name": "Rambus",
+      "constraints": [
+        "C08",
+        "C69"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 66.35,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/RMBS/history/",
+      "priceReturn": -0.36953629798555687,
+      "peakDrawdown": -0.4184415812078185,
+      "avgDollarVolume": 146571980.2,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "内存接口芯片与IP授权有资格优势，收入性质应拆分",
+      "counterevidence": "代际替换、客户集中和增长预期",
+      "sourceUrl": "https://investor.rambus.com/press-releases/press-release-details/2026/Rambus-Reports-Third-Quarter-2026-Financial-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-rmbs.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "RNECY",
+      "name": "Renesas Electronics",
+      "constraints": [
+        "C44"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 7.05,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/RNECY/history/",
+      "priceReturn": -0.35439560439560436,
+      "peakDrawdown": -0.43600000000000005,
+      "avgDollarVolume": 14984365.85,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "电源与嵌入式平台具客户基础，AI只是部分需求",
+      "counterevidence": "车用库存、并购债务和价格竞争",
+      "sourceUrl": "https://www.renesas.com/en/about/newsroom/renesas-reports-financial-results-third-quarter-ended-september-30-2026",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-rnecy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SBGSY",
+      "name": "Schneider Electric",
+      "constraints": [
+        "C51",
+        "C57",
+        "C58"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 49.13,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SBGSY/history/",
+      "priceReturn": -0.2770747498528545,
+      "peakDrawdown": -0.2817251461988304,
+      "avgDollarVolume": 35039978.9,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "配电、UPS和液冷组合有交付优势，非大型变压器直接暴露",
+      "counterevidence": "并购、集团汇率及资本回报",
+      "sourceUrl": "https://www.se.com/ww/en/assets/pdf/release-Q3-revenues-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-sbgsy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SHECY",
+      "name": "Shin-Etsu Chemical",
+      "constraints": [
+        "C21",
+        "C22"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 15.91,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SHECY/history/",
+      "priceReturn": -0.1568627450980392,
+      "peakDrawdown": -0.19929542023150482,
+      "avgDollarVolume": 13505823.85,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "材料纯度、工艺和客户资格强，需拆硅片/胶与PVC",
+      "counterevidence": "周期混合、产能利用率和现金不能全部归于EUV",
+      "sourceUrl": "https://www.shinetsu.co.jp/wp-content/uploads/2026/07/20261027_con_E.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-shecy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SHWDY",
+      "name": "Resonac Holdings",
+      "constraints": [
+        "C10",
+        "C29"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 65.98,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SHWDY/history/",
+      "priceReturn": -0.3331985851440121,
+      "peakDrawdown": -0.39395609442454305,
+      "avgDollarVolume": 42604.22090909091,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "封装及CMP材料资格有复购逻辑",
+      "counterevidence": "化工周期、负债、产品净价和集团现金",
+      "sourceUrl": "https://www.resonac.com/system/files/2026-11/e_tanshin2026q3_1.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-shwdy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SIEGY",
+      "name": "Siemens EDA／Siemens AG",
+      "constraints": [
+        "C51",
+        "C68"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 137.14,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SIEGY/history/",
+      "priceReturn": -0.1282181679486365,
+      "peakDrawdown": -0.14330334832583724,
+      "avgDollarVolume": 25017659.65,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "EDA与配电均有生态基础，按母体持有需分部估值",
+      "counterevidence": "工业及交通业务混合，最新为FY26Q4而非Q3",
+      "sourceUrl": "https://press.siemens.com/global/en/pressrelease/earnings-release-and-financial-results-q4-fy-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-siegy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SKHY",
+      "name": "SK Hynix / Solidigm",
+      "constraints": [
+        "C05",
+        "C06",
+        "C07"
+      ],
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "price": 103.57,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SKHY/history/",
+      "priceReturn": -0.46987766801453656,
+      "peakDrawdown": -0.46987766801453656,
+      "avgDollarVolume": 3370983999.15,
+      "completeWindow": true,
+      "decision": "周期比较",
+      "rationale": "HBM资格领先与规模优势值得研究，ADR已正式上市",
+      "counterevidence": "内存价格峰值、产能投资与美元/韩元换算",
+      "sourceUrl": "https://news.skhynix.com/en/q3-2026-business-results/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-skhy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SKSUY",
+      "name": "积水化学 Sekisui Chemical",
+      "constraints": [
+        "C24"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 83.5,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SKSUY/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.00476758045292025,
+      "peakDrawdown": -0.013585351447135352,
+      "avgDollarVolume": 79484.16666666667,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "ABF相关材料资格可跟踪，母公司不是纯半导体资产",
+      "counterevidence": "住房等业务稀释与产品独立利润缺口",
+      "sourceUrl": "https://www.sekisui.co.jp/ir/pdf/summary/20261030kc.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-sksuy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SMCI",
+      "name": "SMCI",
+      "constraints": [
+        "C42"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 21.65,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SMCI/history/",
+      "priceReturn": -0.4788155994222436,
+      "peakDrawdown": -0.5182465509568314,
+      "avgDollarVolume": 1324820899.9,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "机架交付有机会，但毛利和经营现金需单独验证",
+      "counterevidence": "治理控制、客户应收、库存与融资",
+      "sourceUrl": "https://www.supermicro.com/en/pressreleases/supermicro-announces-first-quarter-fiscal-year-2027-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-smci.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SMERY",
+      "name": "Siemens Energy",
+      "constraints": [
+        "C48",
+        "C55",
+        "C49"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 25.45,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SMERY/history/",
+      "priceReturn": -0.24681858538029,
+      "peakDrawdown": -0.24681858538029,
+      "avgDollarVolume": 47744161.15,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "燃机和电网设备具长交期及服务壁垒",
+      "counterevidence": "客户预付、风电修复与扩产后的利润持续性",
+      "sourceUrl": "https://www.siemens-energy.com/global/en/home/press-releases/earnings-release-q4-fy-2026--siemens-energy-reports-a-record-yea.html",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-smery.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SMR",
+      "name": "NuScale Power",
+      "constraints": [
+        "C52"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 3.36,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SMR/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.6220472440944882,
+      "peakDrawdown": -0.6220472440944882,
+      "avgDollarVolume": 156812581.3,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "小堆设计认证不等已量产的电力现金流",
+      "counterevidence": "商业订单、项目融资、成本和时间",
+      "sourceUrl": "https://www.nuscalepower.com/press-releases/2026/nuscale-power-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-smr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SMTOY",
+      "name": "Sumitomo Electric 住友电工",
+      "constraints": [
+        "C38",
+        "C31"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 3.54,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SMTOY/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.48245614035087714,
+      "peakDrawdown": -0.5645756457564576,
+      "avgDollarVolume": 6163573.2,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "光通信与电力电缆能力可参与多个卡点",
+      "counterevidence": "汽车业务混合、材料成本与ADR流动性",
+      "sourceUrl": "https://sumitomoelectric.com/sites/default/files/2026-10/download_documents/2026_2m.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-smtoy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SNDK",
+      "name": "SanDisk",
+      "constraints": [
+        "C07"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 79.24,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SNDK/key-statistics/",
+      "priceReturn": null,
+      "peakDrawdown": null,
+      "avgDollarVolume": 12604167815.34,
+      "completeWindow": false,
+      "decision": "周期比较",
+      "rationale": "企业SSD与NAND需求强，先看单位容量利润和新增供给",
+      "counterevidence": "短缺峰值利润、库存与资本支出",
+      "sourceUrl": "https://investor.sandisk.com/news-releases/news-release-details/sandisk-reports-fiscal-first-quarter-2027-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-sndk.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SNPS",
+      "name": "Synopsys",
+      "constraints": [
+        "C68",
+        "C69",
+        "C70"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 396.17,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SNPS/history/",
+      "priceReturn": -0.03193724953572474,
+      "peakDrawdown": -0.22318084668326832,
+      "avgDollarVolume": 855811228.65,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "EDA/IP工作流壁垒强，收购后应先看整合和净现金",
+      "counterevidence": "SBC、债务、并购现金及有机续用",
+      "sourceUrl": "https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Third-Quarter-Fiscal-Year-2026/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-snps.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "STM",
+      "name": "STMicroelectronics",
+      "constraints": [
+        "C44"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 39.11,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/STM/history/",
+      "priceReturn": -0.26774012357236465,
+      "peakDrawdown": -0.33395776566757496,
+      "avgDollarVolume": 526209472.45,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "功率器件工艺与平台资格有基础，AI业务尚须拆出",
+      "counterevidence": "汽车工业周期、SiC扩产与利用率",
+      "sourceUrl": "https://investors.st.com/static-files/48035c2b-6c9a-4621-b9bc-8925c38c9fb5",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-stm.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "STX",
+      "name": "Seagate",
+      "constraints": [
+        "C83"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 457.01,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/STX/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.5031635936684641,
+      "peakDrawdown": -0.5166830588956925,
+      "avgDollarVolume": 3387093214.15,
+      "completeWindow": true,
+      "decision": "周期比较",
+      "rationale": "近线HDD合格容量和客户验证可限制供给",
+      "counterevidence": "高容量路线爬坡、客户议价和周期峰值利润",
+      "sourceUrl": "https://investors.seagate.com/news/news-details/2026/Seagate-Technology-Reports-Fiscal-First-Quarter-2027-Financial-Results/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-stx.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "SUOPY",
+      "name": "SUMCO",
+      "constraints": [
+        "C21"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 21.44,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/SUOPY/history/",
+      "priceReturn": -0.4695695200395844,
+      "peakDrawdown": -0.5437327090870399,
+      "avgDollarVolume": 993419.7,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "先进硅片资格有壁垒，价值须跨建厂与库存周期",
+      "counterevidence": "扩产现金、客户库存与报价恢复",
+      "sourceUrl": "https://stockanalysis.com/quote/tyo/3436/transcripts/725681-q3-2026/",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-suopy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TEL",
+      "name": "TE Connectivity",
+      "constraints": [
+        "C37"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 199.97,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TEL/history/",
+      "priceReturn": -0.06328461682593212,
+      "peakDrawdown": -0.11262480585755485,
+      "avgDollarVolume": 454599599.2,
+      "completeWindow": true,
+      "decision": "价值候选",
+      "rationale": "连接器认证和客户设计导入支撑现金，估值可与高纯AI同业比较",
+      "counterevidence": "汽车周期、并购支出与AI份额不可夸大",
+      "sourceUrl": "https://investors.te.com/news-releases/press-release-details/2026/TE-Connectivity-delivers-12-sales-increase-and-over-20-EPS-growth-in-fiscal-fourth-quarter/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-tel.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "TELWY",
+      "name": "Tokyo Electron",
+      "constraints": [
+        "C18"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 24.58,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TELWY/history/",
+      "priceReturn": -0.3056497175141243,
+      "peakDrawdown": -0.3915841584158416,
+      "avgDollarVolume": 37255382.0,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "设备工艺覆盖与客户关系支持技术租金",
+      "counterevidence": "资本开支周期、中国暴露、ADR股数与币种",
+      "sourceUrl": "https://www.tel.com/ir/library/report/i61j9u00000000gf-att/fy27q2tanshin-e.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-telwy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TER",
+      "name": "Teradyne",
+      "constraints": [
+        "C19"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 204.78,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TER/history/",
+      "priceReturn": -0.48636785472422184,
+      "peakDrawdown": -0.5439604489577766,
+      "avgDollarVolume": 1137695067.1,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "测试机平台与程序切换成本值得跟踪",
+      "counterevidence": "机器人业务混合、客户投资集中和测试效率提高",
+      "sourceUrl": "https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ter.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "THNBY",
+      "name": "Technoprobe",
+      "constraints": [
+        "C19"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 40.0,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/THNBY/history/",
+      "priceReturn": -0.43036172030760467,
+      "peakDrawdown": -0.5119570522205954,
+      "avgDollarVolume": 366728.52650000004,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高端探针卡技术和客户资格具价值",
+      "counterevidence": "客户集中、扩产投入、OTC交易单位",
+      "sourceUrl": "https://www.technoprobe.com/wp-content/uploads/2026/11/PR-9M-2026.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-thnby.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TKCYY",
+      "name": "TOK",
+      "constraints": [
+        "C22"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": null,
+      "priceDate": null,
+      "priceUrl": null,
+      "priceReturn": null,
+      "peakDrawdown": null,
+      "avgDollarVolume": 428.2,
+      "completeWindow": false,
+      "decision": "条件观察",
+      "rationale": "光刻胶配方及客户工艺资格构成壁垒",
+      "counterevidence": "产品切换、多供与ADR报价缺口",
+      "sourceUrl": "https://www.tok.co.jp/application/files/6717/9428/3461/q3_2612_en.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-tkcyy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TLN",
+      "name": "Talen Energy",
+      "constraints": [
+        "C52"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 332.92,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TLN/history/",
+      "priceReturn": 0.13030488218917635,
+      "peakDrawdown": -0.1390296886314265,
+      "avgDollarVolume": 392015439.0,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "指定区域可交付电力有价值，需核PPA与并网条件",
+      "counterevidence": "债务、交易结构、燃料与停机风险",
+      "sourceUrl": "https://talenenergy.gcs-web.com/news-releases/news-release-details/talen-energy-reports-third-quarter-2026-results-reaffirms-2026",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-tln.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TSEM",
+      "name": "Tower Semiconductor",
+      "constraints": [
+        "C32"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 115.56,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TSEM/history/",
+      "priceReturn": -0.5116013693419552,
+      "peakDrawdown": -0.552803684067954,
+      "avgDollarVolume": 533751381.3,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "特色代工和硅光产能可有局部资格优势",
+      "counterevidence": "大额投资、利用率、客户认证与资本回报",
+      "sourceUrl": "https://ir.towersemi.com/news-releases/news-release-details/tower-semiconductor-reports-third-quarter-record-results/",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-tsem.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TSM",
+      "name": "台积电 TSMC",
+      "constraints": [
+        "C11",
+        "C12",
+        "C33"
+      ],
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "price": 318.71,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TSM/history/",
+      "priceReturn": -0.29488938053097347,
+      "peakDrawdown": -0.34394812680115283,
+      "avgDollarVolume": 6440499247.45,
+      "completeWindow": true,
+      "decision": "价格等待",
+      "rationale": "先进节点合格产出及客户切换壁垒强，需扣完整再投资",
+      "counterevidence": "ADR换算、海外成本、地缘和增长要求",
+      "sourceUrl": "https://investor.tsmc.com/sites/ir/financial-report/2026/TSMC%202026Q3%20Consolidated%20Financial%20Statements_E.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-tsm.txt",
+      "hasScenario": true
+    },
+    {
+      "ticker": "TT",
+      "name": "Trane Technologies",
+      "constraints": [
+        "C60"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 386.29,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TT/history/",
+      "priceReturn": -0.11769677036224924,
+      "peakDrawdown": -0.19187883098679936,
+      "avgDollarVolume": 713981046.65,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "冷机与服务安装基础有现金能力，数据中心增量须单列",
+      "counterevidence": "订单周期、产能响应和集团估值",
+      "sourceUrl": "https://investors.tranetechnologies.com/news-and-events/news-releases/news-release-details/2026/Trane-Technologies-Reports-Strong-Third-Quarter-Results-Raises-Full-Year-Revenue-Guidance-Reaffirms-Full-Year-EPS-Guidance/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-tt.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TTDKY",
+      "name": "TDK",
+      "constraints": [
+        "C45"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 12.72,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TTDKY/history/",
+      "priceReturn": -0.31612903225806455,
+      "peakDrawdown": -0.45266781411359713,
+      "avgDollarVolume": 6395445.15,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "电子元件工艺和规格资格支持部分优势",
+      "counterevidence": "消费电子、磁性材料混合，AI纯度有限",
+      "sourceUrl": "https://www.tdk.com/system/files/2026103000_1i3qdleu_en.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ttdky.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TTMI",
+      "name": "TTM Technologies",
+      "constraints": [
+        "C39"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 58.85,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TTMI/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.5383227426061034,
+      "peakDrawdown": -0.5579840769115216,
+      "avgDollarVolume": 346230452.75,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高层PCB工艺与客户认证有局部供给价值",
+      "counterevidence": "新厂爬坡、资本开支、客户混合和净价",
+      "sourceUrl": "https://investors.ttm.com/news-events/press-releases/detail/420/ttm-technologies-inc-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-ttmi.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "TYOYY",
+      "name": "太阳诱电 Taiyo Yuden",
+      "constraints": [
+        "C45"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 9.07,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/TYOYY/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.40563564875491476,
+      "peakDrawdown": -0.48930180180180183,
+      "avgDollarVolume": 3151398.1,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高容MLCC客户资格可跟踪",
+      "counterevidence": "规模竞争、消费电子周期及OTC流动性",
+      "sourceUrl": "https://equity.jiji.com/storage/tdnet/140120261023555108.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-tyoyy.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "VACNY",
+      "name": "VAT Group",
+      "constraints": [
+        "C28"
+      ],
+      "vehicle": "OTC",
+      "admission": "待确认",
+      "price": 57.62,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/VACNY/history/",
+      "priceReturn": -0.2876746198541229,
+      "peakDrawdown": -0.32890752387607736,
+      "avgDollarVolume": 2191738.1,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "真空阀工艺与客户认证可形成设备链收费",
+      "counterevidence": "设备支出周期、集中客户及瑞郎/ADR口径",
+      "sourceUrl": "https://www.vatgroup.com/uploads/financial_reports/2026/vat-media-release-q3-2026-trading-update-en.pdf",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-vacny.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "VICR",
+      "name": "Vicor",
+      "constraints": [
+        "C43"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 125.09,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/VICR/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.5338376686293508,
+      "peakDrawdown": -0.5950469407575267,
+      "avgDollarVolume": 126205545.9,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "高功率密度架构有技术选择权，但须验证量产份额",
+      "counterevidence": "客户设计更换、专利收入不可作持续产品现金",
+      "sourceUrl": "https://vicorcorporation.gcs-web.com/news-releases/news-release-details/vicor-corporation-reports-results-third-quarter-ended-16",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-vicr.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "VNET",
+      "name": "世纪互联 VNET",
+      "constraints": [
+        "C64"
+      ],
+      "vehicle": "ADR／ADS",
+      "admission": "已确认",
+      "price": 2.18,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/VNET/history/",
+      "priceReturn": -0.695104895104895,
+      "peakDrawdown": -0.695104895104895,
+      "avgDollarVolume": 21991776.55,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "已起租容量与合同现金更有意义；Q3结果尚待11月23日",
+      "counterevidence": "债务、客户集中、建设资本开支及中国监管",
+      "sourceUrl": "https://ir.vnet.com/news-releases/news-release-details/vnet-reports-unaudited-second-quarter-2026-financial-results",
+      "evidenceStatus": "Q2全文；Q3仅发布日历",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/vnet-q2.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "VPG",
+      "name": "VPG",
+      "constraints": [
+        "C80"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "未填",
+      "price": 43.08,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/VPG/history/",
+      "priceReturn": -0.38377914461450435,
+      "peakDrawdown": -0.4551663083343872,
+      "avgDollarVolume": 16213550.05,
+      "completeWindow": true,
+      "decision": "暂不入选",
+      "rationale": "精密测量能力存在，机器人力觉卡点租金尚未证实",
+      "counterevidence": "小市场、业务纯度和周期需求",
+      "sourceUrl": "https://www.sec.gov/Archives/edgar/data/1487952/000143774926034760/ex_999892.htm",
+      "evidenceStatus": "仅检索摘录，全文获取失败",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-vpg.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "VRT",
+      "name": "Vertiv",
+      "constraints": [
+        "C57",
+        "C58",
+        "C60"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 166.24,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/VRT/history/",
+      "priceReturn": -0.3441174149767221,
+      "peakDrawdown": -0.34453118839208263,
+      "avgDollarVolume": 1773095537.85,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "电源散热系统交付与服务形成客户关系",
+      "counterevidence": "订单兑现、现金预收、并购与供给响应",
+      "sourceUrl": "https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-vrt.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "VST",
+      "name": "Vistra",
+      "constraints": [
+        "C52"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 115.25,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/VST/history/",
+      "priceReturn": -0.17918951641620962,
+      "peakDrawdown": -0.3087212092130518,
+      "avgDollarVolume": 844973701.5,
+      "completeWindow": true,
+      "decision": "条件观察",
+      "rationale": "可靠发电及零售客户提供现金，需分区域和对冲核算",
+      "counterevidence": "燃料、停机、对冲保证金及并购债务",
+      "sourceUrl": "https://investor.vistracorp.com/2026-11-06-Vistra-Reports-Third-Quarter-2026-Results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-vst.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "WDC",
+      "name": "Western Digital",
+      "constraints": [
+        "C83"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 261.11,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/WDC/history/?period1=1790035200&period2=1795305600",
+      "priceReturn": -0.43798966853207055,
+      "peakDrawdown": -0.44877451497815024,
+      "avgDollarVolume": 2524775277.1,
+      "completeWindow": true,
+      "decision": "周期比较",
+      "rationale": "近线HDD客户资格和容量路线可支持价格",
+      "counterevidence": "NAND分拆后口径、库存和新增供给反转",
+      "sourceUrl": "https://www.westerndigital.com/company/newsroom/press-releases/2026/2026-10-22-wd-reports-fiscal-first-quarter-2027-financial-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-wdc.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "WOLF",
+      "name": "Wolfspeed",
+      "constraints": [
+        "C44"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "已确认",
+      "price": 19.22,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/WOLF/history/",
+      "priceReturn": -0.3133261879242587,
+      "peakDrawdown": -0.45521541950113387,
+      "avgDollarVolume": 69751562.9,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "SiC技术不等普通股安全；重组后资本结构须重新看",
+      "counterevidence": "旧股与新股不可拼接、债务、利用率与现金消耗",
+      "sourceUrl": "https://assets.wolfspeed.com/uploads/2026/11/Wolfspeed_Q1_2027_Earnings_Release.pdf",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-wolf.txt",
+      "hasScenario": false
+    },
+    {
+      "ticker": "WULF",
+      "name": "TeraWulf",
+      "constraints": [
+        "C65"
+      ],
+      "vehicle": "本地普通股",
+      "admission": "待确认",
+      "price": 9.85,
+      "priceDate": "2026-11-20",
+      "priceUrl": "https://finance.yahoo.com/quote/WULF/history/",
+      "priceReturn": -0.4316214656664743,
+      "peakDrawdown": -0.4316214656664743,
+      "avgDollarVolume": 625031214.4,
+      "completeWindow": true,
+      "decision": "事件观察",
+      "rationale": "园区电力和租赁交付须沿客户验收转成实收",
+      "counterevidence": "建设融资、稀释、担保与净剩余现金",
+      "sourceUrl": "https://investors.terawulf.com/news-events/press-releases/detail/149/terawulf-reports-third-quarter-2026-results",
+      "evidenceStatus": "全文已取得，非逐项审计",
+      "sourceFile": "sources/archive/2026-11-22-us-review/raw/primary-wulf.txt",
+      "hasScenario": false
+    }
+  ],
+  "constraintCoverage": [
+    {
+      "id": "C01",
+      "name": "GPU 与 CUDA 生态",
+      "tickers": [
+        "AMD",
+        "AVGO",
+        "NVDA"
+      ]
+    },
+    {
+      "id": "C02",
+      "name": "定制 ASIC 设计服务与 IP 整合",
+      "tickers": [
+        "AVGO",
+        "MRVL"
+      ]
+    },
+    {
+      "id": "C03",
+      "name": "服务器 CPU",
+      "tickers": [
+        "AMD",
+        "AMZN",
+        "ARM",
+        "INTC",
+        "NVDA"
+      ]
+    },
+    {
+      "id": "C04",
+      "name": "推理专用芯片",
+      "tickers": [
+        "CBRS"
+      ]
+    },
+    {
+      "id": "C05",
+      "name": "HBM",
+      "tickers": [
+        "MU",
+        "SKHY"
+      ]
+    },
+    {
+      "id": "C06",
+      "name": "通用 DRAM 周期",
+      "tickers": [
+        "MU",
+        "SKHY"
+      ]
+    },
+    {
+      "id": "C07",
+      "name": "NAND 与企业级 SSD",
+      "tickers": [
+        "KXIAY",
+        "MU",
+        "SKHY",
+        "SNDK"
+      ]
+    },
+    {
+      "id": "C08",
+      "name": "存储接口与配套芯片",
+      "tickers": [
+        "RMBS"
+      ]
+    },
+    {
+      "id": "C09",
+      "name": "HBM 制造设备：TC bonder、混合键合、压缩成型",
+      "tickers": [
+        "ASMVY",
+        "BESIY"
+      ]
+    },
+    {
+      "id": "C10",
+      "name": "HBM 材料：MR-MUF 环氧塑封料、NCF 膜、底填",
+      "tickers": [
+        "NGCOY",
+        "SHWDY"
+      ]
+    },
+    {
+      "id": "C83",
+      "name": "近线 HDD 合格容量与长约交付",
+      "tickers": [
+        "STX",
+        "WDC"
+      ]
+    },
+    {
+      "id": "C84",
+      "name": "传统存储（DDR2／DDR3、SLC NAND、NOR）产能迁移挤出",
+      "tickers": []
+    },
+    {
+      "id": "C11",
+      "name": "先进制程 N3 与 N2 代工",
+      "tickers": [
+        "INTC",
+        "TSM"
+      ]
+    },
+    {
+      "id": "C12",
+      "name": "CoWoS 与 SoIC 先进封装产能",
+      "tickers": [
+        "AMKR",
+        "ASX",
+        "TSM"
+      ]
+    },
+    {
+      "id": "C13",
+      "name": "ABF 封装基板",
+      "tickers": [
+        "IBIDY"
+      ]
+    },
+    {
+      "id": "C14",
+      "name": "玻璃基板与面板级封装",
+      "tickers": [
+        "INTC"
+      ]
+    },
+    {
+      "id": "C15",
+      "name": "光罩与 EUV 空白掩膜",
+      "tickers": []
+    },
+    {
+      "id": "C16",
+      "name": "EUV 与 High-NA 光刻",
+      "tickers": [
+        "ASML"
+      ]
+    },
+    {
+      "id": "C17",
+      "name": "EUV 掩膜检测与计量",
+      "tickers": [
+        "ATEYY",
+        "KLAC",
+        "LSRCY"
+      ]
+    },
+    {
+      "id": "C18",
+      "name": "沉积与刻蚀设备（存储扩产受益）",
+      "tickers": [
+        "AMAT",
+        "KKSIY",
+        "LRCX",
+        "TELWY"
+      ]
+    },
+    {
+      "id": "C19",
+      "name": "测试：测试机、探针卡、测试座、老化",
+      "tickers": [
+        "AEHR",
+        "ATEYY",
+        "FORM",
+        "TER",
+        "THNBY"
+      ]
+    },
+    {
+      "id": "C20",
+      "name": "先进封装设备：切割研磨、键合、检测",
+      "tickers": [
+        "ASMVY",
+        "BESIY",
+        "CAMT",
+        "DSCSY",
+        "ONTO"
+      ]
+    },
+    {
+      "id": "C21",
+      "name": "硅片",
+      "tickers": [
+        "SHECY",
+        "SUOPY"
+      ]
+    },
+    {
+      "id": "C22",
+      "name": "光刻胶与 EUV 胶",
+      "tickers": [
+        "FUJIY",
+        "SHECY",
+        "TKCYY"
+      ]
+    },
+    {
+      "id": "C23",
+      "name": "特种气体",
+      "tickers": [
+        "LIN"
+      ]
+    },
+    {
+      "id": "C24",
+      "name": "ABF 树脂",
+      "tickers": [
+        "AJNMY",
+        "IBIDY",
+        "SKSUY"
+      ]
+    },
+    {
+      "id": "C25",
+      "name": "T-glass 低介电玻纤布",
+      "tickers": []
+    },
+    {
+      "id": "C26",
+      "name": "高端 CCL 树脂与低 Dk 填料",
+      "tickers": [
+        "AHKSY",
+        "DNKAY"
+      ]
+    },
+    {
+      "id": "C27",
+      "name": "高纯石英与石英坩埚",
+      "tickers": []
+    },
+    {
+      "id": "C28",
+      "name": "EUV 供应链零部件",
+      "tickers": [
+        "VACNY"
+      ]
+    },
+    {
+      "id": "C29",
+      "name": "CMP 耗材",
+      "tickers": [
+        "ENTG",
+        "SHWDY"
+      ]
+    },
+    {
+      "id": "C82",
+      "name": "质量流量控制器 MFC（刻蚀、沉积设备气路核心部件）",
+      "tickers": [
+        "HRBAY",
+        "ITW",
+        "MKSI"
+      ]
+    },
+    {
+      "id": "C30",
+      "name": "高速光模块 800G 与 1.6T",
+      "tickers": [
+        "AAOI",
+        "COHR",
+        "FN",
+        "MTSI"
+      ]
+    },
+    {
+      "id": "C31",
+      "name": "光芯片：EML、CW 激光器、InP 衬底",
+      "tickers": [
+        "AVGO",
+        "AXTI",
+        "COHR",
+        "JXAMY",
+        "LITE",
+        "MIELY",
+        "SMTOY"
+      ]
+    },
+    {
+      "id": "C32",
+      "name": "硅光与薄膜铌酸锂",
+      "tickers": [
+        "GFS",
+        "TSEM"
+      ]
+    },
+    {
+      "id": "C33",
+      "name": "CPO 共封装光学",
+      "tickers": [
+        "AVGO",
+        "FJIKY",
+        "FN",
+        "GLW",
+        "NVDA",
+        "POET",
+        "TSM"
+      ]
+    },
+    {
+      "id": "C34",
+      "name": "光模块 DSP",
+      "tickers": [
+        "AVGO",
+        "CRDO",
+        "MRVL",
+        "MTSI"
+      ]
+    },
+    {
+      "id": "C35",
+      "name": "以太网交换芯片与 Scale-up 互联",
+      "tickers": [
+        "ANET",
+        "AVGO",
+        "CLS",
+        "MRVL",
+        "NVDA"
+      ]
+    },
+    {
+      "id": "C36",
+      "name": "AEC 有源铜缆与 Retimer",
+      "tickers": [
+        "ALAB",
+        "CRDO",
+        "MRVL"
+      ]
+    },
+    {
+      "id": "C37",
+      "name": "高速连接器与铜缆",
+      "tickers": [
+        "APH",
+        "TEL"
+      ]
+    },
+    {
+      "id": "C38",
+      "name": "数据中心光纤、光缆、MPO 连接",
+      "tickers": [
+        "FJIKY",
+        "FUWAY",
+        "GLW",
+        "PRYMY",
+        "SMTOY"
+      ]
+    },
+    {
+      "id": "C39",
+      "name": "高端 PCB（高层数、HDI、背板）",
+      "tickers": [
+        "TTMI"
+      ]
+    },
+    {
+      "id": "C40",
+      "name": "高端 CCL（M8、M9 级）",
+      "tickers": [
+        "PCRHY"
+      ]
+    },
+    {
+      "id": "C41",
+      "name": "PCB 设备与化学品",
+      "tickers": [
+        "KLAC",
+        "MKSI"
+      ]
+    },
+    {
+      "id": "C42",
+      "name": "AI 服务器与机柜 ODM",
+      "tickers": [
+        "DELL",
+        "SMCI"
+      ]
+    },
+    {
+      "id": "C43",
+      "name": "机架电源与 48V 到 800V 直流架构",
+      "tickers": [
+        "AEIS",
+        "VICR"
+      ]
+    },
+    {
+      "id": "C44",
+      "name": "功率半导体（GaN、SiC、电源级）",
+      "tickers": [
+        "IFNNY",
+        "MPWR",
+        "NVTS",
+        "ON",
+        "RNECY",
+        "STM",
+        "WOLF"
+      ]
+    },
+    {
+      "id": "C45",
+      "name": "MLCC 高容值",
+      "tickers": [
+        "MRAAY",
+        "TTDKY",
+        "TYOYY"
+      ]
+    },
+    {
+      "id": "C46",
+      "name": "BMC 管理芯片",
+      "tickers": []
+    },
+    {
+      "id": "C47",
+      "name": "PCIe Switch 与 Retimer",
+      "tickers": [
+        "ALAB",
+        "AVGO",
+        "MCHP"
+      ]
+    },
+    {
+      "id": "C48",
+      "name": "重型燃气轮机",
+      "tickers": [
+        "GEV",
+        "MHVIY",
+        "SMERY"
+      ]
+    },
+    {
+      "id": "C49",
+      "name": "大型电力变压器",
+      "tickers": [
+        "GEV",
+        "HTHIY",
+        "SMERY"
+      ]
+    },
+    {
+      "id": "C50",
+      "name": "取向硅钢 GOES（变压器上游二阶）",
+      "tickers": [
+        "CLF",
+        "NPSCY",
+        "PKX"
+      ]
+    },
+    {
+      "id": "C51",
+      "name": "中压开关与配电设备",
+      "tickers": [
+        "ABBNY",
+        "ETN",
+        "HUBB",
+        "LGRDY",
+        "NVT",
+        "POWL",
+        "SBGSY",
+        "SIEGY"
+      ]
+    },
+    {
+      "id": "C52",
+      "name": "现成电力与并网容量：独立发电商、核电 PPA",
+      "tickers": [
+        "BE",
+        "CEG",
+        "NRG",
+        "OKLO",
+        "PEG",
+        "SMR",
+        "TLN",
+        "VST"
+      ]
+    },
+    {
+      "id": "C53",
+      "name": "核燃料与浓缩",
+      "tickers": [
+        "CCJ",
+        "LEU"
+      ]
+    },
+    {
+      "id": "C54",
+      "name": "电力电缆与铜",
+      "tickers": [
+        "FCX",
+        "NEXNY",
+        "PRYMY"
+      ]
+    },
+    {
+      "id": "C55",
+      "name": "HVDC 与特高压输电设备",
+      "tickers": [
+        "GEV",
+        "HTHIY",
+        "SMERY"
+      ]
+    },
+    {
+      "id": "C56",
+      "name": "中国输变电设备出口",
+      "tickers": []
+    },
+    {
+      "id": "C57",
+      "name": "液冷：CDU、冷板、快接头、冷却液",
+      "tickers": [
+        "AAON",
+        "DOV",
+        "DOW",
+        "ECL",
+        "ETN",
+        "PH",
+        "SBGSY",
+        "VRT"
+      ]
+    },
+    {
+      "id": "C58",
+      "name": "UPS、配电与机架备电 BBU",
+      "tickers": [
+        "ABBNY",
+        "ETN",
+        "SBGSY",
+        "VRT"
+      ]
+    },
+    {
+      "id": "C59",
+      "name": "风冷与散热模组",
+      "tickers": []
+    },
+    {
+      "id": "C60",
+      "name": "大型冷水机组与制冷",
+      "tickers": [
+        "CARR",
+        "JCI",
+        "TT",
+        "VRT"
+      ]
+    },
+    {
+      "id": "C61",
+      "name": "数据中心柴油发电机",
+      "tickers": [
+        "CAT",
+        "CMI",
+        "GNRC"
+      ]
+    },
+    {
+      "id": "C62",
+      "name": "负载平滑储能与超级电容",
+      "tickers": [
+        "ETN"
+      ]
+    },
+    {
+      "id": "C63",
+      "name": "电气与机械承包商、电工劳动力",
+      "tickers": [
+        "EME",
+        "FIX",
+        "IESC",
+        "PWR"
+      ]
+    },
+    {
+      "id": "C64",
+      "name": "数据中心 REIT 与批发托管",
+      "tickers": [
+        "DLR",
+        "EQIX",
+        "IRM",
+        "VNET"
+      ]
+    },
+    {
+      "id": "C65",
+      "name": "持有现成电力与土地的园区（含矿工转型）",
+      "tickers": [
+        "APLD",
+        "CIFR",
+        "IREN",
+        "WULF"
+      ]
+    },
+    {
+      "id": "C66",
+      "name": "Neocloud 算力租赁",
+      "tickers": [
+        "CRWV",
+        "NBIS",
+        "ORCL"
+      ]
+    },
+    {
+      "id": "C67",
+      "name": "水资源与冷却水许可",
+      "tickers": []
+    },
+    {
+      "id": "C68",
+      "name": "EDA",
+      "tickers": [
+        "CDNS",
+        "SIEGY",
+        "SNPS"
+      ]
+    },
+    {
+      "id": "C69",
+      "name": "处理器与接口 IP",
+      "tickers": [
+        "ARM",
+        "CDNS",
+        "RMBS",
+        "SNPS"
+      ]
+    },
+    {
+      "id": "C70",
+      "name": "高速 SerDes 与 chiplet 互联 IP",
+      "tickers": [
+        "QCOM",
+        "SNPS"
+      ]
+    },
+    {
+      "id": "C71",
+      "name": "国产 GPU 与加速卡",
+      "tickers": []
+    },
+    {
+      "id": "C72",
+      "name": "国产先进制程与 HBM",
+      "tickers": []
+    },
+    {
+      "id": "C73",
+      "name": "国产半导体设备",
+      "tickers": []
+    },
+    {
+      "id": "C74",
+      "name": "国产半导体材料",
+      "tickers": []
+    },
+    {
+      "id": "C75",
+      "name": "国产超节点互联与光互联",
+      "tickers": []
+    },
+    {
+      "id": "C76",
+      "name": "稀土永磁出口管制（中国持有的反向卡点）",
+      "tickers": [
+        "MP"
+      ]
+    },
+    {
+      "id": "C77",
+      "name": "行星滚柱丝杠",
+      "tickers": []
+    },
+    {
+      "id": "C78",
+      "name": "谐波减速器",
+      "tickers": []
+    },
+    {
+      "id": "C79",
+      "name": "无框力矩电机与空心杯电机",
+      "tickers": []
+    },
+    {
+      "id": "C80",
+      "name": "六维力与触觉传感器",
+      "tickers": [
+        "NOVT",
+        "VPG"
+      ]
+    },
+    {
+      "id": "C81",
+      "name": "机器人激光雷达与 3D 视觉",
+      "tickers": [
+        "HSAI"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "passed": true,
+  "date": "2026-10-16",
+  "finalBuildExitCode": 0,
+  "unitTests": 130,
+  "pageChecks": 44,
+  "builtPages": 167,
+  "liveRoutes": 9,
+  "httpEvidence": "tasks/results/p13-seventy-ninth-batch-http.json",
+  "searchEvidence": "tasks/results/p13-seventy-ninth-batch-search.json",
+  "layoutEvidence": "tasks/results/p13-seventy-ninth-batch-layout.json",
+  "integrityEvidence": "tasks/results/p13-seventy-ninth-batch-integrity.json",
+  "buildLog": "/tmp/ai-chain-p13-20261015/batch79-final-build.log",
+  "buildLogSha256": "52c2c7963b4f5507bf6265ab356ef0153dc62f3180151627fd6bd619d47c4f9d",
+  "testLog": "/tmp/ai-chain-p13-20261015/batch79-test.log",
+  "testLogSha256": "c95064f2dcd2cd414d8961d6070a33f5100e7afd187c200f4ee17ba806566aea",
+  "files": {
+    "companies/298040-KS.md": "62b8b13ebbd12f048ab689a584a97fe7ad2368b9e30a2c5715a04087e1c6aef7",
+    "tasks/results/p13-company-audit.json": "8195011936f4649d050ba5db5f74833fca8c797c76697e3db5cf4e353caaa861",
+    "tasks/results/p13-company-audit.md": "b7ffaec02326f832d50f4fcef735887c67e2ba58a324534eba8189473d97d366",
+    "tasks/results/p13-acceptance-gaps.json": "28f8b346f1ecc3d1a2ae275222361f98f8ef4a73540d368a4266c57776c97bd5",
+    "reviews/2026-10-16-p13-acceptance-gaps.md": "063f3afbfedeecd58c51ef4921f4be781ec260019ea8e89d7aaf7732ea38ba70",
+    "docs/NEXT-PHASE.md": "50e495ebe4ee984c1d9383b2caabc5c9d3306d2777ca3c529e6c5169ccaee27f",
+    "docs/BRIEF.md": "4a3392add6a3cf3f23f641b713f4307e682dbbb4569b7dd0df98288d96cc1bea",
+    "docs/PHASE.md": "7487a08b59e376d23348218cdd4d920dfd40babd6ca76a39b06fc69359216b8f",
+    "handoff.md": "603980bc34012563b04bfc5d01a2136ae43881c606c102e493521f1929f7de6e",
+    "reviews/2026-10-15-next-phase-review.md": "92bcf888432179449de105dba0b571dd1b375d14d9d4b56c2963e1ee1ca56f36",
+    "tasks/results/p13-seventy-ninth-batch-hyosung.json": "2c5ef09a6e08bd02295464b30b0b7e3417460530b6fd47ca5e1473f2b66abff4",
+    "tasks/results/p13-seventy-ninth-batch-hyosung.md": "20f0ad0e7493143df7b069533fc089ac5d823e517e42f8e7c5d049a7fa473877",
+    "tasks/results/p13-seventy-ninth-batch-mrvl-probes.json": "b8c94a6cb9dfc490a0df7c017f392cf757cbc8e575f25bc61a01ab4b16dd9f38"
+  },
+  "coreComplete": 0,
+  "companyComplete": 0,
+  "goalComplete": false,
+  "closedSubrequirement": "孝星三期简报余额数值范围匹配；未关闭完整现金流差额",
+  "remaining": [
+    "孝星金融资产明细/可用性/转列及现金流编制调节",
+    "MRVL原22.5差额及分交易付款/保留款明细",
+    "九核心直接证据、22公司完整估值及未来实际复评"
+  ]
+}

@@ -1,0 +1,107 @@
+{
+  "date": "2026-10-21",
+  "endpoints": [
+    {
+      "model": "deepseek/deepseek-v4.1-flash",
+      "source": "https://openrouter.ai/api/v1/models/deepseek/deepseek-v4.1-flash/endpoints",
+      "accessDate": "2026-10-21",
+      "sha256": "f115c116aa3e1ca69b3a310162eaa45276e25a75be0f8c9d377055434a830de5",
+      "unit": "USD/token",
+      "tag": "relace",
+      "serviceTier": null,
+      "pricing": {
+        "prompt": "0.00000007",
+        "completion": "0.0000005",
+        "input_cache_read": "0.000000008",
+        "discount": 0
+      },
+      "name": "Relace | deepseek/deepseek-v4.1-flash-20260910",
+      "contextLength": 1048576,
+      "effectiveDate": null,
+      "actualPaid": false
+    },
+    {
+      "model": "openai/gpt-6-luna",
+      "source": "https://openrouter.ai/api/v1/models/openai/gpt-6-luna/endpoints",
+      "accessDate": "2026-10-21",
+      "sha256": "b986933f91dd3020181cfe7a18a2f201eddbdaac91a3cf91c0fa90a3096c5e91",
+      "unit": "USD/token",
+      "tag": "openai",
+      "serviceTier": null,
+      "pricing": {
+        "prompt": "0.0000001",
+        "completion": "0.0000005",
+        "web_search": "0.01",
+        "input_cache_read": "0.00000001",
+        "input_cache_write": "0.000000125",
+        "discount": 0,
+        "overrides": [
+          {
+            "min_prompt_tokens": 272000,
+            "prompt": "0.0000002",
+            "completion": "0.00000075",
+            "input_cache_read": "0.00000002",
+            "input_cache_write": "0.00000025"
+          }
+        ]
+      },
+      "name": "OpenAI | openai/gpt-6-luna-20260922",
+      "contextLength": 1050000,
+      "effectiveDate": null,
+      "actualPaid": false
+    },
+    {
+      "model": "anthropic/claude-opus-5.5",
+      "source": "https://openrouter.ai/api/v1/models/anthropic/claude-opus-5.5/endpoints",
+      "accessDate": "2026-10-21",
+      "sha256": "af85fcd5c148a93fef65569ff1e755d34ddd6ed42ed79d3b23fe67020ce8230f",
+      "unit": "USD/token",
+      "tag": "anthropic",
+      "serviceTier": null,
+      "pricing": {
+        "prompt": "0.000004",
+        "completion": "0.00002",
+        "web_search": "0.01",
+        "input_cache_read": "0.0000002",
+        "input_cache_write": "0.000005",
+        "input_cache_write_1h": "0.000008",
+        "discount": 0
+      },
+      "name": "Anthropic | anthropic/claude-opus-5.5-20260921",
+      "contextLength": 1000000,
+      "effectiveDate": null,
+      "actualPaid": false
+    }
+  ],
+  "usage": {
+    "source": "https://openrouter.ai/rankings",
+    "through": "2026-10-20",
+    "rollingDays": 7,
+    "models": {
+      "deepseek/deepseek-v4.1-flash": 27.3,
+      "openai/gpt-6-luna": 6.21,
+      "anthropic/claude-opus-5.5": 6.8
+    },
+    "unit": "trillion tokens",
+    "total": 40.31,
+    "additionalVariantOutsideBasket": {
+      "deepseek-v4.1-flash-1017": 11.5
+    },
+    "previousThrough": "2026-10-14",
+    "previousTotal": 50.12,
+    "standardWeeklyComparison": false
+  },
+  "ercot": {
+    "source": "https://www.ercot.com/files/docs/2026/10/16/ERCOT-Monthly-Operational-Overview-September.pdf",
+    "period": "2026-09",
+    "directoryPublished": "2026-10-16",
+    "accessDate": "2026-10-21",
+    "sha256": "1df610adc6d8ab045ad4b82a0ab5bd2e1d5c5ae3a35f40cb5bede58adb8acb26",
+    "approvedMW": 9456,
+    "nonSimultaneousMonthlyPeakSumMW": 4132,
+    "previousAugustMW": 4316,
+    "largeLoadRideThroughEvents": 2,
+    "largeLoadOscillationEvents": 0,
+    "paidGPUUtilization": null
+  }
+}

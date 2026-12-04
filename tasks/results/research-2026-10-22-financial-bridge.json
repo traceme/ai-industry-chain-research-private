@@ -1,0 +1,62 @@
+{
+  "date": "2026-10-22",
+  "nature": "产品/收益归属研究的财务旁证，未修改P14估值、无证券价格输入",
+  "KLA": {
+    "currency": "USD",
+    "unit": "million",
+    "sourceUnit": "USD thousand /1000",
+    "periods": {
+      "FY2025": {
+        "spcRevenue": 10947.359,
+        "spcSegmentProfit": 5002.746,
+        "groupServicesRevenue": 2683.308,
+        "calculatedSegmentProfitMarginPct": 45.7
+      },
+      "FY2026": {
+        "spcRevenue": 12244.733,
+        "spcSegmentProfit": 5482.83,
+        "groupServicesRevenue": 3125.939,
+        "groupOperatingCashFlow": 4143.079,
+        "groupNetIncome": 4830.771,
+        "calculatedSegmentProfitMarginPct": 44.78
+      }
+    },
+    "source": "https://ir.kla.com/sec-filings/annual-reports/content/0000319201-26-000027/klac-20260630.htm",
+    "periodEnd": "2026-06-30",
+    "published": "2026-08-06",
+    "accessed": "2026-10-22",
+    "scopeWarning": "SPC含非纯前道项目；服务为集团跨分部，不能再加到SPC；集团现金非产品利润",
+    "calculatedGroupCashConversionPct": 85.76
+  },
+  "Entegris": {
+    "currency": "USD",
+    "unit": "million",
+    "periods": {
+      "2025Q2": {
+        "periodEnd": "2025-06-28",
+        "apsSales": 439.9,
+        "apsSegmentProfit": 95.9,
+        "calculatedSegmentProfitMarginPct": 21.8
+      },
+      "2026Q1": {
+        "periodEnd": "2026-03-28",
+        "apsSales": 463.6,
+        "apsSegmentProfit": 133.6,
+        "calculatedSegmentProfitMarginPct": 28.82
+      },
+      "2026Q2": {
+        "periodEnd": "2026-06-27",
+        "apsSales": 514.6,
+        "apsSegmentProfit": 150.9,
+        "groupOperatingCashFlow": 156.2,
+        "groupPPEPurchases": 39.3,
+        "calculatedSegmentProfitMarginPct": 29.32
+      }
+    },
+    "source": "https://www.sec.gov/Archives/edgar/data/1101302/000110130226000146/entgq22026ex991.htm",
+    "published": "2026-08-04",
+    "accessed": "2026-10-22",
+    "scopeWarning": "使用同次披露的APS可比列，APS含材料处理等；分部利润非完整税后经营利润，集团现金非过滤业务现金",
+    "calculatedGroupOCFLessPPE": 116.9
+  }
+}

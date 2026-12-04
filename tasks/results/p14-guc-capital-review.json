@@ -1,0 +1,201 @@
+{
+  "date": "2026-10-19",
+  "unit": "million NTD unless price/shares noted",
+  "sources": {
+    "half": {
+      "url": "https://www.guc-asic.com/upload/2026_07_30/8_202607301505036267hcvmS1.pdf",
+      "path": "/tmp/ai-chain-p13-20261015/guc-q2-fs.pdf",
+      "sha256": "0a2625c92694968e8ecbc43313bc8cae7c0f68ac6a1168b5c9a33d0b092719a5",
+      "originalPeriod": "2026-06-30",
+      "pagesActuallyViewed": [
+        4,
+        11,
+        18,
+        28,
+        29
+      ]
+    },
+    "daily": {
+      "url": "https://www.twse.com.tw/exchangeReport/STOCK_DAY?response=json&date=20261019&stockNo=3443",
+      "path": "/tmp/ai-chain-p14-guc-capital-review/twse-daily.txt",
+      "sha256": "072539fca011eb78809bea0d44b0618da8d971e1b86e6c876aba582fc26ccf5c",
+      "observedTradeDate": "2026-10-19"
+    },
+    "basic": {
+      "url": "https://openapi.twse.com.tw/v1/opendata/t187ap03_L",
+      "path": "/tmp/ai-chain-p14-guc-capital-review/twse-basic.txt",
+      "sha256": "0a72299774827760554136198fe80417d860be595cacfa4b4c37e9cfb54f3591",
+      "recordDate": "2026-10-18"
+    },
+    "profile": {
+      "url": "https://www.twse.com.tw/pdf/ch/3443_ch.pdf",
+      "path": "/tmp/ai-chain-p14-guc-capital-review/twse-profile.pdf",
+      "sha256": "09fa451701bc1da79c1444109146295dd5426014e172da5e7c24d48b7e773995",
+      "productionDate": "2026-10-19",
+      "lastDisplayedTradeDate": "2026-10-16"
+    }
+  },
+  "bindings": {
+    "Net defined benefit liabilities (Note 16)": {
+      "row": "Intangible assets (Note 13)                                              566,870        1         578,339     2       786,788      3            Net defined benefit liabilities (Note 16)                        4,321      -         4,947      -         13,884      -",
+      "token": "4,321"
+    },
+    "Guarantee deposits (Note 26)": {
+      "row": "Deferred income tax assets (Note 23)                                      19,277        -          24,397     -         7,572      -            Guarantee deposits (Note 26)                                     3,510      -         3,467      -          3,261      -",
+      "token": "3,510"
+    },
+    "Refundable deposits (Note 29)": {
+      "row": "Refundable deposits (Note 29)                                            386,654        1         308,885     1       196,176      1                  Total non-current liabilities                            533,848      1       496,983      2        528,901      2",
+      "token": "386,654"
+    },
+    "Deferred income tax assets (Note 23)": {
+      "row": "Deferred income tax assets (Note 23)                                      19,277        -          24,397     -         7,572      -            Guarantee deposits (Note 26)                                     3,510      -         3,467      -          3,261      -",
+      "token": "19,277"
+    },
+    "Deferred income tax liabilities (Note 23)": {
+      "row": "NON-CURRENT ASSETS                                                                                                                               Deferred income tax liabilities (Note 23)                      149,173      -       129,358      -        182,277      1",
+      "token": "149,173"
+    }
+  },
+  "market": {
+    "closeNTD": "7830.00",
+    "previousCloseNTD": "7480.00",
+    "observedReturn": "0.046791443850267379679144385",
+    "issuedShares": "134011911",
+    "issuedRecordDate": "2026-10-18",
+    "preferredShares": "0",
+    "privateShares": "0",
+    "paidCapitalNTD": "1340119110",
+    "parNTD": "10.0000",
+    "issuedScaleReference": "1049313.26313",
+    "actualCurrentTreasuryShares": null,
+    "actualCurrentOutstandingShares": null,
+    "actualCurrentMarketCapitalization": null,
+    "issuedReferenceIsVerifiedNetOutstandingMarketCap": false
+  },
+  "claims": {
+    "balanceDate": "2026-06-30",
+    "guaranteeLiability": "3.510",
+    "financialGuaranteeSubset": "3.228",
+    "guaranteeSubsetDifference": "0.282",
+    "policy": "Debt-like capital claim at dated total carrying value; do not deduct historical financing cash or full future repayment again in FCFF",
+    "actualCurrentGuaranteeValue": null,
+    "refundableDepositAsset": "386.654",
+    "financialRefundableSubset": "342.474",
+    "subsetDifference": "44.180",
+    "refundableAssetIsFreeCash": false,
+    "pensionLiability": "4.321",
+    "pensionGandAExpenseHalf": ".156",
+    "pensionOperatingCashChange": "-.626",
+    "pensionFundingNetAdjustment": null,
+    "deferredTaxAsset": "19.277",
+    "deferredTaxLiability": "149.173",
+    "taxCashNetAdjustment": null,
+    "juneNoncontrollingInterests": 0,
+    "whollyOwnedSubsidiaries": 7,
+    "currentNoncontrollingInterests": null
+  },
+  "capital": {
+    "knownBridge": "10096.575",
+    "afterReserve": "-9903.425",
+    "numerator": "142033.1017597822",
+    "currentFairValue": null,
+    "balanceDate": "2026-06-30",
+    "guaranteeClaimMovedFromU": "3.510",
+    "originalOperatingValue": "151936.5267597822",
+    "reserve": "20000",
+    "U_identity": "old U_other =3.510+U_rest at the same scope",
+    "remainingU": null,
+    "guaranteeCashRepaidInFcffAgain": false,
+    "actualCurrentCapital": null
+  },
+  "comparison": {
+    "issuedReference": "1049313.26313",
+    "requiredOperatingValueIntercept": "1059216.68813",
+    "requiredOperatingValueFormula": "1059216.68813 + U_rest",
+    "marketMinusWorkingEquityIntercept": "907280.1613702178",
+    "marketMinusWorkingEquityFormula": "907280.1613702178 + U_rest",
+    "scope": "Issued-share scale reference using Oct19 close/Oct18 basic record; June capital plus selected cash budget. Treasury and later capital remain unverified.",
+    "currentFairValue": null,
+    "inferredSafetyMargin": null,
+    "thesisStageChanged": false
+  },
+  "originalGucLiquiditySHA256": "889cc249a86efa9121ab6e2353af0a4953ab7b1da5051557b0dc1b985eb0e8d3",
+  "originalGucNormalizationSHA256": "fe6edf4decd945b578defddc61ae6ddcf72ea6b4b8a52676fd3124c890d53dcf",
+  "checks": [
+    "artifactFingerprints count",
+    "unchanged tasks/results/p14-besi-conditional-dcf.json",
+    "unchanged tasks/results/p14-cdns-conditional-dcf.json",
+    "unchanged tasks/results/p14-priority-conditional-dcf.json",
+    "unchanged tasks/results/p14-expanded-conditional-dcf.json",
+    "unchanged tasks/results/p14-supplier-conditional-dcf.json",
+    "unchanged tasks/results/p14-manufacturing-cash.json",
+    "unchanged tasks/results/p14-power-cash.json",
+    "unchanged tasks/results/p14-project-cash.json",
+    "checkedInputAndCodeFingerprints count",
+    "unchanged tasks/results/p14-besi-tax-bridge.json",
+    "unchanged tasks/results/p13-fiftieth-batch-besi.json",
+    "unchanged tasks/results/p14-cdns-capital-cash.json",
+    "unchanged tasks/results/p13-forty-fourth-batch-cdns.json",
+    "unchanged tasks/results/p13-sixty-eighth-batch-cdns.json",
+    "unchanged tasks/results/p14-cdns-lease-tax.json",
+    "unchanged tasks/p14_cdns_conditional_dcf.py",
+    "unchanged tasks/p14_besi_conditional_dcf.py",
+    "unchanged tasks/results/p13-fifty-fifth-batch-disco.json",
+    "unchanged tasks/results/p13-fifty-sixth-batch-guc.json",
+    "unchanged tasks/results/p13-forty-ninth-batch-lasertec.json",
+    "unchanged tasks/p14_priority_conditional_dcf.py",
+    "unchanged tasks/results/p13-seventy-fifth-batch-asml.json",
+    "unchanged tasks/results/p13-fifty-fourth-batch-tsmc.json",
+    "unchanged tasks/results/p13-fifty-first-batch-avgo.json",
+    "unchanged tasks/results/p13-forty-fifth-batch-snps.json",
+    "unchanged tasks/p14_expanded_conditional_dcf.py",
+    "unchanged tasks/p14_supplier_conditional_dcf.py",
+    "unchanged tasks/p14_manufacturing_cash.py",
+    "AGENTS unchanged",
+    "original liquidity JSON",
+    "original liquidity code",
+    "original normalization JSON",
+    "original normalization code",
+    "half PDF fingerprint",
+    "half text fingerprint",
+    "observed close not request-date inference",
+    "unique issuer record",
+    "basic date retained separately",
+    "explicit issued-share count",
+    "par and paid capital reconcile",
+    "preferred and private shares explicitly reported zero",
+    "profile production date is not trade date",
+    "profile paid capital corroborates scope",
+    "balance source binding Net defined benefit liabilities (Note 16)",
+    "balance source binding Guarantee deposits (Note 26)",
+    "balance source binding Refundable deposits (Note 29)",
+    "balance source binding Deferred income tax assets (Note 23)",
+    "balance source binding Deferred income tax liabilities (Note 23)",
+    "seven wholly-owned consolidated subsidiaries",
+    "pension expenses remain in G&A",
+    "pension change already in historical operating cash scope",
+    "guarantee debt roll-forward source",
+    "financing guarantee roll-forward",
+    "financial subset distinct from total guarantee",
+    "financial subset distinct from total refundable asset",
+    "no automatic classification of financial assets as excess cash",
+    "known dated capital after one claim",
+    "reserve only deducted once",
+    "new numerator",
+    "same-scope U identity, not new value",
+    "issued reference units",
+    "market comparison identity",
+    "market comparison intercept",
+    "old operating CF and value preserved"
+  ],
+  "checksPassed": 65,
+  "companyComplete": false,
+  "goalComplete": false,
+  "remaining": [
+    "Customer receipts and payment overlap/investment adequacy",
+    "Pension/tax settlement net effects and other residual claims",
+    "Treasury/current outstanding shares paired with material subsequent capital changes"
+  ],
+  "nextAction": "Apply the same material-claim and dated-market comparison checks to the other priority companies; obtain actual scheduled cash/settlement evidence."
+}

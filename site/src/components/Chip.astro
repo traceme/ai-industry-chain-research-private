@@ -1,0 +1,20 @@
+---
+import { attributeSymbol, typeGroup, STAGE_NAMES, type Entry } from '../lib/kb';
+interface Props { entry: Entry; compact?: boolean }
+const { entry, compact = false } = Astro.props;
+// Compact display aliases only; the full registered name stays in the tooltip and dossier.
+const shortNames: Record<string, string> = {
+  C30: '光模块', C31: '光芯片', C32: '硅光', C33: 'CPO', C34: '光 DSP', C35: '交换互联',
+  C36: 'AEC', C37: '连接器', C38: '光纤光缆', C39: 'PCB', C40: 'CCL', C41: 'PCB 设备',
+  C48: '燃气轮机', C49: '变压器', C50: '取向硅钢', C51: '中压配电', C52: '并网容量',
+  C53: '核燃料', C54: '电缆与铜', C55: 'HVDC', C56: '输变电出口',
+};
+const tooltip = `${entry.name} · ${entry.stage} ${STAGE_NAMES[entry.stage]}（${entry.dossier ? '档案阶段' : '登记假设，尚未建档'}）\n供需：${entry.supply} · 优势：${entry.advantage}\n${entry.dossier?.summary[0] ?? '摘要：未填'}`;
+---
+<a href={`/c/${entry.id}/`} class:list={['chip', { compact }]} data-stage={entry.stage} title={tooltip}>
+  <span class="chip-id">{entry.id}</span>
+  <span class="chip-name">{compact ? shortNames[entry.id] ?? entry.name : entry.name}</span>
+  <span class="chip-type" aria-label={entry.attribute === '未填' ? typeGroup(entry.type) : entry.attribute}>{attributeSymbol(entry.attribute, entry.type)}</span>
+  <span class="grade" aria-label={`${entry.grade} 级`}>{entry.grade}</span>
+  <span class="sr-only">{entry.stage} {STAGE_NAMES[entry.stage]}</span>
+</a>
